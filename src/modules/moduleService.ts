@@ -162,11 +162,12 @@ export async function recommendedModule(): Promise<Module | undefined> {
   const inProgress = progress.filter((p) => p.status === 'in_progress' && (p.steps.learn !== 'not_started' || p.steps.read !== 'not_started')).sort((a, b) => b.startedAt - a.startedAt);
   for (const p of inProgress) { const m = repo.getModule(p.moduleId); if (m) return m; }
   // 1.5 (Q6): the learner's own queue comes before the automatic choice.
-  const queued = await openModuleQueue((id) => !!repo.getModule(id));
-  if (queued.length) return repo.getModule(queued[0]!);
   const completed = progress.filter((p) => p.status === 'completed');
   const done = new Set(completed.map((p) => p.moduleId));
   const path = await loadTrackPath();
+  // 1.12 (etapp 9): a blandmodul in the queue waits until it is open.
+  const queued = (await openModuleQueue((id) => !!repo.getModule(id))).filter((id) => isUnlockAll() || !path.isLocked(id, done));
+  if (queued.length) return repo.getModule(queued[0]!);
   const last = completed.filter((p) => path.placeOf(p.moduleId)).sort((a, b) => (b.completedAt ?? 0) - (a.completedAt ?? 0))[0]?.moduleId;
   const next = path.recommend(done, last, (id) => !!repo.getModule(id));
   if (next) return repo.getModule(next);
@@ -175,6 +176,21 @@ export async function recommendedModule(): Promise<Module | undefined> {
   const lvl = levelIndex(placement?.estimatedLevel);
   if (lvl < 0) return open[0];
   return [...open].sort((a, b) => Math.abs(levelIndex(a.level) - lvl) - Math.abs(levelIndex(b.level) - lvl) || a.recommendedOrder - b.recommendedOrder)[0];
+}
+
+/**
+ * 1.12 (etapp 9): is the module a blandmodul that is still locked? A module that is already started or done is
+ * never locked (it was opened before, or before 1.12). Developer "unlock all" opens everything.
+ */
+export async function moduleLock(moduleId: string): Promise<{ locked: boolean; unmet: import('../content/tracks').UnmetRequirement[] }> {
+  const path = await loadTrackPath();
+  if (!path.isMixed(moduleId) || isUnlockAll()) return { locked: false, unmet: [] };
+  const db = getDb();
+  const p = await db.moduleProgress.get(moduleId);
+  if (p && (p.status === 'completed' || p.steps.learn !== 'not_started' || p.steps.read !== 'not_started')) return { locked: false, unmet: [] };
+  const done = new Set((await db.moduleProgress.where('status').equals('completed').primaryKeys()) as string[]);
+  const unmet = path.unmetRequirements(moduleId, done);
+  return { locked: unmet.length > 0, unmet };
 }
 
 /** Recommended prerequisites of a module that are not yet completed. */

@@ -13,8 +13,10 @@ import type { PathStep } from '../../modules/pathWindow';
 import { navigate } from '../app/router';
 import { Art } from '../art/LazyArt';
 import { BottomSheet } from '../components/BottomSheet';
+import { Icon } from '../components/Icon';
 import { Ja } from '../components/Ja';
 import { toast } from '../components/Toast';
+import { MixedPanel, mixedClasses, useMixedState } from './MixedPanel';
 import { inDaysSv } from './PathView';
 
 const NUM_SV = ['inga', 'ett', 'två', 'tre', 'fyra', 'fem', 'sex', 'sju', 'åtta', 'nio', 'tio'];
@@ -30,6 +32,8 @@ export function ModuleSheet({ step, path, newWords, onClose }: { step: PathStep;
     return () => { alive = false; };
   }, [step.moduleId]);
   const queued = useLiveQuery(async () => (await getModuleQueue()).includes(step.moduleId), [step.moduleId]);
+  const mixed = useMixedState(step.moduleId);
+  const locked = !!mixed?.locked;
   if (!m) return null;
   const count = Array.isArray(words) ? words.length : 0;
 
@@ -37,7 +41,7 @@ export function ModuleSheet({ step, path, newWords, onClose }: { step: PathStep;
     <BottomSheet title={m.titleSv} onClose={onClose}>
       <div className="stack module-sheet">
         <div className="row" style={{ gap: 14 }}>
-          <span className={`path-node sheet-art ${step.systemId ?? 'other'}`} aria-hidden><Art id={m.id} size={52} /></span>
+          <span className={`path-node sheet-art ${step.systemId ?? 'other'}${mixed ? ` mixed ${mixedClasses(path, m.id)}` : ''}`} aria-hidden><Art id={m.id} size={52} /></span>
           <div className="grow">
             <h2 style={{ margin: 0 }}>{m.titleSv}</h2>
             {place && <div className="small muted row" style={{ gap: 6 }}><span className={`path-dot ${place.systemId}`} />{place.systemTitle} · {place.trackTitle}</div>}
@@ -48,6 +52,7 @@ export function ModuleSheet({ step, path, newWords, onClose }: { step: PathStep;
           <span className="chip">{newWords} nya ord</span>
           {step.inDays !== undefined && <span className="chip">{inDaysSv(step.inDays)}</span>}
         </div>
+        {mixed && <MixedPanel moduleId={m.id} state={mixed} />}
         <div className="stack-sm">
           <h3 style={{ margin: 0 }}>Förhandsord</h3>
           {words === null && <p className="small muted" style={{ margin: 0 }}>Läser texten …</p>}
@@ -66,10 +71,10 @@ export function ModuleSheet({ step, path, newWords, onClose }: { step: PathStep;
             </>
           )}
         </div>
-        <button className="btn block" onClick={() => { onClose(); navigate({ name: 'learn', id: m.id }); }}>Gör den här nu</button>
+        <button className="btn block" disabled={locked} onClick={() => { onClose(); navigate({ name: 'learn', id: m.id }); }}>{locked ? <><Icon name="lock" size={16} /> Låst tills kraven är nådda</> : 'Gör den här nu'}</button>
         <button
           className="btn secondary block"
-          disabled={!!queued}
+          disabled={!!queued || locked}
           onClick={async () => { await addToModuleQueue(m.id); toast('Modulen ligger i Min kö'); onClose(); }}
         >
           {queued ? 'Ligger i Min kö' : 'Lägg i Min kö'}

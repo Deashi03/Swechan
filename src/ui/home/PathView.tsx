@@ -13,6 +13,7 @@ import { Avatar } from '../avatar/Avatar';
 import type { AvatarName } from '../avatar/moments';
 import { Art } from '../art/LazyArt';
 import { Icon } from '../components/Icon';
+import { mixedClasses } from './MixedPanel';
 import { ModuleSheet } from './ModuleSheet';
 
 const ROW = 112;
@@ -89,6 +90,7 @@ export function PathView({ path, steps, newWordsOf, urara }: { path: TrackPath; 
               const isCur = s.state === 'current';
               const labelLeft = p.x > 50;
               const meta = s.state === 'done' ? 'Klar' : isCur ? `${newWordsOf(s.moduleId)} nya ord` : inDaysSv(s.inDays ?? 1);
+              const mixed = path.isMixed(s.moduleId);
               const stateSv = s.state === 'done' ? 'klar' : isCur ? 'rekommenderad i dag' : (s.inDays ?? 1) <= 1 ? 'i morgon' : `om ${s.inDays} dagar`;
               return (
                 <li key={s.moduleId} className={`path-step ${s.state} ${s.systemId ?? 'other'}`} style={{ top: p.y, left: `${p.x}%` }}>
@@ -98,8 +100,8 @@ export function PathView({ path, steps, newWordsOf, urara }: { path: TrackPath; 
                     </span>
                   )}
                   <button
-                    className="path-node"
-                    aria-label={`${m.titleSv}, ${place?.systemTitle ?? 'modul'}, ${stateSv}`}
+                    className={`path-node${mixed ? ` mixed ${mixedClasses(path, s.moduleId)}` : ''}`}
+                    aria-label={`${m.titleSv}, ${place?.systemTitle ?? 'modul'}${mixed ? ', blandmodul' : ''}, ${stateSv}`}
                     aria-current={isCur ? 'step' : undefined}
                     onClick={() => (s.state === 'upcoming' ? setSheet(s) : navigate({ name: 'module', id: s.moduleId }))}
                   >
