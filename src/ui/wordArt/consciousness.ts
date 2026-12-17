@@ -6,7 +6,7 @@
  * life is a glowing core or a thought cloud, the soul a pale light, the body solid colour. Digits, ?, = and ! only;
  * no words, no letters and no pointing fingers.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, star, waIn, waPulse, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, star, waIn, waPulse, waBob, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, T, arm, cat, cloud, dog, heart } from './people';
 import { P as F, type Mood, greyed, sepia } from './blindFix';
@@ -213,8 +213,8 @@ export const CONSCIOUSNESS_MOTIFS: Record<string, Svg> = {
     at(34, 96, 1, rect(-16, -20, 32, 18, C.red, 3, C.ink, 1.4), rect(-10, -16, 8, 7, SCREEN, 1, C.ink, 1), rect(2, -16, 8, 7, SCREEN, 1, C.ink, 1), circle(-9, 0, 3.4, C.dark, C.ink, 1), circle(9, 0, 3.4, C.dark, C.ink, 1)),
     line('M102 98 L102 62', C.ink, 2), path('M102 62 L116 67 L102 72 Z', GOLD, C.ink, 1), line('M58 78 L96 78', HL, 1.6, '4 3')),
   /** styras av: a puppet on strings – a big hand above decides how it moves. */
-  'medv.styras-av': all(bg(), at(60, 18, 2, palm(0, 0, 1)), rect(36, 30, 48, 4, WOOD, 1, C.ink, 1.2),
-    line('M40 34 L42 66 M80 34 L78 66 M60 34 L60 46', C.ink, 0.9), fig(60, C.purple, 'frown', { h: 0.72 }), line('M50 112 L50 108 M70 112 L70 108', C.ink, 0.9), ground),
+  'medv.styras-av': all(bg(), waBob('medv-styras-av', 3, at(60, 18, 2, palm(0, 0, 1)), rect(36, 30, 48, 4, WOOD, 1, C.ink, 1.2),
+    line('M40 34 L42 66 M80 34 L78 66 M60 34 L60 46', C.ink, 0.9), fig(60, C.purple, 'frown', { h: 0.72 }), line('M50 112 L50 108 M70 112 L70 108', C.ink, 0.9)), ground),
   /** arv och miljö: the child gets something from the DNA of the parents (left) and from home, school and nature around (right). */
   'medv.arv-och-miljö': all(bg(), helix(18, 30, 54), fig(60, C.yellow, 'smile', { h: 0.62 }), arrow(28, 58, 46, 70, HL, 2), house(96, 54, 1.1), tree(98, 98, 0.7), cbook(82, 92, 0.5, SEA), arrow(84, 70, 72, 76, SEA, 2),
     greyed(fig(8, C.grey, 'smile', { h: 0.4 }), fig(30, C.grey, 'smile', { h: 0.4, hairStyle: 'long' })), ground),
@@ -229,7 +229,7 @@ export const CONSCIOUSNESS_MOTIFS: Record<string, Svg> = {
     tree(80, 110, 0.55), path('M68 112 C74 106 88 106 94 112 Z', '#8a5a34', null), check(104, 70, 0.8), ground),
   /** agera: the cup falls from the table – he jumps and catches it at once. */
   'medv.agera': all(bg(), rect(70, 70, 40, 5, C.tan, 1, C.ink, 1.4), line('M76 75 L76 112 M104 75 L104 112', C.brown, 3),
-    fig(34, '#3f6fb5', 'shock', { h: 0.86 }), reach(34, 0.86, 1, 62, 92), path('M56 86 L68 86 L67 96 C67 98 57 98 57 96 Z', C.white, C.ink, 1.4), speed(8, 54, 3, 12), line('M66 66 C64 74 62 80 62 84', GREY, 1.2, '2 2'), T(80, 52, '!', 18, HL), ground),
+    fig(34, '#3f6fb5', 'shock', { h: 0.86 }), reach(34, 0.86, 1, 62, 92), waIn('medv-agera', 0, -16, path('M56 86 L68 86 L67 96 C67 98 57 98 57 96 Z', C.white, C.ink, 1.4)), speed(8, 54, 3, 12), line('M66 66 C64 74 62 80 62 84', GREY, 1.2, '2 2'), T(80, 52, '!', 18, HL), ground),
   /** motiv: a big magnifying glass looks behind the act – inside the man who gives the flowers it shows the hidden reason, a heart. */
   'medv.motiv': all(bg(), fig(30, '#3f6fb5', 'smile', { h: 0.92 }), reach(30, 0.92, 1, 56, 70), at(62, 62, 1, line('M0 8 L-4 -6 M0 8 L2 -8 M0 8 L6 -4', OK, 1.4), circle(-4, -8, 3.4, C.red, C.ink, 0.8), circle(2, -10, 3.4, C.yellow, C.ink, 0.8), circle(6, -6, 3.4, C.pink, C.ink, 0.8)),
     circle(30, 72, 14, 'rgba(200,230,250,0.65)', C.ink, 2.4), line('M40 82 L58 100', C.brown, 5), heart(30, 74, 0.7), qm(92, 30, 26, HL), ground),

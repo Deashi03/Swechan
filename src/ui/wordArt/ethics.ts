@@ -230,7 +230,7 @@ export const ETHICS_MOTIFS: Record<string, Svg> = {
     rect(44, 60, 8, 12, C.dark, 1, C.ink, 1), circle(48, 64, 2.4, C.red, C.ink, 0.6), fig(60, C.green, 'shock', { h: 0.42 }), reach(60, 0.42, -1, 50, 66), qm(60, 30, 18, HL)),
   'etik.organdonation': all(sky('#eef6f6', 112), bed(26, 92, 40, ''), path('M8 86 L44 86 L44 90 L8 90 Z', '#cfe4f0', null), greyed(circle(12, 82, 6, C.grey2, C.ink, 1)), at(18, 50, 1, rect(-8, -6, 16, 12, C.white, 2, C.ink, 1), heart(0, 0, 0.35, C.red)),
     bed(94, 92, 40, ''), path('M76 86 L112 86 L112 90 L76 90 Z', '#f6d6d6', null), circle(80, 82, 6, C.skin, C.ink, 1.2), line('M77 84 Q80 86 83 84', C.ink, 0.9),
-    fig(60, C.mint, 'smile', { h: 0.62 }), reach(60, 0.62, 1, 70, 82), cooler(72, 86), arrow(40, 40, 84, 40, C.red, 2.2), heart(62, 34, 0.5, C.red)),
+    fig(60, C.mint, 'smile', { h: 0.62 }), reach(60, 0.62, 1, 70, 82), cooler(72, 86), arrow(40, 40, 84, 40, C.red, 2.2), waIn('etik-organdonation', -30, 0, heart(62, 34, 0.5, C.red))),
   'etik.det-minst-onda': all(sky('#f3ece0', 112), door(36, 104, '#7a6a8a'), storm(36, 50, 1.1), bolt(28, 64, 0.5), door(86, 104, '#9a8a9a'), cloud(86, 54, 0.6, '#8a8a96'), drop(84, 62, 0.6),
     fig(60, C.green, 'frown', { h: 0.5 }), arrow(66, 92, 74, 92, HL, 2), tick(104, 28, 0.9), cross(18, 28, 0.9), line('M4 104 L116 104', C.grey2, 2)),
 };

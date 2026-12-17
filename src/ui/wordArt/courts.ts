@@ -9,7 +9,7 @@
  * The three court levels are drawn as courthouses growing larger on three steps. No words in the
  * pictures; numerals and § only where they count or number things.
  */
-import { C, all, arrow, circle, ellipse, g, heart, line, path, rect, star, waIn, waPulse, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, heart, line, path, rect, star, waIn, waPulse, moving, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, T, arm } from './people';
 import { P as F, type Mood, greyed } from './blindFix';
@@ -188,7 +188,7 @@ export const COURT_MOTIFS: Record<string, Svg> = {
   'domst.åtalspunkt': all(doc(54, 58, 2.2, all(...[-11, 0, 11].map((y, i) => all(num(-8, y, String(i + 1), 6), rule(-4, y, 13, i === 1 ? HL : C.grey))), rect(-12, -3.4, 25, 7, 'rgba(228,87,46,0.18)', 1, null)), 0), ring(54, 58, 22, HL)),
   'domst.stämning': all(court(22, 60, 0.6), line('M40 50 C54 34 66 36 72 44', HL, 2, '3 3'), envelope(80, 52, 1.1, true), doc(80, 40, 0.45, scales(0, -4, 0.2), 2), fig(96, DEFN, 'shock', { h: 0.52 }), sb(96, 0.52, -1, 16, 14, (cx, cy) => q(cx, cy, 10)), ground),
   'domst.frist': all(cal(44, 56, 2.2, [1, 2, 3, 4, 5, 6, 7], HL), hourglass(96, 56, 1.6), ground),
-  'domst.bestrida': all(fig(32, DEFN, 'calm', { h: 0.9 }), reach(32, 0.9, 1, 54, 50), palm(56, 46, 1.2), doc(90, 52, 1.1, coins(0, 6, 3, 5), 2), cross(90, 30, 1.4), ground),
+  'domst.bestrida': all(fig(32, DEFN, 'calm', { h: 0.9 }), reach(32, 0.9, 1, 54, 50), moving('domst-bestrida', '0%,100%{transform:translate(0,0)}25%,75%{transform:translate(-3px,0)}50%{transform:translate(3px,0)}', { dur: 1.8 }, palm(56, 46, 1.2)), doc(90, 52, 1.1, coins(0, 6, 3, 5), 2), cross(90, 30, 1.4), ground),
   'domst.strafföreläggande': all(doc(36, 58, 1.7, all(coins(0, -2, 3, 5), line('M-9 12 L9 12', C.ink, 1), path('M-8 10 C-5 4 -3 12 0 7 C2 4 4 10 7 8', 'none', C.navy, 1.4)), 2), pen(56, 70, 1, 30), okB(36, 18, 8), greyed(court(92, 76, 0.5)), cross(92, 66, 1.8), ground),
 
   // ── 1435 Huvudförhandling ──
