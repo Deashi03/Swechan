@@ -1,0 +1,156 @@
+{
+ "id": "m.fran-symtom-till-diagnos",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Skillnaden mellan symtom och diagnos",
+ "titleJa": "{症状|しょうじょう}と{診断|しんだん}の{違|ちが}い",
+ "descriptionSv": "Lär dig förstå hur en läkare går från symtom till diagnos och prata om misstankar, undersökningar och svar.",
+ "descriptionJa": "{医師|いし}が{症状|しょうじょう}から{診断|しんだん}にたどり{着|つ}く{流|なが}れを{理解|りかい}し、{疑|うたが}い・{検査|けんさ}・{結果|けっか}について{話|はな}せるようになります。",
+ "categoryId": "R02-A02-T03",
+ "tags": [
+  "vardag",
+  "hälsa",
+  "vården"
+ ],
+ "level": "B2",
+ "prerequisites": [
+  "m.undersokning-och-provtagning"
+ ],
+ "related": [],
+ "recommendedOrder": 800.705,
+ "words": [
+  {
+   "senseId": "s.ställa-diagnos.1",
+   "active": true
+  },
+  {
+   "senseId": "s.diagnostisera.1",
+   "active": true
+  },
+  {
+   "senseId": "s.misstänka.1",
+   "active": true
+  },
+  {
+   "senseId": "s.misstanke.1",
+   "active": true
+  },
+  {
+   "senseId": "s.utredning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.fastställa.1",
+   "active": true
+  },
+  {
+   "senseId": "s.bakomliggande.1",
+   "active": true
+  },
+  {
+   "senseId": "s.syndrom.1",
+   "active": true
+  },
+  {
+   "senseId": "s.sjukdomsbild.1",
+   "active": true
+  },
+  {
+   "senseId": "s.symtomfri.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Varför är Lars så trött?",
+  "paragraphs": [
+   "Lars är 58 år och har varit trött i flera månader. Han är ofta törstig och måste gå på toaletten många gånger på natten. Till slut bokar han en tid på vårdcentralen.",
+   "Läkaren Ingrid lyssnar och ställer många frågor. – Trötthet är ett symtom, inte en diagnos, säger hon. Det kan finnas många bakomliggande orsaker. Men när du också är törstig väcker det en misstanke. Jag misstänker att det kan vara diabetes.",
+   "– Kan du inte bara ställa diagnos nu? frågar Lars. – Nej, säger Ingrid. Först gör vi en utredning med blodprov. Det är blodproven som kan fastställa om det är diabetes eller inte.",
+   "Ingrid förklarar att många sjukdomar har en sjukdomsbild som liknar andra sjukdomars. Ibland passar symtomen inte en enda sjukdom, och då talar läkarna om ett syndrom, alltså en grupp symtom som ofta kommer tillsammans. Därför är det viktigt att diagnostisera noga.",
+   "En vecka senare får Lars svaret: han har diabetes typ 2. – Många går länge och är symtomfria, säger Ingrid. Det är bra att vi hittade det nu. Lars får medicin och börjar promenera varje dag."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Vilka symtom har Lars?",
+    "options": [
+     "Han har ont i ryggen.",
+     "Han är trött och törstig.",
+     "Han hostar mycket.",
+     "Han har feber."
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Han är ofta törstig och måste gå på toaletten många gånger på natten.",
+    "explanationJa": "ラーシュは{疲|つか}れていて、よくのどが{渇|かわ}き、{夜|よる}に{何度|なんど}もトイレに{行|い}きます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "usage",
+    "promptSv": "Vad menar Ingrid med att trötthet är ett symtom, inte en diagnos?",
+    "options": [
+     "Trötthet är inte farligt.",
+     "Lars är inte trött på riktigt.",
+     "Trötthet går inte att behandla.",
+     "Trötthet säger inte vilken sjukdom man har."
+    ],
+    "correctIndex": 3,
+    "explanationSv": "– Trötthet är ett symtom, inte en diagnos, säger hon.",
+    "explanationJa": "{疲|つか}れは{症状|しょうじょう}で、どの{病気|びょうき}かを{示|しめ}す{診断|しんだん}ではない、という{意味|いみ}です。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Ingrid ställer diagnos direkt vid första besöket.",
+    "correct": false,
+    "explanationSv": "Först gör vi en utredning med blodprov.",
+    "explanationJa": "まず{血液検査|けつえきけんさ}で{詳|くわ}しく{調|しら}べます。すぐには{診断|しんだん}しません。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
+    "focus": "detail",
+    "statementSv": "Blodproven visar att Lars har diabetes.",
+    "correct": true,
+    "explanationSv": "En vecka senare får Lars svaret: han har diabetes typ 2.",
+    "explanationJa": "1{週間後|しゅうかんご}、2{型糖尿病|がたとうにょうびょう}だと{分|わ}かりました。"
+   },
+   {
+    "kind": "choice",
+    "id": "q5",
+    "focus": "inference",
+    "promptSv": "Varför säger Ingrid att det är bra att de hittade sjukdomen nu?",
+    "options": [
+     "Lars ska flytta snart.",
+     "Medicinen blir dyrare senare.",
+     "Man kan ha diabetes länge utan att märka det.",
+     "Lars vill börja arbeta igen."
+    ],
+    "correctIndex": 2,
+    "explanationSv": "– Många går länge och är symtomfria, säger Ingrid.",
+    "explanationJa": "{症状|しょうじょう}がないまま{長|なが}く{過|す}ごす{人|ひと}が{多|おお}いので、{今|いま}{見|み}つかってよかったのです。"
+   }
+  ],
+  "factSources": [
+   {
+    "text": "Vid diabetes typ 2 kan man vara trött och törstig och behöva kissa ofta, men många har inga symtom länge.",
+    "source": "1177: Diabetes typ 2",
+    "checked": "2026-12-17",
+    "recheck": "årligen"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om att gå till läkaren och om skillnaden mellan symtom och diagnos.",
+  "discussionPoints": [
+   "Vad gör du när du har varit trött länge?",
+   "Varför tror du att det ibland tar lång tid att få en diagnos?",
+   "Har du eller någon du känner gått igenom en utredning? Hur var det?",
+   "Hur går ett läkarbesök till i Japan jämfört med i Sverige?"
+  ]
+ },
+ "standard": 2
+}
