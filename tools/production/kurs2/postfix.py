@@ -17,3 +17,10 @@ for sid, other in LINKS.items():
     if other not in {x['senseId'] for x in syn}:
         syn.append({'senseId': other, 'relation': 'related'})
         set_sense(sid, synonyms=syn)
+
+# validator: the Japanese definition must not contain the Swedish word (the usageNote already gives the construction)
+JA = {'s.svärma.2': '{恋|こい}をしているときのように、{人|ひと}や{物|もの}をとても{好|す}きになる。',
+      's.ställa-om.3': '{新|あたら}しい{生活|せいかつ}や{働|はたら}き{方|かた}に{慣|な}れていく。',
+      's.svartna.2': '{急|きゅう}に{何|なに}も{見|み}えなくなり、{倒|たお}れそうになる。'}
+for sid, ja in JA.items():
+    if dic[sid].get('defJa') != ja: set_sense(sid, defJa=ja)
