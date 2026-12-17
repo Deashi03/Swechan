@@ -9,8 +9,11 @@
  * npm run tracks:order -- --check --list /tmp/x.json   skriver också modulerna med okända ordformer till en fil
  *
  * npm run tracks:order -- --focus     etapp 11: visar per stig i fokus och kurs vad fokus gör med måttet och skriver arbetslistan
- *                                      quality/backlog/forhandsord-fokus.json (--dry: skriver inget). Fokus
- *                                      är ett val i appen; måttet och spärren gäller vägen utan inriktning.
+ *                                      quality/backlog/forhandsord-fokus.json och måttet quality/track-focus.json
+ *                                      (--dry: skriver inget). Fokus är ett val i appen; spärren för vägen utan
+ *                                      inriktning är quality/track-path.json.
+ * npm run tracks:order -- --focus --check   etapp 11c: antalet texter över kursens gräns och de okända ordformerna
+ *                                      per stig och kurs får inte bli fler än i quality/track-focus.json (omsorgspasset).
  *
  * Arbetslistan (ett fall per rad: modul, text, okända ord) skrivs till quality/backlog/forhandsord.json.
  */
@@ -19,7 +22,8 @@ import path from 'node:path';
 import mapping from '../../src/content/data/catalog/publishedMapping.json';
 import configJson from '../../src/content/data/tracks/systems.json';
 import { allModuleBodies } from '../../src/content/tooling';
-import { TrackConfig, TrackOrderFile, TrackPath, type SystemId } from '../../src/content/tracks';
+import mixedJson from '../../src/content/data/tracks/mixed.json';
+import { MixedFile, TrackConfig, TrackOrderFile, TrackPath, type SystemId } from '../../src/content/tracks';
 import { buildOrder, computeNeeds, orderModules, orderProblems, summarisePath, walkPath, type PathSummary } from '../../src/content/tools/trackOrder';
 import { allForms } from '../../src/content/morphology';
 import { args, loadAll } from './_shared';
@@ -74,15 +78,18 @@ if (a.includes('--focus')) {
     const m = repo.getModule(id);
     for (const w of m?.words ?? []) { const ref = repo.getSense(w.senseId); if (ref) for (const f of allForms(ref.entry)) if (!teacher.has(f)) teacher.set(f, id); }
   }
+  const focusMetric: Record<string, Record<string, { unknownForms: number; over: number }>> = {};
   type Row = { focus: string; moduleId: string; path: string; course: string; unknown: string[]; needs: string[]; limit: number | null };
   const work: Row[] = [];
   console.log(`Fokus: okända ordformer i universitetsmodulerna (de första ${first} längs vägen), per stig och kurs. En text skrivs om när den kräver fler ogjorda moduler än kursens gräns (${Object.entries(limits).map(([k, v]) => `${k} ${v}`).join(', ') || 'inga gränser'}).`);
   for (const f of [null, ...plain.focusablePaths().map((p) => p.id)]) {
-    const tp = new TrackPath(config, order, f, null, areaOf);
+    // Etapp 11c: with the blandmoduler, as in the app (trackPathRuntime) – a locked blandmodul waits until its words are learned.
+    const tp = new TrackPath(config, order, f, f ? MixedFile.parse(mixedJson) : null, areaOf);
     const seq = tp.sequence().map((id) => ({ id, system: tp.placeOf(id)!.systemId }));
     const walked = walkPath(repo, core, seq);
     const done = new Set<string>();
     const byKey = new Map<string, { forms: number; modules: number; over: number }>();
+    focusMetric[f ?? 'ingen'] = {};
     let uniN = 0;
     let firstForms = 0;
     for (const m of walked) {
@@ -103,12 +110,36 @@ if (a.includes('--focus')) {
       done.add(m.moduleId);
     }
     console.log(`\n${(f ?? 'ingen').padEnd(10)} ${firstForms} okända ordformer i de första ${first}; hela vägen ${summarisePath(walked).unknownForms}`);
-    for (const [k, e] of [...byKey].sort()) if (e.forms) console.log(`  ${k.padEnd(28)} ${String(e.forms).padStart(5)} ordformer i ${String(e.modules).padStart(4)} moduler, ${e.over} över gränsen`);
+    for (const [k, e] of [...byKey].sort()) {
+      if (e.forms) console.log(`  ${k.padEnd(28)} ${String(e.forms).padStart(5)} ordformer i ${String(e.modules).padStart(4)} moduler, ${e.over} över gränsen`);
+      focusMetric[f ?? 'ingen']![k] = { unknownForms: e.forms, over: e.over };
+    }
+  }
+  // The metric of the care pass (etapp 11c): per focus, path and course, neither the texts over the limit nor the
+  // unknown word forms may increase. Courses without a limit (Fördjupning) count only their forms.
+  const FOCUS_BASELINE = 'quality/track-focus.json';
+  const old: { focus: typeof focusMetric } | undefined = fs.existsSync(FOCUS_BASELINE) ? JSON.parse(fs.readFileSync(FOCUS_BASELINE, 'utf8')) : undefined;
+  const worse: string[] = [];
+  for (const [f, rows] of Object.entries(focusMetric)) for (const [k, e] of Object.entries(rows)) {
+    const o = old?.focus[f]?.[k];
+    if (!o) continue;
+    if (e.over > o.over) worse.push(`${f} ${k}: ${o.over} → ${e.over} texter över gränsen`);
+    if (e.unknownForms > o.unknownForms) worse.push(`${f} ${k}: ${o.unknownForms} → ${e.unknownForms} okända ordformer`);
+  }
+  if (worse.length && !allowWorse) {
+    console.error(`\nFokusmåttet har blivit sämre (${FOCUS_BASELINE}):\n${worse.join('\n')}\nSkriv om texterna, eller ange --allow-worse "<skäl>".`);
+    process.exit(1);
+  }
+  if (check) {
+    if (!old) { console.error(`${FOCUS_BASELINE} saknas – kör \`npm run tracks:order -- --focus\`.`); process.exit(1); }
+    console.log(`\n${work.length} fall över gränsen. Fokusmåttet har inte blivit sämre.`);
+    process.exit(0);
   }
   if (!a.includes('--dry')) {
     fs.mkdirSync('quality/backlog', { recursive: true });
     fs.writeFileSync('quality/backlog/forhandsord-fokus.json', JSON.stringify({ _comment: 'GENERERAD av `npm run tracks:order -- --focus` (etapp 11). Texter som med en stig i fokus kräver fler ogjorda moduler än kursens gräns: underlaget för omsorgspasset.', rows: work }, null, 1) + '\n');
-    console.log(`\n${work.length} fall över gränsen. Skrev quality/backlog/forhandsord-fokus.json.`);
+    fs.writeFileSync(FOCUS_BASELINE, JSON.stringify({ _comment: 'Kvalitetsmått för stigarna i fokus (etapp 11, omsorgspasset i 11c): per fokus, stig och kurs de okända ordformerna i universitetsmodulerna och antalet texter som kräver fler ogjorda moduler än kursens gräns. Får inte öka (`npm run tracks:order -- --focus --check`). Skrivs av `npm run tracks:order -- --focus`.', focus: focusMetric, ...(worse.length && allowWorse ? { allowed: [...((old as { allowed?: unknown[] } | undefined)?.allowed ?? []), { reason: allowWorse, changes: worse }] } : (old as { allowed?: unknown[] } | undefined)?.allowed ? { allowed: (old as { allowed?: unknown[] }).allowed } : {}) }, null, 1) + '\n');
+    console.log(`\n${work.length} fall över gränsen. Skrev quality/backlog/forhandsord-fokus.json och ${FOCUS_BASELINE}.`);
   }
   process.exit(0);
 }
