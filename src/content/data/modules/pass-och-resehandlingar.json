@@ -1,19 +1,21 @@
 {
  "id": "m.pass-och-resehandlingar",
  "contentVersion": 7,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-17",
  "titleSv": "Pass och resehandlingar",
  "titleJa": "パスポートと{渡航|とこう}{書類|しょるい}",
- "descriptionSv": "Lär dig prata om pass, visum och andra papper du behöver för att resa, och om skillnaden mellan att vara medborgare och att ha uppehållstillstånd.",
- "descriptionJa": "{旅|たび}に{必要|ひつよう}なパスポートやビザなどの{書類|しょるい}について{話|はな}せるようになります。{国民|こくみん}であることと{在留|ざいりゅう}{許可|きょか}を{持|も}っていることの{違|ちが}いも{分|わ}かるようになります。",
+ "descriptionSv": "Lär dig prata om pass, visum och andra papper du behöver för att resa, och förstå vad som gäller när tåget till flygplatsen inte går.",
+ "descriptionJa": "{旅|たび}に{必要|ひつよう}なパスポートやビザなどの{書類|しょるい}について{話|はな}せるようになり、{空港|くうこう}への{列車|れっしゃ}が{走|はし}らないときにどうなるかも{分|わ}かるようになります。",
  "categoryId": "R01-A06-T06",
  "tags": [
   "resor",
   "flyg",
   "dokument"
  ],
- "level": "A2",
- "prerequisites": [],
+ "level": "B1",
+ "prerequisites": [
+  "m.v4-103"
+ ],
  "related": [],
  "recommendedOrder": 600.7129,
  "words": [
@@ -59,78 +61,78 @@
   }
  ],
  "reading": {
-  "titleSv": "Yuis papper",
+  "titleSv": "Yukis resa hem",
   "paragraphs": [
-   "Yui är japansk medborgare och bor i Sverige. Hon har uppehållstillstånd för att hon studerar här.",
-   "Nu ska hon resa hem till Japan över jul. Först kollar hon sitt pass. Det går ut snart, så hon måste förnya det på Japans ambassad i Stockholm. Hon tar ett nytt passfoto.",
-   "Japaner behöver inget visum till Sverige för korta resor. Men Yui bor här, så hon måste visa sitt kort om uppehållstillstånd i passkontrollen.",
+   "Yuki är japansk medborgare och bor i Sverige. Hon har uppehållstillstånd för att hon studerar här. Nu ska hon resa hem till Japan över jul.",
+   "Först kollar hon sitt pass. Det går ut snart, så hon förnyar det på Japans ambassad i Stockholm. Japaner behöver inget visum till Sverige för korta resor, men Yuki bor här. Därför måste hon visa sitt kort om uppehållstillstånd i passkontrollen.",
    "Hon köper också en reseförsäkring. Innan hon åker lägger hon alla resehandlingar på samma ställe: pass, biljett och försäkring.",
-   "På vägen hem mellanlandar hon i Helsingfors. Sverige och Finland ingår båda i Schengenområdet. Därför går hon igenom passkontrollen i Helsingfors, när hon lämnar Schengenområdet. I Japan blir det gränskontroll igen, och vid gränsen frågar tullen: – Har du något att förtulla?",
-   "Hennes svenska vän Jonas frågar en gång om hon vill byta nationalitet. – Nej, säger Yui. Japan tillåter i regel inte två medborgarskap."
+   "På morgonen ska hon ta tåget till Arlanda. Men det är fel på spåret, och appen visar att det är ersättningstrafik med buss. Den första bussen är full, så hon får vänta på nästa. Det gör inget, för i dag gäller biljetten valfri avgång.",
+   "På vägen hem mellanlandar hon i Helsingfors. Sverige och Finland ingår båda i Schengenområdet. Därför går hon igenom passkontrollen i Helsingfors, när hon lämnar Schengenområdet.",
+   "Före landningen i Tokyo tar hon lite puder på näsan. I Japan blir det gränskontroll igen, och tullen frågar: – Har du något att förtulla? – Nej, bara lite svensk choklad, svarar Yuki."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför har Yui uppehållstillstånd?",
+    "focus": "detail",
+    "promptSv": "Varför har Yuki uppehållstillstånd?",
     "options": [
-     "Hon arbetar i Sverige",
-     "Hon studerar i Sverige",
-     "Hon är gift med en svensk",
-     "Hon är turist"
+     "Hon arbetar i Sverige.",
+     "Hon är gift med en svensk.",
+     "Hon studerar i Sverige.",
+     "Hon är turist."
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "explanationSv": "Hon har uppehållstillstånd för att hon studerar här.",
-    "explanationJa": "{留学|りゅうがく}しているからです。"
+    "explanationJa": "ユキはスウェーデンで{勉強|べんきょう}しているので、{在留許可|ざいりゅうきょか}を{持|も}っています。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Var förnyar Yui sitt pass?",
+    "promptSv": "Var förnyar Yuki sitt pass?",
     "options": [
-     "På Japans ambassad",
      "Hos polisen",
+     "På Japans ambassad",
      "På flygplatsen",
      "I Japan"
     ],
-    "correctIndex": 0,
-    "explanationSv": "… på Japans ambassad i Stockholm.",
-    "explanationJa": "{日本|にほん}{大使館|たいしかん}です。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q3",
-    "focus": "detail",
-    "statementSv": "Yui går igenom passkontrollen i Helsingfors.",
-    "correct": true,
-    "explanationSv": "Därför går hon igenom passkontrollen i Helsingfors, när hon lämnar Schengenområdet.",
-    "explanationJa": "はい。シェンゲン{圏|けん}を{出|で}るヘルシンキで{審査|しんさ}を{受|う}けます。"
+    "correctIndex": 1,
+    "explanationSv": "Det går ut snart, så hon förnyar det på Japans ambassad i Stockholm.",
+    "explanationJa": "パスポートの{期限|きげん}がもうすぐ{切|き}れるので、ストックホルムの{日本大使館|にほんたいしかん}で{更新|こうしん}します。"
    },
    {
     "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Vad betyder ersättningstrafik i texten?",
+    "options": [
+     "Bussar som kör i stället för tåget",
+     "Ett tåg som går snabbare",
+     "En extra avgift för biljetten",
+     "Ett flyg till Helsingfors"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Men det är fel på spåret, och appen visar att det är ersättningstrafik med buss.",
+    "explanationJa": "「ersättningstrafik」は、{列車|れっしゃ}が{走|はし}れないときに{代|か}わりに{走|はし}るバスなどの{代行輸送|だいこうゆそう}のことです。"
+   },
+   {
+    "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "promptSv": "Vilka resehandlingar har Yui?",
-    "options": [
-     "Bara passet",
-     "Pass, biljett och försäkring",
-     "Pengar",
-     "Ett passfoto"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "… pass, biljett och försäkring.",
-    "explanationJa": "パスポート・{航空券|こうくうけん}・{保険|ほけん}です。"
+    "statementSv": "Yuki går igenom passkontrollen i Helsingfors.",
+    "correct": true,
+    "explanationSv": "Därför går hon igenom passkontrollen i Helsingfors, när hon lämnar Schengenområdet.",
+    "explanationJa": "シェンゲン{圏|けん}を{出|で}るのはヘルシンキなので、そこで{出国審査|しゅっこくしんさ}を{受|う}けます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Yui vill inte bli svensk medborgare nu.",
-    "correct": true,
-    "explanationSv": "Nej, säger Yui. Japan tillåter i regel inte två medborgarskap.",
-    "explanationJa": "なりたくありません。"
+    "statementSv": "Yuki måste köpa en ny biljett när hon tar nästa buss.",
+    "correct": false,
+    "explanationSv": "Det gör inget, för i dag gäller biljetten valfri avgång.",
+    "explanationJa": "{今日|きょう}は{切符|きっぷ}がどの{便|びん}でも{使|つか}えるので、{新|あたら}しい{切符|きっぷ}を{買|か}う{必要|ひつよう}はありません。"
    }
   ],
   "factSources": [
@@ -151,22 +153,16 @@
     "source": "Kodex om Schengengränserna, förordning (EU) 2016/399",
     "checked": "2026-12-02",
     "recheck": "årligen"
-   },
-   {
-    "text": "Japan tillåter i regel inte dubbelt medborgarskap: den som har två medborgarskap måste välja ett.",
-    "source": "Japans justitieministerium (法務省), ”The Choice of Nationality”; japanska nationalitetslagen (lag nr 147 från 1950)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om pass, visum och andra papper man behöver när man reser eller bor utomlands.",
+  "scenarioSv": "Ni pratar om pass, visum och andra papper man behöver när man reser, och om vad man gör när tåget inte går.",
   "discussionPoints": [
    "Hur länge gäller ett japanskt pass?",
    "Har du behövt visum någon gång?",
    "Köper du alltid reseförsäkring?",
-   "Vad tycker du om att kunna ha två medborgarskap?"
+   "Har du åkt med ersättningstrafik? Hur gick det?"
   ]
  },
  "standard": 2
