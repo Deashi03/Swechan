@@ -1,13 +1,14 @@
 {
  "id": "m.stadskarna-och-forort",
  "contentVersion": 10,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-17",
  "titleSv": "Stadskärna och förort",
  "titleJa": "{町|まち}の{中心部|ちゅうしんぶ}と{郊外|こうがい}",
- "descriptionSv": "Du lär dig jämföra livet i stadens mitt med livet i en förort, berätta var du bor och prata om pendling, bostäder och service i olika delar av staden.",
- "descriptionJa": "{町|まち}の{中心|ちゅうしん}と{郊外|こうがい}の{暮|く}らしを{比|くら}べ、{自分|じぶん}がどこに{住|す}んでいるかを{説明|せつめい}し、{町|まち}のいろいろな{地区|ちく}の{通勤|つうきん}、{住宅|じゅうたく}、サービスについて{話|はな}せるようになります。",
+ "descriptionSv": "Du lär dig jämföra livet i stadens mitt med livet i en förort, berätta var du bor och prata om pendling, bostäder och kommunens hus i olika delar av staden.",
+ "descriptionJa": "{町|まち}の{中心|ちゅうしん}と{郊外|こうがい}の{暮|く}らしを{比|くら}べ、{自分|じぶん}がどこに{住|す}んでいるかを{説明|せつめい}し、{町|まち}のいろいろな{地区|ちく}の{通勤|つうきん}、{住宅|じゅうたく}、{市|し}の{建物|たてもの}について{話|はな}せるようになります。",
  "categoryId": "R03-A05-T01",
  "tags": [
+  "vardag",
   "stad",
   "samhälle"
  ],
@@ -62,8 +63,8 @@
   "paragraphs": [
    "Sofia har vuxit upp i en småstad i Småland. Där fanns en liten stadskärna med ett torg, en kyrka och några gamla gator. På lördagarna åkte alla in till centrum för att handla. Staden var en tätort med ungefär 8 000 invånare.",
    "När Sofia började studera flyttade hon till en storstad. Först bodde hon i innerstaden. Den var tätbebyggd, med höga hus nära varandra, och det fanns alltid mycket folk på gatorna. Men hyran var hög, och lägenheten var bara 25 kvadratmeter.",
-   "Nu bor Sofia och hennes familj i en förort i utkanten av staden. Området byggdes under miljonprogrammet på 1970-talet, och de flesta bor i stora hyreshus. Mitt i stadsdelen finns ett stadsdelscentrum med en matbutik, en vårdcentral och en station för pendeltåget.",
-   "Varje morgon pendlar Sofia in till jobbet. Tåget är fullt av pendlare. En del säger att förorten är en sovstad, eftersom så många bara sover där. Men Sofia håller inte med. – Här finns föreningar, idrottsplatser och massor av barn, säger hon.",
+   "Nu bor Sofia och hennes familj i en förort långt från centrum. Området byggdes under miljonprogrammet, och de flesta bor i stora hyreshus. Mitt i stadsdelen finns ett stadsdelscentrum med en matbutik, en vårdcentral och en station för pendeltåget.",
+   "Varje morgon pendlar Sofia in till sitt jobb i stadshuset, där hon förbereder kommunens sammanträden i sessionssalen. På samma gata ligger flera myndighetskontor. En del säger att förorten är en sovstad, eftersom så många bara sover där. Men Sofia håller inte med. – Här finns föreningar, idrottsplatser och massor av barn, säger hon.",
    "På helgerna åker familjen ibland till ett stort köpcentrum utanför staden. Men oftast stannar de hemma i stadsdelen. – Jag trodde att jag skulle sakna innerstaden, säger Sofia. Men här har vi mer plats och mer natur."
   ],
   "questions": [
@@ -85,13 +86,13 @@
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför var det svårt att bo i innerstaden?",
     "options": [
-     "Hyran var hög och lägenheten liten",
-     "Det fanns inga butiker",
-     "Det var för långt till jobbet",
-     "Det var för tyst"
+     "Hyran var hög och lägenheten liten.",
+     "Det fanns inga butiker.",
+     "Det var för långt till jobbet.",
+     "Det var för tyst."
     ],
     "correctIndex": 0,
     "explanationSv": "Men hyran var hög, och lägenheten var bara 25 kvadratmeter.",
@@ -103,23 +104,23 @@
     "focus": "usage",
     "promptSv": "Varför kallar en del förorten för en sovstad?",
     "options": [
-     "Alla går och lägger sig tidigt",
-     "Det finns många hotell",
-     "Många bara sover där och arbetar någon annanstans",
-     "Det är mörkt på kvällarna"
+     "Alla går och lägger sig tidigt.",
+     "Det finns många hotell.",
+     "Många bara sover där och arbetar någon annanstans.",
+     "Det är mörkt på kvällarna."
     ],
     "correctIndex": 2,
     "explanationSv": "En del säger att förorten är en sovstad, eftersom så många bara sover där.",
-    "explanationJa": "{多|おお}くの{人|ひと}がそこでは{寝|ね}るだけだからです。"
+    "explanationJa": "{多|おお}くの{人|ひと}がそこでは{寝|ね}るだけで、{仕事|しごと}はほかの{場所|ばしょ}でしているからです。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Sofias förort byggdes under miljonprogrammet.",
+    "statementSv": "Sofia arbetar i stadshuset.",
     "correct": true,
-    "explanationSv": "Området byggdes under miljonprogrammet på 1970-talet …",
-    "explanationJa": "その{地域|ちいき}は{百万戸住宅計画|ひゃくまんこじゅうたくけいかく}の{時代|じだい}に{建|た}てられました。"
+    "explanationSv": "Varje morgon pendlar Sofia in till sitt jobb i stadshuset, där hon förbereder kommunens sammanträden i sessionssalen.",
+    "explanationJa": "ソフィアは{市庁舎|しちょうしゃ}で{働|はたら}いていて、{議場|ぎじょう}での{会議|かいぎ}の{準備|じゅんび}をしています。"
    },
    {
     "kind": "truefalse",
@@ -133,21 +134,9 @@
   ],
   "factSources": [
    {
-    "text": "En tätort är ett område med sammanhängande bebyggelse där det bor minst 200 personer och där husen normalt inte ligger mer än 150 meter från varandra.",
-    "source": "SCB, Tätorter i Sverige",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Nästan nio av tio som bor i Sverige bor i en tätort.",
-    "source": "SCB, Tätorter i Sverige",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Under miljonprogrammet 1965–1974 byggdes ungefär en miljon nya bostäder i Sverige.",
-    "source": "Boverket; Nationalencyklopedin, uppslagsordet miljonprogrammet",
-    "checked": "2026-12-03",
+    "text": "En tätort har minst 200 invånare och normalt högst 200 meter mellan husen.",
+    "source": "SCB, Tätorter – definition",
+    "checked": "2026-12-17",
     "recheck": "aldrig"
    }
   ]
