@@ -17,11 +17,11 @@ const aliases = (aliasesJson as { aliases: Record<string, string> }).aliases;
 
 describe('etapp 10: the rest of the courses', () => {
   it('every course of both systems is cut into ten-word modules; only the last course ends with older modules', () => {
-    const want: Record<string, [string, number][]> = {
+    const want: Record<'universitet' | 'vardag', [string, number][]> = {
       universitet: [['grundkurs', 274], ['fortsattning', 274], ['fordjupning', 548]],
       vardag: [['vardag1', 274], ['vardag2', 274], ['vardag3', 274], ['vardag4', 227]],
     };
-    for (const [system, courses] of Object.entries(want)) {
+    for (const [system, courses] of Object.entries(want) as [keyof typeof want, [string, number][]][]) {
       const ids = path.modulesOf(system);
       const got = path.coursesOf(system);
       expect(got.map((c) => [c.id, c.to - c.from])).toEqual(courses);
