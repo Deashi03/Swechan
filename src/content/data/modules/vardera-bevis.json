@@ -1,20 +1,21 @@
 {
- "standard": 2,
  "id": "m.vardera-bevis",
  "contentVersion": 9,
- "updatedAt": "2026-12-13",
- "titleSv": "Värdera bevis",
- "titleJa": "{証拠|しょうこ}を{評価|ひょうか}する",
- "descriptionSv": "Lär dig avgöra om det du hör och läser är sant: fråga efter källor och belägg, och var försiktig med rykten.",
- "descriptionJa": "{聞|き}いたことや{読|よ}んだことが{本当|ほんとう}かどうかを{判断|はんだん}できるようになります。{情報源|じょうほうげん}や{裏付|うらづ}けをたずね、うわさには{気|き}をつけましょう。",
+ "updatedAt": "2026-12-17",
+ "titleSv": "Mimik och blickar",
+ "titleJa": "{表情|ひょうじょう}と{視線|しせん}",
+ "descriptionSv": "Lär dig beskriva ansiktsuttryck och blickar och förstå vad de visar om vad någon känner eller försöker gömma.",
+ "descriptionJa": "{表情|ひょうじょう}や{視線|しせん}を{言葉|ことば}で{表|あらわ}し、それが{人|ひと}の{気持|きも}ちや{隠|かく}そうとしていることについて{何|なに}を{示|しめ}すかを{理解|りかい}できるようになります。",
  "categoryId": "R02-A05-T02",
  "tags": [
-  "samtal",
-  "argument",
-  "bevis"
+  "vardag",
+  "kommunikation",
+  "ansikte"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.ateruppratta-fortroende"
+ ],
  "related": [],
  "recommendedOrder": 1100.6195,
  "words": [
@@ -60,101 +61,88 @@
   }
  ],
  "reading": {
-  "titleSv": "Stämmer det verkligen?",
+  "titleSv": "Kort på fredag",
   "paragraphs": [
-   "På Marias jobb går det ett rykte: kontoret ska flytta till en annan stad. Jonas säger att han har hört det från en kollega, som har hört det från chefen. Det är alltså en andrahandsuppgift.",
-   "Maria är skeptisk. – Har du några belägg för det? frågar hon. – Jag vill se med egna ögon att det stämmer. Kollegan säger att chefen har sagt det, men chefen säger att det inte stämmer. Nu står det ord mot ord. Maria vill ha det svart på vitt, så hon skriver ett mejl till chefen.",
-   "Samma dag läser Johan en artikel på nätet. Där står det att kaffe gör att man lever tio år längre. Artikeln påstår att en undersökning kan bevisa det, men den säger inte vilken. Det finns ingen källa.",
-   "Johan är inte så lättlurad. Han brukar inte gå på sådant, och han tar sådana nyheter med en nypa salt. En bra text är objektiv och visar var siffrorna kommer från. Den här texten verkar tvivelaktig, och den är inte trovärdig.",
-   "Nästa dag får Maria ett svar från chefen, svart på vitt: kontoret ska inte flytta. Ryktet var påhittat. Och Johan hittar en riktig undersökning om kaffe. Den visar att några koppar kaffe om dagen inte är farligt för de flesta vuxna, men den säger ingenting om tio år."
+   "På fredagskvällen spelar Kenji kort med sina vänner Anna, Olle och Saki. Kenji är ny i gruppen, så han sitter mest tyst och betraktar de andra.",
+   "Anna är mycket uttrycksfull. Hon har en levande mimik, och man ser direkt när hon har bra kort: hon skiner upp och mungiporna går upp. Olle är tvärtom. Han har ett perfekt pokeransikte och är helt uttryckslös hela kvällen.",
+   "Saki har en genomträngande blick. När hon tittar på Kenji känns det som om hon kan se hans kort. Kenji försöker hålla masken, men det är svårt.",
+   "Till slut får Kenji fyra ess. Han vill inte visa något, men han drar på munnen lite. Saki ser det direkt. – Nu vet jag att du har bra kort, säger hon och lägger ner sina.",
+   "Efteråt skrattar alla. – Du får träna på ditt pokeransikte, säger Olle. Kenji svarar att han nog är för glad för att spela kort. Nästa fredag vill han ändå försöka igen."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad handlar ryktet om?",
+    "promptSv": "Vad gör Kenji mest i början av kvällen?",
     "options": [
-     "Att Maria ska få ett nytt jobb",
-     "Att kontoret ska flytta till en annan stad",
-     "Att chefen ska sluta",
-     "Att kaffet blir dyrare"
+     "Pratar hela tiden",
+     "Lagar mat",
+     "Sitter tyst och betraktar de andra",
+     "Vinner alla spel"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Ryktet är att kontoret ska flytta till en annan stad.",
-    "explanationJa": "{事務所|じむしょ}がほかの{町|まち}に{移|うつ}るといううわさです。"
+    "correctIndex": 2,
+    "explanationSv": "Kenji är ny i gruppen, så han sitter mest tyst och betraktar de andra.",
+    "explanationJa": "ケンジはグループに{入|はい}ったばかりなので、たいてい{黙|だま}ってほかの{人|ひと}たちを{眺|なが}めています。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "usage",
-    "promptSv": "Varför är Jonas uppgift en andrahandsuppgift?",
+    "promptSv": "Hur ser man att Anna har bra kort?",
     "options": [
-     "Han har läst det i en bok",
-     "Han har hört det två gånger",
-     "Han har sett det med egna ögon",
-     "Han har inte hört det från chefen själv, utan från en kollega"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Jonas har hört det från en kollega, som har hört det från chefen.",
-    "explanationJa": "ヨナスは{上司|じょうし}から{直接|ちょくせつ}ではなく、{同僚|どうりょう}から{聞|き}いたからです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför tycker Johan att artikeln inte är trovärdig?",
-    "options": [
-     "Den har ingen källa",
-     "Den är för lång",
-     "Den handlar om te",
-     "Den är skriven av en vän"
+     "Hon skiner upp och ler.",
+     "Hon blir tyst.",
+     "Hon tittar bort.",
+     "Hon går ut ur rummet."
     ],
     "correctIndex": 0,
-    "explanationSv": "Artikeln säger inte vilken undersökning det är. Det finns ingen källa.",
-    "explanationJa": "どの{調査|ちょうさ}か{書|か}かれておらず、{情報源|じょうほうげん}がないからです。"
+    "explanationSv": "Hon har en levande mimik, och man ser direkt när hon har bra kort: hon skiner upp och mungiporna går upp.",
+    "explanationJa": "アンナはいいカードが{来|く}ると、{顔|かお}がぱっと{明|あか}るくなって{口角|こうかく}が{上|あ}がります。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Olle visar mycket känsla i ansiktet.",
+    "correct": false,
+    "explanationSv": "Han har ett perfekt pokeransikte och är helt uttryckslös hela kvällen.",
+    "explanationJa": "オッレは{完璧|かんぺき}なポーカーフェイスで、{一晩中|ひとばんじゅう}{無表情|むひょうじょう}です。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "usage",
-    "promptSv": "Vad betyder det att Maria vill ha svaret svart på vitt?",
+    "focus": "inference",
+    "promptSv": "Varför lägger Saki ner sina kort?",
     "options": [
-     "Hon vill ha svaret snabbt",
-     "Hon vill ha ett kort svar",
-     "Hon vill höra svaret på ett möte",
-     "Hon vill ha svaret skrivet"
+     "Hon är trött.",
+     "Hon ser att Kenji har bra kort.",
+     "Hon har bättre kort än Kenji.",
+     "Olle ber henne om det."
     ],
-    "correctIndex": 3,
-    "explanationSv": "Svart på vitt betyder skrivet, till exempel i ett mejl.",
-    "explanationJa": "「svart på vitt」はメールなどで{書面|しょめん}にするという{意味|いみ}です。"
+    "correctIndex": 1,
+    "explanationSv": "Saki ser det direkt.",
+    "explanationJa": "ケンジがかすかに{笑|わら}ったのを{見|み}て、いいカードを{持|も}っているとわかったからです。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Ryktet om kontoret stämde.",
+    "statementSv": "Kenji lyckas hålla masken när han får fyra ess.",
     "correct": false,
-    "explanationSv": "Chefen svarar svart på vitt att kontoret inte ska flytta. Ryktet var påhittat.",
-    "explanationJa": "{上司|じょうし}は{移転|いてん}しないと{書面|しょめん}で{答|こた}えました。うわさは{作|つく}り{話|ばなし}でした。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "För friska vuxna är upp till 400 milligram koffein om dagen, ungefär fyra koppar bryggkaffe, inte en hälsorisk enligt EFSA:s bedömning. Gravida rekommenderas mindre.",
-    "source": "Livsmedelsverket (livsmedelsverket.se), Koffein",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "explanationSv": "Han vill inte visa något, men han drar på munnen lite.",
+    "explanationJa": "ケンジは{何|なに}も{顔|かお}に{出|だ}したくなかったのに、{口元|くちもと}が{少|すこ}しゆるんでしまいました。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om rykten och nyheter och hur man vet om något är sant.",
+  "scenarioSv": "Ni pratar om ansiktsuttryck och blickar och vad de säger om vad någon känner.",
   "discussionPoints": [
-   "Hur vet du om en nyhet på nätet är trovärdig?",
-   "Har du någon gång gått på ett rykte?",
-   "När vill du ha något svart på vitt?",
-   "Vad tar du med en nypa salt?"
+   "Är du uttrycksfull, eller har du ett pokeransikte?",
+   "När är det svårt för dig att hålla masken?",
+   "Visar man känslor i ansiktet på olika sätt i Japan och i Sverige?",
+   "Hur ser man att någon är glad utan att hen säger något?"
   ]
- }
+ },
+ "standard": 2
 }
