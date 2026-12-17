@@ -36554,18 +36554,18 @@
    "bodyFile": "gastfrihet-och-vardskap.json"
   },
   {
-   "standard": 2,
-   "id": "m.v4-010",
-   "contentVersion": 10,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Tolka sociala signaler (utkast)",
-   "titleJa": "{口調|くちょう}とアクセント",
-   "descriptionSv": "Lär dig beskriva hur en röst låter och förstå hur tonfall och betoning kan ändra vad en mening betyder.",
-   "descriptionJa": "{声|こえ}の{感|かん}じを{説明|せつめい}し、{口調|くちょう}やアクセントによって{文|ぶん}の{意味|いみ}がどう{変|か}わるかを{理解|りかい}できるようになります。",
+   "id": "m.ton-min-och-hallning",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-17",
+   "titleSv": "Ton, min och hållning",
+   "titleJa": "{口調|くちょう}、{表情|ひょうじょう}と{姿勢|しせい}",
+   "descriptionSv": "Lär dig beskriva och förstå hur människor visar känslor med rösten, ansiktet och kroppen, även när orden säger något annat.",
+   "descriptionJa": "{言葉|ことば}が{別|べつ}のことを{言|い}っているときでも、{人|ひと}が{声|こえ}や{顔|かお}、{体|からだ}でどう{気持|きも}ちを{表|あらわ}しているかを{説明|せつめい}し、{理解|りかい}できるようになります。",
    "categoryId": "R02-A05-T05",
    "tags": [
-    "kommunikation",
-    "röst"
+    "samtal",
+    "kroppsspråk",
+    "tonfall"
    ],
    "level": "B2",
    "prerequisites": [],
@@ -36613,7 +36613,8 @@
      "active": true
     }
    ],
-   "bodyFile": "v4-010.json"
+   "standard": 2,
+   "bodyFile": "ton-min-och-hallning.json"
   },
   {
    "standard": 2,
@@ -53467,18 +53468,21 @@
   {
    "id": "m.arbetsplatskonflikter",
    "contentVersion": 6,
-   "updatedAt": "2026-12-09",
+   "updatedAt": "2026-12-17",
    "titleSv": "Arbetsplatskonflikter",
    "titleJa": "{職場|しょくば}の{対立|たいりつ}",
-   "descriptionSv": "Här lär du dig att tala om problem mellan människor på jobbet. Du kan skilja på konflikt, mobbning, trakasserier och diskriminering och vet vem du kan vända dig till för att få hjälp.",
-   "descriptionJa": "{職場|しょくば}での{人間関係|にんげんかんけい}の{問題|もんだい}について{話|はな}せるようになります。{対立|たいりつ}、いじめ、{嫌|いや}がらせ、{差別|さべつ}を{区別|くべつ}し、{助|たす}けを{求|もと}めるときに{誰|だれ}に{相談|そうだん}すればよいかがわかるようになります。",
+   "descriptionSv": "Lär dig berätta om problem med kollegor och förstå vem du kan vända dig till, och vad du gör när du blir sjuk av stress.",
+   "descriptionJa": "{同僚|どうりょう}との{問題|もんだい}について{話|はな}し、{誰|だれ}に{相談|そうだん}できるか、ストレスで{体調|たいちょう}を{崩|くず}したときにどうするかがわかるようになります。",
    "categoryId": "R03-A03-T02",
    "tags": [
     "arbete",
-    "konflikter"
+    "konflikt",
+    "arbetsmiljö"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.hushallets-ekonomi-i-balans"
+   ],
    "related": [],
    "recommendedOrder": 1500.7152,
    "words": [
@@ -53529,18 +53533,21 @@
   {
    "id": "m.lan-och-amortering",
    "contentVersion": 8,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-17",
    "titleSv": "Lån och amortering",
    "titleJa": "ローンと{返済|へんさい}",
-   "descriptionSv": "Här lär du dig vad som händer när man lånar pengar till en bostad eller en bil. Du förstår hur banken prövar om du har råd, kan välja mellan fast och rörlig ränta och förklara skillnaden mellan ränta och amortering.",
-   "descriptionJa": "{住宅|じゅうたく}や{車|くるま}のためにお{金|かね}を{借|か}りるとき{何|なに}が{起|お}こるかを{学|まな}びます。{銀行|ぎんこう}が{返済能力|へんさいのうりょく}をどう{審査|しんさ}するかがわかり、{固定金利|こていきんり}と{変動金利|へんどうきんり}を{選|えら}んだり、{利息|りそく}と{元金返済|がんきんへんさい}の{違|ちが}いを{説明|せつめい}したりできるようになります。",
+   "descriptionSv": "Lär dig förstå vad banken frågar och föreslår när du vill låna pengar till en bostad.",
+   "descriptionJa": "{住宅|じゅうたく}を{買|か}うためにお{金|かね}を{借|か}りるとき、{銀行|ぎんこう}が{何|なに}を{聞|き}き、{何|なに}を{提案|ていあん}するかを{理解|りかい}できるようになります。",
    "categoryId": "R03-A03-T01",
    "tags": [
+    "vardag",
     "ekonomi",
-    "privatekonomi"
+    "bolån"
    ],
    "level": "B2",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.arbetsplatskonflikter"
+   ],
    "related": [],
    "recommendedOrder": 1500.7163,
    "words": [
