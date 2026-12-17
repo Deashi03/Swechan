@@ -1,10 +1,10 @@
 {
  "id": "m.bostadsratt-och-forening",
  "contentVersion": 8,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-17",
  "titleSv": "Bostadsrätt och förening",
  "titleJa": "{分譲|ぶんじょう}マンション{利用権|りようけん}と{住宅組合|じゅうたくくみあい}",
- "descriptionSv": "Du lär dig hur det fungerar att äga en bostadsrätt, vad föreningen bestämmer och vad du ska titta på innan du köper.",
+ "descriptionSv": "Lär dig hur det fungerar att äga en bostadsrätt, vad föreningen bestämmer och vad du ska titta på innan du köper.",
  "descriptionJa": "{分譲|ぶんじょう}マンションの{利用権|りようけん}を{持|も}つとはどういうことか、{組合|くみあい}が{何|なに}を{決|き}めるか、{買|か}う{前|まえ}に{何|なに}を{確|たし}かめるべきかを{学|まな}びます。",
  "categoryId": "R01-A01-T06",
  "tags": [
@@ -12,7 +12,9 @@
   "ekonomi"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.forvaringskarl-och-burkar"
+ ],
  "related": [],
  "recommendedOrder": 200.7123,
  "words": [
@@ -65,7 +67,7 @@
    "Mäklaren säger att månadsavgiften är fem tusen kronor. Lisa läser årsredovisningen. Bostadsrättsföreningen har en god ekonomi.",
    "I underhållsplanen står det att det blir stambyte om tre år. ”Då kommer det nog en avgiftshöjning”, säger Emil.",
    "Emil frågar om man kan riva väggen mellan köket och vardagsrummet. ”Ja, men ni måste ansöka om tillstånd först”, säger mäklaren. Andrahandsuthyrning är också möjlig, om bostadsrättsföreningen godkänner den.",
-   "”Lägenheten är stor, så den har en stor andel av huset”, säger mäklaren. Lisa tänker på lägenhetens värde om tio år."
+   "På väg ut läser de anslagstavlan vid porten. Där står det att det finns en kemtvätt i huset bredvid, och att någon har hittat en liten flaska foundation i tvättstugan. – Det verkar vara ett trevligt hus, säger Lisa och skrattar."
   ],
   "questions": [
    {
@@ -80,23 +82,23 @@
      "Ett hus med hyresrätter"
     ],
     "correctIndex": 3,
-    "explanationSv": "Huset var hyresrätter förut, men efter en ombildning är det en bostadsrättsförening.",
-    "explanationJa": "{以前|いぜん}は{賃貸住宅|ちんたいじゅうたく}でした。"
+    "explanationSv": "Huset var hyresrätter förut, men efter en ombildning är det nu en bostadsrättsförening.",
+    "explanationJa": "この{建物|たてもの}は{以前|いぜん}は{賃貸住宅|ちんたいじゅうたく}でしたが、{分譲|ぶんじょう}に{転換|てんかん}されて{今|いま}は{住宅組合|じゅうたくくみあい}になっています。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Hur mycket är månadsavgiften?",
+    "focus": "usage",
+    "promptSv": "Vem betalar man månadsavgiften till?",
     "options": [
-     "Fyra tusen kronor",
-     "Tre tusen kronor",
-     "Femtio tusen kronor",
-     "Fem tusen kronor"
+     "Till mäklaren",
+     "Till kemtvätten",
+     "Till bostadsrättsföreningen",
+     "Till den som sålde lägenheten"
     ],
-    "correctIndex": 3,
+    "correctIndex": 2,
     "explanationSv": "Mäklaren säger att månadsavgiften är fem tusen kronor.",
-    "explanationJa": "5000クローナです。"
+    "explanationJa": "「månadsavgift」は、{住宅組合|じゅうたくくみあい}に{毎月払|まいつきはら}うお{金|かね}です。この{物件|ぶっけん}では{月|つき}5000クローナです。"
    },
    {
     "kind": "truefalse",
@@ -104,8 +106,8 @@
     "focus": "detail",
     "statementSv": "Bostadsrättsföreningen har dålig ekonomi.",
     "correct": false,
-    "explanationSv": "Lisa läser årsredovisningen. Bostadsrättsföreningen har en god ekonomi.",
-    "explanationJa": "{財政|ざいせい}は{健全|けんぜん}です。"
+    "explanationSv": "Bostadsrättsföreningen har en god ekonomi.",
+    "explanationJa": "リサが{年次報告書|ねんじほうこくしょ}を{読|よ}むと、{組合|くみあい}の{財政|ざいせい}は{健全|けんぜん}だとわかります。"
    },
    {
     "kind": "choice",
@@ -120,7 +122,7 @@
     ],
     "correctIndex": 0,
     "explanationSv": "I underhållsplanen står det att det blir stambyte om tre år.",
-    "explanationJa": "3{年後|ねんご}に{配管工事|はいかんこうじ}があるからです。"
+    "explanationJa": "{長期修繕計画|ちょうきしゅうぜんけいかく}によると3{年後|ねんご}に{配管|はいかん}の{交換工事|こうかんこうじ}があり、そのお{金|かね}のために{管理費|かんりひ}が{上|あ}がると{考|かんが}えています。"
    },
    {
     "kind": "choice",
@@ -134,8 +136,8 @@
      "Ansöka om tillstånd"
     ],
     "correctIndex": 3,
-    "explanationSv": "”Ni måste ansöka om tillstånd först.”",
-    "explanationJa": "まず{許可|きょか}を{申請|しんせい}しなければなりません。"
+    "explanationSv": "”Ja, men ni måste ansöka om tillstånd först”, säger mäklaren.",
+    "explanationJa": "{壁|かべ}を{壊|こわ}す{前|まえ}に、まず{許可|きょか}を{申請|しんせい}しなければなりません。"
    }
   ],
   "factSources": [
