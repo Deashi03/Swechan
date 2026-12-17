@@ -1,18 +1,18 @@
 {
  "id": "m.oppettider-och-kundservice",
  "contentVersion": 4,
- "updatedAt": "2026-12-02",
+ "updatedAt": "2026-12-17",
  "titleSv": "Öppettider och kundservice",
- "titleJa": "{営業|えいぎょう}{時間|じかん}とサービスカウンター",
- "descriptionSv": "Lär dig förstå när en butik har öppet, också runt helger, och fråga om hjälp i kundservice eller i informationsdisken.",
- "descriptionJa": "{祝日|しゅくじつ}の{前後|ぜんご}も{含|ふく}めて{店|みせ}の{営業|えいぎょう}{時間|じかん}がわかり、サービスカウンターやインフォメーションで{助|たす}けを{求|もと}められるようになります。",
+ "titleJa": "{営業|えいぎょう}{時間|じかん}とカスタマーサービス",
+ "descriptionSv": "Lär dig läsa och fråga om öppettider och förstå skyltar om när en butik eller ett kontor är stängt.",
+ "descriptionJa": "{営業|えいぎょう}{時間|じかん}を{読|よ}んだり{尋|たず}ねたりし、{店|みせ}や{事務所|じむしょ}が{閉|し}まっている{時|とき}の{表示|ひょうじ}が{分|わ}かるようになります。",
  "categoryId": "R01-A05-T03",
  "tags": [
-  "handel",
+  "vardag",
   "butik",
   "tid"
  ],
- "level": "A2",
+ "level": "B1",
  "prerequisites": [],
  "related": [],
  "recommendedOrder": 500.7008,
@@ -61,12 +61,11 @@
  "reading": {
   "titleSv": "När har de öppet?",
   "paragraphs": [
-   "Erik ska köpa nya skor. Han kollar butikens öppettider på nätet. På vardagar har de öppet 10–19, och på torsdagar har de kvällsöppet till 21.",
-   "Butiken har också söndagsöppet, men den håller öppet kortare på helgen. Banken bredvid har lunchstängt mellan tolv och ett.",
-   "Det är snart jul, och då gäller avvikande öppettider. På storhelger är butiken stängd, men i mellandagarna är det öppet som vanligt – och rea.",
-   "Erik kommer till köpcentrumet på måndag. Men på dörren står det: ”Stängt i dag på grund av inventering.” Han går till informationsdisken.",
-   "”Det finns en annan skobutik på andra sidan stan. Den har öppet till åtta”, säger mannen där. Mataffären bredvid har öppet dygnet runt, men den säljer inga skor.",
-   "Erik ringer skobutikens kundservice. ”Många har svårt att hitta hit”, säger de och förklarar vägen. Men när Erik kommer fram är det redan stängningsdags."
+   "Det är mellandagarna, och Jonas vill byta en jacka som han fick i julklapp. Han tittar på butikens öppettider på nätet. På vardagar har de öppet 10–19, och på torsdagar har de kvällsöppet till 21.",
+   "Butiken har också söndagsöppet, men den håller öppet bara mellan tolv och fyra på söndagar. Jonas bestämmer sig för att gå dit på måndag förmiddag. Han ska också till banken, som har lunchstängt mellan tolv och ett.",
+   "På måndag morgon tar Jonas med sig ett brev till sin mormor. Han lägger det i den gula postlådan utanför köpcentrumet och går in.",
+   "Men på butikens dörr står det: ”Stängt i dag på grund av inventering. Välkommen åter i morgon!” Jonas suckar. Personalen sitter alltså och räknar varor hela dagen.",
+   "På tisdag kväll går han dit igen, men han är sen. När han kommer fram säger en försäljare vänligt: – Tyvärr, det är stängningsdags. Kom gärna tillbaka på torsdag, då har vi öppet längre."
   ],
   "questions": [
    {
@@ -81,66 +80,66 @@
      "På torsdagar"
     ],
     "correctIndex": 3,
-    "explanationSv": "På torsdagar har de kvällsöppet till 21.",
-    "explanationJa": "{木曜日|もくようび}です。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "detail",
-    "promptSv": "När har banken lunchstängt?",
-    "options": [
-     "Mellan elva och tolv",
-     "Mellan tolv och ett",
-     "Hela dagen",
-     "På kvällen"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Banken bredvid har lunchstängt mellan tolv och ett.",
-    "explanationJa": "12{時|じ}から1{時|じ}までです。"
+    "explanationSv": "På vardagar har de öppet 10–19, och på torsdagar har de kvällsöppet till 21.",
+    "explanationJa": "{木曜日|もくようび}は{夜|よる}9{時|じ}まで{営業|えいぎょう}しています。"
    },
    {
     "kind": "truefalse",
-    "id": "q3",
+    "id": "q2",
     "focus": "detail",
-    "statementSv": "Butiken är stängd i mellandagarna.",
-    "correct": false,
-    "explanationSv": "I mellandagarna är det öppet som vanligt.",
-    "explanationJa": "{営業|えいぎょう}しています。"
+    "statementSv": "Banken har stängt en stund mitt på dagen.",
+    "correct": true,
+    "explanationSv": "Han ska också till banken, som har lunchstängt mellan tolv och ett.",
+    "explanationJa": "{銀行|ぎんこう}は12{時|じ}から1{時|じ}まで{昼休|ひるやす}みで{閉|し}まっています。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Var lägger man ett brev som man vill skicka?",
+    "options": [
+     "I butikens kassa",
+     "I en postlåda på gatan",
+     "På bankens disk",
+     "Under dörren"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Han lägger det i den gula postlådan utanför köpcentrumet och går in.",
+    "explanationJa": "{送|おく}る{手紙|てがみ}は{道|みち}にあるポスト（postlåda）に{入|い}れます。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "cause",
+    "focus": "detail",
     "promptSv": "Varför är butiken stängd på måndag?",
     "options": [
-     "Storhelg",
-     "Lunch",
-     "Rea",
-     "Inventering"
+     "Det är lunch.",
+     "Det är en helgdag.",
+     "Personalen är sjuk.",
+     "Personalen räknar alla varor."
     ],
     "correctIndex": 3,
-    "explanationSv": "”Stängt i dag på grund av inventering.”",
-    "explanationJa": "{棚卸|たなおろ}しのためです。"
+    "explanationSv": "”Stängt i dag på grund av inventering. Välkommen åter i morgon!”",
+    "explanationJa": "{棚卸|たなおろ}しのため、スタッフが{一日中|いちにちじゅう}{商品|しょうひん}を{数|かぞ}えています。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Erik får köpa skor den här dagen.",
+    "statementSv": "Jonas får byta jackan på tisdag.",
     "correct": false,
-    "explanationSv": "När Erik kommer fram är det redan stängningsdags.",
-    "explanationJa": "もう{閉店|へいてん}{時間|じかん}でした。"
+    "explanationSv": "– Tyvärr, det är stängningsdags.",
+    "explanationJa": "もう{閉店|へいてん}{時間|じかん}だったので、{火曜日|かようび}にはジャケットを{交換|こうかん}できませんでした。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om öppettider: när butiker har öppet i Sverige och Japan, kvällsöppet och söndagsöppet, och var man får hjälp.",
+  "scenarioSv": "Ni pratar om öppettider i affärer och på kontor.",
   "discussionPoints": [
-   "Vilka butiker har öppet dygnet runt där du bor?",
-   "Har butikerna kvällsöppet och söndagsöppet i Japan?",
+   "När brukar du handla: på vardagar eller på helgen?",
+   "Har affärerna där du bor kvällsöppet och söndagsöppet?",
    "Vad gör du i mellandagarna?",
-   "Vart vänder du dig om du inte hittar en butik i ett köpcentrum?"
+   "Hur skiljer sig öppettiderna i Sverige och i Japan?"
   ]
  },
  "standard": 2
