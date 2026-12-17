@@ -123,6 +123,8 @@ Två åtgärder, som produktägaren beslutade:
 
 Siffrorna i avsnitt 4 är nu räknade med appens regel (*fokus, fokus, naturlig*) på ordningen efter etapp 10: STEM 321, Humaniora 1 142 och Samhälle 522 okända ordformer i de första 274 universitetsmodulerna, och 140 texter över gränsen.
 
+**Omsorgspasset (11c, 17 december):** klart. Räknat med blandmodulernas lås som i appen var det 135 texter över gränsen; nu är det 0, och okända ordformer i de första 274 är STEM 286, Humaniora 819 och Samhälle 441. Måttet per stig och kurs står i `quality/track-focus.json` och kontrolleras i CI (`npm run tracks:order -- --focus --check`). Se `changelog/2026-12-17-11c-omsorgspasset.md`.
+
 ## 9. Arbetsordning
 
 Etappen är stor och delas i tre sessioner, en åt gången enligt projektets regler:
