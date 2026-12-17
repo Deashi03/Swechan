@@ -1,20 +1,21 @@
 {
- "standard": 2,
  "id": "m.student-och-examen",
  "contentVersion": 5,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-17",
  "titleSv": "Student och examen",
- "titleJa": "{高校卒業|こうこうそつぎょう}と{学位|がくい}",
- "descriptionSv": "Lär dig prata om att gå ut skolan i Sverige: hur studenten firas i juni, vad en examen är och vad man kan göra efteråt.",
- "descriptionJa": "スウェーデンで{学校|がっこう}を{卒業|そつぎょう}することについて{話|はな}せるようになります。6{月|がつ}の{高校|こうこう}{卒業|そつぎょう}の{祝|いわ}い{方|かた}、{学位|がくい}や{資格|しかく}とは{何|なに}か、{卒業後|そつぎょうご}に{何|なに}ができるかを{学|まな}びます。",
+ "titleJa": "{高校|こうこう}{卒業|そつぎょう}と{大学|だいがく}の{卒業|そつぎょう}",
+ "descriptionSv": "Lär dig berätta om hur man firar studenten i Sverige och om att ta examen från en utbildning.",
+ "descriptionJa": "スウェーデンでの{高校|こうこう}{卒業|そつぎょう}のお{祝|いわ}いや、{学校|がっこう}を{卒業|そつぎょう}することについて{話|はな}せるようになります。",
  "categoryId": "R02-A04-T05",
  "tags": [
-  "familj",
-  "högtider",
+  "vardag",
+  "fest",
   "skola"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.nar-sma-barn-vaxer"
+ ],
  "related": [],
  "recommendedOrder": 1000.7161000000001,
  "words": [
@@ -60,101 +61,88 @@
   }
  ],
  "reading": {
-  "titleSv": "Albin tar studenten",
+  "titleSv": "Elin tar studenten",
   "paragraphs": [
-   "Albin tar studenten i juni. Han har gått tre år på gymnasiet, och nu har han tagit examen. På avslutningen får han sitt examensbevis. Hans lillasyster fick sitt slutbetyg från nian samma vecka.",
-   "Sedan sätter alla på sig sin vita studentmössa. Albin och hans klasskamrater väntar inne i skolan. Klockan ett är det utspring: de springer ut på skolgården och sjunger så högt de kan.",
-   "Utanför står familjer och vänner med studentskyltar. På Albins studentskylt finns ett foto av honom när han var två år. Mamma Anna gråter lite, och mormor hänger blommor runt hans hals.",
-   "Efter det åker klassen runt i staden på ett studentflak. De dansar, sjunger och vinkar, och bilar som kör förbi tutar. Sedan blir det studentmottagning hemma hos Albin, med tårta och många gäster.",
-   "Nu är Albin klar med skolan, men vad ska han göra sedan? Hans kusin var nyutexaminerad läkare förra året och hade en stor examensceremoni i Uppsala. Albin vill också studera vidare, men först tar han ett sabbatsår och jobbar i Norge."
+   "Det är en varm fredag i juni, och Elin tar studenten. Hela familjen står utanför skolan och väntar på utspringet. Mamma håller upp en stor studentskylt med ett foto av Elin när hon var två år och hade glass i hela ansiktet.",
+   "Klockan ett öppnas dörrarna. Studenterna springer ut och sjunger, med vita studentmössor på huvudet. Solen är så stark att Elins pupiller blir små som prickar när hon letar efter sin familj. Till slut ser hon skylten och springer fram.",
+   "Sedan åker klassen studentflak genom stan. Musiken är hög, och bilarna tutar när lastbilen kör förbi.",
+   "På eftermiddagen är det studentmottagning hemma i trädgården. Släkt och vänner kommer och går, äter tårta och ger Elin kort och blommor.",
+   "Elins storasyster Ida är också på festen. Hon är nyutexaminerad sjuksköterska och började arbeta i förra veckan. – Min examensceremoni på universitetet var fin, säger hon, men den var inte alls lika rolig som det här."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad finns på Albins studentskylt?",
+    "promptSv": "Vad finns på studentskylten?",
     "options": [
-     "Hans betyg",
-     "En bild av skolan",
-     "Ett foto av Albin när han var två år",
-     "En stor blomma"
+     "Namnet på Elins skola",
+     "Ett foto av hela klassen",
+     "En bild av en lastbil",
+     "Ett foto av Elin som litet barn"
     ],
-    "correctIndex": 2,
-    "explanationSv": "På Albins studentskylt finns ett foto av honom när han var två år.",
-    "explanationJa": "2{歳|さい}のころのアルビンの{写真|しゃしん}です。"
+    "correctIndex": 3,
+    "explanationSv": "Mamma håller upp en stor studentskylt med ett foto av Elin när hon var två år och hade glass i hela ansiktet.",
+    "explanationJa": "プラカードには、2{歳|さい}のときのエリンの{写真|しゃしん}があります。"
    },
    {
     "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "statementSv": "Albin får sitt examensbevis på avslutningen.",
+    "statementSv": "Studenterna har vita mössor på sig.",
     "correct": true,
-    "explanationSv": "På avslutningen får han sitt examensbevis.",
-    "explanationJa": "{終業式|しゅうぎょうしき}で{受|う}け{取|と}ります。"
+    "explanationSv": "Studenterna springer ut och sjunger, med vita studentmössor på huvudet.",
+    "explanationJa": "{卒業生|そつぎょうせい}たちは{白|しろ}い{卒業帽|そつぎょうぼう}をかぶっています。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "usage",
-    "promptSv": "Vad är ett utspring?",
-    "options": [
-     "En fest hemma hos studenten",
-     "När studenterna springer ut ur skolan till sina familjer",
-     "En resa efter gymnasiet",
-     "En ceremoni på universitetet"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Klockan ett är det utspring: de springer ut på skolgården …",
-    "explanationJa": "{卒業生|そつぎょうせい}が{校舎|こうしゃ}から{家族|かぞく}のもとへ{駆|か}け{出|だ}すことです。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q4",
     "focus": "inference",
-    "statementSv": "Bilarna tutar för att de är arga på studenterna.",
-    "correct": false,
-    "explanationSv": "De dansar, sjunger och vinkar, och bilar som kör förbi tutar.",
-    "explanationJa": "{怒|おこ}っているのではなく、{卒業生|そつぎょうせい}を{祝|いわ}っているのです。"
+    "promptSv": "Varför blir Elins pupiller små?",
+    "options": [
+     "Solen är mycket stark.",
+     "Hon är trött.",
+     "Hon gråter.",
+     "Det är mörkt ute."
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Solen är så stark att Elins pupiller blir små som prickar när hon letar efter sin familj.",
+    "explanationJa": "{明|あか}るい{光|ひかり}の{中|なか}では{瞳孔|どうこう}が{小|ちい}さくなります。"
    },
    {
     "kind": "choice",
-    "id": "q5",
-    "focus": "detail",
-    "promptSv": "Vad ska Albin göra först efter studenten?",
+    "id": "q4",
+    "focus": "usage",
+    "promptSv": "Varför tutar bilarna?",
     "options": [
-     "Börja på universitetet",
-     "Bli läkare",
-     "Ta ett sabbatsår och jobba i Norge",
-     "Gå ett år till på gymnasiet"
+     "För att lastbilen står i vägen",
+     "För att hälsa på studenterna",
+     "För att det har hänt en olycka",
+     "För att de är arga"
     ],
-    "correctIndex": 2,
-    "explanationSv": "… men först tar han ett sabbatsår och jobbar i Norge.",
-    "explanationJa": "ギャップイヤーを{取|と}ってノルウェーで{働|はたら}きます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Den som klarar gymnasiet får en gymnasieexamen och ett examensbevis. Så har det varit sedan 2011.",
-    "source": "Skolverket",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "correctIndex": 1,
+    "explanationSv": "Musiken är hög, och bilarna tutar när lastbilen kör förbi.",
+    "explanationJa": "{車|くるま}は{卒業生|そつぎょうせい}にあいさつするためにクラクションを{鳴|な}らしています。"
    },
    {
-    "text": "Efter årskurs 9 i grundskolan får eleverna slutbetyg.",
-    "source": "Skolverket",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "detail",
+    "statementSv": "Ida har arbetat som sjuksköterska i många år.",
+    "correct": false,
+    "explanationSv": "Hon är nyutexaminerad sjuksköterska och började arbeta i förra veckan.",
+    "explanationJa": "イーダは{看護師|かんごし}の{資格|しかく}を{取|と}ったばかりで、{先週|せんしゅう}{働|はたら}き{始|はじ}めました。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att ta studenten och ta examen.",
+  "scenarioSv": "Ni pratar om hur man firar när man går ut skolan.",
   "discussionPoints": [
-   "Hur firar man att man går ut skolan i Japan?",
-   "Vad tycker du om studentflak och utspring?",
-   "Vilken examen har du, eller vilken vill du ta?",
-   "Är det bra att ta ett sabbatsår innan man studerar vidare?"
+   "Hur firar man när man går ut gymnasiet i Japan?",
+   "Vad tycker du om att åka studentflak genom stan?",
+   "Har du varit på en examensceremoni? Hur var det?",
+   "Vad skulle du skriva på en studentskylt?"
   ]
- }
+ },
+ "standard": 2
 }
