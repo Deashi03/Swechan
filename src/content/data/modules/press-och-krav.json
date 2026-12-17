@@ -1,18 +1,21 @@
 {
- "standard": 2,
  "id": "m.press-och-krav",
  "contentVersion": 7,
- "updatedAt": "2026-12-13",
- "titleSv": "Press och krav",
- "titleJa": "プレッシャーと{要求|ようきゅう}",
- "descriptionSv": "Lär dig prata om krav och press i skolan och på jobbet, och om hur man kan sänka kraven på sig själv.",
- "descriptionJa": "{学校|がっこう}や{職場|しょくば}での{要求|ようきゅう}やプレッシャーについて、また{自分|じぶん}への{要求|ようきゅう}を{下|さ}げる{方法|ほうほう}について{話|はな}せるようになります。",
+ "updatedAt": "2026-12-17",
+ "titleSv": "Luftvägar och leder",
+ "titleJa": "{気道|きどう}と{関節|かんせつ}",
+ "descriptionSv": "Lär dig förstå vad läkaren säger om vanliga besvär i halsen, näsan, lungorna och lederna.",
+ "descriptionJa": "のど・{鼻|はな}・{肺|はい}・{関節|かんせつ}によくある{不調|ふちょう}について、{医者|いしゃ}の{説明|せつめい}を{理解|りかい}できるようになります。",
  "categoryId": "R02-A03-T05",
  "tags": [
-  "stress"
+  "vardag",
+  "hälsa",
+  "kroppen"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.v4-070"
+ ],
  "related": [],
  "recommendedOrder": 900.7133,
  "words": [
@@ -58,87 +61,88 @@
   }
  ],
  "reading": {
-  "titleSv": "Kenji pluggar",
+  "titleSv": "En dag på vårdcentralen",
   "paragraphs": [
-   "Kenji har börjat på universitetet i Uppsala. Utbildningen är kravfylld, och lärarna ställer krav på att alla ska läsa mycket.",
-   "Kenji känner stor press. I Japan var prestationskraven höga, och han har alltid satt ribban högt. Han vill prestera bra på varje prov.",
-   "Före det första provet får han prestationsångest. Han pressar sig själv och pluggar varje kväll. Ändå känner han sig otillräcklig.",
-   "Hans kompisar vill att han ska följa med ut på fredagar. Det finns ett grupptryck, men Kenji vill hellre plugga. Han försöker mäta sig med de bästa i klassen.",
-   "Aiko säger att kraven är orimliga om han inte får sova. – Duktighet är inte allt, säger hon. Du behöver också tid som är kravlös, när ingen förväntar sig något. Omvärlden vill mycket, men du bestämmer själv."
+   "Maria är läkare på en vårdcentral i Umeå. Hennes första patient på måndagen är en ung man som har haft feber i en vecka. Han har ont i pannan och kinderna. Maria tittar i hans svalg och känner på ansiktet. – Du har en inflammation i bihålorna, säger hon.",
+   "Sedan kommer en kvinna som sjunger i kör. Hon har varit hes länge. Maria skickar henne till en specialist som ska titta på struphuvudet, där stämbanden sitter.",
+   "Efter lunch kommer Nils, som är rökare sedan fyrtio år. Han blir andfådd i trappor. Ett test visar att hans lungkapacitet har blivit mindre. Han får en inhalator och hjälp att sluta röka.",
+   "På eftermiddagen handlar det om leder. En äldre kvinna har artros i knäna, och en annan har haft reumatism sedan hon var ung. En löpare har fått ledinflammation i foten efter ett lopp och måste vila några veckor.",
+   "Sist frågar en man om en dryck som ska avgifta kroppen. – Det behövs inte, svarar Maria. Det gör levern varje dag, helt gratis."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Var studerar Kenji?",
+    "promptSv": "Var har den unga mannen ont?",
     "options": [
-     "I Tokyo",
-     "I Lund",
-     "I Uppsala",
-     "I Malmö"
+     "I knäna",
+     "I foten",
+     "I magen",
+     "I pannan och kinderna"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Kenji har börjat på universitetet i Uppsala.",
-    "explanationJa": "ウプサラです。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q2",
-    "focus": "detail",
-    "statementSv": "Kenji har alltid haft låga krav på sig själv.",
-    "correct": false,
-    "explanationSv": "… han har alltid satt ribban högt.",
-    "explanationJa": "いつも{目標|もくひょう}を{高|たか}く{設定|せってい}してきました。"
+    "correctIndex": 3,
+    "explanationSv": "Han har ont i pannan och kinderna.",
+    "explanationJa": "その{若|わか}い{男性|だんせい}は、おでこと{頬|ほお}が{痛|いた}いです。"
    },
    {
     "kind": "choice",
+    "id": "q2",
+    "focus": "inference",
+    "promptSv": "Varför ska kvinnan som sjunger i kör träffa en specialist?",
+    "options": [
+     "Hon har varit hes länge.",
+     "Hon har ont i knäna.",
+     "Hon röker mycket.",
+     "Hon har feber."
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Hon har varit hes länge.",
+    "explanationJa": "{長|なが}い{間|あいだ}{声|こえ}がかれているので、{声帯|せいたい}のある{喉頭|こうとう}を{専門医|せんもんい}に{見|み}てもらいます。"
+   },
+   {
+    "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "promptSv": "Vad får Kenji före det första provet?",
-    "options": [
-     "Feber",
-     "En ny vän",
-     "Prestationsångest",
-     "Ett jobb"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Före det första provet får han prestationsångest.",
-    "explanationJa": "{結果|けっか}への{不安|ふあん}です。"
-   },
-   {
-    "kind": "choice",
-    "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vad vill Kenjis kompisar?",
-    "options": [
-     "Att han pluggar mer",
-     "Att han följer med ut på fredagar",
-     "Att han flyttar",
-     "Att han slutar"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Hans kompisar vill att han ska följa med ut på fredagar.",
-    "explanationJa": "{金曜日|きんようび}に{一緒|いっしょ}に{出|で}かけてほしいのです。"
+    "statementSv": "Nils kan andas in mer luft nu än förut.",
+    "correct": false,
+    "explanationSv": "Ett test visar att hans lungkapacitet har blivit mindre.",
+    "explanationJa": "{検査|けんさ}で、ニルスの{肺活量|はいかつりょう}が{小|ちい}さくなったことが{分|わ}かりました。"
    },
    {
     "kind": "truefalse",
-    "id": "q5",
-    "focus": "inference",
-    "statementSv": "Aiko tycker att Kenji behöver vila.",
+    "id": "q4",
+    "focus": "detail",
+    "statementSv": "Löparen måste vila några veckor.",
     "correct": true,
-    "explanationSv": "Du behöver också tid som är kravlös …",
-    "explanationJa": "{何|なに}も{求|もと}められない{時間|じかん}が{必要|ひつよう}だと{言|い}います。"
+    "explanationSv": "En löpare har fått ledinflammation i foten efter ett lopp och måste vila några veckor.",
+    "explanationJa": "ランナーは{足|あし}に{関節炎|かんせつえん}を{起|お}こしたので、{数週間|すうしゅうかん}{休|やす}まなければなりません。"
+   },
+   {
+    "kind": "choice",
+    "id": "q5",
+    "focus": "usage",
+    "promptSv": "Vad menar Maria när hon säger att levern gör det?",
+    "options": [
+     "Levern tar bort farliga ämnen själv.",
+     "Levern behöver drycken.",
+     "Drycken är gratis.",
+     "Mannen måste gå till en specialist."
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Det gör levern varje dag, helt gratis.",
+    "explanationJa": "{肝臓|かんぞう}が{毎日|まいにち}{体|からだ}を{解毒|げどく}しているので、{特別|とくべつ}な{飲|の}み{物|もの}は{必要|ひつよう}ない、という{意味|いみ}です。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om press och krav.",
+  "scenarioSv": "Ni pratar om att gå till läkaren och om vanliga besvär i luftvägar och leder.",
   "discussionPoints": [
-   "Sätter du ribban högt för dig själv?",
-   "Har du haft prestationsångest?",
-   "Finns det mycket grupptryck i Japan?",
-   "Vad gör du när du behöver kravlös tid?"
+   "Hur fungerar det att gå till läkaren i Japan och i Sverige?",
+   "Vad gör du när du har ont i halsen eller i bihålorna?",
+   "Vad kan man göra för att lederna ska må bra?",
+   "Vad tycker du om drycker och produkter som ska avgifta kroppen?"
   ]
- }
+ },
+ "standard": 2
 }
