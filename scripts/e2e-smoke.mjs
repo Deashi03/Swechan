@@ -327,7 +327,34 @@ try {
   assert(await visible(page.getByRole('region', { name: 'Stigen' }).getByRole('button', { name: /Vardagssvenska, nästa på stigen, i morgon$/ })), 'day 3: the path waits at the next Vardagssvenska module');
   await shot('07b-home-university-day');
   await page.locator('a.system-bar.universitet').click();
-  assert(await visible(page.getByRole('list', { name: 'Stigar' })), 'the blue card opens the university paths');
+  assert(await visible(page.getByRole('tablist', { name: 'Stigar' })), 'the blue card opens the university view');
+  // 1.16 (etapp 2–4): the back arrow returns to where the learner came from, the three stigar, the university
+  // view side by side, and the module menu
+  {
+    await page.getByRole('button', { name: 'Tillbaka' }).click();
+    await page.getByText('DAGENS PASS', { exact: true }).waitFor();
+    assert(/#\/?$/.test(new URL(page.url()).hash || '#/'), '1.16: Hem → Universitet → tillbaka leads to Hem');
+    await page.locator('a.system-bar.universitet').click();
+    assert(await visible(page.getByRole('list', { name: 'Stigar i STEM' })), '1.16: STEM shows its stigar side by side');
+    await page.getByRole('tab', { name: /Samhälle/ }).click();
+    await page.getByRole('link', { name: /^Samhällsvetenskap: .*Öppna stigen$/ }).click();
+    assert(await visible(page.getByRole('heading', { name: 'Samhällsvetenskap' })), '1.16: a stig inside Samhälle opens as a drawn stig');
+    assert(await visible(page.getByRole('region', { name: 'Stigen' }).getByRole('button', { name: /nästa på stigen$/ })), '1.16: the drawn stig marks the next module');
+    await page.getByRole('button', { name: 'Tillbaka' }).click();
+    assert(await visible(page.getByRole('tab', { name: /Samhälle/, selected: true })), '1.16: back from a stig returns to the same page of the university view');
+    await page.getByRole('button', { name: 'Tillbaka' }).click();
+    await page.getByText('DAGENS PASS', { exact: true }).waitFor();
+    await page.getByRole('button', { name: /^Grundsvenska: / }).click();
+    assert(await visible(page.getByRole('region', { name: 'Stigen' }).getByRole('button', { name: /Universitetsord, nästa på stigen$/ })), '1.16: Grundsvenska is drawn as a stig of its own on the home screen');
+    await page.getByRole('region', { name: 'Stigen' }).getByRole('button', { name: /nästa på stigen$/ }).click();
+    const menu = page.getByRole('dialog');
+    assert(await visible(menu.getByRole('button', { name: 'Mer om modulen' })), '1.16: a module on a stig opens the module menu');
+    await menu.getByRole('button', { name: 'Mer om modulen' }).click();
+    await page.getByRole('button', { name: 'Tillbaka' }).click();
+    await page.getByText('DAGENS PASS', { exact: true }).waitFor();
+    await page.getByRole('button', { name: /^Vardagssvenska, / }).click();
+    assert(await visible(page.getByRole('region', { name: 'Stigen' }).getByRole('button', { name: /Vardagssvenska, nästa på stigen, i morgon$/ })), '1.16: the Vardagssvenska card draws the day path again');
+  }
   await page.goto(BASE);
   await page.getByText('DAGENS PASS', { exact: true }).waitFor();
   await click('Starta dagens pass');
@@ -361,7 +388,7 @@ try {
 
   // Etapp 11: the university view, choosing a focus, and a module outside the order ----------------
   await page.goto(`${BASE}#/courses/universitet`);
-  assert(await visible(page.getByRole('list', { name: 'Stigar' })), 'Universitetssvenska shows its paths');
+  assert(await visible(page.getByRole('tablist', { name: 'Stigar' })), 'Universitet shows its paths as tabs');
   await page.getByText(/Fokus:/).first().click();
   await page.getByRole('radio', { name: /Humaniora/ }).click();
   await click('Spara');

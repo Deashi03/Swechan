@@ -1,4 +1,5 @@
 import { useLiveQuery } from 'dexie-react-hooks';
+import { PageSkeleton } from '../components/Skeleton';
 import { useEffect, useState } from 'react';
 import { useToday } from '../app/hooks';
 import { getContent } from '../../content/repository';
@@ -38,7 +39,7 @@ export function ReviewHub() {
     return { day, load: await reviewLoad(undefined, day), difficult: difficultItems(cards).slice(0, 12), pairs, pending: await pendingPersonalWords(), cardCount: cards.length };
   }, [today, ready]);
   useEffect(() => { if (data === null) void ensureDailySession(); }, [data]);
-  if (!data) return <p className="muted">Laddar…</p>;
+  if (!data) return <PageSkeleton />;
   const { day, load, difficult, pairs, pending } = data;
 
   return (

@@ -6,7 +6,7 @@ import type { LexEntry } from '../../content/repository';
 import { warmDictionaryIndex } from '../../dictionary/dictionaryService';
 import { useQuickSearch } from '../dictionary/useQuickSearch';
 import { getDb } from '../../storage/db';
-import { href, navigate } from '../app/router';
+import { goBack, href, navigate } from '../app/router';
 import { Ja } from '../components/Ja';
 import { EntryView } from '../dictionary/EntryView';
 import { SearchResults } from '../dictionary/SearchResults';
@@ -83,7 +83,7 @@ export function DictionaryScreen({ entryId, tab }: { entryId?: string; tab?: 'sa
   if (entryId && repo.getLexEntry(entryId)) {
     return (
       <div className="stack">
-        <PageHeader title="Ordbok" onBack={() => history.back()} />
+        <PageHeader title="Ordbok" onBack={() => goBack({ name: 'dictionary' })} />
         <EntryGate entryId={entryId}>
           {(entry) => <EntryView entry={entry} onOpenSense={(senseId) => navigate({ name: 'dictionary', entryId: repo.getLex(senseId)!.entry.id })} />}
         </EntryGate>

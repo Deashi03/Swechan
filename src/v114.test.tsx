@@ -269,26 +269,52 @@ describe('etapp 11: screens', () => {
     expect(parseHash(href(r))).toEqual(r);
   });
 
-  it('Universitetssvenska shows the four paths and the focus; choosing a focus saves it with the time', async () => {
+  it('1.16: a stig inside a path has its own route', () => {
+    const r = { name: 'studyPath', id: 'stem', section: 'natur' } as const;
+    expect(parseHash(href(r))).toEqual(r);
+  });
+
+  it('1.16: Universitet shows STEM, Humaniora and Samhälle side by side with their stigar; choosing a focus saves it with the time', async () => {
     await setupTestEnv();
     render(<SystemScreen id="universitet" />);
     await screen.findByText(/Fokus:/);
-    const items = screen.getByRole('list', { name: 'Stigar' }).querySelectorAll('li');
-    expect([...items].map((li) => li.querySelector('strong')!.textContent)).toEqual(['Grundsvenska', 'STEM', 'Humaniora', 'Samhälle']);
+    const tabs = screen.getByRole('tablist', { name: 'Stigar' }).querySelectorAll('[role="tab"]');
+    expect([...tabs].map((t) => t.textContent)).toEqual(['STEM', 'Humaniora', 'Samhälle']);
+    const cols = screen.getByRole('list', { name: 'Stigar i STEM' }).querySelectorAll('li strong');
+    expect([...cols].map((c) => c.textContent)).toEqual(['Naturvetenskap', 'Matematik', 'Teknik & data']);
     fireEvent.click(screen.getByText(/Fokus:/));
     expect(screen.queryByRole('radio', { name: /Grundsvenska/ })).toBeNull();
     fireEvent.click(await screen.findByRole('radio', { name: /Humaniora/ }));
     fireEvent.click(screen.getByRole('button', { name: 'Spara' }));
     await waitFor(async () => expect((await getSettings()).focusPath).toBe('humaniora'));
     expect((await getSettings()).focusPathSince).toBeGreaterThan(0);
-    await screen.findByText('★ Fokus');
+    await screen.findAllByText('★ Fokus');
   });
 
-  it('a path shows its courses and its modules', async () => {
+  it('1.16: a path opens the university view on its page with its courses; a stig inside it is drawn', async () => {
     await setupTestEnv();
-    render(<PathScreen id="stem" />);
-    await screen.findByRole('heading', { name: 'STEM' });
+    const { unmount } = render(<PathScreen id="stem" />);
+    await screen.findByRole('tab', { name: 'STEM', selected: true });
     expect(screen.getByRole('list', { name: 'Kurser' }).textContent).toContain('Grundkurs i STEM');
-    expect(screen.getByRole('list', { name: 'Moduler' }).querySelectorAll('li').length).toBe(6);
+    unmount();
+    render(<PathScreen id="stem" section="matematik" />);
+    await screen.findByRole('heading', { name: 'Matematik' });
+    const stig = await screen.findByRole('region', { name: 'Stigen' });
+    expect(stig.querySelectorAll('.path-step').length).toBeGreaterThan(5);
+    expect(stig.querySelectorAll('.path-step.next')).toHaveLength(1);
+  });
+
+  it('1.16: Grundsvenska is a stig of its own, and the sections of the paths cover every module once', async () => {
+    await setupTestEnv();
+    const path = await loadTrackPath();
+    expect(path.standalonePaths().map((p) => p.id)).toEqual(['studiesvenska']);
+    expect(path.universityPaths().map((p) => p.id)).toEqual(['stem', 'humaniora', 'samhalle']);
+    for (const sp of path.studyPaths) {
+      const ids = path.pathSections(sp.id).flatMap((x) => x.ids);
+      expect([...ids].sort()).toEqual([...path.modulesOfPath(sp.id)].sort());
+    }
+    render(<PathScreen id="studiesvenska" />);
+    await screen.findByRole('heading', { name: 'Grundsvenska' });
+    expect((await screen.findByRole('region', { name: 'Stigen' })).querySelectorAll('.path-step.next')).toHaveLength(1);
   });
 });

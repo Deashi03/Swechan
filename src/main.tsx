@@ -2,6 +2,9 @@ import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { getContent } from './content/repository';
 import { App } from './ui/app/App';
+import { loadTrackPath } from './content/trackPathRuntime';
+import { markStarted, watchFrames } from './dev/perfMeter';
+import { primeStart } from './ui/app/hooks';
 import { applyVersionReset, loadDevState } from './dev/devTools';
 import './ui/styles/global.css';
 import './ui/styles/session.css';
@@ -21,9 +24,12 @@ async function start() {
     renderFatal('Innehållsfilerna är ogiltiga. Kör "npm run validate:content" för detaljer.');
     return;
   }
+  // 1.16: the path's order is a chunk of its own; fetch it while the database answers.
+  void loadTrackPath().catch(() => undefined);
   try {
     await applyVersionReset(); // development phase: new version = fresh start (restore point kept)
     await loadDevState();
+    await primeStart();
   } catch (e) {
     console.error('startup data step failed', e);
   }
@@ -32,6 +38,10 @@ async function start() {
       <App />
     </StrictMode>,
   );
+  markStarted();
+  watchFrames();
+  // 1.16: read the lexicon when the first screen has been drawn (two frames later), not before it.
+  requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(() => { void getContent().lexicon; }, 0)));
 }
 void start();
 

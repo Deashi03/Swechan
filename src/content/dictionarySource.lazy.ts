@@ -8,12 +8,15 @@ import lexicon from 'virtual:swechan-lexicon';
 import { expandLexicon, type CompactLexicon } from './lexicon';
 import type { LexRow } from './repository';
 
-export function dictionarySource(): { dictionaries: unknown[]; lexicon?: LexRow[]; lexiconOrder?: number[]; loadDictionary?: (file: string) => Promise<unknown> } {
+export function dictionarySource(): { dictionaries: unknown[]; lexiconLazy?: () => { rows: LexRow[]; order?: number[] }; loadDictionary?: (file: string) => Promise<unknown> } {
   const files = import.meta.glob('./data/dictionary/*.json', { import: 'default' });
   return {
     dictionaries: [],
-    lexicon: expandLexicon<LexRow>(lexicon as unknown as CompactLexicon),
-    lexiconOrder: (lexicon as unknown as CompactLexicon).alpha,
+    // 1.16 (etapp 1): the lexicon arrives as text and is parsed on first use, after the first screen is drawn.
+    lexiconLazy: () => {
+      const lex = JSON.parse(lexicon as unknown as string) as CompactLexicon;
+      return { rows: expandLexicon<LexRow>(lex), order: lex.alpha };
+    },
     loadDictionary: (file: string) => {
       const load = files[`./data/dictionary/${file}`];
       return load ? load() : Promise.reject(new Error(`Saknar ordboksfil ${file}`));

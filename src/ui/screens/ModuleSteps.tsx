@@ -1,4 +1,5 @@
 import { useLiveQuery } from 'dexie-react-hooks';
+import { PageSkeleton } from '../components/Skeleton';
 import { useEffect, useState } from 'react';
 import { getContent } from '../../content/repository';
 import { completeStep, getModuleProgress, learnPartWaiting, moduleLock, saveLearnState, startOrResumeLearn } from '../../modules/moduleService';
@@ -35,7 +36,7 @@ export function ModuleLearnScreen({ id }: { id: string }) {
       </div>
     );
   }
-  if (!state || !loaded) return <p className="muted">Laddar…</p>;
+  if (!state || !loaded) return <PageSkeleton />;
   const alreadyDone = progress?.steps.learn === 'completed';
   const parts = progress?.learnParts;
   const morePartsAfterThis = !alreadyDone && !!parts && parts.index < parts.parts.length - 1;

@@ -4,16 +4,15 @@
  * with the next module, and Universitetsord also the inriktning. A track lists its modules in the order they
  * come, a page at a time. Every screen keeps to at most eight choices.
  */
-import { isUnlockAll } from '../../dev/devTools';
+import { PageSkeleton } from '../components/Skeleton';
 import { useLiveQuery } from 'dexie-react-hooks';
-import { useMemo, useState } from 'react';
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import type { CourseSpan, SystemId, TrackPath } from '../../content/tracks';
 import { getContent } from '../../content/repository';
 import { getDb } from '../../storage/db';
 import { updateSettings } from '../../storage/settings';
-import type { ModuleProgressRecord } from '../../storage/types';
 import { useSettings, useTrackPath } from '../app/hooks';
-import { href, navigate } from '../app/router';
+import { goBack, href } from '../app/router';
 import { Art } from '../art/LazyArt';
 import { BottomSheet } from '../components/BottomSheet';
 import { Icon } from '../components/Icon';
@@ -21,7 +20,9 @@ import { Ja } from '../components/Ja';
 import { PageHeader } from '../components/PageHeader';
 import { ProgressBar } from '../components/Progress';
 import { toast } from '../components/Toast';
-import { moduleStatusLabel } from './ModuleOverview';
+import { StigView } from '../home/StigView';
+import { homeStigar } from '../home/stigar';
+import { reduced } from '../../feedback/fx';
 
 const fmt = (n: number) => n.toLocaleString('sv-SE');
 
@@ -40,33 +41,32 @@ function courseLine(path: TrackPath, c: CourseSpan | undefined, done: Set<string
   return { title: c.titleSv, done: ids.filter((id) => done.has(id)).length, total: ids.length };
 }
 
-/** Kurser, at the top: one card per system, plus the chapters and trophies. */
+/** Kurser, at the top: one card per stig (1.16: Vardagssvenska, Grundsvenska and Universitet), plus the chapters and trophies. */
 export function SystemsOverview() {
   const path = useTrackPath();
   const done = useDone();
   const settings = useSettings();
   if (!path || !done) return null;
   const focusTitle = settings.focusPath ? path.studyPaths.find((p) => p.id === settings.focusPath)?.titleSv : undefined;
-  const order: SystemId[] = ['universitet', 'vardag'];
   return (
-    <section className="stack-sm" aria-label="Två system">
-      <div className="section-title" style={{ marginTop: 0 }}>Två system</div>
-      {order.map((id) => {
-        const sys = path.systems.find((s) => s.id === id)!;
-        const line = courseLine(path, path.currentCourse(id, done), done);
-        const all = path.modulesOf(id);
+    <section className="stack-sm" aria-label="Tre stigar">
+      <div className="section-title" style={{ marginTop: 0 }}>Tre stigar</div>
+      {homeStigar(path).map((st) => {
+        const all = st.ids;
+        const n = all.filter((m) => done.has(m)).length;
+        const line = st.system ? courseLine(path, path.currentCourse(st.system, done), done) : null;
         return (
-          <a key={id} className={`card clickable system-card ${id}`} href={href({ name: 'system', id })} style={{ textDecoration: 'none', color: 'inherit' }}>
-            <div className="row between"><strong>{sys.titleSv}</strong><Icon name="chevron" size={18} /></div>
-            {line && (
+          <a key={st.id} className={`card clickable system-card ${st.tone}`} href={href(st.route)} style={{ textDecoration: 'none', color: 'inherit' }}>
+            <div className="row between"><strong>{st.titleSv}</strong><Icon name="chevron" size={18} /></div>
+            {line && st.id !== 'universitet' ? (
               <>
                 <div className="xsmall muted">{line.title} · {fmt(line.done)} av {fmt(line.total)} moduler</div>
-                <ProgressBar value={line.done} max={line.total} label={`${sys.titleSv}, ${line.title}`} />
+                <ProgressBar value={line.done} max={line.total} label={`${st.titleSv}, ${line.title}`} />
               </>
-            )}
+            ) : <ProgressBar value={n} max={all.length} label={st.titleSv} />}
             <div className="xsmall muted">
-              {fmt(all.filter((m) => done.has(m)).length)} av {fmt(all.length)} moduler i hela systemet
-              {id === 'universitet' && <> · Fokus: {focusTitle ?? 'inget'}</>}
+              {fmt(n)} av {fmt(all.length)} moduler{st.system ? ' i hela stigen' : ''}
+              {st.id === 'universitet' && <> · STEM, Humaniora och Samhälle · Fokus: {focusTitle ?? 'inget'}</>}
             </div>
           </a>
         );
@@ -103,88 +103,136 @@ function CourseRow({ path, systemId, pathId, done, opened }: { path: TrackPath; 
   );
 }
 
-export function SystemScreen({ id }: { id: SystemId }) {
+export function SystemScreen({ id, initialPath }: { id: SystemId; initialPath?: string }) {
   const path = useTrackPath();
   const done = useDone();
   const opened = useOpened();
-  const settings = useSettings();
-  const [picking, setPicking] = useState(false);
-  if (!path || !done) return <p className="muted">Laddar …</p>;
+  if (!path || !done) return <PageSkeleton />;
+  if (id === 'universitet') return <UniversityView path={path} done={done} opened={opened} initialPath={initialPath} />;
   const sys = path.systems.find((s) => s.id === id)!;
   const repo = getContent();
-  // Etapp 11: Universitetssvenska is shown as its paths (Grundsvenska, STEM, Humaniora, Samhälle), each with its own courses.
-  const paths = id === 'universitet' ? path.studyPaths : [];
-  const focus = id === 'universitet' ? settings.focusPath : null;
-  const focusTitle = focus ? paths.find((p) => p.id === focus)?.titleSv : undefined;
   return (
     <div className="stack">
-      <PageHeader title="Kurser" onBack={() => navigate({ name: 'explore' })} />
+      <PageHeader title="Kurser" onBack={() => goBack({ name: 'explore' })} />
       <header className="stack-sm">
         <h1 className={`system-title ${id}`}>{sys.titleSv}</h1>
         <p className="small muted" style={{ margin: 0 }}>{sys.descriptionSv}</p>
       </header>
-      {!paths.length && <CourseRow path={path} systemId={id} done={done} opened={opened} />}
-      {paths.length > 0 && (
-        <button className="card clickable focus-row row" onClick={() => setPicking(true)}>
-          <span className="grow small" style={{ textAlign: 'left' }}>Fokus: <strong>{focusTitle ?? 'inget'}</strong><br /><span className="xsmall muted">{focusTitle ? 'Får två av tre universitetsdagar' : 'Alla stigar turas om i ordningen'}</span></span>
-          <span className="small" style={{ color: 'var(--c-primary)', fontWeight: 700 }}>{focusTitle ? 'Ändra' : 'Välj'} ›</span>
-        </button>
-      )}
-      {paths.length > 0 && (
-        <ul className="list track-list" aria-label="Stigar">
-          {paths.map((sp) => {
-            const mods = path.modulesOfPath(sp.id);
-            const n = mods.filter((m) => done.has(m)).length;
-            const next = path.nextInPath(sp.id, done, (m) => !!repo.getModule(m));
-            const course = path.currentPathCourse(sp.id, done);
-            const first = sp.members.find((m) => 'area' in m);
-            const art = first && 'area' in first ? first.area : mods[0] ?? sp.id;
-            const finished = n === mods.length;
-            return (
-              <li key={sp.id}>
-                <a className={`card clickable track-card ${id} path-${sp.id}`} href={href({ name: 'studyPath', id: sp.id })} style={{ textDecoration: 'none', color: 'inherit' }} aria-label={`${sp.titleSv}${focus === sp.id ? ', i fokus' : ''}: ${n} av ${mods.length} moduler`}>
-                  <Art id={art} size={44} />
-                  <span className="grow stack-xs">
-                    <span className="row" style={{ gap: 6, flexWrap: 'wrap' }}>
-                      <strong>{sp.titleSv}</strong>
-                      {focus === sp.id && <span className="badge focus" aria-hidden>★ Fokus</span>}
-                      {course && !finished && sp.courses !== false && <span className={`badge ${id}`}>{course.titleSv.replace(` i ${sp.titleSv}`, '')}</span>}
-                      {finished && <span className="badge">Klar</span>}
-                    </span>
-                    <ProgressBar value={n} max={mods.length} label={`${sp.titleSv}: ${n} av ${mods.length}`} />
-                    <span className="xsmall muted">{next ? <>Nästa: {repo.getModule(next)!.titleSv} · </> : finished ? 'Alla klara · ' : ''}{fmt(n)} av {fmt(mods.length)}</span>
+      <CourseRow path={path} systemId={id} done={done} opened={opened} />
+      <ul className="list track-list" aria-label="Spår">
+        {sys.tracks.map((t) => {
+          const mods = path.modulesOfTrack(id, t.id);
+          const n = mods.filter((m) => done.has(m)).length;
+          const next = mods.find((m) => !done.has(m) && repo.getModule(m));
+          const course = next ? path.courseOf(next) : undefined;
+          return (
+            <li key={t.id}>
+              <a className={`card clickable track-card ${id}`} href={href({ name: 'track', system: id, track: t.id })} style={{ textDecoration: 'none', color: 'inherit' }}>
+                <Art id={t.areas[0]!.area} size={44} />
+                <span className="grow stack-xs">
+                  <span className="row" style={{ gap: 6, flexWrap: 'wrap' }}>
+                    <strong>{t.titleSv}</strong>
+                    {course && <span className={`badge ${id}`}>{course.titleSv}</span>}
                   </span>
-                </a>
-              </li>
-            );
-          })}
-        </ul>
-      )}
-      {!paths.length && (
-        <ul className="list track-list" aria-label="Spår">
-          {sys.tracks.map((t) => {
-            const mods = path.modulesOfTrack(id, t.id);
-            const n = mods.filter((m) => done.has(m)).length;
-            const next = mods.find((m) => !done.has(m) && repo.getModule(m));
-            const course = next ? path.courseOf(next) : undefined;
-            return (
-              <li key={t.id}>
-                <a className={`card clickable track-card ${id}`} href={href({ name: 'track', system: id, track: t.id })} style={{ textDecoration: 'none', color: 'inherit' }}>
-                  <Art id={t.areas[0]!.area} size={44} />
-                  <span className="grow stack-xs">
-                    <span className="row" style={{ gap: 6, flexWrap: 'wrap' }}>
-                      <strong>{t.titleSv}</strong>
-                      {course && <span className={`badge ${id}`}>{course.titleSv}</span>}
-                    </span>
-                    <ProgressBar value={n} max={mods.length} label={`${t.titleSv}: ${n} av ${mods.length}`} />
-                    <span className="xsmall muted">{next ? <>Nästa: {repo.getModule(next)!.titleSv} · </> : 'Alla klara · '}{fmt(n)} av {fmt(mods.length)}</span>
-                  </span>
-                </a>
-              </li>
-            );
-          })}
-        </ul>
-      )}
+                  <ProgressBar value={n} max={mods.length} label={`${t.titleSv}: ${n} av ${mods.length}`} />
+                  <span className="xsmall muted">{next ? <>Nästa: {repo.getModule(next)!.titleSv} · </> : 'Alla klara · '}{fmt(n)} av {fmt(mods.length)}</span>
+                </span>
+              </a>
+            </li>
+          );
+        })}
+      </ul>
+    </div>
+  );
+}
+
+/** The page of the university view the learner looked at last (kept while the app is open). */
+let lastUniPage: string | null = null;
+
+/**
+ * 1.16 (etapp 3, produktägarens beslut 17 december): Universitet. STEM, Humaniora and Samhälle lie side by side;
+ * the learner swipes sideways between them or taps a tab. Each of them shows its own stigar (Naturvetenskap,
+ * Matematik, Teknik & data …) as columns beside each other, with the next modules of each; a column opens the
+ * whole drawn stig. Grundsvenska is a stig of its own (Kurser and the home screen) and is not shown here.
+ */
+function UniversityView({ path, done, opened, initialPath }: { path: TrackPath; done: Set<string>; opened: Set<string>; initialPath?: string }) {
+  const settings = useSettings();
+  const repo = getContent();
+  const paths = path.universityPaths();
+  const sys = path.systems.find((s) => s.id === 'universitet')!;
+  const [picking, setPicking] = useState(false);
+  const pager = useRef<HTMLDivElement>(null);
+  const start = Math.max(0, paths.findIndex((p) => p.id === (initialPath ?? lastUniPage ?? settings.focusPath)));
+  const [page, setPage] = useState(start);
+  // Start on the right page without animation.
+  useLayoutEffect(() => { const el = pager.current; if (el) el.scrollLeft = start * el.clientWidth; /* eslint-disable-next-line react-hooks/exhaustive-deps */ }, []);
+  useEffect(() => { lastUniPage = paths[page]?.id ?? null; }, [page, paths]);
+  const go = (i: number) => { const el = pager.current; if (el) el.scrollTo({ left: i * el.clientWidth, behavior: reduced() ? 'auto' : 'smooth' }); setPage(i); };
+  const onScroll = () => { const el = pager.current; if (!el || !el.clientWidth) return; const i = Math.round(el.scrollLeft / el.clientWidth); if (i !== page && i >= 0 && i < paths.length) setPage(i); };
+  const focus = settings.focusPath;
+  const focusTitle = focus ? paths.find((p) => p.id === focus)?.titleSv : undefined;
+  return (
+    <div className="stack uni-view">
+      <PageHeader title="Kurser" onBack={() => goBack({ name: 'explore' })} />
+      <header className="stack-sm">
+        <h1 className="system-title universitet">Universitet</h1>
+        <p className="small muted" style={{ margin: 0 }}>{sys.descriptionSv}</p>
+      </header>
+      <button className="card clickable focus-row row" onClick={() => setPicking(true)}>
+        <span className="grow small" style={{ textAlign: 'left' }}>Fokus: <strong>{focusTitle ?? 'inget'}</strong><br /><span className="xsmall muted">{focusTitle ? 'Får två av tre universitetsdagar' : 'Alla stigar turas om i ordningen'}</span></span>
+        <span className="small" style={{ color: 'var(--c-primary)', fontWeight: 700 }}>{focusTitle ? 'Ändra' : 'Välj'} ›</span>
+      </button>
+      <div className="uni-tabs" role="tablist" aria-label="Stigar">
+        {paths.map((sp, i) => (
+          <button key={sp.id} role="tab" id={`uni-tab-${sp.id}`} aria-selected={i === page} aria-controls={`uni-page-${sp.id}`} className={`uni-tab tone-${sp.id}${i === page ? ' on' : ''}`} onClick={() => go(i)}>
+            {sp.titleSv}{focus === sp.id && <span aria-label=", i fokus"> ★</span>}
+          </button>
+        ))}
+      </div>
+      <div className="uni-pager" ref={pager} onScroll={onScroll}>
+        {paths.map((sp, i) => {
+          const mods = path.modulesOfPath(sp.id);
+          const n = mods.filter((m) => done.has(m)).length;
+          const sections = path.pathSections(sp.id);
+          return (
+            <section key={sp.id} className={`uni-page tone-${sp.id}`} role="tabpanel" id={`uni-page-${sp.id}`} aria-labelledby={`uni-tab-${sp.id}`} aria-hidden={i !== page} {...(i !== page ? { inert: true } : {})}>
+              <div className="stack-sm">
+                <div className="row between">
+                  <span className="small muted">{sp.descriptionSv}</span>
+                  {focus === sp.id && <span className="badge focus">★ Fokus</span>}
+                </div>
+                <ProgressBar value={n} max={mods.length} label={`${sp.titleSv}: ${n} av ${mods.length}`} />
+                <span className="xsmall muted">{fmt(n)} av {fmt(mods.length)} moduler klara</span>
+                {sp.courses !== false && <CourseRow path={path} systemId="universitet" pathId={sp.id} done={done} opened={opened} />}
+              </div>
+              <ul className="stig-columns" aria-label={`Stigar i ${sp.titleSv}`} style={{ gridTemplateColumns: `repeat(${Math.min(3, sections.length)}, minmax(0, 1fr))` }}>
+                {sections.map((sec) => {
+                  const ids = sec.ids.filter((m) => repo.getModule(m));
+                  const dn = ids.filter((m) => done.has(m)).length;
+                  const next = ids.filter((m) => !done.has(m)).slice(0, 3);
+                  return (
+                    <li key={sec.key}>
+                      <a className="stig-column" href={href({ name: 'studyPath', id: sp.id, section: sec.key })} aria-label={`${sec.titleSv}: ${dn} av ${ids.length} moduler. Öppna stigen`}>
+                        <strong className="stig-column-title">{sec.titleSv}</strong>
+                        <span className="xsmall muted">{fmt(dn)} av {fmt(ids.length)}</span>
+                        <span className="stig-mini" aria-hidden>
+                          {next.length === 0 && <span className="ok-dot"><Icon name="check" size={14} /></span>}
+                          {[...next].reverse().map((m, k) => (
+                            <span key={m} className={`stig-mini-node${k === next.length - 1 ? ' next' : ''}`}><Art id={m} size={k === next.length - 1 ? 40 : 30} /></span>
+                          ))}
+                        </span>
+                        <span className="xsmall stig-column-next">{next[0] ? repo.getModule(next[0])!.titleSv : 'Alla klara'}</span>
+                        <span className="stig-column-open">Öppna stigen <Icon name="chevron" size={14} /></span>
+                      </a>
+                    </li>
+                  );
+                })}
+              </ul>
+            </section>
+          );
+        })}
+      </div>
+      <div className="uni-dots" aria-hidden>{paths.map((sp, i) => <span key={sp.id} className={i === page ? 'on' : ''} />)}</div>
       {picking && <FocusSheet path={path} current={settings.focusPath} onClose={() => setPicking(false)} />}
     </div>
   );
@@ -235,53 +283,51 @@ function FocusSheet({ path, current, onClose }: { path: TrackPath; current: stri
   );
 }
 
-const TRACK_PAGE = 6;
-
-/** A track: its modules in the order they come, six at a time, starting at the page with the next module. */
+/** A track of Vardagssvenska as a drawn stig (1.16: until 1.15 a list, six modules at a time). */
 export function TrackScreen({ system, track }: { system: SystemId; track: string }) {
   const path = useTrackPath();
-  if (!path) return <p className="muted">Laddar …</p>;
+  if (!path) return <PageSkeleton />;
   const sys = path.systems.find((s) => s.id === system);
   const t = sys?.tracks.find((x) => x.id === track);
   if (!sys || !t) return <div className="stack"><p>Spåret finns inte.</p><a className="btn secondary" href={href({ name: 'explore' })}>Till Kurser</a></div>;
-  return <ModuleList path={path} back={sys.titleSv} onBack={() => navigate({ name: 'system', id: system })} title={t.titleSv} art={t.areas[0]!.area} ids={path.modulesOfTrack(system, track)} />;
+  return <StigScreen path={path} back={sys.titleSv} onBack={() => goBack({ name: 'system', id: system })} title={t.titleSv} art={t.areas[0]!.area} ids={path.modulesOfTrack(system, track)} tone={system} />;
 }
 
-/** Etapp 11: a path of Universitetssvenska – its courses (a trophy for each finished one) and its modules in order. */
-export function PathScreen({ id }: { id: string }) {
+/**
+ * Etapp 11: a path of Universitetssvenska. 1.16 (etapp 3): Grundsvenska is a drawn stig of its own; STEM, Humaniora
+ * and Samhälle open the university view on their page, and a stig inside them (`section`) is drawn whole.
+ */
+export function PathScreen({ id, section }: { id: string; section?: string }) {
   const path = useTrackPath();
   const done = useDone();
   const opened = useOpened();
-  const settings = useSettings();
-  if (!path || !done) return <p className="muted">Laddar …</p>;
+  if (!path || !done) return <PageSkeleton />;
   const sp = path.studyPaths.find((p) => p.id === id);
   if (!sp) return <div className="stack"><p>Stigen finns inte.</p><a className="btn secondary" href={href({ name: 'explore' })}>Till Kurser</a></div>;
-  const first = sp.members.find((m) => 'area' in m);
-  const ids = path.modulesOfPath(id);
-  const art = first && 'area' in first ? first.area : ids[0] ?? id;
+  const sections = path.pathSections(id);
+  const sec = section ? sections.find((x) => x.key === section) : undefined;
+  if (sec) return <StigScreen path={path} back={sp.titleSv} onBack={() => goBack({ name: 'studyPath', id })} title={sec.titleSv} art={sec.art} ids={sec.ids} tone={id} />;
+  if (!sp.standalone) return <SystemScreen id="universitet" initialPath={id} />;
   return (
-    <ModuleList path={path} back="Universitetssvenska" onBack={() => navigate({ name: 'system', id: 'universitet' })} title={sp.titleSv} art={art} ids={ids} className={`path-${id}`}
+    <StigScreen path={path} back="Kurser" onBack={() => goBack({ name: 'explore' })} title={sp.titleSv} art={sections[0]?.art ?? id} ids={path.modulesOfPath(id)} tone="grund"
       intro={<>
-        <p className="small muted" style={{ margin: 0 }}>{sp.descriptionSv}{settings.focusPath === id ? ' ★ I fokus: två av tre universitetsdagar.' : ''}</p>
+        <p className="small muted" style={{ margin: 0 }}>{sp.descriptionSv}</p>
         {sp.courses !== false && <CourseRow path={path} systemId="universitet" pathId={id} done={done} opened={opened} />}
       </>} />
   );
 }
 
-function ModuleList({ path, back, onBack, title, art, ids, intro, className }: { path: TrackPath; back: string; onBack: () => void; title: string; art: string; ids: readonly string[]; intro?: React.ReactNode; className?: string }) {
+/** A whole stig: its header with the progress, and the drawn stig. */
+function StigScreen({ path, back, onBack, title, art, ids, intro, tone }: { path: TrackPath; back: string; onBack: () => void; title: string; art: string; ids: readonly string[]; intro?: React.ReactNode; tone: string }) {
   const done = useDone();
-  const progress = useLiveQuery(async () => new Map((await getDb().moduleProgress.toArray()).map((p) => [p.moduleId, p] as [string, ModuleProgressRecord])), [], new Map<string, ModuleProgressRecord>());
+  const learned = useLiveQuery(async () => new Set((await getDb().cards.orderBy('senseId').uniqueKeys()) as string[]), []);
   const repo = getContent();
   const mods = useMemo(() => ids.filter((id) => repo.getModule(id)), [ids, repo]);
-  const nextIndex = done ? mods.findIndex((id) => !done.has(id)) : -1;
-  const [page, setPage] = useState<number | null>(null);
-  if (!done) return <p className="muted">Laddar …</p>;
-  const pages = Math.max(1, Math.ceil(mods.length / TRACK_PAGE));
-  const p = page ?? Math.max(0, Math.floor(Math.max(0, nextIndex) / TRACK_PAGE));
-  const visible = mods.slice(p * TRACK_PAGE, (p + 1) * TRACK_PAGE);
+  if (!done) return <PageSkeleton />;
   const n = mods.filter((m) => done.has(m)).length;
+  const newWordsOf = (id: string) => (repo.getModule(id)?.words ?? []).filter((w) => !learned?.has(w.senseId)).length;
   return (
-    <div className={`stack ${className ?? ''}`}>
+    <div className={`stack tone-${tone}`}>
       <PageHeader title={back} onBack={onBack} />
       <header className="row" style={{ gap: 12 }}>
         <Art id={art} size={52} />
@@ -292,35 +338,7 @@ function ModuleList({ path, back, onBack, title, art, ids, intro, className }: {
         </div>
       </header>
       {intro}
-      <ol className="list card" style={{ padding: '0 16px' }} aria-label="Moduler" start={p * TRACK_PAGE + 1}>
-        {visible.map((id, i) => {
-          const m = repo.getModule(id)!;
-          const course = path.pathCourseOf(id) ?? path.courseOf(id);
-          const isNext = p * TRACK_PAGE + i === nextIndex;
-          // 1.12 (etapp 9): a blandmodul that is not open yet (started ones stay open).
-          const pr = progress.get(id);
-          const lockedRow = !isUnlockAll() && path.isMixed(id) && !done.has(id) && !(pr && (pr.steps.learn !== 'not_started' || pr.steps.read !== 'not_started')) && path.isLocked(id, done);
-          return (
-            <li key={id}>
-              <a className={`list-item ${isNext ? 'track-next' : ''}`} href={href({ name: 'module', id })}>
-                <Art id={id} size={40} />
-                <span className="grow">
-                  <strong>{m.titleSv}</strong>{isNext && <span className="badge focus" style={{ marginLeft: 6 }}>Nästa</span>}<br />
-                  <span className="xsmall muted">{course ? `${course.titleSv} · ` : ''}{path.isMixed(id) ? 'Blandmodul · ' : ''}{lockedRow ? 'Låst' : moduleStatusLabel(progress.get(id))}</span>
-                </span>
-                {done.has(id) ? <span className="ok-dot"><Icon name="check" size={14} /></span> : lockedRow ? <Icon name="lock" size={18} /> : <Icon name="chevron" size={18} />}
-              </a>
-            </li>
-          );
-        })}
-      </ol>
-      {pages > 1 && (
-        <div className="row between small">
-          <button className="btn ghost small" disabled={p === 0} onClick={() => setPage(p - 1)}>‹ Föregående</button>
-          <span className="muted">Sida {p + 1} av {pages}</span>
-          <button className="btn ghost small" disabled={p >= pages - 1} onClick={() => setPage(p + 1)}>Nästa ›</button>
-        </div>
-      )}
+      <StigView path={path} ids={mods} done={done} tone={tone} newWordsOf={newWordsOf} />
     </div>
   );
 }

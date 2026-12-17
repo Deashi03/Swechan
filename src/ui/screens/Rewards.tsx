@@ -8,6 +8,7 @@
  * - ChapterTalk (#/chapters/<n>/talk): the conversation prompt built from the chapter's words. Never counts for
  *   anything: not the module, the chapter, the day or the streak.
  */
+import { PageSkeleton } from '../components/Skeleton';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { getContent } from '../../content/repository';
@@ -20,7 +21,7 @@ import { getPendingRewards, markChapterTalk, openReward } from '../../rewards/re
 import { getDb, getMeta } from '../../storage/db';
 import type { PlacementResult, RewardRecord } from '../../storage/types';
 import { useTrackPath } from '../app/hooks';
-import { href, navigate } from '../app/router';
+import { goBack, href, navigate } from '../app/router';
 import { Avatar } from '../avatar/Avatar';
 import { Icon } from '../components/Icon';
 import { Ja } from '../components/Ja';
@@ -99,7 +100,7 @@ export function RewardScreen() {
   const live = useLiveQuery(() => (rec ? getDb().rewards.get(rec.id) : undefined), [rec?.id]);
   const shown = live ?? rec;
 
-  if (!queue) return <p className="muted">Laddar …</p>;
+  if (!queue) return <PageSkeleton />;
   if (!current) {
     return (
       <div className="celebrate stack">
@@ -163,7 +164,7 @@ export function ChaptersScreen() {
     rewards: await getDb().rewards.toArray(),
   }), []);
   const [page, setPage] = useState(0);
-  if (!data) return <p className="muted">Laddar …</p>;
+  if (!data) return <PageSkeleton />;
   const st = chapterState(data.done.length);
   const chapters = data.rewards.filter((r) => r.kind === 'chapter').sort((a, b) => b.number - a.number);
   const trophies = data.rewards.filter((r) => r.kind === 'course').sort((a, b) => a.openedAt - b.openedAt);
@@ -173,7 +174,7 @@ export function ChaptersScreen() {
   const courseTitle = (r: RewardRecord) => (path?.systems.find((s) => s.id === r.systemId)?.courses.find((c) => c.id === r.courseId)?.titleSv) ?? r.courseId;
   return (
     <div className="stack">
-      <PageHeader title="Startsidan" onBack={() => navigate({ name: 'home' })} />
+      <PageHeader title="Startsidan" onBack={() => goBack({ name: 'home' })} />
       <h1>Kapitel och pokaler</h1>
       <section className="card stack-sm" aria-label={`Kapitel ${st.chapter}`}>
         <div className="row between"><strong>Kapitel {st.chapter}</strong><span className="small muted">{st.done} av {CHAPTER_SIZE} moduler</span></div>
@@ -244,10 +245,10 @@ export function ChapterTalk({ chapter }: { chapter: number }) {
   const prompt = useMemo(() => (Array.isArray(bodies) && ctx ? buildChapterPrompt(chapter, bodies, repo, { estimatedLevel: ctx.placement?.estimatedLevel ?? null, knownWordCount: ctx.known }) : ''), [bodies, ctx, chapter, repo]);
   const [copied, setCopied] = useState(false);
   const back = () => navigate({ name: 'chapters' });
-  if (rec === undefined) return <p className="muted">Laddar …</p>;
+  if (rec === undefined) return <PageSkeleton />;
   if (!rec || !rec.moduleIds.length) return <div className="stack"><p>Kapitlet är inte klart än.</p><button className="btn secondary" onClick={back}>Till kapitlen</button></div>;
   if (bodies === 'error') return <div className="stack"><p>Modulerna kunde inte laddas just nu.</p><button className="btn secondary" onClick={() => setBodies(null)}>Försök igen</button></div>;
-  if (!prompt) return <p className="muted">Laddar …</p>;
+  if (!prompt) return <PageSkeleton />;
   const copy = async () => {
     const r = await chatGptProvider.deliverPrompt(prompt);
     setCopied(r === 'copied');

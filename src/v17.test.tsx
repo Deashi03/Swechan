@@ -94,7 +94,7 @@ describe('etapp 4: words not learned yet', () => {
 describe('etapp 4: the path view', () => {
   beforeEach(async () => { await setupTestEnv(); });
 
-  it('lists every step as a button with its state, and a coming module opens its sheet', async () => {
+  it('lists every step as a button with its state, and a coming module opens its menu', async () => {
     const steps = pathWindow(path, base({ completed: [{ moduleId: V[0]!, completedAt: 1 }], current: U[0], after: 3 }));
     render(<PathView path={path} steps={steps} newWordsOf={() => 10} />);
     const list = screen.getByRole('region', { name: 'Stigen' });
@@ -106,10 +106,12 @@ describe('etapp 4: the path view', () => {
     const next = screen.getByRole('button', { name: new RegExp(`^${title(V[1]!)}, Vardagssvenska, om 2 dagar$`) });
     fireEvent.click(next);
     const dialog = await screen.findByRole('dialog', { name: title(V[1]!) });
-    expect(dialog.textContent).toContain('Förhandsord');
+    // 1.16 (etapp 4): the module menu (förslag 1A) replaces the sheet.
     expect(dialog.textContent).toContain('10 nya ord');
     expect(dialog.textContent).toContain('Om 2 dagar');
-    await waitFor(() => expect(dialog.textContent).not.toContain('Läser texten'));
+    await waitFor(() => expect(dialog.textContent).toContain('Förhandsord'));
+    expect(screen.getByRole('button', { name: 'Gör den här nu' })).toBeTruthy();
+    expect(screen.getByRole('button', { name: 'Mer om modulen' })).toBeTruthy();
     fireEvent.click(screen.getByRole('button', { name: 'Lägg i Min kö' }));
     await waitFor(async () => expect(await getModuleQueue()).toEqual([V[1]]));
   });

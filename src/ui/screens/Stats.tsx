@@ -4,6 +4,7 @@
  * the goal of 90 %), what is coming (the forecast for seven days), the study days (calendar and answers per day)
  * and how far the words have come (the knowledge staircase).
  */
+import { PageSkeleton } from '../components/Skeleton';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useEffect, useState } from 'react';
 import { ensureDailySession } from '../../daily/dailySession';
@@ -41,7 +42,7 @@ export function StatsScreen() {
     const [stats, forecast, installDate] = await Promise.all([computeStats(), computeForecast(day), getMeta<string>('installDate')]);
     return { day, stats, forecast, installDate: installDate ?? today };
   }, [today, ready]);
-  if (!data || !today) return <div className="stack"><h1>Statistik</h1><p className="muted">Laddar…</p></div>;
+  if (!data || !today) return <div className="stack"><h1>Statistik</h1><PageSkeleton /></div>;
   const { day, stats, forecast } = data;
   const left = day.noReviewMaterial ? 0 : Math.max(0, day.reviewPlan.length - day.reviewIndex);
   const done = day.reviewIndex;

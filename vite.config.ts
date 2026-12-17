@@ -37,7 +37,8 @@ const lexicon: Plugin = {
       this.addWatchFile(path.join(dir, file));
       return { file, entries: (JSON.parse(fs.readFileSync(path.join(dir, file), 'utf8')) as { entries: Record<string, unknown>[] }).entries };
     });
-    return `export default JSON.parse(${JSON.stringify(JSON.stringify(buildLexicon(dicts)))});`;
+    // 1.16: exported as text; the app parses it on first use, after the first screen (dictionarySource.lazy.ts).
+    return `export default ${JSON.stringify(JSON.stringify(buildLexicon(dicts)))};`;
   },
 };
 

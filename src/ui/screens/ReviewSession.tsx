@@ -7,6 +7,7 @@
  * the answer). Retries ("omprov"): after the day's plan every card answered wrong comes back until it
  * is answered right; only the first answer changes the schedule.
  */
+import { PageSkeleton } from '../components/Skeleton';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { quizImageFor } from '../../content/images';
@@ -198,7 +199,7 @@ export function ReviewSession({ mode }: { mode: 'daily' | 'extra' }) {
 
   const leave = () => navigate({ name: mode === 'daily' ? 'home' : 'review' });
 
-  if (!date || (mode === 'daily' && !day) || (mode === 'extra' && !extra)) return <p className="muted">Laddar…</p>;
+  if (!date || (mode === 'daily' && !day) || (mode === 'extra' && !extra)) return <PageSkeleton />;
   if (!currentId) {
     if (ids.length === 0) {
       return (
@@ -239,7 +240,7 @@ export function ReviewSession({ mode }: { mode: 'daily' | 'extra' }) {
         {showCard ? <WordIntro key={`${stepKey}-card`} senseId={card!.senseId} compact={false} onNext={() => setSeenCard(stepKey)} />
           : exercise ? <ExerciseView key={`${currentId}-${step}`} exercise={exercise} onDone={onDone} />
           : card && card.id === currentId && senseReady ? <div className="stack"><p className="muted">Det här ordet finns inte längre i innehållet och kan inte visas.</p><FrameFoot><button className="btn block" onClick={() => navigate({ name: 'home' })}>Till startsidan</button></FrameFoot></div>
-          : <p className="muted">Laddar…</p>}
+          : <PageSkeleton />}
       </SessionFrame>
     </AnswerContext.Provider>
   );

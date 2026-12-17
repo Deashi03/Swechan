@@ -4,6 +4,7 @@
  * position stay exactly where they were. 1.6: the text and the questions are also used by the daily text
  * review (TextReview.tsx), and the words of the text are saved when it is read (the review's weights).
  */
+import { PageSkeleton } from '../components/Skeleton';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useEffect, useMemo, useState } from 'react';
 import { getSpeech } from '../../audio/speech';
@@ -51,7 +52,7 @@ export function ReadStep({ id }: { id: string }) {
   }, [progress, phase]);
   if (!meta) return <p>Modulen finns inte.</p>;
   if (error && !m) return <LessonLoadError error={error} retry={retry} />;
-  if (!phase || !m) return <p className="muted">Laddar…</p>;
+  if (!phase || !m) return <PageSkeleton />;
   return (
     <div className="stack">
       <div className="session-bar">

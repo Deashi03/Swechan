@@ -1,3 +1,4 @@
+import { markNavigation } from '../../dev/perfMeter';
 /**
  * Minimal hash router (works on GitHub Pages and any static host, no server rewrites).
  */
@@ -26,7 +27,7 @@ export type Route =
   | { name: 'system'; id: 'vardag' | 'universitet' }
   | { name: 'track'; system: 'vardag' | 'universitet'; track: string }
   /* Etapp 11: a path of Universitetssvenska */
-  | { name: 'studyPath'; id: string }
+  | { name: 'studyPath'; id: string; /** 1.16: a stig inside the path (a track or a subject). */ section?: string }
   | { name: 'chapters' }
   | { name: 'reward' }
   | { name: 'chapterTalk'; chapter: number };
@@ -58,7 +59,7 @@ export function parseHash(hash: string): Route {
     case 'welcome': return { name: 'welcome' };
     case 'courses':
       if (b !== 'vardag' && b !== 'universitet') return { name: 'explore' };
-      if (b === 'universitet' && c === 'stig' && d) return { name: 'studyPath', id: d };
+      if (b === 'universitet' && c === 'stig' && d) return parts[4] ? { name: 'studyPath', id: d, section: parts[4] } : { name: 'studyPath', id: d };
       return c ? { name: 'track', system: b, track: c } : { name: 'system', id: b };
     case 'chapters':
       if (b && /^\d+$/.test(b) && c === 'talk') return { name: 'chapterTalk', chapter: Number(b) };
@@ -83,20 +84,61 @@ export function href(r: Route): string {
     case 'pairDrill': return `#/review/pair/${e(r.a)}/${e(r.b)}`;
     case 'system': return `#/courses/${r.id}`;
     case 'track': return `#/courses/${r.system}/${e(r.track)}`;
-    case 'studyPath': return `#/courses/universitet/stig/${e(r.id)}`;
+    case 'studyPath': return `#/courses/universitet/stig/${e(r.id)}${r.section ? `/${e(r.section)}` : ''}`;
     case 'chapterTalk': return `#/chapters/${r.chapter}/talk`;
     case 'dictionary': return r.tab === 'saved' ? '#/dictionary/saved' : r.entryId ? `#/dictionary/${e(r.entryId)}` : '#/dictionary';
     default: return `#/${r.name}`;
   }
 }
 
-export function navigate(r: Route, opts: { replace?: boolean } = {}) {
+/**
+ * 1.16 (etapp 2): the app's own record of the pages behind the current one, so that the back arrow returns to
+ * where the learner came from (Hem → Universitet → tillbaka = Hem) instead of to a fixed page. Each history
+ * entry carries its number (`idx`) in history.state; `trail[idx]` is the hash shown there and how it was reached.
+ */
+type Crumb = { hash: string; viaTab?: boolean };
+const trail: Crumb[] = [];
+let idx = 0;
+const stateIdx = (): number | null => { const s = history.state as { idx?: unknown } | null; return s && typeof s.idx === 'number' ? s.idx : null; };
+function syncTrail(): void {
+  if (trail[idx]?.hash !== location.hash) markNavigation(location.hash.replace(/^#/, '') || '/');
+  const i = stateIdx();
+  if (i === null) {
+    // A plain link (<a href="#/…">) or the first page: number the entry.
+    idx = trail.length ? idx + 1 : 0;
+    trail.length = idx;
+    history.replaceState({ idx }, '');
+  } else idx = i;
+  trail[idx] = { ...trail[idx], hash: location.hash };
+}
+if (typeof window !== 'undefined') {
+  syncTrail();
+  window.addEventListener('popstate', syncTrail);
+  window.addEventListener('hashchange', syncTrail);
+}
+
+export function navigate(r: Route, opts: { replace?: boolean; viaTab?: boolean } = {}) {
   const h = href(r);
-  if (opts.replace) history.replaceState(null, '', h);
-  else history.pushState(null, '', h);
+  if (h !== location.hash) markNavigation(h.replace(/^#/, ''));
+  if (opts.replace) { history.replaceState({ idx }, '', h); trail[idx] = { ...trail[idx], hash: h }; }
+  else { idx += 1; trail.length = idx; trail[idx] = { hash: h, viaTab: opts.viaTab }; history.pushState({ idx }, '', h); }
   window.dispatchEvent(new HashChangeEvent('hashchange'));
   window.scrollTo(0, 0);
 }
+
+/**
+ * The back arrow: return to the page the learner came from. Falls back to `fallback` (the page above in the
+ * hierarchy) when there is no such page, when the page was reached by switching tabs, or when the page behind
+ * is an exercise session (a finished session is never opened again by going back).
+ */
+export function goBack(fallback: Route): void {
+  const here = trail[idx];
+  const prev = idx > 0 ? trail[idx - 1] : undefined;
+  if (prev && here && !here.viaTab && prev.hash !== here.hash && stateIdx() === idx && !isFocusRoute(parseHash(prev.hash))) history.back();
+  else navigate(fallback);
+}
+/** Test hook. */
+export function resetTrailForTests(): void { trail.length = 0; idx = 0; history.replaceState(null, ''); syncTrail(); }
 
 function subscribe(cb: () => void) {
   window.addEventListener('hashchange', cb);

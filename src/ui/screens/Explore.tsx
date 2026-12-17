@@ -17,7 +17,7 @@ import { getDictionaryIndex } from '../../dictionary/dictionaryService';
 import { globalSearch } from '../../dictionary/globalSearch';
 import { getDb } from '../../storage/db';
 import type { ModuleProgressRecord } from '../../storage/types';
-import { href, navigate } from '../app/router';
+import { goBack, href, navigate } from '../app/router';
 import { Avatar } from '../avatar/Avatar';
 import { Icon } from '../components/Icon';
 import { Ja } from '../components/Ja';
@@ -145,7 +145,7 @@ export function Explore({ categoryId }: { categoryId?: string }) {
 
   return (
     <div className="stack">
-      {cat ? <PageHeader title="Kurser" onBack={() => navigate(cat.parentCatalogCategoryId ? { name: 'explore', categoryId: cat.parentCatalogCategoryId } : { name: 'explore' })} /> : null}
+      {cat ? <PageHeader title="Kurser" onBack={() => goBack(cat.parentCatalogCategoryId ? { name: 'explore', categoryId: cat.parentCatalogCategoryId } : { name: 'explore' })} /> : null}
       <h1>{cat ? cat.titleSv : 'Kurser'}</h1>
       <input className="input search" type="search" placeholder="Sök moduler, ämnen och ord" value={q} onChange={(e) => setQ(e.target.value)} aria-label="Global sökning" autoCapitalize="off" autoCorrect="off" spellCheck={false} />
       {q.trim() ? <SearchResults query={q} catalog={catalog} /> : !catalog ? <CatalogLoading error={error} retry={retry} /> : (
