@@ -34,11 +34,12 @@ describe('Kurser (catalog navigation)', () => {
     expect(screen.getByText('Vapen, stormning och svält')).toBeInTheDocument();
   });
 
-  it('a topic group lists its seven planned modules, clearly marked and not startable', async () => {
+  it('a topic group lists its planned modules, clearly marked and not startable', async () => {
     wrap(<Explore categoryId="R08-A06-T01" />);
     const items = await choices();
-    expect(items.length).toBe(7);
-    expect(screen.getAllByText('Planerad').length).toBeGreaterThanOrEqual(7);
+    // 1.13: three entries are merged into ten-word modules of Vardag 3, and one of them (Karta och kompass) sits here
+    expect(items.length).toBe(5);
+    expect(screen.getAllByText('Planerad').length).toBeGreaterThanOrEqual(4);
     expect(screen.getByText('Vandringsutrustning')).toBeInTheDocument();
     expect(screen.queryByRole('button', { name: /Starta/ })).toBeNull();
   });
