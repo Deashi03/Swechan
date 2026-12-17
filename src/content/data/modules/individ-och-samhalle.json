@@ -1,22 +1,23 @@
 {
  "id": "m.individ-och-samhalle",
- "contentVersion": 1,
- "updatedAt": "2026-12-12",
+ "contentVersion": 3,
+ "updatedAt": "2026-12-17",
  "titleSv": "Individ och samhälle",
  "titleJa": "{個人|こじん}と{社会|しゃかい}",
- "descriptionSv": "Du lär dig att tala om hur individen och samhället påverkar varandra, om normer, värderingar och identitet, så att du kan delta i ett seminarium om samhällsfrågor.",
- "descriptionJa": "{個人|こじん}と{社会|しゃかい}がどのように{影響|えいきょう}し{合|あ}うか、また{規範|きはん}や{価値観|かちかん}、アイデンティティについて{話|はな}す{言葉|ことば}を{学|まな}びます。{社会問題|しゃかいもんだい}についてのゼミに{参加|さんか}できるようになります。",
- "categoryId": "R08-A07-T02",
+ "descriptionSv": "Du lär dig tala om hur en enskild människa och hennes identitet hänger ihop med samhället, och beskriva livets sociala, ekonomiska och kulturella sidor.",
+ "descriptionJa": "{人間|にんげん}と{社会|しゃかい}について{話|はな}す{方法|ほうほう}を{学|まな}びます。{個人|こじん}とそのアイデンティティ、そして{生活|せいかつ}の{社会的|しゃかいてき}、{経済的|けいざいてき}、{文化的|ぶんかてき}な{面|めん}について{言|い}えるようになります。",
+ "categoryId": "R08-A07-T06",
  "tags": [
   "studiesvenska",
   "samhälle"
  ],
  "level": "B1",
  "prerequisites": [
-  "m.villkor-och-avgransning"
+  "m.nar-det-galler"
  ],
  "related": [],
  "recommendedOrder": 4881,
+ "practiceRounds": 2,
  "words": [
   {
    "senseId": "s.individ.1",
@@ -37,110 +38,72 @@
   {
    "senseId": "s.identitet.1",
    "active": true
-  },
-  {
-   "senseId": "s.norm.1",
-   "active": true
-  },
-  {
-   "senseId": "s.värdering.1",
-   "active": true
-  },
-  {
-   "senseId": "s.aktör.1",
-   "active": true
-  },
-  {
-   "senseId": "s.organisation.1",
-   "active": true
-  },
-  {
-   "senseId": "s.institution.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Vem bestämmer hur vi lever?",
+  "titleSv": "Vem är jag här?",
   "paragraphs": [
-   "På dagens lektion diskuterar gruppen en stor fråga: hur mycket bestämmer individen själv, och hur mycket bestämmer samhället? Karin skriver upp två ord: individ och samhälle.",
-   "Sara menar att varje människa påverkas av normer, alltså regler om hur man ska vara som ingen har skrivit ner. – I Sverige är det till exempel en norm att man säger du till alla, säger hon. Det säger något om svenska värderingar, till exempel att alla är lika mycket värda.",
-   "Kenji berättar om sin egen identitet. Han känner sig japansk, men efter ett år i Uppsala också lite svensk. – Min kulturella bakgrund präglar mig fortfarande, men jag har också ändrat mig, säger han.",
-   "Ali tar upp ekonomiska och sociala frågor. Han menar att många aktörer påverkar en människas liv: staten, kommunen, familjen och olika organisationer. Skolan och polisen är exempel på institutioner som finns för att samhället ska fungera.",
-   "Till sist säger Karin att det inte finns något enkelt svar. – Både individen och samhället spelar roll. Det är just därför som ämnet är så intressant."
+   "Kenji har bott i Sverige i ett år. Han tänker ofta på sin identitet. Är han japan, svensk eller lite av båda?",
+   "Karin säger att det är vanligt. När en individ flyttar till ett nytt land ändras mycket. Det finns kulturella saker, som mat och fester. Det finns sociala saker, som nya vänner. Och det finns ekonomiska saker, som hyra och jobb.",
+   "– Man behöver inte välja, säger Karin. Man kan vara både och. Kenji tycker om tanken. Han känner sig som hemma i två länder."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vilken fråga diskuterar gruppen?",
+    "promptSv": "Hur länge har Kenji bott i Sverige?",
     "options": [
-     "Hur man skriver en lång text",
-     "Varför Kenji flyttade till Sverige",
-     "Vad polisen gör",
-     "Hur mycket individen och samhället bestämmer"
+     "Ett år",
+     "Två år",
+     "En månad",
+     "Fem år"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Hur mycket bestämmer individen själv, och hur mycket bestämmer samhället?",
-    "explanationJa": "{個人|こじん}と{社会|しゃかい}がそれぞれどれだけ{決|き}めるのか、という{問|と}いです。"
+    "correctIndex": 0,
+    "explanationSv": "Kenji har bott i Sverige i ett år.",
+    "explanationJa": "ケンジはスウェーデンに1{年|ねん}{住|す}んでいます。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "usage",
-    "promptSv": "Vad är en norm enligt Sara?",
+    "promptSv": "Vilken sak är ekonomisk, enligt Karin?",
     "options": [
-     "En lag som staten har skrivit",
-     "En regel om hur man ska vara som ingen har skrivit ner",
-     "En organisation som hjälper människor",
-     "Ett ord som Karin skriver upp"
+     "Hyra och jobb",
+     "Mat och fester",
+     "Nya vänner",
+     "Språket"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Sara menar att varje människa påverkas av normer, alltså regler om hur man ska vara som ingen har skrivit ner.",
-    "explanationJa": "サラによると、{規範|きはん}とは、どうふるまうべきかについての{書|か}かれていない{決|き}まりです。"
+    "correctIndex": 0,
+    "explanationSv": "Och det finns ekonomiska saker, som hyra och jobb.",
+    "explanationJa": "{家賃|やちん}や{仕事|しごと}は{経済的|けいざいてき}なことです。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "promptSv": "Vad är, enligt Ali, exempel på institutioner?",
-    "options": [
-     "Familjen och vännerna",
-     "Kenji och Sara",
-     "Skolan och polisen",
-     "Tidningar och böcker"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Skolan och polisen är exempel på institutioner som finns för att samhället ska fungera.",
-    "explanationJa": "{学校|がっこう}と{警察|けいさつ}が、{社会|しゃかい}の{機関|きかん}の{例|れい}として{挙|あ}げられています。"
+    "statementSv": "Karin säger att man måste välja ett land.",
+    "correct": false,
+    "explanationSv": "– Man behöver inte välja, säger Karin.",
+    "explanationJa": "{選|えら}ぶ{必要|ひつよう}はないとカリンは{言|い}います。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "inference",
-    "statementSv": "Kenji tycker att hans identitet inte har förändrats alls i Sverige.",
-    "correct": false,
-    "explanationSv": "Han känner sig japansk, men efter ett år i Uppsala också lite svensk.",
-    "explanationJa": "ケンジは{日本人|にほんじん}だと{感|かん}じていますが、ウプサラで{一年|いちねん}{過|す}ごして、{少|すこ}しスウェーデン{人|じん}のようにも{感|かん}じています。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q5",
-    "focus": "detail",
-    "statementSv": "Karin säger att det inte finns något enkelt svar på frågan.",
+    "statementSv": "Kenji känner sig hemma både i Japan och i Sverige.",
     "correct": true,
-    "explanationSv": "Till sist säger Karin att det inte finns något enkelt svar.",
-    "explanationJa": "カリンは{最後|さいご}に、{簡単|かんたん}な{答|こた}えはないと{言|い}っています。"
+    "explanationSv": "Han känner sig som hemma i två länder.",
+    "explanationJa": "ケンジは{二|ふた}つの{国|くに}で{家|いえ}にいるように{感|かん}じています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om individen och samhället i Sverige och i Japan.",
+  "scenarioSv": "Ni pratar om att bo i ett nytt land.",
   "discussionPoints": [
-   "Vilka normer i Sverige var nya för dig?",
-   "Vilka värderingar är viktiga för dig?",
-   "Hur har din identitet påverkats av att du lär dig svenska?",
-   "Vilka aktörer och organisationer påverkar ditt liv som student?"
+   "Har din identitet ändrats sedan du kom hit?",
+   "Vilka kulturella skillnader märker du mest?",
+   "Vilka sociala och ekonomiska saker är svåra för nya i ett land?"
   ]
  },
  "standard": 2

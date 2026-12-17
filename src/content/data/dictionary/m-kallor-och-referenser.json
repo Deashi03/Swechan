@@ -241,6 +241,14 @@
       {
        "sv": "Boken börjar med ett citat av en känd författare.",
        "ja": "その{本|ほん}は、{有名|ゆうめい}な{作家|さっか}の{言葉|ことば}の{引用|いんよう}で{始|はじ}まります。"
+      },
+      {
+       "sv": "Hon har ett citat från sin mormor på väggen.",
+       "ja": "{彼女|かのじょ}は{祖母|そぼ}の{言葉|ことば}を{壁|かべ}に{貼|は}っています。"
+      },
+      {
+       "sv": "Citatet ska stå inom citattecken.",
+       "ja": "{引用文|いんようぶん}は{引用符|いんようふ}で{囲|かこ}まなければなりません。"
       }
      ],
      "tags": [
@@ -288,6 +296,10 @@
       {
        "sv": "Tidningen citerade politikern fel.",
        "ja": "その{新聞|しんぶん}は{政治家|せいじか}の{言葉|ことば}を{間違|まちが}って{引用|いんよう}しました。"
+      },
+      {
+       "sv": "Får jag citera dig i min text?",
+       "ja": "あなたの{言葉|ことば}を{私|わたし}の{文章|ぶんしょう}で{引用|いんよう}してもいいですか。"
       }
      ],
      "explanation": {
@@ -472,8 +484,8 @@
      "concept": false,
      "examples": [
       {
-       "sv": "Efter citatet står en hänvisning: (Berg 2020, s. 14).",
-       "ja": "{引用|いんよう}のあとに「(Berg 2020, s. 14)」という{出典|しゅってん}の{表示|ひょうじ}があります。"
+       "sv": "Efter meningen från boken står en hänvisning: (Berg 2020, s. 14).",
+       "ja": "{本|ほん}から{取|と}った{文|ぶん}のあとに「(Berg 2020, s. 14)」という{出典|しゅってん}の{表示|ひょうじ}があります。"
       },
       {
        "sv": "Texten saknar hänvisningar, så man vet inte var uppgifterna kommer ifrån.",
@@ -481,16 +493,16 @@
       }
      ],
      "explanation": {
-      "sv": "En hänvisning är oftast kort. Den kan stå inom parentes i texten, med författarens namn och året, eller längst ner på sidan. Läsaren kan sedan hitta hela uppgiften om källan i listan över källor sist i texten.",
-      "ja": "「hänvisning」はたいてい{短|みじか}いものです。{本文|ほんぶん}の{中|なか}にかっこで{著者名|ちょしゃめい}と{年|ねん}を{書|か}くか、ページのいちばん{下|した}に{書|か}きます。{読者|どくしゃ}は、{文章|ぶんしょう}の{最後|さいご}にある{参考文献|さんこうぶんけん}の{一覧|いちらん}で、その{情報源|じょうほうげん}の{詳|くわ}しい{情報|じょうほう}を{見|み}つけられます。"
+      "sv": "En hänvisning är oftast kort. Den kan stå inom parentes i texten, med namnet på den som skrev boken och året, eller längst ner på sidan. Läsaren kan sedan hitta hela uppgiften om boken eller artikeln i listan sist i texten.",
+      "ja": "「hänvisning」はたいてい{短|みじか}いものです。{本文|ほんぶん}の{中|なか}にかっこで{著者名|ちょしゃめい}と{年|ねん}を{書|か}くか、ページのいちばん{下|した}に{書|か}きます。{読者|どくしゃ}は、{文章|ぶんしょう}の{最後|さいご}にある{参考文献|さんこうぶんけん}の{一覧|いちらん}で、その{本|ほん}や{記事|きじ}の{詳|くわ}しい{情報|じょうほう}を{見|み}つけられます。"
      },
      "collocations": [
       "en hänvisning till en källa",
       "med hänvisning till något"
      ],
      "usageNote": {
-      "sv": "Hänvisning är substantivet till hänvisa. En referens är ofta både hänvisningen i texten och den fulla uppgiften i listan över källor sist i texten.",
-      "ja": "「hänvisning」は「hänvisa（{参照|さんしょう}させる）」の{名詞|めいし}です。「referens」は、{本文|ほんぶん}の{中|なか}の{表示|ひょうじ}と、{文章|ぶんしょう}の{最後|さいご}の{参考文献一覧|さんこうぶんけんいちらん}にある{完全|かんぜん}な{情報|じょうほう}の{両方|りょうほう}を{指|さ}すことが{多|おお}いです。"
+      "sv": "Man skriver en kort hänvisning i texten och hela uppgiften i en lista sist i texten.",
+      "ja": "{本文|ほんぶん}の{中|なか}には{短|みじか}い「hänvisning」を{書|か}き、{完全|かんぜん}な{情報|じょうほう}は{文章|ぶんしょう}の{最後|さいご}の{一覧|いちらん}に{書|か}きます。"
      },
      "tags": [
       "utbildning",
@@ -499,7 +511,17 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "synonyms": [
+      {
+       "senseId": "s.hänvisa.2",
+       "relation": "related"
+      },
+      {
+       "senseId": "s.referens.2",
+       "relation": "related"
+      }
+     ]
     }
    ],
    "senseInventory": {
@@ -645,7 +667,7 @@
      ],
      "explanation": {
       "sv": "Det är inte tillåtet att lämna in ett plagiat. Det räknas som plagiat om man kopierar text och inte skriver var den kommer ifrån, även om det bara är några meningar. Universiteten använder datorer för att hitta plagiat. Den som lämnar in ett plagiat kan få lämna universitetet en tid.",
-      "ja": "「plagiat」は{不正行為|ふせいこうい}です。どこから{来|き}たかを{書|か}かずに{文章|ぶんしょう}を{写|うつ}すと、たとえ{数文|すうぶん}だけでも{盗用|とうよう}とみなされます。{大学|だいがく}は{盗用|とうよう}を{見|み}つけるためにコンピューターを{使|つか}っています。{盗用|とうよう}した{文章|ぶんしょう}を{提出|ていしゅつ}すると、しばらく{大学|だいがく}に{来|こ}られなくなることがあります。"
+      "ja": "「plagiat」は{不正行為|ふせいこうい}です。どこから{取|と}ったかを{書|か}かずに{文章|ぶんしょう}を{写|うつ}すと、たとえ{数文|すうぶん}だけでも{盗用|とうよう}とみなされます。{大学|だいがく}は{盗用|とうよう}を{見|み}つけるためにコンピューターを{使|つか}っています。{盗用|とうよう}した{文章|ぶんしょう}を{提出|ていしゅつ}すると、しばらく{大学|だいがく}に{来|こ}られなくなることがあります。"
      },
      "collocations": [
       "lämna in ett plagiat",
@@ -710,7 +732,7 @@
       }
      ],
      "explanation": {
-      "sv": "Att plagiera är att använda någon annans arbete utan att säga var det kommer ifrån. Man kan plagiera en text, en bild eller en idé. Det är inte samma sak som att citera, eftersom man då visar vem som har skrivit texten.",
+      "sv": "Att plagiera är att använda någon annans arbete utan att säga var det kommer ifrån. Man kan plagiera en text, en bild eller en idé. Om man visar vem som har skrivit texten, är det inte att plagiera.",
       "ja": "「plagiera」は、{出所|でどころ}を{言|い}わずにほかの{人|ひと}の{仕事|しごと}を{使|つか}うことです。{文章|ぶんしょう}、{画像|がぞう}、{考|かんが}えを{盗用|とうよう}することがあります。{引用|いんよう}とは{違|ちが}います。{引用|いんよう}では、{誰|だれ}が{書|か}いたかを{示|しめ}すからです。"
      },
      "frame": {

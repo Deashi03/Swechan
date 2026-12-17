@@ -374,7 +374,8 @@ export function checkContract(m, c, ctx) {
       else for (const k of typography(t)) err('TEXT', `${e.id}: ${k}: ${t.slice(0, 60)}`);
     });
   }
-  if (on('K10') && motion >= (R.K10.minWords ?? 3) && motionAnim / motion < (R.K10.minShare ?? 0.6)) {
+  // a waiver names the module and the reason (quality/contract.json, K10.waivers)
+  if (on('K10') && !R.K10.waivers?.[m.id] && motion >= (R.K10.minWords ?? 3) && motionAnim / motion < (R.K10.minShare ?? 0.6)) {
     err('K10', `${motionAnim} av ${motion} verb och processord har animation; kravet är minst ${Math.round((R.K10.minShare ?? 0.6) * 100)} %`);
   }
   if (on('K9')) {

@@ -1,6 +1,6 @@
 {
  "id": "m.svarstid-och-fordrojning",
- "contentVersion": 3,
+ "contentVersion": 4,
  "updatedAt": "2026-12-17",
  "titleSv": "Svarstid och fördröjning",
  "titleJa": "{応答時間|おうとうじかん}と{遅延|ちえん}",
@@ -63,8 +63,8 @@
  "reading": {
   "titleSv": "När det hackar på nätet",
   "paragraphs": [
-   "Bandbredd säger hur mycket data som får plats i uppkopplingen. Men för många saker är något annat lika viktigt: svarstiden. Svarstiden är den tid det tar för data att gå från din dator till en annan dator och tillbaka. Den mäts i millisekunder. En millisekund är en tusendels sekund.",
-   "När man streamar en film spelar svarstiden inte så stor roll, eftersom filmen hämtar data lite i förväg. Men om uppkopplingen är för långsam räcker det inte. Då buffrar filmen: bilden stannar, och filmen hämtar mer data innan den kan fortsätta.",
+   "Bandbredd säger hur mycket information som får plats i uppkopplingen. Men för många saker är något annat lika viktigt: svarstiden. Svarstiden är den tid det tar för information att gå från din dator till en annan dator och tillbaka. Den mäts i millisekunder. En millisekund är en tusendels sekund.",
+   "När man streamar en film spelar svarstiden inte så stor roll, eftersom filmen hämtar information lite i förväg. Men om uppkopplingen är för långsam räcker det inte. Då buffrar filmen: bilden stannar, och filmen hämtar mer information innan den kan fortsätta.",
    "I ett videosamtal är det annorlunda. Där måste ljud och bild komma fram i realtid, alltså nästan i samma stund som någon pratar. Om datapaket försvinner på vägen hackar bilden, och man hör bara vartannat ord. Om svarstiden är lång blir det en fördröjning. Då är det lätt att två personer börjar prata samtidigt.",
    "Många datorspel behöver också kort svarstid. Om du trycker på en knapp och det tar en stund innan något händer, kan du förlora. Därför vill många spelare ha en svarstid på bara några tiotal millisekunder.",
    "Ibland ligger problemet inte hemma. En tjänst på nätet kan vara överbelastad när för många använder den samtidigt, till exempel när en stor match visas på nätet. Då blir det segt för alla, hur bra uppkoppling man än har hemma."
@@ -91,14 +91,14 @@
     "focus": "detail",
     "statementSv": "När man streamar en film är svarstiden det viktigaste.",
     "correct": false,
-    "explanationSv": "När man streamar en film spelar svarstiden inte så stor roll, eftersom filmen hämtar data lite i förväg.",
+    "explanationSv": "När man streamar en film spelar svarstiden inte så stor roll, eftersom filmen hämtar information lite i förväg.",
     "explanationJa": "{映画|えいが}は{少|すこ}し{先|さき}にデータを{読|よ}み{込|こ}むので、ストリーミングでは{応答時間|おうとうじかん}はそれほど{重要|じゅうよう}ではありません。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vilket ord passar? ”Bilden stannar, och filmen hämtar mer data. Filmen …”",
+    "promptSv": "Vilket ord passar? ”Bilden stannar, och filmen hämtar mer information. Filmen …”",
     "options": [
      "streamar",
      "mäter",
@@ -106,7 +106,7 @@
      "svarar"
     ],
     "correctIndex": 2,
-    "explanationSv": "Då buffrar filmen: bilden stannar, och filmen hämtar mer data innan den kan fortsätta.",
+    "explanationSv": "Då buffrar filmen: bilden stannar, och filmen hämtar mer information innan den kan fortsätta.",
     "explanationJa": "{画面|がめん}が{止|と}まってデータを{読|よ}み{込|こ}むことを「buffra」と{言|い}います。"
    },
    {
@@ -126,7 +126,7 @@
     "options": [
      "Svarstiden blir alltid kortare",
      "Datorspel stänger av nätet",
-     "Filmen hämtar för lite data",
+     "Filmen hämtar för lite information",
      "Tjänsten kan bli överbelastad"
     ],
     "correctIndex": 3,

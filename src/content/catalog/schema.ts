@@ -31,8 +31,9 @@ export const CatalogModule = z.object({
   titleSv: z.string().min(1),
   titleJa: z.string().min(1).nullable(),
   status: CatalogModuleStatus,
-  /** 15–20; 10 for the ten-word modules of new subjects (catalogue v2, docs/TRACKS_PLAN.md). */
-  targetWordCount: z.number().int().min(10).max(20).refine((n) => n === 10 || n >= 15, 'targetWordCount är 10 (tiomodul) eller 15–20'),
+  /** 15–20; 10 for the ten-word modules of new subjects (catalogue v2, docs/TRACKS_PLAN.md); 5 for the five-word
+   *  modules of Studiesvenska (etapp 11c, only in a path with `moduleWords: 5`, tested in catalog.test.ts). */
+  targetWordCount: z.number().int().min(5).max(20).refine((n) => n === 5 || n === 10 || n >= 15, 'targetWordCount är 5 (femordsmodul i Studiesvenska), 10 (tiomodul) eller 15–20'),
 });
 export type CatalogModule = z.infer<typeof CatalogModule>;
 

@@ -112,7 +112,7 @@ export function SystemScreen({ id }: { id: SystemId }) {
   if (!path || !done) return <p className="muted">Laddar …</p>;
   const sys = path.systems.find((s) => s.id === id)!;
   const repo = getContent();
-  // Etapp 11: Universitetssvenska is shown as its paths (Studiesvenska, STEM, Humaniora, Samhälle), each with its own courses.
+  // Etapp 11: Universitetssvenska is shown as its paths (Grundsvenska, STEM, Humaniora, Samhälle), each with its own courses.
   const paths = id === 'universitet' ? path.studyPaths : [];
   const focus = id === 'universitet' ? settings.focusPath : null;
   const focusTitle = focus ? paths.find((p) => p.id === focus)?.titleSv : undefined;
@@ -206,7 +206,7 @@ function FocusSheet({ path, current, onClose }: { path: TrackPath; current: stri
   return (
     <BottomSheet title="Fokus" onClose={onClose}>
       <div className="stack focus-sheet">
-        <p className="small" style={{ margin: 0 }}>Välj stigen du ska läsa. Den får två av tre universitetsdagar, och den tredje dagen kommer modulen som står på tur i den vanliga ordningen. Studiesvenska behåller sina dagar.</p>
+        <p className="small" style={{ margin: 0 }}>Välj stigen du ska läsa. Den får två av tre universitetsdagar, och den tredje dagen kommer modulen som står på tur i den vanliga ordningen. Grundsvenska behåller sina dagar.</p>
         <Ja as="p" className="xsmall muted" text="{選|えら}んだ{道|みち}が{大学|だいがく}の{日|ひ}の3{分|ぶん}の2になります。" />
         <ul className="list" role="radiogroup" aria-label="Fokus">
           {[null, ...options.map((p) => p.id)].map((t) => {

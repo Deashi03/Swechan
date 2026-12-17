@@ -1,22 +1,23 @@
 {
  "id": "m.kunskap-och-formaga",
- "contentVersion": 1,
- "updatedAt": "2026-12-12",
+ "contentVersion": 3,
+ "updatedAt": "2026-12-17",
  "titleSv": "Kunskap och förmåga",
  "titleJa": "{知識|ちしき}と{能力|のうりょく}",
- "descriptionSv": "Hur man talar och skriver om sitt eget lärande: skillnaden mellan det man vet, det man kan göra och det man har varit med om, hur teori och praktik hänger ihop och hur man beskriver vad man har förstått.",
- "descriptionJa": "{自分|じぶん}の{学|まな}びについて{話|はな}したり{書|か}いたりする{方法|ほうほう}を{学|まな}びます。{知|し}っていること、できること、{経験|けいけん}したことの{違|ちが}い、{理論|りろん}と{実践|じっせん}のつながり、そして{自分|じぶん}が{理解|りかい}したことの{表|あらわ}し{方|かた}がわかります。",
- "categoryId": "R08-A07-T04",
+ "descriptionSv": "Du lär dig berätta vad du kan och vad du har varit med om, och beskriva hur du upplevde det.",
+ "descriptionJa": "{自分|じぶん}が{学|まな}んだことについて{話|はな}す{方法|ほうほう}を{学|まな}びます。{知識|ちしき}と{能力|のうりょく}、{経験|けいけん}と{体験|たいけん}、そして{何|なに}かをどう{感|かん}じるかについて{言|い}えるようになります。",
+ "categoryId": "R08-A07-T08",
  "tags": [
   "universitet",
   "undervisning"
  ],
  "level": "B1",
  "prerequisites": [
-  "m.lasa-kurslitteratur"
+  "m.skumma-och-fordjupa"
  ],
  "related": [],
  "recommendedOrder": 4894,
+ "practiceRounds": 2,
  "words": [
   {
    "senseId": "s.kunskap.1",
@@ -37,110 +38,72 @@
   {
    "senseId": "s.uppleva.2",
    "active": true
-  },
-  {
-   "senseId": "s.praktik.2",
-   "active": true
-  },
-  {
-   "senseId": "s.praktisk.2",
-   "active": true
-  },
-  {
-   "senseId": "s.förståelse.2",
-   "active": true
-  },
-  {
-   "senseId": "s.insikt.1",
-   "active": true
-  },
-  {
-   "senseId": "s.medveten.1",
-   "active": true
   }
  ],
  "reading": {
   "titleSv": "Vad har jag lärt mig?",
   "paragraphs": [
-   "Efter fem veckor ska Kenji skriva en kort text om vad han har lärt sig på kursen. Karin vill veta både vilka kunskaper han har fått och vilka förmågor som har blivit bättre.",
-   "Kenji har lång erfarenhet av att läsa på japanska, men att läsa vetenskapliga texter på svenska var en ny upplevelse. Först upplevde han texterna som mycket svåra. Han förstod orden, men inte vad forskarna ville säga.",
-   "Kursen hade både teori och praktik. I en praktisk del av kursen fick studenterna själva göra en liten undersökning. Då fick Kenji en bättre förståelse av vad en metod är.",
-   "Men den viktigaste insikten var en annan: man lär sig mycket av att diskutera med andra. I Japan var Kenji ofta tyst på lektionerna. Nu är han medveten om att hans tankar också är viktiga för gruppen.",
-   "Karin skriver tillbaka: – Det märks att du har tänkt mycket. Bra jobbat!"
+   "Terminen är snart slut. Karin ber alla att skriva en kort text om vad de har lärt sig. Kenji tänker länge.",
+   "Han har fått mycket kunskap om Sverige: om historia, fester och samhället. Men han har också fått en ny förmåga. Han kan prata med människor på svenska utan att vara rädd.",
+   "Den största upplevelsen var midsommar hos en svensk familj. Det var en erfarenhet som han aldrig glömmer. – Jag upplever att jag har blivit en ny person i år, skriver han."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad vill Karin veta?",
+    "promptSv": "Vad ber Karin alla att göra?",
     "options": [
-     "Hur många böcker Kenji har läst",
-     "Vad Kenji ska göra i sommar",
-     "Vilka som var med i hans grupp",
-     "Vilka kunskaper och förmågor Kenji har fått"
+     "Skriva en kort text om vad de har lärt sig",
+     "Läsa en bok",
+     "Hålla ett tal",
+     "Göra ett prov"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Karin vill veta både vilka kunskaper han har fått och vilka förmågor som har blivit bättre.",
-    "explanationJa": "カリンは、ケンジがどんな{知識|ちしき}を{得|え}て、どんな{能力|のうりょく}が{伸|の}びたかを{知|し}りたいと{思|おも}っています。"
+    "correctIndex": 0,
+    "explanationSv": "Karin ber alla att skriva en kort text om vad de har lärt sig.",
+    "explanationJa": "{学|まな}んだことについて{短|みじか}い{文章|ぶんしょう}を{書|か}くように{頼|たの}みます。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad var en ny upplevelse för Kenji?",
+    "focus": "usage",
+    "promptSv": "Vilken ny förmåga har Kenji fått?",
     "options": [
-     "Att läsa på japanska",
-     "Att läsa vetenskapliga texter på svenska",
-     "Att bo i Uppsala",
-     "Att skriva mejl till läraren"
+     "Han kan prata svenska utan att vara rädd",
+     "Han kan laga svensk mat",
+     "Han kan köra bil",
+     "Han kan sjunga"
     ],
-    "correctIndex": 1,
-    "explanationSv": "… men att läsa vetenskapliga texter på svenska var en ny upplevelse.",
-    "explanationJa": "スウェーデン{語|ご}で{学術的|がくじゅつてき}な{文章|ぶんしょう}を{読|よ}むことが、{新|あたら}しい{体験|たいけん}でした。"
+    "correctIndex": 0,
+    "explanationSv": "Han kan prata med människor på svenska utan att vara rädd.",
+    "explanationJa": "こわがらずにスウェーデン{語|ご}で{人|ひと}と{話|はな}せます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Vad gav Kenji en bättre förståelse av vad en metod är?",
-    "options": [
-     "Att läsa en bok om metoder",
-     "En föreläsning av Karin",
-     "Att prata med Sara",
-     "Att själv göra en liten undersökning"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "I en praktisk del av kursen fick studenterna själva göra en liten undersökning.",
-    "explanationJa": "{自分|じぶん}で{小|ちい}さな{調査|ちょうさ}をしたことで、{方法|ほうほう}とは{何|なに}かがよくわかりました。"
+    "focus": "detail",
+    "statementSv": "Den största upplevelsen var midsommar.",
+    "correct": true,
+    "explanationSv": "Den största upplevelsen var midsommar hos en svensk familj.",
+    "explanationJa": "いちばん{大|おお}きな{体験|たいけん}は、スウェーデン{人|じん}の{家族|かぞく}の{家|いえ}で{過|す}ごした{夏至祭|げしさい}でした。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Kenji förstod genast vad forskarna ville säga.",
-    "correct": false,
-    "explanationSv": "Han förstod orden, men inte vad forskarna ville säga.",
-    "explanationJa": "{言葉|ことば}はわかりましたが、{研究者|けんきゅうしゃ}が{言|い}いたいことはわかりませんでした。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q5",
     "focus": "inference",
-    "statementSv": "Kenji vet nu att det är bra om han säger vad han tänker i gruppen.",
-    "correct": true,
-    "explanationSv": "Nu är han medveten om att hans tankar också är viktiga för gruppen.",
-    "explanationJa": "{自分|じぶん}の{考|かんが}えもグループにとって{大切|たいせつ}だと{気|き}づいています。"
+    "statementSv": "Kenji tycker att han inte har ändrats.",
+    "correct": false,
+    "explanationSv": "– Jag upplever att jag har blivit en ny person i år, skriver han.",
+    "explanationJa": "{今年|ことし}、{新|あたら}しい{自分|じぶん}になったと{感|かん}じています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om vad man lär sig när man studerar.",
+  "scenarioSv": "Ni pratar om vad ni har lärt er det senaste året.",
   "discussionPoints": [
-   "Vilken förmåga vill du bli bättre på?",
-   "Vad är skillnaden mellan kunskap och erfarenhet?",
-   "Har du fått någon viktig insikt när du har studerat?",
-   "Lär du dig bäst av teori eller av praktik?"
+   "Vilken kunskap har du fått som du är glad för?",
+   "Vilken erfarenhet har lärt dig mest?",
+   "Hur upplever du att bo i Sverige?"
   ]
  },
  "standard": 2

@@ -1,6 +1,6 @@
 {
  "id": "m.villkor-och-jamforelser",
- "contentVersion": 13,
+ "contentVersion": 14,
  "updatedAt": "2026-12-17",
  "titleSv": "Datatyper och villkor i koden",
  "titleJa": "コードのデータ{型|がた}と{条件|じょうけん}",
@@ -66,7 +66,7 @@
    "I koden har varje värde en datatyp. Datatypen säger vilken sorts värde det är och vad datorn kan göra med det. Talet 42 är ett heltal. Talet 3,5 är ett decimaltal, eftersom det har siffror efter kommat. I de flesta programmeringsspråk skriver man 3.5 med en prick i stället för ett komma.",
    "Text kallas en sträng. En sträng är en rad av tecken: bokstäver, siffror, mellanslag och andra tecken. Namnet Kenji är en sträng med fem tecken. Även siffror kan vara en sträng, och då kan datorn inte räkna med dem.",
    "En variabel kan ändras, men ibland behöver man ett värde som aldrig ändras. Det kallas en konstant. Antalet dagar i en vecka är ett bra exempel: det är alltid sju. Datorn lagrar både variabler och konstanter i sitt minne medan koden körs.",
-   "Koden måste ofta välja vad den ska göra. Då använder man en villkorssats. Den kontrollerar ett villkor, till exempel om en person är minst 18 år. Om villkoret är uppfyllt gör datorn en sak. Annars gör den något annat.",
+   "Koden måste ofta välja vad den ska göra. Då använder man en villkorssats. Den kontrollerar ett villkor, till exempel om en person är minst 18 år. Om det är uppfyllt gör datorn en sak. Annars gör den något annat.",
    "Få programmerare skriver all kod själva. Ofta bygger de en app eller en webbplats på ett ramverk. Ett ramverk är färdig kod som ger delar och regler, så att man inte behöver börja från början. Man sparar tid, men man måste följa ramverkets sätt att arbeta."
   ],
   "questions": [
@@ -113,7 +113,7 @@
     "kind": "truefalse",
     "id": "q4",
     "focus": "inference",
-    "statementSv": "Om en person är 16 år och villkoret är ”minst 18 år”, gör datorn det som står efter annars.",
+    "statementSv": "Om en person är 16 år och koden kontrollerar om personen är minst 18 år, gör datorn det som står efter annars.",
     "correct": true,
     "explanationSv": "Annars gör den något annat.",
     "explanationJa": "16{歳|さい}では「18{歳|さい}{以上|いじょう}」という{条件|じょうけん}が{満|み}たされないので、コンピューターは「annars（そうでなければ）」の{部分|ぶぶん}を{実行|じっこう}します。"

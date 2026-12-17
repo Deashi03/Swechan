@@ -56,10 +56,11 @@ describe('the Grundkurs ten-word modules (etapp 6)', () => {
     for (const m of repo.modules) expect(places, m.id).toContain(m.id);
   });
 
-  it('has 246 ten-word modules in Universitetsord besides the 28 in Studiesvenska', () => {
+  it('has 246 ten-word modules in Universitetsord; Grundsvenska (earlier 28 ten-word modules) has 56 five-word modules since etapp 11c', () => {
     // Vardag 1 (etapp 7) adds 209 ten-word modules and 65 in Kompissvenska and Småord & sambandsord to Vardagssvenska;
     // etapp 10 (1.13) adds Fortsättning 274 and Fördjupning 541 to Universitetsord, Vardag 2 274, Vardag 3 274 and Vardag 4 213
     const ten = getContent().modules.filter((m) => m.words.length === 10);
-    expect(ten.length).toBe(246 + 28 + 209 + 65 + 274 + 541 + 274 + 274 + 213);
+    expect(ten.length).toBe(246 + 209 + 65 + 274 + 541 + 274 + 274 + 213);
+    expect(getContent().modules.filter((m) => m.words.length === 5).length).toBe(56);
   });
 });
