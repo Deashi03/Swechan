@@ -1,19 +1,21 @@
 {
  "id": "m.hantverkstekniker",
  "contentVersion": 7,
- "updatedAt": "2026-12-13",
- "titleSv": "Hantverkstekniker",
- "titleJa": "{手仕事|てしごと}の{技術|ぎじゅつ}",
- "descriptionSv": "Hur man lär sig ett hantverk: vägen från lärling till gesäll och mästare, skillnaden mellan hantverk, konsthantverk och hemslöjd och hur man talar om handgjorda saker, kurser och återbruk.",
- "descriptionJa": "{手仕事|てしごと}の{身|み}につけ{方|かた}：{見習|みなら}いから{一人前|いちにんまえ}の{職人|しょくにん}、そして{親方|おやかた}になるまでの{道|みち}、「hantverk」「konsthantverk」「hemslöjd」の{違|ちが}い、そして{手作|てづく}りの{品|しな}、コース、リユースについての{話|はな}し{方|かた}を{学|まな}びます。",
+ "updatedAt": "2026-12-17",
+ "titleSv": "Slöjd och konsthantverk",
+ "titleJa": "{手工芸|しゅこうげい}と{美術工芸|びじゅつこうげい}",
+ "descriptionSv": "Lär dig berätta om hantverk och konst som du gör på fritiden, och förstå hur hantverkare lär sig sitt yrke.",
+ "descriptionJa": "{趣味|しゅみ}でする{手工芸|しゅこうげい}や{絵|え}について{話|はな}し、{職人|しょくにん}がどのように{仕事|しごと}を{身|み}につけるかがわかるようになります。",
  "categoryId": "R08-A03-T03",
  "tags": [
-  "hantverk",
-  "konst",
-  "utbildning"
+  "vardag",
+  "fritid",
+  "hantverk"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.abstrakt-maleri"
+ ],
  "related": [],
  "recommendedOrder": 4510.7038999999995,
  "words": [
@@ -59,87 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Från lärling till mästare",
+  "titleSv": "Johans kreativa höst",
   "paragraphs": [
-   "Elin är lärling hos en smed i Jämtland. Mästaren Anders har arbetat med hantverk i fyrtio år och har haft många lärlingar.",
-   "Elin står vid arbetsbänken från sju på morgonen. Hon lär sig en metod i taget, och Anders visar henne hur hon ska hålla verktygen. – Man blir inte gesäll på ett år, säger han.",
-   "Efter några år ska Elin göra sitt gesällprov. Hon ska smida en grind, och tre erfarna hantverkare ska bedöma den. Om hon klarar provet får hon ett gesällbrev.",
-   "På helgerna säljer Elin konsthantverk och hemslöjd på en marknad. Allt är handgjort, och varje ljusstake är unik. – Folk vill ha något annat än massproduktion, säger hon.",
-   "Elin håller också kurser för nybörjare på ett studieförbund. Där slöjdar deltagarna av återbruk, till exempel gamla verktyg och skrot. Många vill lära sig gamla traditioner, men också tänka nytt."
+   "Johan arbetar på kontor, men på fritiden vill han göra saker med händerna. I skolan tyckte han om att slöjda, och nu har han börjat igen. I höstas gick han på en kurs i en butik som säljer hemslöjd. Där lärde han sig göra en skål av trä.",
+   "Kursledaren, Elin, är snickare. Hon berättar att hon gjorde en stol som gesällprov när hon var ung. – Fem erfarna snickare tittade på varje del, säger hon. Det var den svåraste dagen i mitt liv.",
+   "På kvällarna går Johan också på en målarkurs. Första veckan målar de ett stilleben med äpplen, en flaska och en blå skål. Andra veckan poserar en modell, och de målar henne. När Johans första tavla är torr stryker han på fernissa.",
+   "I oktober reser Johan till Småland och besöker ett glasbruk. Han tittar på när de gör glas för hand. I butiken finns mycket konsthantverk, och han köper ett litet fat i grönt glas.",
+   "Hemma sätter han upp en tavelkrok och hänger upp sin tavla. Från fönstret ser han grannens nya hus med platt tak. – Det ska jag måla nästa gång, tänker han."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hos vem är Elin lärling?",
+    "promptSv": "Vad lärde sig Johan på kursen i hemslöjdsbutiken?",
     "options": [
-     "Hos en keramiker",
-     "Hos en skulptör",
-     "Hos en glasblåsare",
-     "Hos en smed"
+     "Att göra en skål av trä",
+     "Att måla med oljefärg",
+     "Att göra glas",
+     "Att sy en mössa"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Elin är lärling hos en smed i Jämtland.",
-    "explanationJa": "{鍛冶屋|かじや}のところで{見習|みなら}いをしています。"
+    "correctIndex": 0,
+    "explanationSv": "Där lärde han sig göra en skål av trä.",
+    "explanationJa": "{民芸品|みんげいひん}の{店|みせ}の{講座|こうざ}で、{木|き}の{器|うつわ}の{作|つく}り{方|かた}を{習|なら}いました。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad ska Elin göra som gesällprov?",
-    "options": [
-     "Sy en tröja",
-     "Dreja en skål",
-     "Snida en dalahäst",
-     "Smida en grind"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Hon ska smida en grind, och tre erfarna hantverkare ska bedöma den.",
-    "explanationJa": "{門|もん}を{鍛造|たんぞう}します。"
+    "focus": "inference",
+    "statementSv": "Elin tyckte att gesällprovet var lätt.",
+    "correct": false,
+    "explanationSv": "Det var den svåraste dagen i mitt liv.",
+    "explanationJa": "エリンは「{人生|じんせい}でいちばん{大変|たいへん}な{日|ひ}だった」と{言|い}っています。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad får Elin om hon klarar provet?",
+    "focus": "usage",
+    "promptSv": "Vad gör modellen när hon poserar?",
     "options": [
-     "En ny verkstad",
-     "Ett pris på marknaden",
-     "En plats på ett studieförbund",
-     "Ett gesällbrev"
+     "Hon målar en tavla.",
+     "Hon visar hur man gör glas.",
+     "Hon sitter eller står stilla så att de kan måla henne.",
+     "Hon säljer konsthantverk."
     ],
-    "correctIndex": 3,
-    "explanationSv": "Om hon klarar provet får hon ett gesällbrev.",
-    "explanationJa": "{合格|ごうかく}すると{職人|しょくにん}{資格|しかく}{証|しょう}がもらえます。"
+    "correctIndex": 2,
+    "explanationSv": "Andra veckan poserar en modell, och de målar henne.",
+    "explanationJa": "「posera」は、{絵|え}を{描|か}いてもらうために、{決|き}まった{姿勢|しせい}をとることです。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "inference",
-    "statementSv": "Alla ljusstakar som Elin säljer ser exakt likadana ut.",
-    "correct": false,
-    "explanationSv": "Allt är handgjort, och varje ljusstake är unik.",
-    "explanationJa": "{手作|てづく}りなので、{一|ひと}つ{一|ひと}つ{違|ちが}います。"
+    "focus": "detail",
+    "promptSv": "Vad köper Johan på glasbruket?",
+    "options": [
+     "En blå skål",
+     "En tavla",
+     "Ett litet fat i grönt glas",
+     "En flaska"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "I butiken finns mycket konsthantverk, och han köper ett litet fat i grönt glas.",
+    "explanationJa": "{緑|みどり}のガラスの{小|ちい}さなお{皿|さら}を{買|か}います。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "detail",
-    "statementSv": "På Elins kurser använder deltagarna gamla saker som material.",
+    "focus": "inference",
+    "statementSv": "Johan vill fortsätta måla.",
     "correct": true,
-    "explanationSv": "Där slöjdar deltagarna av återbruk, till exempel gamla verktyg och skrot.",
-    "explanationJa": "{古|ふる}い{道具|どうぐ}やスクラップを{材料|ざいりょう}にします。"
+    "explanationSv": "– Det ska jag måla nästa gång, tänker han.",
+    "explanationJa": "「{次|つぎ}はあれを{描|か}こう」と{思|おも}っているので、まだ{描|か}き{続|つづ}けたいのです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hantverk, utbildning och handgjorda saker.",
+  "scenarioSv": "Ni pratar om hantverk, konst och att göra saker med händerna.",
   "discussionPoints": [
-   "Vilket hantverk skulle du vilja lära dig av en mästare?",
-   "Köper du hellre handgjorda saker eller saker från massproduktion? Varför?",
-   "Vad slöjdade du i skolan?",
-   "Finns det en tradition med lärlingar och mästare i Japan som du känner till?"
+   "Vad tycker du om att göra med händerna?",
+   "Finns det hemslöjd eller konsthantverk som är typiskt för Japan?",
+   "Har du målat eller tecknat något? Vad?",
+   "Vilket hantverk skulle du vilja lära dig?"
   ]
  },
  "standard": 2
