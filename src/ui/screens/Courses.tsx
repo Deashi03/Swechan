@@ -92,10 +92,13 @@ function CourseRow({ path, systemId, pathId, done, opened }: { path: TrackPath; 
         const finished = n === ids.length;
         const state = finished ? 'klar' : c.id === current?.id ? 'pågår' : 'kommer';
         return (
-          <li key={c.id} className={`course-chip ${finished ? 'done' : c.id === current?.id ? 'current' : ''}`} aria-label={`${c.titleSv}: ${fmt(n)} av ${fmt(ids.length)} moduler, ${state}${opened.has(`course:${c.id}`) ? ', pokal' : ''}`}>
-            {finished && <span className="trophy-mini" aria-hidden><Icon name="trophy" size={14} /></span>}
-            <strong>{c.titleSv}</strong>
-            <span className="xsmall">{fmt(n)} av {fmt(ids.length)}</span>
+          <li key={c.id}>
+            {/* 1.17 (punkt 4): the chip looked like a button and did nothing; it opens the course as a stig. */}
+            <a className={`course-chip ${finished ? 'done' : c.id === current?.id ? 'current' : ''}`} href={href({ name: 'course', id: c.id })} aria-label={`${c.titleSv}: ${fmt(n)} av ${fmt(ids.length)} moduler, ${state}${opened.has(`course:${c.id}`) ? ', pokal' : ''}. Öppna kursen`}>
+              {finished && <span className="trophy-mini" aria-hidden><Icon name="trophy" size={14} /></span>}
+              <strong>{c.titleSv}</strong>
+              <span className="xsmall">{fmt(n)} av {fmt(ids.length)}</span>
+            </a>
           </li>
         );
       })}
@@ -315,6 +318,21 @@ export function PathScreen({ id, section }: { id: string; section?: string }) {
         {sp.courses !== false && <CourseRow path={path} systemId="universitet" pathId={id} done={done} opened={opened} />}
       </>} />
   );
+}
+
+/** 1.17 (punkt 4): a course of a system or a university path, drawn as a stig. */
+export function CourseScreen({ id }: { id: string }) {
+  const path = useTrackPath();
+  if (!path) return <PageSkeleton />;
+  const all = [...path.systems.flatMap((s) => path.coursesOf(s.id)), ...path.studyPaths.flatMap((p) => path.pathCourses(p.id))];
+  const c = all.find((x) => x.id === id);
+  if (!c) return <div className="stack"><p>Kursen finns inte.</p><a className="btn secondary" href={href({ name: 'explore' })}>Till Kurser</a></div>;
+  const ids = path.modulesOfCourse(c);
+  const sp = c.pathId ? path.studyPaths.find((p) => p.id === c.pathId) : undefined;
+  const back = sp ? sp.titleSv : path.systems.find((s) => s.id === c.systemId)?.titleSv ?? 'Kurser';
+  const art = sp ? path.pathSections(sp.id)[0]?.art ?? sp.id : path.systems.find((s) => s.id === c.systemId)?.tracks[0]?.areas[0]?.area ?? c.systemId;
+  const onBack = () => goBack(sp ? { name: 'studyPath', id: sp.id } : { name: 'system', id: c.systemId });
+  return <StigScreen path={path} back={back} onBack={onBack} title={c.titleSv} art={art} ids={ids} tone={sp?.id ?? c.systemId} />;
 }
 
 /** A whole stig: its header with the progress, and the drawn stig. */

@@ -25,7 +25,7 @@ import { startOnboarded, useSettings } from './hooks';
 import { ErrorBoundary } from './ErrorBoundary';
 import { prefetchAfterStart } from './prefetch';
 import { PairDrillScreen } from '../screens/PairDrill';
-import { PathScreen, SystemScreen, TrackScreen } from '../screens/Courses';
+import { CourseScreen, PathScreen, SystemScreen, TrackScreen } from '../screens/Courses';
 import { ChapterTalk, ChaptersScreen, RewardScreen } from '../screens/Rewards';
 import { isFocusRoute, navigate, useRoute, type Route } from './router';
 
@@ -50,6 +50,7 @@ function Screen({ route }: { route: Route }) {
     case 'welcome': return <WelcomeScreen />;
     case 'system': return <SystemScreen key={route.id} id={route.id} />;
     case 'track': return <TrackScreen key={`${route.system}/${route.track}`} system={route.system} track={route.track} />;
+    case 'course': return <CourseScreen key={route.id} id={route.id} />;
     case 'studyPath': return <PathScreen key={`${route.id}/${route.section ?? ''}`} id={route.id} section={route.section} />;
     case 'chapters': return <ChaptersScreen />;
     case 'reward': return <RewardScreen />;

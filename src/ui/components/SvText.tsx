@@ -27,9 +27,11 @@ export function SvText({ text, className, exclude = [], onOpen }: Props) {
     <span lang="sv" className={className}>
       {spans.map((s, i) => {
         const id = s.entryIds[0];
-        if (!s.isWord || !id || exclude.includes(id)) return <span key={i}>{s.text}</span>;
+        if (!s.isWord || !id || s.entryIds.some((x) => exclude.includes(x))) return <span key={i}>{s.text}</span>;
+        // 1.17 (punkt 7): a form of several headwords is not guessed; the sheet lists them all.
+        const many = s.entryIds.length > 1;
         return (
-          <button key={i} type="button" className="word-link lookup" onClick={() => (onOpen ? onOpen(id) : dict.open({ entryId: id }))} aria-label={`${s.text} – slå upp`}>
+          <button key={i} type="button" className="word-link lookup" onClick={() => (many ? dict.open({ choices: { text: s.text, entryIds: s.entryIds } }) : onOpen ? onOpen(id) : dict.open({ entryId: id }))} aria-label={`${s.text} – slå upp`}>
             {s.text}
           </button>
         );

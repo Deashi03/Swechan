@@ -568,9 +568,11 @@ html[data-theme='dark'] .path-side.vardag { color: var(--c-vardag); }
 .system-title.universitet { border-left: 5px solid var(--c-uni); padding-left: 10px; }
 .system-title.vardag { border-left: 5px solid var(--c-vardag); padding-left: 10px; }
 .course-row { list-style: none; margin: 0; padding: 0; display: flex; gap: 8px; overflow-x: auto; }
-.course-chip { flex: 1 0 auto; display: grid; gap: 2px; padding: 8px 12px; border-radius: 12px; background: var(--c-surface); border: 1px solid var(--c-border); font-size: var(--fs-sm); position: relative; }
+.course-row > li { flex: 1 0 auto; display: flex; }
+.course-chip { flex: 1 0 auto; display: grid; color: inherit; text-decoration: none; cursor: pointer; gap: 2px; padding: 8px 12px; border-radius: 12px; background: var(--c-surface); border: 1px solid var(--c-border); font-size: var(--fs-sm); position: relative; }
 .course-chip.current { border-color: var(--c-primary); box-shadow: 0 2px 0 var(--c-primary); }
 .course-chip.done { background: var(--c-success-tint); }
+.course-chip:active { transform: scale(0.97); }
 .course-chip .trophy-mini { position: absolute; top: 6px; right: 8px; color: #b8860b; }
 .card.focus-row { display: flex; width: 100%; gap: 12px; align-items: center; background: var(--c-uni-tint); border: none; font: inherit; color: inherit; }
 .track-list { display: grid; gap: var(--sp-2); }

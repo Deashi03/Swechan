@@ -37,6 +37,9 @@ export class VocabularyChecker {
     this.names = new Set(core.names);
   }
 
+  /** 1.17: whether a lower-case form belongs to the core vocabulary (link guard). */
+  isCoreKnown(w: string): boolean { return this.coreKnown(w); }
+
   private coreKnown(w: string, depth = 0): boolean {
     if (this.surface.has(w)) return true;
     if (depth > 1) return false;
