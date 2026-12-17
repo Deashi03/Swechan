@@ -139,7 +139,7 @@ describe('etapp 11: courses per path', () => {
       expect(cs.flatMap((c) => plain.modulesOfCourse(c))).toEqual(plain.modulesOfPath(sp.id));
       for (const c of cs) for (const id of plain.modulesOfCourse(c)) expect(plain.courseOf(id)!.id).toBe(c.id.split('-')[1]);
     }
-    expect(plain.pathCourses('studiesvenska').map((c) => c.titleSv)).toEqual(['Studiesvenska']);
+    expect(plain.pathCourses('studiesvenska').map((c) => c.titleSv)).toEqual(['Grundsvenska']);
     expect(plain.modulesOfCourse(plain.pathCourses('studiesvenska')[0]!)).toEqual(plain.modulesOfPath('studiesvenska'));
     // the courses are the same with a focus
     expect(focused('humaniora').pathCourses('stem').map((c) => focused('humaniora').modulesOfCourse(c))).toEqual(plain.pathCourses('stem').map((c) => plain.modulesOfCourse(c)));
@@ -274,9 +274,9 @@ describe('etapp 11: screens', () => {
     render(<SystemScreen id="universitet" />);
     await screen.findByText(/Fokus:/);
     const items = screen.getByRole('list', { name: 'Stigar' }).querySelectorAll('li');
-    expect([...items].map((li) => li.querySelector('strong')!.textContent)).toEqual(['Studiesvenska', 'STEM', 'Humaniora', 'Samhälle']);
+    expect([...items].map((li) => li.querySelector('strong')!.textContent)).toEqual(['Grundsvenska', 'STEM', 'Humaniora', 'Samhälle']);
     fireEvent.click(screen.getByText(/Fokus:/));
-    expect(screen.queryByRole('radio', { name: /Studiesvenska/ })).toBeNull();
+    expect(screen.queryByRole('radio', { name: /Grundsvenska/ })).toBeNull();
     fireEvent.click(await screen.findByRole('radio', { name: /Humaniora/ }));
     fireEvent.click(screen.getByRole('button', { name: 'Spara' }));
     await waitFor(async () => expect((await getSettings()).focusPath).toBe('humaniora'));

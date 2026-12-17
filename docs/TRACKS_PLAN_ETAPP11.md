@@ -50,6 +50,8 @@ Blir fokusstigen klar fortsätter universitetsdagarna i dagens ordning, som utan
 
 ## 3. Studiesvenska som en kort, tät stig
 
+**Inlagt 17 december (etapp 11c del 1):** stigen heter **Grundsvenska** (produktägaren 17 december), med 56 femordsmoduler och en modul om dagen på var tredje universitetsdag. Se `changelog/2026-12-17-grundsvenska-femordsmoduler.md`.
+
 - **Omskärning:** de 28 tiomodulerna blir ungefär 56 moduler med fem ord var. *Ordklasser och satsdelar* står kvar som den är. Orden och betydelserna är desamma; inga nya ordposter.
 - **Mer övning per ord:** minst tre exempelmeningar per ord, och varje ord kommer två gånger i modulens övningar. Texten blir kortare (cirka 80–120 ord) och använder alla fem orden.
 - **En dag med Studiesvenska** ger fem nya ord i stället för tio. Taket på tio nya ord om dagen står kvar.

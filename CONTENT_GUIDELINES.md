@@ -152,7 +152,7 @@ Kontrollen känner igen böjda former av verbuttryck (`v('ta sig till', ...)`, `
 
 
 1. **Välj ämne** och placera det i kategoriträdet (lägg till kategorier vid behov; `parentId`, `order`, svenska + japanska namn).
-2. **Välj 15–20 målord** (från 0.3.1; kortare moduler är mindre tunga att ta sig igenom). Blanda ordklasser. Markera ~60 % som `active: true` (ska kunna användas) och resten som `active: false` (främst förstå).
+2. **Välj 15–20 målord** (från 0.3.1; kortare moduler är mindre tunga att ta sig igenom). Undantag: tiomoduler i kurserna har exakt 10 ord, och Grundsvenska (R08-A07, etapp 11c) har femordsmoduler: exakt 5 ord, minst tre exempel per ord, `practiceRounds: 2` (varje ord kommer två gånger i övningsrundorna), och en lästext på 80–120 ord som använder alla fem orden. Stigens `moduleWords` i `systems.json` styr vilket ämne som har femordsmoduler, och validatorn kräver exakt fem där. Blanda ordklasser. Markera ~60 % som `active: true` (ska kunna användas) och resten som `active: false` (främst förstå).
 3. **Sök i ordboken först** (`npm run dev` → Ordlista, eller grep i `dictionary/`). Finns betydelsen redan: referera dess `senseId`. Finns ordet men inte betydelsen: lägg till en ny `sense` i samma post. Skapa annars en ny post.
 4. **Kontrollera betydelse och böjning** mot en auktoritativ källa (SAOL/SO via svenska.se, Språkbankens Karp/SALDO). Alla former skrivs explicit; alternativa former i `variants`.
 5. **Skriv förklaringar**: `defSv` och `defJa` ska bygga på **samma faktaunderlag** och säga samma sak. Korta, pedagogiska, sakligt korrekta. Sätt `concept: true` för tekniska/historiska/abstrakta begrepp.

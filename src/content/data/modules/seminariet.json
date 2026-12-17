@@ -4,8 +4,8 @@
  "updatedAt": "2026-12-12",
  "titleSv": "Seminariet",
  "titleJa": "ゼミ",
- "descriptionSv": "Hur man är med i ett seminarium: hur man säger vad man tycker, håller med eller säger emot, tänker på vad andra kan säga mot ens egen tanke och förklarar hur man har tänkt.",
- "descriptionJa": "ゼミに{参加|さんか}する{方法|ほうほう}を{学|まな}びます。{自分|じぶん}の{意見|いけん}を{言|い}う、{賛成|さんせい}したり{反論|はんろん}したりする、{自分|じぶん}の{考|かんが}えへの{反論|はんろん}を{予想|よそう}する、そして{考|かんが}えの{筋道|すじみち}を{説明|せつめい}する{言|い}い{方|かた}がわかります。",
+ "descriptionSv": "Hur man deltar i ett seminarium: att diskutera en text, att säga sina synpunkter, att ha en ståndpunkt och att instämma i det någon annan säger.",
+ "descriptionJa": "ゼミに{参加|さんか}する{方法|ほうほう}を{学|まな}びます。{文章|ぶんしょう}について{話|はな}し{合|あ}うこと、{意見|いけん}を{言|い}うこと、{自分|じぶん}の{立場|たちば}を{持|も}つこと、そして{他|ほか}の{人|ひと}の{発言|はつげん}に{同意|どうい}することがわかります。",
  "categoryId": "R08-A07-T04",
  "tags": [
   "universitet",
@@ -13,10 +13,11 @@
  ],
  "level": "B2",
  "prerequisites": [
-  "m.forelasningens-sprak"
+  "m.fokusera-och-aterkomma"
  ],
  "related": [],
  "recommendedOrder": 4891,
+ "practiceRounds": 2,
  "words": [
   {
    "senseId": "s.seminarium.1",
@@ -37,110 +38,72 @@
   {
    "senseId": "s.instämma.1",
    "active": true
-  },
-  {
-   "senseId": "s.invända.1",
-   "active": true
-  },
-  {
-   "senseId": "s.motargument.1",
-   "active": true
-  },
-  {
-   "senseId": "s.resonera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.reflektera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.inlägg.2",
-   "active": true
   }
  ],
  "reading": {
   "titleSv": "Runt bordet",
   "paragraphs": [
-   "På torsdag har Kenji sitt första seminarium. Tio studenter sitter runt ett bord med Karin. Alla har läst samma artikel om unga och sociala medier, och nu ska de diskutera den.",
-   "Först vill Karin höra deras synpunkter på artikeln. Ali tycker att texten är bra. Hans ståndpunkt är att sociala medier gör unga mer ensamma. – Jag instämmer, säger en annan student.",
-   "Men Sara invänder. – Många unga får nya vänner på nätet, säger hon. Det är ett viktigt motargument, och artikeln tar inte upp det.",
-   "Karin vill att de ska resonera i stället för att bara säga vad de tycker. – Om Ali har rätt, vad skulle vi då se hos unga i dag? frågar hon. Alla tänker en stund.",
-   "Kenji är tyst länge. Till slut gör han ett kort inlägg: han berättar om sin bror i Japan, som har vänner i hela världen. Efter seminariet ska alla skriva några rader och reflektera över vad de har lärt sig."
+   "Åtta studenter sitter runt ett bord. Det är Kenjis första seminarium. De ska diskutera en text om att arbeta hemifrån.",
+   "Karin frågar efter synpunkter. Sara börjar. Hennes ståndpunkt är att man arbetar bättre hemma, eftersom det är lugnt. Ali instämmer. – Jag håller med Sara, säger han. Man slipper resan till jobbet.",
+   "Kenji vill också säga något, men han är nervös. Karin ser det och frågar honom direkt. Han säger att han saknar sina kollegor när han är hemma. Alla lyssnar, och Kenji känner sig glad."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad har studenterna gjort före seminariet?",
+    "promptSv": "Vad ska studenterna diskutera?",
     "options": [
-     "Skrivit en egen text",
-     "Läst samma artikel",
-     "Lyssnat på en föreläsning",
-     "Pratat med unga på nätet"
+     "En text om att arbeta hemifrån",
+     "En film",
+     "En resa",
+     "Ett prov"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Alla har läst samma artikel om unga och sociala medier, och nu ska de diskutera den.",
-    "explanationJa": "{全員|ぜんいん}が{同|おな}じ{記事|きじ}を{読|よ}んできました。"
+    "correctIndex": 0,
+    "explanationSv": "De ska diskutera en text om att arbeta hemifrån.",
+    "explanationJa": "{在宅勤務|ざいたくきんむ}についての{文章|ぶんしょう}を{話|はな}し{合|あ}います。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vilken ståndpunkt har Ali?",
+    "promptSv": "Vad är Saras ståndpunkt?",
     "options": [
-     "Att sociala medier gör unga mer ensamma",
-     "Att unga får nya vänner på nätet",
-     "Att artikeln är dålig",
-     "Att unga ska läsa mer"
+     "Att man arbetar bättre hemma",
+     "Att man arbetar bättre på jobbet",
+     "Att man ska arbeta mindre",
+     "Att man ska byta jobb"
     ],
     "correctIndex": 0,
-    "explanationSv": "Hans ståndpunkt är att sociala medier gör unga mer ensamma.",
-    "explanationJa": "アリは、ソーシャルメディアのせいで{若者|わかもの}がより{孤独|こどく}になると{考|かんが}えています。"
+    "explanationSv": "Hennes ståndpunkt är att man arbetar bättre hemma, eftersom det är lugnt.",
+    "explanationJa": "{家|いえ}のほうがよく{働|はたら}けるという{立場|たちば}です。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad gör Sara när hon invänder?",
-    "options": [
-     "Hon säger att hon tycker som Ali",
-     "Hon ställer en fråga till Karin",
-     "Hon läser upp artikeln",
-     "Hon säger något emot det som Ali har sagt"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Men Sara invänder. – Många unga får nya vänner på nätet, säger hon.",
-    "explanationJa": "サラはアリの{意見|いけん}に{反論|はんろん}しています。"
+    "statementSv": "Ali instämmer i det Sara säger.",
+    "correct": true,
+    "explanationSv": "Ali instämmer.",
+    "explanationJa": "アリはサラに{同意|どうい}します。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Karin vill att studenterna bara säger vad de tycker.",
-    "correct": false,
-    "explanationSv": "Karin vill att de ska resonera i stället för att bara säga vad de tycker.",
-    "explanationJa": "カリンは、{意見|いけん}を{言|い}うだけでなく、{筋道|すじみち}を{立|た}てて{考|かんが}えてほしいと{思|おも}っています。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q5",
     "focus": "inference",
-    "statementSv": "Kenji säger inte så mycket på seminariet.",
-    "correct": true,
-    "explanationSv": "Kenji är tyst länge. Till slut gör han ett kort inlägg …",
-    "explanationJa": "ケンジは{長|なが}い{間|あいだ}{黙|だま}っていて、{最後|さいご}に{短|みじか}く{発言|はつげん}するだけです。"
+    "statementSv": "Kenji säger ingenting på seminariet.",
+    "correct": false,
+    "explanationSv": "Han säger att han saknar sina kollegor när han är hemma.",
+    "explanationJa": "ケンジは、{家|いえ}にいると{同僚|どうりょう}がいなくてさびしいと{言|い}います。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur det är att vara med på ett seminarium.",
+  "scenarioSv": "Ni har ett litet seminarium om att arbeta hemifrån.",
   "discussionPoints": [
-   "Är det lätt eller svårt för dig att göra ett inlägg i en grupp?",
-   "Hur kan man invända mot någon på ett vänligt sätt?",
-   "Varför är det bra att tänka på motargument?",
-   "Vad brukar du reflektera över efter en lektion?"
+   "Vilken ståndpunkt har du: hemma eller på jobbet?",
+   "Hur säger man att man instämmer på ett artigt sätt?",
+   "Vad gör du när du är nervös för att säga dina synpunkter?"
   ]
  },
  "standard": 2

@@ -64,7 +64,7 @@ export async function startOrResumeLearn(moduleId: string, at: Date = clockNow()
     }
     const part = learnParts ? new Set(learnParts.parts[learnParts.index] ?? []) : null;
     const sessionWords = part ? words.filter((w) => part.has(w.senseId)) : words;
-    const learn = newLearnSession(sessionWords, repo, hashString(`${moduleId}:${at.getTime()}`), cards);
+    const learn = newLearnSession(sessionWords, repo, hashString(`${moduleId}:${at.getTime()}`), cards, m.practiceRounds);
     await db.moduleProgress.put({ ...p, learn, ...(learnParts ? { learnParts } : {}), steps: { ...p.steps, learn: 'in_progress' } });
     return learn;
   });

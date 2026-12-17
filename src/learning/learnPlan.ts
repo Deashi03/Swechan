@@ -8,7 +8,10 @@
  *   3. production round: listening to the word, or meaning → word (word → picture for picture words);
  *   4. context round: the word in a sentence, or listening to a sentence; spelling for active words;
  *   5. form/nuance round: inflection for active words, synonym nuance where a comparison exists.
- * So every word goes from the easiest exercise to the hardest. Within a round the same word comes
+ * So every word goes from the easiest exercise to the hardest. Etapp 11c: with `rounds` 2 (the five-word modules
+ * of Studiesvenska, `practiceRounds` in the module) rounds 3–4 come a second time with the other exercise of each
+ * pair (listening ↔ meaning → word, word in a sentence ↔ listening to a sentence) and spelling again, so that every
+ * word comes twice in the module's exercises. Within a round the same word comes
  * back only after other questions. A failed exercise comes back a few questions later, again and
  * again until it is answered right; only the first answer counts for the word's first rating.
  */
@@ -48,7 +51,7 @@ function probeItems(words: ModuleWord[], repo: ContentRepository, cards: Map<str
   });
 }
 
-export function buildLearnPlan(words: ModuleWord[], repo: ContentRepository, seed: number, cards: Map<string, 'active' | 'passive'> = new Map()): LearnPlanItem[] {
+export function buildLearnPlan(words: ModuleWord[], repo: ContentRepository, seed: number, cards: Map<string, 'active' | 'passive'> = new Map(), rounds = 1): LearnPlanItem[] {
   const rng = createRng(seed);
   const probes = probeItems(words, repo, cards);
   const plan: LearnPlanItem[] = probes.map((p) => ({ ...p, batch: 0 }));
@@ -58,14 +61,23 @@ export function buildLearnPlan(words: ModuleWord[], repo: ContentRepository, see
     const batch = words.slice(b, b + learnConfig.batchSize).filter((w) => repo.getLex(w.senseId));
     const start = plan.length;
     const later: LearnPlanItem[][] = [[], [], []];
+    // Etapp 11c: the second pass of rounds 3–4 (rounds 2), with the other exercise of each pair.
+    const again: LearnPlanItem[][] = [[], []];
     batch.forEach((w, i) => {
       const ref = repo.getLex(w.senseId)!;
       const picture = !!quizImageFor(w.senseId);
       plan.push({ kind: 'intro', senseId: w.senseId });
       plan.push(ex(w.senseId, picture ? 'image_choice' : 'meaning_choice'));
-      later[0]!.push(ex(w.senseId, i % 2 === 0 ? 'listen_choice' : picture ? 'image_pick' : 'reverse_choice'));
-      later[1]!.push(ex(w.senseId, i % 2 === 0 ? 'context_choice' : 'listen_sentence'));
+      const listenFirst = i % 2 === 0;
+      const produce: ExerciseType = picture ? 'image_pick' : 'reverse_choice';
+      later[0]!.push(ex(w.senseId, listenFirst ? 'listen_choice' : produce));
+      later[1]!.push(ex(w.senseId, listenFirst ? 'context_choice' : 'listen_sentence'));
       if (w.active) later[1]!.push(ex(w.senseId, 'spelling'));
+      if (rounds > 1) {
+        again[0]!.push(ex(w.senseId, listenFirst ? produce : 'listen_choice'));
+        again[1]!.push(ex(w.senseId, listenFirst ? 'listen_sentence' : 'context_choice'));
+        if (w.active) again[1]!.push(ex(w.senseId, 'spelling'));
+      }
       if (w.active && hasInflectionExercise(ref.entry)) later[2]!.push(ex(w.senseId, 'inflection'));
       if (repo.comparisonsForSense(w.senseId).length) later[2]!.push(ex(w.senseId, 'synonym_choice'));
     });
@@ -75,15 +87,16 @@ export function buildLearnPlan(words: ModuleWord[], repo: ContentRepository, see
     const genderWords = [...new Map(nouns.map((w) => [repo.getLex(w.senseId)!.entry.lemma, w])).values()].slice(0, 4);
     if (genderWords.length === 4 && batch.some((w) => genderWords.includes(w)))
       plan.push({ kind: 'exercise', senseId: genderWords[0]!.senseId, exerciseType: 'gender_choice', dimension: 'meaning', partners: genderWords.slice(1).map((w) => w.senseId) });
-    for (const round of later) plan.push(...spreadItems(shuffle(round, rng), { minGap: 2 }));
+    const rounds34 = rounds > 1 ? [later[0]!, later[1]!, again[0]!, again[1]!, later[2]!] : later;
+    for (const round of rounds34) plan.push(...spreadItems(shuffle(round, rng), { minGap: 2 }));
     const batchNo = b / learnConfig.batchSize + shift;
     for (let i = start; i < plan.length; i++) plan[i] = { ...plan[i]!, batch: batchNo };
   }
   return plan;
 }
 
-export function newLearnSession(words: ModuleWord[], repo: ContentRepository, seed: number, cards?: Map<string, 'active' | 'passive'>): LearnSessionState {
-  return { seed, plan: buildLearnPlan(words, repo, seed, cards), index: 0, results: {} };
+export function newLearnSession(words: ModuleWord[], repo: ContentRepository, seed: number, cards?: Map<string, 'active' | 'passive'>, rounds?: number): LearnSessionState {
+  return { seed, plan: buildLearnPlan(words, repo, seed, cards, rounds), index: 0, results: {} };
 }
 
 const SEVERITY: Record<LearnOutcome, number> = { first: 0, retry: 1, failed: 2 };

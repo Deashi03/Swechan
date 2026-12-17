@@ -18,7 +18,7 @@ const aliases = (aliasesJson as { aliases: Record<string, string> }).aliases;
 describe('etapp 10: the rest of the courses', () => {
   it('every course of both systems is cut into ten-word modules; only the last course ends with older modules', () => {
     const want: Record<'universitet' | 'vardag', [string, number][]> = {
-      universitet: [['grundkurs', 274], ['fortsattning', 274], ['fordjupning', 548]],
+      universitet: [['grundkurs', 302], ['fortsattning', 274], ['fordjupning', 548]], // etapp 11c: +28 femordsmoduler i Grundsvenska
       vardag: [['vardag1', 274], ['vardag2', 274], ['vardag3', 274], ['vardag4', 227]],
     };
     for (const [system, courses] of Object.entries(want) as [keyof typeof want, [string, number][]][]) {
@@ -26,7 +26,7 @@ describe('etapp 10: the rest of the courses', () => {
       const got = path.coursesOf(system);
       expect(got.map((c) => [c.id, c.to - c.from])).toEqual(courses);
       for (const c of got.slice(0, -1)) {
-        for (const id of ids.slice(c.from, c.to)) expect(repo.getModule(id)!.words.length, `${c.id}: ${id}`).toBe(10);
+        for (const id of ids.slice(c.from, c.to)) { const m = repo.getModule(id)!; expect(m.words.length, `${c.id}: ${id}`).toBe(m.categoryId.startsWith('R08-A07-') ? 5 : 10); }
       }
       const last = got.at(-1)!;
       const older = ids.slice(last.from, last.to).filter((id) => repo.getModule(id)!.words.length !== 10);

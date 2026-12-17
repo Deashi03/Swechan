@@ -32,7 +32,7 @@ const done = (ids: string[], start = 1_000): ModuleProgressRecord[] => ids.map((
 describe('etapp 8: courses', () => {
   it('each system is cut into its courses; the last course takes the rest', () => {
     const uni = path.coursesOf('universitet');
-    expect(uni.map((c) => [c.id, c.to - c.from])).toEqual([['grundkurs', 274], ['fortsattning', 274], ['fordjupning', path.modulesOf('universitet').length - 548]]);
+    expect(uni.map((c) => [c.id, c.to - c.from])).toEqual([['grundkurs', 302], ['fortsattning', 274], ['fordjupning', path.modulesOf('universitet').length - 576]]); // etapp 11c: Grundkursen har 28 femordsmoduler till i Grundsvenska
     const vardag = path.coursesOf('vardag');
     expect(vardag.map((c) => c.titleSv)).toEqual(['Vardag 1', 'Vardag 2', 'Vardag 3', 'Vardag 4']);
     expect(vardag.at(-1)!.to).toBe(path.modulesOf('vardag').length);
@@ -41,10 +41,10 @@ describe('etapp 8: courses', () => {
   it('a module belongs to one course, and the current course is the first one not finished', () => {
     const U = path.modulesOf('universitet');
     expect(path.courseOf(U[0]!)?.id).toBe('grundkurs');
-    expect(path.courseOf(U[273]!)?.id).toBe('grundkurs');
-    expect(path.courseOf(U[274]!)?.id).toBe('fortsattning');
+    expect(path.courseOf(U[301]!)?.id).toBe('grundkurs');
+    expect(path.courseOf(U[302]!)?.id).toBe('fortsattning');
     expect(path.currentCourse('universitet', new Set())?.id).toBe('grundkurs');
-    expect(path.currentCourse('universitet', new Set(U.slice(0, 274)))?.id).toBe('fortsattning');
+    expect(path.currentCourse('universitet', new Set(U.slice(0, 302)))?.id).toBe('fortsattning');
   });
 
   it('the Japanese titles carry furigana', () => {

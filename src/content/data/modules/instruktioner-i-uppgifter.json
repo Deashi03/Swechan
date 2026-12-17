@@ -4,8 +4,8 @@
  "updatedAt": "2026-12-12",
  "titleSv": "Instruktioner i uppgifter",
  "titleJa": "{課題|かだい}の{指示|しじ}",
- "descriptionSv": "Hur man förstår instruktionerna i en skriftlig uppgift: vad läraren vill när man ska berätta om något i ordning, ge skäl för ett val, svara på frågor och ge exempel, och hur lång och hur noggrann texten ska vara.",
- "descriptionJa": "{書|か}く{課題|かだい}の{指示|しじ}を{理解|りかい}する{方法|ほうほう}を{学|まな}びます。{順序|じゅんじょ}よく{説明|せつめい}する、{選|えら}んだ{理由|りゆう}を{示|しめ}す、{質問|しつもん}に{答|こた}える、{例|れい}を{挙|あ}げるときに{先生|せんせい}が{何|なに}を{求|もと}めているか、そして{文章|ぶんしょう}の{長|なが}さや{詳|くわ}しさがわかります。",
+ "descriptionSv": "Hur man förstår vad en uppgift ber om: att besvara en fråga, att formulera sig själv, att redogöra för något och att motivera det man tycker.",
+ "descriptionJa": "{課題|かだい}が{何|なに}を{求|もと}めているかを{理解|りかい}する{方法|ほうほう}を{学|まな}びます。{質問|しつもん}に{答|こた}えること、{自分|じぶん}の{言葉|ことば}で{表現|ひょうげん}すること、あることについて{説明|せつめい}すること、そして{自分|じぶん}の{考|かんが}えの{理由|りゆう}を{述|の}べることがわかります。",
  "categoryId": "R08-A07-T04",
  "tags": [
   "universitet",
@@ -13,10 +13,11 @@
  ],
  "level": "B2",
  "prerequisites": [
-  "m.vardera-och-bedoma"
+  "m.rimligt-och-giltigt"
  ],
  "related": [],
  "recommendedOrder": 4889,
+ "practiceRounds": 2,
  "words": [
   {
    "senseId": "s.uppgift.1",
@@ -37,110 +38,72 @@
   {
    "senseId": "s.motivera.2",
    "active": true
-  },
-  {
-   "senseId": "s.utgå-från.1",
-   "active": true
-  },
-  {
-   "senseId": "s.exemplifiera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.utförlig.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kortfattad.1",
-   "active": true
-  },
-  {
-   "senseId": "s.omfång.1",
-   "active": true
   }
  ],
  "reading": {
   "titleSv": "Vad ska jag göra?",
   "paragraphs": [
-   "Kenji har fått sin första stora uppgift på kursen. Karin har skrivit en kort text om vad studenterna ska göra. Kenji läser den två gånger, för orden är svåra.",
-   "Först står det: ”Redogör för två teorier om hur barn lär sig språk.” Sara förklarar att han ska berätta om teorierna i ordning och så tydligt att andra förstår dem. Sedan står det: ”Motivera vilken teori du tycker är bäst.” – Då räcker det inte att säga vad du tycker, säger Sara. Du måste ge skäl.",
-   "I nästa del ska Kenji besvara tre frågor. Han ska utgå från en artikel som de har läst på kursen och exemplifiera med två saker som händer i den.",
-   "Kenji frågar Karin hur lång texten ska vara. – Omfånget är högst fyra sidor, svarar hon. Svaren på frågorna ska vara utförliga, men början av texten ska vara kortfattad. Och formulera dig med egna ord. Skriv inte av artikeln!",
-   "På kvällen gör Kenji en lista över allt som ska vara med. Nu vet han vad han ska göra, och han kan börja skriva."
+   "Kenji får sin första skriftliga uppgift. Han läser texten om uppgiften tre gånger. Där står det att han ska besvara två frågor om svenska fester.",
+   "I den första frågan ska han redogöra för hur man firar midsommar. Han måste berätta i ordning vad som händer under dagen. I den andra frågan ska han motivera vilken fest han tycker bäst om.",
+   "Sara ger honom ett råd. – Formulera svaren med egna ord, säger hon. Skriv inte bara av det som står i boken. Kenji börjar skriva samma kväll."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "usage",
-    "promptSv": "Vad ska Kenji göra när han ska redogöra för två teorier?",
+    "focus": "detail",
+    "promptSv": "Hur många frågor ska Kenji besvara?",
     "options": [
-     "Säga vilken teori som är bäst",
-     "Skriva av teorierna från boken",
-     "Hitta två nya teorier",
-     "Berätta om dem i ordning så att andra förstår dem"
+     "Två",
+     "En",
+     "Tre",
+     "Tio"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Sara förklarar att han ska berätta om teorierna i ordning och så tydligt att andra förstår dem.",
-    "explanationJa": "{二|ふた}つの{理論|りろん}について、ほかの{人|ひと}にわかるように{順序|じゅんじょ}よく{説明|せつめい}するということです。"
+    "correctIndex": 0,
+    "explanationSv": "Där står det att han ska besvara två frågor om svenska fester.",
+    "explanationJa": "{二|ふた}つの{質問|しつもん}に{答|こた}えます。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "usage",
-    "promptSv": "Vad måste Kenji göra när han motiverar vilken teori som är bäst?",
+    "promptSv": "Vad betyder det att redogöra för midsommar?",
     "options": [
-     "Skriva kort",
-     "Fråga Karin",
-     "Ge skäl",
-     "Läsa artikeln igen"
+     "Att berätta i ordning vad som händer",
+     "Att säga vad man tycker",
+     "Att rita en bild",
+     "Att fråga en vän"
     ],
-    "correctIndex": 2,
-    "explanationSv": "– Då räcker det inte att säga vad du tycker, säger Sara. Du måste ge skäl.",
-    "explanationJa": "{自分|じぶん}の{考|かんが}えを{言|い}うだけでなく、{理由|りゆう}を{挙|あ}げなければなりません。"
+    "correctIndex": 0,
+    "explanationSv": "Han måste berätta i ordning vad som händer under dagen.",
+    "explanationJa": "{一日|いちにち}の{中|なか}で{起|お}こることを{順番|じゅんばん}に{話|はな}さなければなりません。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad ska Kenji utgå från när han besvarar frågorna?",
-    "options": [
-     "Sina egna minnen",
-     "En bok som Sara har",
-     "Saras svar",
-     "En artikel som de har läst på kursen"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Han ska utgå från en artikel som de har läst på kursen …",
-    "explanationJa": "{講座|こうざ}で{読|よ}んだ{記事|きじ}を{出発点|しゅっぱつてん}にします。"
+    "focus": "usage",
+    "statementSv": "I den andra frågan ska Kenji förklara varför han tycker om en fest.",
+    "correct": true,
+    "explanationSv": "I den andra frågan ska han motivera vilken fest han tycker bäst om.",
+    "explanationJa": "{二|ふた}つ{目|め}の{質問|しつもん}では、どの{祭|まつ}りがいちばん{好|す}きかの{理由|りゆう}を{説明|せつめい}します。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Texten får vara längre än fyra sidor.",
-    "correct": false,
-    "explanationSv": "– Omfånget är högst fyra sidor, svarar hon.",
-    "explanationJa": "{分量|ぶんりょう}は{最大|さいだい}4ページです。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q5",
     "focus": "inference",
-    "statementSv": "Början av texten ska vara kort, men svaren på frågorna ska berätta mycket.",
-    "correct": true,
-    "explanationSv": "Svaren på frågorna ska vara utförliga, men början av texten ska vara kortfattad.",
-    "explanationJa": "{質問|しつもん}への{答|こた}えは{詳|くわ}しく、{文章|ぶんしょう}の{始|はじ}めは{簡潔|かんけつ}にします。"
+    "statementSv": "Sara tycker att Kenji ska skriva av boken.",
+    "correct": false,
+    "explanationSv": "Skriv inte bara av det som står i boken.",
+    "explanationJa": "{本|ほん}に{書|か}いてあることをそのまま{写|うつ}すだけではいけません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur man förstår vad en uppgift kräver.",
+  "scenarioSv": "Du har fått en uppgift och pratar med en kurskamrat om den.",
   "discussionPoints": [
-   "Vilka ord i en uppgift tycker du är svåra att förstå?",
-   "Vad är skillnaden mellan att redogöra för något och att motivera något?",
-   "Skriver du hellre kortfattat eller utförligt?",
-   "Hur kan man exemplifiera en tanke i en text?"
+   "Hur skulle du redogöra för en fest i ditt hemland?",
+   "Vilken fest tycker du bäst om? Motivera ditt svar.",
+   "Vad är svårt när man ska formulera svar med egna ord?"
   ]
  },
  "standard": 2

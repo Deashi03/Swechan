@@ -9,6 +9,10 @@ import type { ContentRepository } from '../repository';
 import { validateContent } from '../validateContent';
 import { recommendedPathKnowledge } from './recommendedPath';
 import { checkVocabulary, type CoreVocabulary } from '../vocabularyCheck';
+import configJson from '../data/tracks/systems.json';
+import { moduleWordsByArea, TrackConfig } from '../tracks';
+
+const fiveWordAreas = () => [...moduleWordsByArea(TrackConfig.parse(configJson))].filter(([, n]) => n === 5).map(([a]) => a);
 
 export type ModuleCheck = { moduleId: string; errors: string[] };
 
@@ -33,7 +37,8 @@ export function checkModules(moduleIds: string[], repo: ContentRepository, core:
     for (const i of vocab) if (i.where.startsWith(moduleId)) errors.push(`${i.where}: okända ord [${i.unknown.join(', ')}]`);
     for (const i of cat) if (i.where === moduleId) errors.push(`katalog: ${i.message}`);
     const n = meta.words.length;
-    if (n !== 10 && (n < 15 || n > 20)) errors.push(`${n} målord (ska vara 15–20, eller exakt 10 i en tiomodul)`);
+    const five = fiveWordAreas().some((a) => meta.categoryId.startsWith(a));
+    if (five ? n !== 5 : n !== 10 && (n < 15 || n > 20)) errors.push(`${n} målord (ska vara ${five ? 'exakt 5 i Studiesvenska' : '15–20, eller exakt 10 i en tiomodul'})`);
     return { moduleId, errors };
   });
 }

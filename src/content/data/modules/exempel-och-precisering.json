@@ -3,9 +3,9 @@
  "contentVersion": 1,
  "updatedAt": "2026-12-12",
  "titleSv": "Exempel och precisering",
- "titleJa": "{例|れい}と{具体化|ぐたいか}",
- "descriptionSv": "Hur man ger exempel och gör en text mer exakt: man går från det allmänna till det konkreta, lyfter fram det viktigaste och visar att listan har fler delar.",
- "descriptionJa": "{例|れい}を{挙|あ}げて{文章|ぶんしょう}をより{正確|せいかく}にする{方法|ほうほう}を{学|まな}びます：{一般的|いっぱんてき}なことから{具体的|ぐたいてき}なことへ{進|すす}み、いちばん{大切|たいせつ}なことを{強調|きょうちょう}し、ほかにもあることを{示|しめ}します。",
+ "titleJa": "{例|れい}と{明確化|めいかくか}",
+ "descriptionSv": "Hur man ger exempel och visar vad som är viktigast: att nämna några av flera saker, att peka ut det främsta och att förklara varför.",
+ "descriptionJa": "{例|れい}を{挙|あ}げ、いちばん{大切|たいせつ}なことを{示|しめ}す{方法|ほうほう}を{学|まな}びます。たくさんある{中|なか}からいくつかを{挙|あ}げること、{主|おも}なものを{指|さ}し{示|しめ}すこと、そして{理由|りゆう}を{説明|せつめい}することがわかります。",
  "categoryId": "R08-A07-T01",
  "tags": [
   "studier",
@@ -13,10 +13,11 @@
  ],
  "level": "B1",
  "prerequisites": [
-  "m.delar-och-helhet"
+  "m.enskilda-och-samtliga"
  ],
  "related": [],
  "recommendedOrder": 4870,
+ "practiceRounds": 2,
  "words": [
   {
    "senseId": "s.exempelvis.1",
@@ -37,110 +38,72 @@
   {
    "senseId": "s.nämligen.1",
    "active": true
-  },
-  {
-   "senseId": "s.konkret.1",
-   "active": true
-  },
-  {
-   "senseId": "s.allmän.1",
-   "active": true
-  },
-  {
-   "senseId": "s.specifik.1",
-   "active": true
-  },
-  {
-   "senseId": "s.generell.1",
-   "active": true
-  },
-  {
-   "senseId": "s.såsom.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Ett mejl från Karin",
+  "titleSv": "Varför Uppsala?",
   "paragraphs": [
-   "Kenji har skrivit en kort text om varför så många studenter i Uppsala cyklar. Nu får han ett mejl från Karin. Hon tycker att texten är bra, men lite för allmän.",
-   "”Du skriver att cykeln är bra för miljön. Det stämmer generellt, men du måste också vara konkret. Ge exempelvis siffror: hur många studenter cyklar till universitetet?”",
-   "”Studenter cyklar av flera orsaker, bland annat för att det är billigt och snabbt. Men vilken orsak är viktigast? Skriv framför allt om den.”",
-   "Kenji bestämmer sig för att skriva främst om pengar. Han frågar Sara, Ali och tjugo andra studenter. De flesta svarar samma sak: de cyklar nämligen för att bussen kostar för mycket. Några cyklar också för att det är bra för hälsan.",
-   "Kenji lägger till specifika siffror och några korta svar, såsom ”jag sparar 500 kronor i månaden”. Nu börjar texten med en allmän bild och går sedan vidare till konkreta exempel. – Nu förstår man vad du menar, skriver Karin."
+   "Karin frågar studenterna varför de valde Uppsala. Kenji svarar först. – Jag valde staden främst för universitetet. Det är nämligen ett av de äldsta i Norden.",
+   "Sara kommer från Uppsala. Hon tycker om staden, bland annat för att den är grön och lugn. – Man kan exempelvis cykla överallt, säger hon.",
+   "Ali tänker länge. – Jag kom framför allt för min familj, säger han. Min bror bor här. Karin skriver alla svar på ett stort papper på väggen. De flesta valde staden för universitetet."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad tycker Karin om Kenjis text?",
+    "promptSv": "Varför valde Kenji Uppsala?",
     "options": [
-     "Den är för lång",
-     "Den har för många siffror",
-     "Den har för få ord",
-     "Den är bra, men lite för allmän"
+     "Främst för universitetet",
+     "För sin familj",
+     "För att det är billigt",
+     "För att hans bror bor där"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Hon tycker att texten är bra, men lite för allmän.",
-    "explanationJa": "{内容|ないよう}が{少|すこ}し{一般的|いっぱんてき}すぎると{思|おも}っています。"
+    "correctIndex": 0,
+    "explanationSv": "– Jag valde staden främst för universitetet.",
+    "explanationJa": "ケンジは{主|おも}に{大学|だいがく}のためにその{町|まち}を{選|えら}びました。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "usage",
-    "promptSv": "Vilket exempel på något konkret ger Karin?",
+    "promptSv": "Vad säger Sara att man exempelvis kan göra i Uppsala?",
     "options": [
-     "Hur många studenter cyklar till universitetet",
-     "Att cykeln är bra för miljön",
-     "Att det finns flera orsaker",
-     "Att Kenji ska skriva kort"
+     "Cykla överallt",
+     "Åka båt",
+     "Bada i havet",
+     "Spela fotboll"
     ],
     "correctIndex": 0,
-    "explanationSv": "Ge exempelvis siffror: hur många studenter cyklar till universitetet?",
-    "explanationJa": "{大学|だいがく}に{自転車|じてんしゃ}で{通|かよ}う{学生|がくせい}の{数|かず}です。"
+    "explanationSv": "– Man kan exempelvis cykla överallt, säger hon.",
+    "explanationJa": "たとえば、どこへでも{自転車|じてんしゃ}で{行|い}けます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför cyklar de flesta studenter som Kenji frågar?",
-    "options": [
-     "Bussen kostar för mycket",
-     "Det är bra för miljön",
-     "De tycker om sport",
-     "De bor nära universitetet"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "De cyklar nämligen för att bussen kostar för mycket.",
-    "explanationJa": "バスが{高|たか}すぎるからです。"
+    "focus": "detail",
+    "statementSv": "Ali kom till Uppsala framför allt för sin familj.",
+    "correct": true,
+    "explanationSv": "– Jag kom framför allt för min familj, säger han.",
+    "explanationJa": "アリはとりわけ{家族|かぞく}のために{来|き}ました。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Kenji frågar bara Sara och Ali.",
-    "correct": false,
-    "explanationSv": "Han frågar Sara, Ali och tjugo andra studenter.",
-    "explanationJa": "ほかの{学生|がくせい}20{人|にん}にも{聞|き}きます。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q5",
     "focus": "inference",
-    "statementSv": "Den nya texten går från det stora till det lilla.",
-    "correct": true,
-    "explanationSv": "Nu börjar texten med en allmän bild och går sedan vidare till konkreta exempel.",
-    "explanationJa": "{全体的|ぜんたいてき}な{様子|ようす}から{具体的|ぐたいてき}な{例|れい}へと{進|すす}みます。"
+    "statementSv": "De flesta studenter valde Uppsala för att staden är grön.",
+    "correct": false,
+    "explanationSv": "De flesta valde staden för universitetet.",
+    "explanationJa": "ほとんどの{人|ひと}は{大学|だいがく}のためにその{町|まち}を{選|えら}びました。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni hjälper varandra att göra en text mer konkret.",
+  "scenarioSv": "Ni berättar varför ni bor där ni bor.",
   "discussionPoints": [
-   "Varför väljer studenter att bo där de bor? Ge bland annat två orsaker.",
-   "Vad vill du framför allt lära dig på universitetet?",
-   "Ge ett konkret exempel på något som är billigt i din stad.",
-   "Är det lättare att skriva allmänt eller specifikt? Varför?"
+   "Varför valde du din stad, främst?",
+   "Vad kan man exempelvis göra där på helgen?",
+   "Vad tycker du framför allt om i din stad?"
   ]
  },
  "standard": 2

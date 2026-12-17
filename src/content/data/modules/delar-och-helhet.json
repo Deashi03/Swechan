@@ -1,11 +1,11 @@
 {
  "id": "m.delar-och-helhet",
- "contentVersion": 1,
- "updatedAt": "2026-12-12",
+ "contentVersion": 3,
+ "updatedAt": "2026-12-17",
  "titleSv": "Delar och helhet",
  "titleJa": "{部分|ぶぶん}と{全体|ぜんたい}",
- "descriptionSv": "Hur man i en akademisk text talar om delarna i ett arbete och om hur de bildar en helhet: vad något innehåller, vilka sidor en fråga har och hur man räknar upp delar.",
- "descriptionJa": "{学術的|がくじゅつてき}な{文章|ぶんしょう}で、レポートなどの{部分|ぶぶん}と、それらがどのように{全体|ぜんたい}をつくるかについて{話|はな}す{方法|ほうほう}を{学|まな}びます：{何|なに}が{含|ふく}まれているか、{問題|もんだい}にどんな{側面|そくめん}があるか、{部分|ぶぶん}をどう{挙|あ}げるか。",
+ "descriptionSv": "Du lär dig beskriva hur en kurs eller en text är uppbyggd, från helheten ner till de enskilda delarna, och säga hur stor den är.",
+ "descriptionJa": "{講座|こうざ}や{文章|ぶんしょう}が{何|なに}からできているかを{話|はな}す{方法|ほうほう}を{学|まな}びます。{全体|ぜんたい}と{部分|ぶぶん}、{内容|ないよう}、{構成|こうせい}、そしてその{大|おお}きさについて{言|い}えるようになります。",
  "categoryId": "R08-A07-T01",
  "tags": [
   "studier",
@@ -13,10 +13,11 @@
  ],
  "level": "B1",
  "prerequisites": [
-  "m.definiera-och-beskriva"
+  "m.sa-kallad-och-det-vill-saga"
  ],
  "related": [],
  "recommendedOrder": 4869,
+ "practiceRounds": 2,
  "words": [
   {
    "senseId": "s.helhet.1",
@@ -37,110 +38,72 @@
   {
    "senseId": "s.omfatta.1",
    "active": true
-  },
-  {
-   "senseId": "s.aspekt.1",
-   "active": true
-  },
-  {
-   "senseId": "s.enskild.1",
-   "active": true
-  },
-  {
-   "senseId": "s.övrig.1",
-   "active": true
-  },
-  {
-   "senseId": "s.samtliga.1",
-   "active": true
-  },
-  {
-   "senseId": "s.dels.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Ett arbete i grupp",
+  "titleSv": "En ny kurs",
   "paragraphs": [
-   "Kenji, Sara och Ali ska göra ett arbete om hur studenter i Uppsala äter. Arbetet ingår i kursen och ska omfatta tio sidor. Karin har skickat ett mejl till samtliga studenter med alla regler.",
-   "Först pratar gruppen om innehållet. – Vi kan dels fråga studenter, dels läsa vad andra har skrivit, säger Sara. Ali vill skriva om pengar, och Kenji vill skriva om hälsa. – Det är två viktiga aspekter, säger Sara. Men hur hänger de ihop?",
-   "De bestämmer en struktur: en del om pengar, en del om hälsa och en kort del om miljö. Ali skriver om pengar och Kenji om hälsa. Sara tar hand om de övriga delarna.",
-   "Varje enskild student ska också skriva en kort text om sitt eget arbete i gruppen. – Det är bra, säger Kenji. Då ser Karin vad var och en har gjort.",
-   "När alla delar är klara, läser de texten tillsammans. Först känns den konstig, men när de flyttar några stycken blir den en helhet. – Nu hänger allt ihop, säger Ali."
+   "Kenji läser om en ny kurs i svenska. Kursen omfattar tio veckor och har tre delar: läsa, skriva och tala. I kursen ingår också två resor till Stockholm.",
+   "Kenji tycker att innehållet låter intressant. Det finns många texter om livet i Sverige. Han tycker också om kursens struktur. Varje vecka börjar med en text och slutar med ett kort samtal i grupp.",
+   "– Delarna är bra var för sig, säger Kenji till Sara. Men det är helheten som gör kursen bra. Allt hänger ihop."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur många sidor ska arbetet omfatta?",
+    "promptSv": "Hur lång är kursen?",
     "options": [
-     "Två sidor",
-     "Tjugo sidor",
-     "Fem sidor",
-     "Tio sidor"
+     "Tio veckor",
+     "Tre veckor",
+     "Två veckor",
+     "Ett år"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Arbetet ingår i kursen och ska omfatta tio sidor.",
-    "explanationJa": "10ページです。"
+    "correctIndex": 0,
+    "explanationSv": "Kursen omfattar tio veckor och har tre delar: läsa, skriva och tala.",
+    "explanationJa": "その{講座|こうざ}は10{週間|しゅうかん}です。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vilka två aspekter vill Ali och Kenji skriva om?",
+    "promptSv": "Vad ingår också i kursen?",
     "options": [
-     "Miljö och mat",
-     "Hälsa och sport",
-     "Pengar och hälsa",
-     "Pengar och boende"
+     "Två resor till Stockholm",
+     "En resa till Japan",
+     "Ett prov varje dag",
+     "Mat i skolan"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Ali vill skriva om pengar, och Kenji vill skriva om hälsa.",
-    "explanationJa": "お{金|かね}と{健康|けんこう}です。"
+    "correctIndex": 0,
+    "explanationSv": "I kursen ingår också två resor till Stockholm.",
+    "explanationJa": "ストックホルムへの{旅行|りょこう}も2{回|かい}{含|ふく}まれています。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "promptSv": "Vad gör Sara?",
-    "options": [
-     "Hon skriver om pengar",
-     "Hon skriver om hälsa",
-     "Hon tar hand om de övriga delarna",
-     "Hon skickar ett mejl till Karin"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Sara tar hand om de övriga delarna.",
-    "explanationJa": "サラは{残|のこ}りの{部分|ぶぶん}を{担当|たんとう}します。"
+    "statementSv": "Varje vecka börjar med ett samtal i grupp.",
+    "correct": false,
+    "explanationSv": "Varje vecka börjar med en text och slutar med ett kort samtal i grupp.",
+    "explanationJa": "{毎週|まいしゅう}、{文章|ぶんしょう}で{始|はじ}まり、グループでの{短|みじか}い{会話|かいわ}で{終|お}わります。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "inference",
-    "statementSv": "Karin vill veta vad varje student har gjort i gruppen.",
+    "statementSv": "Kenji tycker att delarna hänger ihop.",
     "correct": true,
-    "explanationSv": "Då ser Karin vad var och en har gjort.",
-    "explanationJa": "{一人|ひとり}ひとりが{何|なに}をしたかがわかるようにしています。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q5",
-    "focus": "usage",
-    "statementSv": "Texten blir en helhet redan första gången de läser den.",
-    "correct": false,
-    "explanationSv": "Först känns den konstig, men när de flyttar några stycken blir den en helhet.",
-    "explanationJa": "{段落|だんらく}を{動|うご}かしてから、まとまりのある{全体|ぜんたい}になります。"
+    "explanationSv": "Allt hänger ihop.",
+    "explanationJa": "ケンジは、すべてがつながっていると{思|おも}っています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni planerar ett arbete i grupp och delar upp det.",
+  "scenarioSv": "Ni berättar om en kurs som ni har gått.",
   "discussionPoints": [
-   "Vilka aspekter av studentlivet tycker du är viktigast?",
-   "Hur delar ni upp ett arbete i grupp?",
-   "Vad är viktigast för dig: innehållet eller strukturen i en text?",
-   "Ska varje enskild student få ett eget betyg för ett arbete i grupp? Varför?"
+   "Vad var innehållet i kursen?",
+   "Vilka delar ingick i kursen?",
+   "Var helheten bättre än delarna? Varför?"
   ]
  },
  "standard": 2

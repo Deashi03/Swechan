@@ -6,6 +6,8 @@
  * npm run tracks:order -- --save-baseline   sparar måttet för den inlagda ordningen utan att räkna om den (etapp 6:
  *                                      ordningen är fryst medan texterna skrivs om; en ny ordning flyttar vad som är känt)
  *
+ * npm run tracks:order -- --check --list /tmp/x.json   skriver också modulerna med okända ordformer till en fil
+ *
  * npm run tracks:order -- --focus     etapp 11: visar per stig i fokus och kurs vad fokus gör med måttet och skriver arbetslistan
  *                                      quality/backlog/forhandsord-fokus.json (--dry: skriver inget). Fokus
  *                                      är ett val i appen; måttet och spärren gäller vägen utan inriktning.
@@ -115,6 +117,8 @@ const tp = new TrackPath(config, order);
 const sequence = tp.sequence().map((id) => ({ id, system: tp.placeOf(id)!.systemId }));
 const walked = walkPath(repo, core, sequence);
 const summary = summarisePath(walked);
+// --list <fil>: skriver modulerna med okända ordformer (som arbetslistan) även vid --check, utan att röra något annat.
+if (a.includes('--list')) fs.writeFileSync(a[a.indexOf('--list') + 1]!, JSON.stringify(walked.filter((m) => m.cases.length).map((m) => ({ moduleId: m.moduleId, system: m.system, unknown: m.unknown, cases: m.cases })), null, 1) + '\n');
 const line = (id: SystemId) => { const s = summary.bySystem[id]; return `${id}: ${s.modules} moduler, ${s.unknownForms} okända ordformer (${(s.unknownForms / s.modules).toFixed(2)} per modul), ${s.withoutUnknown} moduler utan; de första ${s.firstModules}: ${(s.firstUnknownForms / Math.max(1, s.firstModules)).toFixed(2)} per modul`; };
 console.log(`Vägen: ${summary.modules} moduler, ${summary.unknownForms} okända ordformer.\n${line('vardag')}\n${line('universitet')}`);
 

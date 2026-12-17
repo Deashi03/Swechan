@@ -15,15 +15,15 @@ const withoutLinks = (prefix: string) => ({ ...mapping, links: mapping.links.fil
 const plannedIndex = new CatalogIndex(realCatalog, withoutLinks('SWC-KUL-06-'), publishedIds);
 
 describe('real planning catalog (planning/catalog/swechan-catalog.v2.json)', () => {
-  it('has 403 categories (8 → 51 → 344) and 2 109 planned modules', () => {
-    expect(index.categories.length).toBe(403);
+  it('has 407 categories (8 → 51 → 348) and 2 109 planned modules', () => {
+    expect(index.categories.length).toBe(407); // etapp 11c: Studiesvenska R08-A07-T05–T08
     expect(index.modules.length).toBe(2109);
     const roots = index.childCategories(null);
     expect(roots.length).toBe(8);
     const areas = roots.flatMap((r) => index.childCategories(r.catalogCategoryId));
     expect(areas.length).toBe(51);
     const topics = areas.flatMap((a) => index.childCategories(a.catalogCategoryId));
-    expect(topics.length).toBe(344);
+    expect(topics.length).toBe(348);
     // etapp 6, 7 and 10: the T07/T08 groups hold ten-word modules of the courses only; the new areas
     // Kompissvenska (R02-A07) and Småord & sambandsord (R02-A08) have ten-word entries, 5–7 per topic group;
     // merged entries are not on the menus
@@ -31,6 +31,8 @@ describe('real planning catalog (planning/catalog/swechan-catalog.v2.json)', () 
     for (const t of topics) {
       const all = index.modules.filter((m) => m.catalogCategoryId === t.catalogCategoryId);
       if (/^R02-A0[78]-/.test(t.catalogCategoryId)) expect(all.length, t.catalogCategoryId).toBeGreaterThanOrEqual(5);
+      // etapp 11c: Studiesvenska's four groups were split in two (four + three entries, each with its second half)
+      else if (t.catalogCategoryId.startsWith('R08-A07-')) expect(all.length, t.catalogCategoryId).toBe(/-T0[1-4]$/.test(t.catalogCategoryId) ? 4 : 3);
       else expect(all.length, t.catalogCategoryId).toBe(/-T0[78]$/.test(t.catalogCategoryId) ? 0 : 7);
       expect(index.plannedModulesIn(t.catalogCategoryId).length).toBe(all.filter((m) => !merged.has(m.catalogId)).length);
     }
@@ -61,7 +63,9 @@ describe('real planning catalog (planning/catalog/swechan-catalog.v2.json)', () 
       'Natur & geografi', 'Matematik & naturvetenskap', 'Teknik & digital värld', 'Kultur & fritid',
     ]);
     expect(index.getModule('SWC-HIS-02-03-07')?.titleSv).toBe('Kapitulation och undsättning');
-    expect(index.modules.every((m) => m.status === 'planned' && (m.targetWordCount === 10 || (m.targetWordCount >= 15 && m.targetWordCount <= 20)))).toBe(true);
+    expect(index.modules.every((m) => m.status === 'planned' && (m.targetWordCount === 10 || (m.targetWordCount >= 15 && m.targetWordCount <= 20) || (m.targetWordCount === 5 && m.catalogCategoryId.startsWith('R08-A07-'))))).toBe(true);
+    // etapp 11c: Studiesvenska plans five-word modules, and only Studiesvenska
+    expect(index.modules.filter((m) => m.targetWordCount === 5).length).toBe(28);
     expect(index.translationStatus()).toEqual({ categoriesWithJa: 0, modulesWithJa: 0 });
   });
 

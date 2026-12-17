@@ -27,7 +27,7 @@ export type OrderModule = {
   level: number;
   priority: number;
   catalogOrder: number;
-  /** A ten-word module (etapp 5–6: written for the path). In Universitetsord they come first in their subject and their track. */
+  /** A ten-word or five-word module (etapp 5–6 and 11c: written for the path). In Universitetsord they come first in their subject and their track. */
   ten: boolean;
 };
 
@@ -51,7 +51,7 @@ export function orderModules(repo: ContentRepository, config: TrackConfig, place
       level: levels.reduce((a, b) => a + b, 0) / Math.max(1, levels.length),
       priority: place.area.priority ?? 1.5,
       catalogOrder: m.recommendedOrder,
-      ten: m.words.length === 10,
+      ten: m.words.length === 10 || m.words.length === 5,
     });
   }
   problems.push(...configProblems(config, [...new Set(modules.map((m) => m.topicId))]));
