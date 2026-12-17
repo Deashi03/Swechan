@@ -3,7 +3,7 @@
  * sling), injuries, blood, digestion, hormones, immune system, pain qualities. Builds on the
  * body kits (body.ts, limbs.ts, anatomy.ts, organs.ts, senses.ts).
  */
-import { C, all, circle, ellipse, g, line, path, rect, star, waGrow, waIn, waShake, waSway, type Svg } from './kit';
+import { C, all, circle, ellipse, g, line, path, rect, star, waGrow, waIn, waShake, waSway, waPulse, type Svg } from './kit';
 import { headFront, headProfile, skull } from './body';
 import { handPalm, legSide, pointAt } from './limbs';
 import { kneeJoint, tendon } from './anatomy';
@@ -142,7 +142,7 @@ export const toilet = (): Svg => all(rect(70, 14, 30, 40, C.white, 4, C.ink, 2.4
 export const thermometer = (): Svg => all(rect(52, 10, 16, 80, C.white, 8, C.ink, 2.4), path('M56 50 L64 50 L64 90 L56 90 Z', C.red, null), circle(60, 96, 14, C.red, C.ink, 2.4), line('M68 30 L74 30 M68 40 L74 40 M68 50 L76 50 M68 60 L74 60 M68 70 L74 70', C.ink, 1.4), text(94, 54, '37°', 16, C.navy));
 export const bodyHeat = (): Svg => all(circle(60, 64, 52, 'rgba(239,138,60,0.16)', null), circle(60, 64, 40, 'rgba(239,138,60,0.22)', null), figure({ top: C.orange }));
 export const frostbite = (): Svg => all(handPalm([]), ...[[45, 31], [58, 26], [71, 30], [83, 39]].map(([x, y]) => circle(x!, y!, 5.4, '#b9d8f2', C.ink, 1.4)), star(104, 18, 8, '#d8eef8'));
-export const dehydration = (): Svg => all(path('M30 20 L70 20 L64 104 L36 104 Z', 'rgba(255,255,255,0.7)', C.ink, 2.4), path('M37 96 L63 96 L63 104 L37 104 Z', '#8cc7e8', null), path('M92 40 C102 56 102 66 92 70 C82 66 82 56 92 40 Z', '#d8eef8', C.ink, 2), line('M80 36 L104 74', C.red, 3.4));
+export const dehydration = (): Svg => all(path('M30 20 L70 20 L64 104 L36 104 Z', 'rgba(255,255,255,0.7)', C.ink, 2.4), path('M37 96 L63 96 L63 104 L37 104 Z', '#8cc7e8', null), waPulse('kropp-vatskebrist', path('M92 40 C102 56 102 66 92 70 C82 66 82 56 92 40 Z', '#d8eef8', C.ink, 2)), line('M80 36 L104 74', C.red, 3.4));
 export const dayRhythm = (): Svg => all(circle(60, 60, 46, C.white, C.ink, 2.4), path('M60 14 A46 46 0 0 1 60 106 Z', '#2f4a7a', null), circle(60, 60, 46, 'none', C.ink, 2.4), sun(38, 50, 9), moon(80, 50, 9), line('M60 60 L60 28 M60 60 L78 72', C.ink, 2.6), circle(60, 60, 3, C.ink, null));
 export const swapDay = (): Svg => all(sun(34, 34, 12), moon(88, 86, 13), path('M60 24 C86 24 96 40 96 58', 'none', HL, 3), path('M96 58 l-5 -7 l9 -1 Z', HL, HL, 1), path('M60 96 C34 96 24 80 24 62', 'none', HL, 3), path('M24 62 l5 7 l-9 1 Z', HL, HL, 1));
 export const sleepingPills = (): Svg => all(rect(20, 36, 44, 70, '#d8eef8', 6, C.ink, 2.4), rect(18, 24, 48, 14, C.white, 4, C.ink, 2.2), moon(42, 72, 10), pill(84, 90, 20, C.lilac, C.white), pill(96, 70, -30, C.lilac, C.white));

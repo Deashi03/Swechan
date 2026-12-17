@@ -8,7 +8,7 @@
  * small town hall with a clock tower (the municipality). Digits only; no words in the pictures and no
  * pointing fingers. A grey reference stands beside the coloured thing where a contrast helps.
  */
-import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, waBob, waIn, waPulse, waSway, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, waBob, waIn, waPulse, waSway, waGrow, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, T, arm } from './people';
 import { P as F, type Mood, greyed, drop } from './blindFix';
@@ -200,7 +200,7 @@ export const PUBLIC_SERVICE_MOTIFS: Record<string, Svg> = {
   'samh.trafikföretag': all(regionHQ(26, 70, 0.9), company(94, 70, 0.9), doc(60, 30, 0.8, all(line('M-8 10 Q-4 6 0 10 T8 10', C.navy, 1.2))), arrow(40, 40, 50, 34, HL, 1.6), arrow(70, 34, 80, 40, HL, 1.6), bus(76, 110, 0.6, RED), arrow(96, 74, 90, 84, C.green, 1.8), ground),
   'samh.upphandling': all(regionHQ(22, 60, 0.75), ...[[60, 30], [60, 62], [60, 94]].map(([x, y]) => arrow(42, 46, x! - 14, y!, C.grey, 1.4)), ...[30, 62, 94].map((y, i) => all(company(66, y + 12, 0.42, ['#e9c27a', '#c8a8d8', '#9ad0c0'][i]!), ...Array.from({ length: [3, 2, 4][i]! }, (_, k) => coin(84 + k * 7, y, 3.4)), i === 1 ? okB(112, y, 6) : '')), ring(80, 62, 26, HL)),
   'samh.biljettintäkt': all(ticket(18, 30, '', 1.1, -10), ticket(30, 46, '', 1.1, 8), arrow(42, 40, 54, 52, HL, 2), g('translate(70 70)', rect(-16, -12, 32, 32, '#c8735a', 3, C.ink, 1.4), rect(-6, -14, 12, 3, C.dark, 1, null)), ...[[62, 50], [72, 44], [80, 54]].map(([a, b]) => coin(a!, b!, 4.4)), rect(96, 30, 14, 72, C.white, 1, C.ink, 1.3), rect(97, 66, 12, 35, C.gold, 0, null), rect(97, 31, 12, 35, '#2a6ebb', 0, null), line('M94 66 L112 66', C.ink, 1.4), arrow(86, 80, 94, 80, HL, 1.6), bus(36, 110, 0.5, RED), ground),
-  'samh.dra-in': all(rect(4, 70, 112, 42, '#cfe2b0', 1, null), house(88, 96, 0.8, '#e8c07a'), house(108, 100, 0.6, '#e8a07a'), lowerSign(30, 40, '7'), cross(30, 40, 2.4, RED), greyed(bus(64, 108, 0.6, RED)), path('M52 82 L80 82', 'none', RED, 2.4), noB(70, 40, 8), ground),
+  'samh.dra-in': all(rect(4, 70, 112, 42, '#cfe2b0', 1, null), house(88, 96, 0.8, '#e8c07a'), house(108, 100, 0.6, '#e8a07a'), lowerSign(30, 40, '7'), waGrow('samh-dra-in', cross(30, 40, 2.4, RED)), greyed(bus(64, 108, 0.6, RED)), path('M52 82 L80 82', 'none', RED, 2.4), noB(70, 40, 8), ground),
   'samh.tillgänglighet': all(bus(84, 112, 0.8, RED, true), path('M93 107 L64 112', 'none', C.grey, 3.4), wheelchair(38, 112, 0.85, seated(0, -18, C.purple, C.hair, 'smile', 0.9)), arrow(54, 66, 70, 66, HL, 2), fig(12, C.orange, 'smile', { h: 0.62 }), line('M20 84 L24 112', C.white, 2), line('M20 84 L24 112', C.ink, 0.6), ground),
   'samh.låggolvsbuss': all(greyed(bus(60, 56, 0.9, RED, false, true)), bus(60, 112, 0.9, RED, true), g('translate(84 104)', rect(-8, -12, 16, 10, C.navy, 2, C.ink, 1.1), circle(-5, 0, 2.6, C.dark, null), circle(5, 0, 2.6, C.dark, null), line('M8 -12 L12 -18', C.ink, 1.4)), ring(70, 104, 12, HL), ground),
   'samh.sjukresa': all(hospital(92, 112, 1), taxi(38, 112, 1.1), g('translate(38 84)', circle(-2, 0, 4.4, C.skin, C.ink, 1), path('M-6 -1 C-6 -6 2 -6 2 -1 Z', GREYHAIR, null)), line('M8 104 L4 112 M12 104 L16 112', C.silver, 1.6), arrow(64, 70, 74, 70, HL, 2), ground),

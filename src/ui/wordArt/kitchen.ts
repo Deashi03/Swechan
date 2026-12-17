@@ -3,7 +3,7 @@
  * whisking, seasoning and measuring, serving, tastes and smells. One clear object per word;
  * verbs as a still with a tool, hand or arrow; adjectives as a contrast or a badge.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, waBob, waGrow, waIn, waPulse, waShake, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, waBob, waGrow, waIn, waPulse, waShake, moving, type Svg } from './kit';
 import { figure } from './figures';
 import { HL, T, bubble } from './people';
 import { ground, steam, plate, bowl, pan, hob, stove, spatula, pancake, whisk, rollingPin, bun, oven, tray, mitt, tin, mixer, glass, waffle, cream, spoon, measure, bottle, fingers, mouth, nose, waves, check, cross, leaf, shaker, specks, pot, cup, lemon, face, board, sprig, micro, bin, fly, garlic, apple, bananaK, bread, lettuce, candy, chocBar, licorice, chili, cracker, crunch, jelly, stars, fresh, mold, stink } from './kitchenKit';
@@ -30,7 +30,7 @@ export const KITCHEN_MOTIFS: Record<string, Svg> = {
   'kök.kavel': all(rect(10, 76, 100, 10, '#e0c08a', 2, C.ink, 1.6), ellipse(60, 74, 40, 6, '#f4e2c0', C.ink, 1.6), rollingPin(60, 60, -6, 1.1)),
   'kök.bakplåt': all(tray(60, 80, 90), ...[24, 44, 64, 84, 98].slice(0, 4).map((x, i) => bun(x + 6, 72 - (i % 2) * 2, 0.7))),
   'kök.form': all(tin(60, 72, 1.4)),
-  'kök.grädda': all(oven(60, 66, 1.1, all(tray(0, 14, 44), bun(-12, 8, 0.5), bun(8, 8, 0.5)), true), g('translate(98 18)', circle(0, 0, 10, C.white, C.ink, 1.4), line('M0 0 L0 -6 M0 0 L5 2', C.ink, 1.4))),
+  'kök.grädda': all(oven(60, 66, 1.1, all(tray(0, 14, 44), moving('kok-gradda', '0%{transform:scale(.75);opacity:.7}60%,100%{transform:scale(1);opacity:1}', { dur: 3, spin: true }, bun(-12, 8, 0.5), bun(8, 8, 0.5))), true), g('translate(98 18)', circle(0, 0, 10, C.white, C.ink, 1.4), line('M0 0 L0 -6 M0 0 L5 2', C.ink, 1.4))),
   'kök.ugnshandske': all(mitt(54, 64, 1.7)),
   'kök.kanelbulle': all(plate(60, 84, 40), bun(60, 70, 1.9, true), g('translate(98 30)', rect(-4, -12, 8, 24, '#a0673d', 3, C.ink, 1.2), rect(4, -10, 6, 22, '#8a5224', 3, C.ink, 1))),
   'kök.limpa': all(rect(10, 92, 100, 8, '#e0c08a', 2, C.ink, 1.6), path('M16 92 C14 60 30 50 60 50 C90 50 104 60 102 92 Z', '#8a5224', C.ink, 2), path('M30 70 C44 62 70 62 88 70', 'none', '#b8763a', 2), g('translate(94 92)', path('M0 0 L0 -30 C14 -30 22 -18 22 0 Z', '#c99a5a', C.ink, 1.4))),

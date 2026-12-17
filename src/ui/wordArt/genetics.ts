@@ -12,7 +12,7 @@
  * children or two eggs that give two different children).
  * Digits, maths signs and the base letters A T C G U only; no words, no brands, no logos.
  */
-import { C, all, circle, ellipse, g, line, path, rect, sparkle, type Svg } from './kit';
+import { C, all, circle, ellipse, g, line, path, rect, sparkle, waIn, type Svg } from './kit';
 import { figure } from './figures';
 import { HL, T, sun } from './people';
 import { greyed, P } from './blindFix';
@@ -247,7 +247,7 @@ export const GENETICS_MOTIFS: Record<string, Svg> = {
   'gen.baspar': all(bg(), greyed(ladder(32, 12, 96, 24, 8)), rung(20, 44, 54, 'A', 'T', 5), oval(32, 54, 17, 7),
     arr(52, 54, 62, 54, HL, 2.4), rect(64, 36, 48, 36, MARK, 6, null), baseBlock(76, 54, 'A', 20, 16), baseBlock(100, 54, 'T', 20, 16), line('M86 50 L90 50 M86 58 L90 58', C.ink, 1.6, '1.5 1.5'), frame(64, 36, 48, 36)),
   /** kopiera: one ladder on the left, an orange arrow, and two identical ladders on the right with = between them. */
-  'gen.kopiera': all(bg(), ladder(22, 24, 72, 18, 7), arr(36, 60, 54, 60), ladder(70, 24, 72, 18, 7), ladder(102, 24, 72, 18, 7), sign(86, 64, '=', 14, HL)),
+  'gen.kopiera': all(bg(), ladder(22, 24, 72, 18, 7), arr(36, 60, 54, 60), waIn('gen-kopiera', -24, 0, ladder(70, 24, 72, 18, 7), ladder(102, 24, 72, 18, 7)), sign(86, 64, '=', 14, HL)),
 
   // ── 3522 Gener och kromosomer ───────────────────────────────────────
   /** kromosom: a big lilac X-shaped chromosome in an orange ring; from one arm a thin DNA thread unwinds to a small helix, showing that it is packed DNA. */

@@ -182,7 +182,7 @@ export const SPACEFL_MOTIFS: Record<string, Svg> = {
   'rymdf.obemannad': podScene('empty'),
 
   // ── Månlandningar ──────────────────────────────────────────────────
-  'rymdf.månlandning': all(space(), earth(96, 24, 10), moonGround(86), lander(48, 100, 1.4), astronaut(88, 84, 0.7), arrow(26, 20, 40, 52, HL, 3)),
+  'rymdf.månlandning': all(space(), earth(96, 24, 10), moonGround(86), waIn('rymdf-manlandning', 0, -24, lander(48, 100, 1.4)), astronaut(88, 84, 0.7), arrow(26, 20, 40, 52, HL, 3)),
   'rymdf.månbil': all(space(), earth(20, 22, 8), moonGround(84), line('M10 104 L40 104 M14 108 L44 108', MOON2, 1.2),
     at(68, 98, 1, rect(-30, -14, 60, 6, C.grey, 1, C.ink, 1.3), line('M-10 -14 L-12 -26 M14 -14 L22 -30', C.ink, 1.4), path('M18 -32 Q22 -26 28 -32 Z', WHITE, C.ink, 1),
       ...[-22, 22].map((x) => all(circle(x, -2, 8, '#5a5d68', C.ink, 1.4), circle(x, -2, 3, C.grey, C.ink, 1))), rect(-20, -20, 10, 6, C.dark, 1, C.ink, 1)), astronaut(64, 72, 0.7), ring(68, 84, 40, 26)),

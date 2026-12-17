@@ -236,7 +236,7 @@ export const SKYMOT_MOTIFS: Record<string, Svg> = {
   'himrel.banhastighet': all(ellipseOrbit(), circle(16, 42, 4.4, '#7fb3e6', C.ink, 0.9), arrow(18, 38, 40, 24, HL, 3), circle(104, 76, 4.4, '#7fb3e6', C.ink, 0.9), arrow(102, 80, 94, 86, HL, 3),
     at(60, 100, 1, path('M-14 0 A14 14 0 0 1 14 0', 'none', WHITE, 2), line('M0 0 L9 -8', HL, 2), circle(0, 0, 1.8, WHITE, null))),
   'himrel.retrograd-rörelse': all(night(), stars(15), path('M8 82 C30 74 44 66 56 58 C70 48 76 60 66 66 C56 72 52 56 66 48 C80 40 96 36 112 30', 'none', '#9fb4e6', 1.4, ),
-    ...[[8, 82], [30, 74], [56, 58], [70, 56], [62, 62], [66, 48], [96, 36]].map(([x, y]) => circle(x!, y!, 2.6, '#e07a4a', null)), path('M72 56 C70 62 64 66 60 62', 'none', HL, 3), path('M57 58 L60 66 L64 59 Z', HL, null), frame(48, 40, 34, 34)),
+    ...[[8, 82], [30, 74], [56, 58], [70, 56], [62, 62], [66, 48], [96, 36]].map(([x, y]) => circle(x!, y!, 2.6, '#e07a4a', null)), waPulse('himrel-retrograd-rorelse', path('M72 56 C70 62 64 66 60 62', 'none', HL, 3), path('M57 58 L60 66 L64 59 Z', HL, null)), frame(48, 40, 34, 34)),
   // ── Ekliptikan ─────────────────────────────────────────────────────
   'himrel.himmelssfär': all(night(), circle(60, 60, 48, '#2a3860', null), stars(15), ellipse(60, 60, 48, 13, 'none', '#5d6f9e', 1), ellipse(60, 60, 13, 48, 'none', '#5d6f9e', 1), earth(60, 60, 8), circle(60, 60, 48, 'none', HL, 3)),
   'himrel.zenit': all(bg('#2a3860'), path('M4 96 A56 82 0 0 1 116 96 Z', '#1f2a4a', null), stars(12), rect(4, 96, 112, 16, '#2f4a33', 0, null), figure({ x: 60, h: 0.42, top: '#5a6a9a', bottom: '#2f3a5a' }),
