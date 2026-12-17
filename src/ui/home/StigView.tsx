@@ -12,23 +12,27 @@ import type { PathStep } from '../../modules/pathWindow';
 import type { AvatarName } from '../avatar/moments';
 import { PathView } from './PathView';
 
-export function StigView({ path, ids, done, tone, title, newWordsOf, hop, currentId, urara, compact, fill }: {
+/** Where Urara stands on a stig: today's recommended module when it is on it, otherwise the first one not done. */
+export function stigNextIndex(mods: readonly string[], done: ReadonlySet<string>, currentId?: string): number {
+  const rec = currentId && !done.has(currentId) ? mods.indexOf(currentId) : -1;
+  if (rec >= 0) return rec;
+  const i = mods.findIndex((id) => !done.has(id));
+  return i < 0 ? mods.length - 1 : i;
+}
+
+export function StigView({ path, ids, done, tone, title, newWordsOf, hop, currentId, urara, compact, page, alignBelow, autoScroll }: {
   path: TrackPath; ids: readonly string[]; done: ReadonlySet<string>; tone: string; title?: string; newWordsOf: (id: string) => number;
   hop?: { from: string; onStart?: () => void; onLand?: () => void };
   /** 1.17: today's recommended module; drawn as "Rekommenderad i dag" when it is on this stig. */
   currentId?: string;
   urara?: { name: AvatarName; play: boolean; label: string };
   compact?: boolean;
-  fill?: boolean;
+  /** 1.17.1: see PathView. */
+  page?: boolean; alignBelow?: number; autoScroll?: boolean;
 }) {
   const repo = getContent();
   const mods = useMemo(() => ids.filter((id) => repo.getModule(id)), [ids, repo]);
-  const nextIndex = useMemo(() => {
-    const rec = currentId && !done.has(currentId) ? mods.indexOf(currentId) : -1;
-    if (rec >= 0) return rec;
-    const i = mods.findIndex((id) => !done.has(id));
-    return i < 0 ? mods.length - 1 : i;
-  }, [mods, done, currentId]);
+  const nextIndex = useMemo(() => stigNextIndex(mods, done, currentId), [mods, done, currentId]);
   const allDone = mods.length > 0 && mods.every((id) => done.has(id));
   const steps: PathStep[] = useMemo(() => mods.map((id, i) => {
     const systemId = path.placeOf(id)?.systemId ?? null;
@@ -37,5 +41,5 @@ export function StigView({ path, ids, done, tone, title, newWordsOf, hop, curren
     return { moduleId: id, state: 'upcoming' as const, systemId, ...(i === nextIndex && !allDone ? { next: true as const } : {}) };
   }), [mods, done, nextIndex, allDone, path, currentId]);
   if (!mods.length) return null;
-  return <PathView path={path} steps={steps} newWordsOf={newWordsOf} plain tone={tone} title={title} hop={hop} urara={urara} compact={compact} fill={fill} />;
+  return <PathView path={path} steps={steps} newWordsOf={newWordsOf} plain tone={tone} title={title} hop={hop} urara={urara} compact={compact} page={page} alignBelow={alignBelow} autoScroll={autoScroll} />;
 }

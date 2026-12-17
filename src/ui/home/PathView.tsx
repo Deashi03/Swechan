@@ -35,17 +35,31 @@ const SIDE_X = { vardag: 28, universitet: 72 } as const;
 /** The module Urara stands at is drawn larger, with its label below. */
 const big = (s: PathStep) => s.state === 'current' || !!s.next;
 
-/** The visible part of the scroller, in the canvas's coordinates (the canvas starts at the top of the scroller). */
-function readView(el: HTMLElement): { top: number; bottom: number } {
-  const canvas = el.querySelector<HTMLElement>('.path-canvas');
-  const off = canvas ? canvas.offsetTop : 0;
-  const h = el.clientHeight || FALLBACK_VIEW;
-  return { top: el.scrollTop - off, bottom: el.scrollTop - off + h };
+/** 1.17.1: the stig is drawn again only when the visible part has moved this far (px), not on every frame. */
+const STEP = 300;
+
+type View = { top: number; bottom: number };
+/** The visible part, in the canvas's coordinates: of the panel's own scroller, or (`page`) of the screen. */
+function readView(canvas: HTMLElement | null, el: HTMLElement | null, page: boolean): View | null {
+  if (!canvas) return null;
+  if (page) {
+    const top = -canvas.getBoundingClientRect().top;
+    return { top, bottom: top + (window.innerHeight || FALLBACK_VIEW) };
+  }
+  if (!el || !el.clientHeight) return null;
+  const top = el.scrollTop - canvas.offsetTop;
+  return { top, bottom: top + el.clientHeight };
+}
+
+/** 1.17.1 (S2): the room below Urara's module in a narrow stig whose next module is number `nextIndex` from the
+ *  start, so that the columns of Universitet can line their next modules up. */
+export function compactRoomBelow(nextIndex: number): number {
+  return COMPACT.bottom + nextIndex * COMPACT.row + (nextIndex > 0 ? COMPACT.below : 0);
 }
 
 export const inDaysSv = (n: number) => (n <= 1 ? 'I morgon' : `Om ${n} dagar`);
 
-export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, title, above, below, hop, compact, fill }: {
+export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, title, above, below, hop, compact, page = false, alignBelow, autoScroll = true }: {
   path: TrackPath; steps: PathStep[]; newWordsOf: (moduleId: string) => number; urara?: { name: AvatarName; play: boolean; label: string }; only?: SystemId;
   /** 1.16 (etapp 3): a stig that is a plain list of modules (a university stig, Grundsvenska): straight, no days. */
   plain?: boolean;
@@ -59,8 +73,12 @@ export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, ti
   hop?: { from: string; onStart?: () => void; onLand?: () => void };
   /** 1.17 (del 2, D3): a narrow stig (a column in Universitet): small nodes, the label only under Urara's module. */
   compact?: boolean;
-  /** 1.17 (del 2): the stig fills the screen (a whole stig on its own page). */
-  fill?: boolean;
+  /** 1.17.1 (S1): the stig is part of the page and the page scrolls it – one finger, one scroll. */
+  page?: boolean;
+  /** 1.17.1 (S2): room below Urara's module (px), so that columns side by side line their next modules up. */
+  alignBelow?: number;
+  /** Scroll so that Urara's module is in the middle when the stig opens (default). */
+  autoScroll?: boolean;
 }) {
   const repo = getContent();
   const scroller = useRef<HTMLDivElement>(null);
@@ -77,31 +95,57 @@ export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, ti
       const below = steps[i - 1];
       if (below) y += g.row + (big(steps[i]!) ? g.below : big(below) ? g.above : 0);
     }
-    return { pts: steps.map((s, i) => ({ x: straight || !s.systemId ? 50 : SIDE_X[s.systemId], y: ys[i]! })), height: y + g.bottom };
-  }, [steps, n, straight, compact]);
+    const cur = steps.findIndex((s) => s.state === 'current' || s.next);
+    const extra = alignBelow !== undefined && cur >= 0 ? Math.max(0, alignBelow - (y + g.bottom - ys[cur]!)) : 0;
+    return { pts: steps.map((s, i) => ({ x: straight || !s.systemId ? 50 : SIDE_X[s.systemId], y: ys[i]! })), height: y + g.bottom + extra };
+  }, [steps, n, straight, compact, alignBelow]);
   // Where Urara stands: today's module, or (11c, one system) the next module of the system on the other system's day.
   const current = steps.findIndex((s) => s.state === 'current' || s.next);
 
   // 1.17 (del 2, punkt 1): the whole stig can be scrolled, from the first module to the last. Only the steps
   // near the visible part are drawn, so a stig with a thousand modules is as light as one with twenty.
-  const around = (y: number) => ({ top: y - FALLBACK_VIEW / 2, bottom: y + FALLBACK_VIEW / 2 });
-  const [view, setView] = useState<{ top: number; bottom: number }>(() => around(current >= 0 ? pts[current]!.y : 0));
+  // 1.17.1: drawn again only when the visible part has moved STEP px, never on every frame of a scroll.
+  const canvasRef = useRef<HTMLDivElement>(null);
+  const around = (y: number): View => ({ top: y - FALLBACK_VIEW / 2, bottom: y + FALLBACK_VIEW / 2 });
+  const [view, setView] = useState<View>(() => around(current >= 0 ? pts[current]!.y : 0));
   const frame = useRef(0);
+  const sync = (force = false) => {
+    const v = readView(canvasRef.current, scroller.current, page);
+    if (v) setView((old) => (!force && Math.abs(old.top - v.top) < STEP ? old : v));
+  };
   const onScroll = () => {
     if (frame.current) return;
-    frame.current = requestAnimationFrame(() => { frame.current = 0; const el = scroller.current; if (el && el.clientHeight) setView(readView(el)); });
+    frame.current = requestAnimationFrame(() => { frame.current = 0; sync(); });
   };
-  useEffect(() => () => cancelAnimationFrame(frame.current), []);
-  // The recommended module starts in the middle of the panel (no animation: instant scroll).
+  useEffect(() => {
+    if (!page) return () => cancelAnimationFrame(frame.current);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+    return () => { window.removeEventListener('scroll', onScroll); window.removeEventListener('resize', onScroll); cancelAnimationFrame(frame.current); };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [page]);
+  // The recommended module starts in the middle of the panel or the screen (no animation: instant scroll).
   const currentId = current >= 0 ? steps[current]!.moduleId : undefined;
+  const scrollToY = (y: number) => {
+    if (page) {
+      const canvas = canvasRef.current;
+      if (!canvas) return;
+      const top = canvas.getBoundingClientRect().top + window.scrollY;
+      window.scrollTo(0, Math.max(0, top + y - (window.innerHeight || FALLBACK_VIEW) / 2));
+    } else {
+      const el = scroller.current;
+      if (el) el.scrollTop = Math.max(0, y - (el.clientHeight || FALLBACK_VIEW) / 2 - 20);
+    }
+  };
   useLayoutEffect(() => {
-    const el = scroller.current;
-    if (!el || current < 0) return;
-    el.scrollTop = Math.max(0, pts[current]!.y - (el.clientHeight || FALLBACK_VIEW) / 2 - 20);
-    setView(el.clientHeight ? readView(el) : around(pts[current]!.y));
+    if (current < 0) return;
+    if (autoScroll) scrollToY(pts[current]!.y);
+    const v = readView(canvasRef.current, scroller.current, page);
+    const y = pts[current]!.y;
+    // Where the scroll could not reach (or nothing is laid out yet), draw around Urara's module.
+    setView(v && (!autoScroll || (v.top <= y && y <= v.bottom)) ? v : around(y));
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [currentId]);
-
 
   // 1.16 (etapp 5): the hop scene. Check on the finished module, the road fills up to the next one, Urara
   // crouches, hops in an arc and lands; the next module wakes. Tap anywhere on the stig to skip. Plays once.
@@ -113,11 +157,11 @@ export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, ti
     if (!hopKey || !hop) return;
     hop.onStart?.();
     if (reduced()) { hop.onLand?.(); return; }
-    const el = scroller.current;
     const a = pts[hopFrom]!, b = pts[current]!;
     // Show both modules: the finished one near the bottom of the panel.
-    if (el) el.scrollTop = Math.max(0, (a.y + b.y) / 2 - el.clientHeight / 2);
-    const width = el?.querySelector('.path-canvas')?.clientWidth ?? 0;
+    scrollToY((a.y + b.y) / 2 + 20);
+    sync(true);
+    const width = canvasRef.current?.clientWidth ?? 0;
     const lag = hopScene();
     setHopping({ dx: ((a.x - b.x) / 100) * width, dy: a.y - b.y, lag });
     const land = setTimeout(() => hop.onLand?.(), HOP.land * 1000 + lag);
@@ -155,18 +199,18 @@ export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, ti
 
   return (
     <section
-      className={`path-panel${tone ? ` tone-${tone}` : ''}${hopping ? ' hopping' : ''}${compact ? ' compact' : ''}${fill ? ' fill' : ''}`} aria-label={compact && title ? `Stigen ${title}` : 'Stigen'}
+      className={`path-panel${tone ? ` tone-${tone}` : ''}${hopping ? ' hopping' : ''}${compact ? ' compact' : ''}${page ? ' page' : ''}`} aria-label={compact && title ? `Stigen ${title}` : 'Stigen'}
       style={hopping ? ({ '--hop-dx': `${hopping.dx}px`, '--hop-dy': `${hopping.dy}px`, '--hop-lag': `${hopping.lag}ms` } as CSSProperties) : undefined}
       onPointerDownCapture={hopping ? () => setHopping(null) : undefined}
     >
-      <div className="path-scroll" ref={scroller} onScroll={onScroll}>
+      <div className="path-scroll" ref={scroller} onScroll={page ? undefined : onScroll}>
         <div className={`path-sides${straight ? ' single' : ''}`} aria-hidden>
           {plain && title && !compact && <span className={`path-side ${tone ?? ''}`}>{title}</span>}
           {!plain && (!only || only === 'vardag') && <span className="path-side vardag">{path.systems.find((s) => s.id === 'vardag')?.titleSv ?? 'Vardagssvenska'}</span>}
           {!plain && (!only || only === 'universitet') && <span className="path-side universitet">{path.systems.find((s) => s.id === 'universitet')?.titleSv ?? 'Universitetsord'}</span>}
         </div>
         {above}
-        <div className="path-canvas" style={{ height }}>
+        <div className="path-canvas" ref={canvasRef} style={{ height }}>
           <svg className="path-road" viewBox={`0 0 100 ${height}`} preserveAspectRatio="none" width="100%" height={height} aria-hidden>
             {whole && <path d={whole} className="road" vectorEffect="non-scaling-stroke" />}
             {walked && <path d={walked} className="walked" vectorEffect="non-scaling-stroke" />}

@@ -18,6 +18,8 @@ describe('Kurser (catalog navigation)', () => {
 
   it('root shows the eight real areas and no "all modules" list', async () => {
     wrap(<Explore />);
+    // 1.17.1: the stigar come first; the areas are behind "Ämnen och Min kö".
+    fireEvent.click(await screen.findByRole('button', { name: 'Ämnen och Min kö' }));
     const items = await choices();
     expect(items.length).toBe(8);
     expect(items[0]).toHaveTextContent('Vardag & hem');
@@ -54,7 +56,6 @@ describe('Kurser (catalog navigation)', () => {
 
   it('search results are typed and paginated (max 8 per page)', async () => {
     wrap(<Explore />);
-    await choices();
     fireEvent.change(screen.getByLabelText('Global sökning'), { target: { value: 'och' } });
     const planned = await screen.findByRole('region', { name: 'Planerade moduler' });
     expect(within(planned).getAllByRole('listitem').length).toBe(SEARCH_PAGE_SIZE);

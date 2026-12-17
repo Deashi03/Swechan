@@ -181,6 +181,8 @@ async function toDay(d, { greet = false } = {}) {
   await page.reload();
 }
 /** 1.17 (del 2): the home screen's cards. */
+// 1.17.1: Kurser shows the stigar first; the topics and Min kö are one tap away.
+const toTopics = () => page.getByRole('button', { name: 'Ämnen och Min kö' }).click();
 const homeReady = () => page.getByRole('heading', { name: 'Dagens repetition' }).waitFor();
 const startReview = () => page.locator('section[aria-labelledby="review-title"]').getByRole('button', { name: /^(Börja|Fortsätt|Repetera också \(frivilligt\))$/ }).click();
 const startModule = () => page.locator('section[aria-labelledby="module-title"]').getByRole('button', { name: /^(Börja|Fortsätt)$/ }).click();
@@ -297,11 +299,41 @@ try {
     assert(await visible(sheet.getByRole('button', { name: 'Lägg i Min kö' })), 'the sheet offers Min kö');
     await shot('02b-module-sheet');
     await sheet.getByRole('button', { name: 'Stäng' }).click();
-    // 1.17 (punkt 1): the whole stig scrolls; its last module is reachable.
-    await page.locator('.path-scroll').first().evaluate((el) => { el.scrollTop = 0; el.dispatchEvent(new Event('scroll')); });
-    await page.waitForTimeout(200);
+    // 1.17 (punkt 1), 1.17.1 (S1): the page scrolls the whole stig – there is no scroller inside the page.
+    assert(await page.locator('.path-panel.page .path-scroll').first().evaluate((el) => getComputedStyle(el).overflowY === 'visible'), '1.17.1: the stig has no scroller of its own');
+    await page.evaluate(() => window.scrollTo(0, 0));
+    await page.waitForTimeout(250);
     const lastTitle = await page.evaluate(() => document.querySelector('.path-step:last-child .path-label strong')?.textContent ?? '');
     assert((await page.locator('.path-canvas').first().evaluate((el) => parseInt(el.style.height, 10))) > 20000 && lastTitle.length > 0, `1.17: the Vardagssvenska stig scrolls to its far end (${lastTitle})`);
+    // A finger on the stig scrolls the page, all the way down to the first module.
+    const box = await page.locator('.path-canvas').first().boundingBox();
+    await page.mouse.move(195, Math.max(200, Math.min(600, (box?.y ?? 300) + 100)));
+    const before = await page.evaluate(() => window.scrollY);
+    await page.mouse.wheel(0, 1500);
+    await page.waitForTimeout(250);
+    assert((await page.evaluate(() => window.scrollY)) > before + 1000, '1.17.1: scrolling on the stig moves the page');
+    await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight));
+    await page.waitForTimeout(250);
+    const firstSeen = await page.evaluate(() => { const el = document.querySelector('.path-step:first-child'); const r = el?.getBoundingClientRect(); return !!r && r.bottom > 0 && r.top < window.innerHeight; });
+    assert(firstSeen, '1.17.1: the bottom of the page shows the first module of the stig');
+    // 1.17.1: smooth scrolling. With the CPU slowed down four times, a frame takes under 20 ms (median).
+    const cdp = await context.newCDPSession(page);
+    await cdp.send('Emulation.setCPUThrottlingRate', { rate: 4 });
+    await page.evaluate(() => window.scrollTo(0, Math.floor(document.documentElement.scrollHeight / 2)));
+    await page.waitForTimeout(300);
+    const frames = await page.evaluate(() => new Promise((done) => {
+      const ts = []; let n = 0;
+      const tick = (t) => { ts.push(t); window.scrollBy(0, n++ % 120 < 60 ? -40 : 40); if (ts.length < 120) requestAnimationFrame(tick); else done(ts.slice(1).map((x, i) => x - ts[i]).sort((a, b) => a - b)); };
+      requestAnimationFrame(tick);
+    }));
+    await cdp.send('Emulation.setCPUThrottlingRate', { rate: 1 });
+    await cdp.detach();
+    const fMedian = frames[Math.floor(frames.length / 2)];
+    log(`stig scroll at 4x CPU throttle (ms/frame): median ${fMedian.toFixed(1)}, p90 ${frames[Math.floor(frames.length * 0.9)].toFixed(1)}`);
+    assert(fMedian < 20, `1.17.1: scrolling the stig is smooth (median ${fMedian.toFixed(1)} ms per frame at 4x CPU throttle)`);
+    await page.evaluate(() => window.scrollTo(0, 0));
+    await page.waitForTimeout(250);
+    await shot('02c-kurser-stig-top');
   }
   await page.getByRole('navigation', { name: 'Huvudnavigering' }).getByRole('link', { name: 'Hem' }).click();
   await homeReady();
@@ -364,6 +396,8 @@ try {
     await page.locator('a.system-bar.universitet').click();
     assert(await visible(page.getByRole('list', { name: 'Stigar i STEM' })), '1.16: STEM shows its stigar side by side');
     assert(await visible(page.getByRole('region', { name: 'Stigen Naturvetenskap' }).getByRole('button', { name: /nästa på stigen$/ })), '1.17 (D3): a column is a stig of its own with its next module');
+    await page.waitForTimeout(300);
+    await shot('07c-university-columns');
     await page.getByRole('tab', { name: /Samhälle/ }).click();
     await page.getByRole('link', { name: /^Samhällsvetenskap: .*Visa stigen på hela skärmen$/ }).click();
     assert(await visible(page.getByRole('heading', { name: 'Samhällsvetenskap' })), '1.16: a stig inside Samhälle opens as a drawn stig');
@@ -470,6 +504,7 @@ try {
   // 0.4 phase F: the catalog menu ------------
   await toDay(day + 1);
   await page.goto(`${BASE}#/explore`);
+  await toTopics();
   await page.getByRole('link', { name: /Vardag & hem/ }).first().click();
   await page.getByRole('link', { name: /Mat & måltider/ }).first().click();
   await page.getByRole('link', { name: /Matlagningens verb/ }).first().click();
@@ -478,6 +513,7 @@ try {
   // From 0.66 every catalog entry is published (Naturupplevelser & reseliv, R08-A06, was the last planned area). The
   // planned-entry view is covered by Explore.test.tsx with a filtered mapping; here the former example is startable.
   await page.goto(`${BASE}#/explore`);
+  await toTopics();
   await page.getByRole('link', { name: /Kultur & fritid/ }).first().click();
   await page.getByRole('link', { name: /Naturupplevelser & reseliv/ }).first().click();
   await page.getByRole('link', { name: /Friluftsliv/ }).first().click();
@@ -485,6 +521,7 @@ try {
   await page.getByRole('button', { name: /Starta: Lär dig orden/ }).waitFor({ timeout: 15000 });
   assert(!(await page.getByText('Planerad').first().isVisible().catch(() => false)), 'the last catalog area is published, not planned');
   await page.goto(`${BASE}#/explore`);
+  await toTopics();
   await page.getByRole('link', { name: /Vardag & hem/ }).first().click();
   await page.getByRole('link', { name: /Mat & måltider/ }).first().click();
   await page.getByRole('link', { name: /Råvaror & skafferi/ }).first().click();
