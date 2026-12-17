@@ -10,7 +10,7 @@
  * odla (streak → warmth → colonies) / bakteriekoloni (one dot ringed and zoomed) / odling (a throat swab sent to a dish).
  * Digits, maths signs and chemical symbols only; no words, no brands, no protected emblems.
  */
-import { C, all, arrow, circle, ellipse, g, hand, line, path, rect, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, hand, line, moving, path, rect, type Svg } from './kit';
 import { HL, T } from './people';
 import { greyed } from './blindFix';
 import { figure } from './figures';
@@ -253,7 +253,7 @@ export const MICROBIO_MOTIFS: Record<string, Svg> = {
   /** blodsmitta: a drop of blood with a virus goes from one person through a used syringe to another person. */
   'mikro.blodsmitta': all(ground(), figure({ x: 16, h: 0.62, top: C.sky }), figure({ x: 104, h: 0.62, top: C.green }),
     g('translate(60 44) rotate(-10)', rect(-22, -6, 36, 12, 'rgba(255,255,255,0.8)', 2, C.ink, 1.6), rect(-20, -4, 22, 8, C.red, 1, null), rect(14, -1.5, 6, 3, C.grey2, 0, C.ink, 1), line('M20 0 L34 0', C.ink, 1.6), rect(-30, -8, 8, 16, C.grey2, 1, C.ink, 1.2)),
-    path('M60 64 C56 72 54 76 60 80 C66 76 64 72 60 64 Z', C.red, C.ink, 1.2), virus(60, 75, 2.2, C.white), arrow(28, 92, 48, 80, HL, 2.6), arrow(72, 80, 92, 92, HL, 2.6)),
+    path('M60 64 C56 72 54 76 60 80 C66 76 64 72 60 64 Z', C.red, C.ink, 1.2), virus(60, 75, 2.2, C.white), moving('mikro-blodsmitta-1', '0%{transform:translate(-8px,5px);opacity:.15}35%,100%{transform:translate(0,0);opacity:1}', { dur: 3.2 }, arrow(28, 92, 48, 80, HL, 2.6)), moving('mikro-blodsmitta-2', '0%,35%{transform:translate(-8px,-5px);opacity:.15}70%,100%{transform:translate(0,0);opacity:1}', { dur: 3.2 }, arrow(72, 80, 92, 92, HL, 2.6))),
   /** smittbärare: a smiling, healthy-looking person full of green germs is ringed; arrows go to two grey, sick people. */
   'mikro.smittbärare': all(ground(), figure({ x: 60, h: 0.9, top: C.orange }), ...[[52, 52], [68, 58], [56, 72], [66, 80], [50, 88], [62, 40], [72, 70]].map(([x, y]) => germ(x!, y!, 2)),
     oval(60, 70, 24, 44), greyed(figure({ x: 14, h: 0.55, face: 'neutral' }), figure({ x: 106, h: 0.55, face: 'neutral' })), thermo(26, 70, 30), arrow(36, 60, 24, 66, C.grey, 2), arrow(84, 60, 96, 66, C.grey, 2)),

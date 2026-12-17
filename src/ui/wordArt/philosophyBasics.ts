@@ -220,7 +220,7 @@ export const PHILOSOPHY_BASICS_MOTIFS: Record<string, Svg> = {
 
   // ── 2204 Logik och motsägelse ──
   /** To contradict: one bubble says sun, the other night, about the same moment – they clash. */
-  'filg.motsäga': all(bg(), fig(22, C.green, 'angry', { h: 0.66 }), fig(98, C.orange, 'angry', { h: 0.66, hairStyle: 'long' }), say(34, 26, 40, 30, 22, 52, sunI(34, 26, 8)), say(86, 26, 40, 30, 98, 52, all(rect(68, 13, 36, 26, NIGHT, 5, null), moonI(86, 26, 7), starDot(76, 18, 1.2), starDot(96, 34, 1.2))), bolt(60, 26, 0.9), ground),
+  'filg.motsäga': all(bg(), fig(22, C.green, 'angry', { h: 0.66 }), fig(98, C.orange, 'angry', { h: 0.66, hairStyle: 'long' }), say(34, 26, 40, 30, 22, 52, sunI(34, 26, 8)), say(86, 26, 40, 30, 98, 52, all(rect(68, 13, 36, 26, NIGHT, 5, null), moonI(86, 26, 7), starDot(76, 18, 1.2), starDot(96, 34, 1.2))), moving('filg-motsaga', '0%,100%{transform:translate(0,0)}20%,60%{transform:translate(-2.5px,0)}40%,80%{transform:translate(2.5px,0)}', { dur: 0.9 }, bolt(60, 26, 0.9)), ground),
   /** Self-contradiction: one head, two bubbles that say opposite things. */
   'filg.självmotsägelse': all(bg(), fig(60, C.purple, 'shock', { h: 0.82 }), say(26, 26, 36, 28, 52, 46, sunI(26, 26, 7)), say(94, 26, 36, 28, 68, 46, all(rect(78, 14, 32, 24, NIGHT, 5, null), moonI(94, 26, 6))), bolt(60, 16, 0.7), ground),
   /** Full of contradictions: a story scroll where every panel clashes with the next. */

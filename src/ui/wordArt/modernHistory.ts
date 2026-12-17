@@ -8,7 +8,7 @@
  * figure or thing where the contrast carries the meaning. No words in the pictures (only digits), no
  * brands, no political party symbols and no pointing fingers.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, star, waBob, waGrow, waIn, waPulse, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, star, waBob, waGrow, waIn, waPulse, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, T, arm, bubble, globe, plane, suitcase, thought } from './people';
 import { P as F, type Mood, greyed } from './blindFix';
@@ -211,9 +211,9 @@ export const MODERN_HISTORY_MOTIFS: Record<string, Svg> = {
   // ── 1957 Globaliseringens historia ──
   'modh.världshandel': all(globe(60, 60, 34), ship(60, 104, 0.7), plane(96, 20, 0.8, -10), line('M30 46 C40 30 70 26 88 44', HL, 2, '4 3'), path('M84 48 L89 45 L86 40', 'none', HL, 2), line('M88 76 C76 92 44 92 32 76', HL, 2, '4 3'), path('M36 72 L31 76 L33 81', 'none', HL, 2), ...[[34, 40], [86, 80]].map(([x, y]) => all(rect(x! - 5, y! - 4, 10, 8, C.tan, 1, C.ink, 1)))),
   'modh.multinationell': all(globe(60, 60, 34), ...[[44, 50], [76, 48], [70, 80], [36, 74]].map(([x, y]) => at(x!, y!, 0.8, rect(-6, -14, 12, 14, C.white, 1, C.ink, 1.2), circle(0, -10, 3, HL, null))), at(60, 108, 1, rect(-10, -12, 20, 12, C.white, 1, C.ink, 1.2), circle(0, -8, 4, HL, null))),
-  'modh.utlokalisera': all(greyed(factory(32, 98, 0.75, false)), gfig(14, { h: 0.45 }), arrow(54, 60, 74, 60, HL, 2.8), factory(94, 98, 0.75, true), fig(104, C.orange, 'calm', { h: 0.42, skin: '#c8956a', hairStyle: 'long' }), sunS(100, 16, 6), ground),
+  'modh.utlokalisera': all(greyed(factory(32, 98, 0.75, false)), gfig(14, { h: 0.45 }), waIn('modh-utlokalisera', -10, 0, arrow(54, 60, 74, 60, HL, 2.8)), waIn('modh-utlokalisera-fabrik', -16, 0, factory(94, 98, 0.75, true)), fig(104, C.orange, 'calm', { h: 0.42, skin: '#c8956a', hairStyle: 'long' }), sunS(100, 16, 6), ground),
   'modh.låglöneland': all(fig(30, C.orange, 'frown', { h: 0.65, skin: '#c8956a', hairStyle: 'long' }), sewing(46, 84, 1), coin(30, 34, 3), greyed(fig(92, C.grey, 'smile', { h: 0.65 })), greyed(coin(84, 30, 5), coin(96, 30, 5), coin(90, 22, 5), coin(84, 40, 5), coin(96, 40, 5)), line('M62 112 L62 24', GREY, 1.4, '3 3'), ground),
-  'modh.ömsesidigt-beroende': all(path('M22 112 L56 38 L62 40 L32 112 Z', RED, C.ink, 1.4), path('M98 112 L64 38 L58 40 L88 112 Z', BLUE, C.ink, 1.4), bustK(42, 78, C.white, 1.1), bustK(78, 78, C.white, 1.1), gear(48, 20, 9, RED, 10), gear(70, 20, 9, BLUE, 32), arrow(30, 12, 36, 22, HL, 1.6), arrow(90, 28, 84, 18, HL, 1.6), line('M4 112 L116 112', C.grey2, 2)),
+  'modh.ömsesidigt-beroende': all(path('M22 112 L56 38 L62 40 L32 112 Z', RED, C.ink, 1.4), path('M98 112 L64 38 L58 40 L88 112 Z', BLUE, C.ink, 1.4), bustK(42, 78, C.white, 1.1), bustK(78, 78, C.white, 1.1), moving('modh-beroende-1', '0%{transform:rotate(0)}100%{transform:rotate(360deg)}', { dur: 6, spin: true }, gear(48, 20, 9, RED, 10)), moving('modh-beroende-2', '0%{transform:rotate(0)}100%{transform:rotate(-360deg)}', { dur: 6, spin: true }, gear(70, 20, 9, BLUE, 32)), arrow(30, 12, 36, 22, HL, 1.6), arrow(90, 28, 84, 18, HL, 1.6), line('M4 112 L116 112', C.grey2, 2)),
   'modh.charterresa': all(rect(0, 92, 120, 20, SAND, 0, null), waves(4, 116, 88), sunS(98, 18, 8), plane(42, 22, 1.1, -8), palmTree(100, 106, 0.9), fig(52, C.orange, 'laugh', { h: 0.62, hairStyle: 'long' }), suitcase(70, 104, BLUE), at(24, 104, 1, path('M-14 0 C-14 -10 14 -10 14 0 Z', RED, C.ink, 1.2), line('M0 0 L0 6', C.ink, 1.4))),
   'modh.världsomspännande': all(globe(46, 58, 32), circle(46, 58, 42, 'none', HL, 2.4), ...Array.from({ length: 10 }, (_, i) => { const a = (i / 10) * Math.PI * 2; return circle(46 + Math.cos(a) * 42, 58 + Math.sin(a) * 42, 3.6, C.yellow, C.ink, 1.1); }), greyed(globe(102, 94, 14), circle(98, 88, 5, 'none', C.dark, 1.6), circle(98, 88, 1.8, C.dark, null))),
 };

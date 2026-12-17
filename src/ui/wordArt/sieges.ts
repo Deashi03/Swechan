@@ -186,7 +186,7 @@ export const SIEGE_MOTIFS: Record<string, Svg> = {
   'beläg.smuggla': night(rect(2, 84, 116, 30, '#3f5a80', 2, null), waIn('beläg-smuggla', -20, 0, boat(54, 90, 1.3), sack(42, 82, 0.6), sack(54, 82, 0.6)), path('M34 84 L76 84 L72 76 L38 76 Z', 'rgba(220,210,170,0.5)', C.ink, 1), ...[42, 50, 58, 66].map((x) => line(`M${x} 77 L${x - 2} 84`, C.ink, 0.6)),
     shift(-4, -20, peasant(74, 0.5, '#5a6a80', 'calm')), wall(92, 50, 26, '#8f887c', 84)),
   'beläg.isolerad.2': all(rect(4, 6, 112, 104, '#eef0ea', 6, C.ink, 1.4), castleS(60, 72, 0.42), ring(60, 58, 30, C.grey2, 1.4, '3 4'), scroll(16, 20, 0.7), arc('M24 24 C36 30 40 38 32 42 C26 44 22 40 24 36', C.grey), cart(102, 96, 0.55), arc('M92 94 C82 92 80 84 88 82 C92 82 94 86 92 88', C.grey), boat(18, 98, 0.45), arc('M26 94 C38 90 40 82 32 80 C28 80 26 84 28 86', C.grey), peasant(100, 0.34, '#5a6a80', 'frown'), arc('M96 40 C86 42 84 50 90 52', C.grey)),
-  'beläg.utfall.2': all(wall(4, 46, 40), archDoor(24, 16, 30, '#3a2e26'), soldier(52, 0.62, DEF, 'angry'), soldier(70, 0.62, DEF, 'angry'), arrow(46, 44, 100, 44, DEF, 3), tent(104, 112, 0.8), greyed(soldier(96, 0.5, C.grey)), ground),
+  'beläg.utfall.2': all(wall(4, 46, 40), archDoor(24, 16, 30, '#3a2e26'), waIn('belag-utfall-2', -14, 0, soldier(52, 0.62, DEF, 'angry'), soldier(70, 0.62, DEF, 'angry'), arrow(46, 44, 100, 44, DEF, 3)), tent(104, 112, 0.8), greyed(soldier(96, 0.5, C.grey)), ground),
 
   // 2023 Kontravallationslinjer och kringvärn
   'beläg.befästning': all(path('M12 112 L18 70 L42 60 L60 70 L78 60 L102 70 L108 112 Z', STONE, C.ink, 1.6), ...[18, 42, 60, 78, 102].map((x, i) => rect(x - 6, i % 2 ? 50 : 60, 12, i % 2 ? 62 : 52, STONE, 1, C.ink, 1.4)),
