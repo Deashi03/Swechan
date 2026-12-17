@@ -24228,22 +24228,23 @@
    "bodyFile": "remiss-och-specialist.json"
   },
   {
-   "standard": 2,
    "id": "m.recept-och-apotek",
    "contentVersion": 7,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-17",
    "titleSv": "Recept och apotek",
    "titleJa": "{処方箋|しょほうせん}と{薬局|やっきょく}",
-   "descriptionSv": "Lär dig hämta ut medicin på apoteket, förstå vad farmaceuten säger om recept och billigare läkemedel och veta hur högkostnadsskyddet fungerar.",
-   "descriptionJa": "{薬局|やっきょく}で{薬|くすり}を{受|う}け{取|と}り、{処方箋|しょほうせん}や{安|やす}い{薬|くすり}についての{薬剤師|やくざいし}の{説明|せつめい}を{理解|りかい}し、{高額療養費|こうがくりょうようひ}{制度|せいど}のしくみがわかるようになります。",
+   "descriptionSv": "Lär dig hämta ut medicin på recept, förstå vad farmaceuten säger om billigare läkemedel och veta hur skyddet mot höga kostnader fungerar.",
+   "descriptionJa": "{処方箋|しょほうせん}の{薬|くすり}を{受|う}け{取|と}り、{安|やす}い{薬|くすり}についての{薬剤師|やくざいし}の{説明|せつめい}を{理解|りかい}し、{高|たか}い{医療費|いりょうひ}から{守|まも}る{制度|せいど}のしくみがわかるようになります。",
    "categoryId": "R02-A02-T04",
    "tags": [
     "hälsa",
     "läkemedel",
     "apotek"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.remiss-och-specialist"
+   ],
    "related": [],
    "recommendedOrder": 800.6126,
    "words": [
@@ -24288,25 +24289,27 @@
      "active": true
     }
    ],
+   "standard": 2,
    "bodyFile": "recept-och-apotek.json"
   },
   {
-   "standard": 2,
-   "id": "m.v3-133",
-   "contentVersion": 5,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Sjukdomar & diagnoser, fortsättning 1 (utkast)",
-   "titleJa": "{結果|けっか}の{知|し}らせと{経過観察|けいかかんさつ}",
-   "descriptionSv": "Lär dig förstå provsvar och besked från läkaren, och vad som händer efteråt med uppföljning, sjukskrivning och intyg.",
-   "descriptionJa": "{検査結果|けんさけっか}や{医者|いしゃ}からの{知|し}らせを{理解|りかい}し、そのあとの{経過観察|けいかかんさつ}、{病気休暇|びょうききゅうか}、{診断書|しんだんしょ}について{話|はな}せるようになります。",
+   "id": "m.sjukskriven-i-vintras",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-17",
+   "titleSv": "Sjuk och sjukskriven",
+   "titleJa": "{病気|びょうき}と{病気休暇|びょうききゅうか}",
+   "descriptionSv": "Lär dig prata om att vara sjuk länge, om sjukskrivning och läkarintyg, och om hur man undviker att smitta andra.",
+   "descriptionJa": "{長|なが}く{病気|びょうき}になること、{病気休暇|びょうききゅうか}や{診断書|しんだんしょ}、そしてほかの{人|ひと}にうつさない{方法|ほうほう}について{話|はな}せるようになります。",
    "categoryId": "R02-A02-T03",
    "tags": [
     "hälsa",
-    "vård",
-    "vårdbesök"
+    "sjukdom",
+    "arbete"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.recept-och-apotek"
+   ],
    "related": [],
    "recommendedOrder": 800.6133,
    "words": [
@@ -24351,7 +24354,8 @@
      "active": true
     }
    ],
-   "bodyFile": "v3-133.json"
+   "standard": 2,
+   "bodyFile": "sjukskriven-i-vintras.json"
   },
   {
    "standard": 2,
@@ -28640,20 +28644,22 @@
    "bodyFile": "soka-stod.json"
   },
   {
-   "standard": 2,
    "id": "m.inre-och-yttre-motivation",
    "contentVersion": 3,
-   "updatedAt": "2026-12-03",
+   "updatedAt": "2026-12-17",
    "titleSv": "Inre och yttre motivation",
    "titleJa": "{内発的|ないはつてき}・{外発的動機|がいはつてきどうき}づけ",
-   "descriptionSv": "Lär dig prata om vad som får dig att vilja göra saker, och om skillnaden mellan att göra något för sin egen skull och för en belöning.",
-   "descriptionJa": "{何|なに}が{自分|じぶん}をやる{気|き}にさせるのか、また{自分|じぶん}のためにすることとごほうびのためにすることの{違|ちが}いについて{話|はな}せるようになります。",
+   "descriptionSv": "Lär dig prata om vad som får dig att vilja göra saker, om skillnaden mellan att göra något för sin egen skull och för en belöning, och om hur trötthet påverkar humöret.",
+   "descriptionJa": "{何|なに}が{自分|じぶん}をやる{気|き}にさせるのか、{自分|じぶん}のためにすることとごほうびのためにすることの{違|ちが}い、そして{疲|つか}れが{気分|きぶん}にどう{影響|えいきょう}するかについて{話|はな}せるようになります。",
    "categoryId": "R02-A03-T06",
    "tags": [
-    "motivation"
+    "motivation",
+    "stress"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.soka-stod"
+   ],
    "related": [],
    "recommendedOrder": 900.6122,
    "words": [
@@ -28698,6 +28704,7 @@
      "active": true
     }
    ],
+   "standard": 2,
    "bodyFile": "inre-och-yttre-motivation.json"
   },
   {
@@ -32481,10 +32488,9 @@
    "bodyFile": "foraldraledighet.json"
   },
   {
-   "standard": 2,
    "id": "m.familjesammankomster",
    "contentVersion": 4,
-   "updatedAt": "2026-12-03",
+   "updatedAt": "2026-12-17",
    "titleSv": "Familjesammankomster",
    "titleJa": "{家族|かぞく}の{集|あつ}まり",
    "descriptionSv": "Lär dig prata om stora släktträffar: att ta emot långväga gäster, äta tillsammans vid långbordet och hålla sams med hela släkten.",
@@ -32496,7 +32502,9 @@
     "släkt"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.foraldraledighet"
+   ],
    "related": [],
    "recommendedOrder": 1000.6118,
    "words": [
@@ -32541,6 +32549,7 @@
      "active": true
     }
    ],
+   "standard": 2,
    "bodyFile": "familjesammankomster.json"
   },
   {
@@ -42434,7 +42443,7 @@
   {
    "id": "m.livsval-och-prioriteringar",
    "contentVersion": 7,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-17",
    "titleSv": "Livsval och prioriteringar",
    "titleJa": "{人生|じんせい}の{選択|せんたく}と{優先順位|ゆうせんじゅんい}",
    "descriptionSv": "Lär dig prata om stora val i livet och om att prioritera: jobb eller familj, pengar eller tid, och vad man är beredd att ge upp.",
@@ -42446,7 +42455,9 @@
     "livsfaser"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.normer-och-forvantningar"
+   ],
    "related": [],
    "recommendedOrder": 1200.6129999999998,
    "words": [
