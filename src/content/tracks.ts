@@ -63,7 +63,8 @@ export type Course = z.infer<typeof Course>;
  */
 export const PathMember = z.union([
   z.object({ track: z.string().regex(/^[a-z]+$/) }),
-  z.object({ area: z.string().regex(/^R\d\d-A\d\d$/) }),
+  /** 1.16: `titleSv` names the subject as a stig of its own in the university view. */
+  z.object({ area: z.string().regex(/^R\d\d-A\d\d$/), titleSv: z.string().optional() }),
   z.object({ module: z.string().startsWith('m.') }),
 ]);
 export type PathMember = z.infer<typeof PathMember>;
@@ -79,6 +80,8 @@ export const StudyPath = z.object({
   courses: z.boolean().optional(),
   /** Etapp 11c: the number of words in the path's own modules when it is not the usual 10 or 15–20 (Studiesvenska: 5). */
   moduleWords: z.number().int().positive().optional(),
+  /** 1.16 (etapp 3): the path is shown as a stig of its own beside the systems (Grundsvenska), not among the university paths. */
+  standalone: z.boolean().optional(),
 });
 export type StudyPath = z.infer<typeof StudyPath>;
 
@@ -230,6 +233,9 @@ export function courseSpans(system: TrackSystem, moduleCount: number): CourseSpa
   }).filter((c) => c.to > c.from);
 }
 
+/** 1.16 (etapp 3): a stig inside a university path. */
+export type PathSection = { key: string; pathId: string; titleSv: string; art: string; ids: string[] };
+
 export type ModulePlace = {
   systemId: SystemId;
   systemTitle: string;
@@ -260,6 +266,8 @@ export class TrackPath {
   private readonly pathOfModule = new Map<string, string>();
   private readonly pathLists = new Map<string, string[]>();
   private readonly pathSpans = new Map<string, CourseSpan[]>();
+  /** 1.16 (etapp 3): the stigar inside a path – one per track or subject member, modules in the order of the system. */
+  private readonly sections = new Map<string, PathSection[]>();
   private readonly leadPath: StudyPath | undefined;
   private readonly nonLead: string[];
   private readonly pattern: ('focus' | 'natural')[];
@@ -298,12 +306,29 @@ export class TrackPath {
       else byTrack.set(m.track, sp.id);
     }
     for (const sp of this.studyPaths) this.pathLists.set(sp.id, []);
+    const trackTitles = new Map((uni?.tracks ?? []).map((t) => [t.id, t.titleSv]));
+    const sectionOf = new Map<string, PathSection>();
+    for (const sp of this.studyPaths) {
+      const list: PathSection[] = [];
+      for (const m of sp.members) {
+        if ('module' in m) continue;
+        const key = 'area' in m ? m.area : m.track;
+        const sec: PathSection = { key, pathId: sp.id, titleSv: 'area' in m ? m.titleSv ?? sp.titleSv : trackTitles.get(m.track) ?? m.track, art: 'area' in m ? m.area : uni?.tracks.find((t) => t.id === m.track)?.areas[0]?.area ?? key, ids: [] };
+        list.push(sec);
+        sectionOf.set(`${sp.id}/${'area' in m ? 'a' : 't'}/${key}`, sec);
+      }
+      this.sections.set(sp.id, list);
+    }
     for (const id of this.lists.universitet) {
       const area = areaOf?.(id);
-      const pid = byModule.get(id) ?? (area ? byArea.get(area) : undefined) ?? byTrack.get(this.places.get(id)!.trackId);
+      const trackId = this.places.get(id)!.trackId;
+      const pid = byModule.get(id) ?? (area ? byArea.get(area) : undefined) ?? byTrack.get(trackId);
       if (!pid) continue;
       this.pathOfModule.set(id, pid);
       this.pathLists.get(pid)!.push(id);
+      // The stig inside the path: the subject's own if the path has one, else the track's, else the first.
+      const sec = (area ? sectionOf.get(`${pid}/a/${area}`) : undefined) ?? sectionOf.get(`${pid}/t/${trackId}`) ?? this.sections.get(pid)?.[0];
+      sec?.ids.push(id);
     }
     this.nonLead = this.lists.universitet.filter((id) => !this.leadPath || this.pathOfModule.get(id) !== this.leadPath.id);
     for (const sp of this.studyPaths) {
@@ -409,6 +434,13 @@ export class TrackPath {
 
   /** The modules of a path in the path's own order (the order of the system). */
   modulesOfPath(pathId: string): readonly string[] { return this.pathLists.get(pathId) ?? []; }
+
+  /** 1.16 (etapp 3): the stigar inside a path (Naturvetenskap, Matematik and Teknik & data in STEM). */
+  pathSections(pathId: string): readonly PathSection[] { return this.sections.get(pathId) ?? []; }
+  /** 1.16 (etapp 3): the university paths shown in the university view (all but the standalone ones). */
+  universityPaths(): StudyPath[] { return this.studyPaths.filter((p) => !p.standalone); }
+  /** 1.16 (etapp 3): the paths shown as a stig of their own beside the systems (Grundsvenska). */
+  standalonePaths(): StudyPath[] { return this.studyPaths.filter((p) => p.standalone); }
 
   /** The paths that can be the focus (all but the lead path). */
   focusablePaths(): StudyPath[] { return this.studyPaths.filter((p) => !p.lead); }

@@ -19,6 +19,8 @@ import { openModuleQueue } from '../../modules/moduleQueue';
 import { pathWindow, type PathWindowInput } from '../../modules/pathWindow';
 import { learnConfig } from '../../config/appConfig';
 import { PathView } from '../home/PathView';
+import { StigView } from '../home/StigView';
+import { homeStigar } from '../home/stigar';
 import { modulePlace } from '../../content/trackPathRuntime';
 import { chapterState } from '../../rewards/chapters';
 import { getPendingRewards, unlockedMoments } from '../../rewards/rewards';
@@ -167,6 +169,11 @@ export function Home() {
   const tomorrowPlace = tomorrowModule && path?.placeOf(tomorrowModule.id);
   const tomorrow = tomorrowModule ? `${tomorrowPlace ? `${tomorrowPlace.systemTitle} · ` : ''}${tomorrowModule.titleSv}${currentDays > 1 ? ' · nästa del' : ''}` : null;
 
+  // 1.16 (etapp 3): which stig the home screen draws (remembered on this phone; Vardagssvenska by default).
+  const [stig, setStig] = useState<string>(() => { try { return localStorage.getItem('swechan.homeStig') ?? 'vardag'; } catch { return 'vardag'; } });
+  const chooseStig = (id: string) => { setStig(id); try { localStorage.setItem('swechan.homeStig', id); } catch { /* private mode */ } };
+  const ownStig = useMemo(() => (path && stig !== 'vardag' ? homeStigar(path).find((st) => st.id === stig && st.pathId) : undefined), [path, stig]);
+
   const wotd = useMemo(() => (today ? wordOfTheDay(today) : undefined), [today]);
 
   return (
@@ -186,20 +193,25 @@ export function Home() {
       </header>
 
       {path && (
-        <div className="system-bars">
-          {path.systems.map((sys) => {
+        <div className="system-bars three" role="group" aria-label="Stigar">
+          {homeStigar(path).map((st) => {
             // 1.11 (etapp 8): the course the learner is in (Vardag 1, Grundkurs …), not the whole system.
-            const course = path.currentCourse(sys.id, completedIds);
-            const ids = course ? path.modulesOfCourse(course) : path.modulesOf(sys.id);
+            const course = st.system && st.id !== 'universitet' ? path.currentCourse(st.system, completedIds) : undefined;
+            const ids = course ? path.modulesOfCourse(course) : st.ids;
             const total = ids.length;
             const doneN = ids.filter((id) => completedIds.has(id)).length;
-            return (
-              <a key={sys.id} className={`system-bar ${sys.id}`} href={href({ name: 'system', id: sys.id })} aria-label={`${sys.titleSv}, ${course?.titleSv ?? ''}: ${doneN} av ${total} moduler`}>
-                <span className="row between"><strong>{course?.titleSv ?? sys.titleSv}</strong><span className="xsmall">{doneN} av {total}</span></span>
-                <ProgressBar value={doneN} max={total} label={course?.titleSv ?? sys.titleSv} onPrimary />
-                <span className="xsmall">{sys.titleSv}</span>
-              </a>
+            const label = `${st.titleSv}${course ? `, ${course.titleSv}` : ''}: ${doneN} av ${total} moduler`;
+            const body = (
+              <>
+                <strong>{st.titleSv}</strong>
+                <ProgressBar value={doneN} max={total} label={st.titleSv} onPrimary />
+                <span className="xsmall">{course ? `${course.titleSv} · ` : ''}{doneN} av {total}</span>
+              </>
             );
+            // 1.16 (etapp 3): Vardagssvenska and Grundsvenska are drawn here; Universitet has several stigar and opens its own view.
+            return st.id === 'universitet'
+              ? <a key={st.id} className={`system-bar ${st.tone}`} href={href(st.route)} aria-label={`${label}. Öppna Universitet`}>{body}</a>
+              : <button key={st.id} type="button" className={`system-bar ${st.tone}${stig === st.id ? ' on' : ''}`} aria-pressed={stig === st.id} aria-label={label} onClick={() => chooseStig(st.id)}>{body}</button>;
           })}
         </div>
       )}
@@ -228,8 +240,11 @@ export function Home() {
         </section>
       )}
 
-      {path && vardagSteps.length > 0 && (
-        <PathView path={path} steps={vardagSteps} only="vardag" newWordsOf={newWordsOf} urara={{ name: moment?.name ?? 'urara', play: moment?.play ?? false, label: HOME_LABEL[moment?.name ?? 'urara'] ?? 'Urara' }} />
+      {path && ownStig && (
+        <StigView path={path} ids={ownStig.ids} done={completedIds} tone={ownStig.tone} title={ownStig.titleSv} newWordsOf={newWordsOf} />
+      )}
+      {path && !ownStig && vardagSteps.length > 0 && (
+        <PathView path={path} steps={vardagSteps} only="vardag" tone="vardag" newWordsOf={newWordsOf} urara={{ name: moment?.name ?? 'urara', play: moment?.play ?? false, label: HOME_LABEL[moment?.name ?? 'urara'] ?? 'Urara' }} />
       )}
 
       <section className="card today-card stack-sm" aria-labelledby="today-title">

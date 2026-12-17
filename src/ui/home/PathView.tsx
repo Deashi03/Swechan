@@ -10,13 +10,12 @@ import { useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { getContent } from '../../content/repository';
 import type { SystemId, TrackPath } from '../../content/tracks';
 import type { PathStep } from '../../modules/pathWindow';
-import { navigate } from '../app/router';
 import { Avatar } from '../avatar/Avatar';
 import type { AvatarName } from '../avatar/moments';
 import { Art } from '../art/LazyArt';
 import { Icon } from '../components/Icon';
 import { mixedClasses } from './MixedPanel';
-import { ModuleSheet } from './ModuleSheet';
+import { ModuleMenu, type MenuTarget } from './ModuleMenu';
 
 const ROW = 112;
 /** Extra room around the recommended module: its label lies below it. */
@@ -31,10 +30,21 @@ const big = (s: PathStep) => s.state === 'current' || !!s.next;
 
 export const inDaysSv = (n: number) => (n <= 1 ? 'I morgon' : `Om ${n} dagar`);
 
-export function PathView({ path, steps, newWordsOf, urara, only }: { path: TrackPath; steps: PathStep[]; newWordsOf: (moduleId: string) => number; urara?: { name: AvatarName; play: boolean; label: string }; only?: SystemId }) {
+export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, title, above, below }: {
+  path: TrackPath; steps: PathStep[]; newWordsOf: (moduleId: string) => number; urara?: { name: AvatarName; play: boolean; label: string }; only?: SystemId;
+  /** 1.16 (etapp 3): a stig that is a plain list of modules (a university stig, Grundsvenska): straight, no days. */
+  plain?: boolean;
+  /** 1.16: the stig's colour class (vardag, universitet, grund, stem, humaniora, samhalle). */
+  tone?: string;
+  /** 1.16: the label at the top of the panel (default: the system's name). */
+  title?: string;
+  /** 1.16: rows above the first and below the last step ("Visa fler"). */
+  above?: React.ReactNode; below?: React.ReactNode;
+}) {
   const repo = getContent();
   const scroller = useRef<HTMLDivElement>(null);
-  const [sheet, setSheet] = useState<PathStep | null>(null);
+  const [menu, setMenu] = useState<MenuTarget | null>(null);
+  const straight = !!only || !!plain;
   const n = steps.length;
   // Bottom to top: the oldest completed module is lowest. The gap is larger next to the recommended module.
   const { pts, height } = useMemo(() => {
@@ -45,8 +55,8 @@ export function PathView({ path, steps, newWordsOf, urara, only }: { path: Track
       const below = steps[i - 1];
       if (below) y += ROW + (big(steps[i]!) ? CUR_BELOW : big(below) ? CUR_ABOVE : 0);
     }
-    return { pts: steps.map((s, i) => ({ x: only || !s.systemId ? 50 : SIDE_X[s.systemId], y: ys[i]! })), height: y + PAD_BOTTOM };
-  }, [steps, n, only]);
+    return { pts: steps.map((s, i) => ({ x: straight || !s.systemId ? 50 : SIDE_X[s.systemId], y: ys[i]! })), height: y + PAD_BOTTOM };
+  }, [steps, n, straight]);
   // Where Urara stands: today's module, or (11c, one system) the next module of the system on the other system's day.
   const current = steps.findIndex((s) => s.state === 'current' || s.next);
 
@@ -75,12 +85,14 @@ export function PathView({ path, steps, newWordsOf, urara, only }: { path: Track
   const ahead = current >= 0 && current < n - 1 ? curve(current, n - 1) : '';
 
   return (
-    <section className="path-panel" aria-label="Stigen">
+    <section className={`path-panel${tone ? ` tone-${tone}` : ''}`} aria-label="Stigen">
       <div className="path-scroll" ref={scroller}>
-        <div className={`path-sides${only ? ' single' : ''}`} aria-hidden>
-          {(!only || only === 'vardag') && <span className="path-side vardag">{path.systems.find((s) => s.id === 'vardag')?.titleSv ?? 'Vardagssvenska'}</span>}
-          {(!only || only === 'universitet') && <span className="path-side universitet">{path.systems.find((s) => s.id === 'universitet')?.titleSv ?? 'Universitetsord'}</span>}
+        <div className={`path-sides${straight ? ' single' : ''}`} aria-hidden>
+          {plain && title && <span className={`path-side ${tone ?? ''}`}>{title}</span>}
+          {!plain && (!only || only === 'vardag') && <span className="path-side vardag">{path.systems.find((s) => s.id === 'vardag')?.titleSv ?? 'Vardagssvenska'}</span>}
+          {!plain && (!only || only === 'universitet') && <span className="path-side universitet">{path.systems.find((s) => s.id === 'universitet')?.titleSv ?? 'Universitetsord'}</span>}
         </div>
+        {above}
         <div className="path-canvas" style={{ height }}>
           <svg className="path-road" viewBox={`0 0 100 ${height}`} preserveAspectRatio="none" width="100%" height={height} aria-hidden>
             {whole && <path d={whole} className="road" vectorEffect="non-scaling-stroke" />}
@@ -96,15 +108,15 @@ export function PathView({ path, steps, newWordsOf, urara, only }: { path: Track
               const isCur = s.state === 'current';
               const isBig = big(s);
               // One system: the labels take turns between the sides of the straight path.
-              const labelLeft = only ? i % 2 === 1 : p.x > 50;
-              const meta = s.state === 'done' ? 'Klar' : isCur ? `${newWordsOf(s.moduleId)} nya ord` : inDaysSv(s.inDays ?? 1);
+              const labelLeft = straight ? i % 2 === 1 : p.x > 50;
+              const meta = s.state === 'done' ? 'Klar' : isCur || s.inDays === undefined ? `${newWordsOf(s.moduleId)} nya ord` : inDaysSv(s.inDays);
               const mixed = path.isMixed(s.moduleId);
               const when = (s.inDays ?? 1) <= 1 ? 'i morgon' : `om ${s.inDays} dagar`;
-              const stateSv = s.state === 'done' ? 'klar' : isCur ? 'rekommenderad i dag' : s.next ? `nästa på stigen, ${when}` : when;
+              const stateSv = s.state === 'done' ? 'klar' : isCur ? 'rekommenderad i dag' : s.inDays === undefined ? (s.next ? 'nästa på stigen' : 'kommande') : s.next ? `nästa på stigen, ${when}` : when;
               return (
                 <li key={s.moduleId} className={`path-step ${s.state}${s.next ? ' next' : ''} ${s.systemId ?? 'other'}`} style={{ top: p.y, left: `${p.x}%` }}>
                   {isBig && (
-                    <span className={`path-urara ${!only && labelLeft ? 'left' : 'right'}`} aria-hidden>
+                    <span className={`path-urara ${!straight && labelLeft ? 'left' : 'right'}`} aria-hidden>
                       <Avatar name={urara?.name ?? 'urara'} size={58} play={urara?.play ?? false} always label={urara?.label ?? 'Urara'} />
                     </span>
                   )}
@@ -112,7 +124,10 @@ export function PathView({ path, steps, newWordsOf, urara, only }: { path: Track
                     className={`path-node${mixed ? ` mixed ${mixedClasses(path, s.moduleId)}` : ''}`}
                     aria-label={`${m.titleSv}, ${place?.systemTitle ?? 'modul'}${mixed ? ', blandmodul' : ''}, ${stateSv}`}
                     aria-current={isCur ? 'step' : undefined}
-                    onClick={() => (s.state === 'upcoming' ? setSheet(s) : navigate({ name: 'module', id: s.moduleId }))}
+                    onClick={(e) => {
+                      const r = e.currentTarget.getBoundingClientRect();
+                      setMenu({ moduleId: s.moduleId, state: s.state, inDays: s.state === 'upcoming' ? s.inDays : undefined, anchor: { x: r.left + r.width / 2, y: r.top + r.height / 2, r: r.height / 2 } });
+                    }}
                   >
                     <Art id={m.id} size={isBig ? 54 : 40} />
                     {s.state === 'done' && <span className="path-check" aria-hidden><Icon name="check" size={14} /></span>}
@@ -128,8 +143,9 @@ export function PathView({ path, steps, newWordsOf, urara, only }: { path: Track
             })}
           </ol>
         </div>
+        {below}
       </div>
-      {sheet && <ModuleSheet step={sheet} path={path} newWords={newWordsOf(sheet.moduleId)} onClose={() => setSheet(null)} />}
+      {menu && <ModuleMenu target={menu} path={path} newWords={newWordsOf(menu.moduleId)} tone={tone} onClose={() => setMenu(null)} />}
     </section>
   );
 }

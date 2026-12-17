@@ -50,7 +50,7 @@ function Screen({ route }: { route: Route }) {
     case 'welcome': return <WelcomeScreen />;
     case 'system': return <SystemScreen key={route.id} id={route.id} />;
     case 'track': return <TrackScreen key={`${route.system}/${route.track}`} system={route.system} track={route.track} />;
-    case 'studyPath': return <PathScreen key={route.id} id={route.id} />;
+    case 'studyPath': return <PathScreen key={`${route.id}/${route.section ?? ''}`} id={route.id} section={route.section} />;
     case 'chapters': return <ChaptersScreen />;
     case 'reward': return <RewardScreen />;
     case 'chapterTalk': return <ChapterTalk key={route.chapter} chapter={route.chapter} />;
