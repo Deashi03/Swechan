@@ -20,7 +20,8 @@ import { Ja } from '../components/Ja';
 import { PageHeader } from '../components/PageHeader';
 import { ProgressBar } from '../components/Progress';
 import { toast } from '../components/Toast';
-import { StigView } from '../home/StigView';
+import { StigView, stigNextIndex } from '../home/StigView';
+import { compactRoomBelow } from '../home/PathView';
 import { homeStigar } from '../home/stigar';
 import { reduced } from '../../feedback/fx';
 import { recommendedModule } from '../../modules/moduleService';
@@ -90,8 +91,9 @@ export function SystemsOverview() {
             : <button key={st.id} type="button" className={`system-bar ${st.tone}${shown.id === st.id ? ' on' : ''}`} aria-pressed={shown.id === st.id} aria-label={label} onClick={() => choose(st.id)}>{body}</button>;
         })}
       </div>
-      <StigView key={shown.id} path={path} ids={shown.ids} done={done} tone={shown.tone} title={shown.titleSv} newWordsOf={newWordsOf} currentId={recId} hop={hop} urara={{ name: 'urara', play: false, label: 'Urara' }} />
       <a className="row xsmall stig-open" href={href(shown.route)}>Kurser och spår i {shown.titleSv} <Icon name="chevron" size={14} /></a>
+      {/* 1.17.1 (S1): the stig is part of the page, and the page scrolls it. */}
+      <StigView key={shown.id} path={path} ids={shown.ids} done={done} tone={shown.tone} title={shown.titleSv} newWordsOf={newWordsOf} currentId={recId} hop={hop} urara={{ name: 'urara', play: false, label: 'Urara' }} page />
     </section>
   );
 }
@@ -216,6 +218,8 @@ function UniversityView({ path, done, opened, initialPath }: { path: TrackPath; 
           const mods = path.modulesOfPath(sp.id);
           const n = mods.filter((m) => done.has(m)).length;
           const sections = path.pathSections(sp.id);
+          const idsOf = (sec: (typeof sections)[number]) => sec.ids.filter((m) => repo.getModule(m));
+          const alignBelow = Math.max(...sections.map((sec) => compactRoomBelow(stigNextIndex(idsOf(sec), done, recId))));
           return (
             <section key={sp.id} className={`uni-page tone-${sp.id}`} role="tabpanel" id={`uni-page-${sp.id}`} aria-labelledby={`uni-tab-${sp.id}`} aria-hidden={i !== page} {...(i !== page ? { inert: true } : {})}>
               <div className="stack-sm">
@@ -227,10 +231,11 @@ function UniversityView({ path, done, opened, initialPath }: { path: TrackPath; 
                 <span className="xsmall muted">{fmt(n)} av {fmt(mods.length)} moduler klara</span>
                 {sp.courses !== false && <CourseRow path={path} systemId="universitet" pathId={sp.id} done={done} opened={opened} />}
               </div>
-              {/* 1.17 (del 2, punkt 3, D3): every column is a real stig that scrolls on its own; the heading shows it on the whole screen. */}
+              {/* 1.17 (del 2, D3), 1.17.1 (S2): every column is a stig; they scroll together with the page, side by side,
+                  with their next modules on one line. The heading shows the stig on the whole screen. */}
               <ul className="stig-columns" aria-label={`Stigar i ${sp.titleSv}`} style={{ gridTemplateColumns: `repeat(${Math.min(3, sections.length)}, minmax(0, 1fr))` }}>
-                {sections.map((sec) => {
-                  const ids = sec.ids.filter((m) => repo.getModule(m));
+                {sections.map((sec, k) => {
+                  const ids = idsOf(sec);
                   const dn = ids.filter((m) => done.has(m)).length;
                   return (
                     <li key={sec.key} className="stig-column">
@@ -238,8 +243,8 @@ function UniversityView({ path, done, opened, initialPath }: { path: TrackPath; 
                         <strong className="stig-column-title">{sec.titleSv}</strong>
                         <span className="xsmall muted">{fmt(dn)} av {fmt(ids.length)} <Icon name="chevron" size={12} /></span>
                       </a>
-                      {i === page || Math.abs(i - page) === 1
-                        ? <StigView path={path} ids={ids} done={done} tone={sp.id} title={sec.titleSv} newWordsOf={newWordsOf} currentId={recId} compact />
+                      {i === page
+                        ? <StigView path={path} ids={ids} done={done} tone={sp.id} title={sec.titleSv} newWordsOf={newWordsOf} currentId={recId} compact page alignBelow={alignBelow} autoScroll={k === 0} />
                         : <div className="path-panel compact placeholder" aria-hidden />}
                     </li>
                   );
@@ -371,7 +376,7 @@ function StigScreen({ path, back, onBack, title, art, ids, intro, tone }: { path
         </div>
       </header>
       {intro}
-      <StigView path={path} ids={mods} done={done} tone={tone} newWordsOf={newWordsOf} currentId={recId} fill />
+      <StigView path={path} ids={mods} done={done} tone={tone} newWordsOf={newWordsOf} currentId={recId} page />
     </div>
   );
 }

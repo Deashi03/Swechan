@@ -135,6 +135,9 @@ function OverallLine({ ids, progress }: { ids: string[]; progress: Map<string, M
   return <p className="small muted" style={{ margin: 0 }}>Du har gjort <strong>{done.toLocaleString('sv-SE')}</strong> av {ids.length.toLocaleString('sv-SE')} moduler. Välj ett område.</p>;
 }
 
+/** 1.17.1: which part of Kurser was shown last (kept while the app is open). */
+let lastView: 'stigar' | 'amnen' = 'stigar';
+
 export function Explore({ categoryId }: { categoryId?: string }) {
   const { catalog, error, retry } = useCatalog();
   const [q, setQ] = useState('');
@@ -142,6 +145,8 @@ export function Explore({ categoryId }: { categoryId?: string }) {
   const validCategory = catalog && categoryId && catalog.getCategory(categoryId) ? categoryId : null;
   const cat = validCategory ? catalog!.getCategory(validCategory) : undefined;
   const items = catalog ? catalog.menuItems(validCategory) : [];
+  const [view, setView] = useState<'stigar' | 'amnen'>(lastView);
+  const chooseView = (v: 'stigar' | 'amnen') => { lastView = v; setView(v); window.scrollTo(0, 0); };
 
   return (
     <div className="stack">
@@ -151,12 +156,21 @@ export function Explore({ categoryId }: { categoryId?: string }) {
       {q.trim() ? <SearchResults query={q} catalog={catalog} /> : !catalog ? <CatalogLoading error={error} retry={retry} /> : (
         <>
           {cat && <Crumbs catalog={catalog} categoryId={cat.catalogCategoryId} />}
-          {!cat && <SystemsOverview />}
-          {!cat && <MyQueue progress={progress} />}
-          {!cat && <OverallLine ids={catalog.publishedBelow(null)} progress={progress} />}
-          <ul className="list card" style={{ padding: '0 16px' }} aria-label="Val">
-            {items.map((it) => <MenuRow key={`${it.kind}:${it.id}`} item={it} progress={progress} catalog={catalog} />)}
-          </ul>
+          {/* 1.17.1 (S1): the stigar are the page itself, so the topics and Min kö are one tap away instead of below the stig. */}
+          {!cat && (
+            <div className="seg kurser-seg" role="group" aria-label="Visa">
+              <button type="button" aria-pressed={view === 'stigar'} onClick={() => chooseView('stigar')}>Stigar</button>
+              <button type="button" aria-pressed={view === 'amnen'} onClick={() => chooseView('amnen')}>Ämnen och Min kö</button>
+            </div>
+          )}
+          {!cat && view === 'stigar' && <SystemsOverview />}
+          {!cat && view === 'amnen' && <MyQueue progress={progress} />}
+          {!cat && view === 'amnen' && <OverallLine ids={catalog.publishedBelow(null)} progress={progress} />}
+          {(cat || view === 'amnen') && (
+            <ul className="list card" style={{ padding: '0 16px' }} aria-label="Val">
+              {items.map((it) => <MenuRow key={`${it.kind}:${it.id}`} item={it} progress={progress} catalog={catalog} />)}
+            </ul>
+          )}
         </>
       )}
     </div>

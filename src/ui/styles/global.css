@@ -797,7 +797,6 @@ html.reduce-motion .module-menu > * { animation: none; }
 .urara-name { font-size: var(--fs-lg); }
 
 /* A whole stig on its own page fills the screen; the page itself hardly scrolls (1.17, punkt 1). */
-.path-panel.fill .path-scroll { height: calc(100dvh - 340px - env(safe-area-inset-top) - env(safe-area-inset-bottom)); min-height: 340px; }
 /* The narrow stigar side by side in Universitet (D3). */
 .path-panel.compact { border-radius: var(--r-lg); }
 .path-panel.compact .path-scroll { height: 380px; scrollbar-width: none; }
@@ -838,3 +837,16 @@ html.reduce-motion .module-menu > * { animation: none; }
 .select-bar-row .btn.grow { flex: 1 1 0; min-width: 0; white-space: nowrap; padding-left: 8px; padding-right: 8px; }
 .word-list-row .word-thumb { flex: none; width: 44px; height: 44px; display: inline-flex; }
 .word-list-row .word-thumb .word-image { border-radius: 10px; }
+
+/* 1.17.1 (S1, S2): the stig is part of the page. The page scrolls it, so there is no scroller inside the scroller
+   that traps the finger; overflow: clip keeps the rounded corners without making the panel a scroll container,
+   so the system labels stay at the top of the screen. */
+.path-panel.page { overflow: clip; }
+.path-panel.page .path-scroll { height: auto; overflow: visible; overscroll-behavior: auto; }
+.path-panel.page .path-sides { top: env(safe-area-inset-top); }
+.kurser-seg { align-self: start; }
+/* 1.17.1 (S2): the columns of Universitet end on one line and every stig has the same room below its next
+   module, so the next modules stand side by side; a shorter stig gets more sky above it. */
+.stig-column:has(> .path-panel.page) { display: flex; flex-direction: column; }
+.stig-column > .path-panel.page { flex: 1; display: flex; flex-direction: column; }
+.stig-column > .path-panel.page > .path-scroll { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; }
