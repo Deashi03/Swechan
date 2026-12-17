@@ -2,8 +2,10 @@
  * 1.17 (del 2, punkt 10, D2 och D6): Urara's menu. A tap on her face on the home screen opens a sheet with her
  * profile picture (the Urara that stood in the top left corner of the home screen in 1.4.1), Statistik
  * (until 1.17 a tab of its own), Kapitel och pokaler and Inställningar (until 1.17 the pill and the gear in the
- * header). Mina listor comes with the dictionary in del 3.
+ * header). Del 3 adds Mina listor, the word lists saved from the dictionary.
  */
+import { useLiveQuery } from 'dexie-react-hooks';
+import { getDb } from '../../storage/db';
 import { href, navigate, type Route } from '../app/router';
 import { Avatar } from '../avatar/Avatar';
 import { BottomSheet } from '../components/BottomSheet';
@@ -11,8 +13,10 @@ import { Icon } from '../components/Icon';
 import { Ja } from '../components/Ja';
 
 export function UraraMenu({ chapter, onClose }: { chapter: { chapter: number; done: number } | null; onClose: () => void }) {
+  const lists = useLiveQuery(() => getDb().wordLists.count(), [], 0);
   const go = (r: Route) => (e: React.MouseEvent) => { e.preventDefault(); onClose(); navigate(r); };
   const rows: { route: Route; icon: string; title: string; sub: string }[] = [
+    { route: { name: 'lists' }, icon: 'bookmark', title: 'Mina listor', sub: lists ? `${lists} ${lists === 1 ? 'lista' : 'listor'} · öva på dina egna ord` : 'Välj ord i ordboken och spara dem som en lista' },
     { route: { name: 'stats' }, icon: 'chart', title: 'Statistik', sub: 'Dagens siffror, prognosen och historiken' },
     { route: { name: 'chapters' }, icon: 'chest', title: 'Kapitel och pokaler', sub: chapter ? `Kapitel ${chapter.chapter} · modul ${chapter.done + 1} av 10` : 'En kista efter var tionde modul' },
     { route: { name: 'settings' }, icon: 'gear', title: 'Inställningar', sub: 'Ljud, figurer, repetition, säkerhetskopia och nivåtest' },

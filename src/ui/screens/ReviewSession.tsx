@@ -24,6 +24,7 @@ import { now } from '../../lib/clock';
 import { diffDays, toStudyDate } from '../../lib/date';
 import { hashString } from '../../lib/random';
 import { logRetryEvent, previewDue } from '../../repetition/reviewService';
+import { saveWordPractice, type WordPractice } from '../../modules/wordPractice';
 import { getDb } from '../../storage/db';
 import type { ReviewCardRecord } from '../../storage/types';
 import { navigate } from '../app/router';
@@ -82,7 +83,14 @@ export function describeReviewNext(card: ReviewCardRecord, result: ExerciseResul
 
 type Extra = { ids: string[]; index: number; retries: string[]; rIndex: number };
 
-export function ReviewSession({ mode }: { mode: 'daily' | 'extra' }) {
+/**
+ * 1.17 (del 3, punkt 12): "Öva på valda ord" repeats the chosen words in the same player. Words that were in the
+ * review before count as an extra review; words learned in this round are practised without changing their
+ * schedule (they come back from tomorrow, like module words).
+ */
+export type WordsMode = { practice: WordPractice; onFinished: (wp: WordPractice, stats: { answered: number; first: number }) => React.ReactNode; onExit: () => void };
+
+export function ReviewSession({ mode, words }: { mode: 'daily' | 'extra' | 'words'; words?: WordsMode }) {
   const [date, setDate] = useState<string | null>(null);
   const [extra, setExtra] = useState<Extra | null>(null);
   const [busy, setBusy] = useState(false);
@@ -94,7 +102,15 @@ export function ReviewSession({ mode }: { mode: 'daily' | 'extra' }) {
   useEffect(() => {
     ensureDailySession().then((d) => setDate(d.date));
     if (mode === 'extra') planExtraReviews(10).then((ids) => setExtra({ ids, index: 0, retries: [], rIndex: 0 }));
+    if (mode === 'words' && words) { const p = words.practice; setExtra({ ids: p.reviewIds, index: p.index, retries: p.retries, rIndex: p.rIndex }); }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [mode]);
+  // The words round is saved after each answer, so that "Pausa" and coming back continue where it stopped.
+  const freshSet = useMemo(() => new Set(words?.practice.freshIds ?? []), [words]);
+  useEffect(() => {
+    if (mode !== 'words' || !words || !extra) return;
+    void saveWordPractice({ ...words.practice, reviewIds: extra.ids, index: extra.index, retries: extra.retries, rIndex: extra.rIndex });
+  }, [mode, words, extra]);
   useEffect(() => { startSessionFx(); return () => endSessionFx(); }, []);
   const day = useLiveQuery(() => (date ? getDb().dailySessions.get(date) : undefined), [date]);
   // 1.5 (buggrapporten 3): the pool of words for distractors is read once when the session starts. It does not
@@ -185,9 +201,10 @@ export function ReviewSession({ mode }: { mode: 'daily' | 'extra' }) {
       if (mode === 'daily') {
         if (inRetry) await completeRetryItem(date, currentId, result);
         else await completeReviewItem(date, currentId, result);
-      } else if (inRetry) {
+      } else if (inRetry || (mode === 'words' && freshSet.has(currentId))) {
         await logRetryEvent(currentId, result, 'extra', now(), date);
-        setExtra((e) => (e ? { ...e, rIndex: e.rIndex + 1, retries: r.outcome === 'failed' ? [...e.retries, currentId] : e.retries } : e));
+        if (!inRetry) setExtra((e) => (e ? { ...e, index: e.index + 1, retries: r.outcome === 'failed' || r.again ? [...e.retries, currentId] : e.retries } : e));
+        else setExtra((e) => (e ? { ...e, rIndex: e.rIndex + 1, retries: r.outcome === 'failed' ? [...e.retries, currentId] : e.retries } : e));
       } else {
         await completeExtraReview(currentId, result);
         setExtra((e) => (e ? { ...e, index: e.index + 1, retries: r.outcome === 'failed' || r.again ? [...e.retries, currentId] : e.retries } : e));
@@ -197,9 +214,9 @@ export function ReviewSession({ mode }: { mode: 'daily' | 'extra' }) {
     }
   };
 
-  const leave = () => navigate({ name: mode === 'daily' ? 'home' : 'review' });
+  const leave = () => (mode === 'words' && words ? words.onExit() : navigate({ name: mode === 'daily' ? 'home' : 'review' }));
 
-  if (!date || (mode === 'daily' && !day) || (mode === 'extra' && !extra)) return <PageSkeleton />;
+  if (!date || (mode === 'daily' && !day) || (mode !== 'daily' && !extra)) return <PageSkeleton />;
   if (!currentId) {
     if (ids.length === 0) {
       return (
@@ -211,6 +228,7 @@ export function ReviewSession({ mode }: { mode: 'daily' | 'extra' }) {
       );
     }
     const s = stats.current;
+    if (mode === 'words' && words) return <>{words.onFinished(words.practice, s)}</>;
     return (
       <SessionSummary
         title={mode === 'daily' ? 'Dagens repetition är klar!' : 'Extra repetition klar!'}

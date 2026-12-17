@@ -63,6 +63,7 @@ const Reward = z.object({
   moment: z.string().optional(), talkDoneAt: z.number().optional(),
 });
 const Saved = z.object({ senseId: z.string(), savedAt: z.number(), queuedForLearning: z.boolean(), learnedAt: z.number().optional() });
+const WordList = z.object({ id: z.string(), name: z.string(), senseIds: z.array(z.string()), createdAt: z.number(), updatedAt: z.number(), lastPracticedAt: z.number().optional() });
 const Meta = z.object({ key: z.string(), value: z.unknown() });
 
 export const BackupSchema = z.object({
@@ -80,18 +81,19 @@ export const BackupSchema = z.object({
     textReviews: z.array(TextReview),
     readTexts: z.array(ReadText),
     rewards: z.array(Reward),
+    wordLists: z.array(WordList).optional(),
   }),
 });
 export type Backup = z.infer<typeof BackupSchema>;
 
 async function snapshot(): Promise<Backup['data']> {
   const db = getDb();
-  const [meta, cards, reviewEvents, moduleProgress, dailySessions, savedWords, textReviews, readTexts, rewards] = await Promise.all([
+  const [meta, cards, reviewEvents, moduleProgress, dailySessions, savedWords, textReviews, readTexts, rewards, wordLists] = await Promise.all([
     db.meta.toArray(), db.cards.toArray(), db.reviewEvents.toArray(), db.moduleProgress.toArray(), db.dailySessions.toArray(), db.savedWords.toArray(),
-    db.textReviews.toArray(), db.readTexts.toArray(), db.rewards.toArray(),
+    db.textReviews.toArray(), db.readTexts.toArray(), db.rewards.toArray(), db.wordLists.toArray(),
   ]);
   // Never nest old restore points inside backups.
-  return { meta: meta.filter((m) => m.key !== 'restorePoint'), cards, reviewEvents, moduleProgress, dailySessions, savedWords, textReviews, readTexts, rewards } as Backup['data'];
+  return { meta: meta.filter((m) => m.key !== 'restorePoint'), cards, reviewEvents, moduleProgress, dailySessions, savedWords, textReviews, readTexts, rewards, wordLists } as Backup['data'];
 }
 
 export async function exportBackup(at = new Date()): Promise<Backup> {
@@ -140,6 +142,12 @@ export function migrateBackup(raw: unknown): unknown {
     for (const m of meta ?? []) if (m.key === 'settings' && m.value && typeof m.value === 'object') m.value = migrateFocusSettings(m.value as Record<string, unknown>);
     b.backupVersion = 6;
   }
+  // v6 → v7 (1.17 del 3): the word lists start empty.
+  if (b?.backupVersion === 6) {
+    const data = (raw as { data?: { wordLists?: unknown[] } }).data;
+    if (data) data.wordLists ??= [];
+    b.backupVersion = 7;
+  }
   return raw;
 }
 
@@ -158,6 +166,7 @@ async function replaceAll(data: Backup['data'], restorePoint?: Backup['data']) {
     await db.textReviews.bulkPut(data.textReviews ?? []);
     await db.readTexts.bulkPut(data.readTexts ?? []);
     await db.rewards.bulkPut(data.rewards ?? []);
+    await db.wordLists.bulkPut(data.wordLists ?? []);
     if (restorePoint) await db.meta.put({ key: 'restorePoint', value: { createdAt: Date.now(), data: restorePoint } });
     // Restored/imported data has been migrated to this app version (migrateBackup). Mark it as
     // belonging to the running version, otherwise the development reset (applyVersionReset)

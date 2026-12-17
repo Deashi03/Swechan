@@ -38,6 +38,7 @@ await context.grantPermissions(['clipboard-read', 'clipboard-write']);
 const page = await context.newPage();
 const errors = [];
 page.on('pageerror', (e) => errors.push(String(e)));
+page.on('console', (m) => { if (m.type() === 'error' && process.env.E2E_WHERE) console.log('console error at', page.url(), m.text().slice(0, 80)); });
 page.on('console', (m) => { if (m.type() === 'error') errors.push(m.text()); });
 await page.clock.install({ time: new Date('2026-11-02T09:00:00+01:00') });
 const shot = async (name) => { if (SHOTS) await page.screenshot({ path: `${SHOTS}/${name}.png`, fullPage: false }); };
@@ -416,6 +417,35 @@ try {
   assert(await visible(page.getByRole('button', { name: /molekyl/ }).first()), 'dictionary finds lemma from inflected form');
   await shot('09-dictionary');
 
+  // 1.17 del 3 (punkt 11–12): the picture on the word card, "Välj ord", Mina listor and "Öva på listan" ------------
+  await page.getByRole('button', { name: /molekyl/ }).first().click();
+  assert(await visible(page.getByTestId('entry-picture')), '1.17: the dictionary word card shows the picture of the word');
+  await shot('09a-entry-picture');
+  await page.goto(`${BASE}#/dictionary`);
+  await page.getByLabel('Sök i ordboken').fill('');
+  await click('Välj ord');
+  for (const w of ['molekyl', 'atom']) {
+    await page.getByLabel('Sök i ordboken').fill(w);
+    await page.getByRole('list', { name: 'Sökresultat' }).getByRole('button', { name: new RegExp(`^${w}`) }).first().click();
+  }
+  assert(await visible(page.getByText('2 ord valda')), '1.17: two words are chosen in the dictionary');
+  await shot('09b-select');
+  await click('Spara som lista');
+  await page.getByLabel('Listans namn').fill('Kemi');
+  await click('Spara i Mina listor');
+  assert(await visible(page.getByRole('list', { name: 'Orden i listan' })), '1.17: the saved list opens with its words');
+  await shot('09c-list');
+  await click('Öva på listan');
+  assert(await visible(page.getByRole('button', { name: 'Pausa' }), 15000), '1.17: "Öva på listan" starts a session');
+  await shot('09d-list-practice');
+  await click('Pausa');
+  await page.goto(BASE);
+  await homeReady();
+  await page.getByRole('button', { name: /^Uraras meny/ }).click();
+  await page.getByRole('list', { name: 'Uraras meny' }).getByRole('link', { name: /Mina listor/ }).click();
+  assert(await visible(page.getByRole('list', { name: 'Mina listor' }).getByText('Kemi')), '1.17: Mina listor in Urara\'s menu has the list');
+  assert(await visible(page.getByText('Fortsätt öva')), '1.17: the paused round can be continued');
+
   // Etapp 11: the university view, choosing a focus, and a module outside the order ----------------
   await page.goto(`${BASE}#/courses/universitet`);
   assert(await visible(page.getByRole('tablist', { name: 'Stigar' })), 'Universitet shows its paths as tabs');
@@ -435,7 +465,7 @@ try {
   const [dl] = await Promise.all([page.waitForEvent('download'), click('Spara säkerhetskopia')]);
   const file = await dl.path();
   const backup = JSON.parse(fs.readFileSync(file, 'utf8'));
-  assert(backup.format === 'swechan-backup' && backup.backupVersion === 6 && Array.isArray(backup.data.rewards) && backup.data.cards.length >= 15 && backup.data.dailySessions.length >= 3 && backup.data.textReviews.length >= 1, `export contains progress and the text review (cards ${backup.data.cards.length}, days ${backup.data.dailySessions.length}, text reviews ${backup.data.textReviews.length}; 1.10: a ten-word module, 11c: and a five-word module in Grundsvenska; 1.11: rewards)`);
+  assert(backup.format === 'swechan-backup' && backup.backupVersion === 7 && Array.isArray(backup.data.rewards) && backup.data.wordLists?.length === 1 && backup.data.cards.length >= 15 && backup.data.dailySessions.length >= 3 && backup.data.textReviews.length >= 1, `export contains progress and the text review (cards ${backup.data.cards.length}, days ${backup.data.dailySessions.length}, text reviews ${backup.data.textReviews.length}; 1.10: a ten-word module, 11c: and a five-word module in Grundsvenska; 1.11: rewards)`);
 
   // 0.4 phase F: the catalog menu ------------
   await toDay(day + 1);

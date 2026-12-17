@@ -220,7 +220,7 @@ describe('etapp 11: free study, the recommended flag and the app', () => {
 
 describe('etapp 11: data', () => {
   it('db v6 turns the old inriktning into the path it belongs to', async () => {
-    expect(DATA_VERSION).toBe(6);
+    expect(DATA_VERSION).toBeGreaterThanOrEqual(6);
     expect(migrateFocusSettings({ focusTrack: 'natur', sound: true })).toMatchObject({ focusPath: 'stem', sound: true });
     expect(migrateFocusSettings({ focusTrack: 'historia' }).focusPath).toBe('humaniora');
     expect(migrateFocusSettings({ focusTrack: 'studier' }).focusPath).toBe('samhalle');
@@ -249,7 +249,7 @@ describe('etapp 11: data', () => {
     await updateSettings({ focusPath: 'humaniora', focusPathSince: 5 });
     await getDb().moduleProgress.bulkPut([...rec([V[0]!]), ...rec([U[9]!], 2000, false)]);
     const b = await exportBackup();
-    expect(b.backupVersion).toBe(6);
+    expect(b.backupVersion).toBe(DATA_VERSION);
     expect((b.data.meta.find((x) => x.key === 'settings')!.value as { focusPath: string }).focusPath).toBe('humaniora');
     expect(b.data.moduleProgress.find((p) => p.moduleId === U[9])!.recommended).toBe(false);
     const old = JSON.parse(JSON.stringify(b));
@@ -257,7 +257,7 @@ describe('etapp 11: data', () => {
     const s = old.data.meta.find((x: { key: string }) => x.key === 'settings');
     delete s.value.focusPath; delete s.value.focusPathSince; s.value.focusTrack = 'teknik';
     const m = migrateBackup(old) as typeof b;
-    expect(m.backupVersion).toBe(6);
+    expect(m.backupVersion).toBe(DATA_VERSION);
     expect(m.data.meta.find((x) => x.key === 'settings')!.value).toMatchObject({ focusPath: 'stem' });
     expect(m.data.moduleProgress).toHaveLength(2);
   });

@@ -13,6 +13,29 @@ import { SearchResults } from '../dictionary/SearchResults';
 import { EntryGate } from '../app/useSenses';
 import { PageHeader } from '../components/PageHeader';
 import { clearRecentLookups, getRecentLookups } from '../../learning/recentLookups';
+import { Icon } from '../components/Icon';
+import { SelectionBar } from '../dictionary/SelectionBar';
+import { startSelecting, toggleSelected, useSelection } from '../dictionary/selection';
+import { getWordPractice } from '../../modules/wordPractice';
+
+/** 1.17 (del 3): the round mark of a word row while words are chosen. */
+export function PickMark({ on }: { on: boolean }) {
+  return <span className={`pick-mark${on ? ' on' : ''}`} aria-hidden>{on && <Icon name="check" size={14} />}</span>;
+}
+
+/** 1.17 (del 3): an unfinished "Öva på valda ord" can be continued from the dictionary and Mina listor. */
+export function ContinuePractice() {
+  const wp = useLiveQuery(() => getWordPractice(), [], null);
+  if (!wp) return null;
+  const n = wp.phase === 'learn' ? wp.learnIds.length : wp.reviewIds.length;
+  return (
+    <a className="card row continue-practice" href={href({ name: 'wordPractice' })} style={{ gap: 12, textDecoration: 'none', color: 'inherit' }}>
+      <span className="icon-circle" aria-hidden><Icon name="review" size={18} /></span>
+      <span className="grow"><strong>Fortsätt öva</strong><br /><span className="xsmall muted">{wp.phase === 'learn' ? `${n} nya ord att lära in` : `${n} ord att repetera`}</span></span>
+      <Icon name="chevron" size={18} />
+    </a>
+  );
+}
 
 /** Rows shown at a time in the word list (1.2: never all 19 000 words at once). */
 export const LIST_PAGE = 60;
@@ -43,6 +66,7 @@ const remembered = { q: '', letter: 'a', shown: LIST_PAGE, scrollY: 0 };
 
 function WordList() {
   const repo = getContent();
+  const sel = useSelection();
   const groups = repo.byLetter();
   const [letter, setLetter] = useState(remembered.letter);
   const [shown, setShown] = useState(remembered.shown);
@@ -57,9 +81,12 @@ function WordList() {
       </div>
       <div className="section-title">{letter === '#' ? 'Övriga' : letter.toUpperCase()} · {fmt(words.length)} av {fmt(repo.lexicon.length)} ord</div>
       <ul className="list card" style={{ padding: '0 16px' }}>
-        {words.slice(0, shown).map((e) => (
-          <li key={e.id}><a className="list-item" href={href({ name: 'dictionary', entryId: e.id })}><span className="grow word-row"><strong lang="sv">{e.lemma}</strong><Ja text={e.senses[0]!.ja} className="small ja-gloss" /></span></a></li>
-        ))}
+        {words.slice(0, shown).map((e) => {
+          const label = <span className="grow word-row"><strong lang="sv">{e.lemma}</strong><Ja text={e.senses[0]!.ja} className="small ja-gloss" /></span>;
+          if (!sel.active) return <li key={e.id}><a className="list-item" href={href({ name: 'dictionary', entryId: e.id })}>{label}</a></li>;
+          const on = sel.ids.includes(e.senses[0]!.id);
+          return <li key={e.id}><button type="button" className="list-item" aria-pressed={on} onClick={() => toggleSelected(e.senses[0]!.id)}><PickMark on={on} />{label}</button></li>;
+        })}
       </ul>
       {shown < words.length && <button className="btn secondary block" onClick={() => setShown((n) => n + LIST_PAGE)}>Visa fler ({words.length - shown} kvar)</button>}
     </section>
@@ -80,23 +107,27 @@ export function DictionaryScreen({ entryId, tab }: { entryId?: string; tab?: 'sa
     return () => { remembered.scrollY = window.scrollY; };
   }, [isList]);
   const saved = useLiveQuery(() => getDb().savedWords.orderBy('savedAt').reverse().toArray(), [], []);
+  const sel = useSelection();
   if (entryId && repo.getLexEntry(entryId)) {
     return (
-      <div className="stack">
+      <div className={`stack${sel.active ? ' selecting' : ''}`}>
         <PageHeader title="Ordbok" onBack={() => goBack({ name: 'dictionary' })} />
         <EntryGate entryId={entryId}>
           {(entry) => <EntryView entry={entry} onOpenSense={(senseId) => navigate({ name: 'dictionary', entryId: repo.getLex(senseId)!.entry.id })} />}
         </EntryGate>
+        <SelectionBar />
       </div>
     );
   }
   return (
-    <div className="stack">
+    <div className={`stack${sel.active ? ' selecting' : ''}`}>
       <h1>Ordbok</h1>
-      <div className="row" role="tablist">
+      <div className="row wrap" role="tablist">
         <a role="tab" aria-selected={tab !== 'saved'} className={`btn small ${tab === 'saved' ? 'secondary' : ''}`} href={href({ name: 'dictionary' })}>Sök</a>
         <a role="tab" aria-selected={tab === 'saved'} className={`btn small ${tab === 'saved' ? '' : 'secondary'}`} href={href({ name: 'dictionary', tab: 'saved' })}>Sparade ord ({saved.length})</a>
+        {!sel.active && <button type="button" className="btn ghost small" style={{ marginLeft: 'auto' }} onClick={() => startSelecting()}><Icon name="check" size={16} /> Välj ord</button>}
       </div>
+      {sel.active ? <p className="small muted" style={{ margin: 0 }}>{sel.listId ? 'Lägg till eller ta bort ord i listan. ' : ''}Tryck på orden du vill öva på. Sök, byt bokstav eller öppna Sparade ord – valet finns kvar.</p> : <ContinuePractice />}
       {tab === 'saved' ? (
         saved.length === 0 ? <div className="empty-state"><Avatar name="urara-tanker" size={112} label="Urara tänker" /><p className="muted small">Inga sparade ord ännu. Tryck på ”Spara ord” i en ordpost.</p></div> : (
           <ul className="list card" style={{ padding: '0 16px' }}>
@@ -105,11 +136,18 @@ export function DictionaryScreen({ entryId, tab }: { entryId?: string; tab?: 'sa
               if (!ref) return null;
               return (
                 <li key={w.senseId}>
-                  <a className="list-item" href={href({ name: 'dictionary', entryId: ref.entry.id })}>
-                    <span className="grow"><strong lang="sv">{ref.entry.lemma}</strong> <Ja text={ref.sense.ja} className="small ja-gloss" /></span>
-                    {w.queuedForLearning && !w.learnedAt && <span className="badge">i kön</span>}
-                    {w.learnedAt && <span className="badge">i repetition</span>}
-                  </a>
+                  {sel.active ? (
+                    <button type="button" className="list-item" aria-pressed={sel.ids.includes(w.senseId)} onClick={() => toggleSelected(w.senseId)}>
+                      <PickMark on={sel.ids.includes(w.senseId)} />
+                      <span className="grow"><strong lang="sv">{ref.entry.lemma}</strong> <Ja text={ref.sense.ja} className="small ja-gloss" /></span>
+                    </button>
+                  ) : (
+                    <a className="list-item" href={href({ name: 'dictionary', entryId: ref.entry.id })}>
+                      <span className="grow"><strong lang="sv">{ref.entry.lemma}</strong> <Ja text={ref.sense.ja} className="small ja-gloss" /></span>
+                      {w.queuedForLearning && !w.learnedAt && <span className="badge">i kön</span>}
+                      {w.learnedAt && <span className="badge">i repetition</span>}
+                    </a>
+                  )}
                 </li>
               );
             })}
@@ -118,11 +156,12 @@ export function DictionaryScreen({ entryId, tab }: { entryId?: string; tab?: 'sa
       ) : (
         <>
           <input className="input search" type="search" placeholder="Svenska, böjningsform, japanska, kana…" value={q} onChange={(e) => setQ(e.target.value)} aria-label="Sök i ordboken" autoCapitalize="off" autoCorrect="off" spellCheck={false} />
-          {q.trim() ? <SearchResults hits={hits} onOpen={(id) => navigate({ name: 'dictionary', entryId: id })} /> : (
+          {q.trim() ? <SearchResults hits={hits} onOpen={(id) => navigate({ name: 'dictionary', entryId: id })} selected={sel.active ? sel.ids : undefined} onToggle={toggleSelected} /> : (
             <><RecentLookups /><WordList /></>
           )}
         </>
       )}
+      <SelectionBar />
     </div>
   );
 }

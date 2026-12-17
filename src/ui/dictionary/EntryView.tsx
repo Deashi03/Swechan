@@ -25,6 +25,9 @@ import { PronunciationButton } from '../components/Pronunciation';
 import { toast } from '../components/Toast';
 import { ComparisonView } from './ComparisonView';
 import { SvText } from '../components/SvText';
+import { PhotoCredit, WordImage } from '../components/WordImage';
+import { imageFor } from '../../content/images';
+import { toggleSelected, useSelection } from './selection';
 
 const LEVEL_SV = { introduced: 'Introducerat', understood: 'Förstått', active: 'Aktivt behärskat', consolidated: 'Långsiktigt befäst' } as const;
 const REGISTER_SV: Record<string, string> = { informal: 'vardagligt', formal: 'formellt', technical: 'fackspråk', historical: 'historiskt', literary: 'litterärt' };
@@ -32,6 +35,7 @@ const REL_SV: Record<string, string> = { synonym: 'synonym', near: 'närliggande
 
 function SenseStatus({ senseId, word }: { senseId: string; word: string }) {
   const [reporting, setReporting] = useState(false);
+  const sel = useSelection();
   const data = useLiveQuery(async () => {
     const db = getDb();
     const [cards, events, saved, excluded] = await Promise.all([
@@ -43,6 +47,8 @@ function SenseStatus({ senseId, word }: { senseId: string; word: string }) {
     return { level: knowledgeLevel(cards, events), inPool: cards.length > 0, saved, excluded: excluded.some((w) => w.senseId === senseId), card: cards[0], timeZone: (await getSettings()).timeZone };
   }, [senseId]);
   if (!data) return null;
+  // 1.17 (del 3): while words are chosen in the dictionary, each sense can be chosen on its own.
+  const picked = sel.active && sel.ids.includes(senseId);
   // 1.5 (Q8): taking a word out of the review is a real loss (the word may be forgotten), so it asks first.
   const remove = async () => {
     if (!confirm(`Ta bort ”${word}” ur repetitionen? Du repeterar inte ordet längre och kan glömma det. Du kan ångra under Inställningar.`)) return;
@@ -51,6 +57,11 @@ function SenseStatus({ senseId, word }: { senseId: string; word: string }) {
   };
   return (
     <div className="row wrap" style={{ gap: 8 }}>
+      {sel.active && (
+        <button className={`btn small${picked ? '' : ' secondary'}`} aria-pressed={picked} onClick={() => toggleSelected(senseId)}>
+          <Icon name="check" size={16} /> {picked ? 'Vald' : 'Välj den här betydelsen'}
+        </button>
+      )}
       {data.level && <span className="chip done">{LEVEL_SV[data.level]}</span>}
       <button className="btn secondary small" aria-pressed={!!data.saved} onClick={async () => toast((await toggleSaved(senseId)) ? 'Ordet sparades' : 'Borttaget från sparade ord')}>
         <Icon name="bookmark" size={16} /> {data.saved ? 'Sparat' : 'Spara ord'}
@@ -129,6 +140,14 @@ export function EntryView({ entry, focusSenseId, onOpenSense }: { entry: Vocabul
         const comparisons = repo.comparisonsForSense(s.id);
         return (
           <section key={s.id} className="card stack-sm" style={focusSenseId === s.id && entry.senses.length > 1 ? { borderColor: 'var(--c-primary-soft)', borderWidth: 2 } : undefined}>
+            {/* 1.17 (del 3, punkt 11): the picture or animation of the sense, as in the word introduction. The first
+                (or the opened) sense plays its animation once; the others show the still frame. */}
+            {imageFor(s.id) && (
+              <div className="entry-picture" data-testid="entry-picture">
+                <WordImage senseId={s.id} size={entry.senses.length > 1 ? 140 : 168} label={entry.lemma} mode={(focusSenseId ?? entry.senses[0]!.id) === s.id ? 'intro' : 'still'} />
+                <PhotoCredit senseId={s.id} />
+              </div>
+            )}
             <div className="row">
               {entry.senses.length > 1 && <span className="sense-num current">{i + 1}</span>}
               <div className="grow">

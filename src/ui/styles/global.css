@@ -817,3 +817,24 @@ html.reduce-motion .module-menu > * { animation: none; }
 .stig-column-head { display: grid; justify-items: center; gap: 2px; text-align: center; text-decoration: none; color: inherit; padding: 4px 2px; border-radius: 10px; }
 .stig-column-head .xsmall { display: inline-flex; align-items: center; gap: 2px; color: var(--tone, var(--c-primary)); font-weight: 700; }
 .stig-column-head:active { background: var(--c-surface-2); }
+
+/* 1.17 (del 3, punkt 11–12): the picture on the dictionary's word card, "Välj ord" and Mina listor */
+.entry-picture { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.pick-mark {
+  flex: none; width: 24px; height: 24px; border-radius: 50%; border: 2px solid var(--c-border-strong, var(--c-text-faint));
+  display: inline-flex; align-items: center; justify-content: center; color: #fff;
+}
+.pick-mark.on { background: var(--c-primary); border-color: var(--c-primary); }
+.list-item[aria-pressed='true'] strong { color: var(--c-primary); }
+.selecting { padding-bottom: 120px; }
+.select-bar {
+  position: fixed; left: var(--sp-3); right: var(--sp-3); z-index: 19;
+  bottom: calc(var(--tabbar-h) + env(safe-area-inset-bottom) + var(--sp-2));
+  max-width: calc(var(--content-max) - 2 * var(--sp-3)); margin: 0 auto;
+  display: grid; gap: var(--sp-2); padding: var(--sp-3);
+  background: var(--c-surface); border: 1px solid var(--c-border); border-radius: 16px; box-shadow: 0 6px 24px rgba(0, 0, 0, 0.14);
+}
+.select-bar-row { display: flex; align-items: center; gap: var(--sp-2); }
+.select-bar-row .btn.grow { flex: 1 1 0; min-width: 0; white-space: nowrap; padding-left: 8px; padding-right: 8px; }
+.word-list-row .word-thumb { flex: none; width: 44px; height: 44px; display: inline-flex; }
+.word-list-row .word-thumb .word-image { border-radius: 10px; }

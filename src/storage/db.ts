@@ -10,11 +10,11 @@ import { mergeCards, migrateDailyV3 } from './migrateV3';
 import { seedChapters } from '../rewards/chapters';
 import Dexie, { type Table } from 'dexie';
 import type {
-  DailySessionRecord, MetaKey, ModuleProgressRecord, ReadTextRecord, ReviewCardRecord, ReviewEventRecord, RewardRecord, SavedWordRecord, TextReviewRecord,
+  DailySessionRecord, MetaKey, ModuleProgressRecord, ReadTextRecord, ReviewCardRecord, ReviewEventRecord, RewardRecord, SavedWordRecord, TextReviewRecord, WordListRecord,
 } from './types';
 
 export const DB_NAME = 'swechan';
-export const DATA_VERSION = 6;
+export const DATA_VERSION = 7;
 
 export class SwechanDB extends Dexie {
   meta!: Table<{ key: MetaKey; value: unknown }, MetaKey>;
@@ -26,6 +26,7 @@ export class SwechanDB extends Dexie {
   textReviews!: Table<TextReviewRecord, string>;
   readTexts!: Table<ReadTextRecord, string>;
   rewards!: Table<RewardRecord, string>;
+  wordLists!: Table<WordListRecord, string>;
 
   constructor(name = DB_NAME) {
     super(name);
@@ -72,6 +73,8 @@ export class SwechanDB extends Dexie {
       const row = await tx.table('meta').get('settings');
       if (row?.value && typeof row.value === 'object') await tx.table('meta').put({ key: 'settings', value: migrateFocusSettings(row.value as Record<string, unknown>) });
     });
+    // 1.17 (del 3, punkt 12): the learner's own word lists ("Mina listor"). A new table only; nothing existing changes.
+    this.version(7).stores({ wordLists: 'id, updatedAt' }).upgrade(async () => {});
   }
 }
 
@@ -102,7 +105,7 @@ export async function resetDbForTests(): Promise<SwechanDB> {
   return db;
 }
 
-export const USER_TABLES = ['meta', 'cards', 'reviewEvents', 'moduleProgress', 'dailySessions', 'savedWords', 'textReviews', 'readTexts', 'rewards'] as const;
+export const USER_TABLES = ['meta', 'cards', 'reviewEvents', 'moduleProgress', 'dailySessions', 'savedWords', 'textReviews', 'readTexts', 'rewards', 'wordLists'] as const;
 export type UserTable = (typeof USER_TABLES)[number];
 
 export async function getMeta<T>(key: MetaKey): Promise<T | undefined> {

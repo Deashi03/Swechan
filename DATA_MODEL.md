@@ -69,7 +69,7 @@ Båda filerna är innehåll, inte användardata; ingen Dexie-version behövs. In
 
 `catalogId` (planering) och `moduleId` (publicerad lektion) är olika identiteter. Användardata refererar alltid `moduleId`/`senseId`, aldrig `catalogId`.
 
-## Användardata (IndexedDB `swechan`, Dexie-version 6)
+## Användardata (IndexedDB `swechan`, Dexie-version 7)
 
 | Tabell | Nyckel | Innehåll |
 |---|---|---|
@@ -82,6 +82,7 @@ Båda filerna är innehåll, inte användardata; ingen Dexie-version behövs. In
 | `textReviews` | `date` (index `moduleId`) | Från version 4 (1.6): dagens textrepetition – `moduleId`, de tre frågorna `questionIds`, position `index`, svaren `answers`, de svåra orden i texten när den valdes `hardEntryIds`, `chosenAt`, `completedAt`. Ändrar aldrig repetitionsschemat |
 | `readTexts` | `moduleId` | Från version 4 (1.6): uppslagsorden (`entryIds`) i en modultext, sparade när texten läses, och `contentVersion`. Används för textrepetitionens vikter |
 | `rewards` | `id` (index `kind`) | Från version 5 (1.11): öppnade kistor (`chapter:<n>`, efter var tionde klara modul) och pokaler (`course:<kurs-id>`), så att ingen öppnas två gånger. `kind`, `number`, för pokaler `courseId` och `systemId`, `openedAt`, `seeded` (registrerad utan att visas), kapitlets `moduleIds`, siffrorna `words`, `streak` och `days` när den öppnades, Uraras stund `moment` och `talkDoneAt` (det frivilliga samtalet om kapitlets ord, räknas inte in i något) |
+| `wordLists` | `id` (index `updatedAt`) | Från version 7 (1.17 del 3): *Mina listor*, ordlistor sparade i ordboken med "Välj ord". `name` (högst 40 tecken), `senseIds` i vald ordning, `createdAt`, `updatedAt`, `lastPracticedAt`. Att ta bort en lista ändrar inget i repetitionen |
 
 Ingen persondata utöver inlärningsdata lagras (inga namn, ingen e-post, ingen spårning).
 
@@ -100,6 +101,7 @@ Alla är valfria, saknas de används standardvärdet, och de följer med säkerh
 - `excludedWords` (`{ senseId, at, card? }[]`): ord som inte studeras. `card` är det borttagna repetitionskortet, så att Ångra ger tillbaka schema och historik.
 - `errorReports` (`{ senseId, kind, note?, at }[]`): "Rapportera fel".
 - `recentLookups` (`string[]`, post-id, högst 10, nyast först): senaste uppslag i ordboken.
+- `wordPractice` (1.17 del 3): en påbörjad "Öva på valda ord": alla valda `senseIds`, `listId`, `phase` (`learn | review`), de nya orden i omgången `learnIds` med inlärningspasset `learn`, repetitionens `reviewIds`, `freshIds` (inlärda i omgången: övas utan att schemat ändras), `index`, `retries`, `rIndex`. Tas bort när omgången är klar.
 
 ### Studiedag
 Studiedagen börjar kl. 04.00 lokal tid (`sessionConfig.dayStartHour`, 1.0). Ett pass kl. 01 räknas till föregående dag, både för dagens pass, streak och "kommer igen i morgon".
@@ -113,6 +115,7 @@ Studiedagen börjar kl. 04.00 lokal tid (`sessionConfig.dayStartHour`, 1.0). Ett
 - Version 4 (1.6): nya tabeller `textReviews` och `readTexts`; inget befintligt ändras. Säkerhetskopior från version 3 får tomma tabeller i `migrateBackup()`. Förvalet för repetitionens tak är 250 (högst 250); ett sparat värde står kvar.
 - Version 5 (1.11): ny tabell `rewards`. Kapitel som redan var klara (tio klara moduler i den ordning de blev klara) registreras som öppnade med `seeded: true`, så att ingen får en rad gamla kistor. Säkerhetskopior från version 4 får samma registrering i `migrateBackup()`. Kursernas pokaler registreras inte i förväg: en kurs som redan är klar ger sin pokal.
 - Version 6 (1.14, etapp 11): inga nya index. Inställningen `focusTrack` blir `focusPath` (natur, matematik, teknik → `stem`; historia → `humaniora`; samhällsvetenskap, studier → `samhalle`) med `focusPathSince` = tidpunkten för uppgraderingen (`migrateFocusSettings` i `storage/db.ts`). Säkerhetskopior från version 5 uppgraderas på samma sätt i `migrateBackup()`. Avklarade moduler får inget fält: saknat `recommended` räknas som rekommenderad.
+- Version 7 (1.17 del 3): ny tabell `wordLists` (Mina listor). Inget befintligt ändras. Säkerhetskopior från version 6 får en tom `wordLists` i `migrateBackup()`.
 - Schemaändring: lägg till `this.version(n).stores({...}).upgrade(tx => ...)` i `storage/db.ts`, öka `DATA_VERSION`.
 - Säkerhetskopior har `backupVersion`; `migrateBackup()` i `storage/backup.ts` uppgraderar äldre format. Filer från en *nyare* version avvisas.
 - Import: hela filen valideras med Zod först; nuvarande data sparas som `restorePoint`; ersättning sker i en enda transaktion (allt eller inget).
@@ -125,6 +128,6 @@ Studiedagen börjar kl. 04.00 lokal tid (`sessionConfig.dayStartHour`, 1.0). Ett
   "backupVersion": 2,
   "appVersion": "0.1.0",
   "exportedAt": "2026-11-04T10:00:00.000Z",
-  "data": { "meta": [], "cards": [], "reviewEvents": [], "moduleProgress": [], "dailySessions": [], "savedWords": [] }
+  "data": { "meta": [], "cards": [], "reviewEvents": [], "moduleProgress": [], "dailySessions": [], "savedWords": [], "textReviews": [], "readTexts": [], "rewards": [], "wordLists": [] }
 }
 ```
