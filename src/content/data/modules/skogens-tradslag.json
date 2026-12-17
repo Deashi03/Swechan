@@ -1,19 +1,21 @@
 {
  "id": "m.skogens-tradslag",
  "contentVersion": 7,
- "updatedAt": "2026-12-13",
- "titleSv": "Skogens trädslag",
- "titleJa": "{森|もり}の{樹種|じゅしゅ}",
- "descriptionSv": "Lär dig hur skogen förändras från söder till norr i Sverige, vilka trädslag som dominerar var och hur man beskriver hur en skog ser ut.",
- "descriptionJa": "スウェーデンの{森|もり}が{南|みなみ}から{北|きた}へどう{変|か}わるか、どこでどの{樹種|じゅしゅ}が{多|おお}いのか、そして{森|もり}のようすの{表|あらわ}し{方|かた}を{学|まな}びます。",
+ "updatedAt": "2026-12-17",
+ "titleSv": "Giftiga svampar och buskar",
+ "titleJa": "{毒|どく}きのこと{毒|どく}のある{低木|ていぼく}",
+ "descriptionSv": "Lär dig prata om svampar och växter som är giftiga, varna andra och förstå vad man ska göra vid en förgiftning.",
+ "descriptionJa": "{毒|どく}のあるきのこや{植物|しょくぶつ}について{話|はな}し、ほかの{人|ひと}に{注意|ちゅうい}をうながし、{中毒|ちゅうどく}のときにどうすればいいかがわかるようになります。",
  "categoryId": "R05-A04-T01",
  "tags": [
-  "natur",
-  "växter",
-  "skog"
+  "vardag",
+  "fritid",
+  "natur"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.vattna-och-godsla"
+ ],
  "related": [],
  "recommendedOrder": 2800.7032999999997,
  "words": [
@@ -59,125 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Med tåg genom Sveriges skogar",
+  "titleSv": "Svampkurs i skogen",
   "paragraphs": [
-   "Haruto ska resa med tåg från Malmö till Abisko i norra Sverige. Hans svenska vän Sara följer med. – Nästan sjuttio procent av Sverige är skogsmark, säger Sara. Men olika trädslag dominerar i olika delar av landet.",
-   "I Skåne ser de åkrar och bokskogar. – Bok är ett ädellövträd, liksom ek, ask och lind, berättar Sara. De växer mest i södra Sverige, eftersom de behöver ett varmare klimat. Här finns det också mycket lövskog.",
-   "Längre norrut blir det mer barrskog. Tåget åker genom mörka granskogar och ljusa tallskogar. Granskogen är tät, medan tallskogen ofta är gles och lätt att gå i. Här och där ser Haruto blandskog med björkar bland granarna och tallarna.",
-   "När tåget stannar en stund ser de två rådjur i skogsbrynet och en liten glänta med en röd stuga. – Finns det någon urskog kvar i Sverige? frågar Haruto. – Bara lite, mest i fjällen och i skyddade områden, svarar Sara.",
-   "Längst upp i norr, nära fjällen, blir träden lägre. Där växer fjällbjörkar, som är låga och böjda. Ännu högre upp finns inga träd alls. – I Japan har vi också mycket skog, säger Haruto. Men där är det berg nästan överallt."
+   "En lördag i september går Kenji på en svampkurs. Ledaren heter Karin och har plockat svamp i fyrtio år. Gruppen samlas vid en parkering utanför stan.",
+   "– Först ska vi lära oss känna igen giftsvamparna, säger Karin. Hon visar en röd flugsvamp med vita prickar. – Den är lätt att se. Men lömsk flugsvamp är farligare. Den är ljust grön och växer i lövskog i södra Sverige.",
+   "Längre in i barrskogen hittar Kenji några bruna svampar. Han tror att det är trattkantareller. – Titta noga, säger Karin. Det här är toppig giftspindling. Här finns en stor förväxlingsrisk. Hon berättar att symtomen ofta är fördröjda. Man kan må bra i flera dagar, och sedan bli mycket sjuk.",
+   "Karin berättar också om stenmurklan, som växer på våren. – Förr åt många den, men i dag ska man inte äta den alls. Om man tror att någon har fått en svampförgiftning ska man genast ringa 1177 eller, om det är allvarligt, 112.",
+   "På vägen tillbaka går de förbi en trädgård. Där växer buxbom, klippt som bollar, och en buske med vita snöbär. – De här är också giftiga, säger Karin. Ät bara det som du är helt säker på."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur stor del av Sverige är skogsmark, enligt Sara?",
+    "promptSv": "Hur ser lömsk flugsvamp ut?",
     "options": [
-     "Ungefär hälften",
-     "Nästan sjuttio procent",
-     "Nästan alltihop",
-     "Mindre än en fjärdedel"
+     "Den är röd med vita prickar.",
+     "Den är brun med en topp.",
+     "Den är ljust grön.",
+     "Den liknar en hjärna."
     ],
-    "correctIndex": 1,
-    "explanationSv": "Nästan sjuttio procent av Sverige är skogsmark.",
-    "explanationJa": "スウェーデンの{約|やく}70パーセントが{森林地|しんりんち}です。"
+    "correctIndex": 2,
+    "explanationSv": "Den är ljust grön och växer i lövskog i södra Sverige.",
+    "explanationJa": "タマゴテングタケは{緑|みどり}がかった{色|いろ}で、スウェーデン{南部|なんぶ}の{広葉樹|こうようじゅ}の{森|もり}に{生|は}えます。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför växer ädellövträd mest i södra Sverige?",
+    "focus": "usage",
+    "promptSv": "Vad menar Karin med att det finns en stor förväxlingsrisk?",
     "options": [
-     "De behöver ett varmare klimat",
-     "Där finns inga fjäll",
-     "De behöver mycket snö",
-     "Där bor flest människor"
+     "Man kan lätt tro att det är en annan svamp.",
+     "Svampen är mycket stor.",
+     "Svampen växer bara på våren.",
+     "Man får inte plocka svampen."
     ],
     "correctIndex": 0,
-    "explanationSv": "De växer mest i södra Sverige, eftersom de behöver ett varmare klimat.",
-    "explanationJa": "{暖|あたた}かい{気候|きこう}が{必要|ひつよう}だからです。"
+    "explanationSv": "Här finns en stor förväxlingsrisk.",
+    "explanationJa": "ミキイロウスタケと{似|に}ているので、{取|と}り{違|ちが}えやすいという{意味|いみ}です。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Hur är tallskogen, jämfört med granskogen?",
-    "options": [
-     "Tät och mörk",
-     "Full av ädellövträd",
-     "Fuktig och kall",
-     "Gles och lätt att gå i"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Granskogen är tät, medan tallskogen ofta är gles och lätt att gå i.",
-    "explanationJa": "{松林|まつばやし}はまばらで{歩|ある}きやすいです。"
+    "focus": "inference",
+    "statementSv": "Om man mår bra dagen efter att man ätit toppig giftspindling, är man säker.",
+    "correct": false,
+    "explanationSv": "Man kan må bra i flera dagar, och sedan bli mycket sjuk.",
+    "explanationJa": "{症状|しょうじょう}は{遅|おく}れて{出|で}るので、{数日|すうじつ}{元気|げんき}でも{安心|あんしん}できません。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Det finns mycket urskog kvar i Sverige.",
+    "statementSv": "Stenmurklan växer på hösten.",
     "correct": false,
-    "explanationSv": "– Bara lite, mest i fjällen och i skyddade områden, svarar Sara.",
-    "explanationJa": "{原生林|げんせいりん}は{少|すこ}ししか{残|のこ}っていません。"
+    "explanationSv": "Karin berättar också om stenmurklan, som växer på våren.",
+    "explanationJa": "シャグマアミガサタケは{春|はる}に{生|は}えます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Ju längre norrut och högre upp man kommer, desto lägre blir träden.",
-    "correct": true,
-    "explanationSv": "Längst upp i norr, nära fjällen, blir träden lägre.",
-    "explanationJa": "{北|きた}へ、{高|たか}いところへ{行|い}くほど、{木|き}は{低|ひく}くなります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Omkring 68 procent av Sveriges landareal är skogsmark (2020).",
-    "source": "SCB, ”Marken i Sverige”",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Gran och tall dominerar i svensk skog, och björk är det vanligaste lövträdet.",
-    "source": "SLU Riksskogstaxeringen, ”Skogsdata 2025”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Enligt skogsvårdsförordningen är ask, avenbok, bok, ek, fågelbär, lind, lönn och alm ädellövträd. De växer främst i södra Sverige, och ädellövskog har särskilda regler i skogsvårdslagen.",
-    "source": "Skogsvårdslagen (1979:429); skogsvårdsförordningen (1993:1096)",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Bokskog finns främst i Skåne, Blekinge och Halland.",
-    "source": "Nationalencyklopedin, ”bok”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Fjällbjörken bildar trädgränsen i stora delar av de svenska fjällen.",
-    "source": "Nationalencyklopedin, ”fjällbjörk”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Bara en liten del av Sveriges skog är urskog, främst i fjällnära områden och i skyddade områden.",
-    "source": "Naturvårdsverket, ”Skog, formellt skyddad”; Skogsstyrelsen, ”Fjällnära skog”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "promptSv": "Vad vill Karin att Kenji ska komma ihåg?",
+    "options": [
+     "Att alla buskar är giftiga",
+     "Att röda svampar är bäst",
+     "Att man ska plocka mycket svamp",
+     "Att bara äta det man är helt säker på"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "– De här är också giftiga, säger Karin. Ät bara det som du är helt säker på.",
+    "explanationJa": "{完全|かんぜん}に{確|たし}かなものだけを{食|た}べるように、と{言|い}っています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om skogar i Sverige och i andra länder.",
+  "scenarioSv": "Ni pratar om att plocka svamp och bär och om vad som är giftigt.",
   "discussionPoints": [
-   "Vilken sorts skog tycker du bäst om att gå i?",
-   "Hur ser skogarna ut där du kommer ifrån?",
-   "Har du varit i en urskog eller en mycket gammal skog?",
-   "Varför tror du att det finns så mycket skog i Sverige?"
+   "Har du plockat svamp någon gång? Var?",
+   "Hur kan man lära sig skilja på giftiga och goda svampar?",
+   "Vilka svampar äter man i Japan?",
+   "Vad gör du om ett barn har ätit något giftigt?"
   ]
  },
  "standard": 2
