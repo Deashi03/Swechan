@@ -4,6 +4,7 @@
  *   tomorrow's forecast → week (the streak) → "Dagens svenska ord".
  * 1.5: either part completes the day (Q3); the forecast for tomorrow (Q2); a backup reminder every 60 days
  * (Q5); the version badge and the reset notice moved to Inställningar, the streak is shown once, no emoji (U4, U10).
+ * 11c: the path is Vardagssvenska only, straight; the blue Universitetssvenska card opens the university paths.
  */
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useEffect, useMemo, useState } from 'react';
@@ -16,7 +17,7 @@ import { toast } from '../components/Toast';
 import { wordOfTheDay } from '../../daily/wordOfTheDay';
 import { getModuleProgress, isStepUnlocked, learnPartLabel, learnPartWaiting, recommendedModule } from '../../modules/moduleService';
 import { openModuleQueue } from '../../modules/moduleQueue';
-import { pathWindow } from '../../modules/pathWindow';
+import { pathWindow, type PathWindowInput } from '../../modules/pathWindow';
 import { learnConfig } from '../../config/appConfig';
 import { PathView } from '../home/PathView';
 import { modulePlace } from '../../content/trackPathRuntime';
@@ -143,8 +144,8 @@ export function Home() {
   const currentDays = !rec ? 0 : recProgress?.learnParts && recProgress.steps.learn !== 'completed'
     ? Math.max(1, recProgress.learnParts.parts.length - recProgress.learnParts.index)
     : recProgress?.steps.learn === 'completed' ? 1 : daysOf(rec.id);
-  const steps = useMemo(
-    () => (path && progressList && queue ? pathWindow(path, {
+  const windowInput = useMemo(
+    () => (path && progressList && queue ? ({
       completed: progressList.filter((p) => p.status === 'completed').map((p) => ({ moduleId: p.moduleId, completedAt: p.completedAt, recommended: p.recommended })),
       focusSince: settings.focusPathSince,
       current: rec?.id,
@@ -152,10 +153,13 @@ export function Home() {
       queue,
       exists: (id) => !!getContent().getModule(id),
       daysOf,
-    }) : []),
+    } satisfies PathWindowInput) : null),
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [path, progressList, queue, rec?.id, currentDays, learnedSenses, settings.focusPathSince],
   );
+  // 11c: "I morgon" follows the whole order (both systems); the path on the home screen shows Vardagssvenska only.
+  const steps = useMemo(() => (path && windowInput ? pathWindow(path, { ...windowInput, after: 1 }) : []), [path, windowInput]);
+  const vardagSteps = useMemo(() => (path && windowInput ? pathWindow(path, { ...windowInput, only: 'vardag' }) : []), [path, windowInput]);
   const firstAhead = steps.find((st) => st.state === 'upcoming');
   const tomorrowModule = currentDays > 1 ? rec : firstAhead ? getContent().getModule(firstAhead.moduleId) : undefined;
   const tomorrowPlace = tomorrowModule && path?.placeOf(tomorrowModule.id);
@@ -222,8 +226,8 @@ export function Home() {
         </section>
       )}
 
-      {path && steps.length > 0 && (
-        <PathView path={path} steps={steps} newWordsOf={newWordsOf} urara={{ name: moment?.name ?? 'urara', play: moment?.play ?? false, label: HOME_LABEL[moment?.name ?? 'urara'] ?? 'Urara' }} />
+      {path && vardagSteps.length > 0 && (
+        <PathView path={path} steps={vardagSteps} only="vardag" newWordsOf={newWordsOf} urara={{ name: moment?.name ?? 'urara', play: moment?.play ?? false, label: HOME_LABEL[moment?.name ?? 'urara'] ?? 'Urara' }} />
       )}
 
       <section className="card today-card stack-sm" aria-labelledby="today-title">

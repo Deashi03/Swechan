@@ -513,6 +513,8 @@ html[data-theme='dark'] {
 .path-side.vardag { color: var(--c-vardag-strong); }
 .path-side.universitet { color: var(--c-uni); }
 html[data-theme='dark'] .path-side.vardag { color: var(--c-vardag); }
+/* 11c: one system – the label stays in the top corner, and the steps start below it */
+.path-sides.single { justify-content: center; }
 .path-canvas { position: relative; }
 .path-road { position: absolute; inset: 0; overflow: visible; }
 .path-road path { fill: none; stroke-linecap: round; }
@@ -525,7 +527,8 @@ html[data-theme='dark'] .path-side.vardag { color: var(--c-vardag); }
 .path-step.vardag .path-node, .path-node.sheet-art.vardag { border-color: var(--c-vardag); background: var(--c-vardag-tint); }
 .path-step.universitet .path-node, .path-node.sheet-art.universitet { border-color: var(--c-uni); background: var(--c-uni-tint); }
 .path-step.upcoming .path-node { box-shadow: 0 3px 0 rgba(0, 0, 0, 0.08); }
-.path-step.current .path-node { width: 88px; height: 88px; border-width: 5px; box-shadow: 0 6px 0 rgba(0, 0, 0, 0.18); }
+.path-step.current .path-node, .path-step.next .path-node { width: 88px; height: 88px; border-width: 5px; box-shadow: 0 6px 0 rgba(0, 0, 0, 0.18); }
+.path-step.next .path-node { border-style: dashed; }
 .path-node:focus-visible { outline: 3px solid var(--c-primary); outline-offset: 3px; }
 .path-check { position: absolute; right: -4px; bottom: -4px; width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; background: var(--c-success); color: #fff; border: 2px solid var(--c-surface); }
 .path-label { position: absolute; top: 0; transform: translateY(-50%); width: max-content; max-width: 140px; display: grid; gap: 1px; padding: 3px 8px; border-radius: 10px; background: var(--path-label-bg); font-size: var(--fs-xs); line-height: 1.25; pointer-events: none; }
