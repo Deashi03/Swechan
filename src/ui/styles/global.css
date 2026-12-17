@@ -132,7 +132,7 @@ html.no-furigana rt { display: none; }
   border-top: 1px solid var(--c-border);
   padding-bottom: env(safe-area-inset-bottom);
 }
-.tabbar nav { max-width: var(--content-max); margin: 0 auto; display: grid; grid-template-columns: repeat(5, 1fr); height: var(--tabbar-h); }
+.tabbar nav { max-width: var(--content-max); margin: 0 auto; display: grid; grid-template-columns: repeat(4, 1fr); height: var(--tabbar-h); }
 .tabbar a {
   display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
   color: var(--c-text-faint); text-decoration: none; font-size: var(--fs-xs); font-weight: var(--fw-medium);
@@ -773,3 +773,47 @@ html.reduce-motion .module-menu > * { animation: none; }
 @keyframes hop-label { from { opacity: 0; transform: translateX(-50%) translateY(6px); } }
 .home-top .pill.streak.tick { animation: streak-tick 0.5s var(--spring) both; }
 @keyframes streak-tick { 30% { transform: scale(1.22); } }
+
+/* ── 1.17 (del 2): the home screen as the day's routine, Urara's menu, free stigar ─────────────────────── */
+.urara-face { flex: none; width: 64px; height: 64px; border-radius: 50%; padding: 0; border: 3px solid var(--c-surface); background: var(--c-vardag-tint, var(--c-surface-2)); box-shadow: 0 3px 0 rgba(0, 0, 0, 0.12), 0 0 0 2px var(--c-border); overflow: hidden; display: grid; place-items: end center; cursor: pointer; -webkit-tap-highlight-color: transparent; touch-action: manipulation; transition: transform var(--t-fast) var(--ease-out); }
+.urara-face:active { transform: scale(0.94); }
+.urara-face:focus-visible { outline: 3px solid var(--c-primary); outline-offset: 3px; }
+.urara-face .avatar, .urara-face img, .urara-face canvas { max-width: none; }
+.today-head { display: grid; gap: 2px; padding: 0 4px; }
+.today-card.up-next { border: 2px solid var(--c-primary); box-shadow: 0 4px 0 rgba(42, 91, 215, 0.12); }
+.today-card-title { margin: 0; font-size: var(--fs-md); line-height: 1.25; }
+.today-kicker { display: block; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; }
+.icon-circle.big { width: 52px; height: 52px; }
+.icon-circle.done { background: var(--c-success); color: #fff; }
+.today-art { position: relative; flex: none; width: 64px; height: 64px; border-radius: 50%; display: grid; place-items: center; background: var(--c-vardag-tint, var(--c-surface-2)); border: 3px solid var(--c-vardag, var(--c-border)); overflow: visible; }
+.today-art .art { border-radius: 50%; overflow: hidden; }
+.today-sub { padding-top: 8px; border-top: 1px solid var(--c-border); align-items: center; }
+.today-words { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.today-words li { width: 40px; height: 40px; border-radius: 10px; overflow: hidden; }
+.today-words .word-image { border-radius: 10px; }
+.stig-open { justify-content: center; gap: 2px; font-weight: 700; padding: 4px 0; }
+.art.word-theme { border-radius: 50%; overflow: hidden; }
+.urara-profile-pic { width: 92px; height: 92px; border-radius: 50%; overflow: hidden; display: grid; place-items: end center; background: var(--c-vardag-tint, var(--c-surface-2)); border: 3px solid var(--c-vardag, var(--c-border)); flex: none; }
+.urara-name { font-size: var(--fs-lg); }
+
+/* A whole stig on its own page fills the screen; the page itself hardly scrolls (1.17, punkt 1). */
+.path-panel.fill .path-scroll { height: calc(100dvh - 340px - env(safe-area-inset-top) - env(safe-area-inset-bottom)); min-height: 340px; }
+/* The narrow stigar side by side in Universitet (D3). */
+.path-panel.compact { border-radius: var(--r-lg); }
+.path-panel.compact .path-scroll { height: 380px; scrollbar-width: none; }
+.path-panel.compact .path-scroll::-webkit-scrollbar { display: none; }
+.path-panel.compact .path-node { width: 46px; height: 46px; border-width: 2px; box-shadow: 0 2px 0 rgba(0, 0, 0, 0.1); }
+.path-panel.compact .path-step.current .path-node, .path-panel.compact .path-step.next .path-node { width: 60px; height: 60px; border-width: 4px; }
+.path-panel.compact .path-label.below { top: 36px; max-width: 104px; padding: 2px 6px; }
+.path-panel.compact .path-label strong { font-size: 11.5px; line-height: 1.2; }
+.path-panel.compact .path-label > .path-rec { font-size: 9.5px; }
+.path-panel.compact .path-road .road { stroke-width: 12px; }
+.path-panel.compact .path-road .walked { stroke-width: 5px; }
+.path-panel.compact .path-check { width: 18px; height: 18px; right: -5px; bottom: -5px; }
+.path-panel.compact.placeholder { height: 380px; background: linear-gradient(180deg, var(--path-sky) 0%, var(--path-ground) 55%); }
+.path-node .art { border-radius: 50%; overflow: hidden; }
+.stig-column { display: grid; gap: 6px; align-content: start; padding: 0; background: none; border: none; height: auto; }
+.stig-column:active { transform: none; }
+.stig-column-head { display: grid; justify-items: center; gap: 2px; text-align: center; text-decoration: none; color: inherit; padding: 4px 2px; border-radius: 10px; }
+.stig-column-head .xsmall { display: inline-flex; align-items: center; gap: 2px; color: var(--tone, var(--c-primary)); font-weight: 700; }
+.stig-column-head:active { background: var(--c-surface-2); }

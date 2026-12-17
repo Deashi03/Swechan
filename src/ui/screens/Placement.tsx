@@ -1,4 +1,6 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
+import { useToday } from '../app/hooks';
+import { markGreeted } from '../avatar/greeting';
 import { getContent } from '../../content/repository';
 import { checkTypedAnswer } from '../../learning/answerCheck';
 import { scorePlacement } from '../../learning/placement';
@@ -10,7 +12,14 @@ import { Avatar } from '../avatar/Avatar';
 import { Ja } from '../components/Ja';
 import type { PlacementResult } from '../../storage/types';
 
+/** 1.17: the first start greets with the welcome screen, so no daily greeting comes right after it. */
+function useNoGreetingToday() {
+  const today = useToday();
+  useEffect(() => { if (today) markGreeted(today); }, [today]);
+}
+
 export function PlacementScreen() {
+  useNoGreetingToday();
   const items = getContent().placementItems;
   const [index, setIndex] = useState(-1);
   const [correct, setCorrect] = useState<Set<string>>(new Set());
@@ -89,11 +98,32 @@ export function PlacementScreen() {
   );
 }
 
+/**
+ * 1.17 (del 2): the daily greeting. Jonathan welcomes Urara with his welcome animation, the first time the app is
+ * opened after 03:00 (avatar/greeting.ts). One button leads to the home screen, where the day's routine is.
+ */
+export function GreetingScreen() {
+  useNoGreetingToday();
+  const hour = new Date().getHours();
+  const hello = hour < 10 ? 'God morgon' : hour < 18 ? 'Hej' : 'God kväll';
+  const helloJa = hour < 10 ? 'おはよう' : hour < 18 ? 'こんにちは' : 'こんばんは';
+  return (
+    <div className="stack celebrate greeting">
+      <Avatar name="jonathan-valkommen" size={184} className="avatar-welcome" label="Jonathan vinkar och säger hej" />
+      <h1>{hello}, Urara!</h1>
+      <Ja as="p" text={`${helloJa}！{今日|きょう}もSwechanへようこそ。`} />
+      <p className="muted">Välkommen till Swechan. Dagens repetition och dagens modul väntar på startsidan.</p>
+      <button className="btn block" onClick={() => navigate({ name: 'home' }, { replace: true })}>Till dagens pass</button>
+    </div>
+  );
+}
+
 export function WelcomeScreen() {
+  useNoGreetingToday();
   return (
     <div className="stack celebrate">
       <Avatar name="jonathan-valkommen" size={184} className="avatar-welcome" label="Jonathan vinkar och säger hej" />
-      <h1>Välkommen till Swechan!</h1>
+      <h1>Välkommen till Swechan, Urara!</h1>
       <Ja as="p" text="Swechan へようこそ！{毎日|まいにち}{少|すこ}しずつ、スウェーデン{語|ご}の{言葉|ことば}を{増|ふ}やしていきましょう。" />
       <p className="muted">Varje dag: repetera tidigare ord och lär dig tio nya ord (fem i Grundsvenska).</p>
       <span className="badge">Version {APP_VERSION}</span>

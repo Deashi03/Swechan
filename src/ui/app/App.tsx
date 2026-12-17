@@ -12,7 +12,8 @@ import { Home } from '../screens/Home';
 import { ModuleLearnScreen } from '../screens/ModuleSteps';
 import { ModuleOverview } from '../screens/ModuleOverview';
 import { PersonalLearnScreen } from '../screens/PersonalLearn';
-import { PlacementScreen, WelcomeScreen } from '../screens/Placement';
+import { GreetingScreen, PlacementScreen, WelcomeScreen } from '../screens/Placement';
+import { greetingDue, markGreeted } from '../avatar/greeting';
 import { ReadStep } from '../screens/ReadStep';
 import { ReviewHub } from '../screens/ReviewHub';
 import { ReviewSession } from '../screens/ReviewSession';
@@ -21,7 +22,7 @@ import { SettingsScreen } from '../screens/Settings';
 import { StatsScreen } from '../screens/Stats';
 import { setFxSettings } from '../../feedback/fx';
 import { loadAcceptedAnswers } from '../../learning/acceptedAnswers';
-import { startOnboarded, useSettings } from './hooks';
+import { startOnboarded, useSettings, useToday } from './hooks';
 import { ErrorBoundary } from './ErrorBoundary';
 import { prefetchAfterStart } from './prefetch';
 import { PairDrillScreen } from '../screens/PairDrill';
@@ -48,6 +49,7 @@ function Screen({ route }: { route: Route }) {
     case 'stats': return <StatsScreen />;
     case 'placement': return <PlacementScreen />;
     case 'welcome': return <WelcomeScreen />;
+    case 'greeting': return <GreetingScreen />;
     case 'system': return <SystemScreen key={route.id} id={route.id} />;
     case 'track': return <TrackScreen key={`${route.system}/${route.track}`} system={route.system} track={route.track} />;
     case 'course': return <CourseScreen key={route.id} id={route.id} />;
@@ -111,6 +113,16 @@ export function App() {
     onboardingChecked.current = true;
     if (!onboarded && route.name !== 'welcome' && route.name !== 'placement') navigate({ name: 'welcome' }, { replace: true });
   }, [onboarded, route.name]);
+
+  // 1.17 (del 2): the daily greeting, the first screen once a day after 03:00. Not on top of an exercise, and not
+  // on the very first start (the welcome screen greets then).
+  const today = useToday();
+  useEffect(() => {
+    if (!onboarded || !today || document.visibilityState === 'hidden') return;
+    if (route.name === 'welcome' || route.name === 'placement') { markGreeted(today); return; }
+    if (greetingDue(today) && !isFocusRoute(route)) navigate({ name: 'greeting' });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [onboarded, today]);
 
   if (onboarded === undefined) return null;
   const focus = isFocusRoute(route);

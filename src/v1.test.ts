@@ -190,12 +190,12 @@ describe('omprov i repetitionen', () => {
   });
 });
 
-describe('dygnet börjar 04.00', () => {
+describe('dygnet börjar 03.00 (1.17, D4; 04.00 i 1.0)', () => {
   it('ett pass kl. 02 räknas till föregående dag', async () => {
     const env = await setupTestEnv('2026-03-03T02:00:00+01:00');
     const day = await ensureDailySession(env.now());
     expect(day.date).toBe('2026-03-02');
-    env.set('2026-03-03T04:30:00+01:00');
+    env.set('2026-03-03T03:30:00+01:00');
     expect((await ensureDailySession(env.now())).date).toBe('2026-03-03');
   });
 });

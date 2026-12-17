@@ -1,4 +1,6 @@
-import { useMemo } from 'react';
+import { useEffect, useMemo, useState } from 'react';
+import { loadedRenderer, loadRenderer } from '../components/preloadVisual';
+import { themeWordFor } from './themeWord';
 import mapping from '../../content/data/catalog/publishedMapping.json';
 import { AREA_MOTIF, MODULE_MOTIF, ROOT_HUE, ROOT_MOTIF } from './motifs';
 import { GROUP_MOTIF } from './groupMotifs';
@@ -39,7 +41,20 @@ export function artFor(id: string): { motif: string; hue: number } | null {
 export function Art({ id, size = 48 }: { id: string | undefined; size?: number }) {
   const a = id ? artFor(id) : null;
   const svg = useMemo(() => (a ? renderArt(a.motif, a.hue) : ''), [a?.motif, a?.hue]);
+  // 1.17 (del 2, punkt 2): a module without a theme picture borrows the picture of one of its words.
+  if (!svg && id?.startsWith('m.')) return <WordThemeArt moduleId={id} size={size} />;
   if (!svg) return null;
   // Static, locally generated markup (no user input).
   return <span className="art" style={{ width: size, height: size }} dangerouslySetInnerHTML={{ __html: svg }} />;
+}
+
+function WordThemeArt({ moduleId, size }: { moduleId: string; size: number }) {
+  const t = themeWordFor(moduleId);
+  const [, force] = useState(0);
+  const svg = t ? loadedRenderer()?.renderWordArt(t.motif) ?? null : null;
+  useEffect(() => { if (t && !svg) loadRenderer(t.motif).then(() => force((n) => n + 1)).catch(() => undefined); }, [t, svg]);
+  if (!t) return null;
+  if (!svg) return <span className="art word-theme" style={{ width: size, height: size }} aria-hidden="true" />;
+  // Static, locally generated markup (no user input).
+  return <span className="art word-theme" style={{ width: size, height: size }} data-sense={t.senseId} dangerouslySetInnerHTML={{ __html: svg }} />;
 }
