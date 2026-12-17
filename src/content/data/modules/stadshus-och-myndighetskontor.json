@@ -1,19 +1,21 @@
 {
  "id": "m.stadshus-och-myndighetskontor",
  "contentVersion": 12,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-17",
  "titleSv": "Stadshus och myndighetskontor",
- "titleJa": "{市庁舎|しちょうしゃ}と{役所|やくしょ}",
- "descriptionSv": "Du lär dig uträtta ärenden hos kommunen och statliga myndigheter, ta reda på öppettider och hur man bokar tid och förstå skillnaden mellan kommunal och statlig service.",
- "descriptionJa": "{市町村|しちょうそん}や{国|くに}の{行政機関|ぎょうせいきかん}で{用事|ようじ}を{済|す}ませ、{受付時間|うけつけじかん}や{予約|よやく}のしかたを{調|しら}べ、{市町村|しちょうそん}のサービスと{国|くに}のサービスの{違|ちが}いがわかるようになります。",
+ "titleJa": "{市役所|しやくしょ}と{役所|やくしょ}の{窓口|まどぐち}",
+ "descriptionSv": "Lär dig hur du får hjälp av kommunen i telefon, på nätet och på ett kontor, till exempel när en äldre förälder behöver stöd.",
+ "descriptionJa": "{年|とし}をとった{親|おや}に{支援|しえん}が{必要|ひつよう}なときなどに、{電話|でんわ}、インターネット、{窓口|まどぐち}で{自治体|じちたい}の{手助|てだす}けを{受|う}ける{方法|ほうほう}がわかるようになります。",
  "categoryId": "R03-A05-T02",
  "tags": [
   "samhälle",
-  "stad",
-  "offentliga byggnader"
+  "kommunen",
+  "service"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.raddningstjanst"
+ ],
  "related": [],
  "recommendedOrder": 1700.7060000000001,
  "words": [
@@ -59,107 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Naoko i stadshuset",
+  "titleSv": "Hjälp till pappa",
   "paragraphs": [
-   "Naoko har flyttat till en ny stad med sin son. Hon har ett ärende om förskola och ringer kommunen. Men telefontiden är slut för i dag. Därför bestämmer hon sig för att göra ett personligt besök.",
-   "Nästa morgon går hon till stadshuset. Det är ett stort, gammalt hus vid torget. I mindre orter heter det ofta kommunhus. Vid dörren sitter en anslagstavla med lappar från kommunen.",
-   "I receptionen tar Naoko en nummerlapp. Efter en kvart får hon träffa en handläggare från förvaltningen som har hand om förskolorna. Handläggaren är en vänlig tjänsteman som hjälper henne att fylla i en ansökan.",
-   "Naoko behöver också hjälp med sitt körkort. – Det är inte kommunalt, säger handläggaren. Det har en statlig myndighet hand om. Myndighetskontoret ligger två gator bort. Där får man bara hjälp under kontorstid, och man måste göra en tidsbokning på nätet först.",
-   "På väg ut tittar Naoko in i sessionssalen. Där har kommunens politiker sina sammanträden. I ett annat rum har ett par en borgerlig vigsel. Gästerna applåderar när paret har gift sig."
+   "Saras pappa Per är 84 år och bor ensam. Han klarar sig inte längre så bra själv, och Sara vill att han ska få hemtjänst.",
+   "Hon ringer kommunens kontaktcenter, men telefontiden är slut för dagen. Nästa morgon går hon i stället till medborgarkontoret i centrum. Där tar hon en kölapp och väntar en kvart.",
+   "En kommunvägledare hjälper henne. – Din pappa kan ansöka om hemtjänst på nätet med e-legitimation, säger han. Sedan kommer en biståndshandläggare hem till honom och pratar om vad han behöver hjälp med. Enligt vår servicegaranti ska ni få svar inom två veckor.",
+   "– Pappa har ingen e-legitimation, säger Sara. – Då kan han skicka ansökan på papper eller ringa oss, svarar kommunvägledaren. Svaret kommer med vanlig post, eftersom han inte har någon digital brevlåda.",
+   "Innan Sara går frågar hon om en sak till. Lampan på gatan utanför pappas hus har varit trasig i en månad. – Den kan du felanmäla på vår webbplats, säger kommunvägledaren. Det tar bara några minuter."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför gör Naoko ett personligt besök?",
+    "focus": "detail",
+    "promptSv": "Varför går Sara till medborgarkontoret?",
     "options": [
-     "Telefontiden är slut",
-     "Hon vill se stadshuset",
-     "Hon har ingen telefon",
-     "Handläggaren bad henne komma"
+     "Hon behöver en e-legitimation.",
+     "Hennes pappa vill flytta.",
+     "Telefontiden var slut när hon ringde.",
+     "Hon ska felanmäla sin lägenhet."
     ],
-    "correctIndex": 0,
-    "explanationSv": "Men telefontiden är slut för i dag. Därför bestämmer hon sig för att göra ett personligt besök.",
-    "explanationJa": "{電話受付時間|でんわうけつけじかん}が{終|お}わっていたからです。"
+    "correctIndex": 2,
+    "explanationSv": "Hon ringer kommunens kontaktcenter, men telefontiden är slut för dagen.",
+    "explanationJa": "{電話|でんわ}したとき、コンタクトセンターの{受付時間|うけつけじかん}が{終|お}わっていたからです。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad gör Naoko i receptionen?",
-    "options": [
-     "Hon fyller i en ansökan",
-     "Hon tar en nummerlapp",
-     "Hon gör en tidsbokning",
-     "Hon läser anslagstavlan"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "I receptionen tar Naoko en nummerlapp.",
-    "explanationJa": "{受付|うけつけ}で{番号札|ばんごうふだ}を{取|と}ります。"
+    "statementSv": "Sara behöver inte vänta på medborgarkontoret.",
+    "correct": false,
+    "explanationSv": "Där tar hon en kölapp och väntar en kvart.",
+    "explanationJa": "サラは{整理券|せいりけん}を{取|と}って、15{分|ふん}{待|ま}ちます。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad betyder det att körkort är en statlig fråga?",
+    "promptSv": "Vem kommer hem till Per och pratar om vilken hjälp han behöver?",
     "options": [
-     "Kommunen tar hand om det",
-     "Staten och inte kommunen tar hand om det",
-     "Man ordnar det själv",
-     "Det är gratis"
+     "En biståndshandläggare",
+     "En kommunvägledare",
+     "Personalen på kontaktcentret",
+     "En läkare"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Det är inte kommunalt, säger handläggaren. Det har en statlig myndighet hand om.",
-    "explanationJa": "{市|し}ではなく、{国|くに}の{機関|きかん}が{担当|たんとう}するという{意味|いみ}です。"
+    "correctIndex": 0,
+    "explanationSv": "Sedan kommer en biståndshandläggare hem till honom och pratar om vad han behöver hjälp med.",
+    "explanationJa": "{審査担当|しんさたんとう}の{職員|しょくいん}がペールの{家|いえ}に{来|き}て、どんな{手助|てだす}けが{必要|ひつよう}かを{話|はな}し{合|あ}います。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Man kan komma till myndighetskontoret när som helst utan att boka.",
-    "correct": false,
-    "explanationSv": "… och man måste göra en tidsbokning på nätet först.",
-    "explanationJa": "{先|さき}にインターネットで{予約|よやく}が{必要|ひつよう}です。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q5",
-    "focus": "detail",
-    "statementSv": "I stadshuset kan man gifta sig.",
+    "focus": "inference",
+    "statementSv": "Per får svaret om hemtjänsten på papper.",
     "correct": true,
-    "explanationSv": "I ett annat rum har ett par en borgerlig vigsel.",
-    "explanationJa": "{市庁舎|しちょうしゃ}で{民事婚|みんじこん}が{行|おこな}われていました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Kommunfullmäktiges sammanträden är offentliga, så alla får komma och lyssna.",
-    "source": "Kommunallagen (2017:725) 5 kap. 38 §",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "explanationSv": "Svaret kommer med vanlig post, eftersom han inte har någon digital brevlåda.",
+    "explanationJa": "ペールにはデジタル{郵便受|ゆうびんう}けがないので、{返事|へんじ}は{普通|ふつう}の{郵便|ゆうびん}で{届|とど}きます。"
    },
    {
-    "text": "Körkort utfärdas av Transportstyrelsen, som är en statlig myndighet.",
-    "source": "Transportstyrelsen",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "En borgerlig vigsel förrättas av en vigselförrättare som länsstyrelsen har utsett, och i många kommuner sker vigslarna i stadshuset.",
-    "source": "Äktenskapsbalken 4 kap.; länsstyrelserna",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "kind": "choice",
+    "id": "q5",
+    "focus": "usage",
+    "promptSv": "Vad kan Sara göra med den trasiga lampan?",
+    "options": [
+     "Felanmäla den på kommunens webbplats",
+     "Ta en kölapp",
+     "Ringa biståndshandläggaren",
+     "Laga den själv"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "– Den kan du felanmäla på vår webbplats, säger kommunvägledaren.",
+    "explanationJa": "{壊|こわ}れた{街灯|がいとう}は、{市|し}のウェブサイトで{故障|こしょう}を{届|とど}け{出|で}ることができます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att besöka stadshuset och olika myndigheter.",
+  "scenarioSv": "Du pratar med en vän om att få hjälp av kommunen.",
   "discussionPoints": [
-   "Har du varit i ett stadshus? Hur såg det ut?",
-   "Ringer du hellre, eller gör du hellre ett personligt besök?",
-   "Vilka myndigheter har du haft kontakt med?",
-   "Hur är stadshuset eller kommunhuset där du kommer ifrån?"
+   "Har du ringt eller besökt kommunen? Vad gällde det?",
+   "Vad tycker du om att få brev från myndigheter i en digital brevlåda?",
+   "Vilka problem har du felanmält, hemma eller ute?",
+   "Hur får äldre människor hjälp i hemmet i Japan?"
   ]
  },
  "standard": 2
