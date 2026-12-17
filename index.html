@@ -13,9 +13,24 @@
     <link rel="icon" type="image/svg+xml" href="./icon.svg" />
     <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
     <title>Swechan</title>
+    <!-- 1.16: the start picture. Drawn by the browser before any script has loaded, in the learner's theme,
+         and replaced when the app renders. Colours follow src/ui/styles/tokens.css. -->
+    <script>try{var t=localStorage.getItem('swechan.theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t;if(t==='dark'||(t!=='light'&&matchMedia('(prefers-color-scheme: dark)').matches))document.querySelector('meta[name="theme-color"]').setAttribute('content','#0f1421')}catch(e){}</script>
+    <style>
+      html{background:#f7f8fa}
+      .boot{--b1:#ffffff;--b2:#e9edf3;--b3:#e3e7ee;max-width:560px;margin:0 auto;padding:calc(env(safe-area-inset-top) + 16px) 16px 0;display:flex;flex-direction:column;gap:16px}
+      .boot i{display:block;border-radius:16px;background:var(--b2);animation:boot-pulse 1.2s ease-in-out infinite alternate}
+      .boot .r{display:flex;gap:8px}.boot .r i{height:32px;border-radius:999px}
+      .boot .g{display:grid;grid-template-columns:1fr 1fr;gap:12px}.boot .g i{height:74px}
+      .boot .bar{position:fixed;left:0;right:0;bottom:0;height:calc(60px + env(safe-area-inset-bottom));background:var(--b1);border-top:1px solid var(--b3)}
+      @keyframes boot-pulse{from{opacity:1}to{opacity:.55}}
+      @media (prefers-reduced-motion: reduce){.boot i{animation:none}}
+      @media (prefers-color-scheme: dark){html:not([data-theme=light]){background:#0f1421}html:not([data-theme=light]) .boot{--b1:#182031;--b2:#1e283c;--b3:#2c364b}}
+      html[data-theme=dark]{background:#0f1421}html[data-theme=dark] .boot{--b1:#182031;--b2:#1e283c;--b3:#2c364b}
+    </style>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root"><div class="boot" aria-hidden="true"><div class="r"><i style="width:64px"></i><i style="width:84px"></i><span style="flex:1"></span><i style="width:120px"></i><i style="width:40px"></i></div><div class="g"><i></i><i></i></div><i style="height:300px;border-radius:24px"></i><i style="height:150px"></i><div class="bar"></div></div></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

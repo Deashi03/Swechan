@@ -16,7 +16,7 @@ import { getMeta, requestPersistentStorage } from '../../storage/db';
 import { updateSettings } from '../../storage/settings';
 import type { PlacementResult } from '../../storage/types';
 import { useSettings } from '../app/hooks';
-import { href, navigate } from '../app/router';
+import { goBack, href } from '../app/router';
 import { toast } from '../components/Toast';
 import { Icon } from '../components/Icon';
 import { DevToolsPanel } from './DevTools';
@@ -149,7 +149,7 @@ export function SettingsScreen() {
 
   return (
     <div className="stack">
-      <PageHeader title="Inställningar" onBack={() => navigate({ name: 'home' })} backLabel="Hem" />
+      <PageHeader title="Inställningar" onBack={() => goBack({ name: 'home' })} backLabel="Hem" />
 
       <section className="card stack-sm">
         <h2>Studier</h2>

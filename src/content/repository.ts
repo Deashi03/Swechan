@@ -193,6 +193,12 @@ export class ContentRepository {
   /** Light sense (lemma, gloss, inflection, tags, synonyms): always available. */
   getLex(id: string): LexRef | undefined { return this.lexSenseById.get(id); }
   hasSense(id: string): boolean { return this.lexSenseById.has(id); }
+  private lexRefs: LexRef[] | null = null;
+  /** 1.16: every light sense in lexicon order, built once (word of the day, distractors). */
+  allLexRefs(): LexRef[] {
+    if (!this.lexRefs) { const out: LexRef[] = []; for (const e of this.lexicon) for (const s of e.senses) { const r = this.lexSenseById.get(s.id); if (r) out.push(r); } this.lexRefs = out; }
+    return this.lexRefs;
+  }
   /** Are the full senses loaded? Unknown ids count as loaded (there is nothing to load). */
   sensesLoaded(ids: Iterable<string>): boolean {
     for (const id of ids) if (this.lexSenseById.has(id) && !this.senseById.has(id)) return false;

@@ -43,7 +43,9 @@ export class CatalogIndex {
   private merged = new Set<string>();
 
   constructor(raw: unknown, mapping: unknown, publishedModuleIds: Iterable<string>) {
-    const file = CatalogFile.parse(raw);
+    // 1.16: the catalog is validated by the tests and in CI; the production build trusts it (as the content
+    // repository does since 1.2). Validating 2 109 planned modules stopped the module page for 100–200 ms.
+    const file = import.meta.env.PROD ? (raw as CatalogFile) : CatalogFile.parse(raw);
     this.schemaVersion = file.schemaVersion;
     this.sourceTaxonomyVersion = file.sourceTaxonomyVersion;
     this.categories = file.categories;

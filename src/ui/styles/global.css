@@ -358,9 +358,9 @@ span.xsmall.muted, span.small.muted, span.xsmall.faint { display: inline-block; 
    between them, and the tab bar stays still. The curve is a critically damped spring (x = 1 − (1 + ωt)·e^(−ωt), ωT = 8.4), sampled
    into linear() so it is the same every time. */
 :root { --spring: linear(0, 0.067, 0.2057, 0.3589, 0.5005, 0.6204, 0.7168, 0.7917, 0.8486, 0.8909, 0.922, 0.9446, 0.9609, 0.9725, 0.9808, 0.9866, 0.9907, 0.9935, 0.9955, 0.9969, 1); }
-html[data-tab-slide]::view-transition-group(root) { animation-duration: 0.46s; }
+html[data-tab-slide]::view-transition-group(root) { animation-duration: 0.32s; }
 html[data-tab-slide]::view-transition-old(root), html[data-tab-slide]::view-transition-new(root) {
-  animation-duration: 0.46s; animation-timing-function: var(--spring); animation-fill-mode: both; mix-blend-mode: normal;
+  animation-duration: 0.32s; animation-timing-function: var(--spring); animation-fill-mode: both; mix-blend-mode: normal;
 }
 html[data-tab-slide='left']::view-transition-old(root) { animation-name: tab-out-left; }
 html[data-tab-slide='left']::view-transition-new(root) { animation-name: tab-in-right; }
@@ -628,3 +628,20 @@ html.reduce-motion .trophy-art { animation: none; }
 .mixed-panel { display: grid; gap: 10px; border-left: 5px solid var(--c-uni); }
 .mixed-panel.locked { background: var(--c-uni-tint); }
 .mixed-panel .fore-words { list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+
+/* 1.16: "a new version is downloaded" – above the tab bar, never over an exercise. */
+.update-bar {
+  position: fixed; left: var(--sp-3); right: var(--sp-3); bottom: calc(var(--tabbar-h) + env(safe-area-inset-bottom) + var(--sp-3)); z-index: 19;
+  max-width: calc(var(--content-max) - 2 * var(--sp-3)); margin: 0 auto; display: flex; align-items: center; gap: var(--sp-2);
+  padding: var(--sp-2) var(--sp-2) var(--sp-2) var(--sp-4); border-radius: var(--r-lg); background: var(--c-surface); border: 1px solid var(--c-border); box-shadow: var(--shadow-md);
+  animation: update-in var(--t-slow) var(--spring) both;
+}
+@keyframes update-in { from { transform: translateY(16px); opacity: 0; } }
+
+/* 1.16: skeletons (components/Skeleton.tsx). Shown only if the page is not ready within 120 ms. */
+.skeleton-page { display: flex; flex-direction: column; gap: var(--sp-3); animation: skeleton-in 0.2s ease-out 0.12s both; }
+.skeleton { border-radius: var(--r-md, 14px); background: var(--c-surface-2); animation: skeleton-pulse 1.2s ease-in-out infinite alternate; }
+.skeleton-title { height: 30px; width: 55%; }
+.skeleton-row { height: 76px; }
+@keyframes skeleton-in { from { opacity: 0; } }
+@keyframes skeleton-pulse { to { opacity: 0.55; } }

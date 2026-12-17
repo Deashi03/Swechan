@@ -11,6 +11,7 @@ import { toast } from '../components/Toast';
 import { audioLog, audioState, fx, rebuildAudio, syncLog, type SyncEntry } from '../../feedback/fx';
 import { getSpeech } from '../../audio/speech';
 import { useSettings } from '../app/hooks';
+import { PERF_BUDGET, perf, perfReport, perfSummary, resetPerf } from '../../dev/perfMeter';
 
 export function DevToolsPanel() {
   const [st, setSt] = useState<DevState>(getDevState());
@@ -39,6 +40,7 @@ export function DevToolsPanel() {
         <span>Testknappar i frågorna (Test: rätt / Test: fel)</span>
         <input type="checkbox" className="switch" checked={st.answerButtons} onChange={async (e) => setSt(await updateDevState({ answerButtons: e.target.checked }))} />
       </label>
+      <PerfMeter />
       <SimulateButtons />
       <AudioDiagnosis />
       <AudioSync />
@@ -86,6 +88,7 @@ export function DevReviewTools() {
   return (
     <section className="card stack-sm" style={{ borderStyle: 'dashed' }} aria-label="Utvecklarverktyg för repetitionen">
       <h2 className="small" style={{ margin: 0 }}>Testa repetitionen (utvecklare)</h2>
+      <PerfMeter />
       <SimulateButtons />
       <div className="row between small">
         <span>Datum <strong>{today}</strong>{st.clockOffsetDays !== 0 && <span className="muted"> ({st.clockOffsetDays > 0 ? '+' : ''}{st.clockOffsetDays} d)</span>}</span>
@@ -177,6 +180,44 @@ function AudioDiagnosis() {
       </div>
       <div className="xsmall" style={{ maxHeight: 160, overflowY: 'auto', fontFamily: 'ui-monospace, monospace' }} aria-label="Ljudlogg">
         {audioLog.entries.length === 0 ? <span className="faint">Inget har hänt än.</span> : audioLog.entries.map((e, i) => <div key={`${e.at}-${i}`}>{new Date(e.at).toLocaleTimeString('sv-SE')} {e.text}</div>)}
+      </div>
+    </div>
+  );
+}
+
+/** 1.16 (etapp 1): the meter – start time, page changes and stops measured on this phone (dev/perfMeter.ts). */
+function PerfMeter() {
+  const [, setTick] = useState(0);
+  useEffect(() => { const id = setInterval(() => setTick((n) => n + 1), 1000); return () => clearInterval(id); }, []);
+  const s = perfSummary();
+  const mark = (ok: boolean) => (ok ? 'inom målet' : 'över målet');
+  const rows: [string, string][] = [
+    ['Start', s.startMs === null ? '–' : `${s.startMs} ms`],
+    ['Sidbyten', `${s.navCount} st`],
+    ['Sidbyte, median', s.navCount ? `${s.navMedian} ms (${mark(s.navMedian <= PERF_BUDGET.navMs)})` : '–'],
+    ['Sidbyte, längsta', s.navCount ? `${s.navWorst} ms` : '–'],
+    [`Sidbyten över ${PERF_BUDGET.navMs} ms`, `${s.navOver} st`],
+    [`Stopp över ${PERF_BUDGET.stopMs} ms`, `${s.stopCount} st${s.stopCount ? `, längsta ${s.stopWorst} ms` : ''}`],
+  ];
+  const copy = async () => {
+    try { await navigator.clipboard.writeText(perfReport(APP_VERSION)); toast('Rapporten är kopierad'); } catch { toast('Kunde inte kopiera'); }
+  };
+  const slow = [...perf.navs].filter((n) => n.ms > PERF_BUDGET.navMs).slice(-6).reverse();
+  return (
+    <div className="stack-sm" aria-label="Mätare">
+      <strong className="small">Mätare</strong>
+      <div className="xsmall muted">Använd appen som vanligt, kom tillbaka hit och tryck Kopiera rapport. Mätaren visar hur lång tid starten och varje sidbyte tog på den här telefonen, och varje gång appen stod still i mer än {PERF_BUDGET.stopMs} ms.</div>
+      <table className="xsmall" style={{ width: '100%', borderCollapse: 'collapse' }}>
+        <tbody>{rows.map(([k, v]) => <tr key={k}><td className="muted">{k}</td><td align="right">{v}</td></tr>)}</tbody>
+      </table>
+      {slow.length > 0 && (
+        <div className="xsmall" style={{ fontFamily: 'ui-monospace, monospace' }} aria-label="Långsamma sidbyten">
+          {slow.map((n, i) => <div key={`${n.at}-${i}`}>{n.ms} ms {n.to}</div>)}
+        </div>
+      )}
+      <div className="row" style={{ flexWrap: 'wrap', gap: 8 }}>
+        <button className="btn small" onClick={copy}>Kopiera rapport</button>
+        <button className="btn secondary small" onClick={() => { resetPerf(); setTick((n) => n + 1); }}>Nollställ mätaren</button>
       </div>
     </div>
   );

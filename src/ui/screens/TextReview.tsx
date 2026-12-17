@@ -3,6 +3,7 @@
  * The words the learner has had trouble with in the review lately are highlighted in the text. The answers are
  * saved, but they never change when a word comes back in the word review.
  */
+import { PageSkeleton } from '../components/Skeleton';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useEffect, useState } from 'react';
 import { getContent } from '../../content/repository';
@@ -18,7 +19,7 @@ import { LessonLoadError, Questions, ReadingText } from './ReadStep';
 export function TextReviewScreen() {
   const [rec, setRec] = useState<TextReviewRecord | null | undefined>(undefined);
   useEffect(() => { ensureTextReview().then((r) => setRec(r ?? null)); }, []);
-  if (rec === undefined) return <p className="muted">Laddar…</p>;
+  if (rec === undefined) return <PageSkeleton />;
   if (rec === null) {
     return (
       <div className="stack">
@@ -39,7 +40,7 @@ function TextReviewBody({ initial }: { initial: TextReviewRecord }) {
   const [phase, setPhase] = useState<'text' | 'questions' | 'done'>(initial.completedAt ? 'done' : initial.index > 0 ? 'questions' : 'text');
   if (!meta) return <p>Modulen finns inte.</p>;
   if (error && !body) return <LessonLoadError error={error} retry={retry} />;
-  if (!body) return <p className="muted">Laddar…</p>;
+  if (!body) return <PageSkeleton />;
   const questions = rec.questionIds.map((id) => body.reading.questions.find((q) => q.id === id)).filter((q): q is NonNullable<typeof q> => !!q);
   return (
     <div className="stack">

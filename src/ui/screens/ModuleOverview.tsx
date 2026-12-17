@@ -2,7 +2,7 @@ import { useLiveQuery } from 'dexie-react-hooks';
 import { Art } from '../art/LazyArt';
 import { useEffect, useState } from 'react';
 import type { CatalogIndex } from '../../content/catalog/catalogIndex';
-import { loadCatalog } from '../../content/catalog/loadCatalog';
+import { getLoadedCatalog, loadCatalog } from '../../content/catalog/loadCatalog';
 import { isModuleOffline } from '../../content/offlineModules';
 
 /** Catalog path of a published module (verified link or compatibility placement). */
@@ -20,7 +20,7 @@ import { modulePlace } from '../../content/trackPathRuntime';
 import { useToday } from '../app/hooks';
 import { getDb } from '../../storage/db';
 import type { ModuleProgressRecord, StepId } from '../../storage/types';
-import { href, navigate } from '../app/router';
+import { goBack, href, navigate } from '../app/router';
 import { Icon } from '../components/Icon';
 import { Ja } from '../components/Ja';
 import { useDictionarySheet } from '../dictionary/DictionarySheet';
@@ -82,8 +82,14 @@ export function ModuleOverview({ id }: { id: string }) {
   const mixed = useMixedState(id);
   const order = useOrderInfo(id);
   const locked = !!mixed?.locked;
-  const [catalog, setCatalog] = useState<CatalogIndex | null>(null);
-  useEffect(() => { loadCatalog().then(setCatalog).catch(() => setCatalog(null)); }, []);
+  // 1.16: the catalog (only the header's title and the back arrow's fallback need it) is read after the page
+  // has opened, not during the opening: parsing it stopped the page four times.
+  const [catalog, setCatalog] = useState<CatalogIndex | null>(() => getLoadedCatalog() ?? null);
+  useEffect(() => {
+    if (catalog) return;
+    const t = setTimeout(() => { loadCatalog().then(setCatalog).catch(() => setCatalog(null)); }, 700);
+    return () => clearTimeout(t);
+  }, [catalog]);
   if (!m) return <p>Modulen finns inte.</p>;
   const catPath = placementPath(catalog, m.id);
   const missingPrereq = m.prerequisites.filter((p) => !completedIds.has(p) && repo.getModule(p));
@@ -91,7 +97,7 @@ export function ModuleOverview({ id }: { id: string }) {
   const waiting = !!today && learnPartWaiting(progress, today);
   return (
     <div className="stack">
-      <PageHeader title={catPath[catPath.length - 1]?.titleSv ?? 'Kurser'} onBack={() => { const parent = catPath[catPath.length - 1]; navigate(parent ? { name: 'explore', categoryId: parent.catalogCategoryId } : { name: 'explore' }); }} />
+      <PageHeader title={catPath[catPath.length - 1]?.titleSv ?? 'Kurser'} onBack={() => { const parent = catPath[catPath.length - 1]; goBack(parent ? { name: 'explore', categoryId: parent.catalogCategoryId } : { name: 'explore' }); }} />
       <header>
         <h1>{m.titleSv}</h1>
         <Ja text={m.titleJa} className="muted" as="div" />

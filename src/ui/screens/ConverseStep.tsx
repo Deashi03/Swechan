@@ -2,6 +2,7 @@
  * Step 3 – spoken conversation in ChatGPT (v0.1). Swedish copy explains the
  * flow; Swechan cannot observe ChatGPT, so completion is confirmed manually.
  */
+import { PageSkeleton } from '../components/Skeleton';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useMemo, useState } from 'react';
 import { getContent } from '../../content/repository';
@@ -32,8 +33,8 @@ export function ConverseStep({ id }: { id: string }) {
   const prompt = useMemo(() => (m && ctx ? buildConversationPrompt(m, repo, { estimatedLevel: ctx.placement?.estimatedLevel ?? null, knownWordCount: ctx.known }) : ''), [m, ctx, repo]);
   if (!meta) return <p>Modulen finns inte.</p>;
   if (error && !m) return <LessonLoadError error={error} retry={retry} />;
-  if (!m) return <p className="muted">Laddar…</p>;
-  if (!ctx) return <p className="muted">Laddar…</p>;
+  if (!m) return <PageSkeleton />;
+  if (!ctx) return <PageSkeleton />;
 
   if (finished || ctx.progress?.steps.converse === 'completed') {
     return (

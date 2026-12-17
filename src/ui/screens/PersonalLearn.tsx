@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { PageSkeleton } from '../components/Skeleton';
 import { finishPersonalLearn, savePersonalLearn, startOrResumePersonalLearn } from '../../modules/savedWords';
 import { navigate } from '../app/router';
 import { LearnSession } from './LearnSession';
@@ -8,7 +9,7 @@ type PL = Awaited<ReturnType<typeof startOrResumePersonalLearn>>;
 export function PersonalLearnScreen() {
   const [pl, setPl] = useState<PL | undefined>(undefined);
   useEffect(() => { startOrResumePersonalLearn().then(setPl); }, []);
-  if (pl === undefined) return <p className="muted">Laddar…</p>;
+  if (pl === undefined) return <PageSkeleton />;
   if (pl === null) return <div className="stack"><p>Inga ord i kön.</p><button className="btn" onClick={() => navigate({ name: 'review' })}>Tillbaka</button></div>;
   return (
     <LearnSession

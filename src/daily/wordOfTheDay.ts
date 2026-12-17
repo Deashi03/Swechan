@@ -9,7 +9,8 @@ import { hashString } from '../lib/random';
 export function wordOfTheDay(date: string): LexRef | undefined {
   const repo = getContent();
   // Kvalitetsplanen A4b: picked from the lexicon (always loaded); the sheet loads the full entry.
-  const senses = repo.lexicon.flatMap((e) => e.senses.map((s) => repo.getLex(s.id)!)).filter(Boolean);
+  // 1.16: the list of senses is built once per repository (it was rebuilt on every render of the home screen).
+  const senses = repo.allLexRefs();
   if (!senses.length) return undefined;
   return senses[hashString(`wotd:${date}`) % senses.length];
 }

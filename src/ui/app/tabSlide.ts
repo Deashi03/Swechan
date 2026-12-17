@@ -12,7 +12,7 @@ import { navigate, type Route } from './router';
 
 export const TABS: { route: Route; label: string; icon: string; match: Route['name'][] }[] = [
   { route: { name: 'home' }, label: 'Hem', icon: 'home', match: ['home', 'settings', 'chapters'] },
-  { route: { name: 'explore' }, label: 'Kurser', icon: 'explore', match: ['explore', 'module', 'catalogModule', 'system', 'track'] },
+  { route: { name: 'explore' }, label: 'Kurser', icon: 'explore', match: ['explore', 'module', 'catalogModule', 'system', 'track', 'studyPath'] },
   { route: { name: 'review' }, label: 'Repetition', icon: 'review', match: ['review'] },
   { route: { name: 'stats' }, label: 'Statistik', icon: 'chart', match: ['stats'] },
   { route: { name: 'dictionary' }, label: 'Ordbok', icon: 'book', match: ['dictionary'] },
@@ -36,12 +36,12 @@ type DocVT = Document & { startViewTransition?: (cb: () => void | Promise<void>)
 
 /** The new page reads its data from the database first. Wait (at most `maxMs`) until it has, so the page
  *  that slides in is complete instead of filling in during the motion. */
-function settled(maxMs = 140): Promise<void> {
+function settled(maxMs = 80): Promise<void> {
   const start = performance.now();
   return new Promise((resolve) => {
     const check = () => {
       const main = document.querySelector('.screen');
-      const loading = !main || main.childElementCount === 0 || /Laddar…/.test(main.textContent ?? '');
+      const loading = !main || main.childElementCount === 0 || !!main.querySelector('[aria-busy="true"]') || /Laddar…/.test(main.textContent ?? '');
       if (!loading || performance.now() - start > maxMs) resolve();
       else setTimeout(check, 16);
     };
@@ -62,7 +62,7 @@ export function slideTo(current: Route, target: number): void {
   if (from >= 0) { scrollOf.set(from, window.scrollY); routeOf.set(from, current); }
   const route = routeOf.get(target) ?? TABS[target]!.route;
   const y = scrollOf.get(target) ?? 0;
-  const go = () => { navigate(route); window.scrollTo(0, y); };
+  const go = () => { navigate(route, { viaTab: true }); window.scrollTo(0, y); };
   const doc = document as DocVT;
   if (!doc.startViewTransition) { go(); return; }
   const html = document.documentElement;

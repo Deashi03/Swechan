@@ -1,7 +1,8 @@
 /* Swechan service worker – offline support and fast word pictures.
  *
  * Strategy (kvalitetsplanen A3, 2026-11-19):
- *  - Navigations: network first (always the newest app when online), cached index.html offline.
+ *  - Navigations (1.16): cached index.html at once, refreshed in the background together with the files it
+ *    starts with; the first visit and an empty cache use the network.
  *  - Hashed build assets (assets/*): cache first in a cache that survives releases. A file name
  *    contains its content hash, so an unchanged chunk is never downloaded again. After each
  *    successful navigation, entries that are in neither the current nor the previous release's
@@ -26,6 +27,19 @@ self.addEventListener('activate', (event) => {
     caches.keys().then((keys) => Promise.all(keys.filter((k) => !KEEP.includes(k)).map((k) => caches.delete(k)))).then(() => self.clients.claim()),
   );
 });
+
+/** The files index.html starts with (script, modulepreload, stylesheet): fetch those not yet cached. */
+async function precacheStart(html) {
+  const cache = await caches.open(ASSETS);
+  const files = [...new Set([...html.matchAll(/(?:src|href)="\.\/(assets\/[^"]+)"/g)].map((m) => m[1]))];
+  await Promise.all(files.map(async (f) => {
+    const url = new URL(f, self.registration.scope).href;
+    if (await cache.match(url)) return;
+    const res = await fetch(url);
+    if (!res.ok) throw new Error('start file missing: ' + f);
+    await cache.put(url, res);
+  }));
+}
 
 let pruned = false;
 async function prune() {
@@ -58,14 +72,26 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(req.url);
   if (req.method !== 'GET' || url.origin !== self.location.origin) return;
   if (req.mode === 'navigate') {
+    // 1.16: the app opens from the cache at once and is refreshed in the background (until 1.15 every start
+    // waited for the network). The new version's start files are downloaded before its index.html replaces
+    // the cached one, so the next start is just as fast; the open app is told that a new version is ready.
     event.respondWith(
-      fetch(req)
-        .then((res) => {
-          const copy = res.clone();
-          event.waitUntil(caches.open(STATIC).then((c) => c.put('./index.html', copy)).then(prune));
+      caches.open(STATIC).then((cache) => cache.match('./index.html').then((hit) => {
+        const refresh = fetch(req).then(async (res) => {
+          if (!res.ok) return res;
+          const html = await res.clone().text();
+          const old = hit ? await hit.clone().text() : null;
+          if (html !== old) {
+            await precacheStart(html);
+            await cache.put('./index.html', res.clone());
+            if (old !== null) for (const c of await self.clients.matchAll({ type: 'window' })) c.postMessage({ type: 'swechan-update-ready' });
+          }
+          await prune();
           return res;
-        })
-        .catch(() => caches.match('./index.html')),
+        });
+        if (hit) { event.waitUntil(refresh.catch(() => undefined)); return hit.clone(); }
+        return refresh;
+      })),
     );
     return;
   }

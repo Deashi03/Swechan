@@ -3,6 +3,7 @@
  * example of one of them, and the choice between the two. Practice only: nothing is scheduled or logged, so
  * it can be repeated as often as the learner likes. Started from "Ord du blandar ihop" under Repetition.
  */
+import { PageSkeleton } from '../components/Skeleton';
 import { useEffect, useMemo, useState } from 'react';
 import { getContent } from '../../content/repository';
 import { genPairDrill } from '../../learning/exercises/generate';
@@ -20,7 +21,7 @@ export function PairDrillScreen({ a, b }: { a: string; b: string }) {
   useEffect(() => { void repo.ensureSenses([a, b]).catch(() => undefined).then(() => setReady(true)); }, [a, b, repo]);
   const items = useMemo(() => (ready ? genPairDrill(a, b, repo) : []), [ready, a, b, repo, round]);
   const exit = () => navigate({ name: 'review' });
-  if (!ready) return <p className="muted">Laddar…</p>;
+  if (!ready) return <PageSkeleton />;
   const la = repo.getLex(a)?.entry.lemma ?? a, lb = repo.getLex(b)?.entry.lemma ?? b;
   if (!items.length) {
     return (

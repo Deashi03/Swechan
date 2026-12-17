@@ -6,7 +6,6 @@
  * (Q5); the version badge and the reset notice moved to Inställningar, the streak is shown once, no emoji (U4, U10).
  * 11c: the path is Vardagssvenska only, straight; the blue Universitetssvenska card opens the university paths.
  */
-import { useLiveQuery } from 'dexie-react-hooks';
 import { useEffect, useMemo, useState } from 'react';
 import { getContent } from '../../content/repository';
 import { now as clockNow } from '../../lib/clock';
@@ -29,7 +28,7 @@ import { getDb, getMeta } from '../../storage/db';
 import type { ModuleProgressRecord, StepId } from '../../storage/types';
 import { weekOf, weekdayShortSv } from '../../lib/date';
 import { href, navigate, type Route } from '../app/router';
-import { useSettings, useStreak, useToday, useTrackPath } from '../app/hooks';
+import { useCachedLiveQuery, useSettings, useStreak, useToday, useTrackPath } from '../app/hooks';
 import { homeMoment, markHomeMoment, readHomeMemory, type HomeMoment } from '../avatar/moments';
 import { Icon } from '../components/Icon';
 import { Ja } from '../components/Ja';
@@ -53,36 +52,39 @@ function nextModuleStep(p: ModuleProgressRecord | undefined): StepId {
   return 'learn';
 }
 
+let readyDay: string | null = null;
+
 export function Home() {
   const today = useToday();
-  const [ready, setReady] = useState(false);
-  useEffect(() => { if (today) ensureDailySession().then(() => setReady(true)); }, [today]);
-  const day = useLiveQuery(() => (today ? getDb().dailySessions.get(today) : undefined), [today, ready]);
+  // 1.16: a later visit the same day starts as ready, so the screen draws complete at once.
+  const [ready, setReady] = useState(() => !!today && readyDay === today);
+  useEffect(() => { if (today) ensureDailySession().then(() => { readyDay = today; setReady(true); }); }, [today]);
+  const day = useCachedLiveQuery('home.day', () => (today ? getDb().dailySessions.get(today) : undefined), [today, ready]);
   const streak = useStreak();
-  const installDate = useLiveQuery(() => getMeta<string>('installDate'), []);
+  const installDate = useCachedLiveQuery('home.installDate', () => getMeta<string>('installDate'), []);
   const path = useTrackPath();
   const settings = useSettings();
-  const rec = useLiveQuery(() => recommendedModule(), [day?.modulesCompleted.length, day?.learnPartsDone?.length, path]);
-  const recProgress = useLiveQuery(() => (rec ? getModuleProgress(rec.id) : undefined), [rec?.id, day?.learnPartsDone?.length]);
+  const rec = useCachedLiveQuery('home.rec', () => recommendedModule(), [day?.modulesCompleted.length, day?.learnPartsDone?.length, path]);
+  const recProgress = useCachedLiveQuery('home.recProgress', () => (rec ? getModuleProgress(rec.id) : undefined), [rec?.id, day?.learnPartsDone?.length]);
   // 1.6 (etapp 1): which system and track the recommended module belongs to.
   const [recPlace, setRecPlace] = useState<Awaited<ReturnType<typeof modulePlace>>>(null);
   useEffect(() => { if (rec) modulePlace(rec.id).then(setRecPlace).catch(() => setRecPlace(null)); else setRecPlace(null); }, [rec, path]);
   // 1.6 (etapp 3): the day's text review is chosen once the word review is done (outside the live query: it writes).
   const reviewFinished = !!day?.reviewCompletedAt || !!day?.noReviewMaterial;
   useEffect(() => { if (ready && reviewFinished) void ensureTextReview(); }, [ready, reviewFinished]);
-  const text = useLiveQuery(() => (today ? getTextReview(today) : undefined), [today, reviewFinished]);
+  const text = useCachedLiveQuery('home.text', () => (today ? getTextReview(today) : undefined), [today, reviewFinished]);
   // 1.3.2: read-only inside the live query – the day's session is created in the effect above.
-  const load = useLiveQuery(() => (ready && day ? reviewLoad(clockNow(), day) : undefined), [ready, day]);
+  const load = useCachedLiveQuery('home.load', () => (ready && day ? reviewLoad(clockNow(), day) : undefined), [ready, day]);
   // The session can disappear (developer tools plan the day again): create it again outside the query.
   useEffect(() => { if (ready && today && day === undefined) void ensureDailySession(); }, [ready, today, day]);
   const dict = useDictionarySheet();
   // 1.7 (etapp 4): data for the path.
-  const progressList = useLiveQuery(() => getDb().moduleProgress.toArray(), []);
-  const queue = useLiveQuery(() => openModuleQueue((id) => !!getContent().getModule(id)), [rec?.id]);
-  const learnedSenses = useLiveQuery(async () => new Set((await getDb().cards.orderBy('senseId').uniqueKeys()) as string[]), [day?.reviewIndex, day?.learnPartsDone?.length, day?.modulesCompleted.length]);
+  const progressList = useCachedLiveQuery('home.progress', () => getDb().moduleProgress.toArray(), []);
+  const queue = useCachedLiveQuery('home.queue', () => openModuleQueue((id) => !!getContent().getModule(id)), [rec?.id]);
+  const learnedSenses = useCachedLiveQuery('home.learned', async () => new Set((await getDb().cards.orderBy('senseId').uniqueKeys()) as string[]), [day?.reviewIndex, day?.learnPartsDone?.length, day?.modulesCompleted.length]);
   // 1.11 (etapp 8): the chapter (ten completed modules) and rewards that are due.
   const chapter = progressList ? chapterState(progressList.filter((p) => p.status === 'completed').length) : null;
-  const pending = useLiveQuery(() => (path ? getPendingRewards(path) : []), [path, progressList]);
+  const pending = useCachedLiveQuery('home.pending', () => (path ? getPendingRewards(path) : []), [path, progressList]);
   const completedIds = useMemo(() => new Set((progressList ?? []).filter((p) => p.status === 'completed').map((p) => p.moduleId)), [progressList]);
   const newWordsOf = (id: string) => (getContent().getModule(id)?.words ?? []).filter((w) => !learnedSenses?.has(w.senseId)).length;
   const daysOf = (id: string) => Math.max(1, Math.ceil(newWordsOf(id) / learnConfig.maxNewWordsPerDay));
@@ -96,7 +98,7 @@ export function Home() {
   // 1.4: the avatar in the header (Urara from 1.4.1). The moment is chosen once per visit, when the day's session is known.
   const [moment, setMoment] = useState<HomeMoment | null>(null);
   // 1.11 (etapp 8): the moments the learner's chests have unlocked.
-  const unlocked = useLiveQuery(() => unlockedMoments(), []);
+  const unlocked = useCachedLiveQuery('home.unlocked', () => unlockedMoments(), []);
   useEffect(() => {
     if (moment || !today || !day || !unlocked) return;
     const m = homeMoment(today, clockNow().getHours(), allDone, readHomeMemory(), unlocked);
@@ -105,9 +107,9 @@ export function Home() {
   }, [moment, today, day, allDone, unlocked]);
   const doneModule = day?.modulesCompleted[0] ? getContent().getModule(day.modulesCompleted[0]) : undefined;
   const now = clockNow();
-  const forecast = useLiveQuery(() => (ready && day ? computeForecast(day) : undefined), [ready, day]);
+  const forecast = useCachedLiveQuery('home.forecast', () => (ready && day ? computeForecast(day) : undefined), [ready, day]);
   // Wrapped, so that "not loaded yet" (undefined) differs from "never saved" ({ at: undefined }).
-  const backup = useLiveQuery(async () => ({ at: await getMeta<number>('lastBackupAt') }), []);
+  const backup = useCachedLiveQuery('home.backup', async () => ({ at: await getMeta<number>('lastBackupAt') }), []);
   const [backupLater, setBackupLater] = useState(false);
   const installedAt = installDate ? new Date(`${installDate}T12:00:00`).getTime() : undefined;
   const showBackup = !!backup && !backupLater && backupDue(backup.at, installedAt, now.getTime());
@@ -165,7 +167,7 @@ export function Home() {
   const tomorrowPlace = tomorrowModule && path?.placeOf(tomorrowModule.id);
   const tomorrow = tomorrowModule ? `${tomorrowPlace ? `${tomorrowPlace.systemTitle} · ` : ''}${tomorrowModule.titleSv}${currentDays > 1 ? ' · nästa del' : ''}` : null;
 
-  const wotd = today ? wordOfTheDay(today) : undefined;
+  const wotd = useMemo(() => (today ? wordOfTheDay(today) : undefined), [today]);
 
   return (
     <div className="stack">

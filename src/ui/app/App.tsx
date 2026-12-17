@@ -1,8 +1,9 @@
 import { useLiveQuery } from 'dexie-react-hooks';
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { getMeta, requestPersistentStorage } from '../../storage/db';
 import { DictionarySheetProvider } from '../dictionary/DictionarySheet';
 import { TabBar } from '../components/TabBar';
+import { Icon } from '../components/Icon';
 import { ToastHost } from '../components/Toast';
 import { ConverseStep } from '../screens/ConverseStep';
 import { DictionaryScreen } from '../screens/DictionaryScreen';
@@ -20,7 +21,7 @@ import { SettingsScreen } from '../screens/Settings';
 import { StatsScreen } from '../screens/Stats';
 import { setFxSettings } from '../../feedback/fx';
 import { loadAcceptedAnswers } from '../../learning/acceptedAnswers';
-import { useSettings } from './hooks';
+import { startOnboarded, useSettings } from './hooks';
 import { ErrorBoundary } from './ErrorBoundary';
 import { prefetchAfterStart } from './prefetch';
 import { PairDrillScreen } from '../screens/PairDrill';
@@ -59,7 +60,7 @@ function Screen({ route }: { route: Route }) {
 export function App() {
   const route = useRoute();
   const settings = useSettings();
-  const onboarded = useLiveQuery(async () => (await getMeta<boolean>('onboarded')) ?? false, []);
+  const onboarded = useLiveQuery(async () => (await getMeta<boolean>('onboarded')) ?? false, [], startOnboarded());
 
   useEffect(() => {
     const html = document.documentElement;
@@ -73,6 +74,8 @@ export function App() {
     const html = document.documentElement;
     if (settings.theme === 'system') delete html.dataset.theme;
     else html.dataset.theme = settings.theme;
+    // 1.16: remembered outside the database, so the start picture (index.html) is drawn in the right theme.
+    try { localStorage.setItem('swechan.theme', settings.theme); } catch { /* private mode */ }
     const sync = () => {
       const dark = settings.theme === 'dark' || (settings.theme === 'system' && window.matchMedia?.('(prefers-color-scheme: dark)').matches);
       document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#0f1421' : '#f7f8fa');
@@ -87,6 +90,16 @@ export function App() {
   useEffect(() => { setFxSettings({ sound: settings.sound, haptics: settings.haptics, audioLag: settings.audioLag }); }, [settings.sound, settings.haptics, settings.audioLag]);
 
   useEffect(() => { requestPersistentStorage(); prefetchAfterStart(); }, []);
+
+  // 1.16: the service worker has downloaded a new version in the background (public/sw.js).
+  const [updateReady, setUpdateReady] = useState(false);
+  useEffect(() => {
+    const sw = navigator.serviceWorker;
+    if (!sw) return;
+    const on = (e: MessageEvent) => { if ((e.data as { type?: string } | null)?.type === 'swechan-update-ready') setUpdateReady(true); };
+    sw.addEventListener('message', on);
+    return () => sw.removeEventListener('message', on);
+  }, []);
 
   // Send a brand-new user to the welcome screen ONCE, when the onboarding flag
   // first loads. (Re-checking on every route change raced with the flag being
@@ -106,6 +119,13 @@ export function App() {
         <main className={`screen ${focus ? 'focus-mode' : ''}`}>
           <ErrorBoundary resetKey={JSON.stringify(route)}><Screen route={route} /></ErrorBoundary>
         </main>
+        {!focus && updateReady && (
+          <div className="update-bar" role="status">
+            <span className="grow small">En ny version av Swechan är nedladdad.</span>
+            <button className="btn small" onClick={() => location.reload()}>Uppdatera</button>
+            <button className="icon-btn" aria-label="Senare" onClick={() => setUpdateReady(false)}><Icon name="close" size={18} /></button>
+          </div>
+        )}
         {!focus && <TabBar current={route} />}
         <ToastHost />
       </div>

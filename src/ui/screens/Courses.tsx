@@ -4,6 +4,7 @@
  * with the next module, and Universitetsord also the inriktning. A track lists its modules in the order they
  * come, a page at a time. Every screen keeps to at most eight choices.
  */
+import { PageSkeleton } from '../components/Skeleton';
 import { isUnlockAll } from '../../dev/devTools';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useMemo, useState } from 'react';
@@ -13,7 +14,7 @@ import { getDb } from '../../storage/db';
 import { updateSettings } from '../../storage/settings';
 import type { ModuleProgressRecord } from '../../storage/types';
 import { useSettings, useTrackPath } from '../app/hooks';
-import { href, navigate } from '../app/router';
+import { goBack, href } from '../app/router';
 import { Art } from '../art/LazyArt';
 import { BottomSheet } from '../components/BottomSheet';
 import { Icon } from '../components/Icon';
@@ -109,7 +110,7 @@ export function SystemScreen({ id }: { id: SystemId }) {
   const opened = useOpened();
   const settings = useSettings();
   const [picking, setPicking] = useState(false);
-  if (!path || !done) return <p className="muted">Laddar …</p>;
+  if (!path || !done) return <PageSkeleton />;
   const sys = path.systems.find((s) => s.id === id)!;
   const repo = getContent();
   // Etapp 11: Universitetssvenska is shown as its paths (Grundsvenska, STEM, Humaniora, Samhälle), each with its own courses.
@@ -118,7 +119,7 @@ export function SystemScreen({ id }: { id: SystemId }) {
   const focusTitle = focus ? paths.find((p) => p.id === focus)?.titleSv : undefined;
   return (
     <div className="stack">
-      <PageHeader title="Kurser" onBack={() => navigate({ name: 'explore' })} />
+      <PageHeader title="Kurser" onBack={() => goBack({ name: 'explore' })} />
       <header className="stack-sm">
         <h1 className={`system-title ${id}`}>{sys.titleSv}</h1>
         <p className="small muted" style={{ margin: 0 }}>{sys.descriptionSv}</p>
@@ -240,11 +241,11 @@ const TRACK_PAGE = 6;
 /** A track: its modules in the order they come, six at a time, starting at the page with the next module. */
 export function TrackScreen({ system, track }: { system: SystemId; track: string }) {
   const path = useTrackPath();
-  if (!path) return <p className="muted">Laddar …</p>;
+  if (!path) return <PageSkeleton />;
   const sys = path.systems.find((s) => s.id === system);
   const t = sys?.tracks.find((x) => x.id === track);
   if (!sys || !t) return <div className="stack"><p>Spåret finns inte.</p><a className="btn secondary" href={href({ name: 'explore' })}>Till Kurser</a></div>;
-  return <ModuleList path={path} back={sys.titleSv} onBack={() => navigate({ name: 'system', id: system })} title={t.titleSv} art={t.areas[0]!.area} ids={path.modulesOfTrack(system, track)} />;
+  return <ModuleList path={path} back={sys.titleSv} onBack={() => goBack({ name: 'system', id: system })} title={t.titleSv} art={t.areas[0]!.area} ids={path.modulesOfTrack(system, track)} />;
 }
 
 /** Etapp 11: a path of Universitetssvenska – its courses (a trophy for each finished one) and its modules in order. */
@@ -253,14 +254,14 @@ export function PathScreen({ id }: { id: string }) {
   const done = useDone();
   const opened = useOpened();
   const settings = useSettings();
-  if (!path || !done) return <p className="muted">Laddar …</p>;
+  if (!path || !done) return <PageSkeleton />;
   const sp = path.studyPaths.find((p) => p.id === id);
   if (!sp) return <div className="stack"><p>Stigen finns inte.</p><a className="btn secondary" href={href({ name: 'explore' })}>Till Kurser</a></div>;
   const first = sp.members.find((m) => 'area' in m);
   const ids = path.modulesOfPath(id);
   const art = first && 'area' in first ? first.area : ids[0] ?? id;
   return (
-    <ModuleList path={path} back="Universitetssvenska" onBack={() => navigate({ name: 'system', id: 'universitet' })} title={sp.titleSv} art={art} ids={ids} className={`path-${id}`}
+    <ModuleList path={path} back="Universitetssvenska" onBack={() => goBack({ name: 'system', id: 'universitet' })} title={sp.titleSv} art={art} ids={ids} className={`path-${id}`}
       intro={<>
         <p className="small muted" style={{ margin: 0 }}>{sp.descriptionSv}{settings.focusPath === id ? ' ★ I fokus: två av tre universitetsdagar.' : ''}</p>
         {sp.courses !== false && <CourseRow path={path} systemId="universitet" pathId={id} done={done} opened={opened} />}
@@ -275,7 +276,7 @@ function ModuleList({ path, back, onBack, title, art, ids, intro, className }: {
   const mods = useMemo(() => ids.filter((id) => repo.getModule(id)), [ids, repo]);
   const nextIndex = done ? mods.findIndex((id) => !done.has(id)) : -1;
   const [page, setPage] = useState<number | null>(null);
-  if (!done) return <p className="muted">Laddar …</p>;
+  if (!done) return <PageSkeleton />;
   const pages = Math.max(1, Math.ceil(mods.length / TRACK_PAGE));
   const p = page ?? Math.max(0, Math.floor(Math.max(0, nextIndex) / TRACK_PAGE));
   const visible = mods.slice(p * TRACK_PAGE, (p + 1) * TRACK_PAGE);
