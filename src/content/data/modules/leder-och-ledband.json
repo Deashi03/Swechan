@@ -1,18 +1,21 @@
 {
  "id": "m.leder-och-ledband",
  "contentVersion": 6,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-17",
  "titleSv": "Leder och ledband",
  "titleJa": "{関節|かんせつ}と{靭帯|じんたい}",
- "descriptionSv": "Lär dig hur en led är byggd, vilka sorters leder som finns och vad vanliga ledsjukdomar och knäskador heter.",
- "descriptionJa": "{関節|かんせつ}のしくみと{種類|しゅるい}、よくある{関節|かんせつ}の{病気|びょうき}やひざのけがの{名前|なまえ}を{学|まな}びます。",
+ "descriptionSv": "Lär dig hur lederna i kroppen fungerar och berätta om en skada i knät och vad läkaren säger.",
+ "descriptionJa": "{体|からだ}の{関節|かんせつ}のしくみを{学|まな}び、ひざのけがと{医師|いし}の{説明|せつめい}について{話|はな}せるようになります。",
  "categoryId": "R02-A01-T02",
  "tags": [
-  "kropp",
-  "skelett"
+  "vardag",
+  "hälsa",
+  "kroppen"
  ],
- "level": "A2",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.blodcirkulationen"
+ ],
  "related": [],
  "recommendedOrder": 700.7056,
  "words": [
@@ -58,102 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Mias knä",
+  "titleSv": "Knät som inte höll",
   "paragraphs": [
-   "Mia spelar handboll. I en match vred hon knät och föll. Knät blev svullet direkt.",
-   "Läkaren förklarade: – Knät är en gångjärnsled. Inne i knät finns två korsband och två menisker av brosk. Runt leden finns en ledkapsel med ledvätska.",
-   "– Du har skadat ett ledband, men korsbandet och menisken är hela. Därför känns knät instabilt nu.",
-   "Mia fick träna i tre månader. Nu känns knät stabilt igen, men hon spelar med knäskydd.",
-   "Hennes morfar säger att han har problem med lederna också, men av andra skäl. – Jag har artros i höften, och det är en kulled. Ibland får jag ledinflammation. Och mormor har reumatism i händerna.",
-   "– Ta hand om dina leder, Mia, säger han."
+   "Johan spelar fotboll med några kollegor varje torsdag. En kväll vänder han snabbt med bollen, och det känns som om knät går åt fel håll. Han faller och kan inte spela mer.",
+   "Nästa morgon är knät stort och svullet. När han försöker gå känns det instabilt, som om det inte vill hålla honom. Han går till vårdcentralen.",
+   "Läkaren ritar en bild av knät. – Knät är en gångjärnsled, säger hon. Det kan böja sig fram och tillbaka, ungefär som en dörr. Höften och axeln är kulleder, som kan röra sig åt alla håll. Knät hålls ihop av ledband, och inne i knät finns två korsband som går i kors.",
+   "– Mellan benen finns brosk, fortsätter hon. Menisken är en liten bit brosk som tar emot vikten när du går och hoppar. Runt hela leden finns en ledkapsel, och inne i den finns ledvätska, som gör att leden rör sig lätt. När man skadar knät blir det ofta mer vätska, och då svullnar det.",
+   "Efter en undersökning med magnetkamera får Johan veta att ett korsband har gått av. Menisken är hel. – Du får träna med en sjukgymnast i flera månader, säger läkaren. Johan suckar. Det blir ingen fotboll på ett tag."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vilken sport spelar Mia?",
+    "promptSv": "Hur skadar sig Johan?",
     "options": [
-     "Fotboll",
-     "Hon spelar inget",
-     "Hon springer",
-     "Handboll"
+     "Han vänder snabbt med bollen.",
+     "Han halkar på isen.",
+     "Han ramlar av cykeln.",
+     "Han lyfter något tungt."
     ],
-    "correctIndex": 3,
-    "explanationSv": "Mia spelar handboll.",
-    "explanationJa": "ハンドボールです。"
+    "correctIndex": 0,
+    "explanationSv": "En kväll vänder han snabbt med bollen, och det känns som om knät går åt fel håll.",
+    "explanationJa": "ボールを{持|も}って{急|きゅう}に{向|む}きを{変|か}えたとき、ひざが{変|へん}な{方向|ほうこう}に{曲|ま}がりました。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad har Mia skadat?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att knät känns instabilt?",
     "options": [
-     "Korsbandet",
-     "Ett ledband",
-     "Menisken",
-     "Brosket"
+     "Det gör inte ont.",
+     "Det är kallt.",
+     "Det har blivit mindre.",
+     "Det känns som om det inte håller honom."
     ],
-    "correctIndex": 1,
-    "explanationSv": "Du har skadat ett ledband.",
-    "explanationJa": "{靭帯|じんたい}です。"
+    "correctIndex": 3,
+    "explanationSv": "När han försöker gå känns det instabilt, som om det inte vill hålla honom.",
+    "explanationJa": "「instabil」は、ひざがしっかりせず、{体|からだ}を{支|ささ}えられないように{感|かん}じることです。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "Mias knä känns stabilt direkt efter skadan.",
+    "statementSv": "Knät kan röra sig åt alla håll.",
     "correct": false,
-    "explanationSv": "Därför känns knät instabilt nu.",
-    "explanationJa": "{不安定|ふあんてい}です。"
+    "explanationSv": "– Knät är en gångjärnsled, säger hon.",
+    "explanationJa": "ひざは{蝶番関節|ちょうばんかんせつ}で、{前後|ぜんご}にしか{曲|ま}がりません。{全方向|ぜんほうこう}に{動|うご}くのは{肩|かた}と{股関節|こかんせつ}です。"
    },
    {
     "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "promptSv": "Vad har morfar i höften?",
+    "promptSv": "Vad gör ledvätskan?",
     "options": [
-     "Artros",
-     "Reumatism",
-     "En skada",
-     "En ny led"
+     "Den håller ihop benen.",
+     "Den tar emot vikten.",
+     "Den gör knät kallt.",
+     "Den gör att leden rör sig lätt."
     ],
-    "correctIndex": 0,
-    "explanationSv": "Jag har artros i höften.",
-    "explanationJa": "{変形性関節症|へんけいせいかんせつしょう}です。"
+    "correctIndex": 3,
+    "explanationSv": "Runt hela leden finns en ledkapsel, och inne i den finns ledvätska, som gör att leden rör sig lätt.",
+    "explanationJa": "{関節液|かんせつえき}は{関節|かんせつ}を{滑|なめ}らかに{動|うご}かします。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Mia blev bra efter träning.",
+    "statementSv": "Johan kommer inte att spela fotboll på torsdag nästa vecka.",
     "correct": true,
-    "explanationSv": "Nu känns knät stabilt igen.",
-    "explanationJa": "よくなりました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Knäleden är en typ av gångjärnsled. I knät finns två menisker av brosk, och runt leden finns en kapsel som håller ledvätskan på plats. Höftleden är en kulled.",
-    "source": "1177, ”Skelett och leder” (Så fungerar kroppen)",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Knät har två korsband, och efter en skada på ett ledband kan knät kännas ostadigt.",
-    "source": "1177, ”Korsbandsskada och ledbandsskada i knät”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "explanationSv": "Det blir ingen fotboll på ett tag.",
+    "explanationJa": "{何|なん}か{月|げつ}もリハビリが{必要|ひつよう}なので、しばらくサッカーはできません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om leder: skador, sjukdomar och hur man skyddar dem.",
+  "scenarioSv": "Ni pratar om leder, skador och träning.",
   "discussionPoints": [
-   "Har du skadat ett knä eller en fotled?",
-   "Känner du någon som har artros eller reumatism?",
-   "Vilka idrotter är hårda för lederna?",
-   "Vad gör du för att skydda dina leder?"
+   "Har du någon gång skadat ett knä eller en annan led?",
+   "Vilka sporter tror du är svårast för knäna?",
+   "Vad kan man göra för att skydda lederna?",
+   "Hur lång tid tror du att det tar att bli bra efter en skada på korsbandet?"
   ]
  },
  "standard": 2
