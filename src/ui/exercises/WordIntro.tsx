@@ -31,7 +31,7 @@ import { useSpeechReady } from '../session/useSpeechReady';
 import { usePronunciation } from '../../audio/pronunciation';
 import { reduced } from '../../feedback/fx';
 import { SpeakButton } from '../components/SpeakButton';
-import { ComparisonView } from '../dictionary/ComparisonView';
+import { ComparisonHead, ComparisonItem } from '../dictionary/ComparisonView';
 import { SvText } from '../components/SvText';
 import { otherSenseBlocks } from './OtherSenses';
 import { PhotoCredit, WordImage } from '../components/WordImage';
@@ -212,7 +212,12 @@ export function WordIntro({ senseId, compact, onNext, onKnown, onExclude }: { se
     // 1.4.3: what used to be one long "Mer om ordet" is three parts of its own.
     if (forms.length > 1) out.push({ key: 'forms', label: 'Böjning', blocks: [{ key: 'forms', node: <InflectionTable inflection={sense.inflection ?? entry.inflection} senseId={senseId} /> }] });
     if (entry.senses.length > 1) out.push({ key: 'senses', label: 'Andra betydelser', blocks: otherSenseBlocks(entry, senseId) });
-    if (cmp) out.push({ key: 'compare', label: 'Jämför med', blocks: [{ key: 'compare', node: <ComparisonView cmp={cmp} highlight={senseId} /> }] });
+    // 1.14: the summary and each compared word are blocks of their own, so a long comparison (four words, as
+    // cmp.arg) moves on to a second page instead of making the card scroll.
+    if (cmp) out.push({ key: 'compare', label: 'Jämför med', blocks: [
+      { key: 'compare', node: <div className="stack-sm" data-testid="word-compare"><ComparisonHead cmp={cmp} /></div> },
+      ...cmp.items.map((it) => ({ key: `compare-${it.senseId}`, node: <div className="compare-item"><ComparisonItem item={it} highlight={senseId} /></div> })),
+    ] });
     return out;
   }, [ref, repo, senseId, compact]);
 

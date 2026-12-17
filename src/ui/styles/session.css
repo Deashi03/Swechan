@@ -167,6 +167,8 @@
 .intro-card .say-btn { align-self: flex-start; padding-left: 0; }
 .intro-part { animation: fx-fade 0.2s ease-out; }
 .intro-part-label { font-weight: var(--fw-bold); text-transform: uppercase; letter-spacing: 0.04em; }
+/* 1.14: the compared words of "Jämför med" are blocks of their own (they can move to a second page). */
+.intro-block + .intro-block > .compare-item { border-top: 1px solid var(--c-border); }
 .intro-example { border-left: 3px solid var(--c-primary-tint); padding-left: 10px; }
 .intro-example + .intro-example { margin-top: var(--sp-2); }
 
