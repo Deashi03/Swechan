@@ -1,11 +1,11 @@
 {
  "id": "m.rata-linjens-ekvation",
- "contentVersion": 8,
- "updatedAt": "2026-12-09",
+ "contentVersion": 10,
+ "updatedAt": "2026-12-13",
  "titleSv": "Räta linjens ekvation",
  "titleJa": "{直線|ちょくせん}の{式|しき}",
- "descriptionSv": "Lär dig vad talen k och m betyder i räta linjens ekvation, hur man gör en värdetabell och ritar linjen, och hur man kontrollerar att ett svar stämmer.",
- "descriptionJa": "{直線|ちょくせん}の{式|しき}の k と m が{何|なに}を{表|あらわ}すか、{対応表|たいおうひょう}を{作|つく}って{直線|ちょくせん}をかく{方法|ほうほう}、{答|こた}えが{合|あ}っているかの{確|たし}かめ{方|かた}を{学|まな}びます。",
+ "descriptionSv": "Lär dig göra en värdetabell, rita grafen till en rak linje och beskriva linjen med räta linjens ekvation.",
+ "descriptionJa": "{対応表|たいおうひょう}を{作|つく}り、{直線|ちょくせん}のグラフをかき、その{直線|ちょくせん}を{直線|ちょくせん}の{式|しき}で{表|あらわ}せるようになります。",
  "categoryId": "R06-A01-T05",
  "tags": [
   "matematik",
@@ -16,14 +16,18 @@
   "m.punkter-och-axlar"
  ],
  "related": [],
- "recommendedOrder": 3143,
+ "recommendedOrder": 3100.227,
  "words": [
   {
-   "senseId": "s.räkna-ut.1",
+   "senseId": "s.pricka-in.1",
    "active": true
   },
   {
-   "senseId": "s.linjal.1",
+   "senseId": "s.kryss.1",
+   "active": true
+  },
+  {
+   "senseId": "s.spegla.1",
    "active": true
   },
   {
@@ -39,12 +43,8 @@
    "active": true
   },
   {
-   "senseId": "s.linjär.2",
-   "active": false
-  },
-  {
    "senseId": "s.räta-linjens-ekvation.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.k-värde.1",
@@ -55,124 +55,97 @@
    "active": true
   },
   {
-   "senseId": "s.minustecken.1",
-   "active": true
-  },
-  {
    "senseId": "s.värdetabell.1",
-   "active": true
-  },
-  {
-   "senseId": "s.sätta-in.2",
-   "active": true
-  },
-  {
-   "senseId": "s.kontrollera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.uppfylla.1",
-   "active": false
-  },
-  {
-   "senseId": "s.facit.1",
-   "active": true
-  },
-  {
-   "senseId": "s.stämma.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Lenas sparande som en rak linje",
+  "titleSv": "En linje för sparade pengar",
   "paragraphs": [
-   "Lena har 200 kronor i en burk. Hon bestämmer sig för att lägga 50 kronor i burken varje vecka. Hon undrar hur mycket hon har efter ett år och vill räkna ut det på ett enkelt sätt.",
-   "Hennes son Nils går i årskurs nio. – Det är ett linjärt samband, säger han. Vi kan använda räta linjens ekvation, y = k · x + m. Här är x antalet veckor och y antalet kronor i burken.",
-   "– Varje vecka blir det 50 kronor mer, så k-värdet är 50. När du började hade du 200 kronor, så m-värdet är 200. Räta linjens ekvation blir y = 50x + 200. Om du i stället tog pengar ur burken varje vecka, skulle k få ett minustecken framför sig.",
-   "Nils gör en värdetabell. Han sätter in x = 0, x = 4 och x = 8 och räknar ut y. Sedan prickar han in punkterna och drar en linje med linjalen. Grafen blir rak, precis som han sa.",
-   "Lena vill kontrollera. Efter 52 veckor borde hon ha 50 · 52 + 200 = 2 800 kronor. Punkten (52, 2 800) uppfyller räta linjens ekvation, och den ligger också på linjen när Nils gör grafen längre. – Det stämmer, säger Nils, som om han hade facit."
+   "Lena har sparat 200 kronor. Sedan sparar hon 50 kronor till varje vecka. Hon vill veta hur mycket hon har efter några veckor. Då kan hon göra en värdetabell. Där skriver hon antalet veckor som x och pengarna som y. Efter 0 veckor har hon 200 kronor, efter 1 vecka 250 kronor och efter 2 veckor 300 kronor.",
+   "Varje talpar i tabellen kan hon pricka in i ett koordinatsystem. Hon markerar varje punkt med ett litet kryss. Punkterna ligger på en rak linje, så hon kan dra en linje genom dem. Linjen är en graf som visar hur pengarna ökar vecka för vecka.",
+   "En rak linje kan man beskriva med räta linjens ekvation, y = k · x + m. Talet k kallas k-värdet. Det visar hur mycket y ändras när x ökar med 1. För Lena är k-värdet 50, eftersom hon sparar 50 kronor varje vecka. Talet m kallas m-värdet. Det visar var linjen går genom y-axeln, alltså vad y är när x är noll. För Lena är m-värdet 200. Hennes ekvation blir y = 50x + 200.",
+   "Med ekvationen kan hon räkna ut hur mycket hon har efter 10 veckor: y = 50 · 10 + 200 = 700 kronor. Man kan också spegla en linje i y-axeln. Då byter x-koordinaten för varje punkt tecken. Linjen y = 50x + 200 blir då y = −50x + 200, som går nedåt åt höger."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur mycket lägger Lena i burken varje vecka?",
+    "promptSv": "Hur mycket sparar Lena varje vecka?",
     "options": [
      "200 kronor",
-     "52 kronor",
-     "2 800 kronor",
-     "50 kronor"
+     "250 kronor",
+     "50 kronor",
+     "700 kronor"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Hon bestämmer sig för att lägga 50 kronor i burken varje vecka.",
-    "explanationJa": "{毎週|まいしゅう} 50 クローナです。"
+    "correctIndex": 2,
+    "explanationSv": "Sedan sparar hon 50 kronor till varje vecka.",
+    "explanationJa": "{毎週|まいしゅう}50クローナずつ{貯金|ちょきん}します。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad är m-värdet för Lenas linje?",
+    "focus": "inference",
+    "promptSv": "Hur mycket har Lena efter 4 veckor?",
     "options": [
-     "50",
-     "52",
-     "200",
-     "0"
+     "250 kronor",
+     "400 kronor",
+     "200 kronor",
+     "450 kronor"
     ],
-    "correctIndex": 2,
-    "explanationSv": "När du började hade du 200 kronor, så m-värdet är 200.",
-    "explanationJa": "{最初|さいしょ}にあった 200 クローナが m の{値|あたい}です。"
+    "correctIndex": 1,
+    "explanationSv": "Hennes ekvation blir y = 50x + 200.",
+    "explanationJa": "x = 4を{入|い}れると、50 × 4 + 200 = 400クローナです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "m-värdet visar var linjen går genom y-axeln.",
+    "correct": true,
+    "explanationSv": "Det visar var linjen går genom y-axeln, alltså vad y är när x är noll.",
+    "explanationJa": "mの{値|あたい}は、{直線|ちょくせん}がy{軸|じく}を{通|とお}る{位置|いち}を{示|しめ}します。"
    },
    {
     "kind": "choice",
-    "id": "q3",
-    "focus": "usage",
-    "promptSv": "Vad gör Nils innan han ritar grafen?",
-    "options": [
-     "Han köper en ny burk",
-     "Han gör en värdetabell",
-     "Han frågar sin lärare",
-     "Han tittar i facit"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Nils gör en värdetabell.",
-    "explanationJa": "グラフの{前|まえ}に{対応表|たいおうひょう}を{作|つく}ります。"
-   },
-   {
-    "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Grafen över Lenas sparande blir rak.",
-    "correct": true,
-    "explanationSv": "Grafen blir rak, precis som han sa.",
-    "explanationJa": "グラフはまっすぐになります。"
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Innan du ritar grafen, kan du göra en … med några x och y.”",
+    "options": [
+     "graf",
+     "kryss",
+     "k-värde",
+     "värdetabell"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Då kan hon göra en värdetabell.",
+    "explanationJa": "xとyの{対応|たいおう}を{書|か}いた{表|ひょう}は「värdetabell（{対応表|たいおうひょう}）」です。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Efter ett år har Lena mindre än 2 000 kronor i burken.",
-    "correct": false,
-    "explanationSv": "Efter 52 veckor borde hon ha 50 · 52 + 200 = 2 800 kronor.",
-    "explanationJa": "1{年|ねん}{後|ご}には 2 800 クローナになります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "I svensk skolmatematik skrivs räta linjens ekvation y = kx + m; i japanska skolböcker skrivs den y = ax + b.",
-    "source": "Skolverket, formelblad till de nationella proven i matematik; 文部科学省, 中学校学習指導要領解説 数学編 (一次関数)",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "promptSv": "Vilket k-värde har linjen y = 3x + 5?",
+    "options": [
+     "3",
+     "5",
+     "8",
+     "15"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "En rak linje kan man beskriva med räta linjens ekvation, y = k · x + m.",
+    "explanationJa": "xの{前|まえ}の{数|かず}がkなので、kの{値|あたい}は3です。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att spara pengar och om att räkna med linjer.",
+  "scenarioSv": "Ni pratar om att spara pengar och om hur man kan visa det med en graf.",
   "discussionPoints": [
-   "Sparar du pengar varje vecka eller varje månad?",
-   "Hur skriver man räta linjens ekvation i Japan?",
-   "Vad är lättast för dig: en värdetabell eller en graf?",
-   "Hur brukar du kontrollera att ett svar stämmer?"
+   "Hur brukar du spara pengar? Sparar du lika mycket varje vecka eller månad?",
+   "Vad kan en graf visa som är svårt att se i en tabell?",
+   "Lärde du dig räta linjens ekvation som y = ax + b i Japan? Vad är lättast att komma ihåg?",
+   "Vilka saker i vardagen ökar lika mycket varje dag eller vecka?"
   ]
  },
  "standard": 2

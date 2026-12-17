@@ -8,7 +8,7 @@ describe('lazy-loaded lesson bodies (0.4 phase D)', () => {
 
   it('the index has metadata and words but no lesson body', () => {
     const m = getContent().getModule('m.atomer-molekyler')!;
-    expect(m.words.length).toBeGreaterThanOrEqual(15);
+    expect(m.words.length).toBeGreaterThanOrEqual(10); // a ten-word module from 1.9 (etapp 6)
     expect('reading' in m).toBe(false);
     expect('conversation' in m).toBe(false);
   });

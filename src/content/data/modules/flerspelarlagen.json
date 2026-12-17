@@ -1,23 +1,22 @@
 {
  "id": "m.flerspelarlagen",
- "contentVersion": 4,
- "updatedAt": "2026-12-03",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-13",
  "titleSv": "Flerspelarlägen",
  "titleJa": "マルチプレイのモード",
- "descriptionSv": "Du lär dig att tala om att spela tillsammans med andra: vad som skiljer att samarbeta från att spela mot varandra, hur man samlas före en match på nätet och hur du förklarar att det går dåligt för att internet är långsamt.",
- "descriptionJa": "ほかの{人|ひと}と{一緒|いっしょ}にゲームをすることについて{話|はな}せるようになります。{協力|きょうりょく}プレイと{対戦|たいせん}の{違|ちが}い、オンラインの{試合|しあい}の{前|まえ}の{集|あつ}まり{方|かた}、インターネットが{遅|おそ}くてうまくいかないときの{言|い}い{方|かた}を{学|まな}びます。",
+ "descriptionSv": "Lär dig att prata om att spela tillsammans med andra på nätet: att samarbeta eller tävla, att samlas före en match och att förklara när internet är för långsamt.",
+ "descriptionJa": "オンラインでほかの{人|ひと}と{一緒|いっしょ}に{遊|あそ}ぶことについて、{協力|きょうりょく}するか{対戦|たいせん}するか、{試合|しあい}の{前|まえ}に{集|あつ}まること、インターネットが{遅|おそ}いときの{説明|せつめい}を{話|はな}せるようになります。",
  "categoryId": "R08-A05-T02",
  "tags": [
   "spel",
-  "datorspel",
-  "fritid"
+  "datorspel"
  ],
  "level": "B1",
  "prerequisites": [
-  "m.rollspelssystem"
+  "m.spelgenrer"
  ],
  "related": [],
- "recommendedOrder": 4725,
+ "recommendedOrder": 4710.209,
  "words": [
   {
    "senseId": "s.enspelarläge.1",
@@ -25,14 +24,6 @@
   },
   {
    "senseId": "s.flerspelarläge.1",
-   "active": true
-  },
-  {
-   "senseId": "s.online.1",
-   "active": true
-  },
-  {
-   "senseId": "s.samarbeta.1",
    "active": true
   },
   {
@@ -44,23 +35,11 @@
    "active": true
   },
   {
-   "senseId": "s.lag.2",
-   "active": true
-  },
-  {
-   "senseId": "s.lagkamrat.1",
-   "active": true
-  },
-  {
    "senseId": "s.duell.1",
    "active": true
   },
   {
    "senseId": "s.lobby.3",
-   "active": true
-  },
-  {
-   "senseId": "s.bjuda-in.1",
    "active": true
   },
   {
@@ -83,7 +62,7 @@
  "reading": {
   "titleSv": "Fredagskväll på nätet",
   "paragraphs": [
-   "När Markus och hans bror Simon var barn spelade de alltid med delad skärm, bredvid varandra i soffan. Nu bor Simon i Umeå, och de ses mest online. Varje fredag klockan nio spelar de tillsammans.",
+   "När Markus och hans bror Simon var barn spelade de alltid med delad skärm, bredvid varandra i soffan. Nu bor Simon i Umeå, och de ses mest på nätet. Varje fredag klockan nio spelar de tillsammans.",
    "Spelet har ett enspelarläge med en lång berättelse, men bröderna väljer alltid flerspelarläget. Ibland kör de samarbetsläget, där de samarbetar mot spelet. Oftast spelar de i lag mot andra.",
    "Markus bjuder in Simon och två lagkamrater, och alla går in i samma lobby. Där väntar de tills spelet har hittat fyra personer att spela mot. I röstchatten bestämmer de vem som gör vad.",
    "I kväll spelar de rankade matcher. Efter varje match visar poängtavlan vem som var bäst. Den första matchen går bra. Men i den andra börjar det lagga hos Simon. Hans figur står stilla i flera sekunder, och sedan hoppar den plötsligt framåt.",
@@ -97,7 +76,7 @@
     "promptSv": "Hur spelade bröderna när de var barn?",
     "options": [
      "Med delad skärm i soffan",
-     "Online från olika städer",
+     "På nätet från olika städer",
      "Bara i enspelarläget",
      "I rankade matcher"
     ],
@@ -123,17 +102,17 @@
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför laggar spelet hos Simon?",
     "options": [
-     "Hans syster tittar på film",
-     "Hans konsol är för gammal",
+     "Hans syster använder internet till film",
+     "Hans dator är för gammal",
      "Markus har stängt av spelet",
      "De är för många i lobbyn"
     ],
     "correctIndex": 0,
     "explanationSv": "– Förlåt, det är min syster som tittar på film! ropar han.",
-    "explanationJa": "シモンのお{姉|ねえ}さんが{映画|えいが}を{見|み}ているので、インターネットが{遅|おそ}くなったからです。"
+    "explanationJa": "シモンの{姉妹|しまい}が{映画|えいが}を{見|み}ているので、インターネットが{遅|おそ}くなったからです。"
    },
    {
     "kind": "truefalse",
@@ -145,13 +124,19 @@
     "explanationJa": "{兄弟|きょうだい}はいつもマルチプレイを{選|えら}びます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "detail",
-    "statementSv": "Simon vinner duellen mot Markus.",
-    "correct": true,
-    "explanationSv": "Simon vinner, trots sitt dåliga internet.",
-    "explanationJa": "インターネットが{遅|おそ}いのに、シモンが{勝|か}ちました。"
+    "focus": "usage",
+    "promptSv": "Vad betyder det att bröderna avslutar med en duell?",
+    "options": [
+     "De spelar med fyra andra",
+     "De slutar spela",
+     "De spelar bara mot varandra",
+     "De samarbetar mot spelet"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Sedan avslutar bröderna kvällen som de alltid gör: med en duell, bara de två.",
+    "explanationJa": "「duell」は{二人|ふたり}だけの{対決|たいけつ}で、{兄弟|きょうだい}が{一対一|いったいいち}で{対戦|たいせん}します。"
    }
   ]
  },

@@ -1,49 +1,41 @@
 {
  "id": "m.spannmal-och-gryn",
- "contentVersion": 2,
- "updatedAt": "2026-11-28",
+ "contentVersion": 3,
+ "updatedAt": "2026-12-13",
  "titleSv": "Spannmål och gryn",
  "titleJa": "{穀物|こくもつ}とひき{割|わ}り",
- "descriptionSv": "Du lär dig hur spannmål går från åkern till frukostbordet: vad bonden odlar, hur kornen blir till mjöl och vilken mat man gör av dem.",
- "descriptionJa": "{穀物|こくもつ}が{畑|はたけ}から{朝食|ちょうしょく}のテーブルに{届|とど}くまでを{学|まな}びます。{農家|のうか}が{何|なに}を{育|そだ}て、{粒|つぶ}がどのように{粉|こな}になり、そこからどんな{食|た}べ{物|もの}ができるかを{知|し}ります。",
+ "descriptionSv": "Lär dig berätta hur spannmål går från gården till frukostbordet och vilken mat man gör av den.",
+ "descriptionJa": "{穀物|こくもつ}が{農場|のうじょう}から{朝食|ちょうしょく}のテーブルに{届|とど}くまでと、そこからどんな{食|た}べ{物|もの}ができるかを{話|はな}せるようになります。",
  "categoryId": "R01-A02-T01",
  "tags": [
   "mat"
  ],
- "level": "A2",
+ "level": "B1",
  "prerequisites": [
-  "m.frukter-och-bar"
+  "m.skara-och-hacka"
  ],
  "related": [],
- "recommendedOrder": 102,
+ "recommendedOrder": 5.022,
  "words": [
   {
-   "senseId": "s.åker.1",
-   "active": false
-  },
-  {
-   "senseId": "s.bonde.1",
+   "senseId": "s.skörda.1",
    "active": true
   },
   {
-   "senseId": "s.skörda.1",
-   "active": false
-  },
-  {
    "senseId": "s.spannmål.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.korn.1",
-   "active": false
+   "active": true
   },
   {
-   "senseId": "s.vete.1",
+   "senseId": "s.böna.1",
    "active": true
   },
   {
    "senseId": "s.råg.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.havre.1",
@@ -51,7 +43,7 @@
   },
   {
    "senseId": "s.kvarn.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.mala.1",
@@ -63,54 +55,34 @@
   },
   {
    "senseId": "s.gryn.1",
-   "active": false
-  },
-  {
-   "senseId": "s.gröt.1",
-   "active": true
-  },
-  {
-   "senseId": "s.flinga.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ris.1",
-   "active": true
-  },
-  {
-   "senseId": "s.pasta.1",
-   "active": true
-  },
-  {
-   "senseId": "s.knäckebröd.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Från åker till frukost",
+  "titleSv": "Från jorden till bordet",
   "paragraphs": [
-   "Erik har en farbror som är bonde. Han har stora åkrar med spannmål: vete, råg, havre och korn. En dag i augusti hälsar Aiko och Erik på honom.",
-   "”Nu skördar vi”, säger farbrodern. ”Kornen är torra och hårda. Då är de färdiga.”",
-   "Förr malde man korn i en kvarn nära gården. I dag åker spannmålen till en stor fabrik. Där maler man den till mjöl eller gör gryn och flingor av den.",
-   "På morgonen äter de frukost tillsammans. Farbrodern äter gröt av havre, och Erik äter flingor med mjölk. På bordet finns också knäckebröd av råg.",
-   "”Vad äter man till frukost i Japan?” frågar farbrodern. ”Ofta ris och fisk”, säger Aiko. ”Men ris odlar man inte i Sverige. Här är det för kallt.”",
-   "Till middag kokar de pasta. ”Den är också gjord av vete”, säger Erik. ”Ja, nästan allt vi har ätit i dag kommer från en åker”, säger Aiko."
+   "Eriks farbror Anders har en gård på landet. Där odlar han spannmål: vete, råg, havre och korn. Han odlar också bönor. En dag i augusti hälsar Aiko och Erik på honom.",
+   "– Nu skördar vi, säger Anders. Kornen är torra och hårda. Då är de färdiga.",
+   "Förr malde man spannmålen i en kvarn nära gården. I dag åker den till en stor fabrik. Där maler man den till mjöl eller gör gryn av den.",
+   "På morgonen äter de frukost tillsammans. Anders har kokat gryn av havre, och han äter dem med mjölk. På bordet finns också bröd av råg och vete. – Mjölet kommer från min egen gård, säger han stolt.",
+   "– Vad äter man till frukost i Japan? frågar Anders. – Ofta fisk och soppa, säger Aiko. Och ibland bönor.",
+   "Till middag lagar de en soppa med bönor från gården. – Nästan allt vi har ätit i dag har vuxit här, säger Aiko."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur vet farbrodern att kornen är färdiga?",
+    "promptSv": "När är kornen färdiga, enligt Anders?",
     "options": [
-     "De är torra och hårda.",
-     "De är gröna och mjuka.",
-     "De har blivit mjöl.",
-     "De är söta."
+     "När de är torra och hårda",
+     "När de är gröna och mjuka",
+     "När det har regnat",
+     "När det är vinter"
     ],
     "correctIndex": 0,
-    "explanationSv": "Han säger: ”Kornen är torra och hårda. Då är de färdiga.”",
-    "explanationJa": "{粒|つぶ}が{乾|かわ}いて{固|かた}くなっているからです。"
+    "explanationSv": "Kornen är torra och hårda.",
+    "explanationJa": "{粒|つぶ}が{乾|かわ}いて{固|かた}くなったら、{収穫|しゅうかく}の{時期|じき}です。"
    },
    {
     "kind": "choice",
@@ -118,55 +90,47 @@
     "focus": "detail",
     "promptSv": "Vad gör man med spannmålen i fabriken?",
     "options": [
-     "Man maler den till mjöl eller gör gryn och flingor.",
-     "Man kokar gröt av den.",
+     "Man maler den till mjöl eller gör gryn av den.",
      "Man odlar den.",
-     "Man gör den torr."
+     "Man kokar soppa av den.",
+     "Man ger den till fåglarna."
     ],
     "correctIndex": 0,
-    "explanationSv": "I fabriken maler man spannmålen eller gör gryn och flingor av den.",
-    "explanationJa": "{工場|こうじょう}で{粉|こな}にひいたり、ひき{割|わ}りやシリアルにしたりします。"
+    "explanationSv": "Där maler man den till mjöl eller gör gryn av den.",
+    "explanationJa": "{工場|こうじょう}では{穀物|こくもつ}を{粉|こな}にひいたり、ひき{割|わ}りにしたりします。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
-    "focus": "detail",
-    "statementSv": "Erik äter gröt till frukost.",
-    "correct": false,
-    "explanationSv": "Det är farbrodern som äter gröt. Erik äter flingor.",
-    "explanationJa": "おかゆを{食|た}べるのはおじさんで、エリックはシリアルです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q4",
-    "focus": "cause",
-    "promptSv": "Varför odlar man inte ris i Sverige, enligt Aiko?",
-    "options": [
-     "Ingen äter ris där.",
-     "Det är för kallt.",
-     "Det finns inga åkrar.",
-     "Ris är för dyrt."
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Aiko säger att det är för kallt i Sverige.",
-    "explanationJa": "スウェーデンは{寒|さむ}すぎるからです。"
+    "focus": "usage",
+    "statementSv": "Förr gjorde man mjöl i en kvarn.",
+    "correct": true,
+    "explanationSv": "Förr malde man spannmålen i en kvarn nära gården.",
+    "explanationJa": "{昔|むかし}は{農場|のうじょう}の{近|ちか}くの{製粉所|せいふんじょ}で{穀物|こくもつ}をひいて{粉|こな}にしていました。"
    },
    {
     "kind": "truefalse",
+    "id": "q4",
+    "focus": "detail",
+    "statementSv": "Anders har köpt mjölet i en affär.",
+    "correct": false,
+    "explanationSv": "– Mjölet kommer från min egen gård, säger han stolt.",
+    "explanationJa": "{小麦粉|こむぎこ}はアンデシュ{自身|じしん}の{農場|のうじょう}のものです。"
+   },
+   {
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Pastan de äter till middag kommer också från spannmål.",
-    "correct": true,
-    "explanationSv": "Erik säger att pastan är gjord av vete, och vete är spannmål.",
-    "explanationJa": "パスタは{小麦|こむぎ}、つまり{穀物|こくもつ}からできています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Pasta görs av vete (durumvete). Ris odlas inte i Sverige, eftersom klimatet är för kallt.",
-    "source": "Nationalencyklopedin: pasta, ris",
-    "checked": "2026-11-28",
-    "recheck": "aldrig"
+    "promptSv": "Vad menar Aiko med att nästan allt har vuxit här?",
+    "options": [
+     "Maten kommer från Anders gård.",
+     "Maten är köpt i Japan.",
+     "De har ätit mycket.",
+     "Anders har en stor affär."
+    ],
+    "correctIndex": 0,
+    "explanationSv": "– Nästan allt vi har ätit i dag har vuxit här, säger Aiko.",
+    "explanationJa": "その{日|ひ}に{食|た}べたものはほとんどアンデシュの{農場|のうじょう}で{育|そだ}ったという{意味|いみ}です。"
    }
   ]
  },

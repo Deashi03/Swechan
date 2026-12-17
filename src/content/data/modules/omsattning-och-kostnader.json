@@ -1,11 +1,11 @@
 {
  "id": "m.omsattning-och-kostnader",
- "contentVersion": 10,
- "updatedAt": "2026-12-03",
+ "contentVersion": 12,
+ "updatedAt": "2026-12-13",
  "titleSv": "Omsättning och kostnader",
- "titleJa": "{売上|うりあげ}と{費用|ひよう}",
- "descriptionSv": "Lär dig tala om ett företags ekonomi: hur mycket det säljer, vilka kostnader det har, och hur man bokför och räknar på pengarna.",
- "descriptionJa": "{会社|かいしゃ}のお{金|かね}について{話|はな}す{方法|ほうほう}を{学|まな}びます。どれだけ{売|う}れているか、どんな{費用|ひよう}があるか、そして{帳簿|ちょうぼ}のつけ{方|かた}やお{金|かね}の{計算|けいさん}のしかたです。",
+ "titleJa": "{売上高|うりあげだか}と{費用|ひよう}",
+ "descriptionSv": "Lär dig skilja mellan det som ett företag får in och det som det måste betala, och varför stor försäljning inte alltid betyder vinst.",
+ "descriptionJa": "{会社|かいしゃ}に{入|はい}ってくるお{金|かね}と{払|はら}わなければならないお{金|かね}を{区別|くべつ}し、たくさん{売|う}れても{利益|りえき}が{出|で}るとは{限|かぎ}らない{理由|りゆう}を{学|まな}びます。",
  "categoryId": "R03-A03-T04",
  "tags": [
   "ekonomi",
@@ -13,11 +13,23 @@
  ],
  "level": "B1",
  "prerequisites": [
-  "m.varor-och-tjanster"
+  "m.fran-tillverkare-till-kund"
  ],
  "related": [],
- "recommendedOrder": 1534,
+ "recommendedOrder": 1500.092,
  "words": [
+  {
+   "senseId": "s.hantverkare.1",
+   "active": true
+  },
+  {
+   "senseId": "s.konsult.1",
+   "active": true
+  },
+  {
+   "senseId": "s.tjänsteföretag.1",
+   "active": true
+  },
   {
    "senseId": "s.försäljning.1",
    "active": true
@@ -43,62 +55,18 @@
    "active": true
   },
   {
-   "senseId": "s.hyra-noun.1",
-   "active": true
-  },
-  {
    "senseId": "s.inköp.1",
-   "active": true
-  },
-  {
-   "senseId": "s.arbetsgivaravgift.1",
-   "active": false
-  },
-  {
-   "senseId": "s.personalkostnad.1",
-   "active": false
-  },
-  {
-   "senseId": "s.faktura.1",
-   "active": true
-  },
-  {
-   "senseId": "s.fakturera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.moms.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kvitto.1",
-   "active": true
-  },
-  {
-   "senseId": "s.bokföring.1",
-   "active": true
-  },
-  {
-   "senseId": "s.bokföra.1",
-   "active": true
-  },
-  {
-   "senseId": "s.räkenskapsår.1",
-   "active": false
-  },
-  {
-   "senseId": "s.kalkyl.1",
    "active": true
   }
  ],
  "reading": {
   "titleSv": "Emmas butik med blommor",
   "paragraphs": [
-   "Emma har en butik som säljer blommor i Lund. Förra räkenskapsåret var omsättningen ungefär 1,8 miljoner kronor. Försäljningen är störst i maj och december. Intäkterna kommer mest från blommor, men också från kurser där Emma lär ut hur man gör buketter.",
-   "Men alla pengar som kommer in är inte Emmas. Butiken har många kostnader. Hyran för lokalen och el är fasta kostnader – de är ungefär lika stora varje månad. Inköpen av blommor är en rörlig kostnad: när hon säljer mer, köper hon också in mer.",
-   "Emma har två anställda. Personalkostnaderna är stora, eftersom hon för varje anställd också betalar arbetsgivaravgift, ungefär 31 procent av lönen.",
-   "När ett företag köper blommor till en fest, fakturerar Emma företaget. På fakturan står priset och momsen. För blommor är momsen 25 procent. När en vanlig kund betalar i kassan får kunden ett kvitto.",
-   "Varje vecka bokför Emma alla kvitton och fakturor. Hon tycker att bokföringen är tråkig, men den är viktig. Innan hon börjar sälja en ny sorts blommor gör hon alltid en kalkyl, så att hon vet att hon får tillbaka pengarna."
+   "Emma har en butik som säljer blommor i Lund. Förra året var omsättningen ungefär 1,8 miljoner kronor. Försäljningen är störst i maj och december. Intäkterna kommer mest från blommor, men också från kurser där Emma lär ut hur man sätter ihop blommor.",
+   "Men alla pengar som kommer in är inte Emmas. Butiken har många kostnader. Hyran och el är fasta kostnader – de är ungefär lika stora varje månad. Inköpen av blommor är en rörlig kostnad: när hon säljer mer, köper hon också in mer.",
+   "Emma säljer varor, men hon köper också tjänster av andra. När taket i butiken gick sönder fick hon ringa en hantverkare. Hantverkaren arbetar på ett tjänsteföretag som lagar hus. Det blev en stor kostnad som Emma inte hade räknat med.",
+   "Varje år tar Emma också hjälp av en konsult som kan mycket om ekonomi. Konsulten går igenom alla siffror och visar hur stor vinsten blev, alltså vad som är kvar när man har betalat alla kostnader.",
+   "Konsulten säger att en stor omsättning inte är allt. – Ett företag kan sälja mycket men ändå förlora pengar, om kostnaderna är större än intäkterna, säger hon."
   ],
   "questions": [
    {
@@ -132,28 +100,22 @@
     "explanationJa": "{多|おお}く{売|う}ると、{仕入|しい}れも{増|ふ}えるからです。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "promptSv": "Vad gör Emma innan hon börjar sälja en ny sorts blommor?",
-    "options": [
-     "Hon frågar banken",
-     "Hon gör en kalkyl",
-     "Hon höjer hyran",
-     "Hon skickar en faktura"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "… gör hon alltid en kalkyl …",
-    "explanationJa": "いつも{試算|しさん}をします。"
+    "statementSv": "Hyran för butiken är en fast kostnad.",
+    "correct": true,
+    "explanationSv": "Hyran och el är fasta kostnader – de är ungefär lika stora varje månad.",
+    "explanationJa": "{家賃|やちん}と{電気代|でんきだい}は、{毎月|まいつき}ほぼ{同|おな}じ{金額|きんがく}の{固定費|こていひ}です。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Hyran för lokalen är en fast kostnad.",
-    "correct": true,
-    "explanationSv": "Hyran för lokalen och el är fasta kostnader.",
-    "explanationJa": "{店舗|てんぽ}の{家賃|やちん}は{固定費|こていひ}です。"
+    "focus": "inference",
+    "statementSv": "Emma hade planerat att betala hantverkaren.",
+    "correct": false,
+    "explanationSv": "Det blev en stor kostnad som Emma inte hade räknat med.",
+    "explanationJa": "エンマはその{大|おお}きな{費用|ひよう}を{予想|よそう}していませんでした。"
    },
    {
     "kind": "truefalse",
@@ -161,38 +123,18 @@
     "focus": "inference",
     "statementSv": "Omsättningen visar hur mycket pengar Emma själv får behålla.",
     "correct": false,
-    "explanationSv": "Men alla pengar som kommer in är inte Emmas. Butiken har många kostnader.",
-    "explanationJa": "{売上高|うりあげだか}から{多|おお}くの{費用|ひよう}を{払|はら}わなければならないので、{全部|ぜんぶ}が{自分|じぶん}のものにはなりません。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Alla företag är bokföringsskyldiga, och räkenskapsinformationen ska sparas i sju år. En enskild näringsidkare ska ha kalenderår som räkenskapsår.",
-    "source": "Bokföringslagen (1999:1078) 3 kap. och 7 kap. 2 §",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Den fulla arbetsgivaravgiften är 31,42 procent av lönen. För vissa grupper, till exempel äldre, är den lägre.",
-    "source": "Skatteverket, skatteverket.se: Arbetsgivaravgifter",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Snittblommor har 25 procent moms.",
-    "source": "Mervärdesskattelagen (2023:200); Skatteverket, skatteverket.se: Momssatser",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "explanationSv": "Ett företag kan sälja mycket men ändå förlora pengar, om kostnaderna är större än intäkterna, säger hon.",
+    "explanationJa": "{費用|ひよう}が{収益|しゅうえき}より{大|おお}きければ、たくさん{売|う}ってもお{金|かね}を{失|うしな}うことがあるので、{売上高|うりあげだか}は{手元|てもと}に{残|のこ}るお{金|かね}を{示|しめ}しません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om ett litet företags intäkter och kostnader.",
+  "scenarioSv": "Ni pratar om vad det kostar att driva en liten butik.",
   "discussionPoints": [
-   "Vilka fasta och rörliga kostnader kan en restaurang ha?",
-   "Varför tror du att personalkostnader är stora för många företag?",
-   "Skulle du vilja göra bokföringen själv, eller betala någon annan för det?",
-   "Vad skulle du räkna med i en kalkyl om du ville öppna en butik?"
+   "Vilka fasta kostnader har du själv varje månad?",
+   "Varför kan ett företag med stor omsättning ändå förlora pengar?",
+   "När har du behövt ringa en hantverkare?",
+   "Vilka tjänsteföretag använder du ofta?"
   ]
  },
  "standard": 2

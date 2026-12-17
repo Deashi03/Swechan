@@ -1,11 +1,11 @@
 {
  "id": "m.havsfiskar",
- "contentVersion": 6,
- "updatedAt": "2026-12-03",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-13",
  "titleSv": "Havsfiskar",
  "titleJa": "{海水魚|かいすいぎょ}",
- "descriptionSv": "Lär dig namnen på viktiga fiskar i Västerhavet och Östersjön och förstå varför överfiske och fiskekvoter diskuteras så mycket.",
- "descriptionJa": "スウェーデンの{西海岸|にしかいがん}の{海|うみ}やバルト{海|かい}の{大切|たいせつ}な{魚|さかな}の{名前|なまえ}を{覚|おぼ}え、{乱獲|らんかく}や{漁獲枠|ぎょかくわく}がなぜよく{議論|ぎろん}されるのかを{理解|りかい}します。",
+ "descriptionSv": "Lär dig namnen på några vanliga fiskar i havet runt Sverige och att berätta hur de ser ut och hur fiskare arbetar.",
+ "descriptionJa": "スウェーデンの{周|まわ}りの{海|うみ}でよく{見|み}られる{魚|さかな}の{名前|なまえ}を{覚|おぼ}え、その{見|み}た{目|め}や{漁師|りょうし}の{仕事|しごと}について{話|はな}せるようになります。",
  "categoryId": "R05-A03-T03",
  "tags": [
   "natur",
@@ -13,38 +13,16 @@
   "fiskar"
  ],
  "level": "B1",
- "prerequisites": [
-  "m.sotvattensfiskar"
- ],
+ "prerequisites": [],
  "related": [],
- "recommendedOrder": 2722,
+ "recommendedOrder": 2700.035,
  "words": [
   {
    "senseId": "s.havsfisk.1",
    "active": true
   },
   {
-   "senseId": "s.torsk.1",
-   "active": true
-  },
-  {
    "senseId": "s.kolja.1",
-   "active": false
-  },
-  {
-   "senseId": "s.sill.1",
-   "active": true
-  },
-  {
-   "senseId": "s.strömming.1",
-   "active": false
-  },
-  {
-   "senseId": "s.makrill.1",
-   "active": true
-  },
-  {
-   "senseId": "s.tonfisk.1",
    "active": true
   },
   {
@@ -61,11 +39,11 @@
   },
   {
    "senseId": "s.rödspätta.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.marulk.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.fiskare.1",
@@ -76,154 +54,92 @@
    "active": true
   },
   {
-   "senseId": "s.trål.1",
+   "senseId": "s.fjäll.2",
    "active": true
-  },
-  {
-   "senseId": "s.fiskebestånd.1",
-   "active": false
-  },
-  {
-   "senseId": "s.överfiske.1",
-   "active": true
-  },
-  {
-   "senseId": "s.fiskekvot.1",
-   "active": false
   }
  ],
  "reading": {
-  "titleSv": "Fiskar i salt vatten",
+  "titleSv": "En morgon på fiskebåten",
   "paragraphs": [
-   "Runt Sverige finns två olika hav. På västkusten är vattnet salt, men i Östersjön är det bräckvatten, alltså en blandning av salt och sött vatten. Därför lever det fler sorters havsfiskar på västkusten än i Östersjön.",
-   "Torsken är en av de viktigaste havsfiskarna i Sverige. Den liknar koljan, men koljan har en svart fläck på sidan. Sillen simmar i stora stim. Sill som lever i Östersjön kallas oftast strömming. På sommaren kommer makrillen till västkusten, och då står många människor och fiskar på bryggorna. Den stora tonfisken har också börjat komma tillbaka till västkusten på sensommaren.",
-   "Plattfiskar, till exempel flundra och rödspätta, ligger på botten. När de är små ser de ut som vanliga fiskar, men sedan flyttar sig det ena ögat till den andra sidan av huvudet. Marulken ligger också på botten. Den har en jättestor mun och ett litet ”spö” på huvudet som lockar till sig små fiskar.",
-   "Förr fanns det mycket torsk i Östersjön, men på grund av överfiske och dåliga förhållanden i vattnet har fiskebeståndet blivit litet. Sedan 2019 är det nästan helt förbjudet att fiska torsk i östra Östersjön. Många fiskare har fått sälja sina fiskebåtar.",
-   "I hela världen är ungefär en tredjedel av fiskebestånden överfiskade. I EU bestämmer länderna varje år fiskekvoter, alltså hur mycket man får fiska. Stora fiskebåtar använder trålar, och vissa trålar som dras längs botten kan förstöra livet där."
+   "Olle är fiskare på västkusten. Varje morgon åker han ut med sin fiskebåt innan det blir ljust. I dag får hans barnbarn Elin följa med.",
+   "Ute på havet ser Elin ett stort stim med små fiskar som simmar under båten. – Vad många de är! säger hon. Sedan drar Olle upp näten. I dem finns det kolja och flera plattfiskar.",
+   "Olle visar skillnaden. – Det här är en flundra. Den är brun och vanlig längs hela kusten. Och den här är en rödspätta. Ser du de röda prickarna? Båda har ögonen på samma sida av huvudet, eftersom de ligger på botten.",
+   "Sedan får Elin syn på en konstig fisk med en jättestor mun. – Usch, vad ful den är! – Det är en marulk, skrattar Olle. Den ser hemsk ut, men den är god att äta.",
+   "Hemma i köket visar Olle hur man tar bort fjällen på en fisk. Han drar kniven längs fisken, och de små blanka fjällen flyger överallt. – Nu vet du hur det är att jobba med havsfisk, säger han."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför lever det fler sorters havsfiskar på västkusten än i Östersjön?",
+    "focus": "detail",
+    "promptSv": "Vad ser Elin under båten?",
     "options": [
-     "Vattnet är varmare i Östersjön",
-     "Vattnet är saltare på västkusten",
-     "Det finns inga stränder i Östersjön",
-     "Det är förbjudet att fiska på västkusten"
+     "Ett stort stim med små fiskar",
+     "En marulk",
+     "En annan fiskebåt",
+     "En rödspätta"
     ],
-    "correctIndex": 1,
-    "explanationSv": "På västkusten är vattnet salt, men i Östersjön är det bräckvatten …",
-    "explanationJa": "{西海岸|にしかいがん}の{水|みず}のほうが{塩辛|しおから}いからです。"
+    "correctIndex": 0,
+    "explanationSv": "Ute på havet ser Elin ett stort stim med små fiskar som simmar under båten.",
+    "explanationJa": "{海|うみ}に{出|で}ると、エリンは{船|ふね}の{下|した}を{泳|およ}ぐ{小|ちい}さな{魚|さかな}の{大|おお}きな{群|む}れを{見|み}ます。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Hur ser man skillnad på kolja och torsk?",
+    "focus": "usage",
+    "promptSv": "Hur känner man igen en rödspätta?",
     "options": [
-     "Koljan har båda ögonen på samma sida",
-     "Torsken simmar i stim",
-     "Koljan har en svart fläck på sidan",
-     "Torsken har ett spö på huvudet"
+     "Den har en svart fläck",
+     "Den har en jättestor mun",
+     "Den simmar i stim",
+     "Den har röda prickar"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Den liknar koljan, men koljan har en svart fläck på sidan.",
-    "explanationJa": "ハドックには{体|からだ}の{横|よこ}に{黒|くろ}い{斑点|はんてん}があります。"
+    "correctIndex": 3,
+    "explanationSv": "Ser du de röda prickarna?",
+    "explanationJa": "プレイス（rödspätta）には{赤|あか}い{斑点|はんてん}があります。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "Strömming är sill som lever i Östersjön.",
-    "correct": true,
-    "explanationSv": "Sill som lever i Östersjön kallas oftast strömming.",
-    "explanationJa": "バルト{海|かい}のニシンは「strömming」と{呼|よ}ばれます。"
+    "statementSv": "Plattfiskar har ögonen på var sin sida av huvudet.",
+    "correct": false,
+    "explanationSv": "Båda har ögonen på samma sida av huvudet, eftersom de ligger på botten.",
+    "explanationJa": "カレイの{仲間|なかま}は{海|うみ}の{底|そこ}に{横|よこ}たわるので、{両目|りょうめ}が{頭|あたま}の{同|おな}じ{側|がわ}にあります。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vad händer med plattfiskens öga när den växer?",
-    "options": [
-     "Det blir större",
-     "Det försvinner",
-     "Det flyttar sig till den andra sidan av huvudet",
-     "Det blir rött"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "… men sedan flyttar sig det ena ögat till den andra sidan av huvudet.",
-    "explanationJa": "{片方|かたほう}の{目|め}が{頭|あたま}の{反対側|はんたいがわ}に{移動|いどう}します。"
+    "focus": "inference",
+    "statementSv": "Olle tycker att marulken är en bra fisk, fast den är ful.",
+    "correct": true,
+    "explanationSv": "Den ser hemsk ut, men den är god att äta.",
+    "explanationJa": "{見|み}た{目|め}はひどいけれど、{食|た}べるとおいしいとオッレは{言|い}っています。"
    },
    {
     "kind": "choice",
     "id": "q5",
-    "focus": "cause",
-    "promptSv": "Varför har fiskebeståndet av torsk i Östersjön blivit litet?",
+    "focus": "detail",
+    "promptSv": "Vad gör Olle med kniven i köket?",
     "options": [
-     "För att makrillen äter all torsk",
-     "För att vattnet har blivit saltare",
-     "För att ingen vill äta torsk",
-     "På grund av överfiske och dåliga förhållanden i vattnet"
+     "Han skär upp en marulk",
+     "Han lagar näten",
+     "Han gör rent båten",
+     "Han tar bort fjällen"
     ],
     "correctIndex": 3,
-    "explanationSv": "… på grund av överfiske och dåliga förhållanden i vattnet har fiskebeståndet blivit litet.",
-    "explanationJa": "{乱獲|らんかく}と{水|みず}の{悪|わる}い{状態|じょうたい}のためです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Salthalten är betydligt lägre i Östersjön (bräckvatten) än i Västerhavet, och därför finns färre marina fiskarter i Östersjön.",
-    "source": "Havs- och vattenmyndigheten; SMHI Kunskapsbanken, ”Salthalt i havet”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Koljan liknar torsken men har en mörk fläck bakom bröstfenan. Sill och strömming är samma art (Clupea harengus); sill som fångas i Östersjön kallas i regel strömming.",
-    "source": "SLU Artdatabanken; Nationalencyklopedin, ”kolja”, ”strömming”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Blåfenad tonfisk har sedan omkring 2016 åter setts regelbundet i Skagerrak och Kattegatt under sensommaren och hösten.",
-    "source": "SLU Aqua, ”Tonfisken är tillbaka”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Plattfiskarnas larver ser ut som vanliga fiskar; under utvecklingen vandrar det ena ögat över till den andra sidan av huvudet. Marulken lever på botten och lockar byten med ett ombildat fenstrålsspö på huvudet.",
-    "source": "Nationalencyklopedin, ”plattfiskar”, ”marulk”; Encyclopaedia Britannica, ”flatfish”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Det riktade fisket efter torsk i östra Östersjön stoppades av EU 2019 på grund av beståndets dåliga tillstånd.",
-    "source": "Havs- och vattenmyndigheten; Europeiska kommissionen (2019)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Enligt FAO var omkring 35–38 procent av de bedömda fiskbestånden i världen överfiskade under 2019–2021.",
-    "source": "FAO, ”The State of World Fisheries and Aquaculture” 2022 och 2024",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Fiskekvoter för EU:s vatten fastställs årligen av EU:s ministerråd efter vetenskapliga råd, bland annat från ICES. Bottentrålning kan skada bottenmiljöer och bottenlevande djur.",
-    "source": "Europeiska kommissionen; Havs- och vattenmyndigheten, ”Bottentrålning”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "explanationSv": "Hemma i köket visar Olle hur man tar bort fjällen på en fisk.",
+    "explanationJa": "{家|いえ}の{台所|だいどころ}で、オッレは{魚|さかな}のウロコの{取|と}り{方|かた}を{見|み}せます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om fiskar i havet och om fiske.",
+  "scenarioSv": "Ni pratar om fisk, hav och fiske.",
   "discussionPoints": [
-   "Vilka havsfiskar äter man mycket i ditt land?",
-   "Har du sett en fiskebåt komma in i hamnen?",
-   "Vad kan man göra mot överfiske?",
-   "Tycker du att man ska sluta äta vissa fiskar?"
+   "Vilka havsfiskar äter man ofta i Japan? Och i Sverige?",
+   "Har du någon gång varit ute med en fiskebåt eller fiskat själv?",
+   "Vilken fisk tycker du ser konstigast ut?",
+   "Skulle du vilja jobba som fiskare? Varför eller varför inte?"
   ]
  },
  "standard": 2

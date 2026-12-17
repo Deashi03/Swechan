@@ -8,7 +8,7 @@
  * Digits only; no words or letters, no brands, no pointing fingers. Abstract words are small symbolic
  * scenes with a grey reference beside them as contrast.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, waIn, waPulse, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, sparkle, waIn, waPulse, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, T, arm } from './people';
 import { P as F, type Mood, glassOf, greyed } from './blindFix';
@@ -195,8 +195,8 @@ export const MUSEUM_MOTIFS: Record<string, Svg> = {
     at(104, 80, 1, rect(-8, -14, 16, 28, C.dark, 3, C.ink, 1.2), rect(-6, -11, 12, 20, SCREEN, 1, null), rect(-4, -8, 8, 12, '#7a3b3b', 1, null)), box(42, 10, 74, 98)),
   'mus.skanna.2': all(room(), table(84), at(36, 78, 1, rect(-28, -6, 56, 12, C.grey2, 2, C.ink, 1.4), rect(-24, -9, 48, 4, 'rgba(255,255,255,0.7)', 1, C.ink, 1), rect(-14, -13, 24, 4, '#f4eedc', 0.5, C.ink, 0.8), waPulse('mus-skanna', line('M-26 -2 L26 -2', '#9be27a', 2.4))), line('M10 -2', C.ink, 1),
     monitor(90, 50, 36, 28, all(rect(78, 42, 24, 16, '#f4eedc', 1, C.ink, 0.6), circle(86, 48, 2, C.skin, null), path('M82 56 C84 50 88 50 90 56 Z', C.orange, null))), arrow(60, 66, 74, 58, HL, 2.2), rect(23, 61, 26, 10, 'none', 2, HL, 2)),
-  'mus.digitalisera': all(room(), table(90), vase(20, 90, 1.1), at(48, 66, 1, rect(-8, -6, 16, 12, C.dark, 2, C.ink, 1.2), circle(0, 0, 4, SCREEN, C.ink, 1), rect(-4, -9, 6, 3, C.dark, 1, null)), line('M48 72 L44 90 M48 72 L52 90', C.dark, 1.6),
-    arrow(58, 60, 70, 60, HL, 2.4), monitor(92, 56, 38, 30, all(thumbV(92, 66, 1.4), ...[0, 1, 2].map((i) => rect(77, 46 + i * 5, 6, 3, C.grey, 0, null))))),
+  'mus.digitalisera': all(room(), table(90), vase(20, 90, 1.1), at(48, 66, 1, rect(-8, -6, 16, 12, C.dark, 2, C.ink, 1.2), waPulse('mus-digitalisera-blixt', circle(0, 0, 4, SCREEN, C.ink, 1)), rect(-4, -9, 6, 3, C.dark, 1, null)), line('M48 72 L44 90 M48 72 L52 90', C.dark, 1.6),
+    waIn('mus-digitalisera-pil', -8, 0, arrow(58, 60, 70, 60, HL, 2.4)), monitor(92, 56, 38, 30, moving('mus-digitalisera-bild', '0%,25%{opacity:0}50%{opacity:.5}70%,100%{opacity:1}', { dur: 2.6 }, thumbV(92, 66, 1.4), ...[0, 1, 2].map((i) => moving(`mus-digitalisera-rad${i}`, '0%{transform:scaleX(0)}100%{transform:scaleX(1)}', { dur: 2.6, spin: true }, rect(77, 46 + i * 5, 6, 3, C.grey, 0, null)))))),
   'mus.högupplöst': all(room(), greyed(at(28, 54, 1, rect(-20, -20, 40, 40, SCREEN, 1, C.ink, 1.4), ...[[-12, -4, 8], [-4, -12, 8], [-4, -4, 8], [-4, 4, 8], [4, -4, 8], [-12, 4, 8], [4, 4, 8], [4, -12, 8]].map(([x, y, s]) => rect(x!, y!, s!, s!, '#c4703e', 0, null)))),
     at(88, 54, 1, rect(-22, -22, 44, 44, SCREEN, 1, C.ink, 1.4), vase(0, 16, 1.1)), line('M78 46 L86 46 M90 46 L98 46', '#f3e2c4', 0.8), sparkle(108, 32, 3), box(64, 30, 48, 48)),
   'mus.sökbar': all(room(), greyed(...[[14, 104], [24, 100], [34, 104], [20, 94], [30, 92], [26, 86]].map(([x, y], i) => (i % 2 ? cupM(x!, y!, 0.6) : vase(x!, y!, 0.3))), qm(30, 72, 12, C.ink)),

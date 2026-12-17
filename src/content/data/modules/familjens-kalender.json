@@ -1,0 +1,148 @@
+{
+ "id": "m.familjens-kalender",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Planera veckan i kalendern",
+ "titleJa": "カレンダーで{一週間|いっしゅうかん}を{計画|けいかく}する",
+ "descriptionSv": "Lär dig berätta hur man planerar veckan i en kalender, svarar på en inbjudan och flyttar en tid som krockar med något annat.",
+ "descriptionJa": "カレンダーで{一週間|いっしゅうかん}の{予定|よてい}を{立|た}て、{招待|しょうたい}に{返事|へんじ}をし、ほかの{予定|よてい}と{重|かさ}なった{予約|よやく}を{移|うつ}す{方法|ほうほう}を{話|はな}せるようになります。",
+ "categoryId": "R07-A01-T06",
+ "tags": [
+  "samhälle",
+  "digitalt",
+  "kalender"
+ ],
+ "level": "B1",
+ "prerequisites": [
+  "m.foton-kalender-och-mejl"
+ ],
+ "related": [],
+ "recommendedOrder": 3709.092,
+ "words": [
+  {
+   "senseId": "s.kalenderinbjudan.1",
+   "active": true
+  },
+  {
+   "senseId": "s.lägga-in.1",
+   "active": true
+  },
+  {
+   "senseId": "s.påminnelse.1",
+   "active": true
+  },
+  {
+   "senseId": "s.återkommande.1",
+   "active": true
+  },
+  {
+   "senseId": "s.heldag.1",
+   "active": true
+  },
+  {
+   "senseId": "s.delad-kalender.1",
+   "active": true
+  },
+  {
+   "senseId": "s.upptagen.2",
+   "active": true
+  },
+  {
+   "senseId": "s.ledig-tid.1",
+   "active": true
+  },
+  {
+   "senseId": "s.krocka.1",
+   "active": true
+  },
+  {
+   "senseId": "s.tacka-ja.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Familjens kalender",
+  "paragraphs": [
+   "Aiko och Erik har en delad kalender i mobilen. Där lägger de in allt som familjen ska göra: jobb, möten, fritid och tider hos läkaren. Mias pianolektion på tisdagar är en återkommande tid, så den syns varje vecka.",
+   "En måndag får Erik en kalenderinbjudan från skolan där han jobbar. Alla lärare ska gå en kurs på fredag. Det är en heldag, från åtta till fyra.",
+   "Men Erik ser ett problem. Kursen krockar med Leos tid hos tandläkaren klockan tio. Han frågar Aiko om hon kan gå med Leo i stället. – Tyvärr, jag är upptagen hela fredagen, säger hon.",
+   "Erik ringer tandläkaren. – Har ni någon ledig tid nästa vecka? frågar han. Det finns en tid på onsdag klockan två. Erik tar den och lägger in den i kalendern direkt.",
+   "Till sist kan Erik tacka ja till kursen. Han lägger också in en påminnelse dagen före tandläkaren, så att ingen i familjen glömmer tiden."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Vad gör Mia varje tisdag?",
+    "options": [
+     "Hon har pianolektion.",
+     "Hon går till tandläkaren.",
+     "Hon går en kurs.",
+     "Hon jobbar."
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Mias pianolektion på tisdagar är en återkommande tid, så den syns varje vecka.",
+    "explanationJa": "ミアの{毎週|まいしゅう}{火曜日|かようび}のピアノのレッスンは{繰|く}り{返|かえ}しの{予定|よてい}なので、{毎週|まいしゅう}カレンダーに{表示|ひょうじ}されます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "usage",
+    "promptSv": "Kursen är en heldag. Vad betyder det?",
+    "options": [
+     "Den är bara på morgonen.",
+     "Den är på kvällen.",
+     "Den håller på i en vecka.",
+     "Den håller på nästan hela dagen."
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Det är en heldag, från åtta till fyra.",
+    "explanationJa": "8{時|じ}から4{時|じ}までの{終日|しゅうじつ}の{講座|こうざ}です。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "inference",
+    "promptSv": "Varför kan Erik inte gå med Leo till tandläkaren på fredag?",
+    "options": [
+     "Han ska gå en kurs då.",
+     "Han är sjuk.",
+     "Tandläkaren har stängt.",
+     "Leo vill inte gå."
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Kursen krockar med Leos tid hos tandläkaren klockan tio.",
+    "explanationJa": "{講座|こうざ}が、レオの10{時|じ}の{歯医者|はいしゃ}の{予約|よやく}と{重|かさ}なっているからです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
+    "focus": "detail",
+    "statementSv": "Aiko kan gå med Leo till tandläkaren på fredag.",
+    "correct": false,
+    "explanationSv": "– Tyvärr, jag är upptagen hela fredagen, säger hon.",
+    "explanationJa": "アイコは「あいにく{金曜日|きんようび}は{一日中|いちにちじゅう}{予定|よてい}がある」と{言|い}っています。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "detail",
+    "statementSv": "Erik säger nej till kursen.",
+    "correct": false,
+    "explanationSv": "Till sist kan Erik tacka ja till kursen.",
+    "explanationJa": "エリックは{講座|こうざ}への{招待|しょうたい}を{受|う}けます。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om hur man planerar veckan med en kalender.",
+  "discussionPoints": [
+   "Använder du en kalender i mobilen eller på papper?",
+   "Har du någon återkommande tid varje vecka?",
+   "Vad gör du när två tider krockar?",
+   "Delar du kalender med någon? Vad är bra och dåligt med det?"
+  ]
+ },
+ "standard": 2
+}

@@ -1,28 +1,23 @@
 {
  "id": "m.spelgenrer",
- "contentVersion": 3,
- "updatedAt": "2026-12-03",
+ "contentVersion": 4,
+ "updatedAt": "2026-12-13",
  "titleSv": "Spelgenrer",
  "titleJa": "ゲームのジャンル",
- "descriptionSv": "Du lär dig att tala om olika sorters datorspel på svenska: vad som skiljer ett actionspel från ett äventyrsspel eller ett rollspel, hur åldersgränserna på spel fungerar och hur du säger vilka spel du själv tycker om.",
- "descriptionJa": "スウェーデン{語|ご}でいろいろな{種類|しゅるい}のゲームについて{話|はな}せるようになります。アクションゲームとアドベンチャーゲームやRPGの{違|ちが}い、ゲームの{対象年齢|たいしょうねんれい}のしくみ、{自分|じぶん}の{好|す}きなゲームの{言|い}い{方|かた}を{学|まな}びます。",
+ "descriptionSv": "Lär dig att prata om olika sorters datorspel och säga vilka spel du själv tycker om, och varför.",
+ "descriptionJa": "いろいろな{種類|しゅるい}のコンピューターゲームについて{話|はな}し、{自分|じぶん}がどんなゲームを{好|す}きか、その{理由|りゆう}も{言|い}えるようになります。",
  "categoryId": "R08-A05-T02",
  "tags": [
   "spel",
-  "datorspel",
-  "fritid"
+  "datorspel"
  ],
  "level": "B1",
  "prerequisites": [
-  "m.forklara-ett-spel"
+  "m.rollspelssystem"
  ],
  "related": [],
- "recommendedOrder": 4721,
+ "recommendedOrder": 4710.202,
  "words": [
-  {
-   "senseId": "s.datorspel.1",
-   "active": true
-  },
   {
    "senseId": "s.spelgenre.1",
    "active": true
@@ -33,10 +28,6 @@
   },
   {
    "senseId": "s.äventyrsspel.1",
-   "active": true
-  },
-  {
-   "senseId": "s.rollspel.2",
    "active": true
   },
   {
@@ -65,26 +56,6 @@
   },
   {
    "senseId": "s.skräckspel.1",
-   "active": true
-  },
-  {
-   "senseId": "s.mobilspel.1",
-   "active": true
-  },
-  {
-   "senseId": "s.spelutvecklare.1",
-   "active": true
-  },
-  {
-   "senseId": "s.indiespel.1",
-   "active": true
-  },
-  {
-   "senseId": "s.åldersgräns.1",
-   "active": true
-  },
-  {
-   "senseId": "s.gamer.1",
    "active": true
   }
  ],
@@ -131,17 +102,17 @@
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför passar många skjutspel inte för Leo?",
     "options": [
-     "De har en hög åldersgräns",
+     "Leo är för ung för dem",
      "De är för dyra",
      "De finns bara på mobilen",
      "De är för långa"
     ],
     "correctIndex": 0,
     "explanationSv": "Många skjutspel och skräckspel har 16 eller 18 och passar inte för Leo.",
-    "explanationJa": "シューティングゲームの{多|おお}くは{対象年齢|たいしょうねんれい}が16{歳|さい}か18{歳|さい}{以上|いじょう}だからです。"
+    "explanationJa": "シューティングゲームの{多|おお}くは{対象年齢|たいしょうねんれい}が16{歳|さい}か18{歳|さい}{以上|いじょう}で、レオにはまだ{早|はや}いからです。"
    },
    {
     "kind": "truefalse",
@@ -153,20 +124,26 @@
     "explanationJa": "{今|いま}は、スマホにパズルゲームともう{一|ひと}つ{小|ちい}さなゲームが{入|はい}っているだけです。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "detail",
-    "statementSv": "Spelet som de köper är gjort av ett stort företag.",
-    "correct": false,
-    "explanationSv": "Till slut väljer de ett indiespel som två svenska spelutvecklare har gjort.",
-    "explanationJa": "{二人|ふたり}のスウェーデン{人|じん}の{開発者|かいはつしゃ}が{作|つく}ったインディーゲームを{選|えら}びました。"
+    "focus": "usage",
+    "promptSv": "Vad gör man i ett plattformsspel?",
+    "options": [
+     "Man springer och hoppar",
+     "Man kör bil",
+     "Man lägger bitar som passar ihop",
+     "Man spelar fotboll"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "– Leo gillar actionspel och plattformsspel, där man springer och hoppar hela tiden, säger hon.",
+    "explanationJa": "プラットフォームゲームでは、{走|はし}ったり{跳|と}んだりして{進|すす}みます。"
    }
   ],
   "factSources": [
    {
     "text": "Åldersmärkningen PEGI används i Europa och har fem åldersgränser: 3, 7, 12, 16 och 18 år.",
     "source": "PEGI (pegi.info, ”What do the labels mean?”)",
-    "checked": "2026-11-28",
+    "checked": "2026-12-13",
     "recheck": "årligen"
    }
   ]

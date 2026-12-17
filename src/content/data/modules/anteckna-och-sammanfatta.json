@@ -1,24 +1,35 @@
 {
  "id": "m.anteckna-och-sammanfatta",
- "contentVersion": 9,
- "updatedAt": "2026-12-09",
- "titleSv": "Anteckna och sammanfatta",
- "titleJa": "ノートを{取|と}る・{要約|ようやく}する",
- "descriptionSv": "Lär dig ord för att anteckna smart under en lektion, skriva rent dina anteckningar och sammanfatta det viktigaste med egna ord.",
- "descriptionJa": "{授業中|じゅぎょうちゅう}に{上手|じょうず}にノートを{取|と}ること、ノートを{清書|せいしょ}すること、{大事|だいじ}なことを{自分|じぶん}の{言葉|ことば}でまとめることについての{言葉|ことば}を{学|まな}びます。",
+ "contentVersion": 11,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Att föra anteckningar",
+ "titleJa": "ノートの{取|と}り{方|かた}",
+ "descriptionSv": "Lär dig hur man kan anteckna snabbt och smart på föreläsningar och när man läser, och hur en realistisk plan hjälper när det finns mycket att göra.",
+ "descriptionJa": "{講義|こうぎ}や{読書|どくしょ}のときに{速|はや}く{上手|じょうず}にメモを{取|と}る{方法|ほうほう}と、やることが{多|おお}いときに{現実的|げんじつてき}な{計画|けいかく}がどう{役立|やくだ}つかを{学|まな}びます。",
  "categoryId": "R03-A04-T03",
  "tags": [
   "utbildning",
-  "studieteknik",
-  "skriva"
+  "studieteknik"
  ],
  "level": "B1",
  "prerequisites": [
   "m.planera-studier"
  ],
  "related": [],
- "recommendedOrder": 1622,
+ "recommendedOrder": 1600.106,
  "words": [
+  {
+   "senseId": "s.arbetsbörda.1",
+   "active": true
+  },
+  {
+   "senseId": "s.realistisk.1",
+   "active": true
+  },
+  {
+   "senseId": "s.bocka-av.1",
+   "active": true
+  },
   {
    "senseId": "s.anteckna.1",
    "active": true
@@ -46,130 +57,90 @@
   {
    "senseId": "s.marginal.2",
    "active": true
-  },
-  {
-   "senseId": "s.klisterlapp.1",
-   "active": true
-  },
-  {
-   "senseId": "s.renskriva.1",
-   "active": true
-  },
-  {
-   "senseId": "s.punktlista.1",
-   "active": false
-  },
-  {
-   "senseId": "s.sammanfatta.1",
-   "active": true
-  },
-  {
-   "senseId": "s.sammanställa.1",
-   "active": false
-  },
-  {
-   "senseId": "s.huvudpoäng.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kortfattad.1",
-   "active": true
-  },
-  {
-   "senseId": "s.med-egna-ord.1",
-   "active": true
-  },
-  {
-   "senseId": "s.tankekarta.1",
-   "active": true
-  },
-  {
-   "senseId": "s.överskådlig.1",
-   "active": false
   }
  ],
  "reading": {
-  "titleSv": "Saras nya anteckningar",
+  "titleSv": "Planera, anteckna och bocka av",
   "paragraphs": [
-   "Sara läser historia på komvux. Den första veckan försökte hon skriva ner allt som läraren sa. Hon hann inte, och efteråt förstod hon inte sina egna anteckningar.",
-   "Nu gör hon på ett annat sätt. Hon för anteckningar i ett litet anteckningsblock. Hon antecknar bara nyckelord och stödord, inte hela meningar, och hon använder många förkortningar. När hon inte förstår något skriver hon ett frågetecken i marginalen.",
-   "Samma dag renskriver hon anteckningarna. Hon gör en punktlista med lektionens huvudpoänger. På de sidor i boken som hon ska läsa igen sätter hon en klisterlapp.",
-   "Varje fredag sammanfattar hon veckan med egna ord. Sammanfattningen ska vara kortfattad, högst en halv sida. – Om jag kan förklara något med egna ord, så har jag förstått det, säger hon.",
-   "Före provet sammanställer Sara alla sina sammanfattningar. Hon ritar också en tankekarta för varje del av kursen. Med olika färger blir allt mer överskådligt. Hennes studiekamrat Axel frågar om han får låna hennes anteckningar."
+   "I slutet av en kurs kan arbetsbördan bli stor. Då är det viktigt med en realistisk plan, alltså en plan som man verkligen kan följa. En lista med uppgifter hjälper många. När en uppgift är klar kan man bocka av den, och det känns skönt.",
+   "På föreläsningar och seminarier brukar de flesta studenter föra anteckningar. Man antecknar inte allt som läraren säger, utan bara det viktigaste. Många skriver i ett anteckningsblock, andra i datorn eller mobilen.",
+   "Det går fortare att anteckna med stödord än med hela meningar. Ett stödord är ett kort ord som hjälper en att komma ihåg vad läraren sa. Förkortningar gör också att det går snabbare, eftersom man bara skriver början av ordet.",
+   "När man läser en bok kan man skriva frågor och egna tankar i marginalen, om boken är ens egen. Då är det lättare att hitta det viktiga när man läser igen.",
+   "Efter lektionen är det bra att läsa sina anteckningar samma dag. Då minns man fortfarande vad stödorden betydde."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför fungerade inte Saras anteckningar den första veckan?",
+    "focus": "detail",
+    "promptSv": "Vad är en realistisk plan, enligt texten?",
     "options": [
-     "Hon skrev för lite",
-     "Hon glömde sitt anteckningsblock",
-     "Hon försökte skriva ner allt",
-     "Läraren pratade för tyst"
+     "En plan som man verkligen kan följa",
+     "En plan utan pauser",
+     "En plan för hela året",
+     "En plan som läraren gör"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Den första veckan försökte hon skriva ner allt som läraren sa. Hon hann inte …",
-    "explanationJa": "{先生|せんせい}の{言|い}うことを{全部|ぜんぶ}{書|か}こうとして、{間|ま}に{合|あ}わなかったからです。"
+    "correctIndex": 0,
+    "explanationSv": "Då är det viktigt med en realistisk plan, alltså en plan som man verkligen kan följa.",
+    "explanationJa": "{現実的|げんじつてき}な{計画|けいかく}とは、{本当|ほんとう}に{守|まも}れる{計画|けいかく}です。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad gör Sara när hon inte förstår något?",
-    "options": [
-     "Hon slutar skriva",
-     "Hon ringer Axel",
-     "Hon skriver ett frågetecken i marginalen",
-     "Hon sätter en klisterlapp på väggen"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "När hon inte förstår något skriver hon ett frågetecken i marginalen.",
-    "explanationJa": "{余白|よはく}に{疑問符|ぎもんふ}を{書|か}きます。"
+    "statementSv": "Man ska anteckna allt som läraren säger.",
+    "correct": false,
+    "explanationSv": "Man antecknar inte allt som läraren säger, utan bara det viktigaste.",
+    "explanationJa": "{全部|ぜんぶ}ではなく、{大切|たいせつ}なことだけを{書|か}きます。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad betyder det att sammanfattningen ska vara kortfattad?",
+    "promptSv": "Vad gör man när en uppgift på listan är klar?",
     "options": [
-     "Den ska vara skriven för hand",
-     "Den ska ha många färger",
-     "Den ska säga det viktigaste med få ord",
-     "Den ska vara lika lång som boken"
+     "Man skriver den i marginalen",
+     "Man gör en förkortning",
+     "Man bockar av den",
+     "Man för anteckningar"
     ],
     "correctIndex": 2,
-    "explanationSv": "Sammanfattningen ska vara kortfattad, högst en halv sida.",
-    "explanationJa": "{少|すく}ない{言葉|ことば}で{大切|たいせつ}なことを{書|か}くという{意味|いみ}です。"
+    "explanationSv": "När en uppgift är klar kan man bocka av den, och det känns skönt.",
+    "explanationJa": "{終|お}わったことには「bocka av（チェックを{入|い}れる）」します。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Sara renskriver anteckningarna samma dag.",
+    "focus": "inference",
+    "statementSv": "Om man väntar länge med att läsa sina anteckningar kan stödorden bli svåra att förstå.",
     "correct": true,
-    "explanationSv": "Samma dag renskriver hon anteckningarna.",
-    "explanationJa": "その{日|ひ}のうちに{清書|せいしょ}します。"
+    "explanationSv": "Då minns man fortfarande vad stödorden betydde.",
+    "explanationJa": "{同|おな}じ{日|ひ}に{読|よ}めばキーワードの{意味|いみ}を{覚|おぼ}えていますが、{時間|じかん}がたつと{忘|わす}れてしまうかもしれません。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Axel tycker att Saras anteckningar är dåliga.",
-    "correct": false,
-    "explanationSv": "Hennes studiekamrat Axel frågar om han får låna hennes anteckningar.",
-    "explanationJa": "アクセルはサラのノートを{借|か}りたいと{思|おも}っているので、よいノートだと{思|おも}っています。"
+    "focus": "usage",
+    "promptSv": "Var kan man skriva egna tankar när man läser en bok?",
+    "options": [
+     "I ett stödord",
+     "I arbetsbördan",
+     "I en förkortning",
+     "I marginalen"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "När man läser en bok kan man skriva frågor och egna tankar i marginalen, om boken är ens egen.",
+    "explanationJa": "{本|ほん}の{余白|よはく}（marginal）に{書|か}くことができます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur man antecknar och sammanfattar.",
+  "scenarioSv": "Ni pratar om hur ni antecknar och planerar.",
   "discussionPoints": [
-   "Antecknar du för hand eller på datorn?",
-   "Vilka förkortningar använder du när du för anteckningar?",
-   "Hur gör du en bra sammanfattning?",
-   "Ritar du tankekartor? Hjälper de dig?"
+   "Antecknar du på papper eller i datorn? Varför?",
+   "Vilka förkortningar använder du när du antecknar?",
+   "Brukar du göra listor och bocka av? Hjälper det?",
+   "Hur gör du när arbetsbördan blir för stor?"
   ]
  },
  "standard": 2

@@ -80,8 +80,8 @@
      "concept": false,
      "examples": [
       {
-       "sv": "I ordet banan betonar man den andra delen.",
-       "ja": "「banan」という{語|ご}では、{後|うし}ろの{部分|ぶぶん}を{強|つよ}く{発音|はつおん}します。"
+       "sv": "I ordet tomat betonar man den andra delen.",
+       "ja": "「tomat」という{語|ご}では、{後|うし}ろの{部分|ぶぶん}を{強|つよ}く{発音|はつおん}します。"
       },
       {
        "sv": "Om du betonar fel ord kan meningen betyda något annat.",
@@ -123,6 +123,10 @@
       {
        "sv": "Läkaren betonade att jag måste vila.",
        "ja": "{医者|いしゃ}は{私|わたし}が{休|やす}まなければならないと{強調|きょうちょう}しました。"
+      },
+      {
+       "sv": "I sin text betonar hon att alla barn har rätt att gå i skolan.",
+       "ja": "{彼女|かのじょ}は{文章|ぶんしょう}の{中|なか}で、すべての{子|こ}どもに{学校|がっこう}へ{行|い}く{権利|けんり}があると{強調|きょうちょう}しています。"
       }
      ],
      "labelSv": "säga att något är viktigt",
@@ -136,7 +140,20 @@
      "quality": {
       "status": "ai-draft"
      },
-     "order": 2
+     "order": 2,
+     "explanation": {
+      "sv": "Den som betonar något säger det extra tydligt, så att alla märker det. Man betonar ofta ett krav eller en risk: Hon betonade att man inte får komma för sent. Ordet kommer från att säga ett ord starkare än de andra.",
+      "ja": "「betona」する{人|ひと}は、みんなが{気|き}づくように、{特|とく}にはっきりと{言|い}います。よく{要求|ようきゅう}や{危険|きけん}について{使|つか}います：「Hon betonade att man inte får komma för sent（{彼女|かのじょ}は{遅|おく}れてはいけないと{強調|きょうちょう}した）」。もとは、ある{語|ご}をほかの{語|ご}より{強|つよ}く{言|い}うという{意味|いみ}から{来|き}ています。"
+     },
+     "collocations": [
+      "betona att …",
+      "betona vikten av något",
+      "betona en risk"
+     ],
+     "usageNote": {
+      "sv": "Betona och framhålla betyder nästan samma sak. Betona hörs ofta om krav och risker, framhålla om fördelar och goda sidor.",
+      "ja": "「betona」と「framhålla」はほとんど{同|おな}じ{意味|いみ}です。「betona」は{要求|ようきゅう}や{危険|きけん}について、「framhålla」は{利点|りてん}やよい{面|めん}についてよく{使|つか}われます。"
+     }
     }
    ],
    "senseInventory": {
@@ -810,7 +827,7 @@
     {
      "id": "s.sarkastisk.1",
      "ja": "{嫌味|いやみ}な、{皮肉|ひにく}っぽい",
-     "defSv": "Som använder sarkasm.",
+     "defSv": "Som säger något snällt men menar motsatsen, på ett elakt sätt.",
      "defJa": "{嫌味|いやみ}を{言|い}う。",
      "concept": false,
      "examples": [
@@ -824,8 +841,8 @@
       }
      ],
      "explanation": {
-      "sv": "En sarkastisk person säger något snällt eller positivt men menar motsatsen, och visar det med tonfallet. I text är det svårt att höra om någon är sarkastisk, och därför blir det lätt fel i sms.",
-      "ja": "「sarkastisk」な{人|ひと}は、やさしいことや{前向|まえむ}きなことを{言|い}いながら{反対|はんたい}のことを{意味|いみ}していて、それを{口調|くちょう}で{示|しめ}します。{文字|もじ}だけでは「sarkastisk」かどうか{聞|き}き{取|と}れないので、ショートメッセージではよく{誤解|ごかい}が{生|う}まれます。"
+      "sv": "En sarkastisk person säger något snällt men menar motsatsen och visar det med rösten. I text är det svårt att höra om någon är sarkastisk, och därför blir det lätt fel i ett meddelande.",
+      "ja": "「sarkastisk」な{人|ひと}は、やさしいことを{言|い}いながら{反対|はんたい}のことを{意味|いみ}していて、それを{声|こえ}の{調子|ちょうし}で{示|しめ}します。{文字|もじ}だけでは「sarkastisk」かどうかわかりにくいので、メッセージではよく{誤解|ごかい}が{生|う}まれます。"
      },
      "tags": [
       "kommunikation",
@@ -840,9 +857,19 @@
       "låta sarkastisk"
      ],
      "usageNote": {
-      "sv": "Sarkastisk är adjektivet till sarkasm. Man kan vara sarkastisk, eller säga något på ett sarkastiskt sätt.",
-      "ja": "「sarkastisk」は「sarkasm」の{形容詞|けいようし}です。sarkastisk な{人|ひと}もいれば、{何|なに}かを sarkastiskt に{言|い}うこともあります。"
-     }
+      "sv": "Man kan vara sarkastisk eller säga något sarkastiskt. Ironisk är snällare: en sarkastisk person vill ofta göra någon ledsen.",
+      "ja": "「vara sarkastisk（{嫌味|いやみ}な{態度|たいど}をとる）」「säga något sarkastiskt（{嫌味|いやみ}っぽく{言|い}う）」のように{使|つか}います。「ironisk」のほうがやさしく、「sarkastisk」な{人|ひと}は{相手|あいて}を{傷|きず}つけたいことが{多|おお}いです。"
+     },
+     "synonyms": [
+      {
+       "senseId": "s.sarkasm.1",
+       "relation": "near"
+      },
+      {
+       "senseId": "s.ironisk.1",
+       "relation": "near"
+      }
+     ]
     }
    ],
    "senseInventory": {

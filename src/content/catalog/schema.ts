@@ -2,13 +2,13 @@
  * Planned module catalog (0.4) – lightweight planning metadata, kept strictly
  * separate from the full `Module` lesson schema (src/content/schema.ts).
  *
- * Source of truth: planning/catalog/swechan-catalog.v1.json (product owner).
+ * Source of truth: planning/catalog/swechan-catalog.v2.json (product owner).
  * A planned entry has only a title, a placement, a status and a target word
  * count – no words, texts or exercises – and can never be started.
  */
 import { z } from 'zod';
 
-export const CATALOG_SCHEMA_VERSION = '0.4-plan-index-v1';
+export const CATALOG_SCHEMA_VERSION = '0.5-plan-index-v2';
 
 /** R01 (root area) · R01-A01 (sub-area) · R01-A01-T01 (topic group). */
 export const CatalogCategoryId = z.string().regex(/^R\d{2}(-A\d{2}(-T\d{2})?)?$/);
@@ -31,7 +31,8 @@ export const CatalogModule = z.object({
   titleSv: z.string().min(1),
   titleJa: z.string().min(1).nullable(),
   status: CatalogModuleStatus,
-  targetWordCount: z.number().int().min(15).max(20),
+  /** 15–20; 10 for the ten-word modules of new subjects (catalogue v2, docs/TRACKS_PLAN.md). */
+  targetWordCount: z.number().int().min(10).max(20).refine((n) => n === 10 || n >= 15, 'targetWordCount är 10 (tiomodul) eller 15–20'),
 });
 export type CatalogModule = z.infer<typeof CatalogModule>;
 
@@ -49,6 +50,9 @@ export type CatalogFile = z.infer<typeof CatalogFile>;
  * - links: VERIFIED 1:1 equivalence catalogId ⇔ published moduleId (only after review).
  * - compatibilityPlacements: a published module (m.*) that does not equal one
  *   catalog entry is shown at a catalog category without claiming a catalogId.
+ * - mergedEntries: a catalog entry that will never get its own lesson, because the words it was planned
+ *   for are taught in another published module (etapp 6: the ten-word modules of the Grundkurs). It keeps
+ *   its ID but is not shown in the menus.
  */
 export const PublishedMapping = z.object({
   links: z.array(z.object({ catalogId: z.string(), moduleId: z.string(), verifiedBy: z.string(), note: z.string().optional() })),
@@ -59,5 +63,6 @@ export const PublishedMapping = z.object({
     overlapsCatalogIds: z.array(z.string()).default([]),
     reason: z.string(),
   })),
+  mergedEntries: z.array(z.object({ catalogId: z.string(), intoModuleId: z.string(), reason: z.string() })).default([]),
 });
 export type PublishedMapping = z.infer<typeof PublishedMapping>;

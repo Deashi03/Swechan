@@ -1,34 +1,38 @@
 {
  "id": "m.frontend-och-backend",
- "contentVersion": 4,
- "updatedAt": "2026-12-03",
- "titleSv": "Frontend och backend",
- "titleJa": "フロントエンドとバックエンド",
- "descriptionSv": "Du lär dig att tala om hur arbetet med en webbplats delas upp på en arbetsplats: vad användaren ser, vad som händer på servern och hur en grupp bygger och lanserar en tjänst tillsammans.",
- "descriptionJa": "{職場|しょくば}でウェブサイトの{仕事|しごと}がどのように{分担|ぶんたん}されるかについて{話|はな}す{言葉|ことば}を{学|まな}びます。ユーザーに{見|み}える{部分|ぶぶん}、サーバーで{起|お}こること、そしてチームがサービスをどう{作|つく}って{公開|こうかい}するかを{説明|せつめい}できるようになります。",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Kommunens nya webbplats",
+ "titleJa": "{市|し}の{新|あたら}しいウェブサイト",
+ "descriptionSv": "Lär dig förklara hur en webbplats byggs i två delar som arbetar tillsammans, och vad som krävs för att en offentlig webbplats ska fungera för alla.",
+ "descriptionJa": "ウェブサイトが{協力|きょうりょく}して{動|うご}く{二|ふた}つの{部分|ぶぶん}でどのように{作|つく}られるか、そして{公共|こうきょう}のウェブサイトが{誰|だれ}にでも{使|つか}えるために{何|なに}が{必要|ひつよう}かを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A02-T02",
  "tags": [
-  "programmering",
   "webb",
-  "arbete"
+  "programmering",
+  "tillgänglighet"
  ],
  "level": "B2",
  "prerequisites": [
   "m.webbtillganglighet"
  ],
  "related": [],
- "recommendedOrder": 3827,
+ "recommendedOrder": 3810.166,
  "words": [
   {
-   "senseId": "s.webbutvecklare.1",
+   "senseId": "s.textning.1",
    "active": true
   },
   {
-   "senseId": "s.konsult.1",
-   "active": false
+   "senseId": "s.lättläst.1",
+   "active": true
   },
   {
-   "senseId": "s.uppdragsgivare.1",
+   "senseId": "s.riktlinje.1",
+   "active": true
+  },
+  {
+   "senseId": "s.tillgänglighetsredogörelse.1",
    "active": true
   },
   {
@@ -52,124 +56,100 @@
    "active": true
   },
   {
-   "senseId": "s.svarstid.1",
-   "active": false
-  },
-  {
-   "senseId": "s.lagra.1",
-   "active": true
-  },
-  {
    "senseId": "s.belastning.1",
-   "active": false
-  },
-  {
-   "senseId": "s.ramverk.2",
-   "active": true
-  },
-  {
-   "senseId": "s.webbhotell.1",
-   "active": false
-  },
-  {
-   "senseId": "s.arbetsfördelning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.samarbeta.1",
-   "active": true
-  },
-  {
-   "senseId": "s.nätbutik.1",
-   "active": true
-  },
-  {
-   "senseId": "s.lansera.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Första jobbet",
+  "titleSv": "Kommunen bygger en ny webbplats",
   "paragraphs": [
-   "Efter kursen får Saki praktik på ett företag i Malmö som bygger webbplatser och appar. Där arbetar webbutvecklare och konsulter. Deras uppdragsgivare är ett företag som säljer kläder och vill ha en ny nätbutik. Gruppen har redan gjort en prototyp.",
-   "Saki ska jobba med frontend. Hon bygger det som kunderna ser: bilder på kläderna, knappar och formulär. Hennes kollega Daniel jobbar med backend. Han ser till att servern lagrar beställningar och kontrollerar betalningar.",
-   "Daniel förklarar hur det hänger ihop. När en kund klickar på en tröja skickar webbläsaren en förfrågan till servern. Servern hämtar uppgifterna och skickar tillbaka ett svar. Om svarstiden är lång blir kunden irriterad.",
-   "Före en stor rea testar de belastningen. Klarar servern tusentals förfrågningar samtidigt? De ser också över avtalet med webbhotellet. Saki bygger sidorna med ett ramverk, så hon behöver inte skriva all kod från början.",
-   "Varje måndag pratar gruppen om arbetsfördelningen. Saki märker hur viktigt det är att de som jobbar med frontend och backend samarbetar. I maj lanserar företaget den nya nätbutiken. – Nu är jag en riktig webbutvecklare, tänker Saki."
+   "En kommun ska få en ny webbplats. Ali och Karin arbetar med den. Först gör de en prototyp: några enkla bilder av sidorna som man kan klicka mellan. De visar prototypen för invånare och frågar vad som är svårt. Det är billigare att ändra en prototyp än en färdig webbplats.",
+   "Karin arbetar med frontend, den del av webbplatsen som man ser och klickar i. Ali arbetar med backend. Den körs på en server och tar emot uppgifter, sparar dem och skickar tillbaka svar. När en invånare söker en plats i skolan skickar webbläsaren en förfrågan till servern, och servern svarar att ansökan har kommit fram.",
+   "En gång om året söker många familjer skolplats samma vecka. Då blir belastningen på servern hög, och sidan blir långsam. Ali testar därför hur många förfrågningar servern klarar samtidigt.",
+   "En webbplats från en kommun måste vara tillgänglig för alla. Karin följer riktlinjerna för tillgänglighet. Viktiga texter finns också på lättläst svenska, med vanliga ord och korta meningar. Alla filmer på sidan får textning, så att den som inte hör kan läsa vad som sägs.",
+   "Till sist skriver de en tillgänglighetsredogörelse. Där står vilka delar som ännu inte fungerar för alla, och vem man kan skriva till om man har problem. Länken ligger längst ner på varje sida."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad vill uppdragsgivaren ha?",
+    "promptSv": "Vad gör Ali och Karin först?",
     "options": [
-     "En ny app för bussar",
-     "Ett nytt kafé",
-     "En ny skola",
-     "En ny nätbutik"
+     "En tillgänglighetsredogörelse",
+     "En server",
+     "En film med textning",
+     "En prototyp"
     ],
     "correctIndex": 3,
-    "explanationSv": "Deras uppdragsgivare är ett företag som säljer kläder och vill ha en ny nätbutik.",
-    "explanationJa": "{依頼主|いらいぬし}は、{服|ふく}を{売|う}る{会社|かいしゃ}で、{新|あたら}しいネットショップを{求|もと}めています。"
+    "explanationSv": "Först gör de en prototyp: några enkla bilder av sidorna som man kan klicka mellan.",
+    "explanationJa": "{最初|さいしょ}に、クリックで{切|き}り{替|か}わる{簡単|かんたん}な{画像|がぞう}でプロトタイプを{作|つく}ります。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad jobbar Daniel med?",
-    "options": [
-     "Backend",
-     "Frontend",
-     "Kläder",
-     "Reklam"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Hennes kollega Daniel jobbar med backend.",
-    "explanationJa": "ダニエルはバックエンドの{担当|たんとう}です。"
+    "statementSv": "Karin arbetar med den del som körs på servern.",
+    "correct": false,
+    "explanationSv": "Karin arbetar med frontend, den del av webbplatsen som man ser och klickar i.",
+    "explanationJa": "カリンが{担当|たんとう}するのは、{目|め}に{見|み}えてクリックするフロントエンドです。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad skickar webbläsaren när en kund klickar på en tröja?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”När alla söker samtidigt blir … på servern för hög.”",
     "options": [
-     "Ett ramverk",
-     "En förfrågan till servern",
-     "En prototyp",
-     "En betalning till Daniel"
+     "textningen",
+     "belastningen",
+     "prototypen",
+     "riktlinjen"
     ],
     "correctIndex": 1,
-    "explanationSv": "När en kund klickar på en tröja skickar webbläsaren en förfrågan till servern.",
-    "explanationJa": "ブラウザはサーバーにリクエストを{送|おく}ります。"
+    "explanationSv": "Då blir belastningen på servern hög, och sidan blir långsam.",
+    "explanationJa": "{多|おお}くの{人|ひと}が{同時|どうじ}に{使|つか}うと、サーバーの{負荷|ふか}が{高|たか}くなります。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Saki skriver all kod från början.",
-    "correct": false,
-    "explanationSv": "Saki bygger sidorna med ett ramverk, så hon behöver inte skriva all kod från början.",
-    "explanationJa": "フレームワークを{使|つか}うので、すべてを{一|いち}から{書|か}く{必要|ひつよう}はありません。"
+    "focus": "inference",
+    "statementSv": "Textningen hjälper personer som inte hör.",
+    "correct": true,
+    "explanationSv": "Alla filmer på sidan får textning, så att den som inte hör kan läsa vad som sägs.",
+    "explanationJa": "{字幕|じまく}があれば、{耳|みみ}が{聞|き}こえない{人|ひと}も{話|はな}の{内容|ないよう}を{読|よ}めます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "detail",
-    "statementSv": "Den nya nätbutiken lanseras i maj.",
-    "correct": true,
-    "explanationSv": "I maj lanserar företaget den nya nätbutiken.",
-    "explanationJa": "{新|あたら}しいネットショップは{五月|ごがつ}に{公開|こうかい}されます。"
+    "focus": "inference",
+    "promptSv": "Varför testar Ali hur många förfrågningar servern klarar?",
+    "options": [
+     "Många familjer söker skolplats samma vecka",
+     "Prototypen är för dyr",
+     "Texterna är inte lättlästa",
+     "Karin har gjort fel i frontend"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "En gång om året söker många familjer skolplats samma vecka.",
+    "explanationJa": "{年|ねん}に{一度|いちど}、たくさんの{家族|かぞく}が{同|おな}じ{週|しゅう}に{学校|がっこう}の{申|もう}し{込|こ}みをするので、サーバーがどれだけ{耐|た}えられるかを{確|たし}かめます。"
+   }
+  ],
+  "factSources": [
+   {
+    "text": "Webbplatser från myndigheter och kommuner i Sverige måste ha en tillgänglighetsredogörelse, och inspelade filmer ska ha textning.",
+    "source": "Lag (2018:1937) om tillgänglighet till digital offentlig service; Myndigheten för digital förvaltning (digg.se)",
+    "checked": "2026-12-13",
+    "recheck": "årligen"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att arbeta med webbutveckling.",
+  "scenarioSv": "Ni pratar om webbplatser från kommuner och myndigheter.",
   "discussionPoints": [
+   "Vilken myndighet eller kommun har du besökt på nätet? Var det lätt att hitta det du sökte?",
+   "Använder du textning när du tittar på filmer? På vilket språk?",
    "Skulle du hellre jobba med frontend eller backend? Varför?",
-   "Vad är viktigt när man samarbetar i en grupp på jobbet?",
-   "Vad gör du när en webbplats har lång svarstid?",
-   "Vilka jobb inom IT känner du till?"
+   "Har du varit med om att en webbplats blev långsam för att många använde den samtidigt?"
   ]
  },
  "standard": 2

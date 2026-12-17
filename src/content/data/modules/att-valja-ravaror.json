@@ -1,21 +1,23 @@
 {
  "id": "m.att-valja-ravaror",
- "contentVersion": 5,
- "updatedAt": "2026-11-28",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-13",
  "titleSv": "Att välja råvaror",
- "titleJa": "{食材|しょくざい}の{選|えら}び{方|かた}",
- "descriptionSv": "Du lär dig jämföra varor i en matbutik och förklara varför du väljer en vara: var den kommer ifrån, hur den är odlad och vad den kostar.",
- "descriptionJa": "{食料品店|しょくりょうひんてん}で{商品|しょうひん}を{比|くら}べ、どこから{来|き}たか、どう{育|そだ}てられたか、いくらかなど、その{商品|しょうひん}を{選|えら}ぶ{理由|りゆう}を{説明|せつめい}できるようになります。",
+ "titleJa": "{食材|しょくざい}を{選|えら}ぶ",
+ "descriptionSv": "Lär dig jämföra varor i affären och säga varför du väljer en vara: efter pris, kvalitet, säsong eller var den kommer från.",
+ "descriptionJa": "お{店|みせ}で{商品|しょうひん}を{比|くら}べ、{値段|ねだん}・{品質|ひんしつ}・{旬|しゅん}・{産地|さんち}などから、なぜそれを{選|えら}ぶのかを{言|い}えるようになります。",
  "categoryId": "R01-A02-T02",
  "tags": [
-  "mat"
+  "mat",
+  "handla",
+  "affär"
  ],
  "level": "B1",
  "prerequisites": [
-  "m.mejeriprodukter-och-alternativ"
+  "m.torrvaror-och-konserver"
  ],
  "related": [],
- "recommendedOrder": 112,
+ "recommendedOrder": 5.185,
  "words": [
   {
    "senseId": "s.råvara.1",
@@ -26,12 +28,8 @@
    "active": true
   },
   {
-   "senseId": "s.jämföra.1",
-   "active": true
-  },
-  {
    "senseId": "s.kilopris.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.säsong.1",
@@ -39,11 +37,11 @@
   },
   {
    "senseId": "s.ursprung.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.märkning.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.importera.1",
@@ -60,107 +58,90 @@
   {
    "senseId": "s.ekologisk.1",
    "active": true
-  },
-  {
-   "senseId": "s.vild.1",
-   "active": true
-  },
-  {
-   "senseId": "s.utländsk.1",
-   "active": true
-  },
-  {
-   "senseId": "s.transport.1",
-   "active": false
-  },
-  {
-   "senseId": "s.smakprov.1",
-   "active": false
   }
  ],
  "reading": {
-  "titleSv": "I matbutiken",
+  "titleSv": "Hiroshi handlar till middagen",
   "paragraphs": [
-   "Aiko vill laga en riktigt god middag. ”Bra mat börjar med bra råvaror”, säger hon. Hon och Erik går till en stor matbutik, där man säljer mat av hög kvalitet.",
-   "Först tittar de på lax. Det finns vild lax och odlad lax från Norge. Den vilda är dyrare. Aiko läser märkningen och ser fiskens ursprung.",
-   "Sedan jämför de tomater. Några är importerade från Spanien, några är närproducerade. ”Svenska tomater har säsong nu i augusti”, säger säljaren. ”Smaka!” Aiko får ett smakprov. Det är mycket gott.",
-   "Erik vill köpa ekologisk mjölk. ”Den är dyrare”, säger Aiko. ”Men titta på kilopriset för osten – den utländska är billigare än den svenska.”",
-   "”Jag tycker att närproducerat är viktigt”, säger Erik. ”Lång transport är dåligt för miljön.” Aiko håller med, men säger: ”Bananer och kaffe måste man importera.”",
-   "På kvällen äter de lax och svenska tomater. ”Det smakar mer när man har valt allt själv”, säger Aiko."
+   "Hiroshi ska laga japansk mat till sina svenska kollegor på lördag. Han vet att bra mat börjar med bra råvaror, så han tar god tid på sig i affären.",
+   "Först går han till fisken. Där finns lax från Norge. Märkningen visar att den är odlad. Det finns också vild lax, men den är mycket dyrare. Hiroshi jämför kilopriset och väljer den odlade laxen. Kvaliteten ser bra ut.",
+   "Sedan behöver han grönsaker. Det är september, och det är säsong för svensk potatis och svamp. – Jag vill helst ha närproducerat, säger han till en kvinna som arbetar i affären. Hon visar honom svamp från en gård bara några mil bort.",
+   "Gurkan är svår. Den svenska gurkan är slut, så det finns bara gurka som affären har importerat från Spanien. Hiroshi läser om ursprunget på etiketten och tar en ändå.",
+   "Till sist köper han ekologiska ägg och ekologiskt ris. De kostar lite mer, men han vill ha det bästa till sina gäster. När han går hem är påsen tung, och han är nöjd."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför går de till den stora matbutiken?",
+    "focus": "detail",
+    "promptSv": "Varför väljer Hiroshi den odlade laxen?",
     "options": [
-     "Där är allt gratis.",
-     "Där finns bara ekologisk mat.",
-     "De ska äta lunch där.",
-     "Där säljer man mat av hög kvalitet."
+     "Den vilda laxen är slut.",
+     "Den odlade laxen är svensk.",
+     "Den vilda laxen är mycket dyrare.",
+     "Hans kollegor vill ha den."
     ],
-    "correctIndex": 3,
-    "explanationSv": "Där säljer man mat av hög kvalitet.",
-    "explanationJa": "その{店|みせ}では{品質|ひんしつ}の{高|たか}い{食|た}べ{物|もの}が{売|う}られています。"
+    "correctIndex": 2,
+    "explanationSv": "Det finns också vild lax, men den är mycket dyrare.",
+    "explanationJa": "{天然|てんねん}のサーモンはずっと{高|たか}いので、キロあたりの{値段|ねだん}を{比|くら}べて{養殖|ようしょく}のサーモンを{選|えら}びます。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Hur vet Aiko var laxen kommer ifrån?",
+    "focus": "usage",
+    "promptSv": "Hiroshi vill ha närproducerade grönsaker. Vad betyder det?",
     "options": [
-     "Hon frågar en vän.",
-     "Hon smakar på den.",
-     "Hon läser märkningen.",
-     "Den är rosa."
+     "Grönsaker från en plats nära affären",
+     "Grönsaker som är billiga",
+     "Grönsaker från Spanien",
+     "Grönsaker som är små"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Aiko läser märkningen och ser fiskens ursprung.",
-    "explanationJa": "{表示|ひょうじ}を{読|よ}んで{原産地|げんさんち}を{確|たし}かめます。"
+    "correctIndex": 0,
+    "explanationSv": "Hon visar honom svamp från en gård bara några mil bort.",
+    "explanationJa": "「närproducerad」は、{買|か}う{場所|ばしょ}の{近|ちか}くで{作|つく}られたという{意味|いみ}です。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "De svenska tomaterna har säsong i augusti.",
-    "correct": true,
-    "explanationSv": "Säljaren säger att svenska tomater har säsong nu i augusti.",
-    "explanationJa": "スウェーデンのトマトは8{月|がつ}が{旬|しゅん}です。"
-   },
-   {
-    "kind": "choice",
-    "id": "q4",
-    "focus": "cause",
-    "promptSv": "Varför tycker Erik att närproducerad mat är viktig?",
-    "options": [
-     "Den är alltid billigare.",
-     "Den är alltid ekologisk.",
-     "Han tycker inte om utländsk mat.",
-     "Lång transport är dåligt för miljön."
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Erik säger att lång transport är dåligt för miljön.",
-    "explanationJa": "{長距離|ちょうきょり}の{輸送|ゆそう}は{環境|かんきょう}に{悪|わる}いからです。"
+    "statementSv": "Gurkan som Hiroshi köper kommer från Sverige.",
+    "correct": false,
+    "explanationSv": "Den svenska gurkan är slut, så det finns bara gurka som affären har importerat från Spanien.",
+    "explanationJa": "スウェーデン{産|さん}のきゅうりは{売|う}り{切|き}れで、スペインから{輸入|ゆにゅう}したものしかありません。"
    },
    {
     "kind": "truefalse",
+    "id": "q4",
+    "focus": "detail",
+    "statementSv": "I september är det säsong för svensk svamp.",
+    "correct": true,
+    "explanationSv": "Det är september, och det är säsong för svensk potatis och svamp.",
+    "explanationJa": "9{月|がつ}はスウェーデンのじゃがいもときのこの{旬|しゅん}です。"
+   },
+   {
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Aiko tycker att man aldrig ska köpa mat från andra länder.",
-    "correct": false,
-    "explanationSv": "Hon säger att bananer och kaffe måste man importera.",
-    "explanationJa": "バナナやコーヒーは{輸入|ゆにゅう}するしかないと{言|い}っています。"
+    "promptSv": "Vad tycker Hiroshi är viktigast när han handlar till gästerna?",
+    "options": [
+     "Att maten är billig",
+     "Att maten är bra",
+     "Att det går fort",
+     "Att maten är japansk"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "De kostar lite mer, men han vill ha det bästa till sina gäster.",
+    "explanationJa": "{少|すこ}し{高|たか}くても、お{客|きゃく}さんにはいちばんいいものを{出|だ}したいと{思|おも}っています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur man väljer råvaror: pris, kvalitet, ursprung, säsong och ekologisk mat, och om det är skillnad mellan Sverige och Japan.",
+  "scenarioSv": "Ni pratar om hur ni väljer mat i affären: pris, kvalitet, säsong och var maten kommer från.",
   "discussionPoints": [
-   "Vad tittar du på när du köper mat: pris, kvalitet eller ursprung?",
-   "Vilka råvaror har säsong i Japan just nu?",
-   "Köper du ekologisk eller närproducerad mat? Varför eller varför inte?",
-   "Är importerad mat dyrare eller billigare i Japan än i Sverige?"
+   "Vad tittar du på när du väljer fisk eller kött?",
+   "Köper du ekologisk mat? Varför eller varför inte?",
+   "Vilken mat har säsong i Japan nu? Och i Sverige?",
+   "Är det viktigt för dig att maten är närproducerad?"
   ]
  },
  "standard": 2

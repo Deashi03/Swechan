@@ -6,7 +6,7 @@
  * reasons are stones and pillars, evidence is charts and documents. Digits, ? and ! only; no words, no letters
  * and no pointing fingers.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, star, waPulse, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, star, waPulse, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, T, arm, cloud, crossedArms } from './people';
 import { P as F, type Mood, greyed } from './blindFix';
@@ -144,7 +144,7 @@ export const EPISTEMOLOGY_MOTIFS: Record<string, Svg> = {
     think(80, 32, 28, 20, all(gear(72, 32, 7, '#e0b23c'), gear(88, 28, 5, '#8a8f98'), arrow(80, 46, 86, 42, HL, 1.6)), 44, 32), ground),
   /** härleda: from two known stones, step by step, to a new insight. */
   'kun.härleda': all(bg(), card(22, 30, 22, 18, check(22, 30, 0.8)), card(22, 62, 22, 18, check(22, 62, 0.8)),
-    line('M33 30 C46 30 46 46 54 46 M33 62 C46 62 46 46 54 46', C.ink, 1.8), arrow(54, 46, 70, 46, HL, 2.6), bulb(88, 46, 1.4),
+    moving('kun-harleda-1', '0%,8%{opacity:0}25%,100%{opacity:1}', { dur: 3.6 }, line('M33 30 C46 30 46 46 54 46 M33 62 C46 62 46 46 54 46', C.ink, 1.8)), moving('kun-harleda-2', '0%,28%{transform:translate(-12px,0);opacity:0}45%,100%{transform:translate(0,0);opacity:1}', { dur: 3.6 }, arrow(54, 46, 70, 46, HL, 2.6)), moving('kun-harleda-3', '0%,48%{transform:scale(.3);opacity:0}64%,100%{transform:scale(1);opacity:1}', { dur: 3.6, spin: true }, bulb(88, 46, 1.4)),
     ...[0, 1, 2].map((i) => rect(18 + i * 30, 96 - i * 8, 26, 8 + i * 8, STONE, 1, C.ink, 1.1)), ground),
   /** empirism: the eye, the ear and the hand fill the book of knowledge; thinking alone (grey head with a gear) is crossed out. */
   'kun.empirism': all(bg('#eaf3e4'), eye(20, 22, 0.9), ear(20, 52, 0.9), handIcon(20, 84, 1.1), arrow(34, 24, 56, 44, HL, 2.2), arrow(32, 52, 56, 54, HL, 2.2), arrow(32, 82, 56, 64, HL, 2.2),

@@ -1,21 +1,23 @@
 {
  "id": "m.kokets-storre-apparater",
- "contentVersion": 4,
- "updatedAt": "2026-11-26",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-13",
  "titleSv": "Kökets större apparater",
- "titleJa": "{台所|だいどころ}の{大型家電|おおがたかでん}",
- "descriptionSv": "Vilka stora och små apparater det finns i ett svenskt kök, hur man kopplar in dem och hur man pratar om el, ljud och energi hemma.",
- "descriptionJa": "スウェーデンの{台所|だいどころ}にある{大|おお}きな{家電|かでん}と{小|ちい}さな{家電|かでん}、それをどうつなぐか、そして{家|いえ}の{電気|でんき}や{音|おと}、エネルギーについての{話|はな}し{方|かた}を{学|まな}びます。",
+ "titleJa": "キッチンの{大型家電|おおがたかでん}",
+ "descriptionSv": "Lär dig prata om stora apparater i köket, säga vad du behöver och berätta vad du väljer när du köper nya.",
+ "descriptionJa": "キッチンの{大|おお}きな{家電|かでん}について{話|はな}し、{何|なに}が{必要|ひつよう}かを{言|い}い、{新|あたら}しく{買|か}うときに{何|なに}を{選|えら}ぶかを{説明|せつめい}できるようになります。",
  "categoryId": "R01-A01-T03",
  "tags": [
-  "hemmet"
+  "hem",
+  "kök",
+  "apparater"
  ],
  "level": "B1",
  "prerequisites": [
-  "m.att-moblera-ett-rum"
+  "m.hyllor-och-krokar-i-hallen"
  ],
  "related": [],
- "recommendedOrder": 215,
+ "recommendedOrder": 200.122,
  "words": [
   {
    "senseId": "s.apparat.1",
@@ -31,7 +33,7 @@
   },
   {
    "senseId": "s.frysbox.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.häll.1",
@@ -46,121 +48,100 @@
    "active": true
   },
   {
-   "senseId": "s.timer.1",
-   "active": true
-  },
-  {
    "senseId": "s.inbyggd.1",
-   "active": false
-  },
-  {
-   "senseId": "s.energisnål.1",
-   "active": true
-  },
-  {
-   "senseId": "s.stickkontakt.1",
-   "active": true
-  },
-  {
-   "senseId": "s.uttag.1",
-   "active": true
-  },
-  {
-   "senseId": "s.brumma.1",
-   "active": false
-  },
-  {
-   "senseId": "s.koppla-in.1",
    "active": true
   },
   {
    "senseId": "s.diskmaskin.1",
    "active": true
+  },
+  {
+   "senseId": "s.massiv.1",
+   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Nya vitvaror",
+  "titleSv": "Ett nytt kök i ett gammalt hus",
   "paragraphs": [
-   "Köket i radhuset är gammalt. Kylskåpet brummar högt, och spisen har gamla plattor. Aiko och Erik bestämmer sig för att köpa nya vitvaror.",
-   "De köper en stor kylfrys och en ny spis med en häll av glas. ”På den här hällen blir bara kastrullen varm”, säger säljaren. Ugnen ska vara inbyggd i ett skåp.",
-   "Över spisen sätter de en spisfläkt. ”Då luktar det inte stekt fisk i hela huset”, säger Aiko. I källaren ställer de en frysbox för bär och bröd.",
-   "De köper också en diskmaskin. Den är energisnål och tyst. En vän som kan el kommer och kopplar in den.",
-   "Problemet är att det finns för få uttag i köket. Vattenkokaren, kaffebryggaren och brödrosten vill alla ha en plats. Erik drar ut en stickkontakt för att sätta i en annan.",
-   "Till sist köper Aiko en timer till köket. ”Med så många apparater måste man hålla koll på tiden”, skrattar hon."
+   "Maja och Per har köpt ett gammalt hus. Köket är fint men mycket gammalt. Kylskåpet låter högt, och det finns ingen diskmaskin. De bestämmer sig för att köpa nya vitvaror.",
+   "I affären tittar de på många apparater. De väljer en stor kylfrys, för de har inte plats för både kylskåp och frys. – Vi kan ha en frysbox i källaren också, säger Per. Där får bären från trädgården plats.",
+   "Maja vill ha en häll av glas och en ugn som är inbyggd i ett skåp. Över hällen ska det sitta en ny spisfläkt. Den gamla tar inte bort lukten när de steker fisk.",
+   "Diskmaskinen blir också inbyggd, så att den inte syns. – Äntligen slipper vi diska för hand, säger Per glatt.",
+   "Det enda de behåller är det gamla köksbordet. Det är av massiv ek och har stått i köket i många år. På bordet ställer de en ny vattenkokare, för Maja dricker te varje morgon."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
+    "focus": "detail",
     "promptSv": "Varför köper de nya vitvaror?",
     "options": [
-     "Köket är gammalt, och kylskåpet brummar högt.",
-     "De har vunnit pengar.",
-     "De gamla är för stora.",
-     "Säljaren ringde dem."
+     "Köket är gammalt, och det finns ingen diskmaskin.",
+     "De har flyttat till en liten lägenhet.",
+     "Kylskåpet är för stort.",
+     "De vill sälja huset."
     ],
     "correctIndex": 0,
-    "explanationSv": "Köket är gammalt, kylskåpet brummar högt och spisen har gamla plattor.",
-    "explanationJa": "{台所|だいどころ}が{古|ふる}く、{冷蔵庫|れいぞうこ}がうるさいからです。"
+    "explanationSv": "Kylskåpet låter högt, och det finns ingen diskmaskin.",
+    "explanationJa": "{冷蔵庫|れいぞうこ}の{音|おと}がうるさく、{食器洗|しょっきあら}い{機|き}もないからです。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför vill Aiko ha en spisfläkt?",
+    "focus": "usage",
+    "promptSv": "Vad är en kylfrys?",
     "options": [
-     "Så att köket blir varmare.",
-     "Så att ugnen blir snabbare.",
-     "Så att det blir tyst.",
-     "Så att det inte luktar stekt fisk i hela huset."
+     "Ett kylskåp och en frys i samma apparat",
+     "En stor frys i källaren",
+     "En apparat som kokar vatten",
+     "En apparat över spisen"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Aiko säger att det då inte luktar stekt fisk i hela huset.",
-    "explanationJa": "{家中|いえじゅう}が{焼|や}き{魚|ざかな}のにおいにならないようにです。"
+    "correctIndex": 0,
+    "explanationSv": "De väljer en stor kylfrys, för de har inte plats för både kylskåp och frys.",
+    "explanationJa": "{冷蔵庫|れいぞうこ}と{冷凍庫|れいとうこ}を{別々|べつべつ}に{置|お}く{場所|ばしょ}がないので、{一|ひと}つになった{冷凍冷蔵庫|れいとうれいぞうこ}を{選|えら}びます。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "Erik kopplar in diskmaskinen själv.",
+    "statementSv": "Den gamla spisfläkten fungerar bra.",
     "correct": false,
-    "explanationSv": "En vän som kan el kommer och kopplar in den.",
-    "explanationJa": "{電気|でんき}に{詳|くわ}しい{友人|ゆうじん}がつないでくれます。"
-   },
-   {
-    "kind": "choice",
-    "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vad är problemet i köket?",
-    "options": [
-     "Diskmaskinen är för stor.",
-     "Det finns för få uttag.",
-     "Vattenkokaren är trasig.",
-     "Det finns ingen el."
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Det finns för få uttag i köket.",
-    "explanationJa": "{台所|だいどころ}にコンセントが{少|すく}なすぎます。"
+    "explanationSv": "Den gamla tar inte bort lukten när de steker fisk.",
+    "explanationJa": "{古|ふる}い{換気扇|かんきせん}は、{魚|さかな}を{焼|や}いたときのにおいを{取|と}りません。"
    },
    {
     "kind": "truefalse",
-    "id": "q5",
+    "id": "q4",
     "focus": "inference",
-    "statementSv": "Aiko köper en timer för att inte glömma tiden när hon lagar mat.",
+    "statementSv": "Per tycker inte om att diska.",
     "correct": true,
-    "explanationSv": "Hon säger att man måste hålla koll på tiden med så många apparater.",
-    "explanationJa": "{時間|じかん}を{管理|かんり}するためにタイマーを{買|か}います。"
+    "explanationSv": "– Äntligen slipper vi diska för hand, säger Per glatt.",
+    "explanationJa": "ペールは「やっと{手|て}で{洗|あら}わなくて{済|す}む」と{喜|よろこ}んでいます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q5",
+    "focus": "detail",
+    "promptSv": "Vad behåller de från det gamla köket?",
+    "options": [
+     "Köksbordet",
+     "Kylskåpet",
+     "Spisen",
+     "Spisfläkten"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Det enda de behåller är det gamla köksbordet.",
+    "explanationJa": "{古|ふる}いキッチンから{残|のこ}すのは、{台所|だいどころ}のテーブルだけです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om köksapparater: vilka vitvaror du har, vad som är vanligt i japanska och svenska kök, och vilken apparat du inte klarar dig utan.",
+  "scenarioSv": "Ni pratar om köket hemma: vilka apparater ni har, vilka ni använder mest och vad ni skulle vilja byta.",
   "discussionPoints": [
    "Vilka apparater har du i ditt kök?",
-   "Har man ugn i ett vanligt japanskt kök?",
-   "Vilken köksapparat använder du mest?",
-   "Vad tänker du på när du köper en ny vitvara?"
+   "Har du diskmaskin? Diskar du hellre för hand?",
+   "Vilken apparat använder du mest varje dag?",
+   "Hur ser ett vanligt kök ut i Japan? Är det annorlunda i Sverige?"
   ]
  },
  "standard": 2

@@ -1,24 +1,32 @@
 {
  "id": "m.natfiske",
- "contentVersion": 11,
- "updatedAt": "2026-12-03",
+ "contentVersion": 14,
+ "updatedAt": "2026-12-13",
  "titleSv": "Nätfiske",
  "titleJa": "フィッシング{詐欺|さぎ}",
- "descriptionSv": "Du lär dig att känna igen bedrägerier i sms, mejl och telefon, att beskriva varningstecknen och att berätta vad man gör om någon försöker lura en.",
- "descriptionJa": "SMS、メール、{電話|でんわ}での{詐欺|さぎ}を{見分|みわ}け、{危険|きけん}なサインを{説明|せつめい}し、だまされそうになったときにどうするかを{話|はな}せるようになります。",
+ "descriptionSv": "Lär dig känna igen falska sms och samtal, beskriva varningstecknen och förklara hur man kan skydda sitt konto.",
+ "descriptionJa": "{偽|にせ}のSMSや{電話|でんわ}を{見分|みわ}け、{危険|きけん}のサインを{説明|せつめい}し、アカウントを{守|まも}る{方法|ほうほう}を{説明|せつめい}できるようになります。",
  "categoryId": "R07-A01-T05",
  "tags": [
-  "datorer",
-  "teknik",
-  "digital säkerhet"
+  "säkerhet",
+  "nätet",
+  "teknik"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
   "m.tvafaktorsautentisering"
  ],
  "related": [],
- "recommendedOrder": 3753,
+ "recommendedOrder": 3710.24,
  "words": [
+  {
+   "senseId": "s.ansiktsigenkänning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.säkerhetsnyckel.1",
+   "active": true
+  },
   {
    "senseId": "s.nätfiske.1",
    "active": true
@@ -40,32 +48,8 @@
    "active": true
   },
   {
-   "senseId": "s.avsändare.2",
-   "active": true
-  },
-  {
    "senseId": "s.varningstecken.1",
    "active": true
-  },
-  {
-   "senseId": "s.brådskande.1",
-   "active": true
-  },
-  {
-   "senseId": "s.stavfel.1",
-   "active": false
-  },
-  {
-   "senseId": "s.kortnummer.1",
-   "active": true
-  },
-  {
-   "senseId": "s.bilaga.1",
-   "active": false
-  },
-  {
-   "senseId": "s.äkta.1",
-   "active": false
   },
   {
    "senseId": "s.utge-sig-för.1",
@@ -74,114 +58,90 @@
   {
    "senseId": "s.lämna-ut.1",
    "active": true
-  },
-  {
-   "senseId": "s.lita-på.1",
-   "active": true
-  },
-  {
-   "senseId": "s.lägga-på.1",
-   "active": true
-  },
-  {
-   "senseId": "s.spärra.1",
-   "active": true
-  },
-  {
-   "senseId": "s.polisanmäla.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Paketet som aldrig kom",
+  "titleSv": "Ett sms från ”banken”",
   "paragraphs": [
-   "Naoko får ett sms: ”Ditt paket kan inte levereras. Betala 19 kronor i dag, annars skickas det tillbaka.” Hon väntar faktiskt på ett paket från Japan, så först blir hon inte misstänksam.",
-   "Men hennes man Lars läser meddelandet. – Det här är ett bluff-sms, säger han. Det kallas nätfiske. Bedragare skickar sådana meddelanden till tusentals människor för att lura dem. Titta på avsändaren. Det är ett konstigt nummer, inte ett riktigt företag.",
-   "Lars visar fler varningstecken. Meddelandet är brådskande, det har stavfel, och länken leder till en sida där hon ska skriva sitt kortnummer. Samma sak gäller mejl med en bilaga som man inte väntar på. – Ett äkta företag ber aldrig om din kod i ett sms, säger han.",
-   "Veckan efter ringer en man som utger sig för att vara från Naokos bank. Han säger att någon har tagit pengar från hennes konto och ber henne lämna ut koden från sitt BankID. Men Naoko vågar inte lita på honom. Hon lägger på och ringer själv till banken på numret som står på hennes bankkort.",
-   "Banken förklarar att det var ett försök till bedrägeri. Om hon hade lämnat ut koden, hade hon behövt spärra kortet och polisanmäla brottet direkt. Nu har ingenting hänt, men Naoko berättar om samtalet för sina vänner, så att de också kan skydda sig."
+   "Naoko får ett sms från sin ”bank”. Där står det att hennes konto är stängt och att hon måste trycka på en länk i dag. Det låter viktigt, men hon blir misstänksam. Hon har aldrig fått ett sådant sms från banken förut.",
+   "Det var ett bluff-sms. Att skicka falska mejl och sms för att få andras koder och kortnummer kallas nätfiske. Bedragare skickar samma meddelande till väldigt många människor för att lura dem. De behöver bara att några få gör som de säger.",
+   "Det finns flera varningstecken. Meddelandet säger att man måste göra något snabbt, det har ofta stavfel, och länken leder till en sida som bara ser ut som bankens. Ett riktigt företag ber aldrig om din kod i ett sms eller i ett samtal.",
+   "Ibland ringer bedragaren i stället och utger sig för att vara från banken eller polisen. Hen kan låta snäll och säker. Men du ska aldrig lämna ut en kod eller ett lösenord till någon som ringer. Lägg på och ring själv till banken på det nummer som står på bankens webbplats.",
+   "Det går också att skydda sig på andra sätt. Om kontot kräver ansiktsigenkänning eller en säkerhetsnyckel, räcker det inte att bedragaren har ditt lösenord. Hen behöver också ditt ansikte eller nyckeln. En säkerhetsnyckel kan inte heller luras av en falsk sida: den fungerar bara på den riktiga webbplatsen."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Varför blir Naoko först inte misstänksam?",
+    "promptSv": "Varför blir Naoko misstänksam?",
     "options": [
-     "Hon väntar på ett paket",
-     "Hon känner avsändaren",
-     "Lars har skickat meddelandet",
-     "Hon har redan betalat"
+     "Meddelandet har ingen länk",
+     "Hon har aldrig fått ett sådant sms från banken förut",
+     "Hennes konto är tomt",
+     "Banken ringer henne samma dag"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Hon väntar faktiskt på ett paket från Japan, så först blir hon inte misstänksam.",
-    "explanationJa": "{実際|じっさい}に{日本|にほん}からの{荷物|にもつ}を{待|ま}っているからです。"
+    "correctIndex": 1,
+    "explanationSv": "Hon har aldrig fått ett sådant sms från banken förut.",
+    "explanationJa": "ナオコは、{銀行|ぎんこう}からそんなSMSを{受|う}け{取|と}ったことが{一度|いちど}もなかったので、あやしいと{思|おも}いました。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vilket varningstecken nämner Lars?",
-    "options": [
-     "Meddelandet är brådskande",
-     "Meddelandet är på japanska",
-     "Meddelandet är mycket långt",
-     "Meddelandet kommer från banken"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Meddelandet är brådskande, det har stavfel …",
-    "explanationJa": "{急|いそ}がせる{内容|ないよう}であることが{危険|きけん}なサインの{一|ひと}つです。"
+    "statementSv": "Bedragare skickar samma meddelande till bara en eller två personer.",
+    "correct": false,
+    "explanationSv": "Bedragare skickar samma meddelande till väldigt många människor för att lura dem.",
+    "explanationJa": "{詐欺師|さぎし}は、{同|おな}じメッセージをとても{多|おお}くの{人|ひと}に{送|おく}ります。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad betyder det att mannen utger sig för att vara från banken?",
+    "promptSv": "Vilket uttryck passar? ”Mannen i telefonen … att vara polis, men han är det inte.”",
     "options": [
-     "Han arbetar verkligen på banken",
-     "Han ger banken pengar",
-     "Han går ut från banken",
-     "Han säger att han är från banken, men det är inte sant"
+     "lämnar ut",
+     "ringer till",
+     "litar på",
+     "utger sig för"
     ],
     "correctIndex": 3,
-    "explanationSv": "… en man som utger sig för att vara från Naokos bank.",
-    "explanationJa": "{本当|ほんとう}は{銀行|ぎんこう}の{人|ひと}ではないのに、そう{言|い}っているという{意味|いみ}です。"
+    "explanationSv": "Ibland ringer bedragaren i stället och utger sig för att vara från banken eller polisen.",
+    "explanationJa": "「utge sig för att vara 〜」で「〜になりすます」という{意味|いみ}です。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Naoko lämnar ut koden till mannen i telefonen.",
-    "correct": false,
-    "explanationSv": "Men Naoko vågar inte lita på honom. Hon lägger på …",
-    "explanationJa": "ナオコは{電話|でんわ}を{切|き}って、コードを{教|おし}えませんでした。"
+    "focus": "inference",
+    "statementSv": "Om någon från ”banken” ringer och ber om en kod, är det bäst att lägga på och själv ringa till banken.",
+    "correct": true,
+    "explanationSv": "Lägg på och ring själv till banken på det nummer som står på bankens webbplats.",
+    "explanationJa": "{電話|でんわ}を{切|き}って、{銀行|ぎんこう}のウェブサイトにある{番号|ばんごう}に{自分|じぶん}でかけ{直|なお}すのが{安全|あんぜん}です。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Naoko vill att hennes vänner inte ska bli lurade.",
-    "correct": true,
-    "explanationSv": "Naoko berättar om samtalet för sina vänner, så att de också kan skydda sig.",
-    "explanationJa": "{友達|ともだち}も{身|み}を{守|まも}れるように{話|はな}しています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Varningstecken på nätfiske är bland annat en brådskande ton, en okänd avsändare och krav på kod eller kortnummer. Lägg på och ring själv banken på ett nummer som du vet stämmer.",
-    "source": "Polisen (polisen.se), om bedrägerier",
-    "checked": "2026-11-19",
-    "recheck": "årligen"
+    "promptSv": "Varför skyddar en säkerhetsnyckel bra mot nätfiske?",
+    "options": [
+     "Den skickar ett sms till banken",
+     "Den byter lösenord varje dag",
+     "Den fungerar bara på den riktiga webbplatsen",
+     "Den känner igen ens ansikte"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "En säkerhetsnyckel kan inte heller luras av en falsk sida: den fungerar bara på den riktiga webbplatsen.",
+    "explanationJa": "セキュリティキーは{本物|ほんもの}のウェブサイトでしか{働|はたら}かないので、{偽|にせ}のサイトにだまされません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om bedragare på nätet och i telefon.",
+  "scenarioSv": "Ni pratar om falska sms, mejl och samtal.",
   "discussionPoints": [
    "Har du fått ett bluff-sms eller ett konstigt mejl? Vad stod det i det?",
-   "Vilka varningstecken tittar du efter?",
-   "Vad skulle du göra om någon ringde och utgav sig för att vara från din bank?",
-   "Är nätfiske vanligt i Japan också? Hur ser det ut där?"
+   "Vilka varningstecken brukar du titta efter?",
+   "Hur försöker bedragare lura människor i Japan?",
+   "Vad skulle du säga till en vän som redan har lämnat ut sin kod?"
   ]
  },
  "standard": 2

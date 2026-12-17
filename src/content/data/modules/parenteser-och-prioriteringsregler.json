@@ -1,29 +1,49 @@
 {
  "id": "m.parenteser-och-prioriteringsregler",
- "contentVersion": 7,
- "updatedAt": "2026-12-09",
- "titleSv": "Parenteser och prioriteringsregler",
- "titleJa": "かっこと{計算|けいさん}の{順序|じゅんじょ}",
- "descriptionSv": "Lär dig i vilken ordning man räknar när ett uttryck har flera räknesätt: parenteser först, sedan potenser, gånger och delat med, och sist plus och minus.",
- "descriptionJa": "いくつかの{計算|けいさん}がある{式|しき}をどの{順序|じゅんじょ}で{計算|けいさん}するかを{学|まな}びます。まずかっこ、{次|つぎ}に{累乗|るいじょう}、かけ{算|ざん}とわり{算|ざん}、{最後|さいご}にたし{算|ざん}とひき{算|ざん}です。",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Termer, parenteser och potenser",
+ "titleJa": "{項|こう}、かっこ、{累乗|るいじょう}",
+ "descriptionSv": "Lär dig känna igen olika sorters termer i ett uttryck, lägga ihop det som hör ihop och räkna i rätt ordning med parenteser och potenser.",
+ "descriptionJa": "{式|しき}の{中|なか}のいろいろな{項|こう}を{見分|みわ}け、まとめられるものをまとめて、かっこや{累乗|るいじょう}を{含|ふく}む{式|しき}を{正|ただ}しい{順序|じゅんじょ}で{計算|けいさん}できるようになります。",
  "categoryId": "R06-A01-T03",
  "tags": [
   "matematik",
   "algebra"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
   "m.termer-och-koefficienter"
  ],
  "related": [],
- "recommendedOrder": 3123,
+ "recommendedOrder": 3100.128,
  "words": [
   {
-   "senseId": "s.räkna-fel.1",
+   "senseId": "s.styckpris.1",
    "active": true
   },
   {
-   "senseId": "s.räknesätt.1",
+   "senseId": "s.variabelterm.1",
+   "active": true
+  },
+  {
+   "senseId": "s.konstantterm.1",
+   "active": true
+  },
+  {
+   "senseId": "s.förtecken.1",
+   "active": true
+  },
+  {
+   "senseId": "s.underförstådd.1",
+   "active": true
+  },
+  {
+   "senseId": "s.termer-av-samma-slag.1",
+   "active": true
+  },
+  {
+   "senseId": "s.skilja-på.1",
    "active": true
   },
   {
@@ -32,147 +52,101 @@
   },
   {
    "senseId": "s.ordningsföljd.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.potens.1",
    "active": true
-  },
-  {
-   "senseId": "s.exponent.1",
-   "active": true
-  },
-  {
-   "senseId": "s.prioriteringsregel.1",
-   "active": true
-  },
-  {
-   "senseId": "s.gå-före.2",
-   "active": true
-  },
-  {
-   "senseId": "s.prioritera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.från-vänster-till-höger.1",
-   "active": true
-  },
-  {
-   "senseId": "s.i-kvadrat.1",
-   "active": true
-  },
-  {
-   "senseId": "s.uträkning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.beräkning.1",
-   "active": false
-  },
-  {
-   "senseId": "s.huvudräkning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.miniräknare.1",
-   "active": true
-  },
-  {
-   "senseId": "s.steg-för-steg.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Två olika svar",
+  "titleSv": "Termer, parenteser och potenser",
   "paragraphs": [
-   "Yuki läser matematik på kvällarna. En kväll räknar hon och hennes granne Erik samma uppgift: 4 + 2 · 3. Yuki räknar från vänster till höger och får 18. Erik får 10. Vem har räknat fel?",
-   "Erik har rätt. När ett uttryck har flera räknesätt, måste man följa prioriteringsreglerna. Gånger och delat med går före plus och minus. Därför räknar man först 2 · 3 = 6 och sedan 4 + 6 = 10.",
-   "Ordningsföljden är: först det som står inom parentes, sedan potenser, sedan gånger och delat med, och sist plus och minus. Om man vill att 4 + 2 ska räknas först, måste man skriva en parentes: (4 + 2) · 3 = 18.",
-   "Nästa uppgift har en potens: 2 + 3². Exponenten 2 betyder att 3 ska räknas i kvadrat, alltså 3 · 3 = 9. Svaret blir 11. Yuki gör en noggrann uträkning steg för steg och skriver varje beräkning på en ny rad.",
-   "Erik är bra på huvudräkning, men Yuki kontrollerar också svaren med sin miniräknare. Den följer prioriteringsreglerna. – Man måste prioritera rätt, både i matematik och i livet, skrattar Erik."
+   "Ett algebraiskt uttryck består av termer. I uttrycket 4x + 7 är 4x en variabelterm, eftersom den har en variabel. 7 är en konstantterm, eftersom den bara är ett tal. Varje term har ett förtecken. I 5 − 2x har termen 2x förtecknet minus, så termen är −2x. Om det inte står något förtecken först, är det plus som är underförstått.",
+   "Man måste kunna skilja på termer av olika slag. Termer av samma slag har samma variabel, till exempel 2x och 5x. Dem kan man lägga ihop: 2x + 5x = 7x. Men 2x och 3y kan man inte lägga ihop till en term.",
+   "I en affär är styckpriset för en bulle 12 kronor och för en kaka 15 kronor. Om man köper x bullar och y kakor, kostar det 12x + 15y kronor. Det uttrycket kan man inte göra kortare, eftersom bullar och kakor har olika variabler.",
+   "När man räknar ut ett uttryck, är ordningsföljden viktig. Först räknar man det som står inom parentes. Sedan räknar man potenser, till exempel 3² = 3 · 3 = 9. Därefter räknar man gånger och delat med, och sist plus och minus.",
+   "Titta på 2 · (1 + 3)². Först räknar man ut parentesen: 1 + 3 = 4. Sedan räknar man potensen: 4² = 16. Sist tar man gånger 2: 2 · 16 = 32. Utan parentesen blir svaret ett annat: 2 · 1 + 3² = 2 + 9 = 11."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vilket svar fick Yuki på 4 + 2 · 3?",
+    "promptSv": "Vad är 7 i uttrycket 4x + 7?",
     "options": [
-     "10",
-     "24",
-     "18",
-     "14"
+     "En variabelterm",
+     "En koefficient",
+     "Ett förtecken",
+     "En konstantterm"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Yuki räknar från vänster till höger och får 18.",
-    "explanationJa": "{左|ひだり}から{右|みぎ}へ{計算|けいさん}して18になりました。"
+    "correctIndex": 3,
+    "explanationSv": "7 är en konstantterm, eftersom den bara är ett tal.",
+    "explanationJa": "7は{文字|もじ}を{含|ふく}まない{数|かず}だけの{項|こう}なので、{定数項|ていすうこう}です。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför räknar man 2 · 3 först i 4 + 2 · 3?",
+    "focus": "inference",
+    "promptSv": "Vad blir 3a + 4a?",
     "options": [
-     "Gånger går före plus",
-     "Man räknar alltid från vänster till höger",
-     "Det står inom parentes",
-     "Talet 3 är störst"
+     "12a",
+     "7",
+     "Det går inte att lägga ihop dem",
+     "7a"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Gånger och delat med går före plus och minus.",
-    "explanationJa": "かけ{算|ざん}はたし{算|ざん}より{先|さき}だからです。"
+    "correctIndex": 3,
+    "explanationSv": "Dem kan man lägga ihop: 2x + 5x = 7x.",
+    "explanationJa": "3aと4aは{同類項|どうるいこう}なので、まとめて7aになります。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Man räknar plus och minus före potenser.",
+    "correct": false,
+    "explanationSv": "Därefter räknar man gånger och delat med, och sist plus och minus.",
+    "explanationJa": "たし{算|ざん}とひき{算|ざん}は{最後|さいご}です。{累乗|るいじょう}はその{前|まえ}に{計算|けいさん}します。"
    },
    {
     "kind": "choice",
-    "id": "q3",
-    "focus": "usage",
-    "promptSv": "Vad blir 3 i kvadrat?",
+    "id": "q4",
+    "focus": "inference",
+    "promptSv": "Vad blir (2 + 3)²?",
     "options": [
-     "6",
-     "5",
-     "9",
-     "32"
+     "13",
+     "10",
+     "25",
+     "11"
     ],
     "correctIndex": 2,
-    "explanationSv": "Exponenten 2 betyder att 3 ska räknas i kvadrat, alltså 3 · 3 = 9.",
-    "explanationJa": "3 × 3 = 9です。"
+    "explanationSv": "Först räknar man det som står inom parentes.",
+    "explanationJa": "まずかっこの{中|なか}を{計算|けいさん}して5、それから5² = 25です。"
    },
    {
-    "kind": "truefalse",
-    "id": "q4",
-    "focus": "detail",
-    "statementSv": "I uttrycket (4 + 2) · 3 räknar man 4 + 2 först.",
-    "correct": true,
-    "explanationSv": "Om man vill att 4 + 2 ska räknas först, måste man skriva en parentes: (4 + 2) · 3 = 18.",
-    "explanationJa": "かっこの{中|なか}を{先|さき}に{計算|けいさん}します。"
-   },
-   {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Yukis miniräknare räknar alltid från vänster till höger.",
-    "correct": false,
-    "explanationSv": "Den följer prioriteringsreglerna.",
-    "explanationJa": "{電卓|でんたく}も{計算|けいさん}の{順序|じゅんじょ}の{決|き}まりに{従|したが}います。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Räkneordningen är: först parenteser, sedan potenser, sedan multiplikation och division och sist addition och subtraktion. Därför är 4 + 2 · 3 = 10 och (4 + 2) · 3 = 18.",
-    "source": "Allmän matematisk konvention för räkneordning, som den lärs ut i svenska läroböcker för grundskolan (Skolverkets kursplan i matematik: prioriteringsregler och parenteser)",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Ettan i 1x skriver man inte. Den är …”",
+    "options": [
+     "förtecken",
+     "underförstådd",
+     "styckpris",
+     "ordningsföljd"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Om det inte står något förtecken först, är det plus som är underförstått.",
+    "explanationJa": "{書|か}かなくてもわかることを「underförstådd」と{言|い}います。1xの1も{書|か}きません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att räkna i olika ordning och om huvudräkning och miniräknare.",
+  "scenarioSv": "Ni pratar om i vilken ordning man gör saker, i matematik och i vardagen.",
   "discussionPoints": [
-   "Är du bra på huvudräkning?",
-   "När använder du miniräknare i vardagen?",
-   "Har du någon gång räknat fel för att du räknade i fel ordning?",
-   "Vad är viktigast att prioritera i ditt liv just nu?"
+   "Lärde du dig en regel för ordningsföljden när man räknar i skolan i Japan?",
+   "Vilka saker i vardagen måste man göra i en bestämd ordningsföljd?",
+   "Vad är underförstått i Sverige men inte i Japan, eller tvärtom?",
+   "Jämför du styckpriset när du handlar? Hur gör du då?"
   ]
  },
  "standard": 2

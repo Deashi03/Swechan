@@ -1,14 +1,14 @@
 {
  "id": "m.mobildata",
- "contentVersion": 8,
- "updatedAt": "2026-12-03",
- "titleSv": "Mobildata",
- "titleJa": "モバイルデータ",
- "descriptionSv": "Du lär dig att tala om internet i mobilen: hur du väljer mellan kontantkort och abonnemang, hur du delar mobilens internet med datorn och vad som gäller för surfen när du reser utomlands.",
- "descriptionJa": "スマホのインターネットについて{話|はな}せるようになります。プリペイドSIMと{契約|けいやく}のどちらを{選|えら}ぶか、スマホのネットをパソコンと{分|わ}ける{方法|ほうほう}、{外国|がいこく}に{旅行|りょこう}するときのデータ{通信|つうしん}のルールがわかります。",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Mobilnät och uppkoppling",
+ "titleJa": "{携帯電話網|けいたいでんわもう}と{接続|せつぞく}",
+ "descriptionSv": "Lär dig förklara hur en mobil får kontakt med internet, vad en operatör gör och hur man betalar för att använda mobilen.",
+ "descriptionJa": "{携帯電話|けいたいでんわ}がどのようにインターネットにつながるか、{通信会社|つうしんがいしゃ}が{何|なに}をするか、そして{携帯|けいたい}を{使|つか}うためにどのようにお{金|かね}を{払|はら}うかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A01-T04",
  "tags": [
-  "datorer",
+  "mobil",
   "internet",
   "nätverk"
  ],
@@ -17,8 +17,32 @@
   "m.wi-fi-och-router"
  ],
  "related": [],
- "recommendedOrder": 3742,
+ "recommendedOrder": 3710.017,
  "words": [
+  {
+   "senseId": "s.antenn.1",
+   "active": true
+  },
+  {
+   "senseId": "s.blinka.1",
+   "active": true
+  },
+  {
+   "senseId": "s.uppkopplad.1",
+   "active": true
+  },
+  {
+   "senseId": "s.koppla-upp-sig.1",
+   "active": true
+  },
+  {
+   "senseId": "s.lösenord.1",
+   "active": true
+  },
+  {
+   "senseId": "s.uppkoppling.1",
+   "active": true
+  },
   {
    "senseId": "s.mobilnät.1",
    "active": true
@@ -34,142 +58,90 @@
   {
    "senseId": "s.kontantkort.1",
    "active": true
-  },
-  {
-   "senseId": "s.simkort.1",
-   "active": true
-  },
-  {
-   "senseId": "s.surf.1",
-   "active": true
-  },
-  {
-   "senseId": "s.obegränsad.1",
-   "active": true
-  },
-  {
-   "senseId": "s.förbrukning.1",
-   "active": false
-  },
-  {
-   "senseId": "s.slå-av.1",
-   "active": true
-  },
-  {
-   "senseId": "s.surfzon.1",
-   "active": true
-  },
-  {
-   "senseId": "s.flygplansläge.1",
-   "active": true
-  },
-  {
-   "senseId": "s.utomlands.1",
-   "active": true
-  },
-  {
-   "senseId": "s.roaming.1",
-   "active": false
-  },
-  {
-   "senseId": "s.faktura.1",
-   "active": true
-  },
-  {
-   "senseId": "s.mobilt-bredband.1",
-   "active": false
   }
  ],
  "reading": {
-  "titleSv": "Mobilen utan wifi",
+  "titleSv": "Mobilen och nätet",
   "paragraphs": [
-   "Hiroshi studerar i Uppsala sedan i höstas. Den första veckan köpte han ett kontantkort i en mataffär. Han satte in det nya simkortet i mobilen och kunde genast använda mobildata.",
-   "Men surfen tog slut redan efter två veckor, eftersom han tittade på filmer på bussen varje dag. Därför bytte han till ett abonnemang med obegränsad surf. Han valde en operatör som hans klasskamrater rekommenderade.",
-   "Mobilnätet är bra i Uppsala. Ibland behöver Hiroshi jobba på datorn när det inte finns något wifi. Då slår han på surfzonen i mobilen, och datorn kopplar upp sig genom mobilen. Det fungerar bra, men förbrukningen blir hög.",
-   "I juli reser Hiroshi först till Berlin. Inom EU kostar roaming oftast inget extra, så där kan han använda mobilen som hemma. Sedan flyger han hem till Japan. När planet lyfter sätter han mobilen i flygplansläge. Utomlands, utanför EU, kan mobildata bli mycket dyrt, så när han landar i Tokyo måste han slå av mobildatan. Han vill inte få en hög faktura.",
-   "I augusti hälsar Hiroshi på sin vän Elsa i hennes familjs sommarstuga. Där finns ingen fiber. I stället har familjen mobilt bredband: en liten router med ett simkort i."
+   "En mobil kan ringa och använda internet nästan överallt. Det beror på mobilnätet, som består av tusentals antenner högt upp på hus och torn. Mobilen skickar och tar emot signaler genom luften till den närmaste antennen. I en stor stad står antennerna nära varandra, men ute på landet kan det vara långt mellan dem.",
+   "För att få använda mobilnätet behöver man en operatör. Det är ett företag som tar betalt för samtal och internet i mobilen. Många väljer ett abonnemang. Då betalar man varje månad. Andra köper ett kontantkort. Då betalar man i förväg, och när pengarna är slut måste man fylla på kortet. Ett kontantkort passar bra för den som bara är i landet en kort tid.",
+   "När mobilen har kontakt med internet är den uppkopplad. Uppkopplingen kan vara bra eller dålig. Under jorden eller inne i ett stort hus blir den ofta sämre, eftersom signalerna inte går lika lätt genom väggar och berg.",
+   "Hemma brukar man koppla upp sig på wifi i stället. Då behöver mobilen ett lösenord. Det står ofta på en lapp under routern. Lösenordet finns för att inte vem som helst ska kunna använda nätverket.",
+   "Om något är fel med routern kan man titta på lamporna. När en lampa lyser grönt fungerar allt. Om en lampa blinkar, alltså går på och av snabbt, kan det betyda att routern söker kontakt med internet."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Var köpte Hiroshi sitt kontantkort?",
+    "promptSv": "Var sitter antennerna i mobilnätet?",
     "options": [
-     "På flygplatsen",
-     "På nätet",
-     "I en mataffär",
-     "I Berlin"
+     "Inne i varje mobil",
+     "Under jorden",
+     "Högt upp på hus och torn",
+     "I routern"
     ],
     "correctIndex": 2,
-    "explanationSv": "Den första veckan köpte han ett kontantkort i en mataffär.",
-    "explanationJa": "{最初|さいしょ}の{週|しゅう}に、スーパーでプリペイドSIMを{買|か}いました。"
+    "explanationSv": "Det beror på mobilnätet, som består av tusentals antenner högt upp på hus och torn.",
+    "explanationJa": "{携帯電話網|けいたいでんわもう}は、{建物|たてもの}や{塔|とう}の{高|たか}いところにある{何千|なんぜん}ものアンテナでできています。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför bytte Hiroshi till ett abonnemang?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Jag betalar i förväg, så jag har ett …”",
     "options": [
-     "Kontantkortet gick sönder",
-     "Han flyttade till Berlin",
-     "Mobilnätet var dåligt",
-     "Surfen tog slut för snabbt"
+     "abonnemang",
+     "kontantkort",
+     "lösenord",
+     "mobilnät"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Men surfen tog slut redan efter två veckor …",
-    "explanationJa": "データ{通信量|つうしんりょう}が{二週間|にしゅうかん}でなくなってしまったからです。"
+    "correctIndex": 1,
+    "explanationSv": "Då betalar man i förväg, och när pengarna är slut måste man fylla på kortet.",
+    "explanationJa": "プリペイドSIMは{前払|まえばら}いで、お{金|かね}がなくなったらチャージします。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
-    "focus": "usage",
-    "promptSv": "Vad gör Hiroshi när han slår på surfzonen?",
-    "options": [
-     "Han stänger av mobilen",
-     "Han ringer till operatören",
-     "Han köper mer surf",
-     "Han delar mobildatan med datorn"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Då slår han på surfzonen i mobilen, och datorn kopplar upp sig genom mobilen.",
-    "explanationJa": "スマホのモバイルデータを、パソコンと{分|わ}け{合|あ}います。"
+    "focus": "detail",
+    "statementSv": "Med ett abonnemang betalar man varje månad.",
+    "correct": true,
+    "explanationSv": "Då betalar man varje månad.",
+    "explanationJa": "{契約|けいやく}（abonnemang）では{毎月|まいつき}{払|はら}います。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Inom EU kostar roaming oftast mycket extra.",
+    "focus": "inference",
+    "statementSv": "En lampa som blinkar på routern betyder alltid att allt fungerar.",
     "correct": false,
-    "explanationSv": "Inom EU kostar roaming oftast inget extra …",
-    "explanationJa": "EUの{中|なか}では、ふつう{追加料金|ついかりょうきん}はかかりません。"
+    "explanationSv": "Om en lampa blinkar, alltså går på och av snabbt, kan det betyda att routern söker kontakt med internet.",
+    "explanationJa": "ランプが{点滅|てんめつ}しているときは、ルーターがインターネットとの{接続|せつぞく}を{探|さが}していることがあります。{全部|ぜんぶ}うまくいっているのは、{緑|みどり}に{光|ひか}っているときです。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Elsas familj har ingen fiber i sommarstugan.",
-    "correct": true,
-    "explanationSv": "Där finns ingen fiber. I stället har familjen mobilt bredband …",
-    "explanationJa": "{別荘|べっそう}には{光回線|ひかりかいせん}がないので、モバイルブロードバンドを{使|つか}っています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Inom EU/EES betalar man för samtal, sms och surf som hemma (”Roam like at home”), men operatören får begränsa hur mycket surf som ingår. Utanför EU kan priserna vara mycket högre.",
-    "source": "EU:s roamingförordning (EU) 2022/612; Konsumenternas.se",
-    "checked": "2026-11-19",
-    "recheck": "årligen"
+    "promptSv": "Varför blir uppkopplingen ofta sämre under jorden?",
+    "options": [
+     "Det finns inget lösenord där",
+     "Signalerna går inte lätt genom berg",
+     "Operatören stänger av nätet",
+     "Mobilen blir för kall"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Under jorden eller inne i ett stort hus blir den ofta sämre, eftersom signalerna inte går lika lätt genom väggar och berg.",
+    "explanationJa": "{信号|しんごう}は{壁|かべ}や{岩|いわ}を{通|とお}りにくいので、{地下|ちか}では{接続|せつぞく}が{悪|わる}くなりがちです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om mobilen och mobildata.",
+  "scenarioSv": "Ni pratar om mobiler: vilket abonnemang ni har, var uppkopplingen är dålig och hur man skaffar mobil i ett nytt land.",
   "discussionPoints": [
-   "Har du kontantkort eller abonnemang?",
-   "Hur mycket surf använder du varje månad?",
-   "Har du någon gång fått en hög faktura efter en resa?",
-   "Använder du surfzonen i mobilen? När?"
+   "Har du abonnemang eller kontantkort? Varför valde du det?",
+   "Var brukar din uppkoppling vara dålig?",
+   "Vad skulle du råda en vän att göra den första veckan i Sverige för att få en fungerande mobil?",
+   "Hur ofta byter du lösenord, och hur kommer du ihåg dem?"
   ]
  },
  "standard": 2

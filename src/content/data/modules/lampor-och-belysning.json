@@ -1,7 +1,7 @@
 {
  "id": "m.lampor-och-belysning",
- "contentVersion": 4,
- "updatedAt": "2026-11-26",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-13",
  "titleSv": "Lampor och belysning",
  "titleJa": "ランプと{照明|しょうめい}",
  "descriptionSv": "Lär dig prata om ljuset hemma, olika lampor och hur man gör det ljust eller mysigt en mörk kväll.",
@@ -10,27 +10,19 @@
  "tags": [
   "hemmet"
  ],
- "level": "A2",
+ "level": "B1",
  "prerequisites": [
-  "m.forvaring-och-hyllor"
+  "m.brandsakert-hemma"
  ],
  "related": [],
- "recommendedOrder": 212,
+ "recommendedOrder": 200.027,
  "words": [
   {
    "senseId": "s.belysning.1",
    "active": true
   },
   {
-   "senseId": "s.tända.1",
-   "active": true
-  },
-  {
    "senseId": "s.släcka.2",
-   "active": true
-  },
-  {
-   "senseId": "s.strömbrytare.1",
    "active": true
   },
   {
@@ -39,7 +31,7 @@
   },
   {
    "senseId": "s.golvlampa.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.bordslampa.1",
@@ -47,10 +39,6 @@
   },
   {
    "senseId": "s.lampskärm.1",
-   "active": false
-  },
-  {
-   "senseId": "s.glödlampa.1",
    "active": true
   },
   {
@@ -58,108 +46,99 @@
    "active": true
   },
   {
-   "senseId": "s.dimmer.1",
-   "active": false
-  },
-  {
-   "senseId": "s.lysa.1",
-   "active": true
-  },
-  {
-   "senseId": "s.stearinljus.1",
-   "active": true
-  },
-  {
    "senseId": "s.ljusstake.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.mysbelysning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.övervåning.1",
    "active": true
   }
  ],
  "reading": {
   "titleSv": "Ljus i mörkret",
   "paragraphs": [
-   "I november blir det mörkt redan klockan fyra i Sverige. Därför är belysningen hemma mycket viktig.",
-   "I det nya huset har vardagsrummet bara en taklampa. ”Den lyser för starkt. Det är inte mysigt”, säger Aiko.",
-   "De köper en golvlampa till hörnan och en bordslampa med en lampskärm av papper. De sätter också in en dimmer, så att de kan ha svagt ljus på kvällen.",
-   "Lampan i hallen fungerar inte. Erik byter glödlampan, men den lyser ändå inte. Till slut ser han att sladden inte sitter i väggen.",
-   "På kvällen tänder Aiko stearinljus i en ljusstake på matbordet. ”Mysbelysning”, säger Erik. ”Det har alla svenskar på vintern.”",
-   "När de går och lägger sig släcker de alla lampor. Strömbrytaren sitter bredvid dörren."
+   "I november blir det mörkt tidigt på eftermiddagen i Sverige. Därför är belysningen hemma mycket viktig. Lena och Per har just flyttat till ett gammalt hus med två våningar.",
+   "I vardagsrummet finns bara en taklampa. – Den lyser för starkt, säger Lena. Det känns som på ett kontor. De köper en golvlampa till hörnet och en bordslampa med en lampskärm av papper. Nu blir ljuset mjukare.",
+   "Uppe på övervåningen ligger sovrummen. Där fungerar inte lampan i taket. Per tittar länge på den, men till slut ser han att sladden till lampan inte sitter i väggen.",
+   "På kvällen ställer Lena fram en ljusstake med fem levande ljus på matbordet. – Mysbelysning, säger Per och ler. Det har nästan alla svenskar på vintern.",
+   "När de går och lägger sig släcker de alla lampor i vardagsrummet och köket. Men ljusen på bordet släcker Lena först, så att inget börjar brinna."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför är belysningen viktig i Sverige på vintern?",
+    "focus": "inference",
+    "promptSv": "Varför är belysningen viktig hemma i november?",
     "options": [
-     "Lampor är billiga.",
-     "Det blir mörkt redan klockan fyra.",
-     "Det är varmt ute.",
-     "Solen lyser hela natten."
+     "Det är kallt ute.",
+     "Det blir mörkt tidigt.",
+     "Lampor är billiga då.",
+     "Lena och Per har nya lampor."
     ],
     "correctIndex": 1,
-    "explanationSv": "I november blir det mörkt redan klockan fyra.",
-    "explanationJa": "11{月|がつ}は4{時|じ}にはもう{暗|くら}くなるからです。"
+    "explanationSv": "I november blir det mörkt tidigt på eftermiddagen i Sverige.",
+    "explanationJa": "11{月|がつ}のスウェーデンは{午後|ごご}の{早|はや}い{時間|じかん}に{暗|くら}くなるからです。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad tycker Aiko om taklampan?",
+    "promptSv": "Vad tycker Lena om taklampan?",
     "options": [
-     "Den är för svag.",
-     "Den är trasig.",
-     "Den är för dyr.",
+     "Den är för liten.",
+     "Den lyser för svagt.",
+     "Den är gammal och ful.",
      "Den lyser för starkt."
     ],
     "correctIndex": 3,
-    "explanationSv": "Aiko säger att taklampan lyser för starkt.",
-    "explanationJa": "{明|あか}るすぎると{言|い}っています。"
+    "explanationSv": "– Den lyser för starkt, säger Lena.",
+    "explanationJa": "レーナは{天井|てんじょう}の{照明|しょうめい}が{明|あか}るすぎると{言|い}っています。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "Lampan i hallen fungerade inte för att glödlampan var trasig.",
+    "statementSv": "Lampan på övervåningen fungerade inte, eftersom den var trasig.",
     "correct": false,
-    "explanationSv": "Sladden satt inte i väggen.",
-    "explanationJa": "コードがコンセントに{入|はい}っていなかったからです。"
+    "explanationSv": "Per tittar länge på den, men till slut ser han att sladden till lampan inte sitter i väggen.",
+    "explanationJa": "ランプは{壊|こわ}れていませんでした。コードが{壁|かべ}につながっていなかったのです。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "promptSv": "Var tänder Aiko stearinljus?",
+    "focus": "usage",
+    "promptSv": "Vad är en ljusstake?",
     "options": [
-     "I en ljusstake på matbordet",
-     "I hallen",
-     "På balkongen",
-     "I sovrummet"
+     "En sak som man ställer levande ljus i",
+     "En lampa som hänger i taket",
+     "En hög lampa på golvet",
+     "Det som sitter runt en lampa"
     ],
     "correctIndex": 0,
-    "explanationSv": "Hon tänder stearinljus i en ljusstake på matbordet.",
-    "explanationJa": "ダイニングテーブルのろうそく{立|た}てに{灯|とも}します。"
+    "explanationSv": "På kvällen ställer Lena fram en ljusstake med fem levande ljus på matbordet.",
+    "explanationJa": "「ljusstake」はろうそくを{立|た}てるものです。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Mysbelysning är vanligt i Sverige på vintern.",
+    "statementSv": "Lena är försiktig med de levande ljusen.",
     "correct": true,
-    "explanationSv": "Erik säger att alla svenskar har det på vintern.",
-    "explanationJa": "{冬|ふゆ}にはみんなくつろぎの{照明|しょうめい}を{使|つか}うと{言|い}っています。"
+    "explanationSv": "Men ljusen på bordet släcker Lena först, så att inget börjar brinna.",
+    "explanationJa": "{火事|かじ}にならないように、レーナはまずろうそくを{消|け}します。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om ljus och lampor hemma: vilka lampor du har, mörka svenska vintrar, stearinljus och vad som är mysig belysning.",
+  "scenarioSv": "Ni pratar om ljus och lampor hemma: vilka lampor du har, mörka svenska vintrar, levande ljus och vad som är mysig belysning.",
   "discussionPoints": [
    "Vilka lampor har du hemma?",
    "Hur ser belysningen ut i ett vanligt japanskt hem?",
-   "Tänder du stearinljus? När?",
+   "Tänder du levande ljus? När?",
    "Hur påverkar mörkret på vintern dig?"
   ]
  },

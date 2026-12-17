@@ -1,0 +1,146 @@
+{
+ "id": "m.beskriva-symtom-i-telefon",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Beskriva symtom i telefon",
+ "titleJa": "{電話|でんわ}で{症状|しょうじょう}を{説明|せつめい}する",
+ "descriptionSv": "Lär dig beskriva när besvären började, hur de ändras och var det gör ont, när du ringer vården.",
+ "descriptionJa": "{医療機関|いりょうきかん}に{電話|でんわ}するとき、{症状|しょうじょう}がいつ{始|はじ}まり、どう{変|か}わり、どこが{痛|いた}いかを{説明|せつめい}できるようになります。",
+ "categoryId": "R02-A02-T06",
+ "tags": [
+  "hälsa",
+  "vården"
+ ],
+ "level": "B2",
+ "prerequisites": [],
+ "related": [],
+ "recommendedOrder": 800.036,
+ "words": [
+  {
+   "senseId": "s.förebyggande.1",
+   "active": true
+  },
+  {
+   "senseId": "s.symtom.1",
+   "active": true
+  },
+  {
+   "senseId": "s.besvär.1",
+   "active": true
+  },
+  {
+   "senseId": "s.smyga-sig-på.1",
+   "active": true
+  },
+  {
+   "senseId": "s.komma-och-gå.1",
+   "active": true
+  },
+  {
+   "senseId": "s.avta.1",
+   "active": true
+  },
+  {
+   "senseId": "s.förvärras.1",
+   "active": true
+  },
+  {
+   "senseId": "s.utstrålande.1",
+   "active": true
+  },
+  {
+   "senseId": "s.intensitet.1",
+   "active": true
+  },
+  {
+   "senseId": "s.fluor.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Ett samtal till 1177",
+  "paragraphs": [
+   "Kenji har haft ont i ryggen i en vecka. En kväll ringer han 1177 för att få råd. Hans fru Yuki sitter bredvid och lyssnar.",
+   "– Hej, vilka symtom har du? frågar sjuksköterskan. – Jag har besvär med ryggen, säger Kenji. – När började det? – Det kom inte plötsligt. Det smög sig på, och sedan har det gradvis blivit värre.",
+   "– Kommer och går det, eller gör det ont hela tiden? – Det gör ont hela tiden. Och det är utstrålande, från ryggen ner i vänster ben.",
+   "– Hur hög är intensiteten, från noll till tio? – Ungefär sex. Men det avtar lite när jag ligger ner.",
+   "– Vila, gå korta promenader och använd värme. Om det förvärras ska du ringa igen eller träffa en läkare, säger sjuksköterskan.",
+   "Efter samtalet säger Yuki: – Du sitter för mycket vid datorn. Vi borde börja träna tillsammans. Det är förebyggande. Kenji skrattar: – Ja, och jag borstar tänderna med fluor varje kväll. Det är också förebyggande!"
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Hur länge har Kenji haft ont i ryggen?",
+    "options": [
+     "I en dag",
+     "I en vecka",
+     "I en månad",
+     "I ett år"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Kenji har haft ont i ryggen i en vecka.",
+    "explanationJa": "ケンジは1{週間|しゅうかん}{前|まえ}から{背中|せなか}が{痛|いた}いです。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "usage",
+    "promptSv": "Kenji säger att det ”smög sig på”. Vad betyder det?",
+    "options": [
+     "Det kom plötsligt",
+     "Det kom långsamt, så att han inte märkte det först",
+     "Det har gått över",
+     "Det gör bara ont på natten"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Det smög sig på, och sedan har det gradvis blivit värre.",
+    "explanationJa": "「smyga sig på」は、{最初|さいしょ}は{気|き}づかないほどゆっくり{始|はじ}まることです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Det gör bara ont ibland i Kenjis rygg.",
+    "correct": false,
+    "explanationSv": "– Det gör ont hela tiden.",
+    "explanationJa": "ケンジの{背中|せなか}はずっと{痛|いた}いです。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "detail",
+    "promptSv": "När avtar det lite?",
+    "options": [
+     "När han går",
+     "När han sitter vid datorn",
+     "När han äter",
+     "När han ligger ner"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Men det avtar lite när jag ligger ner.",
+    "explanationJa": "{横|よこ}になると{少|すこ}し{痛|いた}みがおさまります。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "inference",
+    "statementSv": "Sjuksköterskan tycker att Kenji måste åka till sjukhuset i kväll.",
+    "correct": false,
+    "explanationSv": "– Vila, gå korta promenader och använd värme.",
+    "explanationJa": "{看護師|かんごし}は{休|やす}んで{散歩|さんぽ}をし、{温|あたた}めるようにと{言|い}っています。すぐに{病院|びょういん}へ{行|い}く{必要|ひつよう}はありません。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni övar på att beskriva symtom för vården.",
+  "discussionPoints": [
+   "Hur skulle du berätta för en sjuksköterska att du har ont i huvudet?",
+   "När räcker det att vila hemma, och när behöver man träffa en läkare?",
+   "Finns det något som liknar 1177 i Japan?",
+   "Vad gör du för att förebygga sjukdomar?"
+  ]
+ },
+ "standard": 2
+}

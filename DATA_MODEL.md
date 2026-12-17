@@ -43,17 +43,19 @@ Varje modul har `contentVersion` och `updatedAt`. Användarens `ModuleProgress.c
 
 ## Planeringskatalog (0.4)
 
-`planning/catalog/swechan-catalog.v1.json` – produktägarens auktoritativa planeringsdata (ändras inte av appen):
+`planning/catalog/swechan-catalog.v2.json` – produktägarens auktoritativa planeringsdata (ändras inte av appen):
 
 ```
 CatalogCategory  catalogCategoryId (R01 · R01-A01 · R01-A01-T01), parentCatalogCategoryId, titleSv, titleJa (null = ej granskad)
 CatalogModule    catalogId (SWC-XXX-nn-nn-nn), catalogCategoryId (alltid en ämnesgrupp), titleSv, titleJa, status planned|published, targetWordCount 15–20
 ```
-8 rotområden → 48 underområden → 288 ämnesgrupper → 2 016 moduler (7 per ämnesgrupp). En planerad post har inga ord, texter eller övningar och kan aldrig startas.
+8 rotområden → 49 underområden → 298 ämnesgrupper → 2 044 moduler (7 per ämnesgrupp; de sex grupperna T07 från etapp 6 har inga katalogposter, bara placerade tiomoduler). Version 2 (2026-12-12) lade till Studiesvenska (R08-A07) med fyra ämnesgrupper och 28 tiomoduler (`targetWordCount` 10). En planerad post har inga ord, texter eller övningar och kan aldrig startas.
 
 `src/content/data/catalog/publishedMapping.json` – appens koppling till publicerade lektioner:
 - `links`: verifierad 1:1 `catalogId` ⇔ `moduleId` med `verifiedBy` (0.4: de tre matlagningsmodulerna; 0.5: 105 kopplingar). Den publicerade lektionen ersätter då den planerade posten i ämnesgruppens meny.
 - `compatibilityPlacements`: publicerad `m.*`-modul som visas i en katalogkategori utan att påstå ett `catalogId`; `overlapsCatalogIds` anger ämnesöverlapp (inte likvärdighet). Från 0.5 måste kategorin vara en ämnesgrupp (utan underkategorier).
+- `mergedEntries` (1.9, etapp 6): katalogposter som aldrig får en egen lektion, eftersom orden lärs ut i en annan publicerad modul (`intoModuleId`) – Grundkursens tiomoduler. Posten behåller sitt ID men visas inte i menyerna eller sökningen, och får inte samtidigt ha en koppling.
+- **Hänvisningar** (`src/content/data/moduleAliases.json`, 1.9): gamla modul-ID:n som gick upp i en tiomodul. Ett ID tas aldrig bort och återanvänds aldrig. Appen läser ett gammalt ID i en länk eller i Min kö som den nya modulen (`content/moduleAliases.ts`); sparade data skrivs inte om, så Dexie-versionen är oförändrad (4). Progression under ett gammalt ID ligger kvar, och orden har redan sina repetitionskort. Ett återanvänt ID (175 av Grundkursens tiomoduler) får en ny `contentVersion`, som vid andra innehållsändringar.
 
 0.5 ändrar inte användardata (Dexie-versionen är oförändrad).
 
@@ -61,7 +63,7 @@ CatalogModule    catalogId (SWC-XXX-nn-nn-nn), catalogCategoryId (alltid en ämn
 
 **Rörliga illustrationer (kvalitetsplanen A5):** `animated: true` på en illustration betyder att motivet innehåller CSS-rörelse (`moving()` i `src/ui/wordArt/kit.ts`). Grundläget är affischbilden; rörelsen spelas bara i ordintroduktionen och aldrig med "minska rörelse".
 
-**Visualiseringsplan (0.12):** `src/content/data/images/visualPlan.json` – `{ plan: { [senseId]: { kind: animation|scene|symbol|none, by: heuristic|manual, status?: manual, waiver?: string } } }`. `status: manual` (A5) = två testomgångar underkända, bilden görs för hand i det manuella spåret; det är enda stället där ett saknat ord bokförs. `waiver` = skäl till att ordet får en stillbild fast planen säger animation. Ett modulord får aldrig ha `kind: none`. Anger vilken sorts bild varje betydelse ska få (handling → animation, konkret sak → scen, abstrakt ord/känsla/egenskap/idiom → symbolisk scen med japansk glosa som aldrig används i bildövningar, funktionsord → ingen). `heuristic` = AI-utkast från `npm run visuals:plan`; `manual` = granskad. Validatorn kräver en rad för varje modulord. Läses bara av verktyg (`content/visualPlan.ts`), inte av appen.
+**Visualiseringsplan (0.12):** `src/content/data/images/visualPlan.json` – `{ plan: { [senseId]: { kind: animation|scene|symbol|text|none, by: heuristic|manual, status?: manual, waiver?: string } } }`. `status: manual` (A5) = två testomgångar underkända, bilden görs för hand i det manuella spåret; det är enda stället där ett saknat ord bokförs. `waiver` = skäl till att ordet får en stillbild fast planen säger animation. Ett modulord får aldrig ha `kind: none`. Anger vilken sorts bild varje betydelse ska få (handling → animation, konkret sak → scen, abstrakt ord/känsla/egenskap/idiom → symbolisk scen med japansk glosa som aldrig används i bildövningar, funktionsord → ingen). `text` (1.8) = textord: ett funktionsord eller fast uttryck (inte substantiv, verb eller adjektiv) som i stället för bild har en förklaring på svenska och japanska och minst två exempel; det får ingen bild. `heuristic` = AI-utkast från `npm run visuals:plan`; `manual` = granskad. Validatorn kräver en rad för varje modulord. Läses bara av verktyg (`content/visualPlan.ts`), inte av appen.
 
 Båda filerna är innehåll, inte användardata; ingen Dexie-version behövs. Innehåll, inte användardata. Nya `exerciseType`-värden i svarshistoriken: `image_choice`, `image_pick` (fältet är redan en fri sträng i schema och säkerhetskopia, så ingen migrering behövs). Illustrationerna är kod (`src/ui/art/`) och lagras inte.
 

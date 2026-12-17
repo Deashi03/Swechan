@@ -1,45 +1,30 @@
 {
  "id": "m.satta-pa-och-stanga-av",
- "contentVersion": 7,
- "updatedAt": "2026-12-03",
- "titleSv": "Sätta på och stänga av",
- "titleJa": "つけることと{消|け}すこと",
- "descriptionSv": "Lär dig prata om el och apparater hemma, hur du startar och stänger av dem, gör ljudet högre eller lägre och laddar mobilen.",
- "descriptionJa": "{家|いえ}の{電気|でんき}や{家電|かでん}について、つけたり{消|け}したり、{音|おと}を{大|おお}きくしたり{小|ちい}さくしたり、{携帯|けいたい}を{充電|じゅうでん}したりする{話|はな}し{方|かた}を{学|まな}びます。",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Knappar, ljud och kontakter",
+ "titleJa": "ボタン・{音|おと}・プラグ",
+ "descriptionSv": "Lär dig prata om att sätta på apparater och ändra ljudet, och säga när en plan tar längre tid eller inte blir av.",
+ "descriptionJa": "{家電|かでん}をつけたり{音|おと}を{調整|ちょうせい}したりすることについて{話|はな}し、{予定|よてい}が{長引|ながび}いたり{中止|ちゅうし}になったりするときに{伝|つた}えられるようになります。",
  "categoryId": "R01-A04-T04",
  "tags": [
-  "vardag",
-  "verb"
+  "hem",
+  "teknik",
+  "apparater"
  ],
- "level": "A2",
+ "level": "B1",
  "prerequisites": [
-  "m.ta-fram-och-lagga-undan"
+  "m.antal-och-ordningstal"
  ],
  "related": [],
- "recommendedOrder": 424,
+ "recommendedOrder": 400.178,
  "words": [
   {
    "senseId": "s.sätta-på.1",
    "active": true
   },
   {
-   "senseId": "s.stänga-av.1",
-   "active": true
-  },
-  {
-   "senseId": "s.slå-på.1",
-   "active": true
-  },
-  {
-   "senseId": "s.slå-av.1",
-   "active": true
-  },
-  {
    "senseId": "s.volym.1",
-   "active": true
-  },
-  {
-   "senseId": "s.skruva-upp.1",
    "active": true
   },
   {
@@ -67,101 +52,96 @@
    "active": true
   },
   {
-   "senseId": "s.dra-ur.1",
+   "senseId": "s.dra-ut-på-tiden.1",
    "active": true
   },
   {
-   "senseId": "s.ladda.1",
-   "active": true
-  },
-  {
-   "senseId": "s.laddare.1",
+   "senseId": "s.bli-av.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Allt på samtidigt",
+  "titleSv": "Filmkvällen",
   "paragraphs": [
-   "När Erik kommer hem är alla lampor tända, tv:n och radion är på, och datorn står på. ”Varför är allt på?” frågar han.",
-   "Leo hittar inte fjärrkontrollen, så han kan inte stänga av tv:n. Han får trycka på knappen på själva tv:n.",
-   "Mia lyssnar på musik. ”Skruva ner volymen!” säger Erik. Hon skruvar ner den lite, men sedan vill hon skruva upp den igen.",
-   "Erik går runt och slår av lamporna. ”Den som går ut ur ett rum ska slå av ljuset, och slå på det bara när man behöver”, säger han.",
-   "Aikos mobil är nästan död. Hon måste ladda den. ”Var är min laddare?” Hon ska sätta i kontakten, men uttaget är fullt. Hon får dra ur kontakten till brödrosten först.",
-   "På kvällen har alla mobilen på ljudlöst. Bara Erik vill sätta på radion en stund innan han somnar."
+   "Elin och Jonas har bjudit hem några vänner på film på fredag. Men på fredag eftermiddag skickar Simon ett meddelande: ”Mötet på jobbet drar ut på tiden. Kommer filmkvällen att bli av ändå?” – Ja, vi väntar på dig, svarar Elin.",
+   "Klockan åtta är alla där. Jonas vill sätta på tv:n, men ingenting händer. Han trycker på knappen igen och igen. – Kontakten sitter inte i, säger Simon och pekar bakom tv:n. Jonas sätter i den, och nu fungerar det.",
+   "Men var är fjärrkontrollen? Alla letar. Till slut hittar Elin den i soffan, under en kudde.",
+   "Filmen börjar, och volymen är mycket hög. – Skruva ner lite, säger Elin. Grannarna har ett litet barn som sover. Jonas skruvar ner ljudet.",
+   "Mitt i filmen ringer en mobil högt. Alla tittar på Simon. – Förlåt! säger han och ställer den på ljudlöst. – Nu får alla ha mobilen på ljudlöst, säger Jonas och skrattar."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad är på när Erik kommer hem?",
+    "promptSv": "Varför är Simon sen?",
     "options": [
-     "Bara tv:n",
-     "Lamporna, tv:n, radion och datorn",
-     "Ingenting",
-     "Bara lamporna"
+     "Han har missat bussen.",
+     "Han är sjuk.",
+     "Han har glömt filmkvällen.",
+     "Mötet på jobbet tar längre tid än han trodde."
     ],
-    "correctIndex": 1,
-    "explanationSv": "Alla lampor är tända, tv:n och radion är på, och datorn står på.",
-    "explanationJa": "{電気|でんき}、テレビ、ラジオ、パソコンです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför kan Leo inte stänga av tv:n med fjärrkontrollen?",
-    "options": [
-     "Den är trasig.",
-     "Han hittar inte fjärrkontrollen.",
-     "Den har inget batteri.",
-     "Mia har den."
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Leo hittar inte fjärrkontrollen.",
-    "explanationJa": "リモコンが{見|み}つからないからです。"
+    "correctIndex": 3,
+    "explanationSv": "”Mötet på jobbet drar ut på tiden.",
+    "explanationJa": "{会議|かいぎ}が{長引|ながび}いているので、シモンは{遅|おく}れます。"
    },
    {
     "kind": "truefalse",
+    "id": "q2",
+    "focus": "usage",
+    "statementSv": "Elin svarar att filmkvällen inte blir av.",
+    "correct": false,
+    "explanationSv": "– Ja, vi väntar på dig, svarar Elin.",
+    "explanationJa": "エリンは「{待|ま}っているよ」と{答|こた}えています。{映画|えいが}の{夜|よる}は{予定|よてい}どおり{行|おこな}われます。"
+   },
+   {
+    "kind": "choice",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "Mia vill ha låg volym.",
-    "correct": false,
-    "explanationSv": "Sedan vill hon skruva upp den igen.",
-    "explanationJa": "また{音量|おんりょう}を{上|あ}げたいです。"
+    "promptSv": "Varför fungerar inte tv:n först?",
+    "options": [
+     "Fjärrkontrollen är trasig.",
+     "Kontakten sitter inte i.",
+     "Volymen är för hög.",
+     "Det finns ingen el i huset."
+    ],
+    "correctIndex": 1,
+    "explanationSv": "– Kontakten sitter inte i, säger Simon och pekar bakom tv:n.",
+    "explanationJa": "プラグがコンセントに{差|さ}さっていなかったからです。"
    },
    {
     "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "promptSv": "Vad måste Aiko göra innan hon kan ladda mobilen?",
+    "promptSv": "Var hittar Elin fjärrkontrollen?",
     "options": [
-     "Dra ur kontakten till brödrosten",
-     "Köpa en ny laddare",
-     "Slå på lampan",
-     "Stänga av datorn"
+     "I soffan",
+     "Bakom tv:n",
+     "I köket",
+     "I Simons jacka"
     ],
     "correctIndex": 0,
-    "explanationSv": "Hon får dra ur kontakten till brödrosten först.",
-    "explanationJa": "トースターのプラグを{抜|ぬ}きます。"
+    "explanationSv": "Till slut hittar Elin den i soffan, under en kudde.",
+    "explanationJa": "リモコンはソファのクッションの{下|した}にありました。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Erik vill spara el.",
+    "statementSv": "Elin vill inte att grannarnas barn ska vakna.",
     "correct": true,
-    "explanationSv": "Erik går runt och slår av lamporna.",
-    "explanationJa": "{電気|でんき}を{消|け}して{回|まわ}ります。"
+    "explanationSv": "Grannarna har ett litet barn som sover.",
+    "explanationJa": "{隣|となり}の{家|いえ}の{小|ちい}さな{子|こ}どもが{寝|ね}ているので、エリンは{音|おと}を{小|ちい}さくしてほしいのです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att sätta på och stänga av saker hemma: lampor, tv, mobil och laddare.",
+  "scenarioSv": "Ni pratar om tv, ljud och mobiler hemma, och om planer som inte går som man tänkt.",
   "discussionPoints": [
-   "Vad sätter du på först när du kommer hem?",
-   "Stänger du av mobilen på natten?",
-   "Har du ofta problem med laddare?",
-   "Hur sparar du el hemma?"
+   "Vem hittar alltid fjärrkontrollen hos er?",
+   "När ställer du mobilen på ljudlöst?",
+   "Har du varit med om att något drog ut på tiden så att en plan inte blev av?",
+   "Hur högt har du volymen när du tittar på film hemma?"
   ]
  },
  "standard": 2

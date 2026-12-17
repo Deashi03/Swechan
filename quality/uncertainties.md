@@ -666,3 +666,24 @@ Flyttat från `PROJECT_STATUS.md` 2026-11-19 (kvalitetsplanen A7). Lägg nya pun
 - Fria japanska glosor: *kapitulera.2* 「（根負けして）折れる」 och *storma.3* 「（怒って）飛び出す、飛び込む」; *vapen.3* (heraldik) har nivå B2, kanske för lågt.
 - Exemplet för *makt.2* ("Sverige var en stor makt i Norden på 1600-talet") är ett faktapåstående utan källa. Faktakällan om medeltida kanoner är engelska Wikipedia och kan bytas mot NE "borg".
 - *torn* (schackpjäs) och *försvarare* (advokat) lades inte till: definitionerna klarade inte ordkontrollen i andra moduler.
+
+## Grundkursen i Universitetsord (1.9, 2026-12-13)
+
+- **Allt är AI-utkast.** 246 tiomoduler med texter, frågor och omskrivna förklaringar; ingen människa har läst dem. Faktapåståenden i lästexterna har `factSources` i modulen (99 moduler), men källorna är inte kontrollerade mot originalet.
+- **Förenklade förklaringar.** För att texterna ska gå att läsa på modulens plats har förklaringar och användningsnoter skrivits om med enklare ord. Där förväxlingsordet inte längre nämns finns en `related`-länk (28 fall, t.ex. *medborgarskap* ~ *visum*, *nationalitet*); granska gärna att noterna fortfarande skiljer orden åt.
+- **Lagrum** i Samhälle är allmännare än förut (t.ex. "9 kap." i stället för exakta paragrafer) i fem moduler om riksdagen och regeringsbildningen.
+- **Personer:** Aiko är utbytt mot Kenji i tre texter i Samhälle, för att samma person ska gå igen genom Universitetsord.
+- **Återanvända ID:n:** 175 tiomoduler bär ID:t från en äldre modul med andra ord och ofta en annan titel (t.ex. `m.cirklar` = *Månghörningar och cirklar*). Katalogposterna för dem är sammanslagna, men ID:t säger inte längre exakt vad modulen handlar om.
+- **Placering under Kurser:** 15 nya moduler ligger i en närliggande ämnesgrupp eftersom den egna var full (motiveringen står i `publishedMapping.json`), till exempel *Högtider genom året* under *Judendom & andra traditioner* och *Att fylla i ett formulär* under *Data & algoritmer*. Översikten under Kurser görs om i etapp 8.
+
+
+## Vardag 1, Kompissvenska och Småord & sambandsord (1.10, 2026-12-13)
+
+- **Allt är AI-utkast.** 209 tiomoduler i Vardag 1 och 65 moduler i de nya ämnena; ingen människa har läst dem. Särskilt slang, chattspråk och svordomar bör läsas av en svensk i 20–30-årsåldern: hur grova orden är (mild: *fy, herregud, jösses, attans, tusan, sjutton*; ganska mild: *fasen*; ganska grov: *shit, skit, jäkla, jäklar*; grov: *fan, fy fan, vad fan, jävla, jävlar, helvete, satan*), *skitsamma* som "vardagligt" och inte svordom, *det suger* som slang, *asså, ba, seriöst* som adverb, *lol, iaf, osv, pga* med närmaste ordklass (det finns ingen ordklass för förkortningar).
+- **Fakta att kontrollera:** Bibliotekslagen 9 §, att ARN är kostnadsfritt, "omkring åtta av tio kremeras", dricks omkring 10 %, niomannafotboll vid 11 år, kårmedlemskap frivilligt sedan 2010, SSSB en köpoäng per dag, CSN betalas ut omkring den 25:e, utbytesstudenter får i regel inget CSN, åldersgränsen 18 år på krogen (Alkohollagen 3 kap. 7 §) och 20 år på Systembolaget, Systembolaget stängt på söndagar, daggmaskar i gk244 (NE-uppslaget inte kontrollerat).
+- **Personer:** antaganden om *お姉さん/姉* (syrra kan vara äldre eller yngre) och att Kenji är Aikos bror i en Vardag 1-text.
+- **Förenklingar för ordkontrollen:** i Grundkursen har *intervju* ofta blivit *samtal* eller *inspelning*, *valsedel* blivit *partiets lista*, en rymdstation "ett laboratorium som kretsar runt jorden", en groda maskar; i Kompissvenska "filmer om monster" i stället för skräckfilm och liknande. Ordkontrollen känner inte igen *vinkel* i grundform (men väl *vinklar, vinkeln*), och *åker* räknas felaktigt som känd form.
+- **Nya poster för homografer:** *dom* (pronomen), *fett* (adverb), *sjutton* (utrop), *kanon* (adjektiv), *typ* (adverb), *för, så, om, fast, utan* (konjunktioner), *rätt* (adverb) och *fylla* (substantiv, "på fyllan") har egna nycklar; *skit, helvete, satan* finns bara som utrop.
+- **Bilder:** 15 grupper nästan synonyma ord är förväxlingsord (t.ex. *härlig/underbar/toppen/kanon*, *stackare/stackars*, *tönt/töntig*); medelsäkra rätta svar i matchningstestet godtogs där granskarens anmärkning bara gällde sådana grannord eller allmänna likheter. *jävla* underkändes tre gånger (alla fyra svordomsbilder ser lika ut) och är godkänd med undantag (produktägarens beslut 2026-12-13).
+- **Ordningen:** resten av Vardagssvenska efter Vardag 1 följer den gamla ordningen, men moduler som Universitetsord behöver tidigt flyttas fram. Det gav fler okända ordformer i de äldre vardagsmodulerna (1 004 → 1 416) och färre i Universitetsord (2 511 → 1 884); båda skärs om i etapp 10.
+- **Två Vardag 1-moduler** (n = 8 *Laga i stället för att slänga* och n = 96 *Bekräfta och hålla med*) och sex äldre moduler fick K10 genom att befintliga verbbilder började röra sig; *hålla sams* (ett hjärta som slår) är den svagaste.

@@ -1,0 +1,161 @@
+{
+ "id": "m.transistorer-och-kopplingsscheman",
+ "contentVersion": 2,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Transistorer och kopplingsscheman",
+ "titleJa": "トランジスタと{回路図|かいろず}",
+ "descriptionSv": "Lär dig förklara hur transistorer och mikrochip har förändrat elektroniken och hur man läser ett enkelt kopplingsschema.",
+ "descriptionJa": "トランジスタとマイクロチップが{電子機器|でんしきき}をどう{変|か}えたか、そして{簡単|かんたん}な{回路図|かいろず}の{読|よ}み{方|かた}を{説明|せつめい}できるようになります。",
+ "categoryId": "R07-A03-T01",
+ "tags": [
+  "elektronik",
+  "teknik"
+ ],
+ "level": "B2",
+ "prerequisites": [
+  "m.transistorer"
+ ],
+ "related": [],
+ "recommendedOrder": 3910.246,
+ "words": [
+  {
+   "senseId": "s.krympa.1",
+   "active": true
+  },
+  {
+   "senseId": "s.nanometer.1",
+   "active": true
+  },
+  {
+   "senseId": "s.chipbrist.1",
+   "active": true
+  },
+  {
+   "senseId": "s.chipfabrik.1",
+   "active": true
+  },
+  {
+   "senseId": "s.transistorradio.1",
+   "active": true
+  },
+  {
+   "senseId": "s.uppfinning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kopplingsschema.1",
+   "active": true
+  },
+  {
+   "senseId": "s.symbol.1",
+   "active": true
+  },
+  {
+   "senseId": "s.komponent.2",
+   "active": true
+  },
+  {
+   "senseId": "s.seriekoppling.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Från radio till mikrochip",
+  "paragraphs": [
+   "Transistorn är en av 1900-talets viktigaste uppfinningar. Den är en liten komponent av kisel som kan göra en svag signal starkare eller slå av och på strömmen mycket snabbt. Tack vare transistorn kunde radion bli liten. På 1950- och 1960-talen blev transistorradion populär, eftersom man kunde ta med den till stranden och låta den gå på batterier.",
+   "Sedan dess har transistorerna krympt år efter år. I dag är de bara några nanometer stora, och på ett enda mikrochip finns väldigt många av dem. Därför kan en mobil i dag göra mer än de stora datorerna på 1960-talet.",
+   "Mikrochip tillverkas i en chipfabrik, där luften måste vara mycket ren. Det tar lång tid och kostar mycket pengar att bygga en sådan fabrik. När många människor ville köpa ny elektronik samtidigt, runt år 2021, hann fabrikerna inte med. Chipbristen gjorde att flera biltillverkare fick stoppa sina fabriker en tid.",
+   "Den som vill koppla ihop batterier, lampor och sladdar börjar ofta med ett kopplingsschema. Det är en ritning där varje komponent har sin egen symbol: ett batteri är ett långt och ett kort streck, och en lampa är en ring med ett kryss. Sladdarna ritas som raka linjer.",
+   "Schemat visar också hur delarna sitter. I en seriekoppling sitter de efter varandra, så att strömmen bara har en väg. Om en lampa i en seriekoppling går sönder, slocknar därför alla lamporna."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Varför blev transistorradion populär?",
+    "options": [
+     "Man kunde ta med den och låta den gå på batterier",
+     "Den kunde visa filmer",
+     "Den tillverkades i en chipfabrik",
+     "Den behövde inga komponenter"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "På 1950- och 1960-talen blev transistorradion populär, eftersom man kunde ta med den till stranden och låta den gå på batterier.",
+    "explanationJa": "{持|も}ち{運|はこ}べて{電池|でんち}で{動|うご}くので、トランジスタラジオは{人気|にんき}になりました。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "I en chipfabrik måste luften vara mycket ren.",
+    "correct": true,
+    "explanationSv": "Mikrochip tillverkas i en chipfabrik, där luften måste vara mycket ren.",
+    "explanationJa": "{半導体工場|はんどうたいこうじょう}の{中|なか}の{空気|くうき}は、とてもきれいでなければなりません。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Tröjan … i tvätten och blev för liten.”",
+    "options": [
+     "krympte",
+     "växte",
+     "slocknade",
+     "kopplade"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Sedan dess har transistorerna krympt år efter år.",
+    "explanationJa": "「krympa」は{小|ちい}さくなるという{意味|いみ}です。{服|ふく}にもトランジスタにも{使|つか}えます。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
+    "focus": "inference",
+    "statementSv": "Om en lampa i en seriekoppling går sönder, lyser de andra lamporna fortfarande.",
+    "correct": false,
+    "explanationSv": "Om en lampa i en seriekoppling går sönder, slocknar därför alla lamporna.",
+    "explanationJa": "{直列接続|ちょくれつせつぞく}では{電流|でんりゅう}の{通|とお}り{道|みち}が{一|ひと}つしかないので、ランプが{一|ひと}つ{切|き}れるとすべて{消|き}えます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q5",
+    "focus": "inference",
+    "promptSv": "Varför fick biltillverkare stoppa sina fabriker?",
+    "options": [
+     "Luften i fabrikerna var inte ren",
+     "Bilarna hade för många lampor",
+     "Ingen ville köpa nya bilar",
+     "Det fanns inte tillräckligt med mikrochip"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Chipbristen gjorde att flera biltillverkare fick stoppa sina fabriker en tid.",
+    "explanationJa": "マイクロチップが{足|た}りなかったので、{車|くるま}を{作|つく}れなくなりました。"
+   }
+  ],
+  "factSources": [
+   {
+    "text": "Chipbristen var störst runt år 2021.",
+    "source": "Europeiska kommissionen, förslaget till EU:s chipakt (European Chips Act, 2022), om halvledarbristen 2020–2022",
+    "checked": "2026-12-13",
+    "recheck": "aldrig"
+   },
+   {
+    "text": "Transistorradion blev populär på 1950- och 1960-talen.",
+    "source": "Nationalencyklopedin, ”transistorradio”",
+    "checked": "2026-12-13",
+    "recheck": "aldrig"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om elektronik förr och nu.",
+  "discussionPoints": [
+   "Har din familj någon gammal elektronik hemma, till exempel en transistorradio?",
+   "Vilken uppfinning tycker du är viktigast för ditt liv?",
+   "Har du ritat eller läst ett kopplingsschema? Var det svårt?",
+   "Varför tror du att många länder vill bygga egna chipfabriker?"
+  ]
+ },
+ "standard": 2
+}

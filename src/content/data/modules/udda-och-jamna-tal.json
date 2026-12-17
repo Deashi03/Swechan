@@ -1,23 +1,36 @@
 {
  "id": "m.udda-och-jamna-tal",
- "contentVersion": 8,
- "updatedAt": "2026-12-03",
- "titleSv": "Udda och jämna tal",
- "titleJa": "{奇数|きすう}と{偶数|ぐうすう}",
- "descriptionSv": "Lär dig vad som gör ett tal udda eller jämnt, hur man ser om en division går jämnt upp och vad multipler, delare och primtal är – med husnummer och strumpor som exempel.",
- "descriptionJa": "{数|かず}が{奇数|きすう}か{偶数|ぐうすう}かを{見分|みわ}ける{方法|ほうほう}、{割|わ}り{算|ざん}が{割|わ}り{切|き}れるかどうかの{見方|みかた}、そして{倍数|ばいすう}・{約数|やくすう}・{素数|そすう}とは{何|なに}かを、{番地|ばんち}や{靴下|くつした}を{例|れい}に{学|まな}びます。",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Udda tal, jämna tal och skulder",
+ "titleJa": "{奇数|きすう}、{偶数|ぐうすう}、{借金|しゃっきん}",
+ "descriptionSv": "Lär dig förklara varför vissa tal går att dela lika i två delar och andra inte, och beskriva vad som händer när pengarna inte räcker.",
+ "descriptionJa": "ある{数|かず}は2つに{同|おな}じだけ{分|わ}けられて、ほかの{数|かず}は{分|わ}けられない{理由|りゆう}を{説明|せつめい}し、お{金|かね}が{足|た}りないときに{何|なに}が{起|お}こるかを{話|はな}せるようになります。",
  "categoryId": "R06-A01-T01",
  "tags": [
   "matematik",
-  "tal"
+  "tal",
+  "ekonomi"
  ],
  "level": "B1",
  "prerequisites": [
-  "m.positiva-och-negativa-tal"
+  "m.plus-och-minus-i-vardagen"
  ],
  "related": [],
- "recommendedOrder": 3103,
+ "recommendedOrder": 3100.022,
  "words": [
+  {
+   "senseId": "s.skuld.2",
+   "active": true
+  },
+  {
+   "senseId": "s.på-minus.1",
+   "active": true
+  },
+  {
+   "senseId": "s.underskott.1",
+   "active": true
+  },
   {
    "senseId": "s.udda.2",
    "active": true
@@ -39,146 +52,96 @@
    "active": true
   },
   {
-   "senseId": "s.hälften.1",
-   "active": true
-  },
-  {
    "senseId": "s.dela-lika.1",
    "active": true
   },
   {
    "senseId": "s.gå-jämnt-upp.1",
    "active": true
-  },
-  {
-   "senseId": "s.delbar.2",
-   "active": true
-  },
-  {
-   "senseId": "s.multipel.1",
-   "active": false
-  },
-  {
-   "senseId": "s.delare.1",
-   "active": false
-  },
-  {
-   "senseId": "s.primtal.1",
-   "active": true
-  },
-  {
-   "senseId": "s.varannan.1",
-   "active": true
-  },
-  {
-   "senseId": "s.husnummer.1",
-   "active": true
-  },
-  {
-   "senseId": "s.undantag.1",
-   "active": false
-  },
-  {
-   "senseId": "s.dubbelt-så.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Udda sidan och jämna sidan",
+  "titleSv": "Udda tal, jämna tal och skulder",
   "paragraphs": [
-   "Mika har nyss flyttat till Sverige och letar efter Storgatan 14. Hon går längs gatan och ser att husnumren på ena sidan är 1, 3, 5 och 7. Det är udda nummer. På den andra sidan står 2, 4, 6 och 8, alltså jämna nummer. I Sverige har gatorna ofta udda nummer på ena sidan och jämna på den andra.",
-   "I talföljden 1, 2, 3, 4 och så vidare kommer udda och jämna tal varannan gång. Ett jämnt tal delat med två går jämnt upp. Två personer kan dela lika och ta hälften var. Om talet är udda är det alltid en som blir över.",
-   "På kvällen hjälper Mika sin son Ren med läxan. – Tänk på strumpor, säger hon. Om du har tio strumpor kan du lägga dem två och två, i fem par. Om du har elva strumpor är det en som blir över.",
-   "Ren ska också lära sig om multipler och delare. 4, 8 och 12 är multipler av 4, och 4 är en delare till alla tre. Ett tal som är dubbelt så stort som ett heltal är alltid jämnt. Tolv är delbart med 1, 2, 3, 4, 6 och 12.",
-   "Sist kommer primtalen: tal som är större än 1 och som bara går att dela jämnt med 1 och med sig själva. – Alla primtal är väl udda? frågar Ren. – Nästan, svarar Mika. Talet 2 är ett undantag. Det är det enda jämna primtalet."
+   "Ett jämnt tal går att dela i två lika delar. Om sex personer ska gå två och två, blir det tre par, och ingen blir över. Man säger att sex delat med två går jämnt upp. Jämna tal slutar alltid på 0, 2, 4, 6 eller 8.",
+   "Ett udda tal går inte att dela lika i två delar. Om sju personer går två och två, blir det tre par, och en person blir över. Udda tal slutar på 1, 3, 5, 7 eller 9. Varannat heltal är udda, och varannat är jämnt.",
+   "Är noll ett jämnt tal? Ja. Noll delat med två är noll, och ingenting blir över. Även negativa tal kan vara udda eller jämna: −4 är jämnt och −3 är udda.",
+   "Två vänner, Ali och Karin, ska dela lika på en nota på 90 kronor. Det går jämnt upp: de betalar 45 kronor var. Men Ali har bara 30 kronor på sitt konto. Om han betalar 45 kronor, blir kontot på minus. Då har han en skuld till banken på 15 kronor.",
+   "Man har ett underskott när man betalar mer än man får in. Om Ali får 1 000 kronor en månad men betalar 1 200 kronor, har han ett underskott på 200 kronor. Om det händer varje månad, blir skulden större och större."
   ],
   "questions": [
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vilka husnummer såg Mika på ena sidan av gatan?",
-    "options": [
-     "10, 20 och 30",
-     "14, 15 och 16",
-     "1, 3, 5 och 7",
-     "11, 12 och 13"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Hon ser att husnumren på ena sidan är 1, 3, 5 och 7.",
-    "explanationJa": "{片側|かたがわ}の{番地|ばんち}は1、3、5、7でした。"
+    "statementSv": "När sju personer går två och två, blir två personer över.",
+    "correct": false,
+    "explanationSv": "Om sju personer går två och två, blir det tre par, och en person blir över.",
+    "explanationJa": "7{人|にん}が{二人|ふたり}ずつ{並|なら}ぶと、3{組|くみ}できて、{余|あま}るのは1{人|にん}だけです。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Vad händer om man delar ett udda tal med två?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Talet 9 är ett … tal.”",
     "options": [
-     "Det går jämnt upp",
-     "Talet blir negativt",
-     "Man får alltid ett primtal",
-     "Det blir en över"
+     "udda",
+     "jämnt",
+     "negativt",
+     "motsatt"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Om talet är udda är det alltid en som blir över.",
-    "explanationJa": "{奇数|きすう}を2で{割|わ}ると、いつも1{余|あま}ります。"
+    "correctIndex": 0,
+    "explanationSv": "Udda tal slutar på 1, 3, 5, 7 eller 9.",
+    "explanationJa": "{一|いち}の{位|くらい}が9なので、9は{奇数|きすう}です。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Hur många par blir det med tio strumpor?",
+    "focus": "inference",
+    "promptSv": "Vilket tal går jämnt upp om man delar det med två?",
     "options": [
-     "Tio",
-     "Fem",
-     "Två",
-     "Elva"
+     "15",
+     "21",
+     "9",
+     "14"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Om du har tio strumpor kan du lägga dem två och två, i fem par.",
-    "explanationJa": "{靴下|くつした}が10{枚|まい}あれば、2{枚|まい}ずつで5{組|くみ}になります。"
+    "correctIndex": 3,
+    "explanationSv": "Ett jämnt tal går att dela i två lika delar.",
+    "explanationJa": "14は{偶数|ぐうすう}なので、2で{割|わ}り{切|き}れます。ほかの{数|かず}は{奇数|きすう}です。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Talet 12 är delbart med 5.",
-    "correct": false,
-    "explanationSv": "Tolv är delbart med 1, 2, 3, 4, 6 och 12.",
-    "explanationJa": "12は5では{割|わ}り{切|き}れません。"
+    "promptSv": "Hur stor blir Alis skuld till banken?",
+    "options": [
+     "30 kronor",
+     "15 kronor",
+     "45 kronor",
+     "90 kronor"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Då har han en skuld till banken på 15 kronor.",
+    "explanationJa": "30クローナしかないのに45クローナ{払|はら}うので、{銀行|ぎんこう}に15クローナの{借金|しゃっきん}ができます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Det finns bara ett jämnt primtal.",
-    "correct": true,
-    "explanationSv": "Talet 2 är ett undantag. Det är det enda jämna primtalet.",
-    "explanationJa": "{偶数|ぐうすう}の{素数|そすう}は2だけです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "I Sverige har gator oftast udda nummer på ena sidan och jämna på den andra.",
-    "source": "Lantmäteriet, handboken om belägenhetsadresser (svensk standard SS 637003)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Talet 2 är det enda jämna primtalet.",
-    "source": "Nationalencyklopedin, uppslaget ”primtal”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "statementSv": "Om man har ett underskott varje månad, blir skulden mindre.",
+    "correct": false,
+    "explanationSv": "Om det händer varje månad, blir skulden större och större.",
+    "explanationJa": "{毎月|まいつき}{赤字|あかじ}だと、{借金|しゃっきん}はどんどん{大|おお}きくなります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om udda och jämna tal i vardagen.",
+  "scenarioSv": "Ni pratar om att dela saker lika och om pengar som inte räcker.",
   "discussionPoints": [
-   "Har gatorna udda och jämna nummer på var sin sida i Japan?",
-   "Har du ett favorittal? Är det udda eller jämnt?",
-   "Vilka primtal kan du räkna upp?",
-   "När blir det en över hemma hos dig?"
+   "När delar du lika med andra, till exempel på en restaurang?",
+   "Vad gör man när något inte går jämnt upp, till exempel en kaka för tre personer?",
+   "Är det vanligt att man delar lika på notan i Japan?",
+   "Vad kan man göra om man har ett underskott varje månad?"
   ]
  },
  "standard": 2

@@ -1,22 +1,20 @@
 {
  "id": "m.universitet-och-fakultet",
- "contentVersion": 6,
- "updatedAt": "2026-12-03",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-13",
  "titleSv": "Universitet och fakultet",
  "titleJa": "{大学|だいがく}と{学部|がくぶ}",
- "descriptionSv": "Du lär dig hur ett svenskt universitet är uppbyggt och vem som leder vad, från rektor och dekan till prefekt och lärare. Du får också veta vad studentkårer och nationer är och hur studentlivet kan se ut.",
- "descriptionJa": "スウェーデンの{大学|だいがく}のしくみと、{学長|がくちょう}や{学部長|がくぶちょう}から{学科長|がっかちょう}や{教員|きょういん}まで、だれが{何|なに}を{率|ひき}いているかを{学|まな}びます。また、{学生自治会|がくせいじちかい}や{学生|がくせい}ネーションとは{何|なに}か、{学生生活|がくせいせいかつ}がどんなものかもわかるようになります。",
+ "descriptionSv": "Lär dig hur ett svenskt universitet är byggt, från campus och fakultet till institution, och vilka som arbetar där, från doktorand till prefekt.",
+ "descriptionJa": "スウェーデンの{大学|だいがく}が、キャンパスや{学部|がくぶ}から{学科|がっか}まで、どのようにできているか、そして{博士課程|はくしかてい}の{学生|がくせい}から{学科長|がっかちょう}まで、どんな{人|ひと}が{働|はたら}いているかを{学|まな}びます。",
  "categoryId": "R03-A04-T02",
  "tags": [
   "utbildning",
   "universitet"
  ],
  "level": "B1",
- "prerequisites": [
-  "m.skolans-styrdokument"
- ],
+ "prerequisites": [],
  "related": [],
- "recommendedOrder": 1611,
+ "recommendedOrder": 1600.007,
  "words": [
   {
    "senseId": "s.högskola.1",
@@ -28,7 +26,7 @@
   },
   {
    "senseId": "s.lärosäte.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.campus.1",
@@ -56,145 +54,91 @@
   },
   {
    "senseId": "s.prefekt.1",
-   "active": false
-  },
-  {
-   "senseId": "s.dekan.1",
-   "active": false
-  },
-  {
-   "senseId": "s.akademisk.1",
-   "active": true
-  },
-  {
-   "senseId": "s.aula.1",
-   "active": true
-  },
-  {
-   "senseId": "s.universitetsbibliotek.1",
-   "active": true
-  },
-  {
-   "senseId": "s.studentkår.1",
-   "active": true
-  },
-  {
-   "senseId": "s.nation.2",
-   "active": true
-  },
-  {
-   "senseId": "s.studentliv.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Första dagen på universitetet",
+  "titleSv": "Hur ett universitet är byggt",
   "paragraphs": [
-   "Lina är nitton år och har just flyttat från Gävle till Uppsala. Uppsala är en gammal universitetsstad, och universitetet är det äldsta i Sverige. Hon har sökt till flera lärosäten, men Uppsala var hennes första val. Hennes bror läser på en mindre högskola i Gävle. Lina ska läsa biologi i tre år.",
-   "Första dagen samlas alla nya studenter i aulan. Rektor och dekanen för fakulteten hälsar alla välkomna. Sedan går studenterna till sina institutioner. Linas institution ligger på ett stort campus utanför centrum.",
-   "På institutionen hälsar prefekten alla välkomna, och sedan träffar Lina sina lärare. Kursen leds av en lektor som heter Jonas. En professor berättar om sin forskning om bin, och två doktorander visar laboratoriet. Lina tycker att det akademiska språket är svårt, men alla är vänliga.",
-   "Efter lunchen visar några äldre studenter universitetsbiblioteket. Där finns tusentals böcker och lugna platser där man kan studera. Studentkåren har ett bord vid entrén och berättar vad den gör för studenterna.",
-   "På kvällen går Lina till sin nation. Där äter hon billig middag och träffar studenter från hela landet. – Studentlivet här är fantastiskt, säger en kille från Kiruna. Lina håller med. Hon är trött men glad när hon cyklar hem."
+   "I Sverige kan man fortsätta att studera efter gymnasiet på ett universitet eller en högskola. Ett universitet är oftast större och har fler ämnen. I tidningar kallas båda för lärosäten. Lärosäte är alltså inte ett namn, utan ett ord för alla skolor av den sorten.",
+   "Många universitet ligger i en universitetsstad, till exempel Uppsala eller Lund. Där är studenterna en stor del av livet i staden. Universitetets hus ligger ofta tillsammans på ett campus, med rum för lektioner, kontor och restauranger. På campus kan man både läsa, äta och träffa vänner.",
+   "Ett universitet är delat i flera fakulteter. En fakultet har flera ämnen som hör ihop, till exempel medicin eller teknik. Varje fakultet består i sin tur av institutioner. En institution har hand om ett eller några ämnen, till exempel institutionen för historia.",
+   "På institutionen arbetar lärare och forskare. En professor har den högsta platsen bland dem. En lektor lär ut på kurser och forskar också, men är inte professor. En doktorand forskar för att bli doktor och får ofta lön av universitetet under tiden.",
+   "Chef för en institution är en prefekt. Prefekten bestämmer till exempel vilka lärare som har vilka kurser. Sara, som är ny student, träffar sällan prefekten. Men sin lektor och de andra lärarna träffar hon varje vecka."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad ska Lina läsa?",
+    "promptSv": "Vad har en fakultet, enligt texten?",
     "options": [
-     "Historia",
-     "Biologi",
-     "Juridik",
-     "Medicin"
+     "Bara ett ämne",
+     "Bara kontor",
+     "Flera ämnen som hör ihop",
+     "Inga lärare"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Hon ska läsa biologi i tre år.",
-    "explanationJa": "3{年間|ねんかん}、{生物学|せいぶつがく}を{学|まな}びます。"
+    "correctIndex": 2,
+    "explanationSv": "En fakultet har flera ämnen som hör ihop, till exempel medicin eller teknik.",
+    "explanationJa": "{学部|がくぶ}には、{関係|かんけい}のあるいくつかの{科目|かもく}があります。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Var samlas de nya studenterna första dagen?",
-    "options": [
-     "På nationen",
-     "I aulan",
-     "I biblioteket",
-     "På kaféet"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Första dagen samlas alla nya studenter i aulan.",
-    "explanationJa": "{初日|しょにち}は{講堂|こうどう}に{集|あつ}まります。"
+    "statementSv": "Lärosäte är namnet på en högskola i Uppsala.",
+    "correct": false,
+    "explanationSv": "Lärosäte är alltså inte ett namn, utan ett ord för alla skolor av den sorten.",
+    "explanationJa": "「lärosäte」は{学校|がっこう}の{名前|なまえ}ではなく、{大学|だいがく}などをまとめて{言|い}う{言葉|ことば}です。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vem leder Linas kurs?",
+    "promptSv": "Vem är chef för en institution?",
     "options": [
+     "En prefekt",
      "En doktorand",
-     "Dekanen",
      "En lektor",
-     "En student från Kiruna"
+     "En student"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Kursen leds av en lektor som heter Jonas.",
-    "explanationJa": "ヨナスという{講師|こうし}が{授業|じゅぎょう}を{担当|たんとう}しています。"
+    "correctIndex": 0,
+    "explanationSv": "Chef för en institution är en prefekt.",
+    "explanationJa": "{学科|がっか}（institution）の{長|ちょう}は「prefekt（{学科長|がっかちょう}）」です。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Studentkåren har ett bord vid entrén till biblioteket.",
-    "correct": true,
-    "explanationSv": "Studentkåren har ett bord vid entrén …",
-    "explanationJa": "{学生自治会|がくせいじちかい}は{入|い}り{口|ぐち}にテーブルを{出|だ}しています。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q5",
     "focus": "inference",
-    "statementSv": "Lina tycker att den första dagen var tråkig.",
-    "correct": false,
-    "explanationSv": "Hon är trött men glad när hon cyklar hem.",
-    "explanationJa": "{疲|つか}れていますが、うれしい{気持|きも}ちで{帰|かえ}ります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Uppsala universitet grundades 1477 och är Sveriges äldsta universitet.",
-    "source": "Uppsala universitet (uu.se)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "statementSv": "En doktorand är både student och forskare.",
+    "correct": true,
+    "explanationSv": "En doktorand forskar för att bli doktor och får ofta lön av universitetet under tiden.",
+    "explanationJa": "{博士課程|はくしかてい}の{学生|がくせい}は、{博士|はかせ}になるために{学|まな}びながら{研究|けんきゅう}もしています。"
    },
    {
-    "text": "Studentnationer finns i Uppsala och Lund.",
-    "source": "Uppsala universitet (uu.se); Lunds universitet (lu.se)",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Kårobligatoriet, kravet på medlemskap i en studentkår, avskaffades den 1 juli 2010.",
-    "source": "Prop. 2008/09:154 Frihet för studenter – avskaffande av kårobligatoriet",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "En anställning som doktorand får sammanlagt motsvara högst fyra års utbildning på heltid.",
-    "source": "Högskoleförordningen (1993:100) 5 kap. 7 §",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "kind": "choice",
+    "id": "q5",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Vi äter lunch på … i dag.”",
+    "options": [
+     "fakultet",
+     "campus",
+     "lärosäte",
+     "professor"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "På campus kan man både läsa, äta och träffa vänner.",
+    "explanationJa": "キャンパスでは{勉強|べんきょう}も{食事|しょくじ}もできます。「på campus」と{言|い}います。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om universitet i Sverige och i ditt land.",
+  "scenarioSv": "Ni pratar om universitet i Sverige och i Japan.",
   "discussionPoints": [
-   "Hur ser ett campus ut i ditt land?",
+   "Hur ser ett campus ut i Japan?",
    "Vad är skillnaden mellan en lektor och en professor?",
-   "Finns det något som liknar studentkårer eller nationer i Japan?",
-   "Vad tycker du är det bästa med studentlivet?"
+   "Vilken universitetsstad i Sverige skulle du vilja bo i? Varför?",
+   "Söker man till en fakultet eller till ett program i Japan?"
   ]
  },
  "standard": 2

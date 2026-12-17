@@ -1,0 +1,153 @@
+{
+ "id": "m.byta-amne",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Byta ämne",
+ "titleJa": "{話題|わだい}を{変|か}える",
+ "descriptionSv": "Lär dig byta ämne, gå tillbaka till det viktiga och hitta tillbaka i ett samtal med en kompis.",
+ "descriptionJa": "{友|とも}だちとの{会話|かいわ}で{話題|わだい}を{変|か}えたり、{大事|だいじ}な{話|はなし}に{戻|もど}ったり、{話|はなし}の{続|つづ}きに{戻|もど}ったりする{言|い}い{方|かた}を{学|まな}びます。",
+ "categoryId": "R02-A07-T02",
+ "tags": [
+  "vardag",
+  "samtal"
+ ],
+ "level": "B1",
+ "prerequisites": [
+  "m.det-suger-och-kampa-pa"
+ ],
+ "related": [],
+ "recommendedOrder": 1160.18,
+ "words": [
+  {
+   "senseId": "s.förresten.1",
+   "active": true
+  },
+  {
+   "senseId": "s.hur-som-helst.1",
+   "active": true
+  },
+  {
+   "senseId": "s.i-alla-fall.1",
+   "active": true
+  },
+  {
+   "senseId": "s.nåväl.1",
+   "active": true
+  },
+  {
+   "senseId": "s.som-sagt.1",
+   "active": true
+  },
+  {
+   "senseId": "s.var-var-vi.1",
+   "active": true
+  },
+  {
+   "senseId": "s.en-annan-sak.1",
+   "active": true
+  },
+  {
+   "senseId": "s.nu-när-du-säger-det.1",
+   "active": true
+  },
+  {
+   "senseId": "s.på-tal-om.1",
+   "active": true
+  },
+  {
+   "senseId": "s.vad-var-det-jag-skulle-säga.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Kaffe på stan",
+  "paragraphs": [
+   "Lisa och Johan dricker kaffe på stan. Johan berättar länge om sin nya cykel. – Som sagt, den är jättesnabb, säger han för tredje gången.",
+   "– Okej, säger Lisa. En annan sak: ska du med till Göteborg i helgen? – Kanske. Förresten, har du hört att Per har flyttat dit?",
+   "– Nej! På tal om Per, han lånade min bok för en månad sedan. – Nu när du säger det, han har min tröja också, säger Johan och skrattar.",
+   "Lisas telefon ringer. Det är hennes mamma. Efter en stund är samtalet slut. – Förlåt. Var var vi? – Göteborg, säger Johan. – Just det. Hur som helst, jag åker på fredag. Vill du följa med?",
+   "– Ja, i alla fall på lördag. Men vad var det jag skulle säga? Ja, nu vet jag! Cykeln kan vi ta med på tåget. – Nåväl, säger Lisa. Nu pratar vi om cykeln igen."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Vad pratar Johan om i början?",
+    "options": [
+     "Sin nya cykel",
+     "Sin mamma",
+     "En bok",
+     "Göteborg"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Johan berättar länge om sin nya cykel.",
+    "explanationJa": "ヨハンは{新|あたら}しい{自転車|じてんしゃ}の{話|はなし}を{長|なが}くしています。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "usage",
+    "promptSv": "Varför säger Lisa ”en annan sak”?",
+    "options": [
+     "Hon håller med Johan",
+     "Hon vill gå hem",
+     "Hon vill veta mer om cykeln",
+     "Hon vill börja prata om något nytt"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "En annan sak: ska du med till Göteborg i helgen?",
+    "explanationJa": "「en annan sak」は、{新|あたら}しい{話題|わだい}を{始|はじ}めるときの{言|い}い{方|かた}です。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Vad vill Lisa när hon frågar ”var var vi?”",
+    "options": [
+     "Veta var de sitter",
+     "Gå hem",
+     "Prata med sin mamma",
+     "Fortsätta där de slutade prata"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "– Förlåt. Var var vi?",
+    "explanationJa": "{電話|でんわ}のあと、リサは{話|はなし}の{続|つづ}きに{戻|もど}りたいのです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
+    "focus": "inference",
+    "statementSv": "Lisa tycker att Johan pratar mycket om cykeln.",
+    "correct": true,
+    "explanationSv": "– Nåväl, säger Lisa. Nu pratar vi om cykeln igen.",
+    "explanationJa": "「nåväl」と「また{自転車|じてんしゃ}の{話|はなし}」から、リサが{少|すこ}しあきれていることがわかります。"
+   },
+   {
+    "kind": "choice",
+    "id": "q5",
+    "focus": "detail",
+    "promptSv": "När åker Lisa till Göteborg?",
+    "options": [
+     "På lördag",
+     "I dag",
+     "Nästa vecka",
+     "På fredag"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Hur som helst, jag åker på fredag.",
+    "explanationJa": "リサは{金曜日|きんようび}に{出発|しゅっぱつ}します。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Du dricker kaffe med en kompis och ni pratar om många olika saker.",
+  "discussionPoints": [
+   "Byt till något nytt med förresten eller en annan sak.",
+   "Använd på tal om för att gå från ett ämne till ett annat.",
+   "Du blir avbruten. Hur hittar du tillbaka i samtalet?",
+   "Hur säger man ”på tal om …” på japanska?"
+  ]
+ },
+ "standard": 2
+}

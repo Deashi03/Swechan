@@ -1,12 +1,12 @@
 {
  "id": "m.taljare-och-namnare",
- "contentVersion": 5,
- "updatedAt": "2026-12-09",
- "titleSv": "Täljare och nämnare",
- "titleJa": "{分子|ぶんし}と{分母|ぶんぼ}",
- "descriptionSv": "Lär dig vad ett bråk är, vad täljaren och nämnaren visar och hur man läser bråk på svenska, där man säger täljaren först – tvärtom mot japanskan.",
- "descriptionJa": "{分数|ぶんすう}とは{何|なに}か、{分子|ぶんし}と{分母|ぶんぼ}が{何|なに}を{表|あらわ}すかを{学|まな}び、スウェーデン{語|ご}での{分数|ぶんすう}の{読|よ}み{方|かた}を{身|み}につけます。スウェーデン{語|ご}では{日本語|にほんご}とは{逆|ぎゃく}に、{分子|ぶんし}を{先|さき}に{言|い}います。",
- "categoryId": "R06-A01-T02",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Att räkna rätt med bråk",
+ "titleJa": "{分数|ぶんすう}を{正|ただ}しく{計算|けいさん}する",
+ "descriptionSv": "Lär dig namnen på delarna i ett bråk, vad de betyder och hur man kontrollerar svaret så att man upptäcker vanliga fel.",
+ "descriptionJa": "{分数|ぶんすう}の{各部分|かくぶぶん}の{名前|なまえ}とその{意味|いみ}を{学|まな}び、よくある{間違|まちが}いに{気|き}づけるように{答|こた}えを{確|たし}かめる{方法|ほうほう}を{身|み}につけます。",
+ "categoryId": "R06-A01-T01",
  "tags": [
   "matematik",
   "bråk"
@@ -16,8 +16,32 @@
   "m.rimlighetsbedomning"
  ],
  "related": [],
- "recommendedOrder": 3111,
+ "recommendedOrder": 3100.066,
  "words": [
+  {
+   "senseId": "s.miniräknare.1",
+   "active": true
+  },
+  {
+   "senseId": "s.räkna-fel.1",
+   "active": true
+  },
+  {
+   "senseId": "s.slarvfel.1",
+   "active": true
+  },
+  {
+   "senseId": "s.dubbelkolla.1",
+   "active": true
+  },
+  {
+   "senseId": "s.korrekt.1",
+   "active": true
+  },
+  {
+   "senseId": "s.sunt-förnuft.1",
+   "active": true
+  },
   {
    "senseId": "s.bråk.1",
    "active": true
@@ -32,153 +56,91 @@
   },
   {
    "senseId": "s.bråkstreck.1",
-   "active": false
-  },
-  {
-   "senseId": "s.tal.1",
    "active": true
-  },
-  {
-   "senseId": "s.helhet.1",
-   "active": false
-  },
-  {
-   "senseId": "s.dela-in.1",
-   "active": true
-  },
-  {
-   "senseId": "s.lika-delar.1",
-   "active": true
-  },
-  {
-   "senseId": "s.hälften.1",
-   "active": true
-  },
-  {
-   "senseId": "s.tredjedel.1",
-   "active": true
-  },
-  {
-   "senseId": "s.fjärdedel.1",
-   "active": true
-  },
-  {
-   "senseId": "s.femtedel.1",
-   "active": true
-  },
-  {
-   "senseId": "s.sjättedel.1",
-   "active": false
-  },
-  {
-   "senseId": "s.åttondel.1",
-   "active": true
-  },
-  {
-   "senseId": "s.tiondel.1",
-   "active": true
-  },
-  {
-   "senseId": "s.stambråk.1",
-   "active": false
   }
  ],
  "reading": {
-  "titleSv": "Tre fjärdedelar",
+  "titleSv": "Att räkna rätt med bråk",
   "paragraphs": [
-   "Yuki läser matematik på komvux. I dag handlar lektionen om bråk. Läraren ritar en cirkel på tavlan och delar in den i fyra lika delar. – Varje del är en fjärdedel av helheten, säger hon.",
-   "Sedan skriver hon talet 3 över ett streck och talet 4 under. – Strecket heter bråkstreck. Talet över strecket är täljaren, och talet under är nämnaren. Nämnaren visar hur många delar helheten har. Täljaren visar hur många delar vi tar.",
-   "Yuki tycker att det är lite svårt. På japanska säger man nämnaren först och täljaren sedan. På svenska säger man tre fjärdedelar, alltså täljaren först.",
-   "Ett bråk med talet ett i täljaren kallas stambråk, till exempel en tredjedel, en femtedel eller en åttondel. En halv, alltså hälften av något, är också ett stambråk. – Ju större nämnaren är, desto mindre blir varje del, säger läraren. En sjättedel är mindre än en femtedel.",
-   "Till sist får alla en uppgift: dela in ett papper i tio delar och färga tre av dem. Yuki skriver bråket 3/10, tre tiondelar. Hon har förstått!"
+   "Ett bråk visar en del av en helhet. I bråket 3/4 är helheten delad i fyra lika delar, och man tar tre av dem. Man läser det som tre fjärdedelar. Talet under bråkstrecket heter nämnare. Det visar hur många delar helheten är delad i.",
+   "Talet ovanför bråkstrecket heter täljare. Det visar hur många delar man tar. I 3/4 är alltså 3 täljaren och 4 nämnaren. Om täljaren och nämnaren är lika stora, som i 4/4, tar man alla delar. Då är bråket lika med 1.",
+   "Bråkstrecket betyder samma sak som delat med. 3/4 är alltså 3 delat med 4. Med en miniräknare får man 0,75. Men man kan räkna fel med en miniräknare också. Om man trycker in 4 delat med 3 i stället, får man ungefär 1,33. Det är ett vanligt slarvfel.",
+   "Därför ska man dubbelkolla svaret. Man kan också använda sunt förnuft. Tre fjärdedelar är mindre än en hel. Då kan svaret inte vara större än 1. Svaret 1,33 kan alltså inte vara korrekt.",
+   "Kenji har en pizza som är delad i åtta lika delar. Han äter tre delar. Hur stor del av pizzan har han ätit? Täljaren är 3 och nämnaren är 8, så svaret är 3/8. Om Kenji säger att han har ätit 8/3 av pizzan, har han gjort ett slarvfel: han har bytt plats på täljaren och nämnaren."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad gör läraren med cirkeln?",
-    "options": [
-     "Hon färgar hela cirkeln",
-     "Hon delar in den i tio delar",
-     "Hon tar bort den",
-     "Hon delar in den i fyra lika delar"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Läraren ritar en cirkel på tavlan och delar in den i fyra lika delar.",
-    "explanationJa": "{円|えん}を4つの{等|ひと}しい{部分|ぶぶん}に{分|わ}けます。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "usage",
     "promptSv": "Vad heter talet under bråkstrecket?",
     "options": [
-     "Täljaren",
-     "Nämnaren",
-     "Stambråket",
-     "Helheten"
+     "Täljare",
+     "Bråk",
+     "Nämnare",
+     "Kvot"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Talet över strecket är täljaren, och talet under är nämnaren.",
-    "explanationJa": "{線|せん}の{下|した}の{数|かず}は{分母|ぶんぼ}（nämnare）です。"
+    "correctIndex": 2,
+    "explanationSv": "Talet under bråkstrecket heter nämnare.",
+    "explanationJa": "{分数|ぶんすう}の{線|せん}の{下|した}の{数|かず}は「nämnare（{分母|ぶんぼ}）」です。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Bråket 4/4 är lika med 1.",
+    "correct": true,
+    "explanationSv": "Då är bråket lika med 1.",
+    "explanationJa": "{分子|ぶんし}と{分母|ぶんぼ}が{同|おな}じなら、すべての{部分|ぶぶん}を{取|と}るので、{分数|ぶんすう}は1になります。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad visar täljaren?",
+    "focus": "inference",
+    "promptSv": "En tårta är delad i sex lika delar, och Sara äter fem. Hur stor del har hon ätit?",
     "options": [
-     "Hur många delar man tar",
-     "Hur många delar helheten har",
-     "Hur stor helheten är",
-     "Vilken färg delarna har"
+     "6/5",
+     "1/6",
+     "5/6",
+     "5/11"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Täljaren visar hur många delar vi tar.",
-    "explanationJa": "{分子|ぶんし}は、いくつの{部分|ぶぶん}を{取|と}るかを{表|あらわ}します。"
+    "correctIndex": 2,
+    "explanationSv": "Täljaren är 3 och nämnaren är 8, så svaret är 3/8.",
+    "explanationJa": "{食|た}べた{数|かず}5が{分子|ぶんし}、{全体|ぜんたい}を{分|わ}けた{数|かず}6が{分母|ぶんぼ}なので、5/6です。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "inference",
-    "statementSv": "En femtedel är större än en sjättedel.",
-    "correct": true,
-    "explanationSv": "Ju större nämnaren är, desto mindre blir varje del. En sjättedel är mindre än en femtedel.",
-    "explanationJa": "{分母|ぶんぼ}が{大|おお}きいほど{一|ひと}つの{部分|ぶぶん}は{小|ちい}さくなります。"
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Jag … svaret med miniräknaren en gång till.”",
+    "options": [
+     "dubbelkollar",
+     "räknar fel",
+     "delar",
+     "lägger ihop"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Därför ska man dubbelkolla svaret.",
+    "explanationJa": "{答|こた}えをもう{一度確|いちどたし}かめることを「dubbelkolla（{再確認|さいかくにん}する）」と{言|い}います。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "detail",
-    "statementSv": "Tre tiondelar är ett stambråk.",
+    "focus": "inference",
+    "statementSv": "Svaret på 3 delat med 4 kan vara större än 1.",
     "correct": false,
-    "explanationSv": "Ett stambråk har talet ett i täljaren. Tre tiondelar har talet tre i täljaren.",
-    "explanationJa": "{単位分数|たんいぶんすう}は{分子|ぶんし}が1です。10{分|ぶん}の3は{分子|ぶんし}が3です。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "På japanska läser man nämnaren först (yon-bun no san, 3/4), på svenska täljaren först (tre fjärdedelar).",
-    "source": "Japanska läroböcker i matematik för årskurs 2–3; Svenska Akademiens ordlista, uppslaget ”fjärdedel”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Komvux erbjuder matematik för vuxna i Sverige.",
-    "source": "Skolverket, skolverket.se (Komvux)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "explanationSv": "Då kan svaret inte vara större än 1.",
+    "explanationJa": "4{分|ぶん}の3は1より{小|ちい}さいので、{答|こた}えが1より{大|おお}きくなることはありません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om bråk och om hur man säger dem på svenska och på japanska.",
+  "scenarioSv": "Ni pratar om fel som man gör när man räknar, och om hur man kan upptäcka dem.",
   "discussionPoints": [
-   "Hur säger man tre fjärdedelar på japanska?",
-   "Var ser du bråk i vardagen, till exempel i recept?",
-   "Vad är lättast att förstå: en halv eller femtio procent?",
-   "Hur skulle du förklara täljare och nämnare för ett barn?"
+   "Vilka slarvfel gör du ofta, i matematik eller i andra ämnen?",
+   "Hur dubbelkollar du ett svar på ett prov?",
+   "När använder du miniräknare, och när räknar du hellre själv?",
+   "I vilka situationer i vardagen använder du bråk, till exempel i köket?"
   ]
  },
  "standard": 2

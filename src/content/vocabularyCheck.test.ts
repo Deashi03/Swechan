@@ -1,6 +1,7 @@
 import coreJson from './data/core/coreVocabulary.json';
 import { toolingRepository as getContent } from './tooling';
 import { tokenize } from './morphology';
+import { recommendedPathKnowledge } from './tools/recommendedPath';
 import { checkVocabulary, CoreVocabularyFile, VocabularyChecker } from './vocabularyCheck';
 
 const core = CoreVocabularyFile.parse(coreJson);
@@ -14,8 +15,9 @@ describe('controlled vocabulary', () => {
     expect(c.unknownWords('Hon plockade undan leksakerna.', new Set(['plockade undan']))).toEqual(['leksakerna'].filter((w) => !c.isKnown(w, none)));
   });
 
-  it('all teaching texts only use core words, earlier-taught words or prerequisite words', () => {
-    const issues = checkVocabulary(getContent(), core);
+  it('all teaching texts only use core words, earlier-taught words, prerequisite words or words earlier on the recommended path', () => {
+    const repo = getContent();
+    const issues = checkVocabulary(repo, core, recommendedPathKnowledge(repo));
     if (issues.length) console.error(`${issues.length} texter med okända ord:\n` + issues.map((i) => `${i.where}: [${i.unknown.join(', ')}]`).join('\n'));
     expect(issues).toEqual([]);
   }, 240_000); // grows with the content (~72 s at 1 685 modules on CI)

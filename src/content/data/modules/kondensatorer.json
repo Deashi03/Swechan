@@ -1,30 +1,38 @@
 {
  "id": "m.kondensatorer",
- "contentVersion": 12,
- "updatedAt": "2026-12-09",
+ "contentVersion": 14,
+ "updatedAt": "2026-12-13",
  "titleSv": "Kondensatorer",
  "titleJa": "コンデンサー",
- "descriptionSv": "Hur kondensatorer lagrar och släpper ut el i vardagens apparater: varför en gammal förstärkare kan brumma efter en spänningstopp, hur man känner igen en trasig kondensator, varför det är farligt att öppna elektronik och var tekniken finns, från kamerablixten till elbussen.",
- "descriptionJa": "コンデンサーが{身|み}の{回|まわ}りの{機械|きかい}で{電気|でんき}をどうためて{放|はな}すか：{電圧|でんあつ}サージの{後|あと}に{古|ふる}いアンプがうなる{理由|りゆう}、{壊|こわ}れたコンデンサーの{見分|みわ}け{方|かた}、{電子機器|でんしきき}を{開|あ}けるのが{危険|きけん}な{理由|りゆう}、そしてカメラのフラッシュから{電気|でんき}バスまで、この{技術|ぎじゅつ}がどこに{使|つか}われているかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur en kondensator samlar laddning och ger ifrån sig den, vad den används till och hur man undviker fara med el.",
+ "descriptionJa": "コンデンサーが{電気|でんき}をためて{放出|ほうしゅつ}するしくみと、その{使|つか}い{道|みち}、そして{電気|でんき}の{危険|きけん}を{避|さ}ける{方法|ほうほう}を{説明|せつめい}できるようになります。",
  "categoryId": "R07-A03-T01",
  "tags": [
   "el",
-  "teknik",
+  "fysik",
   "elektronik"
  ],
  "level": "B2",
  "prerequisites": [
-  "m.motstand"
+  "m.motstand-och-ohms-lag"
  ],
  "related": [],
- "recommendedOrder": 3913,
+ "recommendedOrder": 3910.191,
  "words": [
   {
-   "senseId": "s.kondensator.1",
+   "senseId": "s.element.1",
    "active": true
   },
   {
-   "senseId": "s.laddning.1",
+   "senseId": "s.glappkontakt.1",
+   "active": true
+  },
+  {
+   "senseId": "s.varmgång.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kondensator.1",
    "active": true
   },
   {
@@ -36,160 +44,103 @@
    "active": true
   },
   {
-   "senseId": "s.lagra.1",
-   "active": true
-  },
-  {
    "senseId": "s.urladdning.1",
    "active": true
   },
   {
    "senseId": "s.superkondensator.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.farad.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.blixt.2",
    "active": true
-  },
-  {
-   "senseId": "s.jämna-ut.1",
-   "active": true
-  },
-  {
-   "senseId": "s.spänningstopp.1",
-   "active": true
-  },
-  {
-   "senseId": "s.flimra.1",
-   "active": true
-  },
-  {
-   "senseId": "s.brumma.1",
-   "active": true
-  },
-  {
-   "senseId": "s.svälla.1",
-   "active": true
-  },
-  {
-   "senseId": "s.livsfarlig.1",
-   "active": true
-  },
-  {
-   "senseId": "s.dra-ur.1",
-   "active": true
-  },
-  {
-   "senseId": "s.pekskärm.1",
-   "active": false
   }
  ],
  "reading": {
-  "titleSv": "Förstärkaren efter stormen",
+  "titleSv": "Att spara laddning en kort stund",
   "paragraphs": [
-   "Efter en storm i november var strömmen borta i två timmar i Kenjis villa utanför Umeå. När elen kom tillbaka fungerade inte hans gamla förstärkare. Den brummade bara högt.",
-   "Kenji tar med den till Lars, som lagar gamla apparater. – Det kan ha varit en spänningstopp när strömmen kom tillbaka, säger Lars. Han öppnar förstärkaren och pekar på några små blå cylindrar. – Det här är kondensatorer. Två av dem har svällt. De är trasiga.",
-   "En kondensator kan lagra elektrisk laddning, förklarar Lars. Den laddas när ström går in, och den laddas ur när strömmen går ut igen. Hur mycket en kondensator rymmer mäts i farad. I förstärkaren ska kondensatorerna jämna ut spänningen, så att ljudet blir rent. Utan dem kan det brumma, och en lampa kan flimra.",
-   "– Öppna aldrig en sådan apparat själv, säger Lars. Även när man har dragit ur sladden kan stora kondensatorer vara laddade. En urladdning kan vara livsfarlig. Han laddar ur dem med ett särskilt verktyg innan han börjar.",
-   "Medan Lars byter kondensatorerna berättar han att samma teknik finns i blixten på kameran och i pekskärmen på mobilen. I vissa elbussar finns till och med superkondensatorer som laddas på några sekunder vid hållplatsen. Kenji är förvånad: – Så små saker, och de finns överallt!"
+   "En kondensator är en liten del som kan samla elektrisk laddning och sedan ge ifrån sig den snabbt. En enkel kondensator består av två plattor av metall nära varandra. När man laddar den får den ena plattan positiv laddning och den andra negativ. När man laddar ur den försvinner laddningen från plattorna.",
+   "Ett batteri kan lagra mycket energi och ge ifrån sig den långsamt. En kondensator lagrar mindre, men den kan ge ifrån sig allt på en gång. Därför finns det en kondensator i blixten på en kamera. Batteriet laddar kondensatorn under några sekunder, och sedan kommer all energi ut på en bråkdel av en sekund som ett starkt ljus. En sådan plötslig urladdning är en liten släkting till blixten på himlen.",
+   "Hur mycket laddning en kondensator kan lagra mäts i farad. En farad är mycket, så små kondensatorer har bara miljondelar av en farad. En superkondensator kan ha tusentals farad. Den kan laddas på några sekunder, och därför används den i vissa bussar och spårvagnar.",
+   "En stor kondensator kan ge en stöt även när sladden inte sitter i uttaget. Därför laddar en elektriker ur den innan hon börjar laga något. Ofta är felet ändå enklare. Om ett element bara fungerar ibland kan det vara glappkontakt i sladden. Det kan ge varmgång, och då ska man dra ur sladden direkt."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför gick förstärkaren sönder, enligt Lars?",
+    "focus": "detail",
+    "promptSv": "Vad består en enkel kondensator av?",
     "options": [
-     "Det kan ha varit en spänningstopp",
-     "Kenji tappade den",
-     "Den var för ny",
-     "Sladden var för kort"
+     "En tunn tråd av metall",
+     "Ett batteri och en lampa",
+     "Två plattor av metall nära varandra",
+     "Ett reglage och ett motstånd"
     ],
-    "correctIndex": 0,
-    "explanationSv": "– Det kan ha varit en spänningstopp när strömmen kom tillbaka, säger Lars.",
-    "explanationJa": "{電気|でんき}が{戻|もど}ったときの{電圧|でんあつ}サージが{原因|げんいん}かもしれません。"
+    "correctIndex": 2,
+    "explanationSv": "En enkel kondensator består av två plattor av metall nära varandra.",
+    "explanationJa": "{簡単|かんたん}なコンデンサーは、{近|ちか}くに{並|なら}べた{二枚|にまい}の{金属|きんぞく}の{板|いた}でできています。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Hur ser de trasiga kondensatorerna ut?",
-    "options": [
-     "De har svällt",
-     "De har smält",
-     "De har blivit röda",
-     "De har försvunnit"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Två av dem har svällt.",
-    "explanationJa": "{二|ふた}つのコンデンサーがふくらんでいます。"
+    "statementSv": "En kondensator kan lagra mer energi än ett batteri.",
+    "correct": false,
+    "explanationSv": "En kondensator lagrar mindre, men den kan ge ifrån sig allt på en gång.",
+    "explanationJa": "コンデンサーがためられるエネルギーは{電池|でんち}より{少|すく}ないですが、{一気|いっき}に{放出|ほうしゅつ}できます。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad gör kondensatorerna i förstärkaren?",
+    "focus": "usage",
+    "promptSv": "Vilken enhet använder man för hur mycket laddning en kondensator kan lagra?",
     "options": [
-     "De jämnar ut spänningen",
-     "De gör ljudet högre",
-     "De lagrar musik",
-     "De kyler apparaten"
+     "Farad",
+     "Volt",
+     "Ohm",
+     "Watt"
     ],
     "correctIndex": 0,
-    "explanationSv": "I förstärkaren ska kondensatorerna jämna ut spänningen, så att ljudet blir rent.",
-    "explanationJa": "コンデンサーは{電圧|でんあつ}をならして、{音|おと}をきれいにします。"
+    "explanationSv": "Hur mycket laddning en kondensator kan lagra mäts i farad.",
+    "explanationJa": "コンデンサーがためられる{電気|でんき}の{量|りょう}は、ファラドで{表|あらわ}します。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Det är ofarligt att öppna förstärkaren när sladden är utdragen.",
-    "correct": false,
-    "explanationSv": "Även när man har dragit ur sladden kan stora kondensatorer vara laddade.",
-    "explanationJa": "コードを{抜|ぬ}いても、{大|おお}きなコンデンサーには{電気|でんき}が{残|のこ}っていることがあります。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q5",
-    "focus": "detail",
-    "statementSv": "Det finns kondensatorer i mobilen.",
+    "focus": "inference",
+    "statementSv": "Det kan vara farligt att röra vid en stor kondensator även om sladden inte sitter i uttaget.",
     "correct": true,
-    "explanationSv": "Medan Lars byter kondensatorerna berättar han att samma teknik finns i blixten på kameran och i pekskärmen på mobilen.",
-    "explanationJa": "スマホのタッチパネルにも{同|おな}じ{技術|ぎじゅつ}が{使|つか}われています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Kapacitans mäts i enheten farad, som har fått sitt namn efter Michael Faraday.",
-    "source": "Nationalencyklopedin, uppslagsordet farad",
-    "checked": "2026-11-21",
-    "recheck": "aldrig"
+    "explanationSv": "En stor kondensator kan ge en stöt även när sladden inte sitter i uttaget.",
+    "explanationJa": "{大|おお}きなコンデンサーは、プラグを{抜|ぬ}いた{後|あと}でも{電気|でんき}がたまっていて{感電|かんでん}することがあります。"
    },
    {
-    "text": "Kondensatorer i elektriska apparater kan vara laddade även när apparaten inte är ansluten till elnätet.",
-    "source": "Nationalencyklopedin, uppslagsordet kondensator",
-    "checked": "2026-11-21",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Superkondensatorer används i vissa bussar och spårvagnar för att snabbt lagra bromsenergi.",
-    "source": "Nationalencyklopedin, uppslagsordet kondensator",
-    "checked": "2026-11-21",
-    "recheck": "aldrig"
+    "kind": "choice",
+    "id": "q5",
+    "focus": "inference",
+    "promptSv": "Varför har en kamera en kondensator i blixten?",
+    "options": [
+     "Kameran har inget batteri",
+     "Blixten behöver mycket energi på en gång",
+     "Kondensatorn gör bilden större",
+     "Batteriet blir annars för varmt"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "En kondensator lagrar mindre, men den kan ge ifrån sig allt på en gång.",
+    "explanationJa": "フラッシュは{一瞬|いっしゅん}にたくさんのエネルギーが{必要|ひつよう}なので、{一気|いっき}に{放出|ほうしゅつ}できるコンデンサーを{使|つか}います。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om elektronik som går sönder och om strömavbrott.",
+  "scenarioSv": "Ni pratar om batterier, laddning och fel i elektriska saker.",
   "discussionPoints": [
-   "Har en apparat hemma gått sönder efter ett strömavbrott eller åska?",
-   "Lagar du själv saker som går sönder, eller lämnar du in dem?",
-   "Hur kan man skydda elektronik mot spänningstoppar?",
-   "Vad gör du när mobilen laddas ur för snabbt?"
+   "Hur ofta laddar du din mobil? Laddas den ur fort när det är kallt?",
+   "Använder du blixten när du tar bilder med mobilen? När?",
+   "Vad gör du om en stickkontakt känns varm?",
+   "Har du åkt med en buss eller en spårvagn som går på el? Hur var det?"
   ]
  },
  "standard": 2

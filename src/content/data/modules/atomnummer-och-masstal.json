@@ -1,22 +1,22 @@
 {
  "id": "m.atomnummer-och-masstal",
- "contentVersion": 9,
- "updatedAt": "2026-12-09",
+ "contentVersion": 10,
+ "updatedAt": "2026-12-13",
  "titleSv": "Atomnummer och masstal",
  "titleJa": "{原子番号|げんしばんごう}と{質量数|しつりょうすう}",
- "descriptionSv": "Lär dig läsa en ruta i periodiska systemet och räkna ut hur många protoner, neutroner och elektroner en atom har med hjälp av atomnummer och masstal.",
- "descriptionJa": "{周期表|しゅうきひょう}のマスの{読|よ}み{方|かた}を{学|まな}び、{原子番号|げんしばんごう}と{質量数|しつりょうすう}から、{原子|げんし}の{陽子|ようし}・{中性子|ちゅうせいし}・{電子|でんし}の{数|かず}を{計算|けいさん}できるようになります。",
+ "descriptionSv": "Lär dig läsa periodiska systemet och räkna med atomnummer, masstal och atommassa.",
+ "descriptionJa": "{周期表|しゅうきひょう}を{読|よ}み、{原子番号|げんしばんごう}・{質量数|しつりょうすう}・{原子量|げんしりょう}を{使|つか}って{計算|けいさん}できるようになります。",
  "categoryId": "R06-A04-T01",
  "tags": [
   "kemi",
-  "atomer"
+  "grundämnen"
  ],
  "level": "B2",
  "prerequisites": [
   "m.grundamnen"
  ],
  "related": [],
- "recommendedOrder": 3413,
+ "recommendedOrder": 3410.102,
  "words": [
   {
    "senseId": "s.atomnummer.1",
@@ -27,31 +27,11 @@
    "active": true
   },
   {
-   "senseId": "s.proton.1",
-   "active": true
-  },
-  {
-   "senseId": "s.neutron.1",
-   "active": true
-  },
-  {
-   "senseId": "s.elektron.1",
-   "active": true
-  },
-  {
    "senseId": "s.kemiskt-tecken.1",
    "active": true
   },
   {
    "senseId": "s.periodiska-systemet.1",
-   "active": true
-  },
-  {
-   "senseId": "s.väte.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kol.1",
    "active": true
   },
   {
@@ -72,29 +52,21 @@
   },
   {
    "senseId": "s.subtrahera.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.atommassa.1",
    "active": true
-  },
-  {
-   "senseId": "s.medelvärde.1",
-   "active": false
-  },
-  {
-   "senseId": "s.avrunda.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Räkna med atomer",
+  "titleSv": "Räkna med grundämnen",
   "paragraphs": [
-   "Takeshi läser kemi på kvällarna. På kylskåpet sitter periodiska systemet, och varje ruta har ett kemiskt tecken. C står för kol, O för syre och N för kväve. – Varför heter kväve N? frågar hans dotter Emma. – Det kommer från latin, säger Takeshi.",
-   "Ovanför varje kemiskt tecken står atomnumret. Det är antalet protoner i atomkärnan. Väte har atomnummer 1, kol har 6 och syre har 8. I en neutral atom finns det lika många elektroner som protoner, så en kolatom har också sex elektroner.",
-   "Sedan läser Takeshi om masstalet. Det är summan av protonerna och neutronerna i kärnan. Om man vill räkna ut hur många neutroner en atom har, subtraherar man atomnumret från masstalet. Den vanligaste sortens kolatom har masstal 12, och skillnaden mellan 12 och 6 är 6. Alltså har kolatomen sex neutroner.",
-   "Men i rutan för kol står det också 12,01. – Vad är det för tal? frågar Emma. Det är atommassan, alltså hur mycket en kolatom väger i medeltal. Några kolatomer har fler neutroner och väger lite mer. Atommassan är ett medelvärde, och om man avrundar den får man 12.",
-   "Emma vill testa sin pappa. – Järn har atomnummer 26 och masstal 56. Hur många neutroner har en järnatom? Takeshi räknar i huvudet: 56 minus 26 är 30. – Rätt! säger Emma. Nu får du laga middag."
+   "Takeshi läser kemi på kvällarna. På kylskåpet sitter periodiska systemet, och där har varje grundämne ett kemiskt tecken. S står för svavel och O för syre. – Varför står det N för kväve? frågar hans dotter Emma. – Det kommer från ett gammalt namn på ett annat språk, säger Takeshi.",
+   "Ovanför varje kemiskt tecken står atomnumret. Det är antalet nukleoner med positiv laddning i kärnan. Helium har atomnummer 2, kväve har 7 och syre har 8. Elektronhöljet har lika många delar med negativ laddning. Därför finns det lika mycket positiv som negativ laddning i hela byggstenen.",
+   "Sedan läser Takeshi om masstalet. Det är antalet nukleoner i kärnan, både de med positiv laddning och de andra. Om man vill räkna ut hur många av de andra nukleonerna det finns, subtraherar man atomnumret från masstalet. Skillnaden är svaret.",
+   "Men för klor står det också 35,45. – Vad är det för tal? frågar Emma. – Det är atommassan, säger Takeshi. Den visar hur mycket klor väger i medeltal. Några av klorets byggstenar har två nukleoner mer än de andra och väger lite mer. Därför är atommassan inget heltal.",
+   "Emma vill testa sin pappa. – Järn har atomnummer 26 och masstal 56. Hur många av de andra nukleonerna finns det i kärnan? Takeshi räknar i huvudet: 56 minus 26 är 30. – Rätt! säger Emma. Summan av 26 och 30 blir ju 56."
   ],
   "questions": [
    {
@@ -103,93 +75,67 @@
     "focus": "detail",
     "promptSv": "Vad visar atomnumret?",
     "options": [
-     "Antalet protoner i kärnan",
-     "Hur mycket atomen väger",
-     "Antalet neutroner i kärnan",
-     "Hur gammal atomen är"
+     "Antalet nukleoner med positiv laddning",
+     "Hur mycket grundämnet väger",
+     "Antalet nukleoner i hela kärnan",
+     "Hur gammalt grundämnet är"
     ],
     "correctIndex": 0,
-    "explanationSv": "Ovanför varje kemiskt tecken står atomnumret. Det är antalet protoner i atomkärnan.",
-    "explanationJa": "{原子番号|げんしばんごう}は{原子核|げんしかく}の{中|なか}の{陽子|ようし}の{数|かず}です。"
+    "explanationSv": "Det är antalet nukleoner med positiv laddning i kärnan.",
+    "explanationJa": "{原子番号|げんしばんごう}は、{原子核|げんしかく}の{中|なか}の{正|せい}の{電荷|でんか}をもつ{核子|かくし}（{陽子|ようし}）の{数|かず}です。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "usage",
-    "promptSv": "Hur räknar man ut antalet neutroner?",
+    "promptSv": "Hur räknar man ut hur många av de andra nukleonerna det finns?",
     "options": [
-     "Man lägger ihop atomnumret och masstalet",
-     "Man avrundar atommassan",
      "Man subtraherar atomnumret från masstalet",
-     "Man räknar elektronerna"
+     "Man lägger ihop atomnumret och masstalet",
+     "Man tittar på det kemiska tecknet",
+     "Man räknar elektronhöljet"
     ],
-    "correctIndex": 2,
-    "explanationSv": "… subtraherar man atomnumret från masstalet.",
-    "explanationJa": "{質量数|しつりょうすう}から{原子番号|げんしばんごう}を{引|ひ}きます。"
+    "correctIndex": 0,
+    "explanationSv": "Om man vill räkna ut hur många av de andra nukleonerna det finns, subtraherar man atomnumret från masstalet.",
+    "explanationJa": "{中性子|ちゅうせいし}の{数|かず}を{知|し}りたいときは、{質量数|しつりょうすう}から{原子番号|げんしばんごう}を{引|ひ}きます。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför har atommassan för kol decimaler?",
+    "focus": "inference",
+    "promptSv": "Varför är atommassan för klor inget heltal?",
     "options": [
-     "Man har mätt fel",
-     "Den är ett medelvärde av många atomer",
-     "Kol har halva protoner",
-     "Det är ett kemiskt tecken"
+     "Klorets byggstenar väger inte alla lika mycket",
+     "Klor är en gas",
+     "Klor har inget atomnummer",
+     "Klor har ett kemiskt tecken med två bokstäver"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Några kolatomer har fler neutroner och väger lite mer. Atommassan är ett medelvärde …",
-    "explanationJa": "{原子|げんし}によって{重|おも}さが{少|すこ}し{違|ちが}うので、{平均|へいきん}の{値|あたい}になります。"
+    "correctIndex": 0,
+    "explanationSv": "Några av klorets byggstenar har två nukleoner mer än de andra och väger lite mer.",
+    "explanationJa": "{塩素|えんそ}の{原子|げんし}には、ほかより{核子|かくし}が2つ{多|おお}く、{少|すこ}し{重|おも}いものがあるので、{平均|へいきん}の{原子量|げんしりょう}は{整数|せいすう}になりません。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "En kolatom har lika många elektroner som protoner.",
+    "focus": "inference",
+    "statementSv": "Syre har fler nukleoner med positiv laddning än kväve.",
     "correct": true,
-    "explanationSv": "… så en kolatom har också sex elektroner.",
-    "explanationJa": "{炭素原子|たんそげんし}には{陽子|ようし}と{同|おな}じ6{個|こ}の{電子|でんし}があります。"
+    "explanationSv": "Helium har atomnummer 2, kväve har 7 och syre har 8.",
+    "explanationJa": "{酸素|さんそ}の{原子番号|げんしばんごう}は8、{窒素|ちっそ}は7なので、{酸素|さんそ}のほうが{陽子|ようし}が{多|おお}いです。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "En järnatom har fler protoner än neutroner.",
-    "correct": false,
-    "explanationSv": "Järn har atomnummer 26 … 56 minus 26 är 30.",
-    "explanationJa": "{陽子|ようし}は26{個|こ}、{中性子|ちゅうせいし}は30{個|こ}なので、{中性子|ちゅうせいし}のほうが{多|おお}いです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Atomnumret är antalet protoner i kärnan (väte 1, kol 6, syre 8, järn 26). Masstalet är antalet protoner och neutroner tillsammans.",
-    "source": "IUPAC; Nationalencyklopedin, uppslagen ”atomnummer” och ”masstal”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Den vanligaste kolisotopen, kol-12, har 6 neutroner, och den vanligaste järnisotopen, järn-56, har 30 neutroner.",
-    "source": "Nationalencyklopedin, uppslaget ”isotop”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Kolets atommassa är ungefär 12,01 u, ett vägt medelvärde av isotoperna kol-12 och kol-13.",
-    "source": "IUPAC, standardatomvikter",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Tecknet N för kväve kommer från det latinska namnet nitrogenium.",
-    "source": "Nationalencyklopedin, uppslaget ”kväve”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "focus": "detail",
+    "statementSv": "Det finns 30 av de andra nukleonerna i kärnan hos järn.",
+    "correct": true,
+    "explanationSv": "Takeshi räknar i huvudet: 56 minus 26 är 30.",
+    "explanationJa": "56から26を{引|ひ}くと30なので、{鉄|てつ}の{原子核|げんしかく}には{中性子|ちゅうせいし}が30あります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att räkna med atomer och om periodiska systemet.",
+  "scenarioSv": "Ni pratar om att räkna med grundämnen och om periodiska systemet.",
   "discussionPoints": [
    "Tycker du om att räkna? Var i vardagen räknar du mest?",
    "Vilka kemiska tecken kan du utan att titta?",

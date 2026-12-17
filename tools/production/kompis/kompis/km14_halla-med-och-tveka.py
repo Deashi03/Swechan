@@ -1,0 +1,83 @@
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from km import *
+from ka_util import vplan
+
+INF = 'informal'
+set_sense('s.tveka.1', examples=[{'sv': 'Hon tvekade länge mellan två tröjor.', 'ja': '{彼女|かのじょ}は2{枚|まい}のセーターの{間|あいだ}で{長|なが}いこと{迷|まよ}いました。'},
+                                 {'sv': 'Tveka inte att ringa mig!', 'ja': '{遠慮|えんりょ}なく{電話|でんわ}してね！'}],
+  explanation={'sv': 'Att tveka betyder att man inte kan bestämma sig direkt, eftersom man inte är säker. Man kan tveka mellan två tröjor i en affär eller innan man svarar. ”Tveka inte att fråga!” betyder fråga gärna.',
+               'ja': '「tveka」は、{確信|かくしん}がないので、すぐに{決|き}められないという{意味|いみ}です。{店|みせ}で2{枚|まい}のセーターの{間|あいだ}で{迷|まよ}ったり、{返事|へんじ}をする{前|まえ}に{迷|まよ}ったりします。「Tveka inte att fråga!」は「{遠慮|えんりょ}なく{聞|き}いてね」という{意味|いみ}です。'})
+
+E = [
+x('precis', 'adverb', 'A2',
+  s('そのとおり', 'Ett ja när man håller med om det någon har sagt.', '{相手|あいて}の{言|い}ったことに{賛成|さんせい}するときの「はい」。', '– Vi borde gå hem nu. – Precis!', '「もう{帰|かえ}ったほうがいいね」「そのとおり！」', lab='jag håller med', order=1,
+    ex2=('– Det är för kallt för att bada. – Precis, vi stannar här.', '「{泳|およ}ぐには{寒|さむ}すぎるよ」「そうだね、ここにいよう」'),
+    expl=('Precis ensamt som svar betyder att man håller med helt: det var just det jag tänkte. Det är vanligt i alla lägen, med vänner och på jobbet. Exakt betyder samma sak men låter lite starkare.',
+          '「precis」を{一言|ひとこと}で{答|こた}えると、{完全|かんぜん}に{賛成|さんせい}だという{意味|いみ}です（「ちょうどそう{思|おも}ってた」）。{友|とも}だちとも{職場|しょくば}でも{使|つか}えます。「exakt」も{同|おな}じ{意味|いみ}ですが、{少|すこ}し{強|つよ}く{聞|き}こえます。')),
+  s('ちょうど', 'Inte mer och inte mindre; just så.', 'それより{多|おお}くも{少|すく}なくもなく、ちょうど。', 'Klockan är precis tolv.', 'ちょうど12{時|じ}です。', lab='exakt', order=2,
+    ex2=('Du ser precis ut som din mamma.', 'あなたはお{母|かあ}さんにそっくりだね。')),
+  s('ちょうど{今|いま}、たった{今|いま}', 'Alldeles nyss.', 'ついさっき。', 'Hon har precis gått.', '{彼女|かのじょ}はたった{今|いま}{出|で}たところです。', lab='nyss', order=3),
+  inv=('SO', 2)),
+x('exakt', 'interjection', 'B1',
+  s('まさにそれ', 'Ett starkt ja när någon säger just det man själv tycker.', '{相手|あいて}が{自分|じぶん}の{考|かんが}えとまったく{同|おな}じことを{言|い}ったときの{強|つよ}い「はい」。', '– Vi behöver en paus. – Exakt!', '「{休憩|きゅうけい}が{必要|ひつよう}だね」「まさにそれ！」',
+    ex2=('– Han lyssnar aldrig. – Exakt, det är det som är problemet.', '「{彼|かれ}は{全然|ぜんぜん}{聞|き}かないよね」「そう、それが{問題|もんだい}なんだよ」'),
+    expl=('Exakt som svar betyder samma sak som precis, men låter lite starkare och mer glatt, ungefär du säger just det jag menar. Man säger det ofta i en diskussion när den andra har hittat rätt ord.',
+          '{答|こた}えとしての「exakt」は「precis」と{同|おな}じ{意味|いみ}ですが、{少|すこ}し{強|つよ}く、{気持|きも}ちがこもっています（「まさに{私|わたし}が{言|い}いたいことだ」）。{議論|ぎろん}の{中|なか}で、{相手|あいて}がぴったりの{言葉|ことば}を{見|み}つけたときによく{言|い}います。')),
+  key='exakt-interj', inv=('SO', 1, 'Interjektionen (som svar); adjektivet exakt är e.exakt.')),
+x('verkligen', 'adverb', 'A2',
+  s('{本当|ほんとう}に', 'Gör det man säger starkare: mycket, på riktigt.', '{言|い}うことを{強|つよ}める：とても、{本当|ほんとう}に。', 'Det var verkligen en bra film.', '{本当|ほんとう}にいい{映画|えいが}だった。', lab='på riktigt', order=1,
+    ex2=('– Det var gott! – Verkligen!', '「おいしかったね！」「{本当|ほんとう}に！」'),
+    expl=('Verkligen gör ett ord eller en mening starkare: Jag vill verkligen komma. Ensamt som svar betyder det att man håller med helt, ungefär precis. Som fråga, Verkligen?, visar det i stället att man är förvånad eller inte tror på det.',
+          '「verkligen」は{言葉|ことば}や{文|ぶん}を{強|つよ}めます（Jag vill verkligen komma.＝{本当|ほんとう}に{行|い}きたい）。{一言|ひとこと}で{答|こた}えると、{完全|かんぜん}に{賛成|さんせい}という{意味|いみ}で、「precis」に{近|ちか}いです。{質問|しつもん}の「Verkligen?」は、{驚|おどろ}きや{疑|うたが}いを{表|あらわ}します。')),
+  s('{本当|ほんとう}に？', 'Som fråga: man är förvånad och undrar om det stämmer.', '{質問|しつもん}として：{驚|おどろ}いて、それが{本当|ほんとう}かどうか{知|し}りたい。', '– Jag har slutat dricka kaffe. – Verkligen?', '「コーヒーを{飲|の}むのをやめたんだ」「{本当|ほんとう}に？」', lab='förvåning', order=2),
+  inv=('SO', 1)),
+x('där har du rätt', 'phrase', 'B1',
+  s('その{点|てん}はそうだね', 'Man säger att den andra har rätt i en sak, ofta efter att man har tänkt efter.', '{少|すこ}し{考|かんが}えてから、{相手|あいて}のある{点|てん}が{正|ただ}しいと{認|みと}める。', '– Det blir billigare med tåget. – Där har du rätt.', '「{電車|でんしゃ}のほうが{安|やす}いよ」「それはそうだね」',
+    ex2=('Där har du rätt, jag hade inte tänkt på det.', 'それはそうだね、そこまで{考|かんが}えてなかった。'),
+    expl=('Där har du rätt säger man när den andra har sagt något som man inte hade tänkt på, eller när man först tyckte annorlunda. Det låter vänligt och ärligt. Precis och exakt säger att man tyckte så redan från början.',
+          '「där har du rätt」は、{相手|あいて}が{自分|じぶん}の{考|かんが}えていなかったことを{言|い}ったときや、{最初|さいしょ}は{違|ちが}う{意見|いけん}だったときに{言|い}います。{感|かん}じがよく、{素直|すなお}に{聞|き}こえます。「precis」や「exakt」は、{最初|さいしょ}からそう{思|おも}っていたという{意味|いみ}です。')),
+  inv='SO'),
+x('i och för sig', 'phrase', 'B1',
+  s('それはそうだけど', 'Man håller med om en del, men vill ofta säga något emot efteråt.', 'ある{程度|ていど}は{賛成|さんせい}するが、そのあと{反対|はんたい}のことを{言|い}うことが{多|おお}い。', 'Det är i och för sig sant, men jag vill ändå inte.', 'それはそうなんだけど、やっぱり{行|い}きたくない。',
+    ex2=('Huset är i och för sig fint, men det ligger för långt bort.', 'その{家|いえ}は{確|たし}かにすてきだけど、{遠|とお}すぎる。'),
+    expl=('I och för sig betyder att man håller med om en sak, men bara till en del. Efter det kommer ofta men: Det är i och för sig billigt, men ... Där har du rätt håller med mer helt.',
+          '「i och för sig」は、ある{点|てん}には{賛成|さんせい}するけれど、{全部|ぜんぶ}ではないという{意味|いみ}です。そのあとに「men（でも）」がよく{来|き}ます（Det är i och för sig billigt, men ...＝{確|たし}かに{安|やす}いけど…）。「där har du rätt」のほうが、もっとはっきり{賛成|さんせい}しています。')),
+  inv='SO'),
+x('inte direkt', 'phrase', 'B1',
+  s('{別|べつ}に〜というわけでもない', 'Ett mjukt nej: det stämmer inte riktigt, men man vill inte säga det hårt.', '{柔|やわ}らかい「いいえ」：そうとは{言|い}えないが、きつく{言|い}いたくない。', '– Är du arg? – Inte direkt, bara trött.', '「{怒|おこ}ってる？」「{別|べつ}に。{疲|つか}れてるだけ」',
+    ex2=('Det var inte direkt billigt.', '{決|けっ}して{安|やす}くはなかったよ。'),
+    expl=('Inte direkt gör ett nej mjukare: – Gillar du fisk? – Inte direkt. Det kan också betyda motsatsen, på skämt: Det var inte direkt billigt betyder det var dyrt. Inte riktigt är ännu lite mjukare och ärligare.',
+          '「inte direkt」は「いいえ」を{柔|やわ}らかくします（「{魚|さかな}{好|す}き？」「{別|べつ}に」）。{冗談|じょうだん}っぽく{反対|はんたい}の{意味|いみ}にもなります（Det var inte direkt billigt.＝{全然|ぜんぜん}{安|やす}くなかった＝{高|たか}かった）。「inte riktigt」はさらに{少|すこ}し{柔|やわ}らかく、{素直|すなお}な{言|い}い{方|かた}です。')),
+  inv='SO'),
+x('inte riktigt', 'phrase', 'A2',
+  s('ちょっと{違|ちが}う、あまり〜ない', 'Ett snällt sätt att säga nej eller att man inte håller med.', '「いいえ」や{反対|はんたい}の{意見|いけん}を{優|やさ}しく{伝|つた}える{言|い}い{方|かた}。', '– Var filmen bra? – Inte riktigt.', '「{映画|えいが}よかった？」「あんまり」', lab='snällt nej', order=1,
+    ex2=('Det är inte riktigt vad jag menar.', 'ちょっとそういう{意味|いみ}じゃないんだ。'),
+    expl=('Inte riktigt säger nej på ett snällt sätt: det stämmer nästan, men inte helt. Det är vanligt när man inte håller med en kompis men inte vill låta hård. Inte direkt kan låta lite kallare eller ironiskt.',
+          '「inte riktigt」は{優|やさ}しく「いいえ」と{言|い}う{言|い}い{方|かた}です（ほぼそうだけど、{完全|かんぜん}ではない）。{友|とも}だちに{反対|はんたい}だけど、きつく{聞|き}こえたくないときによく{使|つか}います。「inte direkt」は{少|すこ}し{冷|つめ}たく、または{皮肉|ひにく}っぽく{聞|き}こえることがあります。')),
+  s('まだ{完全|かんぜん}には〜ない', 'Inte helt; nästan men inte ännu.', '{完全|かんぜん}ではない、もう{少|すこ}しだ。', 'Maten är inte riktigt klar än.', '{料理|りょうり}はまだ{完全|かんぜん}にはできていない。', lab='inte helt', order=2),
+  inv='SO'),
+]
+words = ['s.precis.1', 's.exakt-interj.1', 's.verkligen.1', 's.där-har-du-rätt.1', 's.i-och-för-sig.1', 's.inte-direkt.1', 's.inte-riktigt.1', 's.både-och.1', 's.tveka.1', 's.tveksam.1']
+reading = ('Vilken film?', [
+ 'Det är fredag kväll. Yuki och Jonas ska se en film hos Emma. – Ska vi se den nya filmen om monster? frågar Emma. Jonas tvekar. – Jag vet inte. Jag är lite tveksam till sådana filmer.',
+ '– Är du rädd? frågar Yuki och skrattar. – Inte direkt, säger Jonas. Men jag sover dåligt efteråt. – Där har du rätt, säger Emma. Förra gången drömde jag om monster en hel vecka.',
+ '– Vi kan se något roligt i stället, säger Yuki. – Precis! säger Jonas. – Exakt, säger Emma. Vi behöver verkligen skratta efter en lång vecka.',
+ 'Men den första roliga filmen de hittar är inte riktigt bra. – Den är i och för sig rolig, säger Yuki, men vi har redan sett den två gånger.',
+ 'Till slut väljer de en film om en hund som blir polis. – Är den rolig eller spännande? frågar Jonas. – Både och, säger Emma och hämtar mer att dricka.'],
+ [ch('q1', 'detail', 'Varför är Jonas tveksam till filmer om monster?', ['Han sover dåligt efteråt', 'Han tycker att de är tråkiga', 'Han har sett alla', 'Han är för trött'],
+     'Men jag sover dåligt efteråt.', 'ヨナスはモンスターの{映画|えいが}を{見|み}たあと、よく{眠|ねむ}れません。'),
+  ch('q2', 'usage', 'Vad menar Emma med ”där har du rätt”?', ['Hon håller med Jonas', 'Hon tycker att Jonas har fel', 'Hon vill prata om något annat', 'Hon är arg på Jonas'],
+     '– Där har du rätt, säger Emma.', '「där har du rätt」は、{相手|あいて}の{言|い}うことが{正|ただ}しいと{認|みと}める{言|い}い{方|かた}です。'),
+  ch('q3', 'usage', 'Vad visar Yuki med ”i och för sig”?', ['Hon håller med lite, men har ett men', 'Hon håller med helt', 'Hon säger nej direkt', 'Hon vet inte vad filmen handlar om'],
+     '– Den är i och för sig rolig, säger Yuki, men vi har redan sett den två gånger.', 'ユキは{映画|えいが}がおもしろいことは{認|みと}めていますが、「でも」と{続|つづ}けています。'),
+  tf('q4', 'inference', 'Emma tycker också att filmer om monster kan vara jobbiga.', True,
+     'Förra gången drömde jag om monster en hel vecka.', 'エマも{前回|ぜんかい}、{一週間|いっしゅうかん}こわい{夢|ゆめ}を{見|み}ました。'),
+  ch('q5', 'detail', 'Vilken film väljer de till slut?', ['En film om en hund som blir polis', 'Den nya filmen om monster', 'En film som de har sett två gånger', 'En film om en katt'],
+     'Till slut väljer de en film om en hund som blir polis.', '{最後|さいご}に、{警察官|けいさつかん}になる{犬|いぬ}の{映画|えいが}を{選|えら}びました。')])
+conv = ('Du och en kompis ska bestämma vad ni ska göra i helgen, men ni tycker inte riktigt lika.',
+ ['Håll med om ett förslag med precis eller exakt.', 'Säg att du håller med lite, men inte helt, med i och för sig.', 'Säg nej på ett snällt sätt med inte riktigt eller inte direkt.', 'Hur visar du på japanska att du tvekar?'])
+vplan(text=['s.precis.1', 's.exakt-interj.1', 's.verkligen.1', 's.där-har-du-rätt.1', 's.i-och-för-sig.1', 's.inte-direkt.1', 's.inte-riktigt.1'])
+kmod('halla-med-och-tveka', '{賛成|さんせい}する・{迷|まよ}う',
+     'Lär dig hålla med en kompis helt eller bara lite, säga nej på ett snällt sätt och visa att du tvekar.',
+     '{友|とも}だちに{完全|かんぜん}に、または{少|すこ}しだけ{賛成|さんせい}する{言|い}い{方|かた}、{優|やさ}しく「いいえ」と{言|い}う{言|い}い{方|かた}、{迷|まよ}っていることを{示|しめ}す{言|い}い{方|かた}を{学|まな}びます。',
+     'B1', words, reading, conv, E)

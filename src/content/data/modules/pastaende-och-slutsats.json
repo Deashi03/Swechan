@@ -1,40 +1,43 @@
 {
  "id": "m.pastaende-och-slutsats",
- "contentVersion": 6,
- "updatedAt": "2026-12-09",
- "titleSv": "Påstående och slutsats",
- "titleJa": "{主張|しゅちょう}と{結論|けつろん}",
- "descriptionSv": "Lär dig skilja mellan sakpåståenden och värdepåståenden, hur man drar en slutsats steg för steg och hur man undviker att generalisera för snabbt.",
- "descriptionJa": "{事実|じじつ}についての{主張|しゅちょう}と{価値判断|かちはんだん}を{区別|くべつ}すること、{一歩|いっぽ}ずつ{結論|けつろん}を{導|みちび}く{方法|ほうほう}、そして{急|いそ}いで{一般化|いっぱんか}しないようにする{方法|ほうほう}を{学|まな}びます。",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Påståenden och deras grund",
+ "titleJa": "{主張|しゅちょう}とその{根拠|こんきょ}",
+ "descriptionSv": "Lär dig skilja mellan påståenden om fakta och påståenden om värden, avgöra om ett påstående har goda skäl och se hur ett enda exempel kan visa att ett påstående är fel.",
+ "descriptionJa": "{事実|じじつ}についての{主張|しゅちょう}と{価値|かち}についての{主張|しゅちょう}を{区別|くべつ}し、{主張|しゅちょう}によい{根拠|こんきょ}があるかどうかを{判断|はんだん}し、たった{一|ひと}つの{例|れい}で{主張|しゅちょう}の{誤|あやま}りを{示|しめ}せることを{学|まな}びます。",
  "categoryId": "R04-A04-T01",
  "tags": [
   "filosofi",
-  "tänkande",
+  "logik",
   "argumentation"
  ],
  "level": "B2",
  "prerequisites": [
-  "m.begrepp-och-definition",
-  "m.motivera-ett-pastaende"
+  "m.begrepp-och-definition"
  ],
  "related": [],
- "recommendedOrder": 2202,
+ "recommendedOrder": 2200.138,
  "words": [
   {
-   "senseId": "s.påstående.1",
+   "senseId": "s.tillräckligt-villkor.1",
    "active": true
   },
   {
-   "senseId": "s.påstå.1",
+   "senseId": "s.entydig.1",
    "active": true
   },
   {
-   "senseId": "s.hävda.1",
+   "senseId": "s.motexempel.1",
+   "active": true
+  },
+  {
+   "senseId": "s.distinktion.1",
    "active": true
   },
   {
    "senseId": "s.utsaga.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.sakpåstående.1",
@@ -43,10 +46,6 @@
   {
    "senseId": "s.värdepåstående.1",
    "active": true
-  },
-  {
-   "senseId": "s.sanningsvärde.1",
-   "active": false
   },
   {
    "senseId": "s.välgrundad.1",
@@ -59,132 +58,90 @@
   {
    "senseId": "s.tvärsäker.1",
    "active": true
-  },
-  {
-   "senseId": "s.slutsats.1",
-   "active": true
-  },
-  {
-   "senseId": "s.dra-slutsatser.1",
-   "active": true
-  },
-  {
-   "senseId": "s.följa-av.1",
-   "active": true
-  },
-  {
-   "senseId": "s.följaktligen.1",
-   "active": false
-  },
-  {
-   "senseId": "s.härleda.1",
-   "active": false
-  },
-  {
-   "senseId": "s.förhastad.1",
-   "active": true
-  },
-  {
-   "senseId": "s.generalisera.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Från påstående till slutsats",
+  "titleSv": "Påståenden och deras grund",
   "paragraphs": [
-   "I dag talar läraren Karin om påståenden. Hon skriver två meningar på tavlan: ”Stockholm är Sveriges huvudstad” och ”Stockholm är Sveriges finaste stad”. Båda är utsagor, men de är olika sorters påståenden.",
-   "– Den första meningen är ett sakpåstående, säger Karin. Den har ett sanningsvärde: den är antingen sann eller falsk, och vi kan kontrollera den. Den andra är ett värdepåstående. Där kan vi inte mäta vem som har rätt, men vi kan fråga varför någon hävdar det.",
-   "Jonas påstår att alla svenskar dricker kaffe varje dag. – Det är en förhastad slutsats, säger Sofia. Du känner tre personer som dricker kaffe varje dag, och nu generaliserar du till tio miljoner. Jonas är tvärsäker, men när de letar i statistiken visar det sig att påståendet är grundlöst.",
-   "Karin visar ett klassiskt exempel som bygger på Aristoteles logik: ”Alla människor kommer att dö. Sokrates är en människa. Följaktligen kommer Sokrates att dö.” Slutsatsen följer av de två första meningarna. Om de är sanna, måste slutsatsen också vara sann.",
-   "– En bra tänkare vill inte dra slutsatser för snabbt, säger Karin. Hon härleder dem steg för steg från det hon vet. Då blir slutsatsen välgrundad. Sofia tänker att det låter enkelt, men att det är svårt i praktiken."
+   "Allt som någon säger eller skriver om hur något är kallas en utsaga. Men alla utsagor är inte av samma slag. Det finns en viktig distinktion mellan sakpåståenden och värdepåståenden.",
+   "”Stockholm är Sveriges huvudstad” är ett sakpåstående. Det är antingen sant eller falskt, och man kan kontrollera det. ”Stockholm är Sveriges finaste stad” är ett värdepåstående. Det visar vad någon tycker. Man kan inte mäta vem som har rätt, men man kan fråga efter skäl.",
+   "Ett påstående är välgrundat när det bygger på fakta och goda skäl. Ett påstående utan sådana skäl är grundlöst. Ofta räcker ett enda motexempel för att visa att ett påstående om ”alla” är fel. Om någon säger att alla djur i havet är fiskar, räcker det att visa en val.",
+   "Ett bra påstående är också entydigt, alltså går det bara att förstå på ett sätt. ”Sara ringde Karin när hon kom hem” är inte entydigt. Vem kom hem, Sara eller Karin?",
+   "Ibland säger någon att en sak alltid leder till en annan. Att det regnar är ett tillräckligt villkor för att gatan blir våt: om det regnar, blir gatan alltid våt. Men gatan kan också bli våt på andra sätt. Den som är tvärsäker tror att hen alltid har rätt. Men att vara säker är inte samma sak som att ha goda skäl. En bra tänkare frågar därför alltid: Vad bygger påståendet på?"
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "detail",
+    "focus": "usage",
     "promptSv": "Vilken mening är ett värdepåstående?",
     "options": [
      "Stockholm är Sveriges huvudstad",
-     "Sokrates är en människa",
-     "Alla människor kommer att dö",
+     "Kenji är tjugo år",
+     "Det regnar i dag",
      "Stockholm är Sveriges finaste stad"
     ],
     "correctIndex": 3,
-    "explanationSv": "Den andra är ett värdepåstående.",
-    "explanationJa": "「いちばん{素敵|すてき}」は{価値判断|かちはんだん}です。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "usage",
-    "promptSv": "Varför säger Sofia att Jonas slutsats är förhastad?",
-    "options": [
-     "Han har läst för mycket statistik",
-     "Han generaliserar från bara tre personer",
-     "Han dricker inte kaffe själv",
-     "Han håller med Karin"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Du känner tre personer som dricker kaffe varje dag, och nu generaliserar du till tio miljoner.",
-    "explanationJa": "{三人|さんにん}だけを{見|み}て、{全員|ぜんいん}について{言|い}っているからです。"
+    "explanationSv": "”Stockholm är Sveriges finaste stad” är ett värdepåstående.",
+    "explanationJa": "「ストックホルムはスウェーデンでいちばん{素敵|すてき}な{町|まち}だ」は、{人|ひと}がどう{思|おも}うかを{示|しめ}す{価値判断|かちはんだん}です。"
    },
    {
     "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Man kan kontrollera om ett sakpåstående är sant.",
+    "correct": true,
+    "explanationSv": "Det är antingen sant eller falskt, och man kan kontrollera det.",
+    "explanationJa": "{事実|じじつ}についての{主張|しゅちょう}は{正|ただ}しいか{間違|まちが}っているかのどちらかで、{確|たし}かめることができます。"
+   },
+   {
+    "kind": "choice",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "Jonas påstående visade sig vara grundlöst.",
-    "correct": true,
-    "explanationSv": "När de letar i statistiken visar det sig att påståendet är grundlöst.",
-    "explanationJa": "{統計|とうけい}を{調|しら}べると、{根拠|こんきょ}がないとわかりました。"
-   },
-   {
-    "kind": "choice",
-    "id": "q4",
-    "focus": "cause",
-    "promptSv": "Varför måste slutsatsen om Sokrates vara sann?",
+    "promptSv": "Hur kan man visa att påståendet ”alla djur i havet är fiskar” är fel?",
     "options": [
-     "Karin säger det",
-     "Sokrates var en känd filosof",
-     "Den följer av två sanna meningar",
-     "Den är ett värdepåstående"
+     "Med ett värdepåstående",
+     "Genom att vara tvärsäker",
+     "Med ett enda motexempel",
+     "Med många fiskar"
     ],
     "correctIndex": 2,
-    "explanationSv": "Slutsatsen följer av de två första meningarna. Om de är sanna, måste slutsatsen också vara sann.",
-    "explanationJa": "{二|ふた}つの{文|ぶん}が{正|ただ}しければ、{結論|けつろん}も{正|ただ}しくなります。"
+    "explanationSv": "Ofta räcker ett enda motexempel för att visa att ett påstående om ”alla” är fel.",
+    "explanationJa": "「すべて」についての{主張|しゅちょう}が{間違|まちが}っていることは、{反例|はんれい}が{一|ひと}つあれば{示|しめ}せます。"
    },
    {
     "kind": "truefalse",
-    "id": "q5",
+    "id": "q4",
     "focus": "inference",
-    "statementSv": "Enligt Karin blir en slutsats välgrundad när man drar den snabbt.",
+    "statementSv": "Den som är mycket säker har alltid goda skäl.",
     "correct": false,
-    "explanationSv": "En bra tänkare vill inte dra slutsatser för snabbt … Då blir slutsatsen välgrundad.",
-    "explanationJa": "{一歩|いっぽ}ずつ{導|みちび}き{出|だ}すと、{根拠|こんきょ}のしっかりした{結論|けつろん}になります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Exemplet ”Alla människor är dödliga. Sokrates är en människa. Alltså är Sokrates dödlig.” är det klassiska läroboksexemplet på en syllogism i den aristoteliska logiken. Exemplet finns inte hos Aristoteles själv.",
-    "source": "Nationalencyklopedin, ”syllogism”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "explanationSv": "Men att vara säker är inte samma sak som att ha goda skäl.",
+    "explanationJa": "{自信|じしん}があることと、よい{理由|りゆう}があることは{同|おな}じではありません。"
    },
    {
-    "text": "Sveriges folkmängd passerade tio miljoner 2017.",
-    "source": "SCB, befolkningsstatistik",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "kind": "choice",
+    "id": "q5",
+    "focus": "inference",
+    "promptSv": "Varför är regn inte ett nödvändigt villkor för en våt gata?",
+    "options": [
+     "Det regnar aldrig i staden",
+     "Regn gör inte gatan våt",
+     "Gatan kan också bli våt på andra sätt",
+     "Regn är ett värdepåstående"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Men gatan kan också bli våt på andra sätt.",
+    "explanationJa": "{道|みち}は{雨|あめ}{以外|いがい}の{理由|りゆう}でも{濡|ぬ}れるので、{雨|あめ}は{必要条件|ひつようじょうけん}ではありません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni sorterar påståenden från nyheter och vardag.",
+  "scenarioSv": "Ni läser nyheter och reklam tillsammans och tittar på vilka påståenden som finns där.",
   "discussionPoints": [
-   "Ge ett sakpåstående och ett värdepåstående om din hemstad.",
-   "När drog du en förhastad slutsats senast?",
-   "Varför är det lätt att generalisera om människor från andra länder?",
-   "Hur kan man märka att någon är tvärsäker utan goda skäl?"
+   "Hitta ett sakpåstående och ett värdepåstående i en reklam. Hur ser man skillnaden?",
+   "Har du varit tvärsäker på något och sedan märkt att du hade fel?",
+   "Ge ett exempel på ett grundlöst rykte. Varför sprids sådana rykten?",
+   "Finns det meningar på japanska som inte är entydiga? Ge ett exempel."
   ]
  },
  "standard": 2

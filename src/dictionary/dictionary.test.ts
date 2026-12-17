@@ -57,7 +57,7 @@ describe('text segmentation', () => {
   it('links inflected words and particle verbs to entries', () => {
     const spans = segmentText('Sedan ska hon plocka undan kläder. Armén belägrade staden.', index);
     const linked = spans.filter((s) => s.entryIds.length);
-    expect(linked.map((s) => s.text)).toEqual(['plocka undan', 'Armén', 'belägrade']);
+    expect(linked.map((s) => s.text)).toEqual(['Sedan', 'plocka undan', 'Armén', 'belägrade']); // sedan is an entry since etapp 7 (Småord & sambandsord)
     expect(spans.map((s) => s.text).join('')).toBe('Sedan ska hon plocka undan kläder. Armén belägrade staden.');
   });
 });

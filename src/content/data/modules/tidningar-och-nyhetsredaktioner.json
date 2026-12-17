@@ -1,22 +1,20 @@
 {
  "id": "m.tidningar-och-nyhetsredaktioner",
- "contentVersion": 3,
- "updatedAt": "2026-12-03",
- "titleSv": "Tidningar och nyhetsredaktioner",
- "titleJa": "{新聞|しんぶん}と{編集部|へんしゅうぶ}",
- "descriptionSv": "Lär dig prata om olika sorters tidningar, om hur en tidning blir till på redaktionen och på tryckeriet, och om hur man läser nyheter på papper och på nätet.",
- "descriptionJa": "いろいろな{種類|しゅるい}の{新聞|しんぶん}、{編集部|へんしゅうぶ}と{印刷所|いんさつじょ}で{新聞|しんぶん}ができるまで、そして{紙|かみ}とネットでニュースを{読|よ}むことについて{話|はな}せるようになります。",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Dagstidningar i Sverige",
+ "titleJa": "スウェーデンの{日刊紙|にっかんし}",
+ "descriptionSv": "Lär dig vilka sorters tidningar som finns i Sverige, hur en tidning kommer till läsaren och varför papperstidningarna har färre läsare i dag.",
+ "descriptionJa": "スウェーデンにどんな{種類|しゅるい}の{新聞|しんぶん}があるか、{新聞|しんぶん}がどのように{読者|どくしゃ}に{届|とど}くか、そしてなぜ{今|いま}{紙|かみ}の{新聞|しんぶん}の{読者|どくしゃ}が{減|へ}っているのかを{学|まな}びます。",
  "categoryId": "R03-A06-T01",
  "tags": [
   "medier",
-  "nyheter"
+  "tidningar"
  ],
  "level": "B1",
- "prerequisites": [
-  "m.gemenskap-och-foreningsliv"
- ],
+ "prerequisites": [],
  "related": [],
- "recommendedOrder": 1801,
+ "recommendedOrder": 1800.087,
  "words": [
   {
    "senseId": "s.papperstidning.1",
@@ -52,137 +50,95 @@
   },
   {
    "senseId": "s.upplaga.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.tryckeri.1",
-   "active": false
-  },
-  {
-   "senseId": "s.läsare.1",
    "active": true
-  },
-  {
-   "senseId": "s.nyhetssajt.1",
-   "active": true
-  },
-  {
-   "senseId": "s.betalvägg.1",
-   "active": false
-  },
-  {
-   "senseId": "s.bilaga.2",
-   "active": true
-  },
-  {
-   "senseId": "s.redaktion.1",
-   "active": true
-  },
-  {
-   "senseId": "s.journalist.1",
-   "active": true
-  },
-  {
-   "senseId": "s.mediehus.1",
-   "active": false
   }
  ],
  "reading": {
-  "titleSv": "En natt på tidningen",
+  "titleSv": "Tidningar på papper och på nätet",
   "paragraphs": [
-   "Klockan är tio på kvällen. På redaktionen sitter några journalister och skriver de sista texterna. Det är en morgontidning, så allt måste vara klart före midnatt. Sedan åker texterna till ett tryckeri utanför stan.",
-   "Tidningen är en vanlig dagstidning och kommer ut sex dagar i veckan. På lördagar ligger det också en bilaga om mat och resor i den. För tjugo år sedan var upplagan dubbelt så stor. Nu läser många hellre nyheterna på tidningens nyhetssajt.",
-   "Många artiklar på nätet ligger bakom en betalvägg. Den som har en prenumeration kan läsa allt. – Utan läsare som betalar kan vi inte betala våra journalister, säger chefen. Tidningen ägs i dag av ett stort mediehus som har femton andra tidningar.",
-   "Klockan fyra på morgonen hämtar Johan tidningarna. Han är tidningsbud och cyklar runt i sitt område i två timmar. Han lägger papperstidningen i brevlådorna, och ingen är vaken.",
-   "På bussen till jobbet läser några en gratistidning. Andra tittar på en kvällstidning i mobilen, med stora rubriker om sport och kändisar. Men hos Johans granne Karin ligger morgontidningen på köksbordet, bredvid kaffet."
+   "I Sverige läser många människor en dagstidning, alltså en tidning som kommer ut nästan varje dag. Det finns två sorter. En morgontidning kommer tidigt på morgonen, och många får den hem till dörren. En kvällstidning har stora rubriker och många bilder och skriver mycket om sport och kända personer.",
+   "Den som vill ha morgontidningen hemma har ofta en prenumeration. Man betalar varje månad, och tidningen kommer tills man säger upp den. Ett tidningsbud lämnar tidningen i brevlådan tidigt på morgonen, medan de flesta fortfarande sover.",
+   "Tidningen trycks på natten på ett tryckeri. Upplagan visar hur många tidningar som trycks varje gång. En stor upplaga betyder att många köper tidningen.",
+   "Det finns också gratistidningar, som man får utan att betala, till exempel på bussen eller tåget. De får sina pengar från företag som vill synas i tidningen.",
+   "I dag läser fler och fler nyheterna på nätet. Därför har många papperstidningar en mindre upplaga än förr. Men en del människor vill fortfarande hålla en papperstidning i handen när de dricker sitt kaffe."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Varför måste allt vara klart före midnatt?",
+    "promptSv": "Vem lämnar tidningen i brevlådan?",
     "options": [
-     "Journalisterna vill gå hem",
-     "Tidningen ska tryckas och komma på morgonen",
-     "Tryckeriet stänger klockan tio",
-     "Kvällstidningen kommer ut då"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Det är en morgontidning, så allt måste vara klart före midnatt. Sedan åker texterna till ett tryckeri.",
-    "explanationJa": "{朝刊|ちょうかん}なので、{夜|よる}のうちに{印刷|いんさつ}しなければなりません。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför har upplagan blivit mindre?",
-    "options": [
-     "Många läser hellre nyheterna på nätet",
-     "Tidningen kommer bara ut på lördagar",
-     "Tidningsbuden har slutat",
-     "Bilagan har blivit dyrare"
+     "Ett tidningsbud",
+     "Ett tryckeri",
+     "En kvällstidning",
+     "En läsare"
     ],
     "correctIndex": 0,
-    "explanationSv": "Nu läser många hellre nyheterna på tidningens nyhetssajt.",
-    "explanationJa": "ネットでニュースを{読|よ}む{人|ひと}が{増|ふ}えたからです。"
+    "explanationSv": "Ett tidningsbud lämnar tidningen i brevlådan tidigt på morgonen, medan de flesta fortfarande sover.",
+    "explanationJa": "{新聞配達員|しんぶんはいたついん}が{朝早|あさはや}く{郵便受|ゆうびんう}けに{新聞|しんぶん}を{入|い}れます。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "En gratistidning kostar lite pengar.",
+    "correct": false,
+    "explanationSv": "Det finns också gratistidningar, som man får utan att betala, till exempel på bussen eller tåget.",
+    "explanationJa": "フリーペーパーはお{金|かね}を{払|はら}わずにもらえます。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad betyder det att en artikel ligger bakom en betalvägg?",
+    "promptSv": "Vilket ord passar? ”Jag betalar varje månad, för jag har en … på tidningen.”",
     "options": [
-     "Artikeln är gammal",
-     "Artikeln finns bara på papper",
-     "Man måste betala för att läsa hela artikeln",
-     "Artikeln handlar om pengar"
+     "upplaga",
+     "prenumeration",
+     "tryckeri",
+     "morgontidning"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Den som har en prenumeration kan läsa allt.",
-    "explanationJa": "{全部|ぜんぶ}{読|よ}むにはお{金|かね}を{払|はら}う{必要|ひつよう}があります。"
+    "correctIndex": 1,
+    "explanationSv": "Den som vill ha morgontidningen hemma har ofta en prenumeration.",
+    "explanationJa": "{毎月|まいつき}{払|はら}って{新聞|しんぶん}を{受|う}け{取|と}るのは「prenumeration（{定期購読|ていきこうどく}）」です。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Johan delar ut tidningar på morgonen innan folk har vaknat.",
-    "correct": true,
-    "explanationSv": "Klockan fyra på morgonen hämtar Johan tidningarna … och ingen är vaken.",
-    "explanationJa": "ヨハンは{朝四時|あさよじ}から、みんなが{寝|ね}ている{間|あいだ}に{配達|はいたつ}します。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q5",
     "focus": "inference",
-    "statementSv": "Tidningen ägs av journalisterna själva.",
-    "correct": false,
-    "explanationSv": "Tidningen ägs i dag av ett stort mediehus som har femton andra tidningar.",
-    "explanationJa": "{大|おお}きなメディア{企業|きぎょう}がその{新聞|しんぶん}を{持|も}っています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "I Sverige skiljer man mellan morgontidningar, som de flesta läser genom en prenumeration, och kvällstidningar, som säljs i lösnummer, har stora rubriker och förr kom ut på eftermiddagen.",
-    "source": "Nationalencyklopedin, uppslagsorden morgontidning och kvällstidning",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "statementSv": "Färre människor köper papperstidningar i dag än förr.",
+    "correct": true,
+    "explanationSv": "Därför har många papperstidningar en mindre upplaga än förr.",
+    "explanationJa": "{発行部数|はっこうぶすう}が{減|へ}っているので、{紙|かみ}の{新聞|しんぶん}を{買|か}う{人|ひと}は{減|へ}っています。"
    },
    {
-    "text": "Allt färre läser papperstidningar och allt fler läser nyheterna på nätet, där många artiklar ligger bakom en betalvägg.",
-    "source": "Nordicom, Göteborgs universitet: Mediebarometern",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "kind": "choice",
+    "id": "q5",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att en tidning ”kommer ut” varje dag?",
+    "options": [
+     "Att den blir klar och finns att läsa varje dag",
+     "Att den går ut ur huset",
+     "Att den trycks på natten",
+     "Att den är gratis"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "I Sverige läser många människor en dagstidning, alltså en tidning som kommer ut nästan varje dag.",
+    "explanationJa": "「komma ut」は、{新聞|しんぶん}ができあがって{読|よ}めるようになる、という{意味|いみ}です。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur ni läser nyheter och om tidningar i olika länder.",
+  "scenarioSv": "Ni pratar om hur ni läser nyheter.",
   "discussionPoints": [
-   "Läser du en papperstidning, en nyhetssajt eller båda?",
-   "Har du någon gång haft en prenumeration på en tidning?",
-   "Vilka sorters tidningar finns i ditt hemland? Finns det kvällstidningar?",
-   "Tycker du att det är rätt att nyheter ligger bakom en betalvägg?"
+   "Läser du nyheter på papper eller på nätet? Varför?",
+   "Har du en prenumeration på en tidning eller en tjänst?",
+   "Vilka skillnader finns mellan japanska och svenska tidningar?",
+   "Tror du att papperstidningar finns kvar om tjugo år?"
   ]
  },
  "standard": 2

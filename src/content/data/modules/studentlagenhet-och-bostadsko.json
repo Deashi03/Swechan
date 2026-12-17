@@ -1,0 +1,160 @@
+{
+ "id": "m.studentlagenhet-och-bostadsko",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Studentlägenhet och bostadskö",
+ "titleJa": "{学生|がくせい}アパートと{入居待|にゅうきょま}ち",
+ "descriptionSv": "Hur man berättar om sitt sökande efter en bostad som student, från tiden i kön till dagen då man flyttar in, och vilka sätt att bo som finns när kön är för lång.",
+ "descriptionJa": "{学生|がくせい}として{住|す}まいを{探|さが}す{話|はな}をできるようになります。{順番待|じゅんばんま}ちから{入居|にゅうきょ}の{日|ひ}まで、そして{順番待|じゅんばんま}ちが{長|なが}すぎるときにどんな{住|す}み{方|かた}があるかについてです。",
+ "categoryId": "R02-A07-T06",
+ "tags": [
+  "vardag",
+  "samtal"
+ ],
+ "level": "B1",
+ "prerequisites": [
+  "m.utbytesstudent-och-kursare"
+ ],
+ "related": [],
+ "recommendedOrder": 1160.39,
+ "words": [
+  {
+   "senseId": "s.studentlägenhet.1",
+   "active": true
+  },
+  {
+   "senseId": "s.bostadskö.1",
+   "active": true
+  },
+  {
+   "senseId": "s.köpoäng.1",
+   "active": true
+  },
+  {
+   "senseId": "s.andrahandskontrakt.1",
+   "active": true
+  },
+  {
+   "senseId": "s.inneboende.1",
+   "active": true
+  },
+  {
+   "senseId": "s.möblerad.1",
+   "active": true
+  },
+  {
+   "senseId": "s.hyra-ut.1",
+   "active": true
+  },
+  {
+   "senseId": "s.flytta-in.1",
+   "active": true
+  },
+  {
+   "senseId": "s.dela-lägenhet.1",
+   "active": true
+  },
+  {
+   "senseId": "s.korridorsrum.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Ali vill ha eget kök",
+  "paragraphs": [
+   "Ali har bott i ett korridorsrum i två år. Nu vill han ha en studentlägenhet med eget kök. Han har stått i bostadskön sedan han började plugga och har samlat 700 köpoäng.",
+   "– Det räcker inte, säger Karin. För de bästa lägenheterna behöver man mer än tusen. Men du kan ju hyra i andra hand ett tag?",
+   "På nätet hittar Ali en möblerad etta som en kvinna hyr ut i ett år, medan hon jobbar i Japan. Han får ett andrahandskontrakt och kan flytta in den första september. Han behöver inte ens köpa en säng.",
+   "Karin bor själv som inneboende hos en äldre man. – Det är billigt, säger hon, men jag får inte ha fest. Förra året försökte hon dela lägenhet med två kompisar, men de bråkade om disken hela tiden."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Hur länge har Ali bott i sitt korridorsrum?",
+    "options": [
+     "I ett år",
+     "I sju år",
+     "I två år",
+     "Sedan i september"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Ali har bott i ett korridorsrum i två år.",
+    "explanationJa": "アリは2{年間|ねんかん}、{学生寮|がくせいりょう}の{個室|こしつ}に{住|す}んでいます。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "inference",
+    "statementSv": "Ali har tillräckligt med köpoäng för de bästa lägenheterna.",
+    "correct": false,
+    "explanationSv": "För de bästa lägenheterna behöver man mer än tusen.",
+    "explanationJa": "アリのポイントは700{点|てん}なので{足|た}りません。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Varför behöver Ali inte köpa en säng?",
+    "options": [
+     "Han har en säng i korridoren",
+     "Karin ger honom en",
+     "Lägenheten är möblerad",
+     "Han ska bo som inneboende"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "På nätet hittar Ali en möblerad etta som en kvinna hyr ut i ett år, medan hon jobbar i Japan.",
+    "explanationJa": "アパートは{家具付|かぐつ}きです。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "detail",
+    "promptSv": "När kan Ali flytta in?",
+    "options": [
+     "Om ett år",
+     "Nästa vecka",
+     "Den första september",
+     "När han har tusen köpoäng"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Han får ett andrahandskontrakt och kan flytta in den första september.",
+    "explanationJa": "9{月|がつ}1{日|ついたち}に{入居|にゅうきょ}できます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q5",
+    "focus": "usage",
+    "promptSv": "Hur bor Karin nu?",
+    "options": [
+     "Hon hyr ett rum hos en äldre man",
+     "Hon delar lägenhet med två kompisar",
+     "Hon har en egen studentlägenhet",
+     "Hon bor i en korridor"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Karin bor själv som inneboende hos en äldre man.",
+    "explanationJa": "カリンは{年配|ねんぱい}の{男性|だんせい}の{家|いえ}に{下宿|げしゅく}しています。"
+   }
+  ],
+  "factSources": [
+   {
+    "text": "I många bostadsköer för studenter får man en köpoäng för varje dag i kön.",
+    "source": "SSSB (Stiftelsen Stockholms Studentbostäder): regler för bostadskön",
+    "checked": "2026-12-13",
+    "recheck": "årligen"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om hur man hittar någonstans att bo som student.",
+  "discussionPoints": [
+   "Hur bor du nu, och hur skulle du helst vilja bo?",
+   "Vad är bra och dåligt med att bo som inneboende?",
+   "Skulle du vilja dela lägenhet med kompisar? Varför eller varför inte?",
+   "Hur hittar studenter en bostad i Japan?"
+  ]
+ },
+ "standard": 2
+}

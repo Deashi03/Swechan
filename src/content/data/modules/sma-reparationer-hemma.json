@@ -1,21 +1,22 @@
 {
  "id": "m.sma-reparationer-hemma",
- "contentVersion": 3,
- "updatedAt": "2026-11-26",
+ "contentVersion": 4,
+ "updatedAt": "2026-12-13",
  "titleSv": "Små reparationer hemma",
- "titleJa": "{家|いえ}でのちょっとした{修理|しゅうり}",
- "descriptionSv": "Du lär dig att prata om enkla reparationer hemma och att förklara vilka verktyg du behöver när du ska laga något eller sätta ihop en möbel.",
- "descriptionJa": "{家|いえ}での{簡単|かんたん}な{修理|しゅうり}について{話|はな}し、{何|なに}かを{直|なお}したり{家具|かぐ}を{組|く}み{立|た}てたりするときに、どんな{道具|どうぐ}が{必要|ひつよう}かを{説明|せつめい}できるようになります。",
+ "titleJa": "{家|いえ}での{小|ちい}さな{修理|しゅうり}",
+ "descriptionSv": "Lär dig prata om verktyg och berätta hur du lagar och sätter upp saker hemma.",
+ "descriptionJa": "{工具|こうぐ}について{話|はな}し、{家|いえ}で{物|もの}を{直|なお}したり{取|と}り{付|つ}けたりする{方法|ほうほう}を{説明|せつめい}できるようになります。",
  "categoryId": "R01-A01-T05",
  "tags": [
-  "hemmet"
+  "hemmet",
+  "verktyg"
  ],
  "level": "A2",
  "prerequisites": [
-  "m.sortera-och-slanga-sopor"
+  "m.avgifter-och-boendekostnader"
  ],
  "related": [],
- "recommendedOrder": 233,
+ "recommendedOrder": 200.053,
  "words": [
   {
    "senseId": "s.spik.1",
@@ -31,7 +32,7 @@
   },
   {
    "senseId": "s.verktygslåda.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.spika.1",
@@ -47,34 +48,14 @@
   },
   {
    "senseId": "s.borr.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.borra.1",
    "active": true
   },
   {
-   "senseId": "s.plugg.1",
-   "active": false
-  },
-  {
-   "senseId": "s.lim.1",
-   "active": true
-  },
-  {
-   "senseId": "s.limma.1",
-   "active": true
-  },
-  {
-   "senseId": "s.montera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.bruksanvisning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.laga.2",
+   "senseId": "s.linne.1",
    "active": true
   }
  ],
@@ -82,11 +63,11 @@
   "titleSv": "Erik lagar saker",
   "paragraphs": [
    "Erik tycker om att laga saker själv. I förrådet har han en stor verktygslåda med alla verktyg man behöver.",
-   "Först ska han sätta upp en hylla. Han borrar hål i väggen med borren och sätter i pluggar. Sedan skruvar han fast hyllan med skruvar och en skruvmejsel.",
-   "Aiko vill hänga upp en tavla. Erik slår in en spik med hammaren. ”I trä kan man spika, men i betong måste man borra”, säger han.",
-   "Sedan monterar de en ny bokhylla. Erik läser inte bruksanvisningen. Efter en timme har han tre skruvar över. ”Läs bruksanvisningen först nästa gång!” skrattar Aiko.",
-   "En kopp har gått sönder. Aiko limmar ihop den med lim. ”Den är fin igen”, säger hon.",
-   "Men när tvättmaskinen går sönder ringer de en hantverkare. ”Vissa saker kan man inte laga själv”, säger Erik."
+   "Först ska han sätta upp ett skåp i badrummet. Han borrar hål i väggen med borren och sätter i pluggar. Sedan skruvar han fast skåpet med skruvar och en skruvmejsel.",
+   "Aiko vill hänga upp en tavla. Erik slår in en spik med hammaren. – I trä kan man spika, men i betong måste man borra, säger han.",
+   "Sedan sätter de ihop ett nytt bord. Erik läser inte papperet som följer med. Efter en timme har han tre skruvar över. – Läs först nästa gång! säger Aiko och skrattar.",
+   "Aiko har också en gammal duk av linne med ett litet hål i. Hon syr igen hålet. – Nu är den fin igen, säger hon.",
+   "Men när tvättmaskinen går sönder ringer de efter hjälp. – Vissa saker kan man inte laga själv, säger Erik."
   ],
   "questions": [
    {
@@ -101,65 +82,65 @@
      "I bilen"
     ],
     "correctIndex": 1,
-    "explanationSv": "Han har en stor verktygslåda i förrådet.",
-    "explanationJa": "{物置|ものおき}の{工具箱|こうぐばこ}に{入|い}れています。"
+    "explanationSv": "I förrådet har han en stor verktygslåda med alla verktyg man behöver.",
+    "explanationJa": "{物置|ものおき}の{大|おお}きな{工具箱|こうぐばこ}に{入|い}れています。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad gör Erik innan han skruvar fast hyllan?",
+    "promptSv": "Vad gör Erik innan han skruvar fast skåpet?",
     "options": [
-     "Han limmar den.",
+     "Han spikar fast det.",
      "Han borrar hål och sätter i pluggar.",
-     "Han spikar den.",
-     "Han läser bruksanvisningen."
+     "Han läser papperet.",
+     "Han ringer efter hjälp."
     ],
     "correctIndex": 1,
-    "explanationSv": "Han borrar hål i väggen och sätter i pluggar.",
-    "explanationJa": "{壁|かべ}に{穴|あな}をあけてアンカーを{入|い}れます。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q3",
-    "focus": "detail",
-    "statementSv": "Erik läser bruksanvisningen till bokhyllan.",
-    "correct": false,
-    "explanationSv": "Erik läser inte bruksanvisningen, och han har tre skruvar över.",
-    "explanationJa": "{説明書|せつめいしょ}を{読|よ}まなかったので、ねじが3{本|ぼん}{余|あま}りました。"
+    "explanationSv": "Han borrar hål i väggen med borren och sätter i pluggar.",
+    "explanationJa": "ドリルで{壁|かべ}に{穴|あな}をあけて、アンカーを{入|い}れます。"
    },
    {
     "kind": "choice",
-    "id": "q4",
-    "focus": "detail",
-    "promptSv": "Hur lagar Aiko koppen?",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Enligt Erik, när måste man borra?",
     "options": [
-     "Hon spikar den.",
-     "Hon skruvar den.",
-     "Hon limmar ihop den.",
-     "Hon köper en ny."
+     "När väggen är av trä",
+     "När man hänger upp en tavla",
+     "När väggen är av betong",
+     "När man inte har en hammare"
     ],
     "correctIndex": 2,
-    "explanationSv": "Aiko limmar ihop den med lim.",
-    "explanationJa": "{接着剤|せっちゃくざい}でくっつけます。"
+    "explanationSv": "I trä kan man spika, men i betong måste man borra, säger han.",
+    "explanationJa": "{木|き}なら{釘|くぎ}を{打|う}てますが、コンクリートならドリルで{穴|あな}をあけなければなりません。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
+    "focus": "detail",
+    "statementSv": "Aiko syr igen hålet i duken.",
+    "correct": true,
+    "explanationSv": "Hon syr igen hålet.",
+    "explanationJa": "アイコはリネンのテーブルクロスを{穴|あな}を{縫|ぬ}ってふさぎます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Erik lagar tvättmaskinen själv.",
+    "statementSv": "Erik läste papperet innan han satte ihop bordet.",
     "correct": false,
-    "explanationSv": "När tvättmaskinen går sönder ringer de en hantverkare.",
-    "explanationJa": "{洗濯機|せんたくき}は{職人|しょくにん}さんに{頼|たの}みます。"
+    "explanationSv": "Erik läser inte papperet som följer med.",
+    "explanationJa": "{説明書|せつめいしょ}を{読|よ}まなかったので、ねじが3{本|ぼん}{余|あま}りました。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att laga saker hemma: verktyg, att montera möbler, och vad man gör själv eller låter en hantverkare göra.",
+  "scenarioSv": "Ni pratar om att laga saker hemma: verktyg, att sätta ihop möbler och vad man gör själv eller ber någon annan göra.",
   "discussionPoints": [
    "Lagar du saker själv?",
    "Vilka verktyg har du hemma?",
-   "Läser du bruksanvisningen innan du monterar en möbel?",
+   "Läser du bruksanvisningen innan du sätter ihop en möbel?",
    "Vad är det svåraste du har lagat?"
   ]
  },

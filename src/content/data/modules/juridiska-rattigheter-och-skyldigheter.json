@@ -1,14 +1,15 @@
 {
  "id": "m.juridiska-rattigheter-och-skyldigheter",
- "contentVersion": 8,
- "updatedAt": "2026-12-03",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-13",
  "titleSv": "Juridiska rättigheter och skyldigheter",
  "titleJa": "{法的|ほうてき}な{権利|けんり}と{義務|ぎむ}",
- "descriptionSv": "Du lär dig tala om vad lagen ger dig rätt till och vad den kräver av dig, hur myndigheter får använda sin makt och vad man kan göra när någon kränker ens rättigheter.",
- "descriptionJa": "{法律|ほうりつ}があなたにどんな{権利|けんり}を{与|あた}え、どんな{義務|ぎむ}を{求|もと}めているかを{話|はな}せるようになります。また、{役所|やくしょ}が{権限|けんげん}をどう{使|つか}ってよいのか、だれかに{権利|けんり}を{侵害|しんがい}されたときに{何|なに}ができるのかも{学|まな}びます。",
+ "descriptionSv": "Lär dig tala om vad man har rätt till och vad man måste göra enligt lag och avtal, och vad man kan göra när en myndighet beslutar fel.",
+ "descriptionJa": "{法律|ほうりつ}や{契約|けいやく}によって{何|なに}を{受|う}ける{権利|けんり}があり、{何|なに}をしなければならないのか、そして{役所|やくしょ}が{間違|まちが}った{決定|けってい}をしたときにどうすればよいのかを{話|はな}せるようになります。",
  "categoryId": "R03-A02-T01",
  "tags": [
   "juridik",
+  "lag",
   "rättigheter"
  ],
  "level": "B2",
@@ -16,14 +17,18 @@
   "m.lag-och-forordning"
  ],
  "related": [],
- "recommendedOrder": 1402,
+ "recommendedOrder": 1400.117,
  "words": [
   {
-   "senseId": "s.rättighet.1",
+   "senseId": "s.enligt-lag.1",
    "active": true
   },
   {
-   "senseId": "s.skyldighet.1",
+   "senseId": "s.lagstadgad.1",
+   "active": true
+  },
+  {
+   "senseId": "s.upphäva.1",
    "active": true
   },
   {
@@ -39,12 +44,8 @@
    "active": true
   },
   {
-   "senseId": "s.obligatorisk.1",
-   "active": true
-  },
-  {
    "senseId": "s.förpliktelse.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.berättigad.1",
@@ -55,146 +56,112 @@
    "active": true
   },
   {
-   "senseId": "s.utöva.1",
-   "active": true
-  },
-  {
    "senseId": "s.åligga.1",
-   "active": false
-  },
-  {
-   "senseId": "s.ålägga.1",
-   "active": true
-  },
-  {
-   "senseId": "s.fullgöra.1",
-   "active": true
-  },
-  {
-   "senseId": "s.åsidosätta.1",
-   "active": false
-  },
-  {
-   "senseId": "s.mänskliga-rättigheter.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kränkning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.rättsskydd.1",
    "active": true
   }
  ],
  "reading": {
   "titleSv": "Rätt och plikt",
   "paragraphs": [
-   "Nästa kväll handlar kursen om rättigheter och skyldigheter. – I en rättsstat har alla både rättigheter och plikter, säger Anders. Mänskliga rättigheter, som yttrandefrihet och religionsfrihet, gäller för alla människor.",
-   "– Men lagen ger oss också förpliktelser. Föräldrar är skyldiga att se till att barnen går i skolan, eftersom skolan är obligatorisk. Barnen fullgör sin skolplikt, och föräldrarna sina förpliktelser.",
-   "– Ibland åligger det en myndighet att hjälpa oss, fortsätter Anders. Om du är berättigad till ersättning, måste myndigheten betala den. Myndigheter har befogenhet att fatta beslut, men de får bara utöva sin makt enligt lag. En myndighet kan också ålägga ett företag att följa reglerna.",
-   "Aiko frågar vad som händer om någon åsidosätter sina skyldigheter eller kränker någon annans rättigheter. – Då kan man vända sig till en domstol, svarar Anders. Rättsskyddet betyder att man ska kunna få hjälp när någon har behandlat en orättvist. En kränkning ska inte bara accepteras.",
-   "Efter kursen tänker Aiko på sitt eget liv. Hon har rätt till sjukvård och rätt att säga vad hon tycker. Men hon måste också betala skatt och följa lagen. – Rätt och plikt hör ihop, tänker hon."
+   "Kenji går fortfarande på kursen om svensk lag. I dag pratar läraren Anders om rättigheter och skyldigheter. – En rättighet är något som man har rätt till, säger han. Alla barn har till exempel rätt till skola, och den som arbetar har rätt till lagstadgad semester.",
+   "– Men vi har också skyldigheter, fortsätter Anders. Enligt lag är föräldrar skyldiga att se till att barnen går i skolan. Det kallas skolplikt. En plikt är något som man måste göra. Om man skriver på ett avtal, får man också förpliktelser, till exempel att betala hyran i tid.",
+   "– Ibland åligger det en myndighet att hjälpa oss. Om du är berättigad till pengar från en myndighet, måste myndigheten betala dem. Myndigheter har befogenhet att fatta beslut, men bara så som lagen säger.",
+   "Kenji frågar vad man kan göra om man tycker att en myndighet har fattat fel beslut. – Då kan man vända sig till en domstol, svarar Anders. Domstolen kan upphäva beslutet om det inte följer lagen.",
+   "Till sist säger Anders att rättigheter och skyldigheter hör ihop. – Ett samhälle fungerar bara om alla gör sin plikt och respekterar andras rätt."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför är föräldrar skyldiga att se till att barnen går i skolan?",
+    "focus": "detail",
+    "promptSv": "Vad har den som arbetar rätt till, enligt Anders?",
     "options": [
-     "Eftersom skolan är obligatorisk",
-     "Eftersom barnen vill det",
-     "Eftersom skolan är gratis",
-     "Eftersom lärarna bestämmer det"
+     "Lagstadgad semester",
+     "Gratis mat",
+     "En bil",
+     "Mer lön"
     ],
     "correctIndex": 0,
-    "explanationSv": "Föräldrar är skyldiga att se till att barnen går i skolan, eftersom skolan är obligatorisk.",
-    "explanationJa": "{学校|がっこう}は{義務|ぎむ}なので、{親|おや}には{子|こ}どもを{通|かよ}わせる{義務|ぎむ}があります。"
+    "explanationSv": "Alla barn har till exempel rätt till skola, och den som arbetar har rätt till lagstadgad semester.",
+    "explanationJa": "{働|はたら}く{人|ひと}には、{法律|ほうりつ}で{決|き}められた{休暇|きゅうか}の{権利|けんり}があります。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "usage",
-    "promptSv": "Vad betyder det att vara berättigad till ersättning?",
+    "promptSv": "Vad betyder det att vara berättigad till pengar från en myndighet?",
     "options": [
-     "Att man måste betala tillbaka den",
-     "Att man har sökt den",
-     "Att man har rätt att få den",
-     "Att man inte kan få den"
+     "Att man har rätt att få pengarna",
+     "Att man måste betala pengarna",
+     "Att man har lånat pengarna",
+     "Att man inte får pengarna"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Om du är berättigad till ersättning, måste myndigheten betala den.",
-    "explanationJa": "「berättigad」は{受|う}ける{権利|けんり}があるという{意味|いみ}です。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "detail",
-    "promptSv": "Hur får en myndighet utöva sin makt?",
-    "options": [
-     "Som den själv vill",
-     "Bara enligt lag",
-     "Bara på vardagar",
-     "Bara med polisens hjälp"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "… men de får bara utöva sin makt enligt lag.",
-    "explanationJa": "{役所|やくしょ}は{法律|ほうりつ}に{従|したが}ってだけ{権力|けんりょく}を{使|つか}えます。"
+    "correctIndex": 0,
+    "explanationSv": "Om du är berättigad till pengar från en myndighet, måste myndigheten betala dem.",
+    "explanationJa": "「berättigad」は、そのお{金|かね}を{受|う}け{取|と}る{権利|けんり}があるという{意味|いみ}です。"
    },
    {
     "kind": "truefalse",
-    "id": "q4",
+    "id": "q3",
     "focus": "detail",
-    "statementSv": "Mänskliga rättigheter gäller bara för svenska medborgare.",
-    "correct": false,
-    "explanationSv": "Mänskliga rättigheter … gäller för alla människor.",
-    "explanationJa": "{人権|じんけん}はすべての{人|ひと}のものです。"
+    "statementSv": "Föräldrar måste enligt lag se till att barnen går i skolan.",
+    "correct": true,
+    "explanationSv": "Enligt lag är föräldrar skyldiga att se till att barnen går i skolan.",
+    "explanationJa": "{法律|ほうりつ}により、{親|おや}には{子|こ}どもを{学校|がっこう}に{通|かよ}わせる{義務|ぎむ}があります。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "inference",
+    "promptSv": "Vad kan en domstol göra med ett beslut som inte följer lagen?",
+    "options": [
+     "Göra det till lag",
+     "Upphäva det",
+     "Ge det till riksdagen",
+     "Ingenting"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Domstolen kan upphäva beslutet om det inte följer lagen.",
+    "explanationJa": "{法律|ほうりつ}に{従|したが}っていない{決定|けってい}は、{裁判所|さいばんしょ}が{取|と}り{消|け}すことができます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Aiko förstår att hon har både rättigheter och skyldigheter.",
-    "correct": true,
-    "explanationSv": "– Rätt och plikt hör ihop, tänker hon.",
-    "explanationJa": "{権利|けんり}と{義務|ぎむ}はセットだと{考|かんが}えています。"
+    "statementSv": "Myndigheter får bestämma vad de vill.",
+    "correct": false,
+    "explanationSv": "Myndigheter har befogenhet att fatta beslut, men bara så som lagen säger.",
+    "explanationJa": "{役所|やくしょ}には{決定|けってい}をする{権限|けんげん}がありますが、{法律|ほうりつ}の{定|さだ}めるとおりにしかできません。"
    }
   ],
   "factSources": [
    {
-    "text": "Den offentliga makten utövas under lagarna.",
-    "source": "Regeringsformen 1 kap. 1 §",
-    "checked": "2026-12-02",
+    "text": "En arbetstagare har rätt till 25 semesterdagar per år.",
+    "source": "Semesterlagen (1977:480) 4 § (riksdagen.se)",
+    "checked": "2026-12-13",
     "recheck": "årligen"
    },
    {
-    "text": "Grundläggande fri- och rättigheter, till exempel yttrandefrihet och religionsfrihet, skyddas i regeringsformen 2 kap. och i Europakonventionen, som gäller som lag i Sverige.",
-    "source": "Regeringsformen 2 kap.; lagen (1994:1219) om den europeiska konventionen angående skydd för de mänskliga rättigheterna och de grundläggande friheterna",
-    "checked": "2026-12-02",
+    "text": "Vårdnadshavare ska se till att ett barn med skolplikt fullgör sin skolgång.",
+    "source": "Skollagen (2010:800) 7 kap. 20 § (riksdagen.se)",
+    "checked": "2026-12-13",
     "recheck": "årligen"
    },
    {
-    "text": "Skolplikt gäller för barn som är bosatta i Sverige, och vårdnadshavaren ska se till att barnet fullgör sin skolplikt.",
-    "source": "Skollagen (2010:800) 7 kap. 2 och 20 §§",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "En tågresenär har rätt till ersättning med 25 procent av biljettpriset vid en försening på 60–119 minuter och 50 procent vid minst 120 minuter.",
-    "source": "Förordning (EU) 2021/782 om rättigheter och skyldigheter för tågresenärer, artikel 19 (EUR-Lex)",
-    "checked": "2026-12-02",
+    "text": "Många beslut från myndigheter kan överklagas till förvaltningsdomstol, som kan upphäva eller ändra beslutet.",
+    "source": "Förvaltningslagen (2017:900) 40–46 § (riksdagen.se)",
+    "checked": "2026-12-13",
     "recheck": "årligen"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om rättigheter och skyldigheter i ert eget liv.",
+  "scenarioSv": "Ni pratar om rättigheter och skyldigheter i vardagen.",
   "discussionPoints": [
-   "Vilken rättighet är viktigast för dig?",
-   "Vilka skyldigheter har man som vuxen i Sverige och i Japan?",
-   "Har du någon gång varit berättigad till en ersättning?",
-   "Hör rätt och plikt alltid ihop, tycker du?"
+   "Vilka rättigheter har du som student eller som anställd?",
+   "Vilka skyldigheter har man när man hyr en lägenhet?",
+   "Har du någon gång fått ett beslut från en myndighet som du inte höll med om? Vad gjorde du?",
+   "Vad är en plikt som inte står i någon lag, tycker du?"
   ]
  },
  "standard": 2

@@ -1,0 +1,61 @@
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from vd import *
+fix('s.subjektiv.1',
+    examples=[{'sv': 'Vad som är vackert är subjektivt.', 'ja': '{何|なに}が{美|うつく}しいかは{主観的|しゅかんてき}なものです。'},
+              {'sv': 'Det här är bara min subjektiva mening.', 'ja': 'これはただの{私|わたし}の{主観的|しゅかんてき}な{意見|いけん}です。'}],
+    explanation={'sv': 'Något som är subjektivt beror på personen som tycker. Om en film är rolig eller tråkig är subjektivt, men hur lång filmen är går att mäta. Man säger ofta att det man tycker eller känner är subjektivt. Fakta, som alla kan se och kontrollera, är inte subjektiva.',
+                 'ja': '「subjektiv」なものは、{判断|はんだん}する{人|ひと}によって{変|か}わります。{映画|えいが}が{面白|おもしろ}いかつまらないかは{主観的|しゅかんてき}ですが、{映画|えいが}の{長|なが}さは{測|はか}ることができます。{人|ひと}が{思|おも}うことや{感|かん}じることは「subjektiv」だとよく{言|い}います。{誰|だれ}でも{見|み}て{確|たし}かめられる{事実|じじつ}は、{主観的|しゅかんてき}ではありません。'})
+fix('s.grunda-sig-på.1',
+    defSv='Ha något som grund, till exempel fakta, något man själv har varit med om eller en känsla.',
+    defJa='たとえば{事実|じじつ}や{自分|じぶん}が{経験|けいけん}したこと、{感覚|かんかく}など、あるものを{土台|どだい}にしている。',
+    examples=[{'sv': 'Det hon säger grundar sig på fakta.', 'ja': '{彼女|かのじょ}の{言|い}うことは{事実|じじつ}に{基|もと}づいています。'},
+              {'sv': 'Vad grundar du det på?', 'ja': '{何|なに}を{根拠|こんきょ}にそう{言|い}うのですか。'}],
+    usageNote={'sv': 'Grunda sig på säger vad det man tycker bygger på. Underbygga gör man när man själv visar att något stämmer.',
+               'ja': '「grunda sig på」は、{人|ひと}の{考|かんが}えが{何|なに}に{基|もと}づいているかを{言|い}います。「underbygga（{裏付|うらづ}ける）」は、{自分|じぶん}で{正|ただ}しいことを{示|しめ}すことです。'},
+    explanation={'sv': 'Om det man tycker grundar sig på något, är det detta som man bygger på. Man frågar ofta: Vad grundar du det på? Svaret kan vara fakta, siffror, något man själv har varit med om eller bara en känsla. Ett bra skäl grundar sig på något som man kan visa.',
+                 'ja': '{考|かんが}えが{何|なに}かに{基|もと}づいているなら、それがその{考|かんが}えの{土台|どだい}です。「{何|なに}を{根拠|こんきょ}にそう{言|い}うの？」とよく{聞|き}きます。{答|こた}えは{事実|じじつ}、{数字|すうじ}、{自分|じぶん}が{経験|けいけん}したこと、または{単|たん}なる{感覚|かんかく}かもしれません。よい{理由|りゆう}は、{示|しめ}すことのできるものに{基|もと}づいています。'},
+    frame={'subject': 'Planen', 'complement': 'fakta'},
+    synonyms=[{'senseId': 's.argument.1', 'relation': 'related'}])
+fix('s.underbygga.1',
+    defSv='Visa med fakta eller exempel att det man säger stämmer.',
+    defJa='{事実|じじつ}や{例|れい}で、{自分|じぶん}の{言|い}うことが{正|ただ}しいと{示|しめ}す。',
+    examples=[{'sv': 'Kan du underbygga det du säger med siffror?', 'ja': '{言|い}っていることを{数字|すうじ}で{裏付|うらづ}けられますか。'},
+              {'sv': 'Texten är väl underbyggd med fakta.', 'ja': 'その{文章|ぶんしょう}は{事実|じじつ}でしっかり{裏付|うらづ}けられています。'}],
+    explanation={'sv': 'Man ger fakta, siffror eller exempel som visar att det man säger stämmer. Ordet är vanligt i skolan, till exempel när läraren säger: Underbygg det du skriver! Något som inte är underbyggt är svårt att tro på. Det man tycker kan grunda sig på en känsla, men den som underbygger det visar varför det stämmer.',
+                 'ja': '{自分|じぶん}の{言|い}うことが{正|ただ}しいと{示|しめ}す{事実|じじつ}、{数字|すうじ}、{例|れい}を{挙|あ}げます。{学校|がっこう}でよく{使|つか}う{言葉|ことば}で、{先生|せんせい}が「{書|か}いたことを{裏付|うらづ}けなさい！」と{言|い}ったりします。{裏付|うらづ}けのないことは{信|しん}じにくいです。{考|かんが}えは{感覚|かんかく}に「grunda sig på（{基|もと}づく）」こともありますが、{裏付|うらづ}ける{人|ひと}はなぜ{正|ただ}しいのかを{示|しめ}します。'},
+    frame={'subject': 'Hon', 'complement': 'sitt svar'})
+fix('s.hålla-streck.1',
+    defSv='Om ett skäl eller något man säger: vara riktigt även när man tittar noga på det.',
+    defJa='{理由|りゆう}や{言|い}ったことについて：よく{調|しら}べても{正|ただ}しい。',
+    examples=[{'sv': 'Det skälet håller inte streck.', 'ja': 'その{理由|りゆう}は{通用|つうよう}しません。'},
+              {'sv': 'Hans förklaring höll streck.', 'ja': '{彼|かれ}の{説明|せつめい}は{筋|すじ}が{通|とお}っていました。'}],
+    explanation={'sv': 'Om ett skäl håller streck är det riktigt och bra, även när någon försöker hitta fel i det. Ett skäl kan låta bra, men det håller streck först när det klarar att man tittar noga på det. Uttrycket används oftast med inte: Det håller inte streck.',
+                 'ja': '{理由|りゆう}が「hålla streck」するなら、{誰|だれ}かが{欠点|けってん}を{探|さが}そうとしても、{正|ただ}しくてよいものです。よさそうに{聞|き}こえる{理由|りゆう}でも、よく{調|しら}べても{大丈夫|だいじょうぶ}なときに{初|はじ}めて{通用|つうよう}します。たいてい{否定|ひてい}の{形|かたち}で{使|つか}います。「それは{通用|つうよう}しない」のように。'},
+    frame={'subject': 'Skälet'},
+    synonyms=[{'senseId': 's.logisk.1', 'relation': 'related'}])
+fix('s.generalisera.1',
+    explanation={'sv': 'Om man har träffat två otrevliga personer från en stad och säger att alla därifrån är otrevliga, så generaliserar man. Man hör ofta: Nu generaliserar du! Det betyder att det man säger inte håller streck.',
+                 'ja': 'ある{町|まち}の{感|かん}じの{悪|わる}い{人|ひと}に{二人|ふたり}{会|あ}っただけで、そこの{人|ひと}はみんな{感|かん}じが{悪|わる}いと{言|い}うなら、それは{一般化|いっぱんか}です。「それはひとくくりにしすぎだよ！」とよく{言|い}います。{言|い}っていることが{通用|つうよう}しないという{意味|いみ}です。'})
+reading = ('Ska huset bli gult?', [
+ 'Det går ett rykte i huset: några grannar vill måla det gult. På torsdag samlas föreningen till ett möte, och där visar det sig att ryktet stämmer. Huset ska målas nästa år, och några vill ha gult i stället för grått.',
+ 'Lars är emot planen. – Gult är fult, säger han. – Det är en smaksak, svarar Ingrid. Vad som är vackert är subjektivt. Ingrid har en positiv inställning till nya idéer, och hon tycker att lite färg vore roligt.',
+ 'Sedan säger Lars att gult kommer att kosta för mycket. – Vad grundar du det på? frågar Ingrid. Lars svarar att det grundar sig på något han har läst. Men han kan inte underbygga det med siffror. Ali har frågat två företag, och han säger att det kostar lika mycket att måla gult som grått.',
+ 'Då säger Lars: – Det är bara unga som vill ändra allt. – Nu generaliserar du, säger Eva, som är över sjuttio. Jag vill också ha ett gult hus! Alla skrattar. Ingen tycker att det skälet håller streck.',
+ 'Till sist säger Ali: – Kort sagt: det kostar lika mycket, och färgen är en smaksak. Låt oss rösta! Nästan alla röstar för gult. Lars är fortfarande emot, men han ler lite när han går hem.'],
+ [ch('q1', 'detail', 'Vad säger ryktet i huset?', ['Att några grannar vill måla huset gult', 'Att huset ska säljas', 'Att Lars ska flytta', 'Att föreningen inte har pengar'],
+     'Det går ett rykte i huset: några grannar vill måla det gult.', '{建物|たてもの}では、{何人|なんにん}かの{住人|じゅうにん}が{建物|たてもの}を{黄色|きいろ}に{塗|ぬ}りたがっているといううわさがあります。'),
+  ch('q2', 'usage', 'Vad menar Ingrid när hon säger att färgen är en smaksak?', ['Att det inte finns något rätt eller fel', 'Att gul färg är dyr', 'Att hon inte vet vad hon tycker', 'Att Lars har rätt'],
+     'Vad som är vackert är subjektivt.', 'イングリッドは「{何|なに}が{美|うつく}しいかは{主観的|しゅかんてき}なものだ」と{言|い}っています。つまり、{正|ただ}しい{答|こた}えはありません。'),
+  tf('q3', 'detail', 'Lars kan visa siffror som underbygger det han säger om priset.', False,
+     'Men han kan inte underbygga det med siffror.', 'でもラーシュはそれを{数字|すうじ}で{裏付|うらづ}けることができません。'),
+  ch('q4', 'inference', 'Varför håller Lars skäl om unga inte streck?', ['Eva är äldre och vill också ha gult', 'Ali är ung', 'Ingrid tycker om grått', 'Det finns inga unga i huset'],
+     '– Nu generaliserar du, säger Eva, som är över sjuttio.', '70{歳|さい}を{超|こ}えたエヴァも{黄色|きいろ}い{建物|たてもの}がいいと{言|い}うので、「{若|わか}い{人|ひと}だけ」という{理由|りゆう}は{通用|つうよう}しません。'),
+  tf('q5', 'inference', 'De flesta på mötet vill ha ett gult hus.', True,
+     'Nästan alla röstar för gult.', 'ほとんど{全員|ぜんいん}が{黄色|きいろ}に{賛成|さんせい}の{票|ひょう}を{入|い}れます。')])
+conv = ('Ni är grannar och ska bestämma något tillsammans, till exempel en färg eller en ny regel i huset.',
+ ['Vad är en smaksak för dig, och vad är inte det?', 'Hur underbygger du det du tycker när andra är emot?',
+  'Har du hört ett rykte som inte var sant?', 'När generaliserar människor om andra länder, tycker du?'])
+vd(25, 'tycka-olika-och-ge-skal', 'Tycka olika och ge skäl', '{意見|いけん}の{違|ちが}いと{理由|りゆう}',
+   'Lär dig säga att du är emot något, fråga vad någons mening grundar sig på och visa när ett skäl inte håller.',
+   '{何|なに}かに{反対|はんたい}だと{言|い}い、{相手|あいて}の{考|かんが}えが{何|なに}に{基|もと}づいているかをたずね、{理由|りゆう}が{通用|つうよう}しないときにそれを{示|しめ}せるようになります。',
+   'B1', reading, conv, tags=['samtal', 'åsikter'])

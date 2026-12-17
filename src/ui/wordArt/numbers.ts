@@ -6,7 +6,7 @@
  * close words (ental/tiotal/hundratal/tusental, faktor/produkt, udda/jämn, överstiga/understiga …)
  * share one layout where only the highlighted part differs.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, star, waIn, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, sparkle, star, waIn, type Svg } from './kit';
 import { HL, T, arm, bubble, thought } from './people';
 import { P, greyed } from './blindFix';
 
@@ -110,7 +110,7 @@ const stairs = (vals: number[], dir: 1 | -1) => {
 /** Limit line at y 50 and a bar that ends above (over) or below (under) it. */
 const limit = (over: boolean) => all(bg(), line('M10 50 L110 50', C.dark, 2, '6 4'), num(18, 44, '500', 9, C.dark),
   bars([46], [30], [C.grey2], 104, 18), num(46, 111, '', 1),
-  over ? all(rect(65, 30, 22, 74, C.orange, 1.5, C.ink, 1.2), rect(65, 30, 22, 20, '#d64545', 1.5, C.ink, 1.2), arrow(98, 50, 98, 26, HL, 3.2), ring(76, 38, 16))
+  over ? all(moving('tal-overstiga', '0%{transform:translate(0,104px) scale(1,.2) translate(0,-104px)}55%,100%{transform:translate(0,104px) scale(1,1) translate(0,-104px)}', { dur: 3.2 }, rect(65, 30, 22, 74, C.orange, 1.5, C.ink, 1.2), rect(65, 30, 22, 20, '#d64545', 1.5, C.ink, 1.2)), moving('tal-overstiga-pil', '0%,50%{opacity:0}65%,100%{opacity:1}', { dur: 3.2 }, arrow(98, 50, 98, 26, HL, 3.2), ring(76, 38, 16)))
     : all(rect(65, 70, 22, 34, COLD, 1.5, C.ink, 1.2), arrow(98, 52, 98, 70, HL, 3.2), line('M66 52 L86 52 M66 68 L86 68', HL, 1.4, '2 2')), ground);
 const chair = (x: number, y: number, s = 1, rot = 0) => g(`translate(${x} ${y}) rotate(${rot}) scale(${s})`, line('M-8 0 L-8 -24 M-8 -10 L8 -10 L8 0', C.brown, 3), line('M-8 -10 L-8 0', C.brown, 3));
 

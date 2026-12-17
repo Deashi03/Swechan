@@ -1,12 +1,11 @@
 {
- "standard": 2,
  "id": "m.motivera-ett-pastaende",
- "contentVersion": 4,
- "updatedAt": "2026-12-09",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-13",
  "titleSv": "Motivera ett påstående",
  "titleJa": "{主張|しゅちょう}の{理由|りゆう}を{説明|せつめい}する",
- "descriptionSv": "Lär dig ge skäl för det du säger, ordna dina argument och se när ett argument inte håller.",
- "descriptionJa": "{自分|じぶん}の{言|い}うことに{理由|りゆう}をつけ、{論拠|ろんきょ}を{順序|じゅんじょ}{立|だ}てて{述|の}べ、{論拠|ろんきょ}が{通用|つうよう}しないときに{気|き}づけるようになります。",
+ "descriptionSv": "Lär dig ge skäl i ordning, fråga varför och ta ordet på ett artigt sätt när andra pratar.",
+ "descriptionJa": "{理由|りゆう}を{順序|じゅんじょ}{立|だ}てて{述|の}べ、「なぜ？」とたずね、ほかの{人|ひと}が{話|はな}しているときに{丁寧|ていねい}に{話|はなし}に{入|はい}れるようになります。",
  "categoryId": "R02-A05-T02",
  "tags": [
   "samtal",
@@ -15,41 +14,17 @@
  ],
  "level": "B1",
  "prerequisites": [
-  "m.instamma-och-invanda"
+  "m.be-nagon-om-hjalp"
  ],
  "related": [],
- "recommendedOrder": 1113,
+ "recommendedOrder": 1100.098,
  "words": [
-  {
-   "senseId": "s.påstå.1",
-   "active": true
-  },
   {
    "senseId": "s.påstående.1",
    "active": true
   },
   {
-   "senseId": "s.hävda.1",
-   "active": false
-  },
-  {
-   "senseId": "s.argument.1",
-   "active": true
-  },
-  {
-   "senseId": "s.argumentera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.motivera.2",
-   "active": true
-  },
-  {
    "senseId": "s.varför-då.1",
-   "active": true
-  },
-  {
-   "senseId": "s.nämligen.1",
    "active": true
   },
   {
@@ -65,118 +40,109 @@
    "active": true
   },
   {
-   "senseId": "s.grunda-sig-på.1",
-   "active": false
-  },
-  {
-   "senseId": "s.underbygga.1",
-   "active": false
-  },
-  {
-   "senseId": "s.logisk.1",
+   "senseId": "s.förlåt-att-jag-avbryter.1",
    "active": true
   },
   {
-   "senseId": "s.hålla-streck.1",
-   "active": false
-  },
-  {
-   "senseId": "s.generalisera.1",
+   "senseId": "s.få-en-syl-i-vädret.1",
    "active": true
   },
   {
-   "senseId": "s.kort-sagt.1",
+   "senseId": "s.prata-till-punkt.1",
+   "active": true
+  },
+  {
+   "senseId": "s.flika-in.1",
+   "active": true
+  },
+  {
+   "senseId": "s.oense.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Cykla eller ta bilen?",
+  "titleSv": "Ska vi ha en hund?",
   "paragraphs": [
-   "På svenskakursen säger läraren Anna: – I dag ska ni göra ett påstående och motivera det. Det räcker inte att påstå något. Man måste också ha argument.",
-   "Kenji hävdar att det är bättre att cykla till jobbet än att ta bilen. Han argumenterar så här: – För det första är det billigare. För det andra mår man bra av att röra på sig. Jag cyklar nämligen själv varje dag.",
-   "– Varför då? frågar Anna. – Hur vet du att det är billigare? Kenji förklarar att hans påstående grundar sig på siffror från kommunen. Siffrorna underbygger det han säger.",
-   "Yuki säger emot: – Med tanke på vädret i Sverige är det inte så logiskt att cykla på vintern. Kenji svarar att det argumentet inte håller streck, eftersom man kan köpa vinterdäck till cykeln.",
-   "Max håller med Kenji och säger: – Alla svenskar cyklar ju! – Nu generaliserar du, säger Anna. Många svenskar har bil. Till sist säger hon: – Kort sagt, ett bra påstående behöver bra argument."
+   "Lisa är 14 år och vill ha en hund. Vid middagen säger hon: – En hund skulle vara bra för hela familjen. – Varför då? frågar pappa Per. – För det första kommer vi ut mer. För det andra blir alla gladare med en hund.",
+   "– Det andra är bara ett påstående, säger Per. Det kan du inte visa. Mamma Maria håller med Lisa, men Per är emot. Föräldrarna är oense, och de börjar prata samtidigt. – Med tanke på hur mycket vi jobbar har vi inte tid med en hund, säger Per.",
+   "Lisas lillebror Oskar vill också säga något, men det är svårt att få en syl i vädret när alla pratar. Till sist säger han högt: – Förlåt att jag avbryter, men jag vill också säga något!",
+   "– Låt Oskar prata till punkt nu, säger Maria. Oskar berättar att han kan gå ut med hunden varje morgon före skolan. Lisa flikar in: – Och jag tar kvällen!",
+   "Per tänker efter en stund. – Okej, säger han till sist. Vi kan prova att ta hand om farmors hund i en vecka. Sedan bestämmer vi."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad hävdar Kenji?",
+    "promptSv": "Vilket är Lisas första skäl?",
     "options": [
-     "Att det är bättre att cykla till jobbet än att ta bilen",
-     "Att bilen är billigare än cykeln",
-     "Att alla svenskar har bil",
-     "Att man inte kan cykla på vintern"
+     "Alla blir gladare",
+     "Alla kompisar har hund",
+     "Hundar är billiga",
+     "De kommer ut mer"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Kenji hävdar att det är bättre att cykla till jobbet än att ta bilen.",
-    "explanationJa": "{車|くるま}より{自転車|じてんしゃ}で{通勤|つうきん}するほうがいいと{主張|しゅちょう}しています。"
+    "correctIndex": 3,
+    "explanationSv": "– För det första kommer vi ut mer.",
+    "explanationJa": "リーサは「まず{第一|だいいち}に、{外|そと}に{出|で}ることが{多|おお}くなる」と{言|い}います。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vilket är Kenjis första argument?",
-    "options": [
-     "Man mår bra av det",
-     "Det går snabbare",
-     "Det är roligare",
-     "Det är billigare"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "För det första är det billigare.",
-    "explanationJa": "{一|ひと}つ{目|め}の{論拠|ろんきょ}は「{安|やす}い」ことです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
     "focus": "usage",
-    "promptSv": "Varför frågar Anna ”Varför då?”",
+    "promptSv": "Varför säger Per att Lisas andra skäl är ”bara ett påstående”?",
     "options": [
-     "Hon vill att Kenji ska motivera sitt påstående",
-     "Hon förstår inte ordet cykla",
-     "Hon vill byta ämne",
-     "Hon håller med Kenji"
+     "Lisa kan inte visa att det stämmer",
+     "Han tycker att det är sant",
+     "Han håller med Lisa",
+     "Han hörde inte vad hon sa"
     ],
     "correctIndex": 0,
-    "explanationSv": "Anna vill veta vad påståendet grundar sig på.",
-    "explanationJa": "アンナは{主張|しゅちょう}の{根拠|こんきょ}を{知|し}りたいのです。"
+    "explanationSv": "Det kan du inte visa.",
+    "explanationJa": "ペールは「それは{示|しめ}せないだろう」と{言|い}います。{裏付|うらづ}けのない{主張|しゅちょう}だという{意味|いみ}です。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Lisas föräldrar tycker samma sak om hunden.",
+    "correct": false,
+    "explanationSv": "Föräldrarna är oense, och de börjar prata samtidigt.",
+    "explanationJa": "{両親|りょうしん}は{意見|いけん}が{合|あ}わず、{同時|どうじ}に{話|はな}し{始|はじ}めます。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "cause",
-    "promptSv": "Varför säger Anna att Max generaliserar?",
+    "focus": "usage",
+    "promptSv": "Vad säger Oskar när han till sist vill börja prata?",
     "options": [
-     "Han säger att alla svenskar cyklar, fast många har bil",
-     "Han säger att ingen cyklar",
-     "Han pratar för länge",
-     "Han håller inte med Kenji"
+     "Varför då?",
+     "För det första",
+     "Med tanke på det",
+     "Förlåt att jag avbryter"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Max säger att alla svenskar cyklar, men många svenskar har bil.",
-    "explanationJa": "{車|くるま}を{持|も}っているスウェーデン{人|じん}も{多|おお}いのに、{全員|ぜんいん}が{自転車|じてんしゃ}に{乗|の}ると{言|い}ったからです。"
+    "correctIndex": 3,
+    "explanationSv": "– Förlåt att jag avbryter, men jag vill också säga något!",
+    "explanationJa": "オスカルは「お{話|はなし}{中|ちゅう}ごめん、ぼくも{何|なに}か{言|い}いたい！」と{言|い}います。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Yuki tycker att det är svårt att cykla på vintern i Sverige.",
+    "statementSv": "Familjen bestämmer inte direkt om de ska köpa en hund.",
     "correct": true,
-    "explanationSv": "Med tanke på vädret tycker hon att det inte är logiskt att cykla på vintern.",
-    "explanationJa": "{天気|てんき}を{考|かんが}えると、{冬|ふゆ}に{自転車|じてんしゃ}に{乗|の}るのは{論理的|ろんりてき}ではないと{思|おも}っています。"
+    "explanationSv": "Sedan bestämmer vi.",
+    "explanationJa": "まずおばあさんの{犬|いぬ}を1{週間|しゅうかん}{世話|せわ}してみて、そのあとで{決|き}めます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni gör påståenden om vardagen och motiverar dem med argument.",
+  "scenarioSv": "Din familj eller dina vänner ska bestämma något, och ni är inte överens.",
   "discussionPoints": [
-   "Vad är bäst: att cykla eller att ta bilen till jobbet? Motivera!",
-   "Ge två argument för eller emot att bo i en stor stad.",
-   "Vad grundar sig dina åsikter oftast på: fakta eller känslor?",
-   "Berätta om en gång när någon generaliserade om ditt land."
+   "Hur ger du skäl för det du vill? Börjar du med för det första?",
+   "Vad gör du när det är svårt att få en syl i vädret?",
+   "Är det okej att avbryta någon? När?",
+   "Vad brukar du och din familj vara oense om?"
   ]
- }
+ },
+ "standard": 2
 }

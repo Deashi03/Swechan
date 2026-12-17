@@ -1,10 +1,10 @@
 {
  "id": "m.kulturhus-och-museum",
- "contentVersion": 9,
- "updatedAt": "2026-12-03",
+ "contentVersion": 12,
+ "updatedAt": "2026-12-13",
  "titleSv": "Kulturhus och museum",
  "titleJa": "{文化会館|ぶんかかいかん}と{博物館|はくぶつかん}",
- "descriptionSv": "Du lär dig berätta om ett besök i ett kulturhus, beskriva det du ser på en utställning och fråga om biljetter och guidade visningar.",
+ "descriptionSv": "Lär dig berätta om ett besök i ett kulturhus, beskriva det du ser på en utställning och fråga om biljetter och guidade visningar.",
  "descriptionJa": "{文化会館|ぶんかかいかん}を{訪|おとず}れたときのことを{話|はな}し、{展覧会|てんらんかい}で{見|み}たものを{説明|せつめい}し、チケットやガイドツアーについて{質問|しつもん}できるようになります。",
  "categoryId": "R03-A05-T02",
  "tags": [
@@ -14,10 +14,10 @@
  ],
  "level": "A2",
  "prerequisites": [
-  "m.idrottshall-och-simhall"
+  "m.kommunen-pa-sommaren"
  ],
  "related": [],
- "recommendedOrder": 1716,
+ "recommendedOrder": 1700.052,
  "words": [
   {
    "senseId": "s.kulturhus.1",
@@ -36,10 +36,6 @@
    "active": true
   },
   {
-   "senseId": "s.samling.1",
-   "active": false
-  },
-  {
    "senseId": "s.konstverk.1",
    "active": true
   },
@@ -48,12 +44,8 @@
    "active": true
   },
   {
-   "senseId": "s.skulptur.1",
-   "active": true
-  },
-  {
    "senseId": "s.monter.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.guidad-visning.1",
@@ -66,31 +58,15 @@
   {
    "senseId": "s.fri-entré.1",
    "active": true
-  },
-  {
-   "senseId": "s.biljett.1",
-   "active": true
-  },
-  {
-   "senseId": "s.scen.1",
-   "active": true
-  },
-  {
-   "senseId": "s.föreställning.2",
-   "active": true
-  },
-  {
-   "senseId": "s.konsert.1",
-   "active": true
   }
  ],
  "reading": {
   "titleSv": "Söndag i kulturhuset",
   "paragraphs": [
-   "Mitt i staden ligger ett stort kulturhus. Där finns ett bibliotek, en konsthall, en teater och ett litet museum om stadens historia. Många går dit på helgerna.",
-   "En söndag går Sara och hennes pappa till konsthallen. Där visas en utställning med nya tavlor och skulpturer. Det är fri entré, så de behöver ingen biljett. Det finns många konstverk: stora tavlor på väggarna och en skulptur av metall mitt i rummet.",
-   "Sedan går de till museet. Museet har en stor samling av gamla saker från staden. I en monter ligger kläder och verktyg från 1800-talet. Klockan två är det guidad visning, och en kvinna från museet berättar hur människor levde förr.",
-   "I museibutiken köper Sara ett vykort med en bild av skulpturen. Pappa köper en bok om stadens historia.",
+   "Mitt i staden ligger ett stort kulturhus. Där finns ett folkbibliotek, en konsthall, en teater och ett litet museum om stadens historia. Många går dit på helgerna.",
+   "En söndag går Sara och hennes pappa till konsthallen. Där visas en utställning av unga konstnärer. Det är fri entré, så de behöver ingen biljett. Det finns många konstverk: stora tavlor på väggarna och en hög figur av metall mitt i rummet.",
+   "Sedan går de till museet. Där finns många gamla saker från staden. I en monter ligger kläder och verktyg från 1800-talet. Klockan två är det guidad visning, och en kvinna från museet berättar hur människor levde förr.",
+   "I museibutiken köper Sara ett kort med en bild av metallfiguren. Pappa köper en bok om stadens historia.",
    "På kvällen ser de en föreställning med dans på den stora scenen. Efteråt säger Sara: – Nästa gång vill jag gå på en konsert här!"
   ],
   "questions": [
@@ -101,28 +77,28 @@
     "promptSv": "Vad finns i kulturhuset?",
     "options": [
      "Bara ett museum",
-     "En simhall och ett bibliotek",
+     "En simhall och ett folkbibliotek",
      "En skola och en konsthall",
-     "Ett bibliotek, en konsthall, en teater och ett museum"
+     "Ett folkbibliotek, en konsthall, en teater och ett museum"
     ],
     "correctIndex": 3,
-    "explanationSv": "Där finns ett bibliotek, en konsthall, en teater och ett litet museum om stadens historia.",
-    "explanationJa": "{図書館|としょかん}、{美術展示館|びじゅつてんじかん}、{劇場|げきじょう}、{博物館|はくぶつかん}があります。"
+    "explanationSv": "Där finns ett folkbibliotek, en konsthall, en teater och ett litet museum om stadens historia.",
+    "explanationJa": "{公共図書館|こうきょうとしょかん}、{美術展示館|びじゅつてんじかん}、{劇場|げきじょう}、{博物館|はくぶつかん}があります。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför behöver Sara och pappa ingen biljett till konsthallen?",
+    "focus": "usage",
+    "promptSv": "Sara och pappa behöver ingen biljett till konsthallen. Varför inte?",
     "options": [
-     "De har köpt biljetter i förväg",
-     "Sara är under sju år",
-     "Konsthallen är stängd",
-     "Det är fri entré"
+     "De har köpt biljetter förut.",
+     "Det är fri entré.",
+     "Sara är bara ett barn.",
+     "Konsthallen är stängd."
     ],
-    "correctIndex": 3,
+    "correctIndex": 1,
     "explanationSv": "Det är fri entré, så de behöver ingen biljett.",
-    "explanationJa": "{入場無料|にゅうじょうむりょう}だからです。"
+    "explanationJa": "{入場無料|にゅうじょうむりょう}なので、チケットはいりません。"
    },
    {
     "kind": "choice",
@@ -131,13 +107,13 @@
     "promptSv": "Vad ligger i montern på museet?",
     "options": [
      "Kläder och verktyg från 1800-talet",
-     "Tavlor och skulpturer",
-     "Vykort och böcker",
+     "Tavlor från unga konstnärer",
+     "Kort och böcker",
      "Biljetter till teatern"
     ],
     "correctIndex": 0,
     "explanationSv": "I en monter ligger kläder och verktyg från 1800-talet.",
-    "explanationJa": "1800{年代|ねんだい}の{服|ふく}や{道具|どうぐ}が{入|はい}っています。"
+    "explanationJa": "ショーケースには1800{年代|ねんだい}の{服|ふく}や{道具|どうぐ}が{入|はい}っています。"
    },
    {
     "kind": "truefalse",
@@ -145,8 +121,8 @@
     "focus": "detail",
     "statementSv": "Sara köper en bok i museibutiken.",
     "correct": false,
-    "explanationSv": "I museibutiken köper Sara ett vykort med en bild av skulpturen. Pappa köper en bok om stadens historia.",
-    "explanationJa": "サラは{絵葉書|えはがき}を{買|か}い、{本|ほん}を{買|か}ったのはお{父|とう}さんです。"
+    "explanationSv": "Pappa köper en bok om stadens historia.",
+    "explanationJa": "{本|ほん}を{買|か}ったのはお{父|とう}さんです。サラはカードを{買|か}いました。"
    },
    {
     "kind": "truefalse",
@@ -154,8 +130,8 @@
     "focus": "inference",
     "statementSv": "Sara vill komma tillbaka till kulturhuset.",
     "correct": true,
-    "explanationSv": "– Nästa gång vill jag gå på en konsert här!",
-    "explanationJa": "{次|つぎ}はコンサートに{来|き}たいと{言|い}っています。"
+    "explanationSv": "Efteråt säger Sara: – Nästa gång vill jag gå på en konsert här!",
+    "explanationJa": "サラは「{次|つぎ}はここでコンサートに{行|い}きたい」と{言|い}っています。"
    }
   ]
  },

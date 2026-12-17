@@ -1,0 +1,148 @@
+{
+ "id": "m.fisk-agg-och-bonor-pa-julbordet",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Fisk, ägg och bönor på julbordet",
+ "titleJa": "クリスマスの{食卓|しょくたく}の{魚|さかな}、{卵|たまご}、{豆|まめ}",
+ "descriptionSv": "Lär dig prata om fisk och annan mat som man äter i stället för kött, och berätta varför man väljer bort något.",
+ "descriptionJa": "{肉|にく}の{代|か}わりに{食|た}べる{魚|さかな}などについて{話|はな}し、なぜ{何|なに}かを{食|た}べないことにしたのかを{説明|せつめい}できるようになります。",
+ "categoryId": "R01-A02-T02",
+ "tags": [
+  "mat",
+  "fisk",
+  "vegetariskt"
+ ],
+ "level": "B1",
+ "prerequisites": [
+  "m.fran-stressig-vardag-till-fredagsmys"
+ ],
+ "related": [],
+ "recommendedOrder": 5.061,
+ "words": [
+  {
+   "senseId": "s.avstå.1",
+   "active": true
+  },
+  {
+   "senseId": "s.lida.1",
+   "active": true
+  },
+  {
+   "senseId": "s.mussla.1",
+   "active": true
+  },
+  {
+   "senseId": "s.rökt.1",
+   "active": true
+  },
+  {
+   "senseId": "s.gravad.1",
+   "active": true
+  },
+  {
+   "senseId": "s.inlagd.1",
+   "active": true
+  },
+  {
+   "senseId": "s.fiskpinne.1",
+   "active": true
+  },
+  {
+   "senseId": "s.äggula.1",
+   "active": true
+  },
+  {
+   "senseId": "s.hårdkokt.1",
+   "active": true
+  },
+  {
+   "senseId": "s.baljväxt.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Emmas första jul utan kött",
+  "paragraphs": [
+   "Emma har slutat äta kött. – Jag vill inte att djur ska lida, säger hon. I jul åker hon hem till sina föräldrar, Per och Maria.",
+   "På julbordet finns mycket fisk: rökt fisk, gravad fisk och tre sorters inlagd fisk. Det finns också mycket kött.",
+   "Emma avstår från köttet, men hon äter fisk. Hon tar också hårdkokta ägg. Hon tycker om när äggulan är hård, inte mjuk.",
+   "– Äter du musslor? frågar Per. Han har kokat en stor gryta med musslor. – Ja, säger Emma. Jag tror inte att musslor kan lida.",
+   "Maria har gjort en sallad med bönor och ärtor. – Baljväxter har mycket protein, säger hon. Emmas lillebror Oskar vill bara ha fiskpinnar. – Det är min julmat, säger han."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Varför äter Emma inte kött?",
+    "options": [
+     "Hon tycker inte om smaken.",
+     "Kött är för dyrt.",
+     "Hon vill inte att djur ska lida.",
+     "Hon är sjuk."
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Jag vill inte att djur ska lida, säger hon.",
+    "explanationJa": "{動物|どうぶつ}が{苦|くる}しむのを{望|のぞ}まないからです。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "detail",
+    "promptSv": "Vilken fisk finns på julbordet?",
+    "options": [
+     "Bara rökt fisk",
+     "Rökt, gravad och inlagd fisk",
+     "Bara fiskpinnar",
+     "Ingen fisk"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "På julbordet finns mycket fisk: rökt fisk, gravad fisk och tre sorters inlagd fisk.",
+    "explanationJa": "{燻製|くんせい}の{魚|さかな}、マリネした{魚|さかな}、3{種類|しゅるい}の{酢漬|すづ}けの{魚|さかな}があります。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Emma vill ha ägg med mjuk äggula.",
+    "correct": false,
+    "explanationSv": "Hon tycker om när äggulan är hård, inte mjuk.",
+    "explanationJa": "エマは{黄身|きみ}がやわらかいのではなく、{固|かた}いのが{好|す}きです。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "usage",
+    "promptSv": "Emma avstår från köttet. Vad betyder det?",
+    "options": [
+     "Hon äter mycket av det.",
+     "Hon väljer att inte äta det.",
+     "Hon lagar det.",
+     "Hon ger det till Oskar."
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Emma avstår från köttet, men hon äter fisk.",
+    "explanationJa": "{肉|にく}は{食|た}べないことにしていますが、{魚|さかな}は{食|た}べます。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "inference",
+    "statementSv": "Emma äter musslor fast hon inte äter kött.",
+    "correct": true,
+    "explanationSv": "Jag tror inte att musslor kan lida.",
+    "explanationJa": "{貝|かい}は{苦|くる}しまないと{思|おも}うので、エマはムール{貝|がい}を{食|た}べます。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om att äta fisk, ägg och baljväxter i stället för kött, och om mat på högtider i Sverige och i Japan.",
+  "discussionPoints": [
+   "Känner du någon som inte äter kött? Varför?",
+   "Vilken fisk äter man på högtider i Japan?",
+   "Tycker du om rökt eller inlagd fisk?",
+   "Vill du ha ditt ägg hårdkokt eller med mjuk äggula?"
+  ]
+ },
+ "standard": 2
+}

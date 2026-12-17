@@ -1,0 +1,148 @@
+{
+ "id": "m.interaktiva-webbsidor",
+ "contentVersion": 2,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Interaktiva webbsidor",
+ "titleJa": "インタラクティブなウェブページ",
+ "descriptionSv": "Lär dig förklara vad som gör att en webbsida kan svara när man gör något, och vad det kostar i tid när en sida har mycket kod.",
+ "descriptionJa": "ウェブページが{利用者|りようしゃ}の{操作|そうさ}に{反応|はんのう}できるしくみと、コードが{多|おお}いページで{時間|じかん}がかかる{理由|りゆう}を{説明|せつめい}できるようになります。",
+ "categoryId": "R07-A02-T02",
+ "tags": [
+  "webb",
+  "programmering",
+  "teknik"
+ ],
+ "level": "B2",
+ "prerequisites": [
+  "m.javascript-i-webblasaren"
+ ],
+ "related": [],
+ "recommendedOrder": 3810.135,
+ "words": [
+  {
+   "senseId": "s.skriptspråk.1",
+   "active": true
+  },
+  {
+   "senseId": "s.interaktiv.1",
+   "active": true
+  },
+  {
+   "senseId": "s.klicka.1",
+   "active": true
+  },
+  {
+   "senseId": "s.händelse.3",
+   "active": true
+  },
+  {
+   "senseId": "s.popupfönster.1",
+   "active": true
+  },
+  {
+   "senseId": "s.blockera.1",
+   "active": true
+  },
+  {
+   "senseId": "s.statisk.1",
+   "active": true
+  },
+  {
+   "senseId": "s.dynamisk.2",
+   "active": true
+  },
+  {
+   "senseId": "s.scrolla.1",
+   "active": true
+  },
+  {
+   "senseId": "s.laddningstid.2",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Sidor som svarar",
+  "paragraphs": [
+   "En webbsida som bara är byggd med HTML och en stilmall är statisk. Den visar samma text och samma bilder för alla, tills någon ändrar koden. För att sidan ska kunna göra något medan man använder den behövs ett skriptspråk. Det vanligaste skriptspråket på webben är JavaScript, och det körs direkt i webbläsaren.",
+   "Med JavaScript blir sidan interaktiv. Den som skriver koden bestämmer vad som ska hända efter en viss händelse. En händelse kan vara att någon klickar på en knapp, skriver en bokstav eller scrollar ner på sidan. När besökaren klickar på ”Visa mer” kan sidan till exempel visa fler bilder utan att hela sidan öppnas på nytt.",
+   "En dynamisk sida kan också hämta nytt innehåll medan man tittar, till exempel väder, priser eller kommentarer. På sociala medier kan man blockera en person som skriver elaka kommentarer, så att hen inte längre kan skriva till en.",
+   "JavaScript kan också öppna ett popupfönster över sidan. Det kan vara bra för en viktig fråga, men många besökare blir arga när fönster plötsligt dyker upp. Därför stoppar de flesta webbläsare popupfönster som besökaren inte själv har bett om.",
+   "Mycket kod har ett pris. Webbläsaren måste hämta och köra all kod, och då blir laddningstiden längre. Om sidan är långsam lämnar många besökare den innan den syns. En bra sida är alltså interaktiv men inte tyngre än den behöver vara."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Vad är det vanligaste skriptspråket på webben?",
+    "options": [
+     "HTML",
+     "JavaScript",
+     "En stilmall",
+     "En webbläsare"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Det vanligaste skriptspråket på webben är JavaScript, och det körs direkt i webbläsaren.",
+    "explanationJa": "ウェブでいちばんよく{使|つか}われるスクリプト{言語|げんご}はJavaScriptで、ブラウザの{中|なか}で{直接|ちょくせつ}{動|うご}きます。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "En statisk sida visar olika saker för olika personer.",
+    "correct": false,
+    "explanationSv": "Den visar samma text och samma bilder för alla, tills någon ändrar koden.",
+    "explanationJa": "{静的|せいてき}なページは、コードが{変|か}わるまで{誰|だれ}にでも{同|おな}じ{内容|ないよう}を{見|み}せます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Vilket av följande är en händelse i koden?",
+    "options": [
+     "Sidan har en bakgrundsfärg",
+     "Texten är svart",
+     "Webbplatsen har tio sidor",
+     "Någon klickar på en knapp"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "En händelse kan vara att någon klickar på en knapp, skriver en bokstav eller scrollar ner på sidan.",
+    "explanationJa": "イベントとは、ボタンのクリックや{文字|もじ}の{入力|にゅうりょく}、スクロールなど、{利用者|りようしゃ}がすることです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
+    "focus": "inference",
+    "statementSv": "Om en sida har mycket kod kan det ta längre tid innan den syns.",
+    "correct": true,
+    "explanationSv": "Webbläsaren måste hämta och köra all kod, och då blir laddningstiden längre.",
+    "explanationJa": "コードが{多|おお}いと、ブラウザがそれを{読|よ}み{込|こ}んで{実行|じっこう}するので、{読|よ}み{込|こ}み{時間|じかん}が{長|なが}くなります。"
+   },
+   {
+    "kind": "choice",
+    "id": "q5",
+    "focus": "inference",
+    "promptSv": "Varför stoppar de flesta webbläsare vissa popupfönster?",
+    "options": [
+     "De gör sidan statisk",
+     "De tar bort bilderna",
+     "Många besökare tycker inte om dem",
+     "De blockerar elaka personer"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Det kan vara bra för en viktig fråga, men många besökare blir arga när fönster plötsligt dyker upp.",
+    "explanationJa": "{突然|とつぜん}ウィンドウが{出|で}てくると{腹|はら}を{立|た}てる{訪問者|ほうもんしゃ}が{多|おお}いので、ブラウザは{頼|たの}まれていないポップアップを{止|と}めます。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om webbsidor och appar som ni använder varje dag.",
+  "discussionPoints": [
+   "Vilken webbsida eller app tycker du är mest interaktiv? Vad kan man göra där?",
+   "Hur länge kan du vänta på att en sida laddas innan du ger upp?",
+   "Vad tycker du om popupfönster? När kan de vara bra?",
+   "Har du någon gång blockerat en person på nätet? Varför gör man det?"
+  ]
+ },
+ "standard": 2
+}

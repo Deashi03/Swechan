@@ -1,0 +1,152 @@
+{
+ "id": "m.tentaplugg",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Tentaplugg",
+ "titleJa": "{試験勉強|しけんべんきょう}",
+ "descriptionSv": "Hur studenter pratar om att plugga inför en tenta: att ha kommit efter och ta igen det, att plugga med en kompis, att missa föreläsningar och hur det går på tentan.",
+ "descriptionJa": "{大学|だいがく}の{試験|しけん}に{向|む}けた{勉強|べんきょう}について、{学生|がくせい}どうしの{話|はな}し{方|かた}を{学|まな}びます。{遅|おく}れを{取|と}り{戻|もど}すこと、{友|とも}だちと{勉強|べんきょう}すること、{講義|こうぎ}を{休|やす}むこと、{試験|しけん}の{結果|けっか}についてです。",
+ "categoryId": "R02-A07-T06",
+ "tags": [
+  "vardag",
+  "samtal"
+ ],
+ "level": "B1",
+ "prerequisites": [
+  "m.fika-och-lunchlada"
+ ],
+ "related": [],
+ "recommendedOrder": 1160.36,
+ "words": [
+  {
+   "senseId": "s.tentaplugg.1",
+   "active": true
+  },
+  {
+   "senseId": "s.tentavecka.1",
+   "active": true
+  },
+  {
+   "senseId": "s.pluggkompis.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kugga.1",
+   "active": true
+  },
+  {
+   "senseId": "s.skolka.1",
+   "active": true
+  },
+  {
+   "senseId": "s.skippa.1",
+   "active": true
+  },
+  {
+   "senseId": "s.energidryck.1",
+   "active": true
+  },
+  {
+   "senseId": "s.hinna-ikapp.1",
+   "active": true
+  },
+  {
+   "senseId": "s.läsa.2",
+   "active": true
+  },
+  {
+   "senseId": "s.klara.2",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Tre dagar kvar",
+  "paragraphs": [
+   "Det är tentavecka, och Kenji har tre dagar kvar till tentan i matematik. Han har skippat flera föreläsningar för att jobba extra, så nu måste han hinna ikapp.",
+   "Han pluggar med sin pluggkompis Sara på universitetet från nio till fem. – Tentaplugg är det tråkigaste som finns, säger Sara och öppnar en energidryck. Det är hennes tredje i dag.",
+   "Sara läser ekonomi, men hon har samma matematikkurs som Kenji. Hon har aldrig skolkat en enda gång. – Om jag kuggar, måste jag skriva tentan igen i augusti, säger hon. Och då blir det ingen sommar.",
+   "Kenji är trött, men han tror att han ska klara sig. – Vi har gjort alla gamla tentor, säger han. Och du har förklarat allt som jag inte förstod. – Då bjuder du på kaffe efter tentan, säger Sara och skrattar."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Hur många dagar är det kvar till tentan?",
+    "options": [
+     "En",
+     "Fem",
+     "Nio",
+     "Tre"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Det är tentavecka, och Kenji har tre dagar kvar till tentan i matematik.",
+    "explanationJa": "{試験|しけん}まであと3{日|か}です。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "inference",
+    "promptSv": "Varför måste Kenji hinna ikapp?",
+    "options": [
+     "Han har varit sjuk",
+     "Han har inte gått på flera föreläsningar",
+     "Han har bytt kurs",
+     "Han har kuggat förut"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Han har skippat flera föreläsningar för att jobba extra, så nu måste han hinna ikapp.",
+    "explanationJa": "アルバイトのために{講義|こうぎ}を{何回|なんかい}か{休|やす}んだからです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Sara dricker sin första energidryck för dagen.",
+    "correct": false,
+    "explanationSv": "Det är hennes tredje i dag.",
+    "explanationJa": "{今日|きょう}3{本目|ほんめ}です。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att Sara läser ekonomi?",
+    "options": [
+     "Hon läser en bok om ekonomi",
+     "Hon jobbar med ekonomi",
+     "Hon tycker om ekonomi",
+     "Hon studerar ekonomi"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Sara läser ekonomi, men hon har samma matematikkurs som Kenji.",
+    "explanationJa": "サラは{経済学|けいざいがく}を{専攻|せんこう}しています。"
+   },
+   {
+    "kind": "choice",
+    "id": "q5",
+    "focus": "inference",
+    "promptSv": "Vad händer om Sara kuggar?",
+    "options": [
+     "Hon får sluta på universitetet",
+     "Hon måste skriva tentan igen i augusti",
+     "Hon får ingen ny kurs",
+     "Kenji måste bjuda på kaffe"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Om jag kuggar, måste jag skriva tentan igen i augusti, säger hon.",
+    "explanationJa": "{不合格|ふごうかく}なら8{月|がつ}にもう{一度|いちど}{試験|しけん}を{受|う}けなければなりません。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om hur ni pluggar inför ett viktigt prov eller en tenta.",
+  "discussionPoints": [
+   "Pluggar du helst ensam eller med en pluggkompis?",
+   "Vad gör du när du har kommit efter i en kurs?",
+   "Har du någon gång skippat en föreläsning? Varför?",
+   "Vad läser du, eller vad skulle du vilja läsa?"
+  ]
+ },
+ "standard": 2
+}

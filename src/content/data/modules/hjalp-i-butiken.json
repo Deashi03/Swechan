@@ -1,0 +1,145 @@
+{
+ "id": "m.hjalp-i-butiken",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Hjälp i butiken",
+ "titleJa": "お{店|みせ}で{助|たす}けてもらう",
+ "descriptionSv": "Lär dig svara när personalen vill hjälpa dig, fråga om en vara finns och säga att det inte gör något om det tar tid.",
+ "descriptionJa": "スタッフに{声|こえ}をかけられたときに{答|こた}え、{商品|しょうひん}があるかを{聞|き}き、{時間|じかん}がかかっても{大丈夫|だいじょうぶ}だと{言|い}えるようになります。",
+ "categoryId": "R01-A05-T03",
+ "tags": [
+  "handla",
+  "butik"
+ ],
+ "level": "A2",
+ "prerequisites": [],
+ "related": [],
+ "recommendedOrder": 500.044,
+ "words": [
+  {
+   "senseId": "s.butiksbiträde.1",
+   "active": true
+  },
+  {
+   "senseId": "s.expedit.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kan-jag-hjälpa-dig.1",
+   "active": true
+  },
+  {
+   "senseId": "s.jag-tittar-bara.1",
+   "active": true
+  },
+  {
+   "senseId": "s.titta-runt.1",
+   "active": true
+  },
+  {
+   "senseId": "s.ingen-fara.1",
+   "active": true
+  },
+  {
+   "senseId": "s.lager-förråd.1",
+   "active": true
+  },
+  {
+   "senseId": "s.i-lager.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kolla-upp.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kolla-med.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Har ni den i lager?",
+  "paragraphs": [
+   "Aiko går in i en skobutik. Ett butiksbiträde kommer fram. – Hej! Kan jag hjälpa dig med något? – Nej tack, jag tittar bara.",
+   "Aiko vill titta runt lite först. Sedan ser hon ett par fina skor för vintern. Hon tar en sko och går till en expedit.",
+   "– Är de här bra när det är kallt och blött ute? frågar hon. – Ja, de är mycket bra, säger expediten. – Finns de i storlek 37? – Jag ska kolla upp det.",
+   "Expediten går ut på lagret. När hon kommer tillbaka säger hon: – Tyvärr har vi inte storlek 37 i lager. Jag ska kolla med min kollega. Kollegan säger att de kan beställa hem skorna till fredag.",
+   "– Förlåt att det tar tid, säger expediten. – Ingen fara, säger Aiko. Jag kan vänta till fredag. Hon skriver sitt namn och sitt telefonnummer på en lapp."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "usage",
+    "promptSv": "Vad betyder det när Aiko säger ”jag tittar bara”?",
+    "options": [
+     "Hon behöver ingen hjälp nu.",
+     "Hon vill köpa skor direkt.",
+     "Hon letar efter en expedit.",
+     "Hon vill gå hem."
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Nej tack, jag tittar bara.",
+    "explanationJa": "「jag tittar bara」は、{今|いま}は{手伝|てつだ}いがいらないという{意味|いみ}です。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "detail",
+    "promptSv": "Vilken storlek vill Aiko ha?",
+    "options": [
+     "36",
+     "38",
+     "37",
+     "39"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Finns de i storlek 37?",
+    "explanationJa": "37のサイズがほしいです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Butiken har storlek 37 i lager.",
+    "correct": false,
+    "explanationSv": "Tyvärr har vi inte storlek 37 i lager.",
+    "explanationJa": "あいにく37のサイズは{在庫|ざいこ}がありません。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "detail",
+    "promptSv": "När kan skorna komma till butiken?",
+    "options": [
+     "I morgon",
+     "Nästa månad",
+     "På fredag",
+     "I dag"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Kollegan säger att de kan beställa hem skorna till fredag.",
+    "explanationJa": "{同僚|どうりょう}によると、{金曜日|きんようび}までに{取|と}り{寄|よ}せられます。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "inference",
+    "statementSv": "Aiko är arg för att det tar tid.",
+    "correct": false,
+    "explanationSv": "Jag kan vänta till fredag.",
+    "explanationJa": "アイコは{怒|おこ}っていません。{金曜日|きんようび}まで{待|ま}てると{言|い}っています。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Du är i en butik och letar efter något. En av er är kund och den andra är expedit.",
+  "discussionPoints": [
+   "Vad säger du när du bara vill titta runt?",
+   "Frågar du gärna personalen om råd?",
+   "Har en butik någon gång beställt hem något åt dig?",
+   "Hur hälsar personalen på kunderna i japanska butiker?"
+  ]
+ },
+ "standard": 2
+}

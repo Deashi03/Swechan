@@ -40,6 +40,7 @@ export class CatalogIndex {
   private placedByCat = new Map<string, string[]>();
   private linkByCatalogId = new Map<string, string>();
   private publishedIds: Set<string>;
+  private merged = new Set<string>();
 
   constructor(raw: unknown, mapping: unknown, publishedModuleIds: Iterable<string>) {
     const file = CatalogFile.parse(raw);
@@ -54,8 +55,10 @@ export class CatalogIndex {
       const k = c.parentCatalogCategoryId;
       this.childCats.set(k, [...(this.childCats.get(k) ?? []), c]);
     }
+    for (const e of this.mapping.mergedEntries) this.merged.add(e.catalogId);
     for (const m of this.modules) {
       this.modById.set(m.catalogId, m);
+      if (this.merged.has(m.catalogId)) continue; // taught elsewhere: not on any menu
       this.modsByCat.set(m.catalogCategoryId, [...(this.modsByCat.get(m.catalogCategoryId) ?? []), m]);
     }
     for (const p of this.mapping.compatibilityPlacements) this.placedByCat.set(p.catalogCategoryId, [...(this.placedByCat.get(p.catalogCategoryId) ?? []), p.moduleId]);
@@ -133,6 +136,7 @@ export class CatalogIndex {
     for (const c of this.categories) if (c.titleSv.toLocaleLowerCase('sv').includes(q)) out.push({ kind: 'category', id: c.catalogCategoryId, titleSv: c.titleSv });
     for (const m of this.modules) {
       if (out.length >= limit) break;
+      if (this.merged.has(m.catalogId)) continue;
       if (m.titleSv.toLocaleLowerCase('sv').includes(q)) out.push({ kind: 'planned', id: m.catalogId, titleSv: m.titleSv });
     }
     return out.slice(0, limit);

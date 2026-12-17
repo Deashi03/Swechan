@@ -1,41 +1,31 @@
 {
  "id": "m.antal-och-ordningstal",
- "contentVersion": 4,
- "updatedAt": "2026-12-02",
- "titleSv": "Antal och ordningstal",
- "titleJa": "{数|かず}と{序数|じょすう}",
- "descriptionSv": "Lär dig säga hur många saker det är och i vilken ordning de kommer, prata om mycket stora tal och räkna ut vad allt kostar tillsammans.",
- "descriptionJa": "{物|もの}がいくつあるか、どんな{順番|じゅんばん}で{来|く}るかを{言|い}い、とても{大|おお}きな{数|かず}について{話|はな}し、{全部|ぜんぶ}でいくらになるかを{計算|けいさん}できるようになります。",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Säga hur många och hur stort",
+ "titleJa": "{数|かず}と{大|おお}きさを{言|い}う",
+ "descriptionSv": "Lär dig säga ungefär hur många det är, räkna ihop ett antal och beskriva storlek genom att jämföra med något du känner till.",
+ "descriptionJa": "だいたい{何人|なんにん}・{何個|なんこ}あるかを{言|い}い、{数|かず}を{合計|ごうけい}し、よく{知|し}っているものと{比|くら}べて{大|おお}きさを{説明|せつめい}できるようになります。",
  "categoryId": "R01-A04-T05",
  "tags": [
-  "mått"
+  "vardag",
+  "tal",
+  "antal"
  ],
- "level": "A2",
+ "level": "B1",
  "prerequisites": [
-  "m.behova-och-vilja"
+  "m.langd-och-avstand"
  ],
  "related": [],
- "recommendedOrder": 429,
+ "recommendedOrder": 400.161,
  "words": [
-  {
-   "senseId": "s.tal.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ordningstal.1",
-   "active": true
-  },
-  {
-   "senseId": "s.nolla.1",
-   "active": true
-  },
   {
    "senseId": "s.dussin.1",
    "active": true
   },
   {
    "senseId": "s.tiotal.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.tusentals.1",
@@ -46,129 +36,120 @@
    "active": true
   },
   {
-   "senseId": "s.summa.1",
-   "active": true
-  },
-  {
    "senseId": "s.totalt.1",
    "active": true
   },
   {
-   "senseId": "s.sammanlagt.1",
-   "active": true
-  },
-  {
-   "senseId": "s.räkna-ut.1",
-   "active": true
-  },
-  {
-   "senseId": "s.räkna-fel.1",
-   "active": true
-  },
-  {
    "senseId": "s.flertal.1",
-   "active": false
-  },
-  {
-   "senseId": "s.tvåsiffrig.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.i-nummerordning.1",
    "active": true
+  },
+  {
+   "senseId": "s.i-jämförelse-med.1",
+   "active": true
+  },
+  {
+   "senseId": "s.i-storlek-med.1",
+   "active": true
+  },
+  {
+   "senseId": "s.tempo.1",
+   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Kalaset i siffror",
+  "titleSv": "Loppet i parken",
   "paragraphs": [
-   "Leo fyller nio. Han vill räkna ut hur många som kommer på kalaset. Ett tiotal kompisar har sagt ja, och dessutom kommer farmor, farfar och kusinerna. Totalt blir det femton.",
-   "Aiko köper ett dussin ägg och två paket saft. Sammanlagt kostar maten tre hundra kronor. ”Kassören räknade fel”, säger Erik. ”Summan ska vara två hundra.”",
-   "Leo har lärt sig ordningstal i skolan. ”Jag är den första som fyller år i klassen i år, och Mia är den tredje i sin klass.”",
-   "Han kan också räkna med tvåsiffriga tal. ”En miljon har sex nollor, och en miljard har nio!”",
-   "Till lekarna lägger Leo korten i nummerordning. Ett flertal gäster vill spela.",
-   "”I världen finns tusentals olika lekar”, säger farfar. ”Men det här är den bästa.”"
+   "I lördags var det ett stort lopp i stadens park. Tusentals människor sprang fem kilometer. Elsa hjälpte till tillsammans med ett tiotal kollegor från jobbet.",
+   "Först delade de ut lappar med nummer som man satte på tröjan. Lapparna låg i nummerordning i stora lådor, så det gick fort att hitta rätt. Totalt sprang över tre tusen personer.",
+   "Ett flertal personer sprang mycket fort, men de flesta höll ett lugnt tempo och pratade med varandra. Några gick hela vägen och tittade på träden.",
+   "Vid målet fick alla ett äpple i storlek med en liten boll. Elsa hade bakat ett dussin bullar till de andra som hjälpte till. Efter fem minuter var de slut.",
+   "Elsas dotter Ida, som är sju år, tittade på alla människor. – Är det fler här än i hela världen? frågade hon. – Nej, sa Elsa och skrattade. I världen bor det över åtta miljarder människor. I jämförelse med det är vi inte så många."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur många kommer på kalaset totalt?",
+    "promptSv": "Hur många från jobbet hjälpte till tillsammans med Elsa?",
     "options": [
-     "Tio",
-     "Nio",
-     "Femton",
-     "Tjugo"
+     "Ungefär tusen",
+     "Tolv",
+     "Tre",
+     "Ungefär tio"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Totalt blir det femton.",
-    "explanationJa": "15{人|にん}です。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad köper Aiko?",
-    "options": [
-     "En tårta",
-     "Ett dussin ägg och två paket saft",
-     "Tio ägg",
-     "Glass"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Aiko köper ett dussin ägg och två paket saft.",
-    "explanationJa": "{卵|たまご}1ダースとジュース2パックです。"
+    "correctIndex": 3,
+    "explanationSv": "Elsa hjälpte till tillsammans med ett tiotal kollegor från jobbet.",
+    "explanationJa": "「ett tiotal」は「10{人|にん}ぐらい」という{意味|いみ}です。"
    },
    {
     "kind": "truefalse",
+    "id": "q2",
+    "focus": "usage",
+    "statementSv": "Det var svårt att hitta rätt nummer i lådorna.",
+    "correct": false,
+    "explanationSv": "Lapparna låg i nummerordning i stora lådor, så det gick fort att hitta rätt.",
+    "explanationJa": "{番号|ばんごう}が{番号順|ばんごうじゅん}に{並|なら}んでいたので、すぐに{見|み}つかりました。"
+   },
+   {
+    "kind": "choice",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "Kassören räknade rätt.",
-    "correct": false,
-    "explanationSv": "”Kassören räknade fel”, säger Erik.",
-    "explanationJa": "{計算|けいさん}を{間違|まちが}えました。"
+    "promptSv": "Hur sprang de flesta?",
+    "options": [
+     "Mycket fort",
+     "Baklänges",
+     "I lugnt tempo",
+     "Bara en kilometer"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Ett flertal personer sprang mycket fort, men de flesta höll ett lugnt tempo och pratade med varandra.",
+    "explanationJa": "ほとんどの{人|ひと}は、ゆっくりしたペースで{話|はな}しながら{走|はし}りました。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "promptSv": "Hur många nollor har en miljard?",
+    "focus": "usage",
+    "promptSv": "Elsa bakade ett dussin bullar. Hur många var det?",
     "options": [
-     "Nio",
-     "Sex",
-     "Tre",
-     "Tolv"
+     "Tio",
+     "Tolv",
+     "Tjugo",
+     "Hundra"
     ],
-    "correctIndex": 0,
-    "explanationSv": "”En miljard har nio!”",
-    "explanationJa": "9つです。"
+    "correctIndex": 1,
+    "explanationSv": "Elsa hade bakat ett dussin bullar till de andra som hjälpte till.",
+    "explanationJa": "「ett dussin」は12{個|こ}です。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Leo är bra på siffror.",
+    "statementSv": "De andra som hjälpte till tyckte om Elsas bullar.",
     "correct": true,
-    "explanationSv": "Han kan räkna med tvåsiffriga tal och vet hur många nollor en miljard har.",
-    "explanationJa": "{数字|すうじ}が{得意|とくい}です。"
+    "explanationSv": "Efter fem minuter var de slut.",
+    "explanationJa": "パンは5{分|ふん}でなくなったので、みんなが{気|き}に{入|い}ったことがわかります。"
    }
   ],
   "factSources": [
    {
-    "text": "En miljon har sex nollor, och en miljard är tusen miljoner (nio nollor).",
-    "source": "Svenska Akademiens ordlista (SAOL), uppslagsorden miljon och miljard",
-    "checked": "2026-12-02",
+    "text": "Det bor över åtta miljarder människor på jorden.",
+    "source": "FN, World Population Prospects 2024",
+    "checked": "2026-12-13",
     "recheck": "aldrig"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om tal och siffror i vardagen: att räkna, ordningstal och stora tal.",
+  "scenarioSv": "Ni pratar om stora och små antal: hur man säger ungefär hur många det är, och hur man beskriver storlek.",
   "discussionPoints": [
-   "Är du bra på att räkna i huvudet?",
-   "Vilka tal har tur eller otur i Japan?",
-   "Hur säger man stora tal på japanska?",
-   "Har du någon gång märkt att någon räknat fel i kassan?"
+   "Har du varit med i ett lopp eller ett stort evenemang? Hur många var ni ungefär?",
+   "Köper man saker i dussin i Japan? Vad då?",
+   "Vad brukar du jämföra en storlek med när du inte vet exakta mått?",
+   "Vilket tempo har du på morgonen: lugnt eller högt?"
   ]
  },
  "standard": 2

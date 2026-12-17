@@ -257,8 +257,17 @@ Kontrollerat ordförråd med automatisk kontroll, inlärningskedjor med två gru
 ## v1.7 – Stigen med två sidor (klar)
 - Etapp 4 i `docs/TRACKS_PLAN.md`: startsidan som en stig med Vardagssvenska till vänster och Universitetsord till höger, modulens ark med förhandsord och Min kö, och streckade ord som ännu inte är inlärda i texterna.
 
-## Nästa: två system, etapp 5–10 (`docs/TRACKS_PLAN.md`)
-- Studiesvenska, Grundkursen i Universitetsord (omskrivna texter), Vardag 1, kurser och inriktning, blandmoduler och resten av kurserna.
+## v1.8 – Studiesvenska (klar)
+- Etapp 5 i `docs/TRACKS_PLAN.md`: katalog v2 med Studiesvenska (R08-A07), 28 tiomoduler ur Akademisk ordlista med texter mot grundordförrådet, textord för funktionsord, och Studiesvenska först i Universitetsord.
+
+## v1.9 – Grundkursen i Universitetsord (klar)
+- Etapp 6 i `docs/TRACKS_PLAN.md`: 246 tiomoduler med egna texter, noll okända ordformer under de första 275 universitetsdagarna, ordförrådskontrollen längs vägen, hänvisningar för gamla modul-ID:n och sammanslagna katalogposter.
+
+## v1.10 – Vardag 1 (klar)
+- Etapp 7 i `docs/TRACKS_PLAN.md`: 209 tiomoduler i Vardag 1, Kompissvenska och Småord & sambandsord, noll okända ordformer under de första 274 vardagsdagarna och i Grundkursen.
+
+## Nästa: två system, etapp 8–10 (`docs/TRACKS_PLAN.md`)
+- Kurser och inriktning, blandmoduler och resten av kurserna.
 
 ## Senare: repetitionsmotorn, resten (hette tidigare 1.6, 1.5 och 1.4)
 - Repetitionsbördan: minnesmål och längre intervall (produktägaren 12 december: skjuts till en senare uppdatering).

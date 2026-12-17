@@ -1,170 +1,147 @@
 {
  "id": "m.javascript-i-webblasaren",
- "contentVersion": 6,
- "updatedAt": "2026-12-09",
- "titleSv": "JavaScript i webbläsaren",
- "titleJa": "ブラウザで{動|うご}くJavaScript",
- "descriptionSv": "Du lär dig att tala om vad som händer när en webbsida reagerar på det besökaren gör, varför en sida kan vara långsam och hur man stänger av och sätter på funktioner i webbläsaren.",
- "descriptionJa": "ウェブページが{訪問者|ほうもんしゃ}の{操作|そうさ}に{反応|はんのう}するときに{何|なに}が{起|お}きているか、ページが{遅|おそ}くなるのはなぜか、ブラウザの{機能|きのう}をオフにしたりオンにしたりする{方法|ほうほう}について{話|はな}せるようになります。",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Webbsidans utseende",
+ "titleJa": "ウェブページの{見|み}た{目|め}",
+ "descriptionSv": "Lär dig beskriva hur en webbsida får sina färger, sin text och sin ordning, och vad man gör när något hamnar fel på sidan.",
+ "descriptionJa": "ウェブページの{色|いろ}や{文字|もじ}、{配置|はいち}がどのように{決|き}まるか、そしてページの{上|うえ}で{何|なに}かがずれたときにどうするかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A02-T02",
  "tags": [
-  "programmering",
-  "webb"
+  "webb",
+  "design",
+  "teknik"
  ],
  "level": "B1",
  "prerequisites": [
   "m.css-och-layout"
  ],
  "related": [],
- "recommendedOrder": 3823,
+ "recommendedOrder": 3810.129,
  "words": [
   {
+   "senseId": "s.bakgrundsfärg.1",
+   "active": true
+  },
+  {
+   "senseId": "s.teckenstorlek.1",
+   "active": true
+  },
+  {
+   "senseId": "s.rutnät.2",
+   "active": true
+  },
+  {
+   "senseId": "s.centrera.1",
+   "active": true
+  },
+  {
+   "senseId": "s.justera.1",
+   "active": true
+  },
+  {
+   "senseId": "s.överlappa.1",
+   "active": true
+  },
+  {
+   "senseId": "s.enhetlig.1",
+   "active": true
+  },
+  {
+   "senseId": "s.utseende.1",
+   "active": true
+  },
+  {
+   "senseId": "s.pixel.1",
+   "active": true
+  },
+  {
    "senseId": "s.webbläsare.1",
-   "active": true
-  },
-  {
-   "senseId": "s.skriptspråk.1",
-   "active": true
-  },
-  {
-   "senseId": "s.interaktiv.1",
-   "active": false
-  },
-  {
-   "senseId": "s.klicka.1",
-   "active": true
-  },
-  {
-   "senseId": "s.händelse.3",
-   "active": true
-  },
-  {
-   "senseId": "s.popupfönster.1",
-   "active": true
-  },
-  {
-   "senseId": "s.blockera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.statisk.1",
-   "active": true
-  },
-  {
-   "senseId": "s.dynamisk.2",
-   "active": true
-  },
-  {
-   "senseId": "s.uppdatera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.bildspel.1",
-   "active": false
-  },
-  {
-   "senseId": "s.scrolla.1",
-   "active": true
-  },
-  {
-   "senseId": "s.laddningstid.2",
-   "active": false
-  },
-  {
-   "senseId": "s.tillägg.3",
-   "active": true
-  },
-  {
-   "senseId": "s.aktivera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.inaktivera.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Knappar som gör något",
+  "titleSv": "Hur en webbsida får sitt utseende",
   "paragraphs": [
-   "I kursens tredje del lär sig Saki JavaScript. Det är ett skriptspråk som körs i webbläsaren. Med JavaScript blir en webbsida interaktiv: den kan reagera när besökaren gör något.",
-   "Lars förklarar att det är en händelse när någon klickar. Saki skriver kod som väntar på att någon klickar på knappen ”Boka bord”. Då öppnas ett popupfönster där man kan välja dag och tid. Men många webbläsare blockerar popupfönster, så Lars tycker att hon ska visa bokningen direkt på sidan i stället.",
-   "Elins gamla sida var statisk. Den såg likadan ut varje dag. Nu blir den dynamisk: Elin kan uppdatera dagens lunch från mobilen varje morgon, och ett bildspel visar nya bilder när man scrollar ner.",
-   "Men sidan blir långsam. Laddningstiden är nästan fem sekunder. Saki har ett tillägg i webbläsaren som visar att bilderna är för stora. Hon gör bilderna mindre, och sidan blir snabbare.",
-   "Till sist testar Lars sidan. Han inaktiverar JavaScript i webbläsaren. – Fungerar sidan ändå? frågar han. Saki ser att menyn försvinner. Hon får aktivera JavaScript igen och ändra koden så att menyn finns kvar även utan JavaScript."
+   "När man öppnar en webbsida i en webbläsare ser man först sidans utseende: färger, bilder och text. Bakom utseendet finns regler i en stilmall. Där skriver den som bygger sidan till exempel vilken bakgrundsfärg sidan ska ha och vilken teckenstorlek texten ska ha.",
+   "Många webbplatser bygger sina sidor på ett rutnät. Rutnätet syns inte för besökaren, men det delar in sidan i lika breda delar. En bild kan ta upp två delar och en text en del. Rutnätet gör det lätt att placera saker på samma sätt på alla sidor.",
+   "Ofta vill man centrera en rubrik eller en knapp, så att den hamnar mitt på sidan. Ibland ser det ändå inte helt rätt ut. Då får man justera avståndet lite. Storlekar och avstånd anges ofta i pixlar. En pixel är en av de små fyrkanter som en bild på en dator består av.",
+   "Ett vanligt fel är att två saker överlappar varandra. En bild kan till exempel delvis täcka en text, så att texten blir svår att läsa. Det kan hända när fönstret i webbläsaren är smalt.",
+   "Till sist bör utseendet vara enhetligt. Alla sidor ska ha samma färger, samma typ av knappar och samma teckenstorlek i rubrikerna. Då känner besökaren igen sig och hittar lättare på webbplatsen."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad är det när någon klickar, enligt Lars?",
+    "promptSv": "Var skriver man vilken bakgrundsfärg en sida ska ha?",
     "options": [
-     "Ett tillägg",
-     "En händelse",
-     "Ett bildspel",
-     "En tagg"
+     "I webbläsaren",
+     "I en bild",
+     "I rutnätet",
+     "I en stilmall"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Lars förklarar att det är en händelse när någon klickar.",
-    "explanationJa": "ラーシュは、{誰|だれ}かがクリックすることはイベントだと{説明|せつめい}しています。"
+    "correctIndex": 3,
+    "explanationSv": "Där skriver den som bygger sidan till exempel vilken bakgrundsfärg sidan ska ha och vilken teckenstorlek texten ska ha.",
+    "explanationJa": "スタイルシートに、{背景色|はいけいしょく}や{文字|もじ}の{大|おお}きさなどの{決|き}まりを{書|か}きます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför ska Saki visa bokningen direkt på sidan?",
-    "options": [
-     "Elin vill inte ha bokningar",
-     "Många webbläsare blockerar popupfönster",
-     "Sidan är för långsam",
-     "Knappen är för liten"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Men många webbläsare blockerar popupfönster …",
-    "explanationJa": "{多|おお}くのブラウザがポップアップをブロックするからです。"
+    "focus": "detail",
+    "statementSv": "Besökaren kan se rutnätet på sidan.",
+    "correct": false,
+    "explanationSv": "Rutnätet syns inte för besökaren, men det delar in sidan i lika breda delar.",
+    "explanationJa": "グリッドは{訪問者|ほうもんしゃ}には{見|み}えませんが、ページを{同|おな}じ{幅|はば}の{部分|ぶぶん}に{分|わ}けています。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad kan Elin uppdatera varje morgon?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Rubriken står inte mitt på sidan. Kan du … den?”",
     "options": [
-     "Priserna på kaffe",
-     "Dagens lunch",
-     "Kartan",
-     "Sidfoten"
+     "överlappa",
+     "centrera",
+     "skriva om",
+     "dela in"
     ],
     "correctIndex": 1,
-    "explanationSv": "… Elin kan uppdatera dagens lunch från mobilen varje morgon …",
-    "explanationJa": "エリンは{毎朝|まいあさ}、スマホから{今日|きょう}のランチを{更新|こうしん}できます。"
+    "explanationSv": "Ofta vill man centrera en rubrik eller en knapp, så att den hamnar mitt på sidan.",
+    "explanationJa": "{見出|みだ}しをページの{真|ま}ん{中|なか}に{置|お}きたいときは「centrera」を{使|つか}います。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Laddningstiden är nästan fem minuter.",
-    "correct": false,
-    "explanationSv": "Laddningstiden är nästan fem sekunder.",
-    "explanationJa": "{読|よ}み{込|こ}み{時間|じかん}は{五分|ごふん}ではなく、{約|やく}{五秒|ごびょう}です。"
+    "focus": "inference",
+    "statementSv": "Om en bild överlappar en text kan det bli svårt att läsa texten.",
+    "correct": true,
+    "explanationSv": "En bild kan till exempel delvis täcka en text, så att texten blir svår att läsa.",
+    "explanationJa": "{画像|がぞう}が{文字|もじ}に{重|かさ}なると、{文字|もじ}が{読|よ}みにくくなります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Sidan fungerar inte helt utan JavaScript i början.",
-    "correct": true,
-    "explanationSv": "Saki ser att menyn försvinner.",
-    "explanationJa": "JavaScriptを{無効|むこう}にするとメニューが{消|き}えてしまいました。"
+    "promptSv": "Varför bör en webbplats ha ett enhetligt utseende?",
+    "options": [
+     "Sidan blir snabbare",
+     "Besökaren känner igen sig och hittar lättare",
+     "Bilderna får fler pixlar",
+     "Texten blir större"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Då känner besökaren igen sig och hittar lättare på webbplatsen.",
+    "explanationJa": "{見|み}た{目|め}が{統一|とういつ}されていると、{訪問者|ほうもんしゃ}は{迷|まよ}わずに{目的|もくてき}のページを{見|み}つけやすくなります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om webbsidor som reagerar när man använder dem.",
+  "scenarioSv": "Ni pratar om hur webbplatser och appar ser ut.",
   "discussionPoints": [
-   "Vilka interaktiva webbsidor använder du ofta?",
-   "Vad gör du när ett popupfönster öppnas?",
-   "Har du några tillägg i din webbläsare? Vilka?",
-   "Hur länge kan du vänta på en långsam webbsida?"
+   "Vilken webbplats tycker du har ett snyggt utseende? Varför?",
+   "Vilken teckenstorlek och bakgrundsfärg är lättast att läsa för dig?",
+   "Har du sett en sida där text och bilder överlappar varandra? Vad hände?",
+   "Är det viktigt att en webbplats är enhetlig, eller kan varje sida se olika ut?"
   ]
  },
  "standard": 2

@@ -1,25 +1,21 @@
 {
  "id": "m.material-amnen",
- "contentVersion": 11,
- "standard": 2,
- "updatedAt": "2026-12-09",
+ "contentVersion": 13,
+ "updatedAt": "2026-12-13",
  "titleSv": "Material och ämnen",
  "titleJa": "{材料|ざいりょう}と{物質|ぶっしつ}",
- "descriptionSv": "Du lär dig beskriva vad saker är gjorda av och hur ett ämne kan ändra form när temperaturen ändras. Modulen är en grund för modulen om atomer.",
- "descriptionJa": "ものが{何|なに}でできているかや、{温度|おんど}が{変|か}わると{物質|ぶっしつ}の{状態|じょうたい}がどう{変|か}わるかを{説明|せつめい}できるようになります。「{原子|げんし}と{分子|ぶんし}」の{準備|じゅんび}になるモジュールです。",
- "categoryId": "c.stem.fysik",
+ "descriptionSv": "Lär dig beskriva vad saker är gjorda av, varför man väljer ett visst material och hur ett ämne kan byta form när temperaturen ändras.",
+ "descriptionJa": "ものが{何|なに}でできているか、なぜある{材料|ざいりょう}を{選|えら}ぶのか、そして{温度|おんど}が{変|か}わると{物質|ぶっしつ}の{形|かたち}がどう{変|か}わるかを{説明|せつめい}できるようになります。",
+ "categoryId": "R06-A04-T01",
  "tags": [
   "kemi",
   "fysik",
-  "vardag",
   "naturvetenskap"
  ],
- "level": "A2",
+ "level": "B1",
  "prerequisites": [],
- "related": [
-  "m.atomer-molekyler"
- ],
- "recommendedOrder": 2,
+ "related": [],
+ "recommendedOrder": 3410.004,
  "words": [
   {
    "senseId": "s.ämne.1",
@@ -60,141 +56,80 @@
   {
    "senseId": "s.grad.1",
    "active": true
-  },
-  {
-   "senseId": "s.smälta.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ånga.1",
-   "active": false
-  },
-  {
-   "senseId": "s.metall.1",
-   "active": true
-  },
-  {
-   "senseId": "s.järn.1",
-   "active": true
-  },
-  {
-   "senseId": "s.trä.1",
-   "active": true
-  },
-  {
-   "senseId": "s.plast.1",
-   "active": true
-  },
-  {
-   "senseId": "s.yta.1",
-   "active": false
-  },
-  {
-   "senseId": "s.väga.1",
-   "active": true
-  },
-  {
-   "senseId": "s.blandning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.blanda.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Fast, flytande eller gas",
+  "titleSv": "Vad saker är gjorda av",
   "paragraphs": [
-   "Allt omkring oss består av olika ämnen. Vatten, salt och socker är ämnen. Varje ämne har sina egna egenskaper. Ett ämne kan vara tungt eller lätt, hårt eller mjukt.",
-   "Många ämnen kan vara fasta, flytande eller gaser. Det är temperaturen som bestämmer. Vatten är ett bra exempel. Under noll grader är vatten fast – då är det is. När temperaturen går upp, smälter isen och blir en vätska. Vid hundra grader kokar vattnet, och det kommer ånga från det. Ånga är vatten som gas.",
-   "När is smälter, blir vattnet inte ett nytt ämne. Det är samma ämne, men formen är ny. Det är bara formen som är ny, inte ämnet.",
-   "Människor gör saker av olika material. Hus och bord gör man ofta av trä. Broar och skepp bygger man av järn, en stark metall. Påsar och leksaker är ofta gjorda av plast. Man väljer material efter vad det ska användas till.",
-   "Om man blandar två ämnen, får man en blandning. Luft är en blandning av olika gaser. Om man blandar salt i vatten, kan man inte se saltet längre. På vattnets yta finns inget salt, men vattnet smakar salt.",
-   "Om man väger vattnet och saltet först, och sedan väger blandningen, väger det lika mycket. Saltet finns kvar i vattnet."
+   "Allt omkring oss består av olika ämnen. Vatten, salt, socker och järn är ämnen. Varje ämne har sina egna egenskaper. Salt är vitt och smakar salt, och järn är hårt och tungt.",
+   "Det som man gör saker av kallar man material. Trä, glas, papper och plast är material. Man väljer material efter vad saken ska användas till. Ett fönster gör man av glas, eftersom man kan se genom det. En stol gör man ofta av trä, eftersom trä är starkt men inte för tungt.",
+   "Ett ämne kan vara fast, flytande eller en gas. Ett fast ämne har en egen form, som is och sten. Ett flytande ämne rinner och tar formen av glaset eller flaskan som det är i. Ett sådant ämne kallas också en vätska. En gas har ingen egen form alls. Den fyller hela rummet, som luften gör.",
+   "Det är temperaturen som bestämmer formen. Vatten är ett bra exempel. Under noll grader är vatten fast, och då kallar vi det is. När det blir varmare än noll grader, blir isen flytande igen. Vid hundra grader kokar vattnet och blir en gas.",
+   "Men vattnet blir inte ett nytt ämne. Is, vatten och gasen från kokande vatten är samma ämne i tre olika former. Det är bara formen som ändras, inte ämnet. Därför kan gasen bli vatten igen när temperaturen går ner."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad händer med is när temperaturen går upp?",
+    "promptSv": "Vad händer med vatten vid hundra grader?",
     "options": [
-     "Den smälter och blir en vätska.",
-     "Den blir till järn.",
-     "Den blir tyngre.",
-     "Den blir en gas direkt."
+     "Det blir is",
+     "Det blir ett nytt ämne",
+     "Det blir fast",
+     "Det kokar och blir en gas"
     ],
-    "correctIndex": 0,
-    "explanationSv": "När temperaturen går upp, smälter isen och blir en vätska.",
-    "explanationJa": "{温度|おんど}が{上|あ}がると、{氷|こおり}は{溶|と}けて{液体|えきたい}になります。"
+    "correctIndex": 3,
+    "explanationSv": "Vid hundra grader kokar vattnet och blir en gas.",
+    "explanationJa": "{水|みず}は100{度|ど}で{沸騰|ふっとう}して{気体|きたい}になります。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför bygger man broar av järn?",
-    "options": [
-     "Järn är en stark metall.",
-     "Järn är lätt att blanda.",
-     "Järn smälter i solen.",
-     "Järn är ett mjukt material."
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Järn är en stark metall.",
-    "explanationJa": "{鉄|てつ}は{強|つよ}い{金属|きんぞく}だからです。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q3",
     "focus": "detail",
-    "statementSv": "När is smälter, blir det ett nytt ämne.",
+    "statementSv": "En gas har en egen form.",
     "correct": false,
-    "explanationSv": "Det är samma ämne. Bara formen är ny.",
-    "explanationJa": "{同|おな}じ{物質|ぶっしつ}です。{形|かたち}が{変|か}わるだけです。"
+    "explanationSv": "En gas har ingen egen form alls.",
+    "explanationJa": "{気体|きたい}には{自分|じぶん}の{形|かたち}がまったくありません。"
    },
    {
     "kind": "choice",
-    "id": "q4",
+    "id": "q3",
     "focus": "usage",
-    "promptSv": "I texten står det: ”Varje ämne har sina egna egenskaper.” Vad betyder ”ämne” här?",
+    "promptSv": "Vilket ord passar? ”Glas är ett bra … för fönster.”",
     "options": [
-     "Det som saker är gjorda av",
-     "Det man läser i skolan",
-     "Det man pratar om",
-     "En person som kan bli något bra"
+     "material",
+     "temperatur",
+     "gas",
+     "grad"
     ],
     "correctIndex": 0,
-    "explanationSv": "Här betyder ämne det som saker är gjorda av, till exempel salt eller vatten.",
-    "explanationJa": "ここでの ämne は「{物質|ぶっしつ}」の{意味|いみ}です。"
+    "explanationSv": "Trä, glas, papper och plast är material.",
+    "explanationJa": "{木|き}、ガラス、{紙|かみ}、プラスチックは{材料|ざいりょう}です。"
    },
    {
     "kind": "truefalse",
-    "id": "q5",
+    "id": "q4",
     "focus": "inference",
-    "statementSv": "Vatten med salt i väger lika mycket som vattnet och saltet väger tillsammans.",
+    "statementSv": "Is och vatten är samma ämne.",
     "correct": true,
-    "explanationSv": "Saltet finns kvar i blandningen. Därför väger allt lika mycket.",
-    "explanationJa": "{塩|しお}は{水|みず}の{中|なか}に{残|のこ}っているので、{重|おも}さは{同|おな}じです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Vid normalt lufttryck smälter is vid 0 °C och vatten kokar vid 100 °C.",
-    "source": "Nationalencyklopedin, uppslaget ”vatten”",
-    "checked": "2026-12-10",
-    "recheck": "aldrig"
+    "explanationSv": "Is, vatten och gasen från kokande vatten är samma ämne i tre olika former.",
+    "explanationJa": "{氷|こおり}も{水|みず}も、{沸騰|ふっとう}した{水|みず}から{出|で}る{気体|きたい}も、{形|かたち}がちがうだけで{同|おな}じ{物質|ぶっしつ}です。"
    },
    {
-    "text": "Luft är en blandning av gaser, främst kväve och syre.",
-    "source": "Nationalencyklopedin, uppslaget ”luft”",
-    "checked": "2026-12-10",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "När salt löses i vatten finns saltet kvar, och den totala massan är densamma före och efter (massans bevarande).",
-    "source": "Nationalencyklopedin, uppslaget ”massans bevarande”",
-    "checked": "2026-12-10",
-    "recheck": "aldrig"
+    "kind": "choice",
+    "id": "q5",
+    "focus": "usage",
+    "promptSv": "Vad kallas ett ämne som rinner och tar formen av en flaska?",
+    "options": [
+     "En gas",
+     "Ett material",
+     "En vätska",
+     "En grad"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Ett sådant ämne kallas också en vätska.",
+    "explanationJa": "そのような{物質|ぶっしつ}は「vätska（{液体|えきたい}）」とも{呼|よ}ばれます。"
    }
   ]
  },
@@ -204,7 +139,8 @@
    "Vad är saker i ditt kök gjorda av?",
    "Vad händer med smör, is och vatten när de blir varma?",
    "Varför gör man vissa saker av trä och andra av metall eller plast?",
-   "Vad blandar du när du lagar mat?"
+   "Vilka saker hemma är fasta, flytande eller gaser?"
   ]
- }
+ },
+ "standard": 2
 }

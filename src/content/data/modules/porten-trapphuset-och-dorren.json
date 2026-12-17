@@ -1,0 +1,148 @@
+{
+ "id": "m.porten-trapphuset-och-dorren",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Porten, trapphuset och dörren",
+ "titleJa": "{入|い}り{口|ぐち}、{階段室|かいだんしつ}、ドア",
+ "descriptionSv": "Lär dig förklara hur man kommer in i ett flerbostadshus och hittar rätt dörr.",
+ "descriptionJa": "{集合住宅|しゅうごうじゅうたく}にどうやって{入|はい}り、{正|ただ}しいドアを{見|み}つけるかを{説明|せつめい}できるようになります。",
+ "categoryId": "R01-A01-T01",
+ "tags": [
+  "hemmet",
+  "boende"
+ ],
+ "level": "B1",
+ "prerequisites": [
+  "m.lampor-och-belysning"
+ ],
+ "related": [],
+ "recommendedOrder": 200.031,
+ "words": [
+  {
+   "senseId": "s.flerbostadshus.1",
+   "active": true
+  },
+  {
+   "senseId": "s.port.1",
+   "active": true
+  },
+  {
+   "senseId": "s.portkod.1",
+   "active": true
+  },
+  {
+   "senseId": "s.hiss.1",
+   "active": true
+  },
+  {
+   "senseId": "s.trapphus.1",
+   "active": true
+  },
+  {
+   "senseId": "s.ytterdörr.1",
+   "active": true
+  },
+  {
+   "senseId": "s.ringklocka.1",
+   "active": true
+  },
+  {
+   "senseId": "s.namnskylt.1",
+   "active": true
+  },
+  {
+   "senseId": "s.brevlåda.1",
+   "active": true
+  },
+  {
+   "senseId": "s.arbetsrum.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Välkommen till huset",
+  "paragraphs": [
+   "Innan Aiko och Erik flyttar till radhuset hälsar de på Eriks syster. Hon bor i ett stort flerbostadshus i stan.",
+   "Vid porten trycker de in portkoden. I trapphuset finns en hiss, men den är trasig. De går uppför trappan till femte våningen.",
+   "På systerns ytterdörr sitter en namnskylt. De trycker på ringklockan. – Välkommen! säger systern. Under namnskylten finns en brevlåda i dörren.",
+   "Systern visar dem lägenheten. Den har tre rum och ett litet arbetsrum, där hon jobbar två dagar i veckan. Längst ner i huset finns också ett rum för cyklar.",
+   "Mellan husen finns en stor gård med en lekplats och en grill. – På sommaren grillar alla grannar tillsammans, säger systern.",
+   "– Det låter trevligt, säger Aiko. I ett flerbostadshus träffar man fler människor än i ett radhus."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Hur kommer de in genom porten?",
+    "options": [
+     "De ringer på ringklockan.",
+     "De trycker in portkoden.",
+     "Systern öppnar.",
+     "Porten är öppen."
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Vid porten trycker de in portkoden.",
+    "explanationJa": "{入|い}り{口|ぐち}の{暗証番号|あんしょうばんごう}を{押|お}して{入|はい}ります。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "detail",
+    "promptSv": "Varför går de i trappan?",
+    "options": [
+     "De vill gå.",
+     "Det finns ingen hiss.",
+     "Hissen är trasig.",
+     "Systern bor på första våningen."
+    ],
+    "correctIndex": 2,
+    "explanationSv": "I trapphuset finns en hiss, men den är trasig.",
+    "explanationJa": "エレベーターが{故障|こしょう}しているからです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Systerns brevlåda sitter i ytterdörren.",
+    "correct": true,
+    "explanationSv": "Under namnskylten finns en brevlåda i dörren.",
+    "explanationJa": "{郵便受|ゆうびんう}けは{玄関|げんかん}のドアの{表札|ひょうさつ}の{下|した}にあります。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "usage",
+    "promptSv": "Vad gör systern i arbetsrummet?",
+    "options": [
+     "Hon sover där.",
+     "Hon lagar mat där.",
+     "Hon har sin cykel där.",
+     "Hon jobbar där."
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Den har tre rum och ett litet arbetsrum, där hon jobbar två dagar i veckan.",
+    "explanationJa": "{週|しゅう}に2{日|にち}、{書斎|しょさい}で{仕事|しごと}をしています。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "inference",
+    "statementSv": "Aiko tycker att man träffar fler människor i ett flerbostadshus.",
+    "correct": true,
+    "explanationSv": "I ett flerbostadshus träffar man fler människor än i ett radhus.",
+    "explanationJa": "テラスハウスより{集合住宅|しゅうごうじゅうたく}のほうが{多|おお}くの{人|ひと}に{会|あ}えると{言|い}っています。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "En vän ska hälsa på dig för första gången. Du förklarar i telefon hur man kommer in i huset och hittar din dörr.",
+  "discussionPoints": [
+   "Hur kommer man in i huset där du bor?",
+   "Har ditt hus hiss? Brukar du ta hissen eller trappan?",
+   "Vad står det på namnskylten på din dörr?",
+   "Bor du hellre i ett flerbostadshus eller i ett eget hus? Varför?"
+  ]
+ },
+ "standard": 2
+}

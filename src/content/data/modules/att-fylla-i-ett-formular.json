@@ -1,0 +1,148 @@
+{
+ "id": "m.att-fylla-i-ett-formular",
+ "contentVersion": 2,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Att fylla i ett formulär",
+ "titleJa": "フォームに{入力|にゅうりょく}する",
+ "descriptionSv": "Lär dig namnen på delarna i ett formulär på nätet och förklara hur datorn kontrollerar det som man skriver in.",
+ "descriptionJa": "ウェブのフォームの{各部分|かくぶぶん}の{名前|なまえ}を{覚|おぼ}え、{入力|にゅうりょく}した{内容|ないよう}をコンピューターがどのように{確|たし}かめるかを{説明|せつめい}できるようになります。",
+ "categoryId": "R07-A02-T02",
+ "tags": [
+  "webb",
+  "teknik",
+  "nätet"
+ ],
+ "level": "B1",
+ "prerequisites": [
+  "m.formular-och-validering"
+ ],
+ "related": [],
+ "recommendedOrder": 3810.153,
+ "words": [
+  {
+   "senseId": "s.fylla-i.1",
+   "active": true
+  },
+  {
+   "senseId": "s.inmatning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.platshållartext.1",
+   "active": true
+  },
+  {
+   "senseId": "s.asterisk.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kryssruta.1",
+   "active": true
+  },
+  {
+   "senseId": "s.alternativknapp.1",
+   "active": true
+  },
+  {
+   "senseId": "s.rullgardinsmeny.1",
+   "active": true
+  },
+  {
+   "senseId": "s.e-postadress.1",
+   "active": true
+  },
+  {
+   "senseId": "s.validering.2",
+   "active": true
+  },
+  {
+   "senseId": "s.nätbutik.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Kenji handlar på nätet",
+  "paragraphs": [
+   "Kenji vill köpa en ny jacka i en nätbutik. Innan han kan betala måste han fylla i ett formulär med sina uppgifter. Allt som han skriver eller väljer i formuläret kallas inmatning.",
+   "I det första fältet står det med grå text ”Förnamn och efternamn”. Det är en platshållartext. Den visar vad man ska skriva och försvinner när man börjar skriva. Bredvid några fält finns en asterisk, en liten stjärna. Den betyder att fältet är obligatoriskt: det måste fyllas i.",
+   "Längre ner väljer Kenji land i en rullgardinsmeny. Sedan ska han välja hur jackan ska skickas. Där finns tre alternativknappar, och han kan bara välja en av dem. Till sist finns det två kryssrutor: en för att få nyheter och en för att godkänna butikens villkor. I kryssrutor kan man välja flera saker, eller ingen alls.",
+   "Kenji klickar på ”Betala”, men formuläret skickas inte. Vid hans e-postadress står det med röd text: ”Adressen saknar @”. Det är validering. Datorn kontrollerar att uppgifterna har rätt form innan de sparas.",
+   "Validering görs ofta två gånger. Först kontrollerar webbläsaren inmatningen, så att kunden får veta om felet direkt. Sedan kontrollerar butikens dator uppgifterna en gång till, eftersom det går att ändra det som webbläsaren skickar."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Vad betyder en asterisk vid ett fält?",
+    "options": [
+     "Att fältet måste fyllas i",
+     "Att fältet är fel",
+     "Att man kan välja flera saker",
+     "Att fältet är tomt"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Den betyder att fältet är obligatoriskt: det måste fyllas i.",
+    "explanationJa": "アスタリスクは、その{欄|らん}が{必須|ひっす}で、{必|かなら}ず{記入|きにゅう}しなければならないことを{表|あらわ}します。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Platshållartexten står kvar när man börjar skriva.",
+    "correct": false,
+    "explanationSv": "Den visar vad man ska skriva och försvinner när man börjar skriva.",
+    "explanationJa": "プレースホルダーは、{書|か}き{始|はじ}めると{消|き}えます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Vad använder man när man bara får välja ett av flera val?",
+    "options": [
+     "Kryssrutor",
+     "En platshållartext",
+     "Alternativknappar",
+     "En asterisk"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Där finns tre alternativknappar, och han kan bara välja en av dem.",
+    "explanationJa": "ラジオボタンでは、{一|ひと}つだけ{選|えら}ぶことができます。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
+    "focus": "inference",
+    "statementSv": "Kenji har glömt att skriva @ i sin e-postadress.",
+    "correct": true,
+    "explanationSv": "Vid hans e-postadress står det med röd text: ”Adressen saknar @”.",
+    "explanationJa": "メールアドレスの{横|よこ}に「@がありません」と{赤|あか}い{文字|もじ}で{出|で}ているので、@を{書|か}き{忘|わす}れたとわかります。"
+   },
+   {
+    "kind": "choice",
+    "id": "q5",
+    "focus": "inference",
+    "promptSv": "Varför kontrollerar butikens dator uppgifterna en gång till?",
+    "options": [
+     "Kenji har inte fyllt i något",
+     "Webbläsaren har ingen validering",
+     "Nätbutiken saknar en rullgardinsmeny",
+     "Det går att ändra det som webbläsaren skickar"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Sedan kontrollerar butikens dator uppgifterna en gång till, eftersom det går att ändra det som webbläsaren skickar.",
+    "explanationJa": "ブラウザが{送|おく}るデータは{書|か}き{換|か}えられるので、{店|みせ}のコンピューターでももう{一度|いちど}{確|たし}かめます。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om att handla på nätet och fylla i formulär.",
+  "discussionPoints": [
+   "Vad köpte du senast i en nätbutik? Hur gick det?",
+   "Vilka uppgifter tycker du inte om att lämna i ett formulär?",
+   "Läser du villkoren innan du klickar i kryssrutan? Varför eller varför inte?",
+   "Vad är det mest irriterande med formulär på nätet?"
+  ]
+ },
+ "standard": 2
+}

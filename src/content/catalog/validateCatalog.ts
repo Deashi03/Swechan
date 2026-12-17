@@ -72,6 +72,11 @@ export function validateCatalog(index: CatalogIndex, publishedModuleIds: Iterabl
     linkedModules.add(l.moduleId);
     linkedCatalog.add(l.catalogId);
   }
+  for (const e of index.mapping.mergedEntries) {
+    if (!index.getModule(e.catalogId)) add(e.catalogId, 'Sammanslagen post med okänt katalog-ID');
+    if (linkedCatalog.has(e.catalogId)) add(e.catalogId, 'Sammanslagen post har också en koppling');
+    if (!published.has(e.intoModuleId)) add(e.catalogId, `Sammanslagen till en modul som inte är publicerad: ${e.intoModuleId}`);
+  }
   for (const id of published) if (!placed.has(id) && !linkedModules.has(id)) add(id, 'Publicerad modul saknar plats i katalogen');
 
   for (const m of index.modules) if (index.isStartable(m.catalogId)) add(m.catalogId, 'Planerad katalogpost är startbar');

@@ -1,7 +1,7 @@
 {
  "id": "m.vallokaler-och-rostning",
- "contentVersion": 4,
- "updatedAt": "2026-12-09",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-13",
  "titleSv": "Vallokaler och röstning",
  "titleJa": "{投票所|とうひょうじょ}と{投票|とうひょう}",
  "descriptionSv": "Du lär dig hur det går till att rösta i Sverige, från röstkortet som kommer hem med posten till valsedeln i valurnan, och vad du gör om du vill förtidsrösta, rösta med bud eller rösta blankt.",
@@ -12,9 +12,7 @@
   "val"
  ],
  "level": "B1",
- "prerequisites": [
-  "m.valkampanjer"
- ],
+ "prerequisites": [],
  "related": [],
  "recommendedOrder": 1322,
  "words": [
@@ -84,96 +82,102 @@
   }
  ],
  "reading": {
-  "titleSv": "Valdagen",
+  "titleSv": "En dag som röstmottagare",
   "paragraphs": [
-   "Det är valdag, och Anna ska rösta. Några veckor före valet fick hon sitt röstkort med posten. På kortet står det vilken vallokal hon ska gå till: skolan på hennes gata.",
-   "Hennes vän Kenji från Japan följer med. – I Japan skriver man själv på papperet när man röstar, säger han. I Sverige tar man i stället en färdig valsedel med partiets namn. Anna går bakom en valskärm och tar sina valsedlar, så att ingen ser vilket parti hon väljer.",
-   "Sedan lägger hon valsedeln i ett valkuvert. På valsedeln kan man också kryssa en kandidat, och Anna kryssar en kandidat som hon tycker om. – Ingen får se hur jag röstar. Det är valhemligheten, förklarar hon.",
-   "Vid bordet visar Anna sin legitimation för en röstmottagare. Röstmottagaren letar upp hennes namn i röstlängden och lägger sedan kuvertet i valurnan.",
-   "Annas pappa förtidsröstade redan förra veckan, eftersom han jobbar i dag. Farmor är sjuk och kan inte gå ut, så Anna tar med hennes budröst till vallokalen. Och Annas bror? Han tycker inte om något parti, så han röstar blankt."
+   "Kenji studerar i Uppsala, och på valdagen arbetar han som röstmottagare i en vallokal. Han börjar klockan sju på morgonen. Valurnan är tom och stängd, och ingen får öppna den förrän vallokalen har stängt på kvällen.",
+   "Den första väljaren kommer med sitt röstkort. Hon tar några valsedlar och går bakom valskärmen. Där väljer hon en valsedel, kryssar kanske en person på den och lägger den i ett valkuvert. Ingen ser vilket parti hon väljer. Det kallas valhemligheten, och den gör att alla kan rösta som de själva vill.",
+   "Sedan visar hon sin legitimation för Kenji. Han letar upp hennes namn i röstlängden och markerar att hon har röstat. På så sätt kan ingen rösta två gånger. Till sist lägger Kenji hennes kuvert i valurnan.",
+   "Under dagen kommer en man med en budröst från sin mamma, som är sjuk och inte kan gå ut. En ung kvinna berättar att hon röstar blankt, eftersom hon inte tycker om något av partierna. Hennes röst räknas, men den hjälper inget parti.",
+   "Många har redan röstat. Under några veckor före valdagen kunde alla förtidsrösta, till exempel i köpcentrum och i stadshuset. När vallokalen stänger klockan åtta öppnar Kenji och de andra röstmottagarna valurnan och börjar räkna rösterna."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad står det på Annas röstkort?",
+    "promptSv": "När får valurnan öppnas?",
     "options": [
-     "Vilket parti hon ska rösta på",
-     "Farmors namn",
-     "Vilken vallokal hon ska gå till",
-     "När rösterna räknas"
+     "Klockan sju på morgonen",
+     "När den första väljaren har röstat",
+     "När någon vill se hur det går",
+     "När vallokalen har stängt på kvällen"
     ],
-    "correctIndex": 2,
-    "explanationSv": "På kortet står det vilken vallokal hon ska gå till …",
-    "explanationJa": "{入場券|にゅうじょうけん}には、どの{投票所|とうひょうじょ}に{行|い}くかが{書|か}いてあります。"
+    "correctIndex": 3,
+    "explanationSv": "Valurnan är tom och stängd, och ingen får öppna den förrän vallokalen har stängt på kvällen.",
+    "explanationJa": "{投票箱|とうひょうばこ}は、{夜|よる}に{投票所|とうひょうじょ}が{閉|し}まるまで{誰|だれ}も{開|あ}けてはいけません。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför går Anna bakom en valskärm?",
+    "focus": "usage",
+    "promptSv": "Varför letar Kenji upp väljarnas namn i röstlängden?",
     "options": [
-     "För att ingen ska se vilket parti hon väljer",
-     "För att hon ska visa sin legitimation",
-     "För att hon väntar på Kenji",
-     "För att det är kallt i vallokalen"
+     "Så att han vet vilket parti de väljer",
+     "Så att de får ett röstkort",
+     "Så att ingen kan rösta två gånger",
+     "Så att de kan rösta blankt"
     ],
-    "correctIndex": 0,
-    "explanationSv": "… så att ingen ser vilket parti hon väljer.",
-    "explanationJa": "どの{党|とう}を{選|えら}ぶか{誰|だれ}にも{見|み}られないようにするためです。"
+    "correctIndex": 2,
+    "explanationSv": "På så sätt kan ingen rösta två gånger.",
+    "explanationJa": "{名簿|めいぼ}に{投票済|とうひょうず}みの{印|しるし}をつけることで、{二回|にかい}{投票|とうひょう}できないようにします。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vem lägger kuvertet i valurnan?",
-    "options": [
-     "En röstmottagare",
-     "Anna",
-     "Kenji",
-     "Annas pappa"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Röstmottagaren letar upp hennes namn i röstlängden och lägger sedan kuvertet i valurnan.",
-    "explanationJa": "{封筒|ふうとう}を{投票箱|とうひょうばこ}に{入|い}れるのは{係員|かかりいん}です。"
+    "focus": "inference",
+    "statementSv": "En röstmottagare får se vilket parti en väljare väljer.",
+    "correct": false,
+    "explanationSv": "Ingen ser vilket parti hon väljer.",
+    "explanationJa": "{誰|だれ}にも、その{人|ひと}がどの{党|とう}を{選|えら}んだかは{見|み}えません（{投票|とうひょう}の{秘密|ひみつ}）。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Annas pappa röstar på valdagen.",
-    "correct": false,
-    "explanationSv": "Annas pappa förtidsröstade redan förra veckan …",
-    "explanationJa": "{父親|ちちおや}は{先週|せんしゅう}{期日前投票|きじつぜんとうひょう}を{済|す}ませました。"
+    "statementSv": "En blank röst räknas, men den hjälper inget parti.",
+    "correct": true,
+    "explanationSv": "Hennes röst räknas, men den hjälper inget parti.",
+    "explanationJa": "{白票|はくひょう}は{数|かぞ}えられますが、どの{党|とう}の{得|とく}にもなりません。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "detail",
-    "statementSv": "I Japan skriver man själv på papperet när man röstar.",
-    "correct": true,
-    "explanationSv": "– I Japan skriver man själv på papperet när man röstar, säger han.",
-    "explanationJa": "ケンジによると、{日本|にほん}では{自分|じぶん}で{用紙|ようし}に{書|か}きます。"
+    "promptSv": "Varför kommer mannen med en budröst?",
+    "options": [
+     "Han har glömt sin legitimation",
+     "Han arbetar som röstmottagare",
+     "Han vill rösta två gånger",
+     "Hans mamma är sjuk och kan inte gå ut"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Under dagen kommer en man med en budröst från sin mamma, som är sjuk och inte kan gå ut.",
+    "explanationJa": "{病気|びょうき}で{外|そと}に{出|で}られないお{母|かあ}さんの{票|ひょう}を、{代|か}わりに{届|とど}けに{来|き}ました。"
    }
   ],
   "factSources": [
    {
-    "text": "Röstkortet skickas hem före valet. I vallokalen visar man legitimation, och röstmottagaren lägger kuvertet i valurnan. Man kan också förtidsrösta, rösta med bud eller rösta blankt.",
-    "source": "Vallag (2005:837); val.se (Valmyndigheten)",
-    "checked": "2026-12-02",
+    "text": "Röstmottagarna kontrollerar väljarens identitet, markerar i röstlängden och lägger valkuvertet i valurnan; urnan öppnas först när vallokalen har stängt.",
+    "source": "Vallagen (2005:837) 7 och 11 kap.; Valmyndigheten (val.se)",
+    "checked": "2026-12-13",
     "recheck": "årligen"
    },
    {
-    "text": "Vallokalerna är öppna till kl. 20 på valdagen.",
-    "source": "Vallag (2005:837); val.se (Valmyndigheten)",
-    "checked": "2026-12-02",
+    "text": "Vallokalerna stänger klockan 20 på valdagen.",
+    "source": "Vallagen (2005:837) (riksdagen.se)",
+    "checked": "2026-12-13",
     "recheck": "årligen"
    },
    {
-    "text": "I Japan skriver väljaren själv kandidatens eller partiets namn på röstsedeln (自書式投票).",
-    "source": "公職選挙法（総務省）",
-    "checked": "2026-12-02",
+    "text": "Den som inte kan ta sig till en vallokal, till exempel på grund av sjukdom, kan rösta med bud.",
+    "source": "Vallagen (2005:837) 7 kap. (riksdagen.se)",
+    "checked": "2026-12-13",
+    "recheck": "årligen"
+   },
+   {
+    "text": "Alla röstberättigade kan förtidsrösta i röstningslokaler under några veckor före valdagen.",
+    "source": "Valmyndigheten: Förtidsröstning (val.se)",
+    "checked": "2026-12-13",
     "recheck": "årligen"
    }
   ]

@@ -1,0 +1,147 @@
+{
+ "id": "m.sysslor-och-stadschema",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Sysslor och städschema",
+ "titleJa": "{家事|かじ}と{掃除当番表|そうじとうばんひょう}",
+ "descriptionSv": "Lär dig berätta vilka sysslor du gör hemma, hur ni delar på dem och vad man gör vid en storstädning.",
+ "descriptionJa": "{家|いえ}でどんな{家事|かじ}をするか、どう{分担|ぶんたん}するか、{大掃除|おおそうじ}で{何|なに}をするかを{話|はな}せるようになります。",
+ "categoryId": "R01-A01-T05",
+ "tags": [
+  "hemmet",
+  "städning"
+ ],
+ "level": "B1",
+ "prerequisites": [
+  "m.hyresavtal-och-hyresvard"
+ ],
+ "related": [],
+ "recommendedOrder": 200.074,
+ "words": [
+  {
+   "senseId": "s.rutin.1",
+   "active": true
+  },
+  {
+   "senseId": "s.syssla.1",
+   "active": true
+  },
+  {
+   "senseId": "s.städschema.1",
+   "active": true
+  },
+  {
+   "senseId": "s.veckostädning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.storstädning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.damma.1",
+   "active": true
+  },
+  {
+   "senseId": "s.putsa.1",
+   "active": true
+  },
+  {
+   "senseId": "s.vattna.1",
+   "active": true
+  },
+  {
+   "senseId": "s.disk.1",
+   "active": true
+  },
+  {
+   "senseId": "s.skrynklig.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Ordning i lägenheten",
+  "paragraphs": [
+   "Simon, Elsa och Omar delar en stor lägenhet. I början var det ofta smutsigt, och disken stod i köket i flera dagar.",
+   "Nu har de ett städschema som hänger på kylskåpet. Där står vem som gör vilka sysslor varje vecka. Simon tar disken, Elsa vattnar blommorna och Omar tar soporna.",
+   "Varje söndag har de veckostädning. Elsa dammar, Omar dammsuger och Simon gör badrummet rent. Det tar bara en timme, och nu är det en rutin.",
+   "En gång om året gör de storstädning. Då putsar de fönstren och tvättar allt. – I Japan gör man storstädning före nyår, säger Omar, som har bott i Tokyo.",
+   "Efter storstädningen hittar Simon en skrynklig tröja längst ner i en låda. – Den har legat där sedan förra året! säger han. Alla skrattar."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Var hänger städschemat?",
+    "options": [
+     "I badrummet",
+     "På dörren",
+     "På kylskåpet",
+     "I Simons rum"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Nu har de ett städschema som hänger på kylskåpet.",
+    "explanationJa": "{掃除当番表|そうじとうばんひょう}は{冷蔵庫|れいぞうこ}に{貼|は}ってあります。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "detail",
+    "promptSv": "Vem vattnar blommorna?",
+    "options": [
+     "Elsa",
+     "Simon",
+     "Omar",
+     "Alla tre"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Simon tar disken, Elsa vattnar blommorna och Omar tar soporna.",
+    "explanationJa": "{花|はな}に{水|みず}をやるのはエルサです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "usage",
+    "statementSv": "De har veckostädning en gång om året.",
+    "correct": false,
+    "explanationSv": "Varje söndag har de veckostädning.",
+    "explanationJa": "「veckostädning」は{毎週|まいしゅう}の{掃除|そうじ}で、{三人|さんにん}は{毎週|まいしゅう}{日曜日|にちようび}にします。{年|ねん}に{一度|いちど}するのは{大掃除|おおそうじ}です。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "usage",
+    "promptSv": "Vad gör de när de har storstädning?",
+    "options": [
+     "De diskar bara.",
+     "De vattnar blommorna.",
+     "De handlar mat.",
+     "De putsar fönstren och tvättar allt."
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Då putsar de fönstren och tvättar allt.",
+    "explanationJa": "{大掃除|おおそうじ}では{窓|まど}をみがいて、{何|なに}もかも{洗|あら}います。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "inference",
+    "statementSv": "Det var mer ordning i lägenheten förut.",
+    "correct": false,
+    "explanationSv": "I början var det ofta smutsigt, och disken stod i köket i flera dagar.",
+    "explanationJa": "{最初|さいしょ}はよく{汚|よご}れていて、{洗|あら}い{物|もの}が{何日|なんにち}も{台所|だいどころ}に{置|お}いてありました。{今|いま}のほうが{片付|かたづ}いています。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om att städa och dela på sysslorna hemma.",
+  "discussionPoints": [
+   "Vilka sysslor gör du hemma varje vecka?",
+   "Har ni ett städschema hemma eller på jobbet?",
+   "När gör man storstädning i Japan? Vad gör man då?",
+   "Vilken syssla tycker du minst om?"
+  ]
+ },
+ "standard": 2
+}

@@ -1,11 +1,11 @@
 {
  "id": "m.livsmiljo-och-habitat",
- "contentVersion": 12,
- "updatedAt": "2026-12-03",
+ "contentVersion": 16,
+ "updatedAt": "2026-12-13",
  "titleSv": "Livsmiljö och habitat",
  "titleJa": "{生息環境|せいそくかんきょう}と{生息地|せいそくち}",
- "descriptionSv": "Lär dig beskriva var djur och växter lever och vad de behöver där – mat, skydd och en plats för ungarna – och varför arter försvinner när deras livsmiljöer förstörs.",
- "descriptionJa": "{動物|どうぶつ}や{植物|しょくぶつ}がどこに{住|す}み、そこで{何|なに}を{必要|ひつよう}としているか（{食|た}べ{物|もの}、{身|み}を{守|まも}る{場所|ばしょ}、{子|こ}を{育|そだ}てる{場所|ばしょ}）、そして{生息環境|せいそくかんきょう}が{壊|こわ}されるとなぜ{種|しゅ}がいなくなるのかを{説明|せつめい}できるようになります。",
+ "descriptionSv": "Lär dig beskriva var djur lever och vad de behöver där, och varför det är viktigt att skydda deras livsmiljöer.",
+ "descriptionJa": "{動物|どうぶつ}がどこに{住|す}み、そこで{何|なに}を{必要|ひつよう}としているかを{説明|せつめい}し、{生息環境|せいそくかんきょう}を{守|まも}ることがなぜ{大切|たいせつ}かを{学|まな}びます。",
  "categoryId": "R05-A05-T01",
  "tags": [
   "natur",
@@ -16,22 +16,26 @@
   "m.art-och-population"
  ],
  "related": [],
- "recommendedOrder": 2902,
+ "recommendedOrder": 2900.244,
  "words": [
+  {
+   "senseId": "s.lämmelår.1",
+   "active": true
+  },
+  {
+   "senseId": "s.inventera.1",
+   "active": true
+  },
   {
    "senseId": "s.livsmiljö.1",
    "active": true
   },
   {
    "senseId": "s.habitat.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.förekomma.1",
-   "active": false
-  },
-  {
-   "senseId": "s.lämplig.1",
    "active": true
   },
   {
@@ -52,34 +56,6 @@
   },
   {
    "senseId": "s.häckplats.1",
-   "active": false
-  },
-  {
-   "senseId": "s.hackspett.1",
-   "active": true
-  },
-  {
-   "senseId": "s.död-ved.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ihålig.1",
-   "active": false
-  },
-  {
-   "senseId": "s.stubbe.1",
-   "active": true
-  },
-  {
-   "senseId": "s.skogsbryn.1",
-   "active": true
-  },
-  {
-   "senseId": "s.skuggig.1",
-   "active": true
-  },
-  {
-   "senseId": "s.fuktig.1",
    "active": true
   }
  ],
@@ -87,87 +63,81 @@
   "titleSv": "Var bor djuren?",
   "paragraphs": [
    "Lisa är guide i ett naturområde utanför staden. I dag går hon runt med en skolklass. – Varje art har sin egen livsmiljö, säger hon. En arts habitat är den sorts plats där arten lever och hittar allt som den behöver.",
-   "Vid en gammal ek stannar gruppen. Stammen är full av hål. – Här bor hackspetten, säger Lisa. Den behöver mycket död ved, för där finns larverna som den äter. I det ihåliga trädet har den sin häckplats.",
-   "Under en stubbe hittar barnen en groda. – Grodor trivs där det är fuktigt och skuggigt, säger Lisa. Under stubben har grodan ett gömställe och skydd mot solen.",
-   "I skogsbrynet ser de spår efter rådjur. Där är tillgången på mat god: gräs, blad och buskar. Lisa berättar att rådjurshanen försvarar ett revir på våren och sommaren.",
-   "– Om vi tar bort all död ved eller torkar ut den fuktiga marken, försvinner lämpliga livsmiljöer, säger Lisa. Då kan en art som förekommer här i dag vara borta om några år."
+   "Vid en gammal ek stannar gruppen. Högt uppe i trädet finns ett hål. – Där har en fågel sin häckplats, säger Lisa. Gamla träd med hål är viktiga för många fåglar.",
+   "Under en stor sten hittar barnen några maskar. – Maskar trivs där det är fuktigt och skuggigt, säger Lisa. Under stenen har maskarna ett gömställe och skydd mot solen.",
+   "I kanten av skogen ser de spår efter rådjur. Där är tillgången på mat god: gräs, blad och buskar. Lisa berättar att rådjurshanen försvarar ett revir på våren och sommaren.",
+   "Lisa brukar också inventera djur i fjällen. Där varierar tillgången på mat mycket från år till år. Under ett lämmelår finns det mat överallt, och då får fjällräven många ungar. – Om vi förstör livsmiljöerna, kan en art som förekommer här i dag vara borta om några år, säger hon."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "usage",
-    "promptSv": "Vad är en arts habitat?",
+    "focus": "detail",
+    "promptSv": "Vad är en arts habitat, enligt Lisa?",
     "options": [
-     "En bok om arten",
      "Det som arten äter",
-     "Den sorts plats där arten lever",
-     "Artens ungar"
+     "Den tid då arten får ungar",
+     "Hur många individer det finns",
+     "Den sorts plats där arten lever"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "explanationSv": "En arts habitat är den sorts plats där arten lever och hittar allt som den behöver.",
-    "explanationJa": "その{種|しゅ}が{住|す}む{場所|ばしょ}の{種類|しゅるい}です。"
+    "explanationJa": "ある{種|しゅ}の{生息地|せいそくち}とは、その{種|しゅ}が{住|す}み、{必要|ひつよう}なものを{見|み}つける{場所|ばしょ}の{種類|しゅるい}です。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför behöver hackspetten död ved?",
+    "focus": "detail",
+    "promptSv": "Var har maskarna sitt gömställe?",
     "options": [
-     "Den bygger bo av grenar",
-     "Där finns larverna som den äter",
-     "Den sover på marken",
-     "Den gömmer sig för grodor"
+     "Högt uppe i eken",
+     "I ett hål i trädet",
+     "Under en stor sten",
+     "I kanten av skogen"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Den behöver mycket död ved, för där finns larverna som den äter.",
-    "explanationJa": "{枯|か}れ{木|き}の{中|なか}に、{食|た}べる{幼虫|ようちゅう}がいるからです。"
+    "correctIndex": 2,
+    "explanationSv": "Under stenen har maskarna ett gömställe och skydd mot solen.",
+    "explanationJa": "ミミズは{石|いし}の{下|した}に{隠|かく}れ{場所|ばしょ}を{持|も}っています。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "statementSv": "Grodan har ett gömställe under stubben.",
-    "correct": true,
-    "explanationSv": "Under stubben har grodan ett gömställe och skydd mot solen.",
-    "explanationJa": "{切|き}り{株|かぶ}の{下|した}に{隠|かく}れ{場所|ばしょ}があります。"
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Rådjurshanen försvarar sitt … mot andra hanar.”",
+    "options": [
+     "revir",
+     "skydd",
+     "gömställe",
+     "lämmelår"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Lisa berättar att rådjurshanen försvarar ett revir på våren och sommaren.",
+    "explanationJa": "{同|おな}じ{種|しゅ}のほかの{動物|どうぶつ}から{守|まも}る{場所|ばしょ}は「revir（{縄張|なわば}り）」です。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "I skogsbrynet finns det lite mat för rådjuren.",
-    "correct": false,
+    "focus": "inference",
+    "statementSv": "Rådjuren hittar mycket mat i kanten av skogen.",
+    "correct": true,
     "explanationSv": "Där är tillgången på mat god: gräs, blad och buskar.",
-    "explanationJa": "{林縁|りんえん}には{食|た}べ{物|もの}がたくさんあります。"
+    "explanationJa": "{森|もり}の{端|はし}には{草|くさ}や{葉|は}、{低木|ていぼく}がたくさんあり、{食|た}べ{物|もの}が{豊富|ほうふ}です。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "promptSv": "Vad menar Lisa i sista stycket?",
-    "options": [
-     "Alla djur ska flytta till staden",
-     "Död ved är farlig för barn",
-     "Arter kan försvinna om deras livsmiljö förstörs",
-     "Grodor behöver torr mark"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Om vi tar bort all död ved eller torkar ut den fuktiga marken, försvinner lämpliga livsmiljöer.",
-    "explanationJa": "{生息環境|せいそくかんきょう}がなくなると、{種|しゅ}もいなくなるかもしれない、ということです。"
+    "statementSv": "Fjällräven får många ungar under år när det finns lite mat.",
+    "correct": false,
+    "explanationSv": "Under ett lämmelår finns det mat överallt, och då får fjällräven många ungar.",
+    "explanationJa": "ホッキョクギツネがたくさん{子|こ}を{産|う}むのは、{食|た}べ{物|もの}が{多|おお}い{年|とし}です。"
    }
   ],
   "factSources": [
    {
-    "text": "Hackspettar letar insektslarver i död ved och hackar ut bohål i gamla eller döda träd.",
-    "source": "SLU Artdatabanken; Nationalencyklopedin, ”hackspettar”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Grodor behöver fuktiga miljöer och söker skydd under stenar, stubbar och död ved.",
-    "source": "Nationalencyklopedin, ”grodor”",
-    "checked": "2026-12-03",
+    "text": "Daggmaskar behöver fuktig jord och söker skydd under stenar, stubbar och död ved. Hackspettar och många andra fåglar häckar i hål i gamla träd.",
+    "source": "Nationalencyklopedin, uppslagen ”daggmaskar” och ”hackspettar”",
+    "checked": "2026-12-13",
     "recheck": "aldrig"
    },
    {
@@ -177,20 +147,20 @@
     "recheck": "aldrig"
    },
    {
-    "text": "Död ved är livsmiljö för många arter, och när död ved tas bort eller våtmarker dikas ut försvinner deras livsmiljöer.",
-    "source": "Skogsstyrelsen, ”Död ved”; Naturvårdsverket, ”Våtmarker”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "text": "Fjällämmelns lämmelår har återkommit ungefär vart tredje till femte år men har blivit mer oregelbundna; fjällräven får många ungar under goda lämmelår.",
+    "source": "SLU Artdatabanken, ”Fjällämmel”; Naturvårdsverket, ”Åtgärdsprogram för fjällräv”",
+    "checked": "2026-12-13",
+    "recheck": "årligen"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om var olika djur och växter lever i naturen nära er.",
+  "scenarioSv": "Ni pratar om djur och deras livsmiljöer.",
   "discussionPoints": [
-   "Vilket djur har du sett i naturen nyligen, och var levde det?",
-   "Vad behöver en bra livsmiljö för fåglar?",
-   "Har du ett eget gömställe eller en plats där du får skydd mot stress?",
-   "Varför är död ved viktig i skogen?"
+   "Vilka djur har du sett i naturen nära ditt hem? Var lever de?",
+   "Har du sett ett djur som försvarar sitt revir, till exempel en fågel eller en katt?",
+   "Vad kan människor göra för att skydda livsmiljöer i naturen?",
+   "Skulle du vilja hjälpa till att inventera fåglar eller växter? Varför?"
   ]
  },
  "standard": 2

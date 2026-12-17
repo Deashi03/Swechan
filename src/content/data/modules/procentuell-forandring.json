@@ -1,11 +1,11 @@
 {
  "id": "m.procentuell-forandring",
- "contentVersion": 8,
- "updatedAt": "2026-12-09",
+ "contentVersion": 10,
+ "updatedAt": "2026-12-13",
  "titleSv": "Procentuell förändring",
  "titleJa": "{変化率|へんかりつ}",
- "descriptionSv": "Lär dig räkna ut hur mycket en hyra, ett pris eller en ränta har förändrats i procent. Du använder förändringsfaktorn och lär dig skilja på procent och procentenheter.",
- "descriptionJa": "{家賃|やちん}や{値段|ねだん}、{金利|きんり}がパーセントでどれだけ{変|か}わったかを{計算|けいさん}できるようになります。{変化|へんか}の{倍率|ばいりつ}を{使|つか}い、パーセントとパーセントポイントの{違|ちが}いも{学|まな}びます。",
+ "descriptionSv": "Lär dig räkna ut och förklara hur mycket något ökar eller minskar i procent, skilja på procent och procentenheter och använda procent för sannolikhet.",
+ "descriptionJa": "{何|なに}かがパーセントでどれだけ{増|ふ}えたか{減|へ}ったかを{計算|けいさん}して{説明|せつめい}し、パーセントとポイントを{区別|くべつ}して、{確率|かくりつ}にパーセントを{使|つか}えるようになります。",
  "categoryId": "R06-A01-T02",
  "tags": [
   "matematik",
@@ -16,10 +16,18 @@
   "m.procent-i-vardagen"
  ],
  "related": [],
- "recommendedOrder": 3117,
+ "recommendedOrder": 3100.109,
  "words": [
   {
-   "senseId": "s.förändring.1",
+   "senseId": "s.ränta.1",
+   "active": true
+  },
+  {
+   "senseId": "s.skattesats.1",
+   "active": true
+  },
+  {
+   "senseId": "s.sannolikhet.1",
    "active": true
   },
   {
@@ -36,7 +44,7 @@
   },
   {
    "senseId": "s.förändringsfaktor.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.procentenhet.1",
@@ -44,135 +52,95 @@
   },
   {
    "senseId": "s.relativ.1",
-   "active": false
-  },
-  {
-   "senseId": "s.jämfört-med.1",
    "active": true
   },
   {
-   "senseId": "s.ordinarie-pris.1",
-   "active": true
-  },
-  {
-   "senseId": "s.prissänkning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.prisökning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.värdeökning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.värdeminskning.1",
-   "active": false
-  },
-  {
-   "senseId": "s.ränta-på-ränta.1",
-   "active": true
-  },
-  {
-   "senseId": "s.fördubbla.1",
-   "active": true
-  },
-  {
-   "senseId": "s.halvera.1",
+   "senseId": "s.sällan.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Hur mycket blev det?",
+  "titleSv": "Procentuell förändring",
   "paragraphs": [
-   "Maria får ett brev från hyresvärden. Hyran ska gå upp från 8 000 till 8 400 kronor i månaden. Ökningen är 400 kronor. – Men hur stor är den procentuella förändringen? undrar hon.",
-   "Hon delar ökningen med den gamla hyran: 400 delat med 8 000 är 0,05, alltså 5 procent. Förändringsfaktorn är 1,05. Den nya hyran är alltså den gamla hyran gånger 1,05.",
-   "Samma vecka ser hon en prissänkning i en affär. En jacka kostar 600 kronor i stället för ordinarie pris, som är 800 kronor. Minskningen är 200 kronor, alltså 25 procent. Jämfört med förra veckan är jackan en fjärdedel billigare.",
-   "På nyheterna säger de att räntan har gått från 2 till 3 procent. – Det är en ökning med en procentenhet, säger Marias bror. Men den relativa ökningen är 50 procent! En prisökning eller en ränta kan vara svår att förstå.",
-   "Maria har lite pengar i en fond. Förra året kom en värdeminskning, men i år kom en värdeökning. Med ränta på ränta kan man fördubbla pengarna på ungefär tolv år om de växer med sex procent om året. – Men om en kris skulle halvera värdet, måste man sedan fördubbla det för att komma tillbaka, säger hennes bror."
+   "Om ett pris går upp från 100 till 120 kronor, är ökningen 20 kronor. Den procentuella förändringen är 20 procent, eftersom 20 är 20 procent av 100. Om priset sedan går ner från 120 till 90 kronor, är minskningen 30 kronor. Men minskningen i procent är 25 procent, eftersom 30 är en fjärdedel av 120.",
+   "En förändring i procent är relativ: den beror på vad man jämför med. En ökning med 20 kronor är 20 procent av 100 kronor, men bara 2 procent av 1 000 kronor.",
+   "Man kan också räkna med en förändringsfaktor. Det är det tal som man tar det gamla värdet gånger för att få det nya. En ökning med 5 procent ger förändringsfaktorn 1,05, och en minskning med 20 procent ger 0,8. Om ett pris på 800 kronor sjunker med 25 procent, blir det 800 × 0,75 = 600 kronor.",
+   "Räntor och skatter räknas också i procent. Om räntan på ett lån går upp från 4 till 6 procent, har den ökat med två procentenheter. Men procentuellt har den ökat med 50 procent, eftersom 2 är hälften av 4. Samma sak gäller när en kommun ändrar skattesatsen.",
+   "Procent används också för sannolikhet. Om sannolikheten för regn är 10 procent, regnar det sällan när vädret ser ut så. Om den är 90 procent, regnar det nästan alltid."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur mycket ökar hyran i kronor?",
+    "promptSv": "Hur stor är minskningen i procent när priset går från 120 till 90 kronor?",
     "options": [
-     "8 400 kronor",
-     "5 kronor",
-     "400 kronor",
-     "800 kronor"
+     "25 procent",
+     "30 procent",
+     "20 procent",
+     "75 procent"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Hyran ska gå upp från 8 000 till 8 400 kronor i månaden. Ökningen är 400 kronor.",
-    "explanationJa": "{家賃|やちん}は400クローナ{上|あ}がります。"
+    "correctIndex": 0,
+    "explanationSv": "Men minskningen i procent är 25 procent, eftersom 30 är en fjärdedel av 120.",
+    "explanationJa": "30は120の4{分|ぶん}の1なので、{減少率|げんしょうりつ}は25パーセントです。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "usage",
-    "promptSv": "Vilken är förändringsfaktorn när hyran ökar med 5 procent?",
+    "focus": "inference",
+    "promptSv": "Vilken förändringsfaktor ger en ökning med 10 procent?",
     "options": [
-     "1,05",
-     "0,05",
-     "1,5",
-     "0,95"
+     "1,1",
+     "0,9",
+     "1,01",
+     "10"
     ],
     "correctIndex": 0,
-    "explanationSv": "Förändringsfaktorn är 1,05.",
-    "explanationJa": "5パーセントの{増加|ぞうか}の{倍率|ばいりつ}は1.05です。"
+    "explanationSv": "En ökning med 5 procent ger förändringsfaktorn 1,05, och en minskning med 20 procent ger 0,8.",
+    "explanationJa": "10パーセント{増|ふ}えると、{元|もと}の{値|あたい}の1 + 0,1 = 1,1{倍|ばい}になります。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Hur stor är minskningen av jackans pris i procent?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Räntan gick från 3 till 4 procent. Den ökade med en …”",
     "options": [
-     "20 procent",
-     "200 procent",
-     "75 procent",
-     "25 procent"
+     "förändringsfaktor",
+     "sannolikhet",
+     "skattesats",
+     "procentenhet"
     ],
     "correctIndex": 3,
-    "explanationSv": "Minskningen är 200 kronor, alltså 25 procent.",
-    "explanationJa": "ジャケットの{値段|ねだん}は25パーセント{下|さ}がりました。"
+    "explanationSv": "Om räntan på ett lån går upp från 4 till 6 procent, har den ökat med två procentenheter.",
+    "explanationJa": "{二|ふた}つのパーセントの{差|さ}は「procentenhet（ポイント）」で{表|あらわ}します。3から4なら1ポイントです。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "inference",
-    "statementSv": "När räntan går från 2 till 3 procent är ökningen en procentenhet.",
-    "correct": true,
-    "explanationSv": "Det är en ökning med en procentenhet, säger Marias bror.",
-    "explanationJa": "2パーセントから3パーセントは1ポイントの{上昇|じょうしょう}です。"
+    "statementSv": "En ökning med 20 kronor är alltid 20 procent.",
+    "correct": false,
+    "explanationSv": "En ökning med 20 kronor är 20 procent av 100 kronor, men bara 2 procent av 1 000 kronor.",
+    "explanationJa": "{何|なに}と{比|くら}べるかによって、{同|おな}じ20クローナでもパーセントは{変|か}わります。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "cause",
-    "statementSv": "Enligt hennes bror räcker det att värdet går upp 50 procent om en kris har gjort det hälften så stort.",
+    "focus": "detail",
+    "statementSv": "Om sannolikheten för regn är 10 procent, regnar det ofta.",
     "correct": false,
-    "explanationSv": "Men om en kris skulle halvera värdet, måste man sedan fördubbla det för att komma tillbaka.",
-    "explanationJa": "{半分|はんぶん}になった{後|あと}は、2{倍|ばい}にならないと{元|もと}に{戻|もど}りません。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Räkneexemplen stämmer: 400/8 000 = 5 %, 200/800 = 25 %, en ökning från 2 till 3 procent är 1 procentenhet och 50 % relativt, och 1,06^12 ≈ 2,01 (pengarna fördubblas på ungefär tolv år).",
-    "source": "Kontrollräkning (ren matematik); Nationalencyklopedin, uppslaget ”ränta på ränta”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "explanationSv": "Om sannolikheten för regn är 10 procent, regnar det sällan när vädret ser ut så.",
+    "explanationJa": "{降水確率|こうすいかくりつ}が10パーセントなら、{雨|あめ}はめったに{降|ふ}りません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur priser, hyror och räntor förändras och hur man räknar ut förändringen i procent.",
+  "scenarioSv": "Ni pratar om förändringar i procent, till exempel i priser, räntor och väder.",
   "discussionPoints": [
-   "Har din hyra eller något annat pris gått upp det senaste året? Med hur många procent?",
-   "Vad är skillnaden mellan procent och procentenheter?",
-   "Tycker du att det är lättare att tänka i kronor eller i procent?",
-   "Vad skulle du göra om din lön fördubblades?"
+   "Vilka priser har ökat mest under de senaste åren, tycker du?",
+   "Varför kan det vara bättre att tala om en ökning i procent än i kronor?",
+   "Hur många procents sannolikhet för regn behövs för att du tar med dig något mot regnet?",
+   "Hur ser räntan ut i Japan jämfört med i Sverige?"
   ]
  },
  "standard": 2

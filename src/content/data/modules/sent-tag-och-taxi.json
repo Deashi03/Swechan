@@ -1,0 +1,148 @@
+{
+ "id": "m.sent-tag-och-taxi",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Sent tåg och taxi",
+ "titleJa": "{遅|おく}れた{電車|でんしゃ}とタクシー",
+ "descriptionSv": "Lär dig förstå meddelanden om förseningar, berätta vad du har rätt till och beskriva vägen för en förare.",
+ "descriptionJa": "{遅延|ちえん}のお{知|し}らせを{理解|りかい}し、どんな{補償|ほしょう}が{受|う}けられるかを{話|はな}し、{運転手|うんてんしゅ}に{道|みち}を{説明|せつめい}できるようになります。",
+ "categoryId": "R01-A06-T02",
+ "tags": [
+  "trafik",
+  "resor",
+  "vägbeskrivning"
+ ],
+ "level": "B1",
+ "prerequisites": [
+  "m.nara-eller-langt-bort"
+ ],
+ "related": [],
+ "recommendedOrder": 600.198,
+ "words": [
+  {
+   "senseId": "s.utrop.1",
+   "active": true
+  },
+  {
+   "senseId": "s.taxi.1",
+   "active": true
+  },
+  {
+   "senseId": "s.förseningsersättning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.resegaranti.1",
+   "active": true
+  },
+  {
+   "senseId": "s.tvärgata.1",
+   "active": true
+  },
+  {
+   "senseId": "s.vika-av.1",
+   "active": true
+  },
+  {
+   "senseId": "s.vända-om.1",
+   "active": true
+  },
+  {
+   "senseId": "s.ända-fram.1",
+   "active": true
+  },
+  {
+   "senseId": "s.svänga-in.1",
+   "active": true
+  },
+  {
+   "senseId": "s.komma-fram-till.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Ett viktigt möte",
+  "paragraphs": [
+   "Anders ska klockan tio träffa ett företag där han vill få ett nytt jobb. Han väntar på tåget när han hör ett utrop: ”Tåget är försenat med fyrtio minuter.”",
+   "Anders blir stressad. Men han läser på mobilen att företaget som kör tågen har en resegaranti. När tåget är så sent får man ta en taxi och sedan söka pengarna tillbaka. Han ringer efter en taxi.",
+   "Taxin kommer efter fem minuter. Men föraren hittar inte adressen. Anders ringer till Sofia på företaget. – Vik av från den stora vägen vid kyrkan, säger hon. Kör ända fram till parken. Sedan svänger ni in på den andra tvärgatan till höger.",
+   "Föraren svänger in på den första tvärgatan i stället. – Det här är fel, säger Anders. Vi måste vända om. De kör tillbaka och tar nästa gata.",
+   "De kommer fram till kontoret fem minuter i tio. Anders betalar och sparar kvittot. På kvällen söker han förseningsersättning på internet. Och mötet? Det gick bra."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Hur får Anders veta att tåget är sent?",
+    "options": [
+     "Sofia ringer honom.",
+     "Han hör ett utrop.",
+     "Han läser det i tidningen.",
+     "Föraren berättar det."
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Han väntar på tåget när han hör ett utrop: ”Tåget är försenat med fyrtio minuter.”",
+    "explanationJa": "スピーカーのアナウンスで、{電車|でんしゃ}が40{分|ぷん}{遅|おく}れると{知|し}ります。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "usage",
+    "promptSv": "Vad betyder resegarantin för Anders?",
+    "options": [
+     "Han får en ny biljett gratis.",
+     "Tåget väntar på honom.",
+     "Han kan ta taxi och få pengarna tillbaka.",
+     "Han får komma sent till mötet."
+    ],
+    "correctIndex": 2,
+    "explanationSv": "När tåget är så sent får man ta en taxi och sedan söka pengarna tillbaka.",
+    "explanationJa": "{電車|でんしゃ}が{大幅|おおはば}に{遅|おく}れたら、タクシーに{乗|の}って、あとでお{金|かね}を{返|かえ}してもらえます。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Föraren svänger in på rätt gata första gången.",
+    "correct": false,
+    "explanationSv": "Föraren svänger in på den första tvärgatan i stället.",
+    "explanationJa": "{運転手|うんてんしゅ}は2{本目|ほんめ}ではなく1{本目|ほんめ}の{横道|よこみち}に{入|はい}ってしまいます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "detail",
+    "promptSv": "Var ska taxin vika av från den stora vägen?",
+    "options": [
+     "Vid parken",
+     "Vid kontoret",
+     "Vid tåget",
+     "Vid kyrkan"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "– Vik av från den stora vägen vid kyrkan, säger hon.",
+    "explanationJa": "{大|おお}きな{道|みち}から{教会|きょうかい}のところでそれます。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "inference",
+    "statementSv": "Anders kom i tid till mötet.",
+    "correct": true,
+    "explanationSv": "De kommer fram till kontoret fem minuter i tio.",
+    "explanationJa": "{面接|めんせつ}は10{時|じ}からで、{着|つ}いたのは10{時|じ}5{分前|ふんまえ}なので、{間|ま}に{合|あ}いました。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om förseningar och om att hitta rätt: vad ni gör när tåget är sent och hur ni beskriver vägen.",
+  "discussionPoints": [
+   "Har du varit med om att tåget eller bussen var mycket sen? Vad gjorde du?",
+   "Har du sökt pengar tillbaka efter en försening?",
+   "Hur beskriver du vägen till ditt hem för en taxiförare?",
+   "Är tåg ofta sena i Japan? Vad händer då?"
+  ]
+ },
+ "standard": 2
+}

@@ -1,7 +1,7 @@
 {
  "id": "m.beskriva-dagens-vader",
- "contentVersion": 8,
- "updatedAt": "2026-12-03",
+ "contentVersion": 10,
+ "updatedAt": "2026-12-13",
  "titleSv": "Beskriva dagens väder",
  "titleJa": "{今日|きょう}の{天気|てんき}を{話|はな}す",
  "descriptionSv": "Lär dig att fråga och berätta om dagens väder, förstå en väderprognos och använda uttryck för hur vädret ser ut att bli.",
@@ -13,10 +13,10 @@
  ],
  "level": "B1",
  "prerequisites": [
-  "m.varme-och-kyla"
+  "m.ombytligt-vader-och-regnklader"
  ],
  "related": [],
- "recommendedOrder": 2607,
+ "recommendedOrder": 2599.234,
  "words": [
   {
    "senseId": "s.väder.1",
@@ -39,12 +39,8 @@
    "active": true
   },
   {
-   "senseId": "s.grad.1",
-   "active": true
-  },
-  {
    "senseId": "s.nederbörd.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.se-ut-att.1",
@@ -56,40 +52,20 @@
   },
   {
    "senseId": "s.växlande-molnighet.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.uppehållsväder.1",
-   "active": false
-  },
-  {
-   "senseId": "s.klarna-upp.1",
-   "active": true
-  },
-  {
-   "senseId": "s.slå-om.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ombytlig.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ruskväder.1",
-   "active": true
-  },
-  {
-   "senseId": "s.sommarväder.1",
    "active": true
   }
  ],
  "reading": {
   "titleSv": "Vad är det för väder i dag?",
   "paragraphs": [
-   "Varje morgon klockan sju ringer Hiro till sin mormor Eva i Norrköping. Han bor i Göteborg. De börjar alltid med samma fråga: – Vad är det för väder hos dig i dag?",
-   "I dag har Hiro redan tittat i väderappen. Den visar elva grader och växlande molnighet. – Det ser ut att bli en fin dag här, säger han. Men det finns risk för regn i kväll.",
+   "Varje morgon klockan sju ringer Takeshi till sin mormor Eva i Norrköping. Han bor i Göteborg. De börjar alltid med samma fråga: – Vad är det för väder hos dig i dag?",
+   "I dag har Takeshi redan tittat i väderappen. Den visar elva grader och växlande molnighet. – Det ser ut att bli en fin dag här, säger han. Men det finns risk för regn i kväll.",
    "Mormor Eva läser väderprognosen från SMHI varje dag. SMHI är en myndighet som gör väderprognoser för hela Sverige. Där arbetar meteorologer som räknar på vind, temperatur och nederbörd. – Här i Norrköping ska det bli uppehållsväder hela dagen, säger hon. Och i eftermiddag ska det klarna upp.",
-   "– Vädret är så ombytligt i Göteborg, säger Hiro. I går var det sol på morgonen, men vid lunch hände något: vädret slog om. Det blev ruskväder med regn och blåst.",
+   "– Vädret är så ombytligt i Göteborg, säger Takeshi. I går var det sol på morgonen, men vid lunch slog vädret om. Det blev ruskväder med regn och blåst.",
    "– Så är det i Sverige, skrattar mormor. Man får alltid prata om vädret! Men nästa vecka ska det bli riktigt sommarväder. Kom och hälsa på, så sitter vi i trädgården."
   ],
   "questions": [
@@ -97,14 +73,14 @@
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vilken fråga ställer Hiro och mormor alltid först?",
+    "promptSv": "Vilken fråga ställer Takeshi och mormor alltid först?",
     "options": [
-     "Har du ätit frukost?",
      "Vad är det för väder hos dig?",
+     "Har du ätit frukost?",
      "Hur mår du?",
      "När kommer du hit?"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "explanationSv": "– Vad är det för väder hos dig i dag?",
     "explanationJa": "「そちらは{今日|きょう}どんな{天気|てんき}？」と{聞|き}きます。"
    },
@@ -112,14 +88,14 @@
     "kind": "choice",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad visar Hiros väderapp?",
+    "promptSv": "Vad visar Takeshis väderapp?",
     "options": [
      "Tjugo grader och sol",
      "Regn och blåst",
-     "Snö och minusgrader",
-     "Elva grader och växlande molnighet"
+     "Elva grader och växlande molnighet",
+     "Snö och minusgrader"
     ],
-    "correctIndex": 3,
+    "correctIndex": 2,
     "explanationSv": "Den visar elva grader och växlande molnighet.",
     "explanationJa": "11{度|ど}で、{晴|は}れたり{曇|くも}ったりです。"
    },
@@ -132,11 +108,11 @@
      "Att det inte regnar eller snöar",
      "Att det är mycket varmt",
      "Att det blåser mycket",
-     "Att det är dimma"
+     "Att solen skiner hela dagen"
     ],
     "correctIndex": 0,
-    "explanationSv": "Här i Norrköping ska det bli uppehållsväder hela dagen …",
-    "explanationJa": "{雨|あめ}も{雪|ゆき}も{降|ふ}らない{天気|てんき}のことです。"
+    "explanationSv": "– Här i Norrköping ska det bli uppehållsväder hela dagen, säger hon.",
+    "explanationJa": "「uppehållsväder」は{雨|あめ}も{雪|ゆき}も{降|ふ}らない{天気|てんき}のことです。"
    },
    {
     "kind": "truefalse",
@@ -144,8 +120,8 @@
     "focus": "detail",
     "statementSv": "På SMHI arbetar meteorologer som gör väderprognoser.",
     "correct": true,
-    "explanationSv": "SMHI är en myndighet som gör väderprognoser för hela Sverige. Där arbetar meteorologer …",
-    "explanationJa": "SMHIでは{気象予報士|きしょうよほうし}が{天気予報|てんきよほう}を{作|つく}っています。"
+    "explanationSv": "Där arbetar meteorologer som räknar på vind, temperatur och nederbörd.",
+    "explanationJa": "SMHIでは{気象予報士|きしょうよほうし}が{風|かぜ}や{気温|きおん}、{降水量|こうすいりょう}を{計算|けいさん}して{天気予報|てんきよほう}を{作|つく}っています。"
    },
    {
     "kind": "truefalse",
@@ -153,16 +129,8 @@
     "focus": "inference",
     "statementSv": "I går var det sol i Göteborg hela dagen.",
     "correct": false,
-    "explanationSv": "I går var det sol på morgonen, men vid lunch hände något: vädret slog om.",
+    "explanationSv": "I går var det sol på morgonen, men vid lunch slog vädret om.",
     "explanationJa": "{昼|ひる}ごろに{天気|てんき}が{急変|きゅうへん}して、ひどい{天気|てんき}になりました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "SMHI, Sveriges meteorologiska och hydrologiska institut, är den statliga myndighet som gör Sveriges officiella väderprognoser och vädervarningar. Huvudkontoret ligger i Norrköping.",
-    "source": "SMHI, ”Om SMHI”",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
    }
   ]
  },

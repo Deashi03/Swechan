@@ -1,0 +1,148 @@
+{
+ "id": "m.hos-lakaren-med-tolk",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Hos läkaren med tolk",
+ "titleJa": "{通訳|つうやく}と{一緒|いっしょ}に{医者|いしゃ}へ",
+ "descriptionSv": "Lär dig förbereda ett läkarbesök, be om tolk och enklare ord, och förstå dina rättigheter som patient.",
+ "descriptionJa": "{受診|じゅしん}の{準備|じゅんび}をし、{通訳|つうやく}やもっと{簡単|かんたん}な{言葉|ことば}を{頼|たの}み、{患者|かんじゃ}としての{権利|けんり}を{理解|りかい}できるようになります。",
+ "categoryId": "R02-A02-T02",
+ "tags": [
+  "hälsa",
+  "vården"
+ ],
+ "level": "B2",
+ "prerequisites": [
+  "m.beskriva-symtom-i-telefon"
+ ],
+ "related": [],
+ "recommendedOrder": 800.038,
+ "words": [
+  {
+   "senseId": "s.frågelista.1",
+   "active": true
+  },
+  {
+   "senseId": "s.fackord.1",
+   "active": true
+  },
+  {
+   "senseId": "s.tolk.1",
+   "active": true
+  },
+  {
+   "senseId": "s.tolka.1",
+   "active": true
+  },
+  {
+   "senseId": "s.närstående.1",
+   "active": true
+  },
+  {
+   "senseId": "s.anhörig.1",
+   "active": true
+  },
+  {
+   "senseId": "s.tystnadsplikt.1",
+   "active": true
+  },
+  {
+   "senseId": "s.samtycke.1",
+   "active": true
+  },
+  {
+   "senseId": "s.samtycka.1",
+   "active": true
+  },
+  {
+   "senseId": "s.delaktig.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Naoko och läkaren",
+  "paragraphs": [
+   "Naoko ska träffa en läkare om sitt hjärta. Kvällen innan skriver hon och dottern Yuki en frågelista, så att de inte glömmer något.",
+   "Naoko talar inte så mycket svenska, så hon har bett om en tolk. Tolken tolkar mellan japanska och svenska. Yuki får också följa med som närstående.",
+   "Läkaren använder många fackord. Yuki ber honom säga det med enklare ord. Han förklarar att han vill göra en liten operation, men att den inte görs utan Naokos samtycke.",
+   "Naoko vill vara delaktig. Hon frågar om det finns andra behandlingar, och läkaren berättar om två andra. – Jag vill tänka på det, säger hon.",
+   "Efter en vecka samtycker Naoko till operationen. Läkaren frågar om han får berätta om den för hennes anhöriga i Japan. Han har tystnadsplikt, så han måste fråga först.",
+   "Efteråt säger Naoko att hon är nöjd. Läkaren lyssnade på henne, och tack vare tolken förstod hon allt."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Varför skriver Naoko och Yuki en frågelista?",
+    "options": [
+     "För att läkaren vill det",
+     "För att öva på svenska",
+     "För att boka en tid",
+     "För att inte glömma något"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Kvällen innan skriver hon och dottern Yuki en frågelista, så att de inte glömmer något.",
+    "explanationJa": "{何|なに}も{忘|わす}れないように、{質問|しつもん}リストを{書|か}きます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "usage",
+    "promptSv": "Vad gör en tolk?",
+    "options": [
+     "Lyssnar på hjärtat",
+     "Skriver frågelistan",
+     "Översätter mellan två språk",
+     "Bestämmer behandlingen"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Tolken tolkar mellan japanska och svenska.",
+    "explanationJa": "{通訳|つうやく}は{日本語|にほんご}とスウェーデン{語|ご}の{間|あいだ}で{通訳|つうやく}します。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Läkaren kan göra operationen utan att Naoko säger ja.",
+    "correct": false,
+    "explanationSv": "Han förklarar att han vill göra en liten operation, men att den inte görs utan Naokos samtycke.",
+    "explanationJa": "ナオコの{同意|どうい}がなければ{手術|しゅじゅつ}はしません。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "detail",
+    "promptSv": "Varför måste läkaren fråga innan han berättar för de anhöriga?",
+    "options": [
+     "Han har bråttom",
+     "Han kan inte japanska",
+     "Han har tystnadsplikt",
+     "De bor långt bort"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Han har tystnadsplikt, så han måste fråga först.",
+    "explanationJa": "{医者|いしゃ}には{守秘義務|しゅひぎむ}があるので、まず{本人|ほんにん}に{聞|き}かなければなりません。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "inference",
+    "statementSv": "Naoko bestämde sig snabbt, samma dag.",
+    "correct": false,
+    "explanationSv": "Efter en vecka samtycker Naoko till operationen.",
+    "explanationJa": "ナオコは1{週間|しゅうかん}{考|かんが}えてから{手術|しゅじゅつ}に{同意|どうい}しました。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om att vara patient, kanske på ett annat språk.",
+  "discussionPoints": [
+   "Vilka frågor skulle du skriva på en frågelista före ett läkarbesök?",
+   "Har du hjälpt någon som tolk?",
+   "Varför är tystnadsplikt viktig?",
+   "Vill du vara delaktig i beslut om din vård, eller vill du att läkaren bestämmer?"
+  ]
+ },
+ "standard": 2
+}

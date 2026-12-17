@@ -1,0 +1,157 @@
+{
+ "id": "m.kommunen-pa-sommaren",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Kommunen på sommaren",
+ "titleJa": "{夏|なつ}の{市|し}のイベント",
+ "descriptionSv": "Lär dig förstå ett meddelande från kommunen om vad man kan göra i simhallen, på biblioteket och i staden.",
+ "descriptionJa": "{屋内|おくない}プールや{図書館|としょかん}、{町|まち}でできることについての、{市|し}からのお{知|し}らせが{分|わ}かるようになります。",
+ "categoryId": "R03-A05-T02",
+ "tags": [
+  "samhälle",
+  "kommunen",
+  "bibliotek",
+  "fritid"
+ ],
+ "level": "A2",
+ "prerequisites": [
+  "m.sport-och-simning-inomhus"
+ ],
+ "related": [],
+ "recommendedOrder": 1700.013,
+ "words": [
+  {
+   "senseId": "s.simskola.1",
+   "active": true
+  },
+  {
+   "senseId": "s.badvakt.1",
+   "active": true
+  },
+  {
+   "senseId": "s.bastu.1",
+   "active": true
+  },
+  {
+   "senseId": "s.folkbibliotek.1",
+   "active": true
+  },
+  {
+   "senseId": "s.barnavdelning.2",
+   "active": true
+  },
+  {
+   "senseId": "s.bibliotekskort.1",
+   "active": true
+  },
+  {
+   "senseId": "s.bokbuss.1",
+   "active": true
+  },
+  {
+   "senseId": "s.biljett.1",
+   "active": true
+  },
+  {
+   "senseId": "s.scen.1",
+   "active": true
+  },
+  {
+   "senseId": "s.brandman.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Det händer i sommar",
+  "paragraphs": [
+   "Här kommer nyheter från kommunen. I sommar händer det mycket i staden, både för barn och vuxna.",
+   "Simhallen har simskola för barn i juni. Barnen lär sig att simma i den lilla bassängen. En badvakt finns alltid vid vattnet och ser till att alla är säkra. Efter simskolan kan föräldrarna sitta en stund i bastun.",
+   "Folkbiblioteket har öppet hela sommaren. På barnavdelningen läser vi sagor för de små varje onsdag. För att låna böcker behöver du ett bibliotekskort. Fråga personalen, så får du ett. Det kostar inget att låna. Bor du långt från staden? Då kommer bokbussen till dig en gång i veckan.",
+   "På lördag spelar barnteatern i parken. Scenen står vid sjön. Biljetter köper du i kulturhuset.",
+   "I augusti kan barnen träffa brandmän. De berättar om sitt jobb och visar sina stora röda bilar."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Var lär sig barnen att simma?",
+    "options": [
+     "I den lilla bassängen",
+     "I sjön",
+     "I bastun",
+     "I den stora bassängen"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Barnen lär sig att simma i den lilla bassängen.",
+    "explanationJa": "{子|こ}どもたちは{小|ちい}さいプールで{泳|およ}ぎを{習|なら}います。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "usage",
+    "promptSv": "Vad gör en badvakt?",
+    "options": [
+     "Hen säljer biljetter.",
+     "Hen ser till att alla är säkra i vattnet.",
+     "Hen läser sagor för barnen.",
+     "Hen kör bokbussen."
+    ],
+    "correctIndex": 1,
+    "explanationSv": "En badvakt finns alltid vid vattnet och ser till att alla är säkra.",
+    "explanationJa": "{監視員|かんしいん}はいつも{水|みず}のそばにいて、みんなが{安全|あんぜん}かどうかを{見守|みまも}ります。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "detail",
+    "promptSv": "Vad behöver man för att låna böcker?",
+    "options": [
+     "En biljett",
+     "Ett bibliotekskort",
+     "Pengar",
+     "Ett kort från skolan"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "För att låna böcker behöver du ett bibliotekskort.",
+    "explanationJa": "{本|ほん}を{借|か}りるには{図書館|としょかん}カードが{必要|ひつよう}です。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
+    "focus": "inference",
+    "statementSv": "Den som bor långt från staden kan inte låna böcker.",
+    "correct": false,
+    "explanationSv": "Då kommer bokbussen till dig en gång i veckan.",
+    "explanationJa": "{町|まち}から{遠|とお}くに{住|す}んでいても、{週|しゅう}に{一回|いっかい}{移動図書館|いどうとしょかん}が{来|く}るので{本|ほん}を{借|か}りられます。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "detail",
+    "statementSv": "Barnen kan träffa brandmän i augusti.",
+    "correct": true,
+    "explanationSv": "I augusti kan barnen träffa brandmän.",
+    "explanationJa": "8{月|がつ}に、{子|こ}どもたちは{消防士|しょうぼうし}に{会|あ}うことができます。"
+   }
+  ],
+  "factSources": [
+   {
+    "text": "Det är gratis att låna böcker på folkbiblioteket i Sverige.",
+    "source": "Bibliotekslagen (2013:801), 9 §",
+    "checked": "2026-12-13",
+    "recheck": "årligen"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om vad kommunen har för barn och vuxna på sommaren.",
+  "discussionPoints": [
+   "Har du gått i simskola? Var och när?",
+   "Hur ofta går du till biblioteket? Vad lånar du där?",
+   "Har du sett en bokbuss? Finns det något liknande i Japan?",
+   "Vad i texten vill du helst göra i sommar?"
+  ]
+ },
+ "standard": 2
+}

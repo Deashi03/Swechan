@@ -1,7 +1,7 @@
 {
  "id": "m.kuster-och-klippor",
- "contentVersion": 7,
- "updatedAt": "2026-12-09",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-13",
  "titleSv": "Kuster och klippor",
  "titleJa": "{海岸|かいがん}と{崖|がけ}",
  "descriptionSv": "Lär dig beskriva hur kusten kan se ut, från långa sandstränder till branta klippor, och berätta om en resa längs Västkusten.",
@@ -14,21 +14,21 @@
  ],
  "level": "B1",
  "prerequisites": [
-  "m.slatter-och-plataer"
+  "m.branta-berg-och-djupa-raviner"
  ],
  "related": [],
- "recommendedOrder": 2504,
+ "recommendedOrder": 2500.17,
  "words": [
   {
-   "senseId": "s.kust.1",
+   "senseId": "s.bergvägg.1",
    "active": true
   },
   {
-   "senseId": "s.kustlinje.1",
+   "senseId": "s.stup.1",
    "active": true
   },
   {
-   "senseId": "s.vik.1",
+   "senseId": "s.avgrund.1",
    "active": true
   },
   {
@@ -41,22 +41,6 @@
   },
   {
    "senseId": "s.strandkant.1",
-   "active": false
-  },
-  {
-   "senseId": "s.sandstrand.1",
-   "active": true
-  },
-  {
-   "senseId": "s.sanddyn.1",
-   "active": true
-  },
-  {
-   "senseId": "s.stenstrand.1",
-   "active": true
-  },
-  {
-   "senseId": "s.klippa.1",
    "active": true
   },
   {
@@ -68,65 +52,53 @@
    "active": true
   },
   {
-   "senseId": "s.grotta.1",
-   "active": true
-  },
-  {
    "senseId": "s.rauk.1",
    "active": true
   },
   {
-   "senseId": "s.bränning.1",
-   "active": false
-  },
-  {
-   "senseId": "s.fyr.1",
+   "senseId": "s.skuggig.1",
    "active": true
-  },
-  {
-   "senseId": "s.lagun.1",
-   "active": false
   }
  ],
  "reading": {
   "titleSv": "En resa längs kusten",
   "paragraphs": [
-   "Lena och Jonas är ett par från Stockholm. I somras körde de längs Västkusten, från Skåne i söder till Bohuslän i norr. Kustlinjen ändrar sig hela tiden: ibland går en liten vik in i landet, ibland en stor och öppen bukt.",
-   "I Halland är stranden ofta lång och platt. På Tylösand vid Halmstad finns en bred sandstrand med höga sanddyner bakom. Lena gick barfota i strandkanten, medan Jonas läste en bok i solen.",
-   "På Kullaberg i Skåne var det helt annorlunda. Där går höga klippor rakt ner i havet, och längst ut står en fyr. Nere vid vattnet låg en stenstrand, och i berget fanns en mörk grotta som man kan gå in i.",
-   "Längre norrut, i Bohuslän, är kusten klippig. Lena och Jonas låg på en varm, slät häll och lyssnade på bränningarna mot klipporna.",
-   "Hemma igen pratade de om nästa resa. – Jag vill se raukarna på Gotland och Fårö, sa Jonas. – Och jag vill bada i en varm lagun någon gång, sa Lena och skrattade."
+   "Lena och Jonas är ett par från Stockholm. I somras körde de längs Västkusten, från Skåne i söder till Bohuslän i norr. Kusten ändrar sig hela tiden: ibland går en liten vik in i landet, ibland en stor och öppen bukt.",
+   "I Halland är stranden ofta lång och platt, med fin sand. Lena gick i strandkanten och kände det kalla vattnet mot fötterna, medan Jonas läste en bok i solen.",
+   "På Kullaberg i Skåne var det helt annorlunda. Där går en hög bergvägg rakt ner i havet. Lena och Jonas gick på en smal väg nära stupet. – Gå inte för nära kanten! sa Lena. Jonas tittade ner. – Det ser ut som en avgrund, sa han. Nere vid vattnet var det skuggigt och svalt.",
+   "Längre norrut, i Bohuslän, är kusten klippig. Där finns nästan ingen sand. Lena och Jonas låg på en varm, slät häll och lyssnade på vågorna.",
+   "Hemma igen pratade de om nästa resa. – Jag vill se raukarna på Gotland, sa Jonas. Det är höga pelare av sten som havet har format. – Då åker vi dit nästa sommar, sa Lena."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur ser stranden ut på Tylösand?",
+    "promptSv": "Hur är stranden ofta i Halland?",
     "options": [
-     "En stenstrand med en grotta",
-     "En klippig kust med hällar",
-     "En smal strand under en fyr",
-     "En bred sandstrand med sanddyner"
+     "Klippig, med släta hällar",
+     "Brant, med en hög bergvägg",
+     "Lång och platt, med fin sand",
+     "Smal och full av stenar"
     ],
-    "correctIndex": 3,
-    "explanationSv": "På Tylösand vid Halmstad finns en bred sandstrand med höga sanddyner bakom.",
-    "explanationJa": "{広|ひろ}い{砂浜|すなはま}で、{後|うし}ろに{高|たか}い{砂丘|さきゅう}があります。"
+    "correctIndex": 2,
+    "explanationSv": "I Halland är stranden ofta lång och platt, med fin sand.",
+    "explanationJa": "ハッランドの{浜|はま}は{長|なが}くて{平|たい}らで、{細|こま}かい{砂|すな}があることが{多|おお}いです。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Var ligger fyren?",
+    "focus": "inference",
+    "promptSv": "Varför sa Lena att Jonas inte skulle gå för nära kanten?",
     "options": [
-     "På Tylösand",
-     "Mitt i Bohuslän",
-     "På Fårö",
-     "Längst ut på Kullaberg"
+     "Det var för varmt i solen",
+     "Vattnet var för kallt",
+     "Marken gick rakt ner, så han kunde falla",
+     "Det fanns för mycket sand"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Där går höga klippor rakt ner i havet, och längst ut står en fyr.",
-    "explanationJa": "クッラベリの{先端|せんたん}に{灯台|とうだい}があります。"
+    "correctIndex": 2,
+    "explanationSv": "Lena och Jonas gick på en smal väg nära stupet.",
+    "explanationJa": "{二人|ふたり}は{崖|がけ}の{近|ちか}くの{細|ほそ}い{道|みち}を{歩|ある}いていたので、{落|お}ちる{危険|きけん}がありました。"
    },
    {
     "kind": "choice",
@@ -137,20 +109,20 @@
      "En stor, slät och platt yta av berg",
      "En hög pelare av sten",
      "En stor del av havet",
-     "Ett hål i ett berg"
+     "Ett djupt hål i marken"
     ],
     "correctIndex": 0,
-    "explanationSv": "Lena och Jonas låg på en varm, slät häll …",
+    "explanationSv": "Lena och Jonas låg på en varm, slät häll och lyssnade på vågorna.",
     "explanationJa": "{平|たい}らでなめらかな{岩|いわ}の{面|めん}です。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "I Bohuslän är kusten klippig.",
-    "correct": true,
-    "explanationSv": "Längre norrut, i Bohuslän, är kusten klippig.",
-    "explanationJa": "ブーヒュースレーンの{海岸|かいがん}は{岩|いわ}が{多|おお}いです。"
+    "statementSv": "I Bohuslän finns det mycket sand.",
+    "correct": false,
+    "explanationSv": "Där finns nästan ingen sand.",
+    "explanationJa": "ブーヒュースレーンの{海岸|かいがん}は{岩|いわ}が{多|おお}く、{砂|すな}はほとんどありません。"
    },
    {
     "kind": "truefalse",
@@ -158,19 +130,19 @@
     "focus": "inference",
     "statementSv": "Jonas har redan sett raukarna på Gotland.",
     "correct": false,
-    "explanationSv": "– Jag vill se raukarna på Gotland och Fårö, sa Jonas.",
+    "explanationSv": "– Jag vill se raukarna på Gotland, sa Jonas.",
     "explanationJa": "まだ{見|み}たことがないので、{見|み}たいと{言|い}っています。"
    }
   ],
   "factSources": [
    {
-    "text": "Hallands kust har långa sandstränder, till exempel Tylösand vid Halmstad med sanddyner; Bohusläns kust är klippig, med släta hällar av granit.",
+    "text": "Hallands kust har långa sandstränder; Bohusläns kust är klippig, med släta hällar av granit.",
     "source": "Nationalencyklopedin, ”Halland”, ”Bohuslän”",
     "checked": "2026-12-02",
     "recheck": "aldrig"
    },
    {
-    "text": "Kullaberg i nordvästra Skåne har branta klippor mot havet, grottor och Kullens fyr längst ut på udden.",
+    "text": "Kullaberg i nordvästra Skåne har branta klippor som går rakt ner i havet.",
     "source": "Nationalencyklopedin, ”Kullaberg”; Länsstyrelsen i Skåne, naturreservatet Kullaberg",
     "checked": "2026-12-02",
     "recheck": "aldrig"
@@ -186,9 +158,9 @@
  "conversation": {
   "scenarioSv": "Ni pratar om kuster, stränder och klippor.",
   "discussionPoints": [
-   "Tycker du mest om sandstränder, stenstränder eller klippor?",
-   "Hur ser kusten ut i ditt hemland?",
-   "Har du sett en fyr på nära håll?",
+   "Tycker du mest om sandstränder eller klippor?",
+   "Hur ser kusten ut där du kommer ifrån?",
+   "Har du stått nära ett stup? Hur kändes det?",
    "Vilken kust i världen skulle du vilja resa längs?"
   ]
  },

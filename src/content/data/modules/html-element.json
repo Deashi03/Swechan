@@ -1,30 +1,43 @@
 {
  "id": "m.html-element",
- "contentVersion": 5,
- "updatedAt": "2026-12-03",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-13",
  "titleSv": "HTML-element",
  "titleJa": "HTMLの{要素|ようそ}",
- "descriptionSv": "Du lär dig orden för hur en webbsida byggs upp med HTML: vad taggar och element är och vad delarna på en sida heter, så att du kan följa en nybörjarkurs i webbutveckling.",
- "descriptionJa": "HTMLでウェブページがどのように{作|つく}られているかを{表|あらわ}す{言葉|ことば}を{学|まな}びます。タグや{要素|ようそ}とは{何|なに}か、ページの{各部分|かくぶぶん}を{何|なん}と{呼|よ}ぶかがわかり、{初心者|しょしんしゃ}{向|む}けのウェブ{開発|かいはつ}{講座|こうざ}についていけるようになります。",
+ "descriptionSv": "Lär dig förstå hur HTML bygger upp en webbsida, så att du kan följa en nybörjarkurs i webbutveckling och berätta hur en webbplats sköts efter att den har publicerats.",
+ "descriptionJa": "HTMLがウェブページをどのように{組|く}み{立|た}てるかを{理解|りかい}し、ウェブ{開発|かいはつ}の{入門|にゅうもん}{講座|こうざ}についていけるようになります。また、ウェブサイトが{公開|こうかい}された{後|あと}にどのように{管理|かんり}されるかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A02-T02",
  "tags": [
   "programmering",
-  "webb"
+  "webb",
+  "teknik"
  ],
  "level": "B1",
  "prerequisites": [
   "m.kommentarer-och-dokumentation"
  ],
  "related": [],
- "recommendedOrder": 3821,
+ "recommendedOrder": 3810.116,
  "words": [
+  {
+   "senseId": "s.underhålla.2",
+   "active": true
+  },
+  {
+   "senseId": "s.uppdatera.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kodgranskning.1",
+   "active": true
+  },
   {
    "senseId": "s.webbutvecklare.1",
    "active": true
   },
   {
    "senseId": "s.märkspråk.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.tagg.2",
@@ -40,131 +53,95 @@
   },
   {
    "senseId": "s.attribut.3",
-   "active": false
-  },
-  {
-   "senseId": "s.rubrik.1",
    "active": true
   },
   {
    "senseId": "s.stycke.1",
    "active": true
-  },
-  {
-   "senseId": "s.punktlista.1",
-   "active": true
-  },
-  {
-   "senseId": "s.tabell.1",
-   "active": true
-  },
-  {
-   "senseId": "s.länk.1",
-   "active": true
-  },
-  {
-   "senseId": "s.sidhuvud.1",
-   "active": true
-  },
-  {
-   "senseId": "s.sidfot.1",
-   "active": true
-  },
-  {
-   "senseId": "s.bädda-in.2",
-   "active": false
-  },
-  {
-   "senseId": "s.förhandsgranska.1",
-   "active": true
-  },
-  {
-   "senseId": "s.publicera.1",
-   "active": false
   }
  ],
  "reading": {
-  "titleSv": "Sakis första webbsida",
+  "titleSv": "Hur en webbplats byggs",
   "paragraphs": [
-   "Saki har bott i Malmö i tre år. På kvällarna går hon en kurs i webbutveckling, för hon vill bli webbutvecklare. Den första veckan handlar om HTML. Läraren Lars förklarar att HTML är ett märkspråk: man sätter taggar runt texten för att visa vad varje del är.",
-   "En tagg börjar med < och slutar med >. De flesta taggar kommer två och två. Den andra taggen har ett snedstreck. Taggarna och texten mellan dem är ett element. Vissa element har också ett attribut, till exempel adressen i en länk.",
-   "Saki gör en webbsida åt sin vän Elin, som har ett kafé. Högst upp skriver hon en rubrik med kaféets namn. Under rubriken kommer ett kort stycke om kaféet och en punktlista med veckans kakor. Priserna lägger hon i en tabell.",
-   "Sedan gör hon ett sidhuvud med en meny och en sidfot med adress och telefonnummer. I sidfoten finns också en länk till en karta. Till sist vill hon bädda in en kort film från kaféet.",
-   "Innan Saki publicerar sidan förhandsgranskar hon den i webbläsaren. Allt ser bra ut. – Det ser ut som en riktig webbplats! säger Lars. Elin blir glad och vill ha en sida till."
+   "En webbutvecklare bygger webbplatser och appar som fungerar i webbläsaren. Grunden för nästan varje webbplats är HTML. HTML är ett märkspråk. Det betyder att det inte räknar eller fattar beslut, som ett programmeringsspråk gör. I stället visar det vad varje del av texten är, till exempel en rubrik, ett stycke eller en lista.",
+   "För att visa det använder man taggar. En tagg står mellan tecknen < och >. Ett stycke text börjar med taggen <p> och slutar med taggen </p>. Lägg märke till snedstrecket: det visar att taggen stänger stycket. Om man glömmer att stänga en tagg kan resten av sidan se konstig ut.",
+   "Taggarna och allt som står mellan dem kallas ett element. En rubrik med sin text är ett element, och en bild är ett annat. Ett element kan också ha attribut, alltså extra uppgifter inne i taggen. En länk har till exempel ett attribut som säger vilken adress länken går till.",
+   "En webbplats är aldrig helt klar. Man måste underhålla den, och det betyder att man tar hand om den hela tiden. Man rättar fel och uppdaterar text och kod när något har ändrats.",
+   "Innan ny kod läggs ut på webbplatsen gör många företag en kodgranskning. Då läser en annan webbutvecklare koden och letar efter fel. Två personer ser ofta mer än en."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad handlar den första veckan av kursen om?",
+    "promptSv": "Vilket tecken visar att en tagg stänger ett element?",
     "options": [
-     "Kaféer",
-     "Kartor",
-     "HTML",
-     "Filmer"
+     "Ett likhetstecken",
+     "Ett citattecken",
+     "En siffra",
+     "Ett snedstreck"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Den första veckan handlar om HTML.",
-    "explanationJa": "{講座|こうざ}の{最初|さいしょ}の{週|しゅう}はHTMLについてです。"
+    "correctIndex": 3,
+    "explanationSv": "Lägg märke till snedstrecket: det visar att taggen stänger stycket.",
+    "explanationJa": "スラッシュは、そのタグが{段落|だんらく}を{閉|と}じることを{示|しめ}します。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad har den andra taggen i ett par?",
-    "options": [
-     "En bild",
-     "Ett snedstreck",
-     "En adress",
-     "Ett telefonnummer"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Den andra taggen har ett snedstreck.",
-    "explanationJa": "ペアの{二|ふた}つ{目|め}のタグにはスラッシュがあります。"
+    "statementSv": "HTML kan räkna och fatta beslut, precis som ett programmeringsspråk.",
+    "correct": false,
+    "explanationSv": "Det betyder att det inte räknar eller fattar beslut, som ett programmeringsspråk gör.",
+    "explanationJa": "HTMLはマークアップ{言語|げんご}なので、{計算|けいさん}も{判断|はんだん}もしません。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Var lägger Saki priserna?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Adressen som länken går till står i ett … inne i taggen.”",
     "options": [
-     "I sidfoten",
-     "I en punktlista",
-     "I en tabell",
-     "I rubriken"
+     "stycke",
+     "snedstreck",
+     "attribut",
+     "märkspråk"
     ],
     "correctIndex": 2,
-    "explanationSv": "Priserna lägger hon i en tabell.",
-    "explanationJa": "{値段|ねだん}は{表|ひょう}に{入|い}れます。"
+    "explanationSv": "En länk har till exempel ett attribut som säger vilken adress länken går till.",
+    "explanationJa": "リンクの{行|い}き{先|さき}のアドレスは、タグの{中|なか}の{属性|ぞくせい}に{書|か}かれます。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Telefonnumret står i sidhuvudet.",
-    "correct": false,
-    "explanationSv": "… en sidfot med adress och telefonnummer.",
-    "explanationJa": "{電話番号|でんわばんごう}はヘッダーではなくフッターにあります。"
+    "focus": "inference",
+    "statementSv": "En webbutvecklare har mycket arbete kvar även efter att webbplatsen har lagts ut på nätet.",
+    "correct": true,
+    "explanationSv": "En webbplats är aldrig helt klar.",
+    "explanationJa": "ウェブサイトは{決|けっ}して{完成|かんせい}しないので、{公開|こうかい}した{後|あと}もメンテナンスや{更新|こうしん}の{仕事|しごと}が{続|つづ}きます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Elin är nöjd med sidan.",
-    "correct": true,
-    "explanationSv": "Elin blir glad och vill ha en sida till.",
-    "explanationJa": "エリンは{喜|よろこ}んで、もう{一|ひと}つページがほしいと{思|おも}っています。"
+    "promptSv": "Varför gör många företag en kodgranskning?",
+    "options": [
+     "För att HTML inte har några taggar",
+     "För att en annan person kan hitta fel som man själv inte ser",
+     "För att webbläsaren läser koden långsamt",
+     "För att koden ska bli längre"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Två personer ser ofta mer än en.",
+    "explanationJa": "{二人|ふたり}で{見|み}ると、{一人|ひとり}では{気|き}づかない{誤|あやま}りが{見|み}つかりやすいからです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur en webbsida är uppbyggd.",
+  "scenarioSv": "Ni pratar om webbplatser som ni använder ofta och om hur de är byggda.",
   "discussionPoints": [
-   "Vilka delar ser du på en webbsida som du ofta använder?",
-   "Vad brukar stå i sidfoten på en webbplats?",
-   "Har du någon gång gjort en egen webbsida?",
-   "Vilken webbplats tycker du är lätt att läsa? Varför?"
+   "Vilken webbplats använder du oftast? Vad tycker du om den?",
+   "Vad gör en webbplats lätt eller svår att använda?",
+   "Har du sett en webbplats som inte var uppdaterad? Hur märkte du det?",
+   "Skulle du vilja lära dig att bygga en webbplats? Varför eller varför inte?"
   ]
  },
  "standard": 2

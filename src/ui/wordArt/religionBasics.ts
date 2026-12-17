@@ -11,7 +11,7 @@
  * the word names is ringed or outlined in orange; a grey copy stands beside it where a contrast helps.
  * Digits only; no words, no pointing fingers.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, waBob, waIn, waPulse, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, sparkle, waBob, waIn, waPulse, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, cloud } from './people';
 import { P as F, type Mood, greyed } from './blindFix';
@@ -192,7 +192,7 @@ export const RELIGION_BASICS_MOTIFS: Record<string, Svg> = {
   'relb.bekänna-sig-till': all(ground, fig(40, C.green, 'smile'), reach(40, 1, 1, 46, 70, C.green), on(40, 1, wheel(-4, -26, 0.6)), ring(40, 64, 26),
     say(86, 28, 30, 24, 52, 40, all(wheel(78, 28, 1), checkIcon(96, 30, 1.1, C.green))),
     ...[0, 1, 2].map((i) => all(bust(78 + i * 15, 98, [C.orange, C.sky, C.pink][i]!, 1), wheel(76 + i * 15, 107, 0.3)))),
-  'relb.konvertera': all(ground, greyed(church(24, 112, 0.7)), domeHouse(96, 112, 0.7), fig(60, C.orange, 'smile', { h: 0.8 }), arrow(40, 60, 82, 60, HL, 3)),
+  'relb.konvertera': all(ground, greyed(church(24, 112, 0.7)), domeHouse(96, 112, 0.7), moving('relb-konvertera', '0%,15%{transform:translate(-30px,0)}65%,100%{transform:translate(0,0)}', { dur: 3.4 }, fig(60, C.orange, 'smile', { h: 0.8 })), waIn('relb-konvertera-pil', -14, 0, arrow(40, 60, 82, 60, HL, 3))),
   'relb.from': all(ground, greyed(fig(22, C.grey, 'smile', { h: 0.85 }), glow(22, 18, 3)),
     kneel(66, 1, '#6b5a8a', { pray: true, eyes: 'closed' }), beads(90, 72, 4, 7, 10, '#8a4a2a', 1.2), book(102, 104, 0.35, '#7a2f2a'), candle(46, 112, 0.8),
     glow(56, 18, 4.5), glow(72, 14, 4.5), glow(88, 18, 4.5), ring(72, 74, 30)),
@@ -201,8 +201,8 @@ export const RELIGION_BASICS_MOTIFS: Record<string, Svg> = {
   'relb.profet': all(ground, path('M4 112 C24 84 52 80 70 112 Z', '#c9b98a', C.ink, 1.4), robeW(38, 0.75, 'calm', { hair: '#7a6a5a' }), on(38, 0.75, path('M-7.5 -53 C-7 -41 7 -41 7.5 -53 C4 -50 -4 -50 -7.5 -53 Z', '#bdb4a8', C.ink, 1)),
     reach(38, 0.75, -1, 22, 52, WHITE), reach(38, 0.75, 1, 54, 52, WHITE), divine(46, 20, 0.7), line('M42 30 L40 44 M48 30 L48 44 M54 30 L56 44', GOLD, 1.4),
     ...[0, 1, 2].map((i) => bust(80 + i * 13, 100 - (i % 2) * 4, [C.orange, C.green, C.sky][i]!, 0.9)), say(96, 72, 26, 14, 52, 66, lines(88, 70, 16, 2, 4))),
-  'relb.uppenbarelse': all(ground, path('M8 112 L40 70 L70 112 Z', '#c9b98a', C.ink, 1.4), path('M30 10 L50 10 L54 84 L26 84 Z', GLOW, null), rays(40, 12, 8, 16, 10), circle(40, 12, 7, '#ffe27a', GOLD, 1.2),
-    fig(40, WHITE, 'shock', { h: 0.5, bottom: WHITE }), sparkle(26, 60, 4), sparkle(56, 52, 4), sparkle(54, 74, 3), think(90, 52, 34, 26, 50, 74, scroll(90, 52, 0.6))),
+  'relb.uppenbarelse': all(ground, path('M8 112 L40 70 L70 112 Z', '#c9b98a', C.ink, 1.4), moving('relb-uppenbarelse', '0%{transform:translate(0,-24px);opacity:0}40%,100%{transform:translate(0,0);opacity:1}', { dur: 3.6 }, path('M30 10 L50 10 L54 84 L26 84 Z', GLOW, null), rays(40, 12, 8, 16, 10), circle(40, 12, 7, '#ffe27a', GOLD, 1.2)),
+    fig(40, WHITE, 'shock', { h: 0.5, bottom: WHITE }), sparkle(26, 60, 4), sparkle(56, 52, 4), sparkle(54, 74, 3), moving('relb-uppenbarelse-tanke', '0%,45%{opacity:0}65%,100%{opacity:1}', { dur: 3.6 }, think(90, 52, 34, 26, 50, 74, scroll(90, 52, 0.6)))),
   'relb.muntlig-tradition': all(ground, fig(18, '#8a7a6a', 'smile', { h: 0.9, hair: '#d0d0d0' }), fig(60, C.green, 'smile', { h: 0.72 }), fig(98, C.orange, 'smile', { h: 0.5 }),
     say(40, 30, 20, 14, 26, 44, lines(33, 28, 14, 2, 4)), say(80, 52, 20, 14, 66, 62, lines(73, 50, 14, 2, 4)), arrow(30, 16, 54, 16, HL, 2), arrow(70, 38, 92, 38, HL, 2)),
   'relb.skriva-ner': all(ground, fig(24, '#8a7a6a', 'smile', { h: 0.85, hair: '#d0d0d0' }), say(30, 22, 24, 14, 26, 38, lines(22, 20, 16, 2, 4)), arrow(44, 22, 62, 54, HL, 2.2),

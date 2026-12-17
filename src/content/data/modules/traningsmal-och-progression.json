@@ -1,11 +1,11 @@
 {
  "id": "m.traningsmal-och-progression",
- "contentVersion": 5,
- "updatedAt": "2026-12-03",
- "titleSv": "Träningsmål och progression",
- "titleJa": "トレーニングの{目標|もくひょう}と{段階的|だんかいてき}な{向上|こうじょう}",
- "descriptionSv": "Du lär dig prata om hur man sätter upp mål för sin träning, hur man ökar belastningen steg för steg och vad man kan göra när utvecklingen står still.",
- "descriptionJa": "トレーニングの{目標|もくひょう}の{立|た}て{方|かた}、{負荷|ふか}を{少|すこ}しずつ{上|あ}げていく{方法|ほうほう}、そして{上達|じょうたつ}が{止|と}まったときにどうすればよいかについて{話|はな}せるようになります。",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Träningsmål och vila",
+ "titleJa": "トレーニングの{目標|もくひょう}と{休養|きゅうよう}",
+ "descriptionSv": "Lär dig att berätta om mål för din träning, hur det går och varför vila också är en del av träningen.",
+ "descriptionJa": "{自分|じぶん}のトレーニングの{目標|もくひょう}や{進|すす}み{具合|ぐあい}、そして{休|やす}むこともトレーニングの{一部|いちぶ}である{理由|りゆう}を{話|はな}せるようになります。",
  "categoryId": "R08-A04-T01",
  "tags": [
   "sport",
@@ -14,57 +14,17 @@
  ],
  "level": "B1",
  "prerequisites": [
-  "m.aterhamtning"
+  "m.vikter-pa-gymmet"
  ],
  "related": [],
- "recommendedOrder": 4617,
+ "recommendedOrder": 4610.192,
  "words": [
-  {
-   "senseId": "s.nybörjare.1",
-   "active": true
-  },
-  {
-   "senseId": "s.sätta-upp-mål.1",
-   "active": true
-  },
   {
    "senseId": "s.träningsmål.1",
    "active": true
   },
   {
-   "senseId": "s.realistisk.1",
-   "active": true
-  },
-  {
-   "senseId": "s.delmål.1",
-   "active": true
-  },
-  {
-   "senseId": "s.långsiktig.1",
-   "active": false
-  },
-  {
-   "senseId": "s.motivation.1",
-   "active": true
-  },
-  {
-   "senseId": "s.utmaning.1",
-   "active": true
-  },
-  {
    "senseId": "s.förbättra.1",
-   "active": true
-  },
-  {
-   "senseId": "s.progression.1",
-   "active": true
-  },
-  {
-   "senseId": "s.belastning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.platå.1",
    "active": true
   },
   {
@@ -76,92 +36,112 @@
    "active": true
   },
   {
-   "senseId": "s.mäta.1",
+   "senseId": "s.vila.1",
+   "active": true
+  },
+  {
+   "senseId": "s.aktiv-vila.1",
+   "active": true
+  },
+  {
+   "senseId": "s.träningsvärk.1",
+   "active": true
+  },
+  {
+   "senseId": "s.lyssna-på-kroppen.1",
+   "active": true
+  },
+  {
+   "senseId": "s.motionera.1",
+   "active": true
+  },
+  {
+   "senseId": "s.orka.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Ett halvår senare",
+  "titleSv": "Tio kilometer före sommaren",
   "paragraphs": [
-   "För ett halvår sedan var Kenji nybörjare på gymmet. Nu ska han och Sara sätta upp mål för nästa halvår. – Ett bra träningsmål ska vara realistiskt, säger Sara. Om målet är för svårt tappar man lätt motivationen.",
-   "Kenjis långsiktiga mål är att springa fem kilometer tillsammans med sina kollegor till hösten. Det är en stor utmaning, eftersom han aldrig har sprungit så långt. Därför delar de upp målet i delmål: först två kilometer, sedan tre, och så vidare.",
-   "För att förbättra styrkan behöver Kenji progression. Det betyder att belastningen ökar lite i taget: lite tyngre vikter, fler repetitioner eller fler set. Men i bänkpress har han stått still i en månad. – Det är en platå, säger Sara. Det händer alla. Vi provar en annan övning ett tag.",
-   "I marklyft går det bättre. I dag satte Kenji nytt personbästa: sextio kilo. Han loggar alla sina pass, både i en app och på papper, och nu kan han se hur mycket starkare han har blivit.",
-   "Sara mäter också hur långt han når när han böjer sig framåt. Nu når han nästan tårna. – Det bästa är att jag känner mig gladare och piggare, säger Kenji. Som man säger i Japan: att fortsätta är styrka."
+   "Emma började springa i våras. Hennes träningsmål är att orka springa tio kilometer före sommaren. Hon loggar varje pass i en app, så att hon kan se hur långt och hur snabbt hon har sprungit.",
+   "I början orkade hon bara två kilometer. Nu springer hon sju. I lördags satte hon personbästa på fem kilometer, och hon var mycket glad. Men dagen efter hade hon träningsvärk i hela benen.",
+   "Hennes vän Lena har tränat i många år. – Du måste också vila, säger Lena. Musklerna blir starkare när du vilar, inte bara när du springer. Lyssna på kroppen. Om du är mycket trött eller har ont, ska du ta det lugnt.",
+   "Därför har Emma nu två dagar i veckan med aktiv vila. Då cyklar hon lugnt till jobbet eller går en lång promenad med sin pappa. – Jag tränar inte, jag motionerar bara, säger pappan och skrattar.",
+   "Efter två månader har Emma förbättrat sin tid på fem kilometer med tre minuter. Nästa vecka ska hon försöka springa tio kilometer för första gången."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad säger Sara om ett bra mål?",
+    "promptSv": "Vad är Emmas träningsmål?",
     "options": [
-     "Det ska vara mycket svårt",
-     "Det ska vara realistiskt",
-     "Det ska vara samma för alla",
-     "Det ska vara hemligt"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "– Ett bra träningsmål ska vara realistiskt, säger Sara.",
-    "explanationJa": "{現実的|げんじつてき}であるべきだと{言|い}っています。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad är Kenjis långsiktiga mål?",
-    "options": [
-     "Att springa fem kilometer med kollegorna",
-     "Att lyfta hundra kilo",
-     "Att bli personlig tränare",
-     "Att träna varje dag"
+     "Att orka springa tio kilometer",
+     "Att springa fem kilometer varje dag",
+     "Att cykla till jobbet",
+     "Att träna lika mycket som Lena"
     ],
     "correctIndex": 0,
-    "explanationSv": "Kenjis långsiktiga mål är att springa fem kilometer tillsammans med sina kollegor till hösten.",
-    "explanationJa": "{秋|あき}に{同僚|どうりょう}と{一緒|いっしょ}に5キロ{走|はし}ることです。"
+    "explanationSv": "Hennes träningsmål är att orka springa tio kilometer före sommaren.",
+    "explanationJa": "{夏|なつ}までに10キロ{走|はし}れるようになることです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "inference",
+    "statementSv": "Emma hade sprungit hårdare än vanligt i lördags.",
+    "correct": true,
+    "explanationSv": "Men dagen efter hade hon träningsvärk i hela benen.",
+    "explanationJa": "{次|つぎ}の{日|ひ}に{脚|あし}が{筋肉痛|きんにくつう}になったので、いつもより{激|はげ}しく{走|はし}ったことがわかります。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad betyder progression här?",
+    "promptSv": "Vad menar Lena med ”Lyssna på kroppen”?",
     "options": [
-     "Att man tränar mindre",
-     "Att belastningen ökar lite i taget",
-     "Att man byter gym",
-     "Att man bara tränar kondition"
+     "Att märka hur kroppen mår och träna efter det",
+     "Att lyssna på musik när man springer",
+     "Att fråga en läkare varje vecka",
+     "Att springa varje dag"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Det betyder att belastningen ökar lite i taget: lite tyngre vikter, fler repetitioner eller fler set.",
-    "explanationJa": "{負荷|ふか}を{少|すこ}しずつ{増|ふ}やしていくことです。"
+    "correctIndex": 0,
+    "explanationSv": "Om du är mycket trött eller har ont, ska du ta det lugnt.",
+    "explanationJa": "{体|からだ}の{状態|じょうたい}に{気|き}づいて、{疲|つか}れや{痛|いた}みがあれば{無理|むり}をしないという{意味|いみ}です。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Kenji har haft en platå i marklyft.",
-    "correct": false,
-    "explanationSv": "Men i bänkpress har han stått still i en månad. – Det är en platå …",
-    "explanationJa": "{伸|の}び{悩|なや}んでいるのはベンチプレスです。"
+    "promptSv": "Vad gör Emma på dagarna med aktiv vila?",
+    "options": [
+     "Hon springer tio kilometer",
+     "Hon ligger i soffan hela dagen",
+     "Hon tränar på gym",
+     "Hon cyklar lugnt eller går en lång promenad"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Då cyklar hon lugnt till jobbet eller går en lång promenad med sin pappa.",
+    "explanationJa": "ゆっくり{自転車|じてんしゃ}で{通勤|つうきん}したり、お{父|とう}さんと{長|なが}い{散歩|さんぽ}をしたりします。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Träningen har gjort Kenji gladare.",
+    "focus": "usage",
+    "statementSv": "Emmas pappa rör på sig för att må bra, inte för att bli bättre i en sport.",
     "correct": true,
-    "explanationSv": "– Det bästa är att jag känner mig gladare och piggare, säger Kenji.",
-    "explanationJa": "{前|まえ}より{元気|げんき}で{明|あか}るい{気分|きぶん}になったと{言|い}っています。"
+    "explanationSv": "– Jag tränar inte, jag motionerar bara, säger pappan och skrattar.",
+    "explanationJa": "「motionera」は{健康|けんこう}のために{体|からだ}を{動|うご}かすことで、スポーツが{上達|じょうたつ}するための「träna」とは{少|すこ}し{違|ちが}います。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om mål för träning eller för något annat som ni vill bli bättre på.",
+  "scenarioSv": "Ni pratar om mål för träning och om hur man vilar.",
   "discussionPoints": [
-   "Har du ett träningsmål just nu? Är det realistiskt?",
-   "Hur håller du motivationen uppe när det går långsamt?",
-   "Har du någon gång stått still på en platå? Vad gjorde du då?",
-   "Skriver du upp eller loggar du din träning? Varför, eller varför inte?"
+   "Har du ett träningsmål just nu? Vad är det?",
+   "Loggar du din träning? Varför, eller varför inte?",
+   "Vad gör du när du har träningsvärk?",
+   "Tränar du, eller motionerar du? Vad är skillnaden för dig?"
   ]
  },
  "standard": 2

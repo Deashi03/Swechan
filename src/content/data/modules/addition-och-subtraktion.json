@@ -1,25 +1,33 @@
 {
  "id": "m.addition-och-subtraktion",
- "contentVersion": 6,
- "updatedAt": "2026-12-03",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-13",
  "titleSv": "Addition och subtraktion",
  "titleJa": "{足|た}し{算|ざん}と{引|ひ}き{算|ざん}",
- "descriptionSv": "Lär dig räkna plus och minus i huvudet och på papper. Du lär dig ställa upp talen, sätta en minnessiffra eller växla när det behövs, lösa en textuppgift och kontrollera svaret i facit.",
- "descriptionJa": "{足|た}し{算|ざん}と{引|ひ}き{算|ざん}を{頭|あたま}の{中|なか}と{紙|かみ}の{上|うえ}でできるようになります。{数|かず}を{縦|たて}に{並|なら}べて{書|か}くこと、{必要|ひつよう}なときの{繰|く}り{上|あ}がりと{繰|く}り{下|さ}がり、{文章題|ぶんしょうだい}の{解|と}き{方|かた}、そして{解答|かいとう}での{答|こた}え{合|あ}わせを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara de två första räknesätten med rätt ord, räkna smart i huvudet och beskriva när ett tal är mer eller mindre än ett annat.",
+ "descriptionJa": "{最初|さいしょ}の2つの{計算|けいさん}を{正|ただ}しい{言葉|ことば}で{説明|せつめい}し、{工夫|くふう}して{暗算|あんざん}し、ある{数|かず}がほかの{数|かず}より{多|おお}いか{少|すく}ないかを{表|あらわ}せるようになります。",
  "categoryId": "R06-A01-T01",
  "tags": [
   "matematik",
-  "tal"
+  "räkning"
  ],
  "level": "B1",
  "prerequisites": [
-  "m.talens-storleksordning"
+  "m.att-jamfora-och-ordna-tal"
  ],
  "related": [],
- "recommendedOrder": 3105,
+ "recommendedOrder": 3100.041,
  "words": [
   {
-   "senseId": "s.räkna-ut.1",
+   "senseId": "s.överstiga.1",
+   "active": true
+  },
+  {
+   "senseId": "s.understiga.1",
+   "active": true
+  },
+  {
+   "senseId": "s.tiopotens.1",
    "active": true
   },
   {
@@ -32,10 +40,6 @@
   },
   {
    "senseId": "s.addition.1",
-   "active": true
-  },
-  {
-   "senseId": "s.summa.1",
    "active": true
   },
   {
@@ -52,119 +56,91 @@
   },
   {
    "senseId": "s.differens.1",
-   "active": false
-  },
-  {
-   "senseId": "s.kolumn.1",
-   "active": false
-  },
-  {
-   "senseId": "s.ställa-upp.2",
-   "active": true
-  },
-  {
-   "senseId": "s.minnessiffra.1",
-   "active": false
-  },
-  {
-   "senseId": "s.växla.2",
-   "active": true
-  },
-  {
-   "senseId": "s.huvudräkning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.textuppgift.1",
-   "active": true
-  },
-  {
-   "senseId": "s.facit.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Läxhjälp på biblioteket",
+  "titleSv": "Addition och subtraktion",
   "paragraphs": [
-   "Varje tisdag hjälper Hiro barn med läxor på biblioteket. I dag kommer Lina, som går i fyran. Hon ska öva på två räknesätt: addition och subtraktion.",
-   "Först ska hon lägga ihop 38 och 45. Hiro visar hur man ställer upp talen, så att entalen står i samma kolumn. 8 plus 5 är 13. Lina skriver 3 och sätter en minnessiffra, en liten etta, ovanför tiotalen. Summan blir 83.",
-   "Sedan kommer en subtraktion: från 52 ska hon dra ifrån 27. – Jag kan inte ta 7 från 2! säger Lina. – Då måste du växla ett tiotal till tio ental, förklarar Hiro. Differensen blir 25.",
-   "Sist kommer en textuppgift: ”Ella har 120 kronor. Hon köper en bok för 85 kronor och en penna för 15 kronor. Hur mycket har hon kvar?” Lina räknar ut att Ella betalar 100 kronor sammanlagt. Hon har alltså 20 kronor kvar. Det klarar hon med huvudräkning.",
-   "Lina kontrollerar sina svar i facit. Alla är rätt! – Matematik är roligare med dig, säger hon till Hiro."
+   "Det finns fyra räknesätt: plus, minus, gånger och delat med. Den här texten handlar om de två första. Addition betyder att man lägger ihop tal. I 3 + 4 = 7 lägger man ihop 3 och 4, och svaret är 7. I en addition spelar ordningen ingen roll: 4 + 3 blir också 7.",
+   "Subtraktion betyder att man drar ifrån ett tal från ett annat. I 9 − 5 = 4 drar man ifrån 5 från 9. Svaret i en subtraktion kallas differensen. Differensen mellan 9 och 5 är alltså 4. Här spelar ordningen roll: 5 − 9 är inte 4, utan −4.",
+   "Med tiopotenser, alltså 10, 100, 1 000 och så vidare, är det lätt att räkna i huvudet. Om man lägger ihop 467 och 100, ändras bara siffran för hundratal, och svaret blir 567. Om man ska lägga ihop 38 och 27, kan man först lägga ihop 38 och 30. Det blir 68. Sedan drar man ifrån 3, eftersom 30 är 3 mer än 27. Svaret blir 65.",
+   "Kenji och Sara handlar mat. Kenji betalar 120 kronor och Sara betalar 85 kronor. Sammanlagt betalar de 205 kronor. Differensen mellan 120 och 85 är 35, så Kenji betalar 35 kronor mer än Sara.",
+   "Orden överstiga och understiga är vanliga i regler och nyheter. De betyder ungefär mer än och mindre än. Kenji och Sara ville inte betala mer än 200 kronor, men maten översteg 200 kronor med 5 kronor. Och när temperaturen understiger noll grader, blir det minusgrader."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vilka räknesätt övar Lina på?",
+    "promptSv": "Vad kallas svaret i en subtraktion?",
     "options": [
-     "Addition och subtraktion",
-     "Bara addition",
-     "Bara huvudräkning",
-     "Romerska siffror"
+     "Addition",
+     "Tiopotens",
+     "Differens",
+     "Räknesätt"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Hon ska öva på två räknesätt: addition och subtraktion.",
-    "explanationJa": "{足|た}し{算|ざん}と{引|ひ}き{算|ざん}です。"
+    "correctIndex": 2,
+    "explanationSv": "Svaret i en subtraktion kallas differensen.",
+    "explanationJa": "{引|ひ}き{算|ざん}の{答|こた}えは「differens（{差|さ}）」と{言|い}います。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför sätter Lina en minnessiffra?",
-    "options": [
-     "Hon har räknat fel",
-     "8 plus 5 blir mer än tio",
-     "Facit säger det",
-     "Talen är negativa"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "8 plus 5 är 13. Lina skriver 3 och sätter en minnessiffra.",
-    "explanationJa": "8 + 5が10より{大|おお}きくなるからです。"
+    "focus": "detail",
+    "statementSv": "I en addition spelar ordningen ingen roll.",
+    "correct": true,
+    "explanationSv": "I en addition spelar ordningen ingen roll: 4 + 3 blir också 7.",
+    "explanationJa": "{足|た}し{算|ざん}では、{順番|じゅんばん}を{変|か}えても{答|こた}えは{同|おな}じです。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "usage",
-    "promptSv": "Vad betyder det att växla ett tiotal här?",
+    "focus": "inference",
+    "promptSv": "Hur mycket hade Kenji och Sara betalat sammanlagt, om Sara hade köpt något för 10 kronor till?",
     "options": [
-     "Att byta pengar på banken",
-     "Att lägga ihop tio tal",
-     "Att göra om ett tiotal till tio ental",
-     "Att ta bort tio ental"
+     "205 kronor",
+     "195 kronor",
+     "130 kronor",
+     "215 kronor"
     ],
-    "correctIndex": 2,
-    "explanationSv": "– Då måste du växla ett tiotal till tio ental.",
-    "explanationJa": "{十|じゅう}を1つ{崩|くず}して、{一|いち}を10{個|こ}にすることです。"
+    "correctIndex": 3,
+    "explanationSv": "Sammanlagt betalar de 205 kronor.",
+    "explanationJa": "{合計|ごうけい}は205クローナなので、さらに10クローナ{足|た}すと215クローナです。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Ella har 20 kronor kvar.",
-    "correct": true,
-    "explanationSv": "Hon har alltså 20 kronor kvar.",
-    "explanationJa": "エラには20クローナ{残|のこ}ります。"
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Om priset … 200 kronor, är det för dyrt för oss.”",
+    "options": [
+     "understiger",
+     "överstiger",
+     "lägger ihop",
+     "drar ifrån"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "De betyder ungefär mer än och mindre än.",
+    "explanationJa": "「överstiga」は「〜より{多|おお}い」という{意味|いみ}なので、200クローナを{超|こ}えると{高|たか}すぎます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Lina hade fel på några uppgifter.",
+    "statementSv": "5 − 9 och 9 − 5 har samma svar.",
     "correct": false,
-    "explanationSv": "Lina kontrollerar sina svar i facit. Alla är rätt!",
-    "explanationJa": "{全部|ぜんぶ}{正|ただ}しかったです。"
+    "explanationSv": "Här spelar ordningen roll: 5 − 9 är inte 4, utan −4.",
+    "explanationJa": "{引|ひ}き{算|ざん}では{順番|じゅんばん}が{大切|たいせつ}です。9 − 5は4ですが、5 − 9は−4です。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur man räknar plus och minus, i huvudet och på papper.",
+  "scenarioSv": "Ni pratar om att räkna i huvudet i vardagen, till exempel när man handlar.",
   "discussionPoints": [
-   "Hur ställer man upp en addition i Japan?",
-   "Är du bra på huvudräkning?",
-   "När räknar du ihop priser i vardagen?",
-   "Tycker du att textuppgifter är svåra?"
+   "Hur räknar du i huvudet när du lägger ihop två priser?",
+   "Lärde du dig andra sätt att räkna i Japan än i Sverige?",
+   "När räknar du ut en differens i vardagen, till exempel mellan två priser eller två tider?",
+   "Vilka regler känner du till där något inte får överstiga ett visst tal?"
   ]
  },
  "standard": 2

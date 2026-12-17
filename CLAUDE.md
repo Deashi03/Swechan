@@ -27,9 +27,9 @@
    - uppdatera `migrateBackup` och `DATA_MODEL.md`
 5. Uppdatera `PROJECT_STATUS.md` och skriv en ny fil i `changelog/` (se `changelog/README.md`) efter varje betydelsefull etapp.
 6. Användargränssnittet är på svenska. Japanska texter med kanji ska alltid ha furigana via `{漢字|かんじ}`-markering och renderas med `<Ja>`.
-7. Katalogen `planning/catalog/swechan-catalog.v1.json` har 344 kategorier och 2 016 **planerade** moduler. Använd den verkliga filen, och syntetisk data bara i isolerade tester.
+7. Katalogen `planning/catalog/swechan-catalog.v2.json` har 388 kategorier och 2 109 **planerade** moduler (version 2 från 2026-12-12: Studiesvenska, R08-A07, med 28 tiomoduler; etapp 6 lade till sex ämnesgrupper T07 för Grundkursens tiomoduler; etapp 7 Kompissvenska, R02-A07, och Småord & sambandsord, R02-A08, med 65 tiomoduler och 21 ämnesgrupper T07/T08 för Vardag 1). Använd den verkliga filen, och syntetisk data bara i isolerade tester.
    - Planerade katalogposter hålls skilda från färdiga `Module`-lektioner.
-   - Varje modul har 15–20 ord, och varje menyskärm högst åtta val.
+   - Varje modul har 15–20 ord (tiomoduler i nya ämnen, som Studiesvenska: exakt 10), och varje menyskärm högst åtta val.
    - Bevara alltid befintliga publicerade `m.*`- och `s.*`-ID:n.
 8. Arbetsform för att spara användargränser:
    - Ta en etapp per session. När den är inlagd: uppdatera statusfilen, stanna och be produktägaren starta en ny session.

@@ -1,12 +1,11 @@
 {
- "standard": 2,
  "id": "m.avund-och-svartsjuka",
- "contentVersion": 4,
- "updatedAt": "2026-12-03",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-13",
  "titleSv": "Avund och svartsjuka",
  "titleJa": "ねたみと{嫉妬|しっと}",
- "descriptionSv": "Lär dig prata om avund och svartsjuka, säga att du unnar någon något och förstå ord om kärlek och trohet.",
- "descriptionJa": "ねたみややきもちについて{話|はな}し、{人|ひと}の{幸運|こううん}を{喜|よろこ}ぶ{気持|きも}ちを{伝|つた}え、{恋愛|れんあい}や{誠実|せいじつ}さに{関|かん}する{言葉|ことば}がわかるようになります。",
+ "descriptionSv": "Lär dig prata om avund och svartsjuka, säga att du unnar någon något och beskriva känslor i ett förhållande.",
+ "descriptionJa": "ねたみややきもちについて{話|はな}し、{人|ひと}の{幸運|こううん}を{喜|よろこ}ぶ{気持|きも}ちを{伝|つた}え、{恋愛|れんあい}の{気持|きも}ちを{説明|せつめい}できるようになります。",
  "categoryId": "R02-A03-T02",
  "tags": [
   "känslor",
@@ -14,10 +13,10 @@
  ],
  "level": "B1",
  "prerequisites": [
-  "m.lattnad-och-trygghet"
+  "m.sorg-och-saknad"
  ],
  "related": [],
- "recommendedOrder": 912,
+ "recommendedOrder": 900.106,
  "words": [
   {
    "senseId": "s.skryta.1",
@@ -58,36 +57,16 @@
   {
    "senseId": "s.kär.1",
    "active": true
-  },
-  {
-   "senseId": "s.pojkvän.1",
-   "active": true
-  },
-  {
-   "senseId": "s.flörta.1",
-   "active": true
-  },
-  {
-   "senseId": "s.trogen.1",
-   "active": true
-  },
-  {
-   "senseId": "s.otrogen.1",
-   "active": true
-  },
-  {
-   "senseId": "s.avundas.1",
-   "active": true
   }
  ],
  "reading": {
   "titleSv": "Avund och svartsjuka",
   "paragraphs": [
-   "Emils kollega Johan har fått en ny bil och ett större hus, och nu har han också fått ett bättre jobb. Johan brukar skryta om allt han har. Emil känner avund. Han är avundsjuk på Johan, fast han inte vill vara det.",
-   "Han berättar för Aiko. – Jag är grön av avund, säger han. Emil vet att det inte är bra att jämföra sig med andra, men det är svårt att låta bli.",
-   "– Du ska inte vara missunnsam, säger Aiko. Försök att unna honom det. Du har också mycket som han inte har. Emil vet att hon har rätt.",
-   "Samma vecka berättar Sara om sin svartsjuka pojkvän. Hans svartsjuka gör henne trött. När hon pratar med andra män tror han att hon vill flörta med dem.",
-   "– Jag är kär i honom, säger Sara. Jag är trogen och har aldrig varit otrogen. Aiko tycker att Sara ska prata med honom. Det är lätt att avundas andra eller vara rädd att förlora någon, tänker Aiko, men ingen blir lycklig av det."
+   "Jonas kollega Johan har fått en ny bil och ett större hus, och nu har han också fått ett bättre jobb. Johan brukar skryta om allt han har. Jonas känner avund. Han är avundsjuk på Johan, fast han inte vill vara det.",
+   "Han berättar för sin vän Aiko. – Jag är grön av avund, säger han. Jonas vet att det inte är bra att jämföra sig med andra, men det är svårt att låta bli.",
+   "– Du ska inte vara missunnsam, säger Aiko. Försök att unna honom det. Du har också mycket som han inte har. Jonas vet att hon har rätt.",
+   "Samma vecka berättar Sara om sin svartsjuka pojkvän. Hans svartsjuka gör henne trött. När hon pratar med andra män tror han att hon tycker mer om dem än om honom.",
+   "– Jag är kär i honom, säger Sara. Jag vill inte ha någon annan. Aiko tycker att Sara ska prata med honom. Det är lätt att vara avundsjuk på andra eller rädd att förlora någon, tänker Aiko, men ingen blir lycklig av det."
   ],
   "questions": [
    {
@@ -96,38 +75,38 @@
     "focus": "detail",
     "promptSv": "Vad brukar Johan göra?",
     "options": [
-     "Hjälpa Emil",
+     "Hjälpa Jonas",
      "Skryta om allt han har",
      "Komma sent",
      "Prata om sin familj"
     ],
     "correctIndex": 1,
     "explanationSv": "Johan brukar skryta om allt han har.",
-    "explanationJa": "{持|も}っているものを{自慢|じまん}します。"
+    "explanationJa": "ヨハンはいつも{持|も}っているものを{自慢|じまん}します。"
    },
    {
     "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "statementSv": "Emil vill gärna vara avundsjuk.",
+    "statementSv": "Jonas vill gärna vara avundsjuk på Johan.",
     "correct": false,
-    "explanationSv": "… fast han inte vill vara det.",
-    "explanationJa": "うらやましく{思|おも}いたくないのです。"
+    "explanationSv": "Han är avundsjuk på Johan, fast han inte vill vara det.",
+    "explanationJa": "ヨナスはうらやましく{思|おも}いたくないのに、そう{感|かん}じてしまいます。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad tycker Aiko att Emil ska göra?",
+    "focus": "usage",
+    "promptSv": "Aiko säger: ”Försök att unna honom det.” Vad menar hon?",
     "options": [
-     "Prata med chefen",
-     "Köpa en ny bil",
-     "Byta jobb",
-     "Unna Johan det han har"
+     "Var glad för att Johan har det bra",
+     "Ta det som Johan har",
+     "Prata inte med Johan",
+     "Köp samma sak som Johan"
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "explanationSv": "Försök att unna honom det.",
-    "explanationJa": "ヨハンの{幸運|こううん}を{喜|よろこ}ぶことです。"
+    "explanationJa": "「unna」は、{人|ひと}がよいものを{得|え}たことを{一緒|いっしょ}に{喜|よろこ}ぶという{意味|いみ}です。"
    },
    {
     "kind": "choice",
@@ -135,23 +114,23 @@
     "focus": "detail",
     "promptSv": "Vad tror Saras pojkvän när hon pratar med andra män?",
     "options": [
-     "Att hon vill flörta med dem",
+     "Att hon tycker mer om dem än om honom",
      "Att hon är trött",
      "Att hon är sjuk",
      "Att hon är arg"
     ],
     "correctIndex": 0,
-    "explanationSv": "… tror han att hon vill flörta med dem.",
-    "explanationJa": "{気|き}があると{思|おも}っています。"
+    "explanationSv": "När hon pratar med andra män tror han att hon tycker mer om dem än om honom.",
+    "explanationJa": "サラがほかの{男性|だんせい}と{話|はな}すと、{彼|かれ}は{彼女|かのじょ}が{自分|じぶん}よりその{人|ひと}たちを{好|す}きなのだと{思|おも}います。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "detail",
-    "statementSv": "Sara har varit otrogen.",
+    "focus": "inference",
+    "statementSv": "Saras pojkvän har ett bra skäl att vara svartsjuk.",
     "correct": false,
-    "explanationSv": "Jag är trogen och har aldrig varit otrogen.",
-    "explanationJa": "{一度|いちど}も{浮気|うわき}していません。"
+    "explanationSv": "Jag vill inte ha någon annan.",
+    "explanationJa": "サラはほかの{人|ひと}を{求|もと}めていないので、{彼|かれ}がやきもちを{焼|や}く{理由|りゆう}はありません。"
    }
   ]
  },
@@ -163,5 +142,6 @@
    "Hur kan man sluta jämföra sig med andra?",
    "Vad unnar du dig när du har haft en jobbig vecka?"
   ]
- }
+ },
+ "standard": 2
 }

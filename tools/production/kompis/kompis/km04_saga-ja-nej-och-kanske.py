@@ -1,0 +1,96 @@
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from km import *
+from ka_util import vplan
+
+INF = 'informal'
+# stå över: the sense is widened from the board game to every 'not this time' (the module teaches the everyday use)
+set_sense('s.stå-över.1', defSv='Inte vara med den här gången, till exempel i ett spel eller när man blir bjuden på något.',
+  defJa='{今回|こんかい}は{参加|さんか}しない。たとえばゲームで{一回|いっかい}{休|やす}む、{勧|すす}められたものを{断|ことわ}るなど。',
+  examples=[{'sv': 'Den som slår en etta får stå över nästa gång.', 'ja': '1を{出|だ}した{人|ひと}は{次|つぎ}は{休|やす}みです。'},
+            {'sv': 'Jag står över i kväll, jag är för trött.', 'ja': '{今夜|こんや}はパスするよ、{疲|つか}れすぎてるから。'}],
+  frame={'subject': 'Leo', 'complement': 'nästa gång'},
+  explanation={'sv': 'Stå över betyder att man inte är med just den här gången, men kanske nästa. Med vänner är jag står över ett lugnt sätt att säga nej till en fest eller mer kaffe. Det låter mjukare än nej, jag vill inte.',
+               'ja': '「stå över」は、{今回|こんかい}だけは{参加|さんか}しないけれど、{次|つぎ}はするかもしれないという{意味|いみ}です。{友|とも}だちの{間|あいだ}では「jag står över（パスする）」は、パーティーやコーヒーのおかわりを{穏|おだ}やかに{断|ことわ}る{言|い}い{方|かた}です。「nej, jag vill inte（いや、したくない）」より{柔|やわ}らかく{聞|き}こえます。'})
+
+set_sense('s.kanske-en-annan-gång.1', defSv='Ett snällt sätt att säga nej nu, men visa att man kanske vill en annan dag.')
+
+E = [
+x('gärna', 'adverb', 'A1',
+  s('ぜひ、{喜|よろこ}んで', 'Med glädje; för att man vill.', '{喜|よろこ}んで、そうしたいので。', '– Vill du ha kaffe? – Ja, gärna!', '「コーヒー{飲|の}む？」「うん、ぜひ！」', order=1,
+    ex2=('Jag hjälper dig gärna.', '{喜|よろこ}んで{手伝|てつだ}うよ。'),
+    expl=('Ja, gärna! är det vanliga och trevliga svaret när någon bjuder på något eller frågar om man vill vara med. Gärna kan också stå i en mening: jag kommer gärna. Hellre och helst betyder att man vill något mer än något annat.',
+          '「Ja, gärna!」は、{何|なに}かを{勧|すす}められたり{誘|さそ}われたりしたときのふつうで{感|かん}じのいい{答|こた}えです。{文|ぶん}の{中|なか}でも{使|つか}えます（jag kommer gärna＝{喜|よろこ}んで{行|い}きます）。「hellre」「helst」は、ほかのことより{何|なに}かをしたいという{意味|いみ}です。')),
+  s('よく〜する、〜しがちだ', 'Om något som ofta händer: brukar.', 'よく{起|お}こることについて：〜することが{多|おお}い。', 'Han kommer gärna för sent.', '{彼|かれ}はよく{遅刻|ちこく}する。', lab='brukar', order=2, lv='B1'),
+  inv=('SO', 1)),
+x('låter bra', 'phrase', 'A2',
+  s('いいね、それいい', 'Något man säger när man tycker att ett förslag är bra.', '{提案|ていあん}がいいと{思|おも}ったときに{言|い}う{言葉|ことば}。', '– Ska vi ses klockan sju? – Låter bra!', '「7{時|じ}に{会|あ}おうか？」「いいね！」',
+    ex2=('Det låter bra, jag kommer gärna.', 'いいね、{喜|よろこ}んで{行|い}くよ。'),
+    expl=('Låter bra är ett kort ja till ett förslag eller en plan. Hela meningen är det låter bra, men i tal och i meddelanden säger man oftast bara låter bra. Kör är ännu kortare och mer vardagligt.',
+          '「låter bra」は{提案|ていあん}や{計画|けいかく}への{短|みじか}い「はい」です。{完全|かんぜん}な{文|ぶん}は「det låter bra」ですが、{話|はな}すときやメッセージでは「låter bra」だけがふつうです。「kör」はもっと{短|みじか}く、よりくだけた{言|い}い{方|かた}です。')),
+  inv='SO'),
+x('kör', 'interjection', 'A2',
+  s('よし、やろう、オッケー', 'Ja, då gör vi det.', 'じゃあ、そうしよう。', '– Ska vi gå på bio? – Kör!', '「{映画|えいが}に{行|い}こうか？」「よし、{行|い}こう！」', lab='vardagligt', reg=INF,
+    ex2=('Kör, vi ses vid sex!', 'オッケー、6{時|じ}に{会|あ}おう！'),
+    expl=('Kör kommer från verbet köra och betyder ungefär nu gör vi det. Man svarar så när en kompis föreslår något och man vill direkt. Det är kortare och gladare än låter bra.',
+          '「kör」は{動詞|どうし}「köra」から{来|き}ていて、「さあ、やろう」くらいの{意味|いみ}です。{友|とも}だちの{提案|ていあん}にすぐ{乗|の}りたいときにこう{答|こた}えます。「låter bra」より{短|みじか}くて{元気|げんき}な{感|かん}じです。'),
+    note=('Bara med vänner. Till en lärare säger man hellre det låter bra.', '{友|とも}だちとだけ{使|つか}います。{先生|せんせい}には「det låter bra」のほうがいいです。')),
+  key='kör-interj', inv=('SO', None, 'Interjektionen (vard., av köra); substantivet kör är e.kör.')),
+x('japp', 'interjection', 'A2',
+  s('うん、そう', 'Ja.', 'はい。', '– Kommer du? – Japp!', '「{来|く}る？」「うん！」', lab='vardagligt', reg=INF,
+    ex2=('Japp, det är klart nu.', 'うん、もう{終|お}わったよ。'),
+    expl=('Japp är ett kort och glatt ja som man säger snabbt. Det passar när svaret är enkelt. Ja passar alltid, men japp låter mer vardagligt.',
+          '「japp」は{短|みじか}く{明|あか}るい「うん」で、さっと{言|い}います。{答|こた}えが{簡単|かんたん}なときに{使|つか}います。「ja」はいつでも{使|つか}えますが、「japp」のほうが{気楽|きらく}な{感|かん}じです。'),
+    note=('Med vänner och kollegor, inte i formella samtal.', '{友|とも}だちや{同僚|どうりょう}と{使|つか}い、かたい{会話|かいわ}では{使|つか}いません。')),
+  inv='SO'),
+x('nä', 'interjection', 'A1',
+  s('ううん、いや', 'Nej.', 'いいえ。', '– Är du hungrig? – Nä, inte än.', '「お{腹|なか}すいた？」「ううん、まだ。」', lab='vardagligt', reg=INF, order=1,
+    ex2=('Nä, jag tror inte det.', 'いや、そうは{思|おも}わないな。'),
+    expl=('Nä är det vanliga nej i talspråk, och många svenskar säger nä oftare än nej. Det låter inte otrevligt. Med en lång och lugn röst kan nä också betyda att man tänker: Nä, vet du vad …',
+          '「nä」は{話|はな}し{言葉|ことば}のふつうの「いいえ」で、「nej」より「nä」と{言|い}う{人|ひと}が{多|おお}いくらいです。{失礼|しつれい}には{聞|き}こえません。{迷|まよ}うような{声|こえ}で{言|い}うと、{考|かんが}えていることを{表|あらわ}すこともあります（Nä, vet du vad …＝うーん、あのね…）。'),
+    note=('I tal och i meddelanden till vänner. I ett mejl skriver man nej.', '{話|はな}すときや{友|とも}だちへのメッセージで{使|つか}います。メールでは「nej」と{書|か}きます。')),
+  s('えっ、まさか', 'Ett ljud som visar att man blir glad eller inte tror det man hör.', '{驚|おどろ}いたり、{聞|き}いたことが{信|しん}じられなかったりしたときの{言葉|ことば}。', 'Nä men hej! Är du här?', 'えっ、やあ！ここにいたの？', lab='förvåning', reg=INF, order=2,
+    ex2=('Nä, är det sant?', 'えっ、{本当|ほんとう}？')),
+  inv='SO'),
+x('vi får se', 'phrase', 'A2',
+  s('どうかな、{様子|ようす}を{見|み}よう', 'Något man säger när man inte vet än och vill vänta innan man bestämmer sig.', 'まだわからず、{決|き}める{前|まえ}に{待|ま}ちたいときに{言|い}う{言葉|ことば}。', '– Kommer du på lördag? – Vi får se.', '「{土曜日|どようび}{来|く}る？」「どうかな。」',
+    ex2=('Vi får se hur vädret blir.', '{天気|てんき}がどうなるか{様子|ようす}を{見|み}よう。'),
+    expl=('Vi får se betyder att man inte kan svara ja eller nej nu. Det kan vara ärligt, men ibland är det ett snällt sätt att säga nog inte. Kanske är kortare och säger bara att man inte är säker.',
+          '「vi får se」は、{今|いま}は「はい」とも「いいえ」とも{答|こた}えられないという{意味|いみ}です。{正直|しょうじき}な{答|こた}えのこともありますが、「たぶん{行|い}かない」をやさしく{伝|つた}える{言|い}い{方|かた}のこともあります。「kanske」はもっと{短|みじか}く、{確|たし}かでないことだけを{言|い}います。')),
+  inv='SO'),
+x('helst inte', 'phrase', 'B1',
+  s('できればやめておきたい', 'Något man säger när man inte vill, men på ett lugnt sätt.', 'したくないことを、{穏|おだ}やかに{伝|つた}えるときに{言|い}う{言葉|ことば}。', '– Ska vi gå ut i kväll? – Helst inte, jag är trött.', '「{今夜|こんや}{出|で}かけない？」「できればやめておきたいな、{疲|つか}れてるんだ。」',
+    ex2=('Jag vill helst inte äta fisk.', 'できれば{魚|さかな}は{食|た}べたくない。'),
+    expl=('Helst inte är ett mjukt nej: man säger vad man vill, men man lämnar plats för den andra. Om det är viktigt kan man ändå göra det. Nej, jag vill inte är ett hårdare nej.',
+          '「helst inte」は{柔|やわ}らかい「いいえ」で、{自分|じぶん}の{気持|きも}ちを{伝|つた}えながら、{相手|あいて}に{譲|ゆず}る{余地|よち}を{残|のこ}します。{大事|だいじ}なことなら、やっぱりすることもあります。「nej, jag vill inte（いや、したくない）」はもっときっぱりした「いいえ」です。')),
+  inv='SO'),
+x('absolut inte', 'phrase', 'A2',
+  s('{絶対|ぜったい}いやだ、とんでもない', 'Ett starkt nej.', '{強|つよ}い「いいえ」。', '– Vill du hoppa i det kalla vattnet? – Absolut inte!', '「{冷|つめ}たい{水|みず}に{飛|と}び{込|こ}みたい？」「{絶対|ぜったい}いや！」',
+    ex2=('Det är absolut inte ditt fel.', 'それは{絶対|ぜったい}にきみのせいじゃないよ。'),
+    expl=('Absolut inte säger att svaret är nej och att man inte vill diskutera det. Det kan låta skämtsamt bland vänner, men till en lärare eller kollega låter det hårt. Helst inte är ett mjukare nej.',
+          '「absolut inte」は、{答|こた}えが「いいえ」で、{話|はな}し{合|あ}うつもりもないことを{表|あらわ}します。{友|とも}だちの{間|あいだ}では{冗談|じょうだん}っぽく{聞|き}こえることもありますが、{先生|せんせい}や{同僚|どうりょう}にはきつく{聞|き}こえます。「helst inte」はもっと{柔|やわ}らかい「いいえ」です。')),
+  inv='SO'),
+]
+words = ['s.gärna.1', 's.låter-bra.1', 's.kör-interj.1', 's.japp.1', 's.nä.1', 's.vi-får-se.1', 's.kanske-en-annan-gång.1', 's.helst-inte.1', 's.stå-över.1', 's.absolut-inte.1']
+reading = ('Följer du med?', [
+ 'Sara vill äta i parken på lördag. Hon skriver till sina vänner: ”Vem vill följa med? Jag tar med kaffe och kaka.”',
+ 'Johan svarar först: ”Japp, jag kommer gärna!” Ali skriver: ”Låter bra! Ska jag ta med en boll?” – ”Kör!” svarar Sara.',
+ 'Kenji är inte säker. ”Vi får se. Jag kanske måste jobba.” Yuki skriver: ”Tyvärr, jag kan inte i helgen. Kanske en annan gång?”',
+ 'Sedan frågar Sara: ”Ska vi simma också? Vattnet är tolv grader.” Ali svarar: ”Nä, helst inte!” Johan skriver: ”Absolut inte! Jag står över och tittar på i stället.”',
+ 'På lördag kommer Kenji ändå, för han behövde inte jobba. – Vad bra att du kom! säger Sara. – Ja, jag ville gärna vara med, säger Kenji.'],
+ [ch('q1', 'detail', 'Vad tar Sara med till parken?', ['Kaffe och kaka', 'En boll', 'Mat från en restaurang', 'Ingenting'],
+     'Jag tar med kaffe och kaka.', 'サラはコーヒーとケーキを{持|も}っていきます。'),
+  ch('q2', 'usage', 'Vad betyder Saras svar ”Kör!” till Ali?', ['Ja, gör det', 'Nej, tack', 'Kanske', 'Spring fort'],
+     '”Kör!” svarar Sara.', '「Kör!」は「いいね、そうしよう」という{意味|いみ}です。'),
+  tf('q3', 'inference', 'Yuki vill gärna träffa sina vänner en annan dag.', True,
+     'Kanske en annan gång?', 'ユキは「また{今度|こんど}ね」と{書|か}いています。'),
+  ch('q4', 'usage', 'Vilket svar är det starkaste nejet till att simma?', ['Absolut inte!', 'Helst inte!', 'Vi får se.', 'Låter bra!'],
+     'Johan skriver: ”Absolut inte!', '「absolut inte」がいちばん{強|つよ}い「いいえ」です。'),
+  tf('q5', 'detail', 'Kenji måste jobba på lördag.', False,
+     'På lördag kommer Kenji ändå, för han behövde inte jobba.', 'ケンジは{仕事|しごと}をしなくてよかったので、{来|き}ました。')])
+conv = ('En kompis frågar om du vill följa med på något. Svara ja, nej eller kanske.',
+ ['Hur säger du ja till ett förslag på ett glatt sätt?', 'Hur säger du nej utan att låta otrevlig?', 'När säger du vi får se?', 'Är det lätt att säga nej till en vän i Japan?'])
+vplan(text=['s.gärna.1', 's.låter-bra.1', 's.kör-interj.1', 's.japp.1', 's.nä.1', 's.vi-får-se.1', 's.helst-inte.1', 's.absolut-inte.1'])
+kmod('saga-ja-nej-och-kanske', 'はい・いいえ・たぶん',
+     'Lär dig svara ja, nej eller kanske när en kompis föreslår något, och välja hur starkt eller mjukt du säger det.',
+     '{友|とも}だちに{何|なに}かを{提案|ていあん}されたとき、「はい」「いいえ」「たぶん」と{答|こた}え、どのくらい{強|つよ}く、または{柔|やわ}らかく{言|い}うかを{選|えら}べるようになります。',
+     'A2', words, reading, conv, E)

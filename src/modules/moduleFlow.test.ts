@@ -171,7 +171,7 @@ describe('learning path (1.6: two systems on alternate days)', () => {
     await setupTestEnv();
     const { setMeta } = await import('../storage/db');
     await setMeta('placement', { takenAt: 0, skipped: false, estimatedLevel: 'B2', perLevel: {} });
-    expect((await recommendedModule())!.id).toBe('m.hemmet-vardag');
+    expect((await recommendedModule())!.id).toBe('m.rummen-hemma-och-stadning');
   });
   it('follows the recommended path for a beginner, alternating the systems', async () => {
     await setupTestEnv();
@@ -180,7 +180,7 @@ describe('learning path (1.6: two systems on alternate days)', () => {
     // the order only depends on which modules are completed and in what order – write that directly
     for (let i = 0; i < 60; i++) { const m = (await recommendedModule())!; order.push(m.id); await markCompleted(m.id, i + 1); }
     expect(order).toEqual(path.sequence().slice(0, 60));
-    expect(order.slice(0, 2)).toEqual(['m.hemmet-vardag', 'm.ordklasser-och-satsdelar']);
+    expect(order.slice(0, 2)).toEqual(['m.rummen-hemma-och-stadning', 'm.definiera-och-beskriva']); // Vardag 1 (etapp 7) and Studiesvenska (1.8) lead the two sides
   });
 });
 

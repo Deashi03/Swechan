@@ -96,13 +96,13 @@ def prev(mid):
     return mid if os.path.exists(D+f'modules/{mid[2:]}.json') else os.environ.get('PREV_FALLBACK','m.konflikter-i-parrelationer')
 
 def catalog_entry(cid):
-    c=json.load(open(REPO+'/planning/catalog/swechan-catalog.v1.json'))
+    c=json.load(open(REPO+'/planning/catalog/swechan-catalog.v2.json'))
     return next(m for m in c['modules'] if m['catalogId']==cid)
 
 def module(slug,cid,titleJa,descSv,descJa,level,prereq,words,reading,conversation,entries,order,tags=None,related=None,factSources=None,dictfile=None,standard=2):
     """words: list of senseIds; suffix '*' = passive (active False)."""
     cat=catalog_entry(cid)
-    if not 15<=len(words)<=20: sys.exit(f'{slug}: {len(words)} ord – en modul ska ha 15–20 ord')
+    if not (15<=len(words)<=20 or (len(words)==10 and cat.get('targetWordCount')==10)): sys.exit(f'{slug}: {len(words)} ord – en modul ska ha 15–20 ord (en tiomodul i katalogen exakt 10)')
     dictfile=dictfile or D+f'dictionary/m-{slug}.json'
     ex=existing_entries(exclude_file=dictfile)
     lem={(e['lemma'],e['pos']):i for i,(e,_) in ex.items()}

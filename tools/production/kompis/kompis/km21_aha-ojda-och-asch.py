@@ -1,0 +1,88 @@
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from km import *
+from ka_util import vplan
+
+INF = 'informal'
+set_sense('s.aha.1', examples=[{'sv': 'Aha, nu fattar jag!', 'ja': 'ああ、やっとわかった！'},
+                               {'sv': 'Aha, det är därför du är så trött.', 'ja': 'なるほど、だからそんなに{疲|つか}れてるんだね。'}],
+  explanation={'sv': 'Aha säger man när man plötsligt förstår något, ungefär som なるほど. Det kan också visa att man har märkt något hos en annan: Aha, du har en ny tröja! Rösten går ofta upp på andra delen.',
+               'ja': '「aha」は、{急|きゅう}に{何|なに}かがわかったときに{言|い}い、「なるほど」に{近|ちか}い{意味|いみ}です。{相手|あいて}のことに{気|き}づいたときにも{使|つか}います（Aha, du har en ny tröja!＝あ、{新|あたら}しいセーターだね！）。{後|うし}ろの{部分|ぶぶん}で{声|こえ}が{上|あ}がることが{多|おお}いです。'})
+set_sense('s.va.3', examples=[{'sv': 'Va? Har du vunnit?', 'ja': 'えっ？{勝|か}ったの？'},
+                              {'sv': 'Va, är det redan tio?', 'ja': 'えっ、もう10{時|じ}？'}],
+  explanation={'sv': 'Va! eller Va? säger man när man blir mycket förvånad och nästan inte tror på det man hör. Rösten är hög och stark. Samma ord säger man också när man inte hörde, men då låter det lugnare.',
+               'ja': '「Va!」「Va?」は、とても{驚|おどろ}いて、{聞|き}いたことが{信|しん}じられないときに{言|い}います。{声|こえ}は{高|たか}く{強|つよ}くなります。{聞|き}こえなかったときにも{同|おな}じ{言葉|ことば}を{使|つか}いますが、そのときはもっと{落|お}ち{着|つ}いた{言|い}い{方|かた}です。'})
+
+E = [
+x('ojdå', 'interjection', 'A2',
+  s('あらら、おっと', 'Man säger det när något litet går fel, eller när något är mer än man trodde.', '{小|ちい}さな{失敗|しっぱい}をしたときや、{思|おも}ったより{多|おお}い・{大|おお}きいときに{言|い}う。', 'Ojdå, jag tappade glaset.', 'あらら、グラスを{落|お}としちゃった。',
+    ex2=('Ojdå, är klockan redan elva?', 'おっと、もう11{時|じ}？'),
+    expl=('Ojdå visar att man blir lite förvånad, ofta för att något litet gick fel. Det låter lugnt och vänligt, inte argt. Oj är kortare och kan vara både glad och rädd; ojdå handlar oftare om ett litet misstag.',
+          '「ojdå」は、{小|ちい}さな{失敗|しっぱい}などで{少|すこ}し{驚|おどろ}いたことを{表|あらわ}します。{落|お}ち{着|つ}いていて{優|やさ}しい{感|かん}じで、{怒|おこ}っている{感|かん}じはありません。「oj」はもっと{短|みじか}く、うれしいときにもこわいときにも{使|つか}いますが、「ojdå」はよく{小|ちい}さなミスについて{使|つか}います。')),
+  inv='SO'),
+x('äsch', 'interjection', 'B1',
+  s('まあいいや、いやいや', 'Man säger det när man tycker att något inte är viktigt, eller när man blir lite irriterad.', '{何|なに}かを{大事|だいじ}ではないと{思|おも}うときや、{少|すこ}しいらいらしたときに{言|い}う。', 'Äsch, det gör inget!', 'いやいや、{気|き}にしないで！',
+    ex2=('Äsch, nu regnar det igen.', 'ちぇっ、また{雨|あめ}だ。'),
+    expl=('Äsch visar att man inte bryr sig så mycket om något. Säger man det till en kompis som säger förlåt, betyder det det är ingen fara. Säger man det för sig själv, visar det att man är lite irriterad. Det är vardagligt men inte grovt.',
+          '「äsch」は、あまり{気|き}にしていないことを{表|あらわ}します。あやまっている{友|とも}だちに{言|い}うと「{大丈夫|だいじょうぶ}だよ」という{意味|いみ}です。ひとりごとで{言|い}うと、{少|すこ}しいらいらしていることを{表|あらわ}します。くだけた{言葉|ことば}ですが、{乱暴|らんぼう}ではありません。')),
+  inv='SO'),
+x('åh', 'interjection', 'A2',
+  s('ああ、わあ', 'Man säger det när man känner något starkt, till exempel glädje, längtan eller besvikelse.', '{喜|よろこ}び、あこがれ、がっかりなど、{強|つよ}い{気持|きも}ちを{感|かん}じたときに{言|い}う。', 'Åh, vad fint!', 'わあ、きれい！',
+    ex2=('Åh nej, jag har glömt nyckeln!', 'ああ、しまった、{鍵|かぎ}を{忘|わす}れた！'),
+    expl=('Åh gör en känsla starkare och följs ofta av vad: Åh, vad gott! Åh nej visar att något dåligt har hänt. Det är vanligt och passar i alla lägen. Aha handlar om att förstå något, åh om att känna något.',
+          '「åh」は{気持|きも}ちを{強|つよ}め、よく「vad」が{続|つづ}きます（Åh, vad gott!＝わあ、おいしい！）。「Åh nej」は、{悪|わる}いことが{起|お}きたことを{表|あらわ}します。よく{使|つか}う{言葉|ことば}で、どんな{場面|ばめん}でも{使|つか}えます。「aha」は{何|なに}かがわかったときに、「åh」は{何|なに}かを{感|かん}じたときに{言|い}います。')),
+  inv='SO'),
+x('hm', 'interjection', 'A2',
+  s('うーん', 'Man säger det när man tänker efter eller inte är säker.', 'よく{考|かんが}えているときや、{確|たし}かではないときに{言|い}う。', 'Hm, jag vet inte riktigt.', 'うーん、よくわからないな。',
+    ex2=('Hm, var lade jag nycklarna?', 'うーん、{鍵|かぎ}どこに{置|お}いたっけ？'),
+    expl=('Hm visar att man tänker, och ger en lite tid innan man svarar. Med en tveksam röst kan det också betyda att man inte riktigt tror på något. Man skriver det ofta i meddelanden också.',
+          '「hm」は{考|かんが}えていることを{表|あらわ}し、{答|こた}える{前|まえ}に{少|すこ}し{時間|じかん}をくれます。{疑|うたが}うような{声|こえ}で{言|い}うと、あまり{信|しん}じていないという{意味|いみ}にもなります。メッセージでもよく{書|か}きます。')),
+  inv='SO'),
+x('wow', 'interjection', 'A2',
+  s('わあ、すごい', 'Man säger det när man blir glatt förvånad av något stort eller fint.', '{大|おお}きなものやすてきなものに、うれしく{驚|おどろ}いたときに{言|い}う。', 'Wow, vilken utsikt!', 'わあ、なんて{眺|なが}め！', lab='vardagligt', reg=INF,
+    ex2=('Wow, har du gjort den själv?', 'すごい、それ{自分|じぶん}で{作|つく}ったの？'),
+    expl=('Wow kommer från engelskan och visar att man tycker att något är jättebra eller stort. Det är vardagligt och vanligt bland både unga och äldre. Åh kan visa många olika känslor, men wow är nästan alltid positivt.',
+          '「wow」は{英語|えいご}から{来|き}た{言葉|ことば}で、{感心|かんしん}していることを{表|あらわ}します。くだけた{言葉|ことば}で、{若|わか}い{人|ひと}も{年上|としうえ}の{人|ひと}もよく{使|つか}います。「åh」はいろいろな{気持|きも}ちを{表|あらわ}せますが、「wow」はほとんどいつも{良|よ}い{意味|いみ}です。')),
+  inv='SO'),
+x('nähä', 'interjection', 'B1',
+  s('へえ、そうなんだ（{意外|いがい}）', 'Man säger det när någon säger nej eller berättar något man inte trodde.', '{相手|あいて}が「いいえ」と{言|い}ったときや、{思|おも}っていなかったことを{聞|き}いたときに{言|い}う。', '– Jag gillar inte choklad. – Nähä?', '「チョコレート、{好|す}きじゃないんだ」「へえ、そうなの？」', lab='vardagligt', reg=INF,
+    ex2=('– Han kommer inte. – Nähä, varför då?', '「{彼|かれ}、{来|こ}ないって」「えっ、どうして？」'),
+    expl=('Nähä är svaret på något negativt som man inte väntade sig. Det visar att man blir förvånad och ofta vill veta mer. Om det man hör inte är negativt säger man i stället ofta okej.',
+          '「nähä」は、{予想|よそう}していなかった{否定的|ひていてき}な{話|はなし}への{返事|へんじ}です。{驚|おどろ}いて、もっと{知|し}りたいという{気持|きも}ちを{表|あらわ}します。{否定的|ひていてき}ではない{話|はなし}には、よく「okej」と{言|い}います。')),
+  inv='SO'),
+x('aj', 'interjection', 'A2',
+  s('{痛|いた}っ', 'Man säger det när något gör ont.', '{痛|いた}いときに{言|い}う。', 'Aj, jag slog i huvudet!', '{痛|いた}っ、{頭|あたま}をぶつけた！',
+    ex2=('Aj, den är varm!', 'あつっ、{熱|あつ}い！'),
+    expl=('Aj säger man direkt när något gör ont, ofta högt. Man kan också säga det på skämt när någon säger något elakt: Aj, det var hårt! Ojdå handlar om ett misstag, inte om att något gör ont.',
+          '「aj」は、{痛|いた}いときにすぐ、よく{大|おお}きな{声|こえ}で{言|い}います。{相手|あいて}にきついことを{言|い}われたとき、{冗談|じょうだん}で{言|い}うこともあります（Aj, det var hårt!＝{痛|いた}っ、きついなあ）。「ojdå」は{痛|いた}みではなく、ミスについて{言|い}います。')),
+  inv='SO'),
+x('hoppla', 'interjection', 'B1',
+  s('おっと', 'Man säger det när någon nästan ramlar eller nästan tappar något.', '{誰|だれ}かが{転|ころ}びそうになったときや、{何|なに}かを{落|お}としそうになったときに{言|い}う。', 'Hoppla! Där höll du på att ramla.', 'おっと！{転|ころ}ぶところだったね。',
+    ex2=('Hoppla, nästan tappade jag tallriken.', 'おっと、お{皿|さら}を{落|お}とすところだった。'),
+    expl=('Hoppla säger man när något nästan gick fel men inte gjorde det, ofta med en glad röst. Man säger det också till små barn när man lyfter upp dem. Ojdå säger man när det faktiskt har gått fel.',
+          '「hoppla」は、もう{少|すこ}しで{失敗|しっぱい}しそうだったけれど、{大丈夫|だいじょうぶ}だったときに、よく{明|あか}るい{声|こえ}で{言|い}います。{小|ちい}さな{子|こ}どもを{抱|だ}き{上|あ}げるときにも{言|い}います。{本当|ほんとう}に{失敗|しっぱい}したときは「ojdå」と{言|い}います。')),
+  inv='SO'),
+]
+words = ['s.aha.1', 's.ojdå.1', 's.äsch.1', 's.åh.1', 's.hm.1', 's.va.3', 's.wow.1', 's.nähä.1', 's.aj.1', 's.hoppla.1']
+reading = ('En kaka till Karin', [
+ 'Yuki och Johan ska baka en kaka till Karins födelsedag. – Hm, hur mycket socker behöver vi? frågar Johan. – Två koppar, läser Yuki. Johan häller i socker. – Ojdå, det blev nog lite mer.',
+ '– Äsch, det gör inget, säger Yuki. Karin tycker om söta saker. Hon tar fram en skål, men den är nära att falla. – Hoppla! säger Johan och tar den.',
+ 'När kakan är klar tar Johan ut den ur ugnen. – Aj! Den är varm! – Du har ju inga handskar på dig, säger Yuki. – Aha, det är därför, säger Johan och skrattar.',
+ 'Sedan ringer Karin. – Jag kan inte komma i kväll, jag är sjuk. – Nähä? säger Yuki. Va, på din födelsedag? – Ja, tyvärr. – Åh, vad synd!',
+ '– Men vi kommer till dig med kakan i morgon, säger Yuki. – Wow, tack! säger Karin.'],
+ [ch('q1', 'detail', 'Vad bakar Yuki och Johan?', ['En kaka till Karins födelsedag', 'Bröd till frukost', 'En kaka till skolan', 'Mat till Johans mamma'],
+     'Yuki och Johan ska baka en kaka till Karins födelsedag.', '{二人|ふたり}はカリンの{誕生日|たんじょうび}のケーキを{焼|や}きます。'),
+  ch('q2', 'usage', 'Varför säger Johan ”ojdå”?', ['Han har hällt i för mycket socker', 'Han har bränt sig', 'Han är glad', 'Han har tappat skålen'],
+     '– Ojdå, det blev nog lite mer.', '{砂糖|さとう}を{入|い}れすぎてしまったからです。'),
+  ch('q3', 'usage', 'Varför säger Johan ”aj”?', ['Kakan är varm och gör ont', 'Han är ledsen', 'Han är förvånad över Karin', 'Han har glömt sockret'],
+     '– Aj! Den är varm!', '{熱|あつ}いケーキに{触|さわ}って{痛|いた}かったのです。'),
+  tf('q4', 'inference', 'Karin blir glad när hon hör att de kommer med kakan.', True,
+     '– Wow, tack! säger Karin.', '「wow」と「tack」から、カリンが{喜|よろこ}んでいることがわかります。'),
+  ch('q5', 'detail', 'Varför kan Karin inte komma i kväll?', ['Hon är sjuk', 'Hon har inte tid', 'Hon är på jobbet', 'Hon har glömt'],
+     '– Jag kan inte komma i kväll, jag är sjuk.', 'カリンは{病気|びょうき}です。')])
+conv = ('Du och en kompis lagar mat tillsammans, och mycket händer i köket.',
+ ['Säg något när du nästan tappar något, och när du faktiskt tappar det.', 'Din kompis säger förlåt för ett litet fel. Svara med äsch.', 'Din kompis berättar något som du inte trodde. Vad säger du?', 'Vad säger man på japanska när något gör ont?'])
+vplan(text=['s.ojdå.1', 's.äsch.1', 's.åh.1', 's.hm.1', 's.va.3', 's.wow.1', 's.nähä.1', 's.aj.1', 's.hoppla.1'])
+kmod('aha-ojda-och-asch', 'へえ、あらら、まあね',
+     'Lär dig de små ljud och ord som visar vad du känner: när du förstår, blir förvånad, gör dig illa eller nästan tappar något.',
+     'わかったとき、{驚|おどろ}いたとき、けがをしたとき、{何|なに}かを{落|お}としそうになったときなど、{気持|きも}ちを{表|あらわ}す{短|みじか}い{言葉|ことば}を{学|まな}びます。',
+     'A2', words, reading, conv, E)

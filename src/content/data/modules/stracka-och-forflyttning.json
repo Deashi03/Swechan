@@ -1,22 +1,20 @@
 {
  "id": "m.stracka-och-forflyttning",
- "contentVersion": 10,
- "updatedAt": "2026-12-09",
+ "contentVersion": 11,
+ "updatedAt": "2026-12-13",
  "titleSv": "Sträcka och förflyttning",
  "titleJa": "{道|みち}のりと{変位|へんい}",
- "descriptionSv": "Lär dig skilja mellan sträckan, alltså hela vägen som man har gått, och förflyttningen, den raka pilen från start till mål. Du beskriver också var något är med hjälp av en referenspunkt och ett koordinatsystem.",
- "descriptionJa": "{歩|ある}いた{道|みち}のり{全体|ぜんたい}と、スタートからゴールまでのまっすぐな{矢印|やじるし}である{変位|へんい}の{違|ちが}いを{学|まな}びます。また、{基準点|きじゅんてん}と{座標系|ざひょうけい}を{使|つか}って、{物|もの}がどこにあるかを{説明|せつめい}します。",
+ "descriptionSv": "Lär dig skilja mellan sträckan, alltså hela vägen som man har gått, och förflyttningen, den raka linjen från början till slut med en riktning.",
+ "descriptionJa": "{歩|ある}いた{道|みち}{全体|ぜんたい}である{道|みち}のりと、{始|はじ}めから{終|お}わりまでの{向|む}きのあるまっすぐな{線|せん}である{変位|へんい}を{区別|くべつ}できるようになります。",
  "categoryId": "R06-A03-T01",
  "tags": [
   "fysik",
   "mekanik"
  ],
  "level": "B1",
- "prerequisites": [
-  "m.matematiska-modeller"
- ],
+ "prerequisites": [],
  "related": [],
- "recommendedOrder": 3311,
+ "recommendedOrder": 3310.027,
  "words": [
   {
    "senseId": "s.rörelse.1",
@@ -57,116 +55,80 @@
   {
    "senseId": "s.tur-och-retur.1",
    "active": true
-  },
-  {
-   "senseId": "s.skalär.1",
-   "active": false
-  },
-  {
-   "senseId": "s.referenspunkt.1",
-   "active": false
-  },
-  {
-   "senseId": "s.tillryggalägga.1",
-   "active": false
-  },
-  {
-   "senseId": "s.rätlinjig.1",
-   "active": true
-  },
-  {
-   "senseId": "s.stegräknare.1",
-   "active": true
-  },
-  {
-   "senseId": "s.tidpunkt.1",
-   "active": true
-  },
-  {
-   "senseId": "s.koordinatsystem.1",
-   "active": false
   }
  ],
  "reading": {
-  "titleSv": "Promenaden till affären",
+  "titleSv": "Hur långt har Sara gått?",
   "paragraphs": [
-   "Lina bor i Uppsala och har en stegräknare i mobilen. En lördag går hon från sin port till en affär. Porten är startpunkten och affären är slutpunkten för promenaden.",
-   "Vägen är inte rätlinjig. Hon går runt en park och tar en liten omväg förbi ett torg. Stegräknaren visar att hon har tillryggalagt 1 200 meter. Det är sträckan som hon har gått.",
-   "Men avståndet mellan porten och affären är bara 600 meter fågelvägen. I fysiken kallar man den raka pilen från startpunkten till slutpunkten för förflyttning. Förflyttningen har både en storlek och en riktning: 600 meter åt nordost.",
-   "Sträckan är en skalär, alltså ett tal utan riktning. För att beskriva var Lina är behöver man en referenspunkt, till exempel porten, och gärna ett koordinatsystem. Man skriver också upp tidpunkten när rörelsen börjar och när den slutar.",
-   "Lina köper bröd och går samma väg hem. Promenaden tur och retur blir 2 400 meter. Men eftersom hon är tillbaka vid porten är förflyttningen noll!"
+   "Sara bor i Uppsala. En lördag går hon från sitt hus till en affär för att köpa bröd. Huset är startpunkten för hennes promenad, och affären är slutpunkten.",
+   "Vägen är inte rak. Hon går runt en park och tar en liten omväg över ett torg. Hennes telefon visar att hon har gått 1 200 meter. Det är sträckan som hon har gått, alltså hela vägen.",
+   "Men avståndet mellan huset och affären är bara 600 meter fågelvägen. I fysiken kallar man den raka linjen från startpunkten till slutpunkten för förflyttning. Förflyttningen har både en storlek och en riktning, till exempel 600 meter mot norr.",
+   "Sträckan har ingen riktning. Den är bara ett tal, till exempel 1 200 meter. Förflyttningen visar däremot också åt vilket håll man har kommit. När man beskriver en rörelse i fysiken, behöver man ofta veta båda.",
+   "Sara köper bröd och går samma väg hem. Promenaden tur och retur blir 2 400 meter. Men eftersom hon är tillbaka vid huset, är förflyttningen noll."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad är startpunkten för promenaden?",
+    "promptSv": "Hur lång sträcka går Sara till affären?",
     "options": [
-     "Affären",
-     "Torget",
-     "Linas port",
-     "Parken"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Porten är startpunkten och affären är slutpunkten för promenaden.",
-    "explanationJa": "リナの{家|いえ}の{入|い}り{口|ぐち}がスタート{地点|ちてん}です。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "detail",
-    "promptSv": "Hur lång är sträckan till affären?",
-    "options": [
-     "1 200 meter",
      "600 meter",
      "2 400 meter",
+     "1 200 meter",
      "Noll meter"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Stegräknaren visar att hon har tillryggalagt 1 200 meter.",
-    "explanationJa": "{歩数計|ほすうけい}によると1200メートルです。"
+    "correctIndex": 2,
+    "explanationSv": "Hennes telefon visar att hon har gått 1 200 meter.",
+    "explanationJa": "{彼女|かのじょ}の{電話|でんわ}は、1200メートル{歩|ある}いたことを{示|しめ}しています。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Avståndet fågelvägen mellan huset och affären är 600 meter.",
+    "correct": true,
+    "explanationSv": "Men avståndet mellan huset och affären är bara 600 meter fågelvägen.",
+    "explanationJa": "{家|いえ}と{店|みせ}の{直線距離|ちょくせんきょり}は600メートルだけです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "inference",
+    "statementSv": "Saras förflyttning är störst när hon har kommit hem igen.",
+    "correct": false,
+    "explanationSv": "Men eftersom hon är tillbaka vid huset, är förflyttningen noll.",
+    "explanationJa": "{家|いえ}に{戻|もど}ったので、{変位|へんい}はゼロです。{歩|ある}いた{距離|きょり}は{長|なが}くなっても、{変位|へんい}は{大|おお}きくなりません。"
    },
    {
     "kind": "choice",
-    "id": "q3",
+    "id": "q4",
     "focus": "usage",
-    "promptSv": "Vad är förflyttningen i texten?",
+    "promptSv": "Vilket ord passar? ”Bron var stängd, så vi fick ta en …”",
     "options": [
-     "Den raka pilen från startpunkten till slutpunkten",
-     "Hela vägen som Lina har gått",
-     "Tiden som promenaden tar",
-     "Antalet steg"
+     "omväg",
+     "startpunkt",
+     "riktning",
+     "rörelse"
     ],
     "correctIndex": 0,
-    "explanationSv": "I fysiken kallar man den raka pilen från startpunkten till slutpunkten för förflyttning.",
-    "explanationJa": "スタート{地点|ちてん}からゴールまでのまっすぐな{矢印|やじるし}です。"
+    "explanationSv": "Hon går runt en park och tar en liten omväg över ett torg.",
+    "explanationJa": "「omväg」はふつうより{長|なが}い{道|みち}、つまり{遠回|とおまわ}りのことです。"
    },
    {
-    "kind": "truefalse",
-    "id": "q4",
-    "focus": "inference",
-    "statementSv": "Förflyttningen till affären är längre än sträckan.",
-    "correct": false,
-    "explanationSv": "Men avståndet mellan porten och affären är bara 600 meter fågelvägen.",
-    "explanationJa": "{変位|へんい}は600メートルで、{道|みち}のり（1200メートル）より{短|みじか}いです。"
-   },
-   {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "När Lina har kommit hem är hennes förflyttning noll.",
-    "correct": true,
-    "explanationSv": "Men eftersom hon är tillbaka vid porten är förflyttningen noll!",
-    "explanationJa": "スタート{地点|ちてん}に{戻|もど}ったので、{変位|へんい}はゼロです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Sträckan är hela vägen som något har rört sig och är en skalär. Förflyttningen är en vektor från startpunkten till slutpunkten. När man kommer tillbaka till startpunkten är förflyttningen noll.",
-    "source": "Nationalencyklopedin, uppslagen ”vektor” och ”skalär”; Skolverket, kursplan i fysik",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "promptSv": "Vad har förflyttningen som sträckan inte har?",
+    "options": [
+     "En riktning",
+     "En längd i meter",
+     "En startpunkt",
+     "Ett tal"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Sträckan har ingen riktning.",
+    "explanationJa": "{道|みち}のりには{向|む}きがありません。{変位|へんい}には{大|おお}きさと{向|む}きの{両方|りょうほう}があります。"
    }
   ]
  },
@@ -176,7 +138,7 @@
    "Hur lång sträcka går du en vanlig dag?",
    "Brukar du ta en omväg ibland? Varför?",
    "Hur långt är det fågelvägen från ditt hem till jobbet eller skolan?",
-   "Använder du en stegräknare?"
+   "När har din förflyttning varit noll, fast du har gått långt?"
   ]
  },
  "standard": 2

@@ -1,11 +1,11 @@
 {
  "id": "m.positiva-och-negativa-tal",
- "contentVersion": 7,
- "updatedAt": "2026-12-03",
- "titleSv": "Positiva och negativa tal",
- "titleJa": "{正|せい}の{数|かず}と{負|ふ}の{数|かず}",
- "descriptionSv": "Lär dig förstå negativa tal med hjälp av tallinjen och termometern. Du jämför tal på båda sidor om noll och pratar om minusgrader, platser under havsnivån och konton som är på minus.",
- "descriptionJa": "{数直線|すうちょくせん}と{温度計|おんどけい}を{使|つか}って{負|ふ}の{数|かず}を{理解|りかい}します。0の{両側|りょうがわ}の{数|かず}を{比|くら}べ、{氷点下|ひょうてんか}の{気温|きおん}、{海面|かいめん}より{低|ひく}い{場所|ばしょ}、マイナスになった{口座|こうざ}について{話|はな}します。",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Siffror och tal på en linje",
+ "titleJa": "{数字|すうじ}と{数直線|すうちょくせん}の{上|うえ}の{数|かず}",
+ "descriptionSv": "Lär dig förklara hur en siffras plats ger dess värde, hur tal kan följa en regel och var positiva och negativa tal ligger på en tallinje.",
+ "descriptionJa": "{数字|すうじ}の{位置|いち}によって{値|あたい}が{決|き}まる{仕組|しく}み、{決|き}まりに{従|したが}って{並|なら}ぶ{数|かず}、そして{正|せい}の{数|かず}と{負|ふ}の{数|かず}が{数直線|すうちょくせん}のどこにあるかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A01-T01",
  "tags": [
   "matematik",
@@ -16,8 +16,36 @@
   "m.heltal-och-naturliga-tal"
  ],
  "related": [],
- "recommendedOrder": 3102,
+ "recommendedOrder": 3100.01,
  "words": [
+  {
+   "senseId": "s.positionssystem.1",
+   "active": true
+  },
+  {
+   "senseId": "s.ensiffrig.1",
+   "active": true
+  },
+  {
+   "senseId": "s.tvåsiffrig.1",
+   "active": true
+  },
+  {
+   "senseId": "s.talföljd.1",
+   "active": true
+  },
+  {
+   "senseId": "s.oändlig.1",
+   "active": true
+  },
+  {
+   "senseId": "s.romersk-siffra.1",
+   "active": true
+  },
+  {
+   "senseId": "s.räkna-baklänges.1",
+   "active": true
+  },
   {
    "senseId": "s.tallinje.1",
    "active": true
@@ -29,150 +57,90 @@
   {
    "senseId": "s.negativt-tal.1",
    "active": true
-  },
-  {
-   "senseId": "s.plustecken.1",
-   "active": true
-  },
-  {
-   "senseId": "s.minustecken.1",
-   "active": true
-  },
-  {
-   "senseId": "s.motsatt-tal.1",
-   "active": false
-  },
-  {
-   "senseId": "s.absolutbelopp.1",
-   "active": false
-  },
-  {
-   "senseId": "s.termometer.1",
-   "active": true
-  },
-  {
-   "senseId": "s.fryspunkt.1",
-   "active": true
-  },
-  {
-   "senseId": "s.plusgrader.1",
-   "active": true
-  },
-  {
-   "senseId": "s.minusgrader.1",
-   "active": true
-  },
-  {
-   "senseId": "s.sjunka.2",
-   "active": true
-  },
-  {
-   "senseId": "s.havsnivå.1",
-   "active": false
-  },
-  {
-   "senseId": "s.skuld.2",
-   "active": true
-  },
-  {
-   "senseId": "s.på-minus.1",
-   "active": true
-  },
-  {
-   "senseId": "s.underskott.1",
-   "active": false
   }
  ],
  "reading": {
-  "titleSv": "Under noll",
+  "titleSv": "Siffror och tal på en linje",
   "paragraphs": [
-   "Det är januari i Kiruna. Termometern visar −18, alltså 18 minusgrader. Lisa är lärare och ska förklara negativa tal för sin klass. Hon börjar med termometern, eftersom den ser ut som en tallinje som står upp.",
-   "Över fryspunkten har vi plusgrader och positiva tal. Under fryspunkten har vi minusgrader och negativa tal. – Om temperaturen sjunker från 2 till −3 grader, hur många grader har den sjunkit? frågar Lisa. – Fem grader, svarar Omar.",
-   "Sedan ritar Lisa en tallinje på tavlan. Hon visar att −4 och 4 är motsatta tal: de ligger lika långt från noll, på var sin sida. De har samma absolutbelopp, 4. Minustecknet visar på vilken sida av nollan talet ligger. Ett plustecken framför positiva tal skriver man sällan.",
-   "Negativa tal finns också i andra delar av livet. Den lägsta platsen i Sverige ligger i Skåne, nästan två och en halv meter under havsnivån.",
-   "Och så pengar: Om man har en skuld eller om kontot är på minus, är saldot ett negativt tal. Ett företag som går med underskott har också negativa tal i sin budget. – Negativa tal är alltså inte så konstiga, säger Lisa. Vi möter dem varje dag."
+   "Vi skriver tal i ett positionssystem. Det betyder att en siffras värde beror på var den står. I talet 52 betyder 5 fem tiotal, men i talet 25 betyder 5 bara fem ental. Ett tal med en siffra, som 7, är ensiffrigt. Ett tal med två siffror, som 23, är tvåsiffrigt.",
+   "I Rom för länge sedan skrev man tal på ett annat sätt. En romersk siffra har alltid samma värde, var den än står: I är ett, V är fem och X är tio. Talet 12 skriver man XII, alltså tio och ett och ett. Det fanns ingen siffra för noll. I dag ser man romerska siffror till exempel på gamla klockor.",
+   "En talföljd är tal som kommer i en bestämd ordning. I talföljden 2, 4, 6, 8 blir varje tal två större. Talföljden kan fortsätta hur länge som helst. De naturliga talen är en oändlig talföljd: det finns alltid ett tal som är större.",
+   "Man kan visa talen på en tallinje. Till höger om nollan ligger de positiva talen: 1, 2, 3 och så vidare. Till vänster om nollan ligger de negativa talen: −1, −2, −3. Ett negativt tal är alltså mindre än noll. Noll är varken ett positivt eller ett negativt tal.",
+   "När man räknar baklänges, går man åt vänster på tallinjen: 3, 2, 1, 0. Men man behöver inte stanna vid noll. Nästa tal är −1. Om det är 2 grader ute och blir 5 grader kallare, blir det −3 grader. Det ser man om man räknar baklänges fem steg från 2."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad visar termometern i Kiruna?",
+    "promptSv": "Vad betyder 5 i talet 25?",
     "options": [
-     "18 plusgrader",
-     "2 plusgrader",
-     "18 minusgrader",
-     "Noll grader"
+     "Fem ental",
+     "Fem tiotal",
+     "Fem hundratal",
+     "Femtio"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Termometern visar −18, alltså 18 minusgrader.",
-    "explanationJa": "{氷点下|ひょうてんか}18{度|ど}です。"
+    "correctIndex": 0,
+    "explanationSv": "I talet 52 betyder 5 fem tiotal, men i talet 25 betyder 5 bara fem ental.",
+    "explanationJa": "25の5は{一|いち}の{位|くらい}なので、{一|いち}が5つという{意味|いみ}です。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Hur många grader har temperaturen sjunkit när den går från 2 till −3 grader?",
-    "options": [
-     "En",
-     "Tre",
-     "Fem",
-     "Två"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "– Fem grader, svarar Omar.",
-    "explanationJa": "5{度|ど}{下|さ}がりました。"
+    "statementSv": "Det fanns en romersk siffra för noll.",
+    "correct": false,
+    "explanationSv": "Det fanns ingen siffra för noll.",
+    "explanationJa": "ローマ{数字|すうじ}には0を{表|あらわ}す{数字|すうじ}がありませんでした。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad betyder det att −4 och 4 är motsatta tal?",
+    "promptSv": "Vilket ord passar? ”Talet 23 är …”",
     "options": [
-     "De ligger bredvid varandra",
-     "Båda är negativa",
-     "De ligger lika långt från noll, på var sin sida",
-     "Båda är större än noll"
+     "ensiffrigt",
+     "negativt",
+     "oändligt",
+     "tvåsiffrigt"
     ],
-    "correctIndex": 2,
-    "explanationSv": "De ligger lika långt från noll, på var sin sida.",
-    "explanationJa": "0から{同|おな}じ{距離|きょり}で、{反対側|はんたいがわ}にあるという{意味|いみ}です。"
+    "correctIndex": 3,
+    "explanationSv": "Ett tal med två siffror, som 23, är tvåsiffrigt.",
+    "explanationJa": "23は{数字|すうじ}が2つあるので、2{桁|けた}の{数|かず}です。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Den lägsta platsen i Sverige ligger över havsnivån.",
-    "correct": false,
-    "explanationSv": "Den lägsta platsen i Sverige ligger i Skåne, nästan två och en halv meter under havsnivån.",
-    "explanationJa": "{海面|かいめん}より{低|ひく}いところにあります。"
+    "focus": "inference",
+    "promptSv": "Vilket tal kommer efter 0 när man räknar baklänges?",
+    "options": [
+     "1",
+     "10",
+     "0",
+     "−1"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Men man behöver inte stanna vid noll. Nästa tal är −1.",
+    "explanationJa": "0で{止|と}まる{必要|ひつよう}はなく、{次|つぎ}は−1です。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Om kontot är på minus har man mindre än noll kronor.",
-    "correct": true,
-    "explanationSv": "Om man har en skuld eller om kontot är på minus, är saldot ett negativt tal.",
-    "explanationJa": "{残高|ざんだか}がマイナスなので、0クローナより{少|すく}ないです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Sveriges lägsta punkt ligger i Kristianstad, cirka 2,4 meter under havsnivån.",
-    "source": "Lantmäteriet; Kristianstads kommun",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "statementSv": "Talföljden 2, 4, 6, 8 måste ta slut efter 8.",
+    "correct": false,
+    "explanationSv": "Talföljden kan fortsätta hur länge som helst.",
+    "explanationJa": "この{数列|すうれつ}はいつまでも{続|つづ}けることができます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om negativa tal i vardagen: temperatur, pengar och höjd.",
+  "scenarioSv": "Ni pratar om hur man skriver och använder tal i olika länder och i vardagen.",
   "discussionPoints": [
-   "Hur kallt har det varit där du bor?",
-   "Var i livet möter du negativa tal?",
-   "Hur säger man minusgrader på japanska?",
-   "Har du varit på en plats som ligger under havsnivån?"
+   "Var har du sett romerska siffror?",
+   "När räknar man baklänges, till exempel vid en start eller på nyårsafton?",
+   "När har du sett negativa tal, till exempel på vintern eller i en bank?",
+   "Kan du hitta på en talföljd och låta de andra gissa nästa tal?"
   ]
  },
  "standard": 2

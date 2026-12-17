@@ -1,0 +1,147 @@
+{
+ "id": "m.tack-for-senast",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Tack för senast",
+ "titleJa": "この{間|あいだ}はありがとう",
+ "descriptionSv": "Lär dig tacka en kompis för hjälp, mat eller en trevlig kväll, svara när någon tackar dig och säga att du bjuder.",
+ "descriptionJa": "{手伝|てつだ}いや{食事|しょくじ}、{楽|たの}しい{夜|よる}について{友|とも}だちにお{礼|れい}を{言|い}い、お{礼|れい}を{言|い}われたときに{答|こた}え、「おごるよ」と{言|い}えるようになります。",
+ "categoryId": "R02-A07-T01",
+ "tags": [
+  "vardag",
+  "samtal"
+ ],
+ "level": "A2",
+ "prerequisites": [
+  "m.bli-sen-och-stalla-in"
+ ],
+ "related": [],
+ "recommendedOrder": 1160.09,
+ "words": [
+  {
+   "senseId": "s.tack-för-i-kväll.1",
+   "active": true
+  },
+  {
+   "senseId": "s.tack-för-hjälpen.1",
+   "active": true
+  },
+  {
+   "senseId": "s.tack-för-det.1",
+   "active": true
+  },
+  {
+   "senseId": "s.tackar.1",
+   "active": true
+  },
+  {
+   "senseId": "s.tack-själv.1",
+   "active": true
+  },
+  {
+   "senseId": "s.det-var-så-lite.1",
+   "active": true
+  },
+  {
+   "senseId": "s.ingen-orsak.1",
+   "active": true
+  },
+  {
+   "senseId": "s.inget-att-tacka-för.1",
+   "active": true
+  },
+  {
+   "senseId": "s.jag-bjuder.1",
+   "active": true
+  },
+  {
+   "senseId": "s.det-var-trevligt.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Tack för i kväll!",
+  "paragraphs": [
+   "Kenji har bjudit hem sina vänner på japansk mat. Han har lagat fisk och soppa och gjort en sallad. Efteråt hjälper Johan honom att diska. – Tack för hjälpen! säger Kenji. – Det var så lite, svarar Johan.",
+   "Sara har tagit med en stor kaka. – Tack för det, den ser jättegod ut! säger Kenji. – Ingen orsak, säger Sara. Det var min tur.",
+   "Sent på kvällen går alla hem. – Tack för i kväll, Kenji! säger Ali. Det var trevligt. – Tack själv! säger Kenji. Kul att ni kom.",
+   "Veckan efter går de ut och äter. När de ska betala säger Johan: – Jag bjuder i dag. Du lagade ju mat till oss alla. – Tackar! säger Kenji och ler.",
+   "På vägen hem tackar Kenji en gång till. – Inget att tacka för, säger Johan. Så gör vänner."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Vad har Kenji lagat?",
+    "options": [
+     "En stor kaka",
+     "Fisk och potatis",
+     "Ingenting",
+     "Fisk, soppa och en sallad"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Han har lagat fisk och soppa och gjort en sallad.",
+    "explanationJa": "ケンジは{魚|さかな}とスープ、サラダを{作|つく}りました。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "usage",
+    "promptSv": "Vad svarar Johan när Kenji tackar för hjälpen med disken?",
+    "options": [
+     "Tack själv",
+     "Jag bjuder",
+     "Tackar",
+     "Det var så lite"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "– Det var så lite, svarar Johan.",
+    "explanationJa": "ヨハンは「どういたしまして」と{答|こた}えます。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "usage",
+    "statementSv": "Ali säger ”tack för i kväll” när han kommer till Kenji.",
+    "correct": false,
+    "explanationSv": "Sent på kvällen går alla hem.",
+    "explanationJa": "「tack för i kväll」は{帰|かえ}るときに{言|い}います。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "inference",
+    "promptSv": "Varför betalar Johan på restaurangen?",
+    "options": [
+     "Johan har fått ett nytt jobb",
+     "Kenji lagade mat till dem förra veckan",
+     "Kenji har inga pengar",
+     "Det är Johans födelsedag"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Du lagade ju mat till oss alla.",
+    "explanationJa": "ケンジが{前|まえ}にみんなに{料理|りょうり}を{作|つく}ってくれたからです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "inference",
+    "statementSv": "Johan tycker att Kenji inte behöver tacka mer.",
+    "correct": true,
+    "explanationSv": "– Inget att tacka för, säger Johan.",
+    "explanationJa": "ヨハンは「お{礼|れい}なんていらないよ」と{言|い}っています。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Du tackar en kompis för hjälpen, för en kväll eller för att hen bjöd.",
+  "discussionPoints": [
+   "Vad säger du när du går hem från en fest hos en vän?",
+   "Vad svarar du när någon tackar dig?",
+   "Vem betalar när vänner äter ute i Japan? Och i Sverige?",
+   "När sa du senast jag bjuder?"
+  ]
+ },
+ "standard": 2
+}

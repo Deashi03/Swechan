@@ -1,0 +1,85 @@
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from km import *
+from ka_util import vplan
+
+INF = 'informal'
+set_sense('s.lugna-ner-sig.1', examples=[{'sv': 'Barnen behöver lugna ner sig först.', 'ja': 'まず{子|こ}どもたちが{落|お}ち{着|つ}かないといけない。'},
+                                         {'sv': 'Lugna ner dig, det är ingen fara.', 'ja': '{落|お}ち{着|つ}いて、{大丈夫|だいじょうぶ}だよ。'}],
+  explanation={'sv': 'Lugna ner sig betyder att bli lugn igen efter att man har varit arg, rädd eller glad och ivrig. Säger man Lugna ner dig! till någon som är arg kan det låta hårt. Till en kompis som är rädd är det snällare att säga Ingen fara.',
+               'ja': '「lugna ner sig」は、{怒|おこ}ったり、こわがったり、はしゃいだりしたあとで、また{落|お}ち{着|つ}くことです。{怒|おこ}っている{人|ひと}に「Lugna ner dig!」と{言|い}うと、きつく{聞|き}こえることがあります。こわがっている{友|とも}だちには「Ingen fara（{大丈夫|だいじょうぶ}）」と{言|い}うほうが{優|やさ}しいです。'})
+set_sense('s.slappna-av.1', examples=[{'sv': 'Efter jobbet vill jag bara slappna av.', 'ja': '{仕事|しごと}のあとは、ただリラックスしたい。'},
+                                      {'sv': 'Försök att slappna av, det går bra.', 'ja': 'リラックスしてみて、うまくいくよ。'}],
+  explanation={'sv': 'Slappna av betyder att kroppen och huvudet blir lugna, till exempel i en skön stol eller före något svårt. Lugna ner sig handlar mer om att sluta vara arg eller rädd. Slappna av säger man också till en kompis som är nervös.',
+               'ja': '「slappna av」は、{気持|きも}ちのいいいすに{座|すわ}ったときや、{難|むずか}しいことの{前|まえ}などに、{体|からだ}と{頭|あたま}の{力|ちから}を{抜|ぬ}くことです。「lugna ner sig」は、{怒|おこ}りやこわさがおさまることです。{緊張|きんちょう}している{友|とも}だちにも「Slappna av」と{言|い}います。'})
+
+E = [
+x('skitsamma', 'phrase', 'B1',
+  s('どうでもいい', 'Det spelar ingen roll alls.', 'まったく{関係|かんけい}ない、どうでもいい。', '– Vi kommer tio minuter sent. – Skitsamma!', '「10{分|ぷん}{遅|おく}れるよ」「どうでもいいよ！」', lab='vardagligt', reg=INF,
+    note=('Lite grovt. Bara med goda vänner, aldrig på jobbet.', '{少|すこ}し{乱暴|らんぼう}な{言葉|ことば}です。{親|した}しい{友|とも}だちとだけ{使|つか}い、{職場|しょくば}では{使|つか}いません。'),
+    ex2=('Skitsamma vad de tycker!', 'あの{人|ひと}たちがどう{思|おも}おうが、どうでもいい！'),
+    expl=('Skitsamma betyder att något inte är viktigt alls. Det kan vara snällt, när man säger till en kompis att en liten sak inte gör något. Men det kan också låta som att man inte bryr sig. Sak samma betyder nästan samma sak och är inte grovt.',
+          '「skitsamma」は、まったく{大事|だいじ}ではないという{意味|いみ}です。{友|とも}だちに「{小|ちい}さなことだから{気|き}にしないで」と{言|い}うときは{優|やさ}しく{聞|き}こえます。でも、{興味|きょうみ}がないように{聞|き}こえることもあります。「sak samma」はほぼ{同|おな}じ{意味|いみ}で、{乱暴|らんぼう}ではありません。')),
+  inv=('SO', None, 'Vard., av skit + samma.')),
+x('sak samma', 'phrase', 'B1',
+  s('どっちでも{同|おな}じ、まあいいや', 'Det spelar ingen roll; det ena är lika bra som det andra.', 'どちらでも{同|おな}じで、かまわない。', '– Vill du ha te eller kaffe? – Sak samma.', '「お{茶|ちゃ}とコーヒー、どっちがいい？」「どっちでもいいよ」',
+    ex2=('Bussen har gått, men sak samma, vi går.', 'バスには{乗|の}り{遅|おく}れたけど、まあいいや、{歩|ある}こう。'),
+    expl=('Sak samma säger man när två saker är lika bra, eller när något som gick fel inte gör så mycket. Det passar med vänner och i de flesta andra lägen. Skitsamma är starkare och grövre.',
+          '「sak samma」は、{二|ふた}つのものがどちらでもいいときや、うまくいかなかったことがたいしたことではないときに{言|い}います。{友|とも}だちとも、ほとんどの{場面|ばめん}でも{使|つか}えます。「skitsamma」はもっと{強|つよ}く、{乱暴|らんぼう}な{言|い}い{方|かた}です。')),
+  inv='SO'),
+v('bry sig', '3 bryr_sig brydde_sig brytt_sig bry_dig', 'B1',
+  s('{気|き}にする、{大切|たいせつ}に{思|おも}う', 'Bry sig om: tycka att någon eller något är viktigt och tänka på det.', '{人|ひと}や{物事|ものごと}を{大切|たいせつ}に{思|おも}い、{気|き}にかける。', 'Hon bryr sig verkligen om sina vänner.', '{彼女|かのじょ}は{本当|ほんとう}に{友|とも}だちを{大切|たいせつ}にしている。', lab='bry sig om', order=1,
+    ex2=('Jag bryr mig inte om vad de säger.', 'あの{人|ひと}たちが{何|なに}を{言|い}おうと{気|き}にしない。'),
+    expl=('Bry sig om någon betyder att man tänker på personen och vill att den ska ha det bra. Jag bryr mig inte betyder att något inte är viktigt för en, och det kan låta kallt. Oroa sig är starkare: då tror man att något dåligt kan hända.',
+          '「bry sig om någon」は、その{人|ひと}のことを{気|き}にかけて、{元気|げんき}でいてほしいと{思|おも}うことです。「Jag bryr mig inte」は「どうでもいい、{気|き}にしない」という{意味|いみ}で、{冷|つめ}たく{聞|き}こえることもあります。「oroa sig」はもっと{強|つよ}く、{悪|わる}いことが{起|お}こるのではと{心配|しんぱい}することです。')),
+  s('わざわざ〜する', 'Bry dig inte om att ...: du behöver inte göra det.', '（{否定|ひてい}の{命令|めいれい}で）わざわざしなくていい。', 'Bry dig inte om att diska, jag gör det.', 'お{皿|さら}は{洗|あら}わなくていいよ、{私|わたし}がやるから。', lab='bry dig inte om att', order=2),
+  inv='SO'),
+x('det händer', 'phrase', 'A2',
+  s('よくあることだよ', 'Man säger det till någon som har gjort fel, för att visa att det är vanligt och inte farligt.', 'まちがえた{人|ひと}に、よくあることで{心配|しんぱい}いらないと{伝|つた}えるときに{言|い}う。', '– Förlåt, jag glömde din bok. – Det händer!', '「ごめん、きみの{本|ほん}を{忘|わす}れちゃった」「よくあることだよ！」',
+    ex2=('Det händer alla någon gång.', 'だれにでもいつかはあることだよ。'),
+    expl=('Det händer säger man för att få någon att må bättre: alla gör fel ibland. Det låter vänligt och lugnt, och passar både med vänner och på jobbet. Det gör inget säger att man inte är arg; det händer säger att felet är vanligt.',
+          '「det händer」は、だれでも{時々|ときどき}まちがえる、と{慰|なぐさ}めるときに{言|い}います。{優|やさ}しく{落|お}ち{着|つ}いた{感|かん}じで、{友|とも}だちとも{職場|しょくば}でも{使|つか}えます。「det gör inget」は{怒|おこ}っていないことを、「det händer」はよくあるまちがいだということを{伝|つた}えます。')),
+  inv='SO'),
+x('det är inget', 'phrase', 'A2',
+  s('なんでもないよ', 'Man säger det när någon frågar vad som är fel, men man inte vill prata om det, eller när det verkligen inte är något.', '{何|なに}があったのかと{聞|き}かれて、{話|はな}したくないとき、または{本当|ほんとう}に{何|なに}もないときに{言|い}う。', '– Är du ledsen? – Nej, det är inget.', '「{悲|かな}しいの？」「ううん、なんでもないよ」',
+    ex2=('– Förlåt att jag är sen! – Det är inget.', '「{遅|おく}れてごめん！」「{気|き}にしないで」'),
+    expl=('Det är inget kan betyda två saker. Svarar man så när någon frågar vad som är fel, betyder det ofta att man inte vill prata just nu. Som svar på förlåt betyder det samma som det gör inget. Rösten visar vilket det är.',
+          '「det är inget」には{二|ふた}つの{意味|いみ}があります。{何|なに}があったのか{聞|き}かれてこう{答|こた}えると、たいてい{今|いま}は{話|はな}したくないという{意味|いみ}です。「förlåt（ごめん）」への{返事|へんじ}なら、「det gör inget（{気|き}にしないで）」と{同|おな}じ{意味|いみ}です。どちらの{意味|いみ}かは{声|こえ}の{調子|ちょうし}でわかります。')),
+  inv='SO'),
+v('hänga upp sig på', '2 hänger_upp_sig_på hängde_upp_sig_på hängt_upp_sig_på häng_upp_dig_på', 'B2',
+  s('（{小|ちい}さなことに）こだわる', 'Tänka för mycket på en liten sak och inte kunna släppa den.', '{小|ちい}さなことを{考|かんが}えすぎて、{忘|わす}れられない。', 'Häng inte upp dig på det, det är bara en liten sak.', 'そんなことにこだわらないで、{小|ちい}さなことだよ。', reg=INF,
+    note=('Vanligt som råd: häng inte upp dig på det.', '「häng inte upp dig på det（そんなことにこだわらないで）」という{助言|じょげん}の{形|かたち}でよく{使|つか}います。'),
+    ex2=('Han hänger upp sig på varje litet fel.', '{彼|かれ}は{小|ちい}さなまちがいひとつひとつにこだわる。'),
+    expl=('Hänga upp sig på något betyder att man inte kan sluta tänka på en liten sak, så att man glömmer det viktiga. Man säger det ofta som ett råd till en kompis. Oroa sig handlar om något som kan hända; hänga upp sig om något som redan finns.',
+          '「hänga upp sig på något」は、{小|ちい}さなことを{考|かんが}えるのをやめられず、{大事|だいじ}なことを{忘|わす}れてしまうことです。{友|とも}だちへの{助言|じょげん}としてよく{使|つか}います。「oroa sig」はこれから{起|お}こるかもしれないことを、「hänga upp sig」はもうあることを{気|き}にすることです。')),
+  inv=('SO', None, 'Reflexivt partikelverb av hänga.')),
+x('ingen panik', 'phrase', 'B1',
+  s('あわてないで', 'Man säger det för att få någon att bli lugn när något har gått fel.', '{何|なに}かがうまくいかないとき、{相手|あいて}を{落|お}ち{着|つ}かせるために{言|い}う。', 'Ingen panik, vi hinner till tåget.', 'あわてないで、{電車|でんしゃ}には{間|ま}に{合|あ}うよ。',
+    ex2=('Ingen panik, jag har en extra nyckel.', 'あわてないで、{予備|よび}の{鍵|かぎ}があるから。'),
+    expl=('Ingen panik säger man när någon blir rädd eller stressad för att något har gått fel. Det betyder ungefär lugna ner dig, men låter snällare och lite skämtsamt. Ofta säger man sedan vad man ska göra: Ingen panik, jag fixar det.',
+          '「ingen panik」は、{何|なに}かがうまくいかなくて{相手|あいて}があわてたり{焦|あせ}ったりしているときに{言|い}います。「lugna ner dig」に{近|ちか}い{意味|いみ}ですが、もっと{優|やさ}しく、{少|すこ}し{冗談|じょうだん}っぽく{聞|き}こえます。よく{解決策|かいけつさく}が{続|つづ}きます（Ingen panik, jag fixar det.＝あわてないで、{私|わたし}がなんとかする）。')),
+  inv='SO'),
+]
+words = ['s.skitsamma.1', 's.sak-samma.1', 's.bry-sig.1', 's.lugna-ner-sig.1', 's.slappna-av.1', 's.oroa-sig.1', 's.det-händer.1', 's.det-är-inget.1', 's.hänga-upp-sig-på.1', 's.ingen-panik.1']
+reading = ('Före festen', [
+ 'Emma ska sjunga på skolans fest i kväll. Hon går fram och tillbaka i rummet. – Ingen panik, säger Jonas. Du kommer att vara jättebra. – Men tänk om jag glömmer texten?',
+ '– Det händer, säger Jonas. Då hittar du bara på något. Ingen bryr sig. – Jag bryr mig! säger Emma.',
+ '– Okej, lugna ner dig lite. Sätt dig och drick lite vatten. Försök att slappna av. – Jag kan inte, säger Emma. Hon oroar sig för allt. – Min tröja har en liten fläck också.',
+ 'Emma hänger upp sig på allt i dag, tänker Jonas. – Den syns inte, säger han. – Är du säker? – Helt säker. Och om den syns: skitsamma!',
+ 'På kvällen sjunger Emma, och hon glömmer en rad i texten. Efteråt säger hon: – Förlåt, jag var dålig. – Det är inget, säger Jonas. Ingen märkte det. Röd eller blå tröja nästa gång? – Sak samma, säger Emma och skrattar.'],
+ [ch('q1', 'detail', 'Vad ska Emma göra i kväll?', ['Sjunga på skolans fest', 'Laga mat till festen', 'Köpa en ny tröja', 'Se en film med Jonas'],
+     'Emma ska sjunga på skolans fest i kväll.', 'エマは{今夜|こんや}、{学校|がっこう}のパーティーで{歌|うた}います。'),
+  ch('q2', 'usage', 'Vad menar Jonas med ”det händer”?', ['Att det är vanligt och inte farligt', 'Att något har hänt just nu', 'Att Emma ska gå hem', 'Att han är arg'],
+     '– Det händer, säger Jonas.', '「det händer」は「よくあることだよ」と{慰|なぐさ}める{言|い}い{方|かた}です。'),
+  tf('q3', 'inference', 'Emma är nervös före festen.', True,
+     'Hon går fram och tillbaka i rummet.', '{部屋|へや}の{中|なか}を{行|い}ったり{来|き}たりしているので、{緊張|きんちょう}していることがわかります。'),
+  ch('q4', 'usage', 'Vad menar Jonas när han tänker att Emma ”hänger upp sig på allt”?', ['Hon tänker för mycket på små saker', 'Hon hänger upp sina kläder', 'Hon är glad i dag', 'Hon vill gå hem'],
+     'Emma hänger upp sig på allt i dag, tänker Jonas.', 'ヨナスは、エマが{小|ちい}さなことを{気|き}にしすぎていると{思|おも}っています。'),
+  ch('q5', 'detail', 'Vad händer när Emma sjunger?', ['Hon glömmer en rad i texten', 'Hon ramlar', 'Hon blir sjuk', 'Ingen kommer'],
+     'På kvällen sjunger Emma, och hon glömmer en rad i texten.', 'エマは{歌詞|かし}を1{行|ぎょう}{忘|わす}れました。')])
+conv = ('Din kompis är stressad före något viktigt och oroar sig för små saker.',
+ ['Få din kompis att bli lugn, med ingen panik eller slappna av.', 'Säg att ett litet fel är vanligt, med det händer.', 'Säg att något inte spelar någon roll. När passar sak samma bättre än skitsamma?', 'Hur säger man ”häng inte upp dig på det” på japanska?'])
+vplan(text=['s.skitsamma.1', 's.sak-samma.1', 's.det-händer.1', 's.det-är-inget.1', 's.ingen-panik.1'], anim=['s.bry-sig.1', 's.hänga-upp-sig-på.1'])
+kmod('sak-samma-och-slappna-av', 'どうでもいいよ、リラックスして',
+     'Lär dig lugna en kompis som är stressad, säga att små fel inte gör något och visa att du bryr dig.',
+     '{焦|あせ}っている{友|とも}だちを{落|お}ち{着|つ}かせたり、{小|ちい}さなまちがいは{気|き}にしなくていいと{伝|つた}えたり、{相手|あいて}を{気|き}にかけていることを{示|しめ}したりする{言|い}い{方|かた}を{学|まな}びます。',
+     'B1', words, reading, conv, E)

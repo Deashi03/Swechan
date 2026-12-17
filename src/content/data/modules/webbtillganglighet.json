@@ -1,23 +1,23 @@
 {
  "id": "m.webbtillganglighet",
- "contentVersion": 9,
- "updatedAt": "2026-12-09",
+ "contentVersion": 12,
+ "updatedAt": "2026-12-13",
  "titleSv": "Webbtillgänglighet",
  "titleJa": "ウェブアクセシビリティ",
- "descriptionSv": "Du lär dig att tala om hur webbplatser kan göras tillgängliga för alla, vilka hjälpmedel personer med funktionsnedsättning använder och vilka regler som gäller i Sverige.",
- "descriptionJa": "ウェブサイトを{誰|だれ}にとっても{使|つか}いやすくする{方法|ほうほう}、{障害|しょうがい}のある{人|ひと}が{使|つか}う{補助具|ほじょぐ}、そしてスウェーデンの{規則|きそく}について{話|はな}せるようになります。",
+ "descriptionSv": "Lär dig förklara vad som gör en webbplats lätt att använda för alla, också för personer som ser dåligt eller inte använder en mus.",
+ "descriptionJa": "{目|め}がよく{見|み}えない{人|ひと}やマウスを{使|つか}わない{人|ひと}も{含|ふく}めて、{誰|だれ}にとっても{使|つか}いやすいウェブサイトの{条件|じょうけん}を{説明|せつめい}できるようになります。",
  "categoryId": "R07-A02-T02",
  "tags": [
-  "programmering",
   "webb",
-  "tillgänglighet"
+  "tillgänglighet",
+  "teknik"
  ],
  "level": "B2",
  "prerequisites": [
-  "m.formular-och-validering"
+  "m.att-fylla-i-ett-formular"
  ],
  "related": [],
- "recommendedOrder": 3826,
+ "recommendedOrder": 3810.16,
  "words": [
   {
    "senseId": "s.tillgänglighet.1",
@@ -44,10 +44,6 @@
    "active": true
   },
   {
-   "senseId": "s.talsyntes.1",
-   "active": false
-  },
-  {
    "senseId": "s.skärmläsare.1",
    "active": true
   },
@@ -60,136 +56,92 @@
    "active": true
   },
   {
-   "senseId": "s.tangentbord.1",
-   "active": true
-  },
-  {
    "senseId": "s.navigera.2",
    "active": true
-  },
-  {
-   "senseId": "s.textning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.lättläst.1",
-   "active": true
-  },
-  {
-   "senseId": "s.riktlinje.1",
-   "active": false
-  },
-  {
-   "senseId": "s.tillgänglighetsredogörelse.1",
-   "active": false
-  },
-  {
-   "senseId": "s.utesluta.2",
-   "active": false
   }
  ],
  "reading": {
-  "titleSv": "En webbplats för alla",
+  "titleSv": "En webb för alla",
   "paragraphs": [
-   "I slutet av kursen pratar Lars om tillgänglighet. En webbplats ska vara tillgänglig för alla, även för personer med en funktionsnedsättning. Han berättar att det finns en lag om detta för myndigheter, kommuner och regioner. Sedan 2025 gäller liknande krav också för många nätbutiker.",
-   "Kursen får besök av Omar, som har en synnedsättning. Han använder en skärmläsare som läser upp texten med talsyntes. Den är ett viktigt hjälpmedel för honom. Omar öppnar Elins sida, och skärmläsaren säger bara ”bild, bild, bild”. – Bilderna saknar alternativtext, säger han. Jag vet inte vad de visar.",
-   "Omar använder inte mus. Han navigerar med tangentbordet, men han kommer inte fram till knappen i formuläret. Saki förstår att hon har uteslutit honom utan att vilja det.",
-   "Lars visar också hur sidan ser ut för en person som är färgblind. Den gröna texten på den röda knappen syns nästan inte. Kontrasten är för låg. Filmen från kaféet behöver dessutom textning.",
-   "Saki läser riktlinjerna i WCAG och gör en lista. Hon skriver alternativtexter, ändrar färgerna och gör texten mer lättläst. Elin vill också ha en tillgänglighetsredogörelse på sidan. – Då kan kunderna se vad vi har gjort och vad vi ska göra bättre, säger hon."
+   "Tillgänglighet betyder att alla kan använda något, också den som har svårt att se, höra eller gå. För ett hus kan det handla om hissar och breda dörrar. För en webbplats handlar det om att sidorna ska gå att läsa och använda för alla, även personer med en funktionsnedsättning.",
+   "En person med synnedsättning ser dåligt eller inte alls. Många använder då ett hjälpmedel som kallas skärmläsare. Det är en app som läser upp texten på sidan med en röst. En skärmläsare kan inte se bilder. Därför ska varje viktig bild ha en alternativtext, en kort text som säger vad bilden visar.",
+   "Färgerna är också viktiga. Ljusgrå text på vit bakgrund är svår att läsa för många, särskilt för äldre personer. Det behövs en stark kontrast mellan texten och bakgrunden, till exempel svart text på vitt. Den som är färgblind har ofta svårt att skilja rött från grönt. Därför ska ett fel i ett formulär inte bara visas med röd färg, utan också med text.",
+   "Alla använder inte en mus. En del navigerar på sidan bara med tangentbordet, och andra med rösten. Därför ska man kunna nå varje knapp och varje länk utan mus, och rubrikerna ska ligga i en tydlig ordning.",
+   "En tillgänglig webbplats är bra för fler än man tror. Den som läser i mobilen i starkt solljus blir också hjälpt av en stark kontrast."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad säger skärmläsaren om bilderna på Elins sida?",
+    "promptSv": "Vad gör en skärmläsare?",
     "options": [
-     "Bara ”bild, bild, bild”",
-     "Vad bilderna visar",
-     "Ingenting alls",
-     "Vilka färger bilderna har"
+     "Gör bilderna större",
+     "Byter färg på sidan",
+     "Läser upp texten på sidan",
+     "Skriver alternativtexter"
     ],
-    "correctIndex": 0,
-    "explanationSv": "… skärmläsaren säger bara ”bild, bild, bild”.",
-    "explanationJa": "スクリーンリーダーは「{画像|がぞう}、{画像|がぞう}、{画像|がぞう}」としか{言|い}いません。"
+    "correctIndex": 2,
+    "explanationSv": "Det är en app som läser upp texten på sidan med en röst.",
+    "explanationJa": "スクリーンリーダーは、ページの{文字|もじ}を{音声|おんせい}で{読|よ}み{上|あ}げるアプリです。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Hur navigerar Omar?",
-    "options": [
-     "Med musen",
-     "Med tangentbordet",
-     "Med en pekskärm",
-     "Med en penna"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Han navigerar med tangentbordet …",
-    "explanationJa": "オマルはキーボードで{移動|いどう}します。"
+    "statementSv": "Ljusgrå text på vit bakgrund ger en stark kontrast.",
+    "correct": false,
+    "explanationSv": "Ljusgrå text på vit bakgrund är svår att läsa för många, särskilt för äldre personer.",
+    "explanationJa": "{白|しろ}い{背景|はいけい}に{薄|うす}い{灰色|はいいろ}の{文字|もじ}は、コントラストが{弱|よわ}く、{読|よ}みにくいです。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför syns texten på knappen nästan inte?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Han … på sidan med tangentbordet i stället för med musen.”",
     "options": [
-     "Texten är för liten",
-     "Knappen är dold",
-     "Sidan är för långsam",
-     "Kontrasten är för låg"
+     "kontrasterar",
+     "zoomar",
+     "centrerar",
+     "navigerar"
     ],
     "correctIndex": 3,
-    "explanationSv": "Kontrasten är för låg.",
-    "explanationJa": "コントラストが{低|ひく}すぎるからです。"
+    "explanationSv": "En del navigerar på sidan bara med tangentbordet, och andra med rösten.",
+    "explanationJa": "キーボードだけでページの{中|なか}を{移動|いどう}する{人|ひと}もいます。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Filmen från kaféet har redan textning.",
-    "correct": false,
-    "explanationSv": "Filmen från kaféet behöver dessutom textning.",
-    "explanationJa": "カフェの{動画|どうが}にはまだ{字幕|じまく}がありません。"
+    "focus": "inference",
+    "statementSv": "Om ett fel i ett formulär bara visas med röd färg kan en person som är färgblind missa det.",
+    "correct": true,
+    "explanationSv": "Den som är färgblind har ofta svårt att skilja rött från grönt.",
+    "explanationJa": "{色覚異常|しきかくいじょう}の{人|ひと}は{赤|あか}と{緑|みどり}の{区別|くべつ}がつきにくいので、{赤|あか}い{色|いろ}だけでは{間違|まちが}いに{気|き}づかないことがあります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Saki ville inte stänga ute Omar från sidan.",
-    "correct": true,
-    "explanationSv": "Saki förstår att hon har uteslutit honom utan att vilja det.",
-    "explanationJa": "サキはオマルを{締|し}め{出|だ}すつもりはありませんでした。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Lagen om tillgänglighet till digital offentlig service gäller sedan 2019. Den kräver att till exempel myndigheter, kommuner och regioner har tillgängliga webbplatser och en tillgänglighetsredogörelse.",
-    "source": "Lag (2018:1937) om tillgänglighet till digital offentlig service; Myndigheten för digital förvaltning (Digg)",
-    "checked": "2026-11-21",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Sedan den 28 juni 2025 gäller krav på tillgänglighet också för vissa privata digitala tjänster, till exempel e-handel.",
-    "source": "Lag (2023:254) om vissa produkters och tjänsters tillgänglighet",
-    "checked": "2026-11-21",
-    "recheck": "årligen"
-   },
-   {
-    "text": "WCAG är internationella riktlinjer för tillgänglighet på webben.",
-    "source": "W3C, Web Content Accessibility Guidelines (WCAG)",
-    "checked": "2026-11-21",
-    "recheck": "aldrig"
+    "promptSv": "Varför ska en viktig bild ha en alternativtext?",
+    "options": [
+     "Bilden blir snyggare",
+     "Sidan får bättre kontrast",
+     "En skärmläsare kan inte se bilder",
+     "Musen fungerar bättre"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "En skärmläsare kan inte se bilder.",
+    "explanationJa": "スクリーンリーダーは{画像|がぞう}を{見|み}ることができないので、{代替|だいたい}テキストで{内容|ないよう}を{伝|つた}えます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om webbplatser som alla ska kunna använda.",
+  "scenarioSv": "Ni pratar om hur webbplatser och appar kan fungera för alla.",
   "discussionPoints": [
-   "Vad kan göra en webbplats svår att använda?",
-   "Känner du någon som använder ett hjälpmedel för att läsa eller skriva?",
-   "Brukar du titta på filmer med textning? Varför?",
-   "Varför är det viktigt att myndigheternas webbplatser är tillgängliga?"
+   "Har du använt en skärmläsare eller låtit telefonen läsa upp en text? Hur var det?",
+   "Vilka webbplatser tycker du är svåra att läsa? Varför?",
+   "Vad gör man i Japan för att hus och stationer ska vara tillgängliga?",
+   "Vem har nytta av en tillgänglig webbplats, förutom personer med funktionsnedsättning?"
   ]
  },
  "standard": 2

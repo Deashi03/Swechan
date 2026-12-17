@@ -1,167 +1,147 @@
 {
  "id": "m.loopar-och-iteration",
- "contentVersion": 5,
- "updatedAt": "2026-12-03",
- "titleSv": "Loopar och iteration",
- "titleJa": "ループと{反復|はんぷく}",
- "descriptionSv": "Hur man beskriver upprepning i ett program: hur en loop fungerar och när den slutar, hur man håller reda på varven och hur man kan låta datorn ta över tråkiga uppgifter som upprepas.",
- "descriptionJa": "プログラムの{中|なか}の{繰|く}り{返|かえ}しを{説明|せつめい}する{方法|ほうほう}を{学|まな}びます。ループがどのように{動|うご}き、いつ{終|お}わるのか、{回数|かいすう}をどう{数|かぞ}えるのか、そして{繰|く}り{返|かえ}しの{多|おお}い{退屈|たいくつ}な{作業|さぎょう}をどうコンピューターに{任|まか}せるのかを{学|まな}びます。",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Sant, falskt och loopar",
+ "titleJa": "{真|しん}、{偽|ぎ}、ループ",
+ "descriptionSv": "Lär dig förklara hur datorn avgör om ett villkor är sant eller falskt och hur den gör samma sak om och om igen med en loop.",
+ "descriptionJa": "コンピューターが{条件|じょうけん}の{真偽|しんぎ}をどのように{決|き}めるか、そしてループで{同|おな}じことをどのようにくり{返|かえ}すかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A02-T01",
  "tags": [
   "programmering",
   "teknik",
-  "arbete"
+  "datorer"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
   "m.villkor-och-jamforelser"
  ],
  "related": [],
- "recommendedOrder": 3813,
+ "recommendedOrder": 3810.073,
  "words": [
+  {
+   "senseId": "s.i-så-fall.1",
+   "active": true
+  },
+  {
+   "senseId": "s.sann.1",
+   "active": true
+  },
+  {
+   "senseId": "s.falsk.1",
+   "active": true
+  },
+  {
+   "senseId": "s.sanningsvärde.1",
+   "active": true
+  },
+  {
+   "senseId": "s.logisk.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kontrollera.1",
+   "active": true
+  },
+  {
+   "senseId": "s.stämma.1",
+   "active": true
+  },
   {
    "senseId": "s.loop.2",
    "active": true
   },
   {
-   "senseId": "s.upprepa.1",
-   "active": true
-  },
-  {
    "senseId": "s.upprepning.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.iteration.2",
    "active": true
-  },
-  {
-   "senseId": "s.köra.3",
-   "active": true
-  },
-  {
-   "senseId": "s.räknare.2",
-   "active": true
-  },
-  {
-   "senseId": "s.öka.1",
-   "active": true
-  },
-  {
-   "senseId": "s.minska.1",
-   "active": false
-  },
-  {
-   "senseId": "s.så-länge.1",
-   "active": true
-  },
-  {
-   "senseId": "s.oändlig.1",
-   "active": true
-  },
-  {
-   "senseId": "s.avbryta.2",
-   "active": true
-  },
-  {
-   "senseId": "s.gå-igenom.2",
-   "active": true
-  },
-  {
-   "senseId": "s.hoppa-över.1",
-   "active": false
-  },
-  {
-   "senseId": "s.repetitiv.1",
-   "active": true
-  },
-  {
-   "senseId": "s.automatisera.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Hundra mejl på en minut",
+  "titleSv": "Sant, falskt och om igen",
   "paragraphs": [
-   "Kenji jobbar på ett lager. Varje fredag måste han skicka ett mejl till alla hundra kunder om vad de har beställt. Det tar tre timmar, och arbetet är mycket repetitivt.",
-   "På kursen lär sig Kenji om loopar. – En loop upprepar samma kod om och om igen, säger Sara. Datorn går igenom en lista och gör samma sak för varje namn. Ett varv i loopen kallas en iteration.",
-   "De skriver en loop med en räknare. Räknaren börjar på ett och ökar med ett i varje iteration. Loopen fortsätter så länge räknaren är mindre än eller lika med hundra. En räknare kan också minska, till exempel om loopen ska räkna från tio till noll. – Glöm inte att räknaren måste ändras, säger Sara. Annars blir loopen oändlig.",
-   "Omar glömmer det. När han kör sitt program, skriver datorn samma rad hela tiden och slutar aldrig. Omar måste avbryta programmet. – Nu förstår jag varför upprepning kan vara farlig, skrattar han.",
-   "Hemma bestämmer sig Kenji för att automatisera sina fredagar. Han skriver en loop som hoppar över kunder som inte har beställt något och skickar ett mejl till alla andra. Nästa fredag tar arbetet en minut i stället för tre timmar. Kenjis chef blir mycket glad."
+   "Datorn tänker inte som en människa, men den är mycket logisk. När koden kontrollerar ett villkor, till exempel x > 5, blir svaret alltid ett av två: sant eller falskt. Det kallas villkorets sanningsvärde.",
+   "Om x har värdet 8 är villkoret sant. I så fall gör datorn det som står i villkorssatsen. Om x har värdet 3 är villkoret falskt, och datorn gör något annat eller ingenting alls.",
+   "Ett vanligt fel är att skriva x > 5 när man menar större än eller lika med fem. Om x är exakt 5 blir villkoret då falskt. Datorn gör precis det som står, inte det som programmeraren tänkte. Därför måste man kontrollera att koden verkligen stämmer med det man vill.",
+   "Många uppgifter består av upprepning. Om ett mejl ska skickas till hundra kunder vill ingen skriva hundra kodrader. I stället använder man en loop. En loop är en del av koden som datorn gör om och om igen, så länge ett villkor är sant.",
+   "Varje gång datorn går igenom loopen kallas en iteration. Om loopen går igenom en lista med tio namn blir det tio iterationer. Om villkoret aldrig blir falskt slutar loopen aldrig. Då måste man stoppa den själv."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad måste Kenji göra varje fredag?",
+    "promptSv": "Vilka två svar kan ett villkor ha?",
     "options": [
-     "Räkna alla varor på lagret",
-     "Skicka ett mejl till alla kunder",
-     "Gå på kursen",
-     "Ringa till sin chef"
+     "Stort eller litet",
+     "Sant eller falskt",
+     "Snabbt eller långsamt",
+     "Ja eller kanske"
     ],
     "correctIndex": 1,
-    "explanationSv": "Varje fredag måste han skicka ett mejl till alla hundra kunder om vad de har beställt.",
-    "explanationJa": "{毎週|まいしゅう}{金曜日|きんようび}に、100{人|にん}の{客|きゃく}{全員|ぜんいん}にメールを{送|おく}らなければなりません。"
+    "explanationSv": "När koden kontrollerar ett villkor, till exempel x > 5, blir svaret alltid ett av två: sant eller falskt.",
+    "explanationJa": "{条件|じょうけん}の{答|こた}えはいつも「{真|しん}」か「{偽|ぎ}」のどちらかです。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "usage",
-    "promptSv": "Vad är en iteration?",
-    "options": [
-     "En lista med namn",
-     "Ett fel i programmet",
-     "Ett varv i loopen",
-     "En sorts dator"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Ett varv i loopen kallas en iteration.",
-    "explanationJa": "ループの{一回分|いっかいぶん}を「iteration」と{言|い}います。"
+    "focus": "detail",
+    "statementSv": "Om x har värdet 3 är villkoret x > 5 sant.",
+    "correct": false,
+    "explanationSv": "Om x har värdet 3 är villkoret falskt, och datorn gör något annat eller ingenting alls.",
+    "explanationJa": "xが3なら「x > 5」は{偽|ぎ}です。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför blev Omars loop oändlig?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”En loop går igenom en lista med tio namn. Det blir tio …”",
     "options": [
-     "Han glömde att räknaren måste ändras",
-     "Datorn var för gammal",
-     "Listan var för lång",
-     "Sara stängde av datorn"
+     "sanningsvärden",
+     "villkor",
+     "iterationer",
+     "loopar"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Glöm inte att räknaren måste ändras, säger Sara. Annars blir loopen oändlig.",
-    "explanationJa": "カウンターを{変|か}えるのを{忘|わす}れたので、ループが{終|お}わらなくなりました。"
+    "correctIndex": 2,
+    "explanationSv": "Om loopen går igenom en lista med tio namn blir det tio iterationer.",
+    "explanationJa": "10{人|にん}の{名前|なまえ}のリストを{処理|しょり}すると、{反復|はんぷく}は10{回|かい}になります。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Kenjis program skickar mejl till alla kunder, också till dem som inte har beställt något.",
-    "correct": false,
-    "explanationSv": "Han skriver en loop som hoppar över kunder som inte har beställt något och skickar ett mejl till alla andra.",
-    "explanationJa": "{何|なに}も{注文|ちゅうもん}していない{客|きゃく}はとばします。"
+    "focus": "inference",
+    "statementSv": "Med villkoret x > 5 gör datorn ingenting särskilt när x är exakt 5.",
+    "correct": true,
+    "explanationSv": "Om x är exakt 5 blir villkoret då falskt.",
+    "explanationJa": "xがちょうど5なら「x > 5」は{偽|ぎ}なので、{条件文|じょうけんぶん}の{中|なか}の{処理|しょり}は{実行|じっこう}されません。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Kenji sparar mycket tid tack vare loopen.",
-    "correct": true,
-    "explanationSv": "Nästa fredag tar arbetet en minut i stället för tre timmar.",
-    "explanationJa": "3{時間|じかん}かかっていた{作業|さぎょう}が1{分|ぷん}で{終|お}わります。"
+    "promptSv": "Varför kan en loop fortsätta för alltid?",
+    "options": [
+     "Listan har tio namn",
+     "Datorn är logisk",
+     "Villkoret är falskt från början",
+     "Villkoret blir aldrig falskt"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Om villkoret aldrig blir falskt slutar loopen aldrig.",
+    "explanationJa": "{条件|じょうけん}がいつまでも{偽|ぎ}にならないと、ループは{終|お}わりません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om upprepning och om att låta datorer ta över arbete.",
+  "scenarioSv": "Ni pratar om hur en dator tänker och om saker som ni gör om och om igen i vardagen.",
   "discussionPoints": [
-   "Vilka repetitiva uppgifter gör du hemma eller på jobbet?",
-   "Vad skulle du vilja automatisera i din vardag?",
-   "Finns det något som du gör om och om igen tills det blir rätt?",
-   "Tror du att många jobb kommer att automatiseras? Vilka?"
+   "Vilka uppgifter i ditt liv är bara upprepning? Skulle en dator kunna göra dem?",
+   "Ge ett exempel på ett villkor från vardagen: om … i så fall …",
+   "Är en dator smartare än en människa eftersom den är logisk? Varför eller varför inte?",
+   "Hur kontrollerar du att ditt eget arbete stämmer?"
   ]
  },
  "standard": 2
