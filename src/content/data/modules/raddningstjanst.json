@@ -1,17 +1,18 @@
 {
  "id": "m.raddningstjanst",
  "contentVersion": 7,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-17",
  "titleSv": "Räddningstjänst",
- "titleJa": "{消防|しょうぼう}・{救助|きゅうじょ}",
- "descriptionSv": "Lär dig vad räddningstjänsten gör vid en brand eller en olycka, hur man tar sig ut ur ett hus som brinner och hur man förbereder sig för en kris.",
- "descriptionJa": "{火事|かじ}や{事故|じこ}のときに{消防|しょうぼう}・{救助|きゅうじょ}{隊|たい}が{何|なに}をするのか、{火事|かじ}の{建物|たてもの}からどうやって{外|そと}に{出|で}るのか、そして{危機|きき}にどう{備|そな}えるのかを{学|まな}びます。",
+ "titleJa": "{消防|しょうぼう}・{救助|きゅうじょ}サービス",
+ "descriptionSv": "Lär dig förstå information om brand och säkerhet från kommunen och vad du ska göra när sirenerna går.",
+ "descriptionJa": "{自治体|じちたい}からの{火事|かじ}や{安全|あんぜん}についての{情報|じょうほう}を{理解|りかい}し、サイレンが{鳴|な}ったときにどうすればいいかがわかるようになります。",
  "categoryId": "R03-A05-T03",
  "tags": [
-  "samhällsservice",
-  "räddning"
+  "samhälle",
+  "räddningstjänst",
+  "säkerhet"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [],
  "related": [],
  "recommendedOrder": 1700.7031,
@@ -58,119 +59,87 @@
   }
  ],
  "reading": {
-  "titleSv": "En natt med blåljus",
+  "titleSv": "Nyheter om säkerhet från kommunen",
   "paragraphs": [
-   "En natt börjar det brinna i en lägenhet i Gävle. En granne ringer 112, och efter åtta minuter är räddningstjänsten på plats. Utryckningen går snabbt, för det är inte långt att köra.",
-   "Två rökdykare går in i huset och hittar en äldre man. De andra drar fram en brandslang och börjar släcka. Polisen hjälper till att evakuera alla som bor i huset.",
-   "Branden är släckt efter en timme, och ingen har skadat sig. – Vi hade en brandövning i höstas, så alla visste var utrymningsvägen och nödutgången fanns, säger en granne. Hela räddningsinsatsen tar fyra timmar.",
-   "På sommaren är det ofta stor brandrisk i skogen. Efter flera veckor utan regn blir det eldningsförbud i hela länet. Ändå börjar en skogsbrand nära en sjö. Röken är tjock, och det kommer ett VMA på radion: alla ska stänga fönstren och stanna inne.",
-   "Den första måndagen som inte är en helgdag i mars, juni, september och december testar man Hesa Fredrik klockan tre. Då kan man tänka på sin egen krisberedskap: har jag vatten, mat och en radio hemma?"
+   "Hej alla som bor i kommunen! Här kommer höstens nyheter från vår medborgarservice. Har du frågor kan du alltid ringa oss eller komma förbi.",
+   "Förra månaden brann det i ett flerbostadshus i centrum. Räddningsinsatsen tog fyra timmar. Två rökdykare gick in i huset och hjälpte en äldre man ut. Ingen blev skadad. Men trapphuset var fullt av cyklar, och det gjorde arbetet svårare. Kom ihåg att trapphuset är en utrymningsväg!",
+   "Nästa vecka har skolorna och biblioteket brandövning. Titta gärna var närmaste nödutgång är nästa gång du är i en offentlig byggnad.",
+   "Sommaren var torr, och det var eldningsförbud i flera veckor. Tack till alla som inte grillade i skogen!",
+   "Hesa Fredrik testas fyra gånger om året, klockan tre på eftermiddagen. Hör du sirenen en annan gång är det på riktigt. Gå då inomhus, stäng fönstren och lyssna på radio. Där kommer ett VMA som berättar vad som har hänt. Tänk också på din krisberedskap: har du vatten, mat och en radio som går på batteri hemma?"
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur lång tid tar det innan räddningstjänsten är på plats?",
+    "promptSv": "Hur länge pågick räddningsinsatsen i centrum?",
     "options": [
-     "Åtta minuter",
-     "En timme",
      "Fyra timmar",
-     "Två minuter"
+     "En hel natt",
+     "Två dagar",
+     "En halvtimme"
     ],
     "correctIndex": 0,
-    "explanationSv": "… efter åtta minuter är räddningstjänsten på plats.",
-    "explanationJa": "{八分後|はっぷんご}に{到着|とうちゃく}します。"
+    "explanationSv": "Räddningsinsatsen tog fyra timmar.",
+    "explanationJa": "{救助|きゅうじょ}・{消火活動|しょうかかつどう}は4{時間|じかん}かかりました。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad gör rökdykarna?",
-    "options": [
-     "De ringer 112",
-     "De går in i huset och hittar en äldre man",
-     "De kör alla till sjukhuset",
-     "De testar sirenerna"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Två rökdykare går in i huset och hittar en äldre man.",
-    "explanationJa": "{二人|ふたり}の{消防士|しょうぼうし}が{建物|たてもの}に{入|はい}り、{高齢|こうれい}の{男性|だんせい}を{見|み}つけます。"
+    "focus": "inference",
+    "statementSv": "Cyklarna i trapphuset gjorde det svårare för rökdykarna.",
+    "correct": true,
+    "explanationSv": "Men trapphuset var fullt av cyklar, och det gjorde arbetet svårare.",
+    "explanationJa": "{階段|かいだん}に{自転車|じてんしゃ}がたくさんあったので、{消防士|しょうぼうし}の{活動|かつどう}が{難|むずか}しくなりました。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför visste alla grannar var utrymningsvägen fanns?",
+    "focus": "usage",
+    "promptSv": "Vad ska man göra om man hör Hesa Fredrik vid en annan tid än testet?",
     "options": [
-     "De hade läst om det i tidningen",
-     "Polisen visade vägen",
-     "De hade haft en brandövning",
-     "Det står på dörren"
+     "Gå ut på gatan.",
+     "Gå inomhus och lyssna på radio.",
+     "Ringa kommunen.",
+     "Öppna alla fönster."
     ],
-    "correctIndex": 2,
-    "explanationSv": "Vi hade en brandövning i höstas …",
-    "explanationJa": "{去年|きょねん}の{秋|あき}に{避難訓練|ひなんくんれん}があったからです。"
+    "correctIndex": 1,
+    "explanationSv": "Gå då inomhus, stäng fönstren och lyssna på radio.",
+    "explanationJa": "テスト{以外|いがい}のときにサイレンが{鳴|な}ったら、{屋内|おくない}に{入|はい}り、{窓|まど}を{閉|し}めてラジオを{聞|き}きます。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "När det kom ett VMA skulle alla gå ut och titta på röken.",
+    "statementSv": "Det var eldningsförbud hela vintern.",
     "correct": false,
-    "explanationSv": "… alla ska stänga fönstren och stanna inne.",
-    "explanationJa": "{窓|まど}を{閉|し}めて{屋内|おくない}にいなければなりません。"
+    "explanationSv": "Sommaren var torr, och det var eldningsförbud i flera veckor.",
+    "explanationJa": "たき{火|び}が{禁止|きんし}されたのは{冬|ふゆ}ではなく、{乾燥|かんそう}した{夏|なつ}の{数週間|すうしゅうかん}です。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Det var eldningsförbud eftersom det inte hade regnat på länge.",
-    "correct": true,
-    "explanationSv": "Efter flera veckor utan regn blir det eldningsförbud i hela länet.",
-    "explanationJa": "{何週間|なんしゅうかん}も{雨|あめ}が{降|ふ}らなかったからです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Utomhuslarmet Hesa Fredrik testas klockan 15.00 den första helgfria måndagen i mars, juni, september och december.",
-    "source": "Myndigheten för civilt försvar (tidigare MSB)",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Vid ett VMA (viktigt meddelande till allmänheten) ska man gå inomhus, stänga fönster, dörrar och ventilation och lyssna på Sveriges Radio P4.",
-    "source": "Myndigheten för civilt försvar; Krisinformation.se",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Myndigheterna råder alla hushåll att kunna klara sig själva i minst en vecka vid en kris.",
-    "source": "Broschyren Om krisen eller kriget kommer (Myndigheten för civilt försvar)",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Kommunen eller länsstyrelsen kan besluta om eldningsförbud när brandrisken är stor.",
-    "source": "Förordning (2003:789) om skydd mot olyckor; länsstyrelserna",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Sommaren 2018 var det många och stora skogsbränder i Sverige.",
-    "source": "Myndigheten för civilt försvar (tidigare MSB)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "focus": "detail",
+    "promptSv": "Vad hör till krisberedskap enligt texten?",
+    "options": [
+     "Vatten, mat och en radio som går på batteri",
+     "En cykel i trapphuset",
+     "En grill i skogen",
+     "Ett bokmärke för kommunens webbplats"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Tänk också på din krisberedskap: har du vatten, mat och en radio som går på batteri hemma?",
+    "explanationJa": "{危機|きき}への{備|そな}えとして、{水|みず}、{食料|しょくりょう}、{電池式|でんちしき}のラジオを{家|いえ}に{用意|ようい}しておくとよいと{書|か}いてあります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om brand, olyckor och om att vara beredd på en kris.",
+  "scenarioSv": "Du pratar med en granne om brand och säkerhet där ni bor.",
   "discussionPoints": [
+   "Vet du var utrymningsvägarna finns där du bor och arbetar?",
    "Har du varit med om en brandövning? Hur gick det till?",
-   "Vet du var utrymningsvägen finns där du bor eller arbetar?",
-   "Vad har du hemma för din krisberedskap?",
-   "Hur varnar man människor för fara i Japan?"
+   "Vad har du hemma om elen försvinner i flera dagar?",
+   "Hur varnar man människor för en stor fara i Japan?"
   ]
  },
  "standard": 2

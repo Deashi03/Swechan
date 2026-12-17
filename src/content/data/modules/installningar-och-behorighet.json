@@ -1,18 +1,21 @@
 {
  "id": "m.installningar-och-behorighet",
  "contentVersion": 10,
- "updatedAt": "2026-12-13",
- "titleSv": "Inställningar och behörighet",
- "titleJa": "{設定|せってい}と{権限|けんげん}",
- "descriptionSv": "Hur man ställer in en mobil eller en dator så att den passar en själv: konto och inloggning, skärm och ljud, vilka appar som får se var man är, och vem som får ändra något på datorn.",
- "descriptionJa": "スマホやパソコンを{自分|じぶん}に{合|あ}うように{設定|せってい}する{方法|ほうほう}を{学|まな}びます。アカウントとログイン、{画面|がめん}と{音|おと}、どのアプリに{位置|いち}を{知|し}らせるか、そしてパソコンの{設定|せってい}を{変|か}えられるのは{誰|だれ}か、ということです。",
+ "updatedAt": "2026-12-17",
+ "titleSv": "Datorn, mobilen och bolånet",
+ "titleJa": "パソコン、スマホと{住宅|じゅうたく}ローン",
+ "descriptionSv": "Lär dig prata om tekniska problem med dator och mobil, och förstå vad banken säger om att betala tillbaka ett bolån.",
+ "descriptionJa": "パソコンやスマートフォンのトラブルについて{話|はな}し、{住宅|じゅうたく}ローンの{返済|へんさい}について{銀行|ぎんこう}の{説明|せつめい}を{理解|りかい}できるようになります。",
  "categoryId": "R07-A01-T02",
  "tags": [
-  "teknik",
-  "datorer"
+  "vardag",
+  "dator",
+  "bolån"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.webblasare-och-flikar"
+ ],
  "related": [],
  "recommendedOrder": 3710.7014,
  "words": [
@@ -58,87 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Karins nya mobil",
+  "titleSv": "En vecka med ny lägenhet",
   "paragraphs": [
-   "Saki har köpt en ny mobil till sin svärmor Karin, som är 78 år. Tillsammans går de igenom alla inställningar. Först skapar de ett användarkonto med Karins mejladress och ett starkt lösenord.",
-   "Karin tycker att texten är svår att läsa. Saki höjer ljusstyrkan och gör texten större. Hon visar också mörkt läge, men det tycker Karin inte om. Sedan ställer de in volymen, så att Karin hör när någon ringer.",
-   "Många appar frågar om behörighet att använda kameran eller platstjänster. – Ge bara behörighet till appar som verkligen behöver det, säger Saki. Kartappen får använda platstjänsterna, men inte spelet. Hon stänger av notiser från appar som Karin inte behöver.",
-   "På låsskärmen syns klockan och en bild på Karins barnbarn. När Karin ska logga in i banken använder hon BankID. Saki visar också flygplansläget, som Karin kan aktivera när hon flyger till sin syster i Spanien.",
-   "På kvällen hjälper Saki sin son med hans dator. Han vill installera ett spel, men han har inte behörighet. Det är Saki som är administratör på datorn. Hon skriver sitt lösenord och loggar ut efteråt, så att sonen inte kan ändra något mer."
+   "Kenji och Sara har köpt en lägenhet i Uppsala. Den första veckan har de mycket att göra, både med flytten och med banken.",
+   "Kenji jobbar hemma två dagar i veckan. Han ansluter sin bärbara dator till en dockningsstation på skrivbordet. Då kan han använda en stor skärm, för datorn själv har bara två portar. Mobilen laddar han med en USB-kabel.",
+   "Saras gamla stationära dator startar inte alls. – Det är nog nätaggregatet, säger Kenji. I en butik erbjuder de en ny dator med räntefri delbetalning. – Vi läser villkoren först, säger Sara.",
+   "Innan Sara lämnar in den gamla datorn sparar hon sina bilder. Sedan tar hon bort gamla filer och tömmer papperskorgen.",
+   "På eftermiddagen ska de träffa en rådgivare på banken. Kenji slår på platstjänsten i mobilen, så att kartappen hittar vägen till kontoret. Där förklarar rådgivaren amorteringskravet. Eftersom lånet är mer än hälften av lägenhetens värde, måste de betala tillbaka en del av det varje år. – Amorteringen gör skulden mindre, säger hon. Räntan är priset för att låna."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad gör Saki och Karin först?",
+    "promptSv": "Varför använder Kenji en dockningsstation?",
     "options": [
-     "De skapar ett användarkonto",
-     "De höjer ljusstyrkan",
-     "De aktiverar flygplansläget",
-     "De stänger av notiser"
+     "Datorn startar inte.",
+     "Datorn har bara två portar.",
+     "Mobilen behöver laddas.",
+     "Han vill hitta vägen till banken."
     ],
-    "correctIndex": 0,
-    "explanationSv": "Först skapar de ett användarkonto med Karins mejladress och ett starkt lösenord.",
-    "explanationJa": "{最初|さいしょ}にユーザーアカウントを{作|つく}ります。"
+    "correctIndex": 1,
+    "explanationSv": "Då kan han använda en stor skärm, för datorn själv har bara två portar.",
+    "explanationJa": "パソコン{自体|じたい}にはポートが{二|ふた}つしかないので、ドッキングステーションを{使|つか}うと{大|おお}きな{画面|がめん}が{使|つか}えます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför höjer Saki ljusstyrkan?",
-    "options": [
-     "Karin tycker att texten är svår att läsa",
-     "Karin vill ha mörkt läge",
-     "Mobilen är för varm",
-     "Karin hör inte när någon ringer"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Karin tycker att texten är svår att läsa. Saki höjer ljusstyrkan och gör texten större.",
-    "explanationJa": "カリンが{文字|もじ}を{読|よ}みにくいと{感|かん}じているからです。"
+    "focus": "inference",
+    "statementSv": "Sara vill veta mer innan hon köper en ny dator.",
+    "correct": true,
+    "explanationSv": "– Vi läser villkoren först, säger Sara.",
+    "explanationJa": "サラは「まず{条件|じょうけん}を{読|よ}もう」と{言|い}っているので、{買|か}う{前|まえ}によく{知|し}りたいのだとわかります。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vilken app får använda platstjänsterna?",
+    "focus": "usage",
+    "promptSv": "Vad gör man för att ta bort filer helt från datorn?",
     "options": [
-     "Kartappen",
-     "Spelet",
-     "Alla appar",
-     "Ingen app alls"
+     "Man tömmer papperskorgen.",
+     "Man laddar mobilen.",
+     "Man slår på platstjänsten.",
+     "Man byter nätaggregat."
     ],
     "correctIndex": 0,
-    "explanationSv": "Kartappen får använda platstjänsterna, men inte spelet.",
-    "explanationJa": "{地図|ちず}アプリだけが{位置情報|いちじょうほう}サービスを{使|つか}えます。"
+    "explanationSv": "Sedan tar hon bort gamla filer och tömmer papperskorgen.",
+    "explanationJa": "ファイルを{消|け}したあと、ごみ{箱|ばこ}を{空|から}にすると{完全|かんぜん}に{消|き}えます。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Karin tycker om mörkt läge.",
+    "statementSv": "Kenji använder kartappen för att hitta en butik.",
     "correct": false,
-    "explanationSv": "Hon visar också mörkt läge, men det tycker Karin inte om.",
-    "explanationJa": "カリンはダークモードが{好|す}きではありません。"
+    "explanationSv": "Kenji slår på platstjänsten i mobilen, så att kartappen hittar vägen till kontoret.",
+    "explanationJa": "ケンジが{地図|ちず}アプリで{探|さが}しているのは、{店|みせ}ではなく{銀行|ぎんこう}の{事務所|じむしょ}への{道|みち}です。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Sakis son kan inte installera spelet utan hennes lösenord.",
-    "correct": true,
-    "explanationSv": "Han vill installera ett spel, men han har inte behörighet. Det är Saki som är administratör på datorn.",
-    "explanationJa": "{管理者|かんりしゃ}はサキなので、{息子|むすこ}は{一人|ひとり}ではインストールできません。"
+    "focus": "detail",
+    "promptSv": "Vad gör amorteringen enligt rådgivaren?",
+    "options": [
+     "Den är priset för att låna.",
+     "Den gör lägenheten dyrare.",
+     "Den gör skulden mindre.",
+     "Den är räntefri."
+    ],
+    "correctIndex": 2,
+    "explanationSv": "– Amorteringen gör skulden mindre, säger hon.",
+    "explanationJa": "アドバイザーによると、{元金返済|がんきんへんさい}によって{借金|しゃっきん}が{減|へ}ります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om inställningar i mobilen och datorn.",
+  "scenarioSv": "Du har flyttat och pratar med en vän om dator, mobil och lån.",
   "discussionPoints": [
-   "Använder du mörkt läge eller ljust läge? Varför?",
-   "Vilka appar får använda dina platstjänster?",
-   "Har du många notiser i mobilen, eller har du stängt av dem?",
-   "Vem är administratör på datorn hemma hos dig?"
+   "Vad gör du när datorn plötsligt inte startar?",
+   "Har du platstjänster på i mobilen? När behöver du dem?",
+   "Vad tycker du om erbjudanden med räntefri delbetalning?",
+   "Hur fungerar bolån och amortering i Japan jämfört med Sverige?"
   ]
  },
  "standard": 2
