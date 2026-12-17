@@ -1,18 +1,21 @@
 {
  "id": "m.ateruppratta-fortroende",
  "contentVersion": 7,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-17",
  "titleSv": "Återupprätta förtroende",
- "titleJa": "{信頼|しんらい}を{回復|かいふく}する",
- "descriptionSv": "Lär dig prata om förtroende som har gått sönder och om hur man bygger upp det igen: med ärlighet, handling i stället för tomma ord, och en nystart.",
- "descriptionJa": "{壊|こわ}れた{信頼|しんらい}と、それをもう{一度|いちど}{築|きず}き{直|なお}す{方法|ほうほう}について{話|はな}せるようになります。{正直|しょうじき}さ、{口先|くちさき}だけでない{行動|こうどう}、そして{再出発|さいしゅっぱつ}について{学|まな}びます。",
+ "titleJa": "{信頼|しんらい}を{取|と}り{戻|もど}す",
+ "descriptionSv": "Lär dig prata om hur förtroende går sönder och hur man kan få det tillbaka genom att visa i handling att man har ändrat sig.",
+ "descriptionJa": "{信頼|しんらい}がどう{崩|くず}れるか、そして{変|か}わったことを{行動|こうどう}で{示|しめ}して{信頼|しんらい}を{取|と}り{戻|もど}す{方法|ほうほう}について{話|はな}せるようになります。",
  "categoryId": "R02-A05-T04",
  "tags": [
+  "vardag",
   "konflikt",
   "kommunikation"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.avboja-vanligt"
+ ],
  "related": [],
  "recommendedOrder": 1100.6177,
  "words": [
@@ -61,26 +64,26 @@
   "titleSv": "En andra chans",
   "paragraphs": [
    "I våras lovade Johan att göra sin del av ett stort projekt. Men han gjorde det inte, och han ljög för gruppen om det. När sanningen kom fram raserade lögnen allt förtroende. Kollegorna kände misstro mot honom.",
-   "Förtroende är skört. Det tar lång tid att bygga upp, men det kan försvinna på en dag. Johan ville vinna tillbaka kollegornas förtroende, men hur?",
-   "Det första Johan gjorde var att räcka ut handen. Han bad om förlåtelse och lovade att bli bättre. Men chefen sa: – Om du inte ändrar något är det bara tomma ord. Du måste visa i handling att du har förändrats.",
+   "Förtroende går lätt sönder. Det tar lång tid att bygga upp, men det kan försvinna på en dag. Johan ville vinna tillbaka kollegornas förtroende, men hur?",
+   "Det första Johan gjorde var att räcka ut handen. Han bad om förlåtelse och lovade att bli bättre. Men chefen spände ögonen i honom. – Om du inte ändrar något är det bara tomma ord, sa hon. Du måste visa i handling att du har förändrats.",
    "Johan fick en andra chans, lite på prov. Han var konsekvent: han gjorde alltid det han hade lovat, och han berättade direkt när något gick fel. Den öppenheten gjorde att hans trovärdighet växte.",
-   "Efter ett halvår kunde gruppen gräva ner stridsyxan. Det blev en nystart för gruppen. Aiko tänkte att det går att återupprätta förtroende, men det kräver tid. Nu kan alla gå vidare."
+   "Efter ett halvår kunde gruppen gräva ner stridsyxan. Det blev en nystart för gruppen. Hans kollega Kenji tänkte att det går att återupprätta förtroende, men det kräver tid. Nu kan alla gå vidare."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför kände kollegorna misstro mot Johan?",
     "options": [
-     "Han kom alltid för sent",
-     "Han hade ljugit om projektet",
-     "Han var ny på jobbet",
-     "Han pratade för mycket"
+     "Han kom alltid för sent.",
+     "Han hade ljugit om projektet.",
+     "Han var ny på jobbet.",
+     "Han pratade för mycket."
     ],
     "correctIndex": 1,
-    "explanationSv": "… han ljög för gruppen om det.",
-    "explanationJa": "プロジェクトのことでうそをついたからです。"
+    "explanationSv": "Men han gjorde det inte, och han ljög för gruppen om det.",
+    "explanationJa": "ヨハンがプロジェクトのことでグループにうそをついたからです。"
    },
    {
     "kind": "choice",
@@ -109,8 +112,8 @@
      "Tysta ord"
     ],
     "correctIndex": 2,
-    "explanationSv": "Om du inte ändrar något är det bara tomma ord.",
-    "explanationJa": "{行動|こうどう}がともなわない{約束|やくそく}のことです。"
+    "explanationSv": "– Om du inte ändrar något är det bara tomma ord, sa hon.",
+    "explanationJa": "{行動|こうどう}がともなわない、{口先|くちさき}だけの{約束|やくそく}のことです。"
    },
    {
     "kind": "truefalse",
@@ -118,8 +121,8 @@
     "focus": "detail",
     "statementSv": "Johan berättade direkt när något gick fel.",
     "correct": true,
-    "explanationSv": "… han berättade direkt när något gick fel.",
-    "explanationJa": "すぐに{報告|ほうこく}しました。"
+    "explanationSv": "Han var konsekvent: han gjorde alltid det han hade lovat, och han berättade direkt när något gick fel.",
+    "explanationJa": "ヨハンは{何|なに}かがうまくいかないと、すぐに{報告|ほうこく}しました。"
    },
    {
     "kind": "truefalse",
@@ -127,8 +130,8 @@
     "focus": "inference",
     "statementSv": "Det gick snabbt att återupprätta förtroendet.",
     "correct": false,
-    "explanationSv": "Efter ett halvår … det kräver tid.",
-    "explanationJa": "{半年|はんとし}かかりました。"
+    "explanationSv": "Efter ett halvår kunde gruppen gräva ner stridsyxan.",
+    "explanationJa": "{仲直|なかなお}りできるまでに{半年|はんとし}かかりました。"
    }
   ]
  },
