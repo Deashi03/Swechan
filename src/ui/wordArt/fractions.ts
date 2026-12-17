@@ -7,7 +7,7 @@
  * increase/decrease) share one layout where only the marked part differs. A grey reference shows what the
  * word is not. Digits and maths signs only (+ − × ÷ = ≈ < > % π); no words, no letters, no brands.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, waIn, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, waIn, type Svg } from './kit';
 import { HL, T, mini } from './people';
 import { greyed } from './blindFix';
 import { clock } from './time';
@@ -89,8 +89,8 @@ export const FRACTION_MOTIFS: Record<string, Svg> = {
   // ── 3113 Jämföra bråk ────────────────────────────────────────────
   'brak.gemensam-nämnare': all(frac(22, 34, '1', '2', 18), arrow(36, 38, 48, 38, C.grey, 2), frac(64, 34, '3', '6', 18, [C.ink, C.ink, HL]),
     frac(22, 84, '1', '3', 18), arrow(36, 88, 48, 88, C.grey, 2), frac(64, 84, '2', '6', 18, [C.ink, C.ink, HL]), ring(64, 49, 10), ring(64, 99, 10), path('M76 50 C96 52 96 96 76 98', 'none', HL, 2.4), T(104, 78, '=', 18, HL)),
-  'brak.förkorta.2': all(frac(28, 34, '6', '8', 24), arrow(46, 38, 72, 38, HL, 3), T(59, 30, '÷2', 12, HL), frac(92, 34, '3', '4', 24, [HL, HL, HL]), pie(28, 88, 18, 8, [0, 1, 2, 3, 4, 5]), T(60, 94, '=', 18), pie(92, 88, 18, 4, [0, 1, 2])),
-  'brak.förlänga.2': all(frac(28, 34, '3', '4', 24), arrow(46, 38, 72, 38, HL, 3), T(59, 30, '×2', 12, HL), frac(92, 34, '6', '8', 24, [HL, HL, HL]), pie(28, 88, 18, 4, [0, 1, 2]), T(60, 94, '=', 18), pie(92, 88, 18, 8, [0, 1, 2, 3, 4, 5])),
+  'brak.förkorta.2': all(frac(28, 34, '6', '8', 24), waIn('brak-forkorta-2', -10, 0, arrow(46, 38, 72, 38, HL, 3), T(59, 30, '÷2', 12, HL)), moving('brak-forkorta-2-res', '0%,35%{opacity:.15}65%,100%{opacity:1}', { dur: 2.6 }, frac(92, 34, '3', '4', 24, [HL, HL, HL])), pie(28, 88, 18, 8, [0, 1, 2, 3, 4, 5]), T(60, 94, '=', 18), moving('brak-forkorta-2-pie', '0%,35%{opacity:.15}65%,100%{opacity:1}', { dur: 2.6 }, pie(92, 88, 18, 4, [0, 1, 2]))),
+  'brak.förlänga.2': all(frac(28, 34, '3', '4', 24), waIn('brak-forlanga-2', -10, 0, arrow(46, 38, 72, 38, HL, 3), T(59, 30, '×2', 12, HL)), moving('brak-forlanga-2-res', '0%,35%{opacity:.15}65%,100%{opacity:1}', { dur: 2.6 }, frac(92, 34, '6', '8', 24, [HL, HL, HL])), pie(28, 88, 18, 4, [0, 1, 2]), T(60, 94, '=', 18), moving('brak-forlanga-2-pie', '0%,35%{opacity:.15}65%,100%{opacity:1}', { dur: 2.6 }, pie(92, 88, 18, 8, [0, 1, 2, 3, 4, 5]))),
   'brak.i-enklaste-form': all(greyed(frac(16, 50, '8', '16', 14), frac(42, 50, '4', '8', 14), frac(64, 50, '2', '4', 14)), line('M27 54 L32 54 M52 54 L56 54 M72 54 L78 54', C.grey, 1.4), frac(96, 50, '1', '2', 26, [HL, HL, HL]), box(82, 24, 28, 56), ok(96, 98, 9)),
   'brak.tårtbit': all(ground, greyed(cakeSide(36, 72, 48)), plate(70, 98, 34), path('M44 92 L96 80 L96 94 L44 94 Z', '#f6dcb0', C.ink, 1.8), path('M44 92 L96 80 L96 74 L44 86 Z', C.white, C.ink, 1.6), line('M50 93.5 L96 88', '#e89aaa', 2), circle(86, 72, 4, '#d64545', C.ink, 1), path('M86 68 l2 -3', 'none', GREEN, 1.6)),
   // ── 3114 Decimalform ─────────────────────────────────────────────
@@ -120,5 +120,5 @@ export const FRACTION_MOTIFS: Record<string, Svg> = {
   'brak.ökning': all(ground, ...range(3).map((i) => g(`translate(${14 + i * 12} 100)`, mini(0, 0, C.grey2))), arrow(50, 92, 62, 92, C.grey, 2.4), ...range(6).map((i) => g(`translate(${72 + (i % 3) * 14} ${i < 3 ? 100 : 76})`, mini(0, 0, C.orange))), arrow(60, 60, 60, 16, HL, 5)),
   'brak.minskning': all(ground, ...range(6).map((i) => g(`translate(${14 + (i % 3) * 14} ${i < 3 ? 100 : 76})`, mini(0, 0, C.grey2))), arrow(56, 92, 68, 92, C.grey, 2.4), ...range(3).map((i) => g(`translate(${80 + i * 12} 100)`, mini(0, 0, C.orange))), arrow(60, 16, 60, 60, HL, 5)),
   'brak.förändringsfaktor': all(T(22, 56, '100', 18), T(44, 56, '×', 18), T(70, 56, '1,05', 18, HL), ring(70, 50, 18), T(60, 96, '= 105', 20)),
-  'brak.prissänkning': all(tagShape(56, 40, 84, 34), T(48, 48, '800', 22, C.grey), line('M28 38 L70 48', '#d64545', 3), tagShape(56, 88, 84, 34, '#fbe1d6'), T(48, 96, '600', 22, HL), arrow(104, 46, 104, 80, HL, 3.4)),
+  'brak.prissänkning': all(tagShape(56, 40, 84, 34), T(48, 48, '800', 22, C.grey), line('M28 38 L70 48', '#d64545', 3), moving('brak-prissankning-ny', '0%,35%{opacity:.15}65%,100%{opacity:1}', { dur: 2.6 }, tagShape(56, 88, 84, 34, '#fbe1d6'), T(48, 96, '600', 22, HL)), waIn('brak-prissankning', 0, -12, arrow(104, 46, 104, 80, HL, 3.4))),
 };
