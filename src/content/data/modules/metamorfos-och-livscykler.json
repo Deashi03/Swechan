@@ -1,7 +1,7 @@
 {
  "id": "m.metamorfos-och-livscykler",
  "contentVersion": 10,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-17",
  "titleSv": "Metamorfos och livscykler",
  "titleJa": "{変態|へんたい}とライフサイクル",
  "descriptionSv": "Lär dig beskriva insekternas livscykler och förklara skillnaden mellan fullständig och ofullständig förvandling.",
@@ -13,7 +13,9 @@
   "insekter"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.salamandrar"
+ ],
  "related": [],
  "recommendedOrder": 2700.7201,
  "words": [
@@ -61,11 +63,12 @@
  "reading": {
   "titleSv": "Från ägg till fjäril",
   "paragraphs": [
-   "Klass 9B har ett projekt om insekternas livscykel. Läraren Johan har några små larver i en låda med nät. De ska bli fjärilar. Johan förklarar att många insekter går igenom fyra stadier: ägg, larv, puppa och fullbildad insekt. Det kallas fullständig förvandling.",
-   "Först lägger fjärilen ägg på ett blad. När ett ägg är kläckt kommer en liten larv ut. Larverna äter nästan hela tiden och växer snabbt. Efter några veckor slutar de äta och förpuppar sig. Vissa larver, till exempel larverna hos många nattfjärilar, spinner en kokong runt sig först.",
-   "Inne i puppan händer något fantastiskt. Larvens kropp byggs om till en fjäril. Den här stora förändringen kallas metamorfos. Efter ett par veckor kommer en fullbildad fjäril ut. Den sitter stilla en stund och låter vingarna torka innan den flyger iväg.",
+   "Klass 9B har ett projekt om insekternas livscykel. Läraren Johan har några larver i en låda med nät. Johan förklarar att många insekter går igenom fyra stadier: ägg, larv, puppa och fullbildad insekt. Det kallas fullständig förvandling.",
+   "Först lägger fjärilen ägg på ett blad. När ett ägg är kläckt kommer en liten larv ut. Larverna äter nästan hela tiden och växer snabbt. Efter några veckor slutar de äta och förpuppar sig.",
+   "I puppan byggs larvens kropp om till en fjäril. Den här stora förändringen kallas metamorfos. Efter ett par veckor kommer en fullbildad fjäril ut.",
    "Men alla insekter blir inte puppor. Gräshoppor och trollsländor har ofullständig förvandling. Ur ägget kommer en nymf som liknar en liten vuxen insekt utan vingar. Nymfen ömsar skinn flera gånger innan den blir fullbildad. Trollsländans nymfer lever i vatten, ofta i ett år eller längre.",
-   "Även flugor och myggor har fullständig förvandling. Myggornas larver lever i vatten, och därför finns det många myggor nära sjöar. Dagsländan lever också länge i vattnet som nymf, men den vuxna dagsländan lever bara några timmar eller dagar. – Varje art har sin egen livscykel, säger Johan."
+   "Skalbaggar har också fullständig förvandling. Hos ollonborren lever larverna tre eller fyra år i jorden innan de förpuppar sig. Ekoxen, Sveriges största skalbagge, är larv ännu längre, i gamla döda ekar. Hos lysmasken äter larverna sniglar, och de vuxna honorna lyser i gräset på natten under sommaren.",
+   "Flugor har samma slags förvandling. Dagsländan lever däremot länge i vattnet som nymf, men den vuxna dagsländan lever bara några timmar eller dagar. – Varje art har sin egen livscykel, säger Johan."
   ],
   "questions": [
    {
@@ -126,13 +129,19 @@
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Det finns många myggor nära sjöar eftersom deras larver behöver vatten.",
+    "statementSv": "Ekoxen behöver gamla döda ekar för att kunna leva.",
     "correct": true,
-    "explanationSv": "Myggornas larver lever i vatten, och därför finns det många myggor nära sjöar.",
-    "explanationJa": "{蚊|か}の{幼虫|ようちゅう}は{水|みず}の{中|なか}で{育|そだ}ちます。"
+    "explanationSv": "Ekoxen, Sveriges största skalbagge, är larv ännu längre, i gamla döda ekar.",
+    "explanationJa": "ヨーロッパミヤマクワガタの{幼虫|ようちゅう}は{古|ふる}い{枯|か}れたオークの{木|き}の{中|なか}で{育|そだ}つので、そうした{木|き}がないと{生|い}きられません。"
    }
   ],
   "factSources": [
+   {
+    "text": "Ollonborrens larver lever tre till fyra år i jorden. Ekoxen är Sveriges största skalbagge, och larven utvecklas i flera år i död ekved. Lysmaskens larver äter sniglar, och de vingslösa honorna lyser på sommarnätterna.",
+    "source": "Artdatabanken, SLU (artfakta ollonborre, ekoxe, lysmask)",
+    "checked": "2026-12-17",
+    "recheck": "aldrig"
+   },
    {
     "text": "Insekter med fullständig förvandling (till exempel fjärilar, skalbaggar, bin, myror, flugor och myggor) går igenom stadierna ägg, larv, puppa och fullbildad insekt.",
     "source": "Nationalencyklopedin, ”metamorfos”; Encyclopaedia Britannica, ”metamorphosis”",
