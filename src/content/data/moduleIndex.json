@@ -21232,7 +21232,7 @@
   {
    "id": "m.matsmaltning",
    "contentVersion": 7,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-17",
    "titleSv": "Matsmältning",
    "titleJa": "{消化|しょうか}",
    "descriptionSv": "Lär dig följa maten från munnen genom magen och tarmen och förklara vad kroppen gör med den. Du lär dig också prata om vanliga magbesvär, både vardagligt och hos läkaren.",
@@ -21243,8 +21243,10 @@
     "funktion",
     "mage"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.rygg-hud-och-har"
+   ],
    "related": [],
    "recommendedOrder": 700.6093000000001,
    "words": [
@@ -21295,17 +21297,20 @@
   {
    "id": "m.ben-och-fotter",
    "contentVersion": 4,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-17",
    "titleSv": "Ben och fötter",
    "titleJa": "{脚|あし}と{足|あし}",
-   "descriptionSv": "Lär dig vad benens och fötternas delar heter, så att du kan förklara för en läkare var det gör ont och hur du går.",
-   "descriptionJa": "{脚|あし}と{足|あし}の{各部|かくぶ}の{名前|なまえ}を{学|まな}び、どこが{痛|いた}いか、どう{歩|ある}くかを{医者|いしゃ}に{説明|せつめい}できるようになります。",
+   "descriptionSv": "Lär dig namnen på delar av benet och foten, beskriva hur någon är byggd och berätta var det gör ont efter träning.",
+   "descriptionJa": "{脚|あし}や{足|あし}の{部分|ぶぶん}の{名前|なまえ}を{覚|おぼ}え、{人|ひと}の{体格|たいかく}を{説明|せつめい}し、{運動|うんどう}のあとどこが{痛|いた}いかを{話|はな}せるようになります。",
    "categoryId": "R02-A01-T01",
    "tags": [
-    "kropp"
+    "kroppen",
+    "träning"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.matsmaltning"
+   ],
    "related": [],
    "recommendedOrder": 700.6097,
    "words": [
@@ -21354,20 +21359,23 @@
    "bodyFile": "ben-och-fotter.json"
   },
   {
-   "id": "m.v3-115",
-   "contentVersion": 7,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Syn, hörsel & känsel, fortsättning 1 (utkast)",
-   "titleJa": "{触覚|しょっかく}と{触|ふ}れること",
-   "descriptionSv": "Lär dig beskriva hur saker känns mot huden och hur man rör vid andra människor på olika sätt.",
-   "descriptionJa": "{物|もの}が{肌|はだ}にどう{感|かん}じられるか、そしていろいろな{方法|ほうほう}で{人|ひと}に{触|ふ}れることを{表現|ひょうげん}できるようになります。",
+   "id": "m.en-dalig-dag-i-koket",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-17",
+   "titleSv": "En dålig dag i köket",
+   "titleJa": "{厨房|ちゅうぼう}でのついていない{一日|いちにち}",
+   "descriptionSv": "Lär dig berätta om små skador och besvär i kroppen, om hur du känner smak, ljud och värme, och beskriva hur någon är byggd.",
+   "descriptionJa": "{体|からだ}の{小|ちい}さなけがや{不調|ふちょう}、{味|あじ}や{音|おと}や{熱|あつ}さの{感|かん}じ{方|かた}について{話|はな}し、{人|ひと}の{体格|たいかく}を{説明|せつめい}できるようになります。",
    "categoryId": "R02-A01-T04",
    "tags": [
-    "kropp",
-    "känsel"
+    "kroppen",
+    "sinnen",
+    "arbete"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.ben-och-fotter"
+   ],
    "related": [],
    "recommendedOrder": 700.6115,
    "words": [
@@ -21413,7 +21421,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v3-115.json"
+   "bodyFile": "en-dalig-dag-i-koket.json"
   },
   {
    "id": "m.mage-och-tarmar",
@@ -24155,10 +24163,9 @@
    "bodyFile": "hlr-och-livraddning.json"
   },
   {
-   "standard": 2,
    "id": "m.remiss-och-specialist",
    "contentVersion": 5,
-   "updatedAt": "2026-12-09",
+   "updatedAt": "2026-12-17",
    "titleSv": "Remiss och specialist",
    "titleJa": "{紹介状|しょうかいじょう}と{専門医|せんもんい}",
    "descriptionSv": "Lär dig hur man kommer vidare till rätt specialist i vården, vem som gör vad och hur länge man kan behöva vänta.",
@@ -24170,7 +24177,9 @@
     "vårdbesök"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.hlr-och-livraddning"
+   ],
    "related": [],
    "recommendedOrder": 800.6112,
    "words": [
@@ -24215,6 +24224,7 @@
      "active": true
     }
    ],
+   "standard": 2,
    "bodyFile": "remiss-och-specialist.json"
   },
   {
@@ -28439,18 +28449,20 @@
   {
    "id": "m.minnen-och-erinran",
    "contentVersion": 5,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Minnen och erinran",
-   "titleJa": "{記憶|きおく}と{想起|そうき}",
-   "descriptionSv": "Lär dig prata om minnen: hur minnet fungerar, vad som får oss att minnas och hur man beskriver tydliga och vaga minnen från förr.",
-   "descriptionJa": "{記憶|きおく}について{話|はな}せるようになります。{記憶|きおく}の{仕組|しく}み、{思|おも}い{出|だ}すきっかけ、{昔|むかし}のはっきりした{記憶|きおく}やぼんやりした{記憶|きおく}の{表現|ひょうげん}を{学|まな}びます。",
+   "updatedAt": "2026-12-17",
+   "titleSv": "Minnen och mycket i huvudet",
+   "titleJa": "{思|おも}い{出|で}と{頭|あたま}がいっぱいのとき",
+   "descriptionSv": "Lär dig prata om tydliga och otydliga minnen, om vad som får dig att minnas, och om hur stress kan göra att man glömmer.",
+   "descriptionJa": "はっきりした{思|おも}い{出|で}やぼんやりした{思|おも}い{出|で}、{思|おも}い{出|だ}すきっかけ、そしてストレスで{物忘|ものわす}れすることについて{話|はな}せるようになります。",
    "categoryId": "R02-A03-T03",
    "tags": [
-    "tankar",
-    "minne"
+    "minne",
+    "stress"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.gladje-och-lycka"
+   ],
    "related": [],
    "recommendedOrder": 900.6088,
    "words": [
@@ -28501,18 +28513,21 @@
   {
    "id": "m.reflektion-och-eftertanke",
    "contentVersion": 5,
-   "updatedAt": "2026-12-12",
+   "updatedAt": "2026-12-17",
    "titleSv": "Reflektion och eftertanke",
-   "titleJa": "{内省|ないせい}と{熟考|じゅっこう}",
-   "descriptionSv": "Lär dig prata om att tänka efter: att reflektera över livet, få nya insikter och tänka igenom ett viktigt val.",
-   "descriptionJa": "じっくり{考|かんが}えることについて{話|はな}せるようになります。{人生|じんせい}を{振|ふ}り{返|かえ}ること、{新|あたら}しい{気|き}づきを{得|え}ること、{大切|たいせつ}な{選択|せんたく}をよく{考|かんが}えることを{学|まな}びます。",
+   "titleJa": "{振|ふ}り{返|かえ}りと{熟慮|じゅくりょ}",
+   "descriptionSv": "Lär dig prata om att stanna upp och tänka på livet, om att förstå vad som är viktigt och om hur stress kan kännas i kroppen.",
+   "descriptionJa": "{立|た}ち{止|ど}まって{人生|じんせい}について{考|かんが}えること、{何|なに}が{大切|たいせつ}かに{気|き}づくこと、そしてストレスが{体|からだ}にどう{表|あらわ}れるかについて{話|はな}せるようになります。",
    "categoryId": "R02-A03-T03",
    "tags": [
     "tankar",
-    "reflektion"
+    "stress",
+    "livet"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.minnen-och-erinran"
+   ],
    "related": [],
    "recommendedOrder": 900.6104,
    "words": [
@@ -28561,10 +28576,9 @@
    "bodyFile": "reflektion-och-eftertanke.json"
   },
   {
-   "standard": 2,
    "id": "m.soka-stod",
    "contentVersion": 4,
-   "updatedAt": "2026-12-03",
+   "updatedAt": "2026-12-17",
    "titleSv": "Söka stöd",
    "titleJa": "{支|ささ}えを{求|もと}める",
    "descriptionSv": "Lär dig be om hjälp och prata om dina känslor när du har det svårt, och om var man kan få stöd.",
@@ -28574,8 +28588,10 @@
     "stress",
     "stöd"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.reflektion-och-eftertanke"
+   ],
    "related": [],
    "recommendedOrder": 900.6108,
    "words": [
@@ -28620,6 +28636,7 @@
      "active": true
     }
    ],
+   "standard": 2,
    "bodyFile": "soka-stod.json"
   },
   {
@@ -32399,10 +32416,9 @@
    "bodyFile": "en-van-som-en-syster.json"
   },
   {
-   "standard": 2,
    "id": "m.foraldraledighet",
    "contentVersion": 6,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-17",
    "titleSv": "Föräldraledighet",
    "titleJa": "{育児休業|いくじきゅうぎょう}",
    "descriptionSv": "Lär dig hur föräldraledigheten fungerar i Sverige och hur du pratar om föräldradagar, föräldrapenning och att vara hemma med barn.",
@@ -32414,7 +32430,9 @@
     "arbete"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.en-van-som-en-syster"
+   ],
    "related": [],
    "recommendedOrder": 1000.61,
    "words": [
@@ -32459,6 +32477,7 @@
      "active": true
     }
    ],
+   "standard": 2,
    "bodyFile": "foraldraledighet.json"
   },
   {
