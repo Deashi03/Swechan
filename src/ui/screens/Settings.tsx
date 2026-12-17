@@ -20,6 +20,8 @@ import { goBack, href } from '../app/router';
 import { toast } from '../components/Toast';
 import { Icon } from '../components/Icon';
 import { DevToolsPanel } from './DevTools';
+import { measureReport, resetMeasure } from '../../dev/measure';
+import { getDb } from '../../storage/db';
 import { downloadEverything } from '../app/prefetch';
 
 /** 1.2: lessons and dictionary are loaded when needed; this downloads everything for offline use. */
@@ -101,6 +103,33 @@ function ExcludedWords() {
 }
 
 /** 1.5 (P10): the learner's error reports, ready to copy into a message. */
+/** 1.18 (del 1): the measurement report – what the phone has measured, as text to copy and send. */
+function MeasureReport() {
+  const s = useSettings();
+  const make = async () => {
+    const db = getDb();
+    const [cards, done, logs] = await Promise.all([db.cards.count(), db.moduleProgress.where('status').equals('completed').count(), db.reviewEvents.count()]);
+    return measureReport({
+      'Kort i repetitionen': cards, 'Klara moduler': done, 'Svar sparade': logs,
+      'Inställningar': `ljud ${s.sound ? 'på' : 'av'}, animationer ${s.reducedMotion}, uppläsning ${s.ttsRate}×, tema ${s.theme}`,
+      'Röst': getSpeech().voiceName ?? 'ingen',
+    });
+  };
+  const copy = async () => { try { await navigator.clipboard.writeText(await make()); toast('Rapporten är kopierad'); } catch { toast('Kunde inte kopiera'); } };
+  const share = async () => { const text = await make(); try { if (navigator.share) await navigator.share({ title: 'Swechan mätrapport', text }); else { await navigator.clipboard.writeText(text); toast('Rapporten är kopierad'); } } catch { /* cancelled */ } };
+  return (
+    <section className="card stack-sm" aria-label="Mätrapport">
+      <h2>Mätrapport</h2>
+      <p className="xsmall muted" style={{ margin: 0 }}>Telefonen mäter hur snabb appen är medan du använder den: starten, varje sidbyte, scrollningen, fel och uppläsningen. Inget skickas av sig självt. Kopiera eller dela rapporten och skicka den till Claude när något känns långsamt eller fel.</p>
+      <div className="row" style={{ gap: 8 }}>
+        <button className="btn small grow" onClick={() => void share()}>Dela rapporten</button>
+        <button className="btn secondary small" onClick={() => void copy()}>Kopiera</button>
+        <button className="btn ghost small" onClick={() => { resetMeasure(); toast('Mätningen börjar om'); }}>Börja om</button>
+      </div>
+    </section>
+  );
+}
+
 function ErrorReports() {
   const list = useLiveQuery(() => getReports(), []);
   if (!list?.length) return null;
@@ -214,6 +243,8 @@ export function SettingsScreen() {
       <ExcludedWords />
 
       <ErrorReports />
+
+      <MeasureReport />
 
       <DevToolsPanel />
 

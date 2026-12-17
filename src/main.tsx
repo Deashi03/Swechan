@@ -4,6 +4,9 @@ import { getContent } from './content/repository';
 import { App } from './ui/app/App';
 import { loadTrackPath } from './content/trackPathRuntime';
 import { markStarted, watchFrames } from './dev/perfMeter';
+import { startMeasuring } from './dev/measure';
+import { getSpeech } from './audio/speech';
+import { APP_VERSION } from './config/appConfig';
 import { primeStart } from './ui/app/hooks';
 import { applyVersionReset, loadDevState } from './dev/devTools';
 import './ui/styles/global.css';
@@ -40,6 +43,8 @@ async function start() {
   );
   markStarted();
   watchFrames();
+  // 1.18 (del 1): the measurement report (Inställningar → Mätrapport).
+  startMeasuring(APP_VERSION, () => getSpeech().state?.() ?? { asked: 0, started: 0 });
   // 1.16: read the lexicon when the first screen has been drawn (two frames later), not before it.
   requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(() => { void getContent().lexicon; }, 0)));
 }

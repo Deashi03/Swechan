@@ -137,6 +137,8 @@ function OverallLine({ ids, progress }: { ids: string[]; progress: Map<string, M
 
 /** 1.17.1: which part of Kurser was shown last (kept while the app is open). */
 let lastView: 'stigar' | 'amnen' = 'stigar';
+/** 1.18 (del 1, B1): coming back from a finished module always shows the stigar. */
+export function showStigarNext() { lastView = 'stigar'; }
 
 export function Explore({ categoryId }: { categoryId?: string }) {
   const { catalog, error, retry } = useCatalog();

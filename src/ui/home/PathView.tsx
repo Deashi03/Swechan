@@ -7,7 +7,7 @@
  * university day Urara waits at the next Vardagssvenska module; the blue card above leads to the university paths.
  */
 import { startTransition, useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
-import { HOP, hopScene, reduced } from '../../feedback/fx';
+import { HOP, HOP_STAMP, hopScene, reduced } from '../../feedback/fx';
 import { getContent } from '../../content/repository';
 import type { SystemId, TrackPath } from '../../content/tracks';
 import type { PathStep } from '../../modules/pathWindow';
@@ -166,7 +166,8 @@ export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, ti
     scrollToY((a.y + b.y) / 2 + 20);
     sync(true);
     const width = canvasRef.current?.clientWidth ?? 0;
-    const lag = hopScene();
+    // 1.18 (A1): the stamp first, then the hop (all hop times are HOP_STAMP later).
+    const lag = hopScene() + HOP_STAMP * 1000;
     setHopping({ dx: ((a.x - b.x) / 100) * width, dy: a.y - b.y, lag });
     const land = setTimeout(() => hop.onLand?.(), HOP.land * 1000 + lag);
     const end = setTimeout(() => setHopping(null), HOP.end * 1000 + lag + 80);
@@ -206,7 +207,7 @@ export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, ti
   return (
     <section
       className={`path-panel${tone ? ` tone-${tone}` : ''}${hopping ? ' hopping' : ''}${compact ? ' compact' : ''}${page ? ' page' : ''}`} aria-label={compact && title ? `Stigen ${title}` : 'Stigen'}
-      style={hopping ? ({ '--hop-dx': `${hopping.dx}px`, '--hop-dy': `${hopping.dy}px`, '--hop-lag': `${hopping.lag}ms` } as CSSProperties) : undefined}
+      style={hopping ? ({ '--hop-dx': `${hopping.dx}px`, '--hop-dy': `${hopping.dy}px`, '--hop-lag': `${hopping.lag}ms`, '--stamp-lag': `${hopping.lag - HOP_STAMP * 1000}ms` } as CSSProperties) : undefined}
       onPointerDownCapture={hopping ? () => setHopping(null) : undefined}
     >
       <div className="path-scroll" ref={scroller} onScroll={page ? undefined : onScroll}>
@@ -236,7 +237,8 @@ export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, ti
               const isBig = big(s);
               // One system: the labels take turns between the sides of the straight path.
               const labelLeft = straight ? i % 2 === 1 : p.x > 50;
-              const meta = s.state === 'done' ? 'Klar' : isCur || s.inDays === undefined ? `${newWordsOf(s.moduleId)} nya ord` : inDaysSv(s.inDays);
+              // 1.18 (U1): the word count is on the circle, so the line under the title keeps only the day or "Klar".
+              const meta2 = s.state === 'done' ? 'Klar' : isBig ? `${newWordsOf(s.moduleId)} nya ord` : s.inDays === undefined ? '' : inDaysSv(s.inDays);
               const mixed = path.isMixed(s.moduleId);
               const when = (s.inDays ?? 1) <= 1 ? 'i morgon' : `om ${s.inDays} dagar`;
               const stateSv = s.state === 'done' ? 'klar' : isCur ? 'rekommenderad i dag' : s.inDays === undefined ? (s.next ? 'nästa på stigen' : 'kommande') : s.next ? `nästa på stigen, ${when}` : when;
@@ -258,12 +260,14 @@ export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, ti
                   >
                     <Art id={m.id} size={compact ? (isBig ? 40 : 30) : isBig ? 54 : 40} />
                     {s.state === 'done' && <span className="path-check" aria-hidden><Icon name="check" size={14} /></span>}
+                    {/* 1.18 (del 1, U1): the number of words as a small badge on the circle. */}
+                    {s.state !== 'done' && !compact && !isBig && newWordsOf(s.moduleId) > 0 && <span className="path-words" aria-hidden>{newWordsOf(s.moduleId)} ord</span>}
                   </button>
                   {(!compact || isBig) && <span className={`path-label ${isBig ? 'below' : labelLeft ? 'left' : 'right'}`} aria-hidden>
                     {isCur && <span className="path-rec">Rekommenderad i dag</span>}
                     {s.next && <span className="path-rec">Nästa på stigen</span>}
-                    <strong>{m.titleSv}</strong>
-                    {!compact && <span><span className="path-dot" />{place?.trackTitle ?? ''}{place?.trackTitle ? ' · ' : ''}{meta}</span>}
+                    <strong>{!compact && <span className="path-dot" title={place?.trackTitle} />}{m.titleSv}</strong>
+                    {!compact && meta2 && <span className="path-sub"><span className="path-sub-text">{meta2}</span></span>}
                   </span>}
                 </li>
               );

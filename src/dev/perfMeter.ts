@@ -5,6 +5,8 @@
  * change and one comparison per frame while the app is visible. Shown in Inställningar → Utvecklarverktyg,
  * with a report that can be copied. Nothing is stored or sent anywhere.
  */
+import { measureFrame, measureNav } from './measure';
+
 export type PerfNav = { at: number; to: string; ms: number };
 export type PerfStop = { at: number; ms: number; page: string };
 
@@ -38,7 +40,9 @@ export function markNavigation(to: string): void {
   requestAnimationFrame(() => requestAnimationFrame(() => {
     if (pending !== mine) return;
     pending = null;
-    push(perf.navs, { at: Date.now(), to, ms: Math.round(performance.now() - mine.t) });
+    const ms = Math.round(performance.now() - mine.t);
+    push(perf.navs, { at: Date.now(), to, ms });
+    measureNav(to, ms);
   }));
 }
 
@@ -53,6 +57,7 @@ export function watchFrames(): void {
       perf.frames++;
       const gap = t - last;
       if (gap > PERF_BUDGET.stopMs && gap < 10_000) push(perf.stops, { at: Date.now(), ms: Math.round(gap), page: page() });
+      measureFrame(gap);
     }
     last = document.visibilityState === 'visible' ? t : 0;
     requestAnimationFrame(tick);

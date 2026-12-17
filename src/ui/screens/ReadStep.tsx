@@ -6,7 +6,7 @@
  */
 import { PageSkeleton } from '../components/Skeleton';
 import { useLiveQuery } from 'dexie-react-hooks';
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { getSpeech } from '../../audio/speech';
 import { getContent } from '../../content/repository';
 import type { ReadingQuestion } from '../../content/schema';
@@ -20,7 +20,9 @@ import { saveTextEntries } from '../../daily/textReview';
 import { isNewInText, newWordContext, type NewWordContext } from '../../content/newWords';
 import { navigate } from '../app/router';
 import { useModuleBody } from '../app/useModuleBody';
-import { useSettings } from '../app/hooks';
+import { useSettings, useTrackPath } from '../app/hooks';
+import { stigRouteFor } from '../home/stigar';
+import { showStigarNext } from './Explore';
 import { TogetherAvatar } from '../avatar/Avatar';
 import { Icon } from '../components/Icon';
 import { Ja } from '../components/Ja';
@@ -76,16 +78,31 @@ export function ReadStep({ id }: { id: string }) {
           }}
         />
       )}
-      {phase === 'done' && (
-        <div className="celebrate stack">
-          <TogetherAvatar />
-          <h1>Läsningen är klar!</h1>
-          <p className="muted">Modulen är klar. Vill du prata om orden finns ett frivilligt samtal.</p>
-          <button className="btn block" onClick={() => navigate({ name: 'home' })}>Till startsidan</button>
-          {m.conversation && <button className="btn ghost block" onClick={() => navigate({ name: 'converse', id }, { replace: true })}>Prata om orden (frivilligt)</button>}
-          <button className="btn ghost" onClick={() => setPhase('text')}>Läs texten igen</button>
-        </div>
-      )}
+      {phase === 'done' && <ModuleDone id={id} conversation={!!m.conversation} onReread={() => setPhase('text')} />}
+    </div>
+  );
+}
+
+/** 1.18 (del 1, B1–B2): the celebration goes on to the stig by itself after 3 s, where Urara is stamped on and hops.
+ *  A tap goes at once; choosing the optional conversation or the text again stays. */
+export const AUTO_STIG_MS = 3200;
+function ModuleDone({ id, conversation, onReread }: { id: string; conversation: boolean; onReread: () => void }) {
+  const path = useTrackPath();
+  const go = () => { showStigarNext(); navigate(path ? stigRouteFor(path, id) : { name: 'explore' }, { replace: true }); };
+  const stay = useRef(false);
+  useEffect(() => {
+    const t = setTimeout(() => { if (!stay.current) go(); }, AUTO_STIG_MS);
+    return () => clearTimeout(t);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [path]);
+  return (
+    <div className="celebrate stack">
+      <TogetherAvatar />
+      <h1>Modulen är klar!</h1>
+      <p className="muted">Du kommer till stigen strax.</p>
+      <button className="btn block" onClick={go}>Till stigen</button>
+      {conversation && <button className="btn ghost block" onClick={() => { stay.current = true; navigate({ name: 'converse', id }, { replace: true }); }}>Prata om orden (frivilligt)</button>}
+      <button className="btn ghost" onClick={() => { stay.current = true; onReread(); }}>Läs texten igen</button>
     </div>
   );
 }

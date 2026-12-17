@@ -5,7 +5,7 @@ import { act, render, screen, waitFor } from '@testing-library/react';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { getContent } from './content/repository';
 import { loadTrackPath } from './content/trackPathRuntime';
-import { HOP } from './feedback/fx';
+import { HOP, HOP_STAMP } from './feedback/fx';
 import { perf, perfSummary, resetPerf, markNavigation } from './dev/perfMeter';
 import { setupTestEnv } from './test/helpers';
 import { clearLiveCache, useCachedLiveQuery } from './ui/app/hooks';
@@ -59,7 +59,7 @@ describe('1.16: stigar', () => {
       expect(container.querySelector('.path-panel.hopping')).toBeTruthy();
       expect(container.querySelector('.path-step.hop-from.done')).toBeTruthy();
       expect(container.querySelector('.path-step.hop-to.next .hop-body')).toBeTruthy();
-      act(() => { vi.advanceTimersByTime(HOP.land * 1000 + 5); });
+      act(() => { vi.advanceTimersByTime((HOP.land + HOP_STAMP) * 1000 + 5); /* 1.18: the stamp comes first */ });
       expect(onLand).toHaveBeenCalledTimes(1);
       act(() => { vi.advanceTimersByTime(1000); });
       expect(container.querySelector('.path-panel.hopping')).toBeNull();

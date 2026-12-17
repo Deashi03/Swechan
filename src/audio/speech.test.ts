@@ -68,3 +68,31 @@ describe('BrowserSpeech when the voices arrive late', () => {
     expect(st.spoken.map((u) => [u.text, u.lang])).toEqual([['hej', 'sv-SE']]);
   });
 });
+
+describe('1.18 (B5): a reading that is dropped is not lost', () => {
+  afterEach(() => { vi.unstubAllGlobals(); vi.useRealTimers(); vi.resetModules(); });
+
+  it('waits for a stop to settle, and tries once more when the reading never starts', async () => {
+    vi.useFakeTimers();
+    const st = stubSpeech(true);
+    // A real utterance has onstart; this one never fires it (as when iPhone drops it).
+    vi.stubGlobal('SpeechSynthesisUtterance', class { lang = ''; rate = 1; voice: unknown = null; volume = 1; onend: unknown; onerror: unknown; onstart: unknown = null; constructor(public text: string) {} });
+    const synth = window.speechSynthesis as unknown as { speaking: boolean };
+    const { getSpeech, START_WATCH_MS } = await import('./speech');
+    const sp = getSpeech();
+    const ok = sp.isAvailable();
+    await vi.advanceTimersByTimeAsync(1600);
+    expect(await ok).toBe(true);
+    synth.speaking = true;
+    sp.speak('kök', { raw: true });
+    expect(st.spoken).toEqual([]);
+    synth.speaking = false;
+    await vi.advanceTimersByTimeAsync(80);
+    expect(st.spoken.map((u) => u.text)).toEqual(['kök']);
+    await vi.advanceTimersByTimeAsync(START_WATCH_MS + 200);
+    expect(st.spoken.map((u) => u.text)).toEqual(['kök', 'kök']);
+    await vi.advanceTimersByTimeAsync(START_WATCH_MS + 200);
+    expect(st.spoken.length).toBe(2);
+    expect(sp.state?.().lost).toBe(1);
+  });
+});
