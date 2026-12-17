@@ -697,3 +697,10 @@ Flyttat från `PROJECT_STATUS.md` 2026-11-19 (kvalitetsplanen A7). Lägg nya pun
 - **Synonymlänkar för K5:** där ett förväxlingsord ännu inte var inlärt fick ordet en `synonyms`-länk (`related` eller `near`) i stället för en mening i förklaringen, till exempel *stressreaktion → stresspåslag*, *TBE → borrelia*, *inhalera → puff*.
 - **Rörelse åt 118 verbbilder (K10):** några rörelser är små (*luta sig tillbaka* där bara pilen rör sig, *fritidsfiske*, *kroppsvisitera*, *retrograd rörelse*). Dubbletten *ickevåld* / *icke-våld* finns kvar som två poster.
 - **Japanska termer** som en modersmålstalare bör se: 安全衛生委員 (skyddsombud), 安全巡視 (skyddsrond), ヒヤリハット (tillbud), 歩行者天国 (gågata).
+
+## Rätt ord i texterna (1.17 del 4, 2026-12-17)
+
+Läsarna gav "-" (ingen länk) i 777 fall där ordboken saknar betydelsen. Bör läggas till som betydelser, och anteckningarna räknas sedan om (`docs/LINKS.md`):
+- *för* om relation efter substantiv (ordet för, gränsen för, risken för, kostnaden för); reglerna länkar i dag till 〜のために／〜にとって.
+- *gå på* (gå i skolan, gå ovanpå), *ring* (årsring, ring på vattnet, bricka, länk), *platta* (av kisel, trä, gummi, metall), *röra sig* / *röra på sig* i löptext, *rätt* (lag och rätt, svensk rätt), *uttryck* (matematik), *ljus* (röst, ton), *lös* (lös jord, löst te), *kör* (kör intervaller), *LED*, *led* (steg; i alla led), *leda bort* (avleda), *så kallad*, *hitta tonen*, *steg* (trappsteg, laxtrappa), *sträng* (tråd, ståndarsträng), *stav* (i molekylmodell), *slag* (taktslag), *pip* (pip på kanna), *fett* (fet i neutrum), *kol* (träkol), *bana* (räls).
+- Blindtestet av reglerna: 89,5 % samma ord, 84 % samma betydelse (200 meningar). Skillnaderna är mest *för* ovan.

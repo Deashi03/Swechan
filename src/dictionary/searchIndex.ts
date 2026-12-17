@@ -119,6 +119,16 @@ export class DictionaryIndex {
     return hits.sort((a, b) => a.quality - b.quality || kindRank[a.kind] - kindRank[b.kind]).slice(0, limit);
   }
 
+  /** 1.17 del 4: the lemma of a headword (names spelled like a headword: Norrland is one, Per is not). */
+  lemmaOf(entryId: string): string | undefined {
+    return this.repo.getLexEntry(entryId)?.lemma;
+  }
+
+  /** 1.17 del 4: the headword of a sense (for the notes in `senseLinks`). */
+  entryOfSense(senseId: string): string | undefined {
+    return this.repo.getLex(senseId)?.entry.id;
+  }
+
   /** Entry ids whose forms exactly match a (single- or multi-word) Swedish surface string. */
   lookupForm(surface: string): string[] {
     this.finish();

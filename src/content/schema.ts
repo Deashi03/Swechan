@@ -73,6 +73,9 @@ export type NounInflection = z.infer<typeof NounInflection>;
 export type VerbInflection = z.infer<typeof VerbInflection>;
 export type AdjectiveInflection = z.infer<typeof AdjectiveInflection>;
 
+/** 1.17 del 4: notes per text, { text key: { word number: sense id or "-" (no link) } }. */
+export const SenseLinksField = z.record(z.record(z.string().regex(/^(-|s\.[\wåäöéü-]+\.\d+)$/)));
+
 export const ExampleSentence = z.object({ sv: z.string(), ja: JaText });
 export type ExampleSentence = z.infer<typeof ExampleSentence>;
 
@@ -132,6 +135,8 @@ export const WordSense = z.object({
   level: Level.optional(),
   /** Inflection of this sense when it differs from the entry's (homonyms: ett damm "dust" / en damm "pond"). */
   inflection: Inflection.optional(),
+  /** 1.17 del 4: notes for the risky words in `def`, `expl`, `use` (usage note) and `ex0`… (examples). */
+  senseLinks: SenseLinksField.optional(),
 });
 export type WordSense = z.infer<typeof WordSense>;
 
@@ -254,6 +259,11 @@ export const ReadingText = z.object({
    * Free text is accepted only in modules from before the contract (standard 1).
    */
   factSources: z.array(z.union([z.string(), FactSource])).optional(),
+  /**
+   * 1.17 del 4 (punkt 7): which sense a risky word has, per text: `p0`… (paragraphs), `<question id>.prompt` and
+   * `<question id>.expl`, each { word number: sense id or "-" }. See src/dictionary/segmentText.ts.
+   */
+  senseLinks: SenseLinksField.optional(),
 });
 export type ReadingText = z.infer<typeof ReadingText>;
 

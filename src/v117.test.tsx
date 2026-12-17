@@ -21,11 +21,11 @@ const ids = (text: string, word: string) => segmentText(text, getDictionaryIndex
 describe('1.17: rätt ord i texterna (punkt 7, steg 1)', () => {
   beforeEach(async () => { await setupTestEnv(); });
 
-  it('a core word spelled like another headword is not a link', () => {
-    expect(ids('Vad gjorde de fria männen?', 'Vad')).toEqual([]);
-    expect(ids('Vad gjorde de fria männen?', 'fria')).toEqual([]);
-    expect(ids('Det var svårt att resa.', 'var')).toEqual([]);
-    expect(ids('Hon åker till jobbet.', 'åker')).toEqual([]);
+  it('a risky word without a note is never one guessed word (del 4: the notes give the sense)', () => {
+    // Without a note: plain text, or the list of every headword it can be. Never just one of them.
+    for (const [text, word] of [['Vad gjorde de fria männen?', 'Vad'], ['Vad gjorde de fria männen?', 'fria'], ['Det var svårt att resa.', 'var'], ['Hon åker till jobbet.', 'åker']] as const) {
+      expect(ids(text, word)!.length).not.toBe(1);
+    }
   });
 
   it('real words keep their links, and a form of several headwords keeps them all', () => {

@@ -28,7 +28,7 @@ export function OtherSenses({ entry, currentSenseId }: { entry: VocabularyEntry;
               </div>
               {s.id !== currentSenseId && (
                 <>
-                  <div className="small"><SvText text={s.examples[0]!.sv} exclude={[entry.id]} /></div>
+                  <div className="small"><SvText text={s.examples[0]!.sv} exclude={[entry.id]} links={s.senseLinks?.ex0} /></div>
                   <Ja text={s.examples[0]!.ja} as="div" className="ja-word ja-example" />
                 </>
               )}
@@ -68,7 +68,7 @@ export function otherSenseBlocks(entry: VocabularyEntry, currentSenseId: string)
               </div>
               {s.id !== currentSenseId && (
                 <>
-                  <div className="small"><SvText text={s.examples[0]!.sv} exclude={[entry.id]} /></div>
+                  <div className="small"><SvText text={s.examples[0]!.sv} exclude={[entry.id]} links={s.senseLinks?.ex0} /></div>
                   <Ja text={s.examples[0]!.ja} as="div" className="ja-word ja-example" />
                 </>
               )}

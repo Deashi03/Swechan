@@ -18,6 +18,8 @@
     "tracks:mixed": "vite-node scripts/cli/tracks-mixed.ts --",
     "path:check": "vite-node scripts/cli/path-check.ts --",
     "links:guard": "vite-node scripts/cli/link-guard.ts --",
+    "links:check": "vite-node scripts/cli/links.ts -- --check",
+    "links:annotate": "vite-node scripts/cli/links.ts --",
     "content:index": "node scripts/build-module-index.mjs",
     "content:version": "node scripts/content-version.mjs",
     "audit:content": "node scripts/audit-content.mjs",
