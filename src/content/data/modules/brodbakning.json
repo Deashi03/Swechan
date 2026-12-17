@@ -1,7 +1,7 @@
 {
  "id": "m.brodbakning",
  "contentVersion": 4,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Brödbakning",
  "titleJa": "パン{作|づく}り",
  "descriptionSv": "Hur man talar om att baka bröd hemma, särskilt med surdeg: mjölet, redskapen och stegen från deg till färdigt bröd. Du lär dig följa ett brödrecept och beskriva hur ett bröd ska vara.",
@@ -13,7 +13,9 @@
   "bakning"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.dessertbakning"
+ ],
  "related": [],
  "recommendedOrder": 4710.6143,
  "words": [
@@ -64,8 +66,8 @@
    "Erik har börjat baka surdegsbröd. I kylskåpet står en glasburk med surdeg. Den är gjord av bara mjöl och vatten, men den lever. Varje fredag matar Erik surdegen med rågmjöl och lite vatten. – Den är som ett husdjur, säger Mia.",
    "På lördagen blandar han surdeg, vetemjöl, vatten och salt till en deg. Han knådar inte så mycket. I stället viker han degen några gånger och låter den jäsa i ett par timmar.",
    "Degen är lös, så Erik lyfter den med en degskrapa. Han formar ett runt bröd och lägger det i en jäskorg. Sedan får brödet kalljäsa i kylskåpet över natten. Då får det mer smak.",
-   "På söndagsmorgonen är ugnen mycket varm. Erik snittar brödet med en vass kniv, så att det kan växa i ugnen. Sedan gräddar han det i fyrtio minuter. Hela köket doftar.",
-   "Brödet får en hård, mörk skorpa. Inkråmet är mjukt och luftigt, med stora hål. – Det här är godare än brödet från bageriet, säger Aiko. Mia tar en skiva till. Hembakat bröd tar slut fort i den här familjen."
+   "På söndagsmorgonen är ugnen mycket varm. Erik snittar brödet med en vass kniv, så att det kan växa i ugnen. Sedan gräddar han det i fyrtio minuter. Hela köket luktar nybakat bröd.",
+   "Brödet får en hård, mörk skorpa. Inkråmet är mjukt, med stora hål. – Det här är godare än brödet från bageriet, säger Aiko. Mia tar en skiva till. Hembakat bröd tar slut fort i den här familjen."
   ],
   "questions": [
    {
@@ -86,17 +88,17 @@
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Var jäser brödet över natten?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att brödet får kalljäsa?",
     "options": [
-     "I ugnen",
-     "På balkongen",
-     "I en varm bil",
-     "I kylskåpet"
+     "Det gräddas i en varm ugn",
+     "Det läggs i frysen",
+     "Det jäser långsamt på en kall plats",
+     "Man äter det kallt"
     ],
-    "correctIndex": 3,
+    "correctIndex": 2,
     "explanationSv": "Sedan får brödet kalljäsa i kylskåpet över natten.",
-    "explanationJa": "パンは{一晩|ひとばん}{冷蔵庫|れいぞうこ}でゆっくり{発酵|はっこう}します。"
+    "explanationJa": "「kalljäsa」は、{冷|つめ}たい{場所|ばしょ}でゆっくり{発酵|はっこう}させることです。パンは{一晩|ひとばん}{冷蔵庫|れいぞうこ}に{入|い}れておきます。"
    },
    {
     "kind": "choice",
@@ -130,14 +132,6 @@
     "correct": true,
     "explanationSv": "Hembakat bröd tar slut fort i den här familjen.",
     "explanationJa": "{手作|てづく}りのパンは、この{家族|かぞく}ではすぐになくなります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "En surdeg är mjöl och vatten som har fått stå några dagar och börjat jäsa med hjälp av mikroorganismer som finns i mjölet.",
-    "source": "Sveriges Radio, ”Starta en surdegsgrund” (webbsökning 2026-11-28)",
-    "checked": "2026-11-28",
-    "recheck": "aldrig"
    }
   ]
  },

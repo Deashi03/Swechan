@@ -1,7 +1,7 @@
 {
  "id": "m.skoldpaddor",
  "contentVersion": 10,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-16",
  "titleSv": "Sköldpaddor",
  "titleJa": "カメ",
  "descriptionSv": "Du lär dig hur landsköldpaddor och havssköldpaddor lever, hur skalet skyddar dem och varför havssköldpaddornas stränder behöver skyddas.",
@@ -13,7 +13,9 @@
   "kräldjur"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.grodor-och-paddor"
+ ],
  "related": [],
  "recommendedOrder": 2700.6103,
  "words": [
@@ -101,17 +103,17 @@
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad äter Lilla Gröna?",
+    "focus": "usage",
+    "promptSv": "Vad menar morfar när han säger att sköldpaddor är långlivade?",
     "options": [
-     "Maneter",
-     "Fisk",
-     "Sallad, gräs och blommor",
-     "Sjögräs"
+     "Att de är mycket stora",
+     "Att de äter mycket",
+     "Att de kan leva mycket länge",
+     "Att de går långsamt"
     ],
     "correctIndex": 2,
-    "explanationSv": "Hon är en växtätare och äter sallad, gräs och blommor.",
-    "explanationJa": "レタス、{草|くさ}、{花|はな}を{食|た}べます。"
+    "explanationSv": "– Sköldpaddor är mycket långlivade, säger morfar.",
+    "explanationJa": "「långlivad」は{長生|ながい}きするという{意味|いみ}です。カメはとても{長|なが}く{生|い}きられます。"
    },
    {
     "kind": "truefalse",
@@ -130,38 +132,6 @@
     "correct": false,
     "explanationSv": "– En havssköldpadda kan inte göra så, säger Elin.",
     "explanationJa": "ウミガメは{首|くび}を{引|ひ}っ{込|こ}めることができません。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Havssköldpaddans hona går upp på stranden, oftast på natten, gräver en grop och lägger omkring 100 ägg som hon täcker med sand. Efter ungefär två månader kläcks ungarna och tar sig ner till havet.",
-    "source": "WWF (havssköldpaddor); IUCN:s rödlista",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Karettsköldpaddan lägger ägg på stränder i bland annat Grekland, där flera stränder är skyddade. Ljus på stranden stör både honorna och de nykläckta ungarna.",
-    "source": "ARCHELON, grekiska föreningen för skydd av havssköldpaddor",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Många havssköldpaddor vandrar långt och återvänder till samma område där de själva kläcktes. Flera arter är hotade enligt IUCN.",
-    "source": "IUCN:s rödlista",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Havssköldpaddor kan inte dra in huvudet under skalet. Grön havssköldpadda äter främst sjögräs, medan andra arter äter bland annat maneter.",
-    "source": "NOAA Fisheries (sea turtles)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Landsköldpaddor äter mest växter och kan bli mycket gamla, ofta över 50 år.",
-    "source": "Nationalencyklopedin (sköldpaddor)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
    }
   ]
  },

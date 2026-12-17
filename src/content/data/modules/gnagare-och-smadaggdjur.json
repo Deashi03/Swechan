@@ -1,7 +1,7 @@
 {
  "id": "m.gnagare-och-smadaggdjur",
  "contentVersion": 6,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Gnagare och smådäggdjur",
  "titleJa": "げっ{歯類|しるい}と{小型哺乳類|こがたほにゅうるい}",
  "descriptionSv": "Lär dig vad som gör ett djur till en gnagare, vilka små däggdjur som inte är gnagare fast de liknar dem, och hur smådäggdjuren lever i naturen och nära människor.",
@@ -13,7 +13,9 @@
   "däggdjur"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.skoldpaddor"
+ ],
  "related": [],
  "recommendedOrder": 2700.6114,
  "words": [
@@ -62,16 +64,16 @@
   "titleSv": "Små djur, stora tänder",
   "paragraphs": [
    "När Olle och hans pappa öppnar sommarstugan i maj ser de små hål i en påse med ris. – Här har det varit möss, säger pappa. Möss och råttor är gnagare. Deras framtänder växer hela livet, och därför måste de gnaga hela tiden.",
-   "Olle vill veta mer och läser om smådäggdjur. Ekorren och bävern är också gnagare, och i trädgården finns sorkar som gnager på rötter och blommor. Många ser möss, råttor och sorkar som skadedjur. Marsvinet är däremot en gnagare som många har som sällskapsdjur.",
-   "Olle blir förvånad när han läser att kaninen och haren inte är gnagare. De hör till en annan grupp, även om de också har stora framtänder. Näbbmusen är inte heller en gnagare, fast den liknar en mus. Den är en insektsätare, precis som igelkotten och mullvaden, som gräver gångar under gräsmattan.",
+   "Olle vill veta mer och läser om smådäggdjur. Ekorren och bävern är också gnagare, och i trädgården finns sorkar som gnager på rötter och blommor. Många vill inte ha möss, råttor och sorkar nära huset. Marsvinet är däremot en gnagare som många har som sällskapsdjur.",
+   "Olle blir förvånad när han läser att kaninen och haren inte är gnagare. De hör till en annan grupp, även om de också har stora framtänder. Näbbmusen är inte heller en gnagare, fast den liknar en mus. Den äter insekter, precis som igelkotten.",
    "På kvällen flyger fladdermöss runt stugan. I Sverige finns ett tjugotal arter av fladdermöss, och alla är skyddade. De äter massor av insekter varje natt.",
-   "Pappa berättar om lämlarna i fjällen. Vart tredje till femte år blir det ett lämmelår, och då finns det lämlar överallt. Då får rovdjur som vessla och hermelin gott om mat. Hermelinen har svart spets på svansen, och på vintern blir pälsen vit."
+   "Till sist frågar Olle om han får ha ett marsvin hemma i stan. – Kanske, säger pappa. Men marsvin vill inte vara ensamma. Då får vi köpa två."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
+    "focus": "detail",
     "promptSv": "Varför måste möss och råttor gnaga hela tiden?",
     "options": [
      "De är alltid hungriga",
@@ -92,7 +94,7 @@
      "Bävern",
      "Kaninen",
      "Näbbmusen",
-     "Mullvaden"
+     "Igelkotten"
     ],
     "correctIndex": 0,
     "explanationSv": "Ekorren och bävern är också gnagare …",
@@ -101,17 +103,17 @@
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad äter fladdermössen?",
+    "focus": "usage",
+    "promptSv": "Vad gör sorkarna när de gnager på rötter?",
     "options": [
-     "Insekter",
-     "Frukt",
-     "Möss",
-     "Fisk"
+     "De gräver ner dem",
+     "De bär bort dem",
+     "De biter många gånger på dem",
+     "De vattnar dem"
     ],
-    "correctIndex": 0,
-    "explanationSv": "De äter massor av insekter varje natt.",
-    "explanationJa": "コウモリは{昆虫|こんちゅう}を{食|た}べます。"
+    "correctIndex": 2,
+    "explanationSv": "Ekorren och bävern är också gnagare, och i trädgården finns sorkar som gnager på rötter och blommor.",
+    "explanationJa": "「gnaga」は、{硬|かた}いものを{何度|なんど}もかじるという{意味|いみ}です。ハタネズミは{根|ね}や{花|はな}をかじります。"
    },
    {
     "kind": "truefalse",
@@ -119,49 +121,17 @@
     "focus": "detail",
     "statementSv": "Näbbmusen är en gnagare eftersom den liknar en mus.",
     "correct": false,
-    "explanationSv": "Näbbmusen är inte heller en gnagare, fast den liknar en mus. Den är en insektsätare …",
-    "explanationJa": "トガリネズミは{食虫動物|しょくちゅうどうぶつ}です。"
+    "explanationSv": "Näbbmusen är inte heller en gnagare, fast den liknar en mus.",
+    "explanationJa": "トガリネズミはネズミに{似|に}ていますが、げっ{歯類|しるい}ではありません。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Vesslor och hermeliner har mer mat under ett lämmelår.",
+    "statementSv": "Om Olle får marsvin blir det mer än ett.",
     "correct": true,
-    "explanationSv": "Då får rovdjur som vessla och hermelin gott om mat.",
-    "explanationJa": "レミングが{多|おお}い{年|とし}は{食|た}べ{物|もの}がたくさんあります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Gnagarnas framtänder växer hela livet och nöts ned när djuren gnager. Bävern är Europas största gnagare.",
-    "source": "Nationalencyklopedin, ”gnagare”, ”bäver”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Harar och kaniner hör till hardjuren och är inte gnagare. Näbbmöss, mullvad och igelkott räknas till insektsätarna.",
-    "source": "Nationalencyklopedin, ”hardjur”, ”insektsätare”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "I Sverige har 19 arter av fladdermöss hittats. Alla är fridlysta och lever på insekter.",
-    "source": "SLU Artdatabanken, ”Fladdermöss”; Artskyddsförordningen (2007:845)",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Fjällämmeln blir mycket talrik med ungefär tre till fem års mellanrum (lämmelår). Då gynnas rovdjur som fjällräv, hermelin och vessla och många rovfåglar.",
-    "source": "Nationalencyklopedin, ”fjällämmel”; Naturvårdsverket, ”Fjällräv”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Hermelinen blir vit på vintern i större delen av Sverige men har alltid svart svansspets. Vesslan är mindre och har ingen svart svansspets.",
-    "source": "Nationalencyklopedin, ”hermelin”, ”vessla”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "explanationSv": "Men marsvin vill inte vara ensamma.",
+    "explanationJa": "モルモットは{一匹|いっぴき}でいるのを{好|この}まないので、{父親|ちちおや}は{二匹|にひき}{買|か}うと{言|い}っています。"
    }
   ]
  },
