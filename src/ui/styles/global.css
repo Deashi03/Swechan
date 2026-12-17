@@ -745,3 +745,29 @@ html[data-theme='dark'] .uni-tab.on.tone-stem { color: var(--c-primary); }
 }
 html.reduce-motion .module-menu, html.reduce-motion .module-menu.closing { animation: menu-dim 0.12s ease-out both; }
 html.reduce-motion .module-menu > * { animation: none; }
+
+/* ── 1.16 (etapp 5, förslag 2A): Uraras hopp. Times follow HOP in feedback/fx.ts; --hop-lag waits for the sound. */
+.hop-body { display: inline-block; transform-origin: 50% 100%; }
+.path-panel.hopping .hop-body { animation: hop-arc 2.3s linear var(--hop-lag, 0ms) both; }
+.path-panel.hopping .hop-fill { stroke-dasharray: 1; stroke-dashoffset: 1; animation: hop-fill 0.6s var(--ease-out) calc(0.36s + var(--hop-lag, 0ms)) both; }
+.path-panel.hopping .hop-from .path-check { animation: hop-check 0.36s var(--spring) var(--hop-lag, 0ms) both; }
+.path-panel.hopping .hop-from .path-node { animation: hop-bump 0.36s var(--ease-out) var(--hop-lag, 0ms) both; }
+.path-panel.hopping .hop-to .path-node { animation: hop-wake 0.6s var(--spring) calc(1.66s + var(--hop-lag, 0ms)) both; }
+.path-panel.hopping .hop-to .path-label { animation: hop-label 0.4s var(--ease-out) calc(1.72s + var(--hop-lag, 0ms)) both; }
+@keyframes hop-arc {
+  0%, 43% { transform: translate(var(--hop-dx), var(--hop-dy)) scale(1, 1); animation-timing-function: ease-in; }
+  48% { transform: translate(var(--hop-dx), var(--hop-dy)) scale(1.1, 0.84); animation-timing-function: ease-out; }
+  51.3% { transform: translate(var(--hop-dx), var(--hop-dy)) scale(0.94, 1.1); animation-timing-function: cubic-bezier(0.3, 0.6, 0.6, 1); }
+  62% { transform: translate(calc(var(--hop-dx) * 0.45), calc(var(--hop-dy) * 0.45 - 54px)) scale(0.97, 1.04); animation-timing-function: cubic-bezier(0.4, 0, 0.8, 0.5); }
+  72.2% { transform: translate(0, 0) scale(1, 1); animation-timing-function: ease-out; }
+  75.5% { transform: translate(0, 0) scale(1.14, 0.84); animation-timing-function: ease-out; }
+  82% { transform: translate(0, 0) scale(0.96, 1.05); }
+  88%, 100% { transform: translate(0, 0) scale(1, 1); }
+}
+@keyframes hop-fill { to { stroke-dashoffset: 0; } }
+@keyframes hop-check { from { transform: scale(0); } }
+@keyframes hop-bump { 40% { transform: translate(-50%, -50%) scale(1.1); } }
+@keyframes hop-wake { 0% { transform: translate(-50%, -50%) scale(0.94); box-shadow: 0 0 0 0 rgba(246, 201, 69, 0.7); } 40% { transform: translate(-50%, -50%) scale(1.08); } 100% { transform: translate(-50%, -50%) scale(1); box-shadow: 0 6px 0 rgba(0, 0, 0, 0.18), 0 0 0 18px rgba(246, 201, 69, 0); } }
+@keyframes hop-label { from { opacity: 0; transform: translateX(-50%) translateY(6px); } }
+.home-top .pill.streak.tick { animation: streak-tick 0.5s var(--spring) both; }
+@keyframes streak-tick { 30% { transform: scale(1.22); } }

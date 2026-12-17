@@ -14,7 +14,7 @@ const BEFORE = 3;
 const AFTER = 12;
 const MORE = 15;
 
-export function StigView({ path, ids, done, tone, title, newWordsOf }: { path: TrackPath; ids: readonly string[]; done: ReadonlySet<string>; tone: string; title?: string; newWordsOf: (id: string) => number }) {
+export function StigView({ path, ids, done, tone, title, newWordsOf, hop }: { path: TrackPath; ids: readonly string[]; done: ReadonlySet<string>; tone: string; title?: string; newWordsOf: (id: string) => number; hop?: { from: string; onStart?: () => void; onLand?: () => void } }) {
   const repo = getContent();
   const mods = useMemo(() => ids.filter((id) => repo.getModule(id)), [ids, repo]);
   const nextIndex = useMemo(() => { const i = mods.findIndex((id) => !done.has(id)); return i < 0 ? mods.length - 1 : i; }, [mods, done]);
@@ -31,7 +31,7 @@ export function StigView({ path, ids, done, tone, title, newWordsOf }: { path: T
   if (!mods.length) return null;
   return (
     <PathView
-      path={path} steps={steps} newWordsOf={newWordsOf} plain tone={tone} title={title}
+      path={path} steps={steps} newWordsOf={newWordsOf} plain tone={tone} title={title} hop={hop}
       above={to < mods.length ? <div className="path-more"><button className="btn secondary small" onClick={() => setExtra((e) => ({ ...e, after: e.after + MORE }))}>Visa fler ({mods.length - to} kvar)</button></div> : undefined}
       below={from > 0 ? <div className="path-more"><button className="btn secondary small" onClick={() => setExtra((e) => ({ ...e, before: e.before + MORE }))}>Visa tidigare ({from})</button></div> : undefined}
     />

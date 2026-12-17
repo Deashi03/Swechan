@@ -40,6 +40,8 @@ async function start() {
   );
   markStarted();
   watchFrames();
+  // 1.16: read the lexicon when the first screen has been drawn (two frames later), not before it.
+  requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(() => { void getContent().lexicon; }, 0)));
 }
 void start();
 

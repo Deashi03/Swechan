@@ -174,13 +174,34 @@ export function Home() {
   const chooseStig = (id: string) => { setStig(id); try { localStorage.setItem('swechan.homeStig', id); } catch { /* private mode */ } };
   const ownStig = useMemo(() => (path && stig !== 'vardag' ? homeStigar(path).find((st) => st.id === stig && st.pathId) : undefined), [path, stig]);
 
-  const wotd = useMemo(() => (today ? wordOfTheDay(today) : undefined), [today]);
+  // 1.16 (etapp 5): Urara hops from the module finished today to her next place, once per module
+  // (remembered on this phone, like the home moments).
+  const hopFrom = day?.modulesCompleted[day.modulesCompleted.length - 1];
+  const [streakTick, setStreakTick] = useState(false);
+  const hop = useMemo(() => {
+    if (!hopFrom) return undefined;
+    try { if (localStorage.getItem('swechan.hopSeen') === hopFrom) return undefined; } catch { return undefined; }
+    return {
+      from: hopFrom,
+      onStart: () => { try { localStorage.setItem('swechan.hopSeen', hopFrom); } catch { /* private mode */ } },
+      onLand: () => setStreakTick(true),
+    };
+  }, [hopFrom]);
+
+  // 1.16: the word of the day needs the lexicon, which is read after the first screen is drawn (main.tsx).
+  const [wotd, setWotd] = useState(() => (today && getContent().lexiconReady ? wordOfTheDay(today) : undefined));
+  useEffect(() => {
+    if (!today) return;
+    if (getContent().lexiconReady) { setWotd(wordOfTheDay(today)); return; }
+    const t = setTimeout(() => setWotd(wordOfTheDay(today)), 60);
+    return () => clearTimeout(t);
+  }, [today]);
 
   return (
     <div className="stack">
       <header className="row home-top" style={{ gap: 8 }}>
         {streak && (
-          <span className="pill streak" aria-label={`Streak: ${streak.current} ${streak.current === 1 ? 'dag' : 'dagar'}`}><Icon name="flame" size={16} />{streak.current}</span>
+          <span className={`pill streak${streakTick ? ' tick' : ''}`} aria-label={`Streak: ${streak.current} ${streak.current === 1 ? 'dag' : 'dagar'}`}><Icon name="flame" size={16} />{streak.current}</span>
         )}
         {learnedSenses && <span className="pill">{learnedSenses.size} ord</span>}
         <span className="grow" />
@@ -241,10 +262,10 @@ export function Home() {
       )}
 
       {path && ownStig && (
-        <StigView path={path} ids={ownStig.ids} done={completedIds} tone={ownStig.tone} title={ownStig.titleSv} newWordsOf={newWordsOf} />
+        <StigView path={path} ids={ownStig.ids} done={completedIds} tone={ownStig.tone} title={ownStig.titleSv} newWordsOf={newWordsOf} hop={hop} />
       )}
       {path && !ownStig && vardagSteps.length > 0 && (
-        <PathView path={path} steps={vardagSteps} only="vardag" tone="vardag" newWordsOf={newWordsOf} urara={{ name: moment?.name ?? 'urara', play: moment?.play ?? false, label: HOME_LABEL[moment?.name ?? 'urara'] ?? 'Urara' }} />
+        <PathView path={path} steps={vardagSteps} only="vardag" tone="vardag" newWordsOf={newWordsOf} hop={hop} urara={{ name: moment?.name ?? 'urara', play: moment?.play ?? false, label: HOME_LABEL[moment?.name ?? 'urara'] ?? 'Urara' }} />
       )}
 
       <section className="card today-card stack-sm" aria-labelledby="today-title">

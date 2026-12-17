@@ -60,6 +60,11 @@ export type RawContent = {
   dictionaries: unknown[];
   /** Kvalitetsplanen A4b (production build): the lexicon; full entries are then loaded with `loadDictionary`. */
   lexicon?: LexRow[];
+  /**
+   * 1.16 (etapp 1): the lexicon read on first use instead of at start (7 MB of text to parse). The first
+   * screen is drawn before it is needed; main.tsx asks for it right after (`warmLexicon`).
+   */
+  lexiconLazy?: () => { rows: LexRow[]; order?: number[] };
   /** 1.2: row numbers of the lexicon in Swedish alphabetical order (computed at build time). */
   lexiconOrder?: number[];
   /** Loads one dictionary file (by file name, e.g. "m-arbete-och-energi.json"). */
@@ -103,8 +108,10 @@ export function letterOf(lemma: string): string {
 }
 
 export class ContentRepository {
-  /** The light part of every headword (always complete). */
-  readonly lexicon: LexEntry[];
+  private lexiconList: LexEntry[] | null = null;
+  private lexiconLazy: (() => { rows: LexRow[]; order?: number[] }) | null = null;
+  /** The light part of every headword (always complete; 1.16: read on first use in the production build). */
+  get lexicon(): LexEntry[] { return this.lex(); }
   readonly categories: Category[];
   readonly modules: ModuleT[];
   readonly grammarNotes: GrammarNote[];
@@ -136,13 +143,18 @@ export class ContentRepository {
   private loadBody: (bodyFile: string) => Promise<unknown>;
 
   constructor(raw: RawContent) {
-    if (raw.lexicon && raw.loadDictionary) {
-      this.lexiconOrder = raw.lexiconOrder ?? null; // sorted at build time (lexicon.ts)
+    if (raw.lexiconLazy && raw.loadDictionary) {
       this.loadDictionary = raw.loadDictionary;
-      this.lexicon = raw.lexicon.map((row) => { const { file, ...e } = row; this.fileOfEntry.set(e.id, file); return orderSenses(e); });
+      this.lexiconLazy = raw.lexiconLazy;
+    } else if (raw.lexicon && raw.loadDictionary) {
+      this.loadDictionary = raw.loadDictionary;
+      const rows = raw.lexicon, order = raw.lexiconOrder;
+      this.lexiconLazy = () => ({ rows, order });
+      this.lex();
     } else {
       this.loadedEntries = raw.dictionaries.flatMap((d) => DictionaryFile.parse(d).entries).map(orderSenses);
-      this.lexicon = this.loadedEntries;
+      this.lexiconList = this.loadedEntries;
+      this.indexLexicon();
     }
     this.categories = trusted(CategoriesFile, raw.categories).categories;
     if (raw.modules) {
@@ -160,10 +172,6 @@ export class ContentRepository {
     this.comparisons = trusted(ComparisonsFile, raw.comparisons).comparisons;
     this.placementItems = trusted(PlacementFile, raw.placement).items;
 
-    for (const e of this.lexicon) {
-      this.lexEntryById.set(e.id, e);
-      e.senses.forEach((sense, senseIndex) => this.lexSenseById.set(sense.id, { entry: senseView(e, sense), sense, senseIndex }));
-    }
     this.indexFullEntries(this.loadedEntries);
     for (const c of this.categories) this.categoryById.set(c.id, c);
     for (const n of this.grammarNotes) this.noteById.set(n.id, n);
@@ -174,6 +182,26 @@ export class ContentRepository {
     for (const c of this.comparisons)
       for (const it of c.items) this.comparisonsBySense.set(it.senseId, [...(this.comparisonsBySense.get(it.senseId) ?? []), c]);
   }
+
+  /** The lexicon, read and indexed on first use. */
+  private lex(): LexEntry[] {
+    if (!this.lexiconList) {
+      const src = this.lexiconLazy!();
+      this.lexiconLazy = null;
+      this.lexiconOrder = src.order ?? null; // sorted at build time (lexicon.ts)
+      this.lexiconList = src.rows.map((row) => { const { file, ...e } = row; this.fileOfEntry.set(e.id, file); return orderSenses(e); });
+      this.indexLexicon();
+    }
+    return this.lexiconList;
+  }
+  private indexLexicon() {
+    for (const e of this.lexiconList!) {
+      this.lexEntryById.set(e.id, e);
+      e.senses.forEach((sense, senseIndex) => this.lexSenseById.set(sense.id, { entry: senseView(e, sense), sense, senseIndex }));
+    }
+  }
+  /** Is the lexicon read? (false only before its first use in the production build) */
+  get lexiconReady(): boolean { return !!this.lexiconList; }
 
   private indexFullEntries(list: VocabularyEntry[]) {
     for (const e of list) {
@@ -189,10 +217,10 @@ export class ContentRepository {
   /** Full sense with definition, examples and explanation, if loaded (see ensureSenses). */
   getSense(id: string) { return this.senseById.get(id); }
   /** Light headword: always available. */
-  getLexEntry(id: string) { return this.lexEntryById.get(id); }
+  getLexEntry(id: string) { this.lex(); return this.lexEntryById.get(id); }
   /** Light sense (lemma, gloss, inflection, tags, synonyms): always available. */
-  getLex(id: string): LexRef | undefined { return this.lexSenseById.get(id); }
-  hasSense(id: string): boolean { return this.lexSenseById.has(id); }
+  getLex(id: string): LexRef | undefined { this.lex(); return this.lexSenseById.get(id); }
+  hasSense(id: string): boolean { this.lex(); return this.lexSenseById.has(id); }
   private lexRefs: LexRef[] | null = null;
   /** 1.16: every light sense in lexicon order, built once (word of the day, distractors). */
   allLexRefs(): LexRef[] {
@@ -201,16 +229,19 @@ export class ContentRepository {
   }
   /** Are the full senses loaded? Unknown ids count as loaded (there is nothing to load). */
   sensesLoaded(ids: Iterable<string>): boolean {
+    this.lex();
     for (const id of ids) if (this.lexSenseById.has(id) && !this.senseById.has(id)) return false;
     return true;
   }
   /** Load the full entries behind these senses (one dictionary file per subject group chunk). */
   ensureSenses(ids: Iterable<string>): Promise<void> {
+    this.lex();
     return this.ensureEntries([...ids].map((id) => this.lexSenseById.get(id)?.entry.id).filter((x): x is string => !!x));
   }
   ensureEntries(entryIds: Iterable<string>): Promise<void> {
     if (!this.loadDictionary) return Promise.resolve();
     const files = new Set<string>();
+    this.lex();
     for (const id of entryIds) { const f = this.fileOfEntry.get(id); if (f && !this.loadedFiles.has(f)) files.add(f); }
     return Promise.all([...files].map((f) => this.loadFile(f))).then(() => undefined);
   }
@@ -221,6 +252,7 @@ export class ContentRepository {
   }
   /** 1.2: the dictionary files that are not loaded yet ("Ladda ner allt för offline"). */
   dictionaryFiles(): string[] {
+    this.lex();
     return [...new Set(this.fileOfEntry.values())].filter((f) => !this.loadedFiles.has(f));
   }
   ensureFile(file: string): Promise<void> {
@@ -316,6 +348,7 @@ export class ContentRepository {
   /** Grammar notes relevant to a sense: automatic by word class + sense-specific ones. */
   grammarNotesFor(senseId: string): GrammarNote[] {
     const ref = this.senseById.get(senseId);
+    this.lex();
     const lex = this.lexSenseById.get(senseId);
     if (!lex) return [];
     const ids: string[] = [];
