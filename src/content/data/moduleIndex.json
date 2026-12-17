@@ -22035,19 +22035,20 @@
    "bodyFile": "skador-i-rorelseapparaten.json"
   },
   {
-   "id": "m.v4-007",
-   "contentVersion": 4,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Rörelser & kroppsliga uttryck, fortsättning 4 (utkast)",
-   "titleJa": "{腱|けん}と{付着部|ふちゃくぶ}",
-   "descriptionSv": "Lär dig vad senor gör, vilka skador man kan få av för hög belastning och hur man pratar om stretching och vila.",
-   "descriptionJa": "{腱|けん}の{働|はたら}き、{負荷|ふか}のかけすぎで{起|お}こるけが、ストレッチと{休養|きゅうよう}についての{話|はな}し{方|かた}を{学|まな}びます。",
+   "id": "m.halta-och-ont-i-senorna",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-17",
+   "titleSv": "Halta och ont i senorna",
+   "titleJa": "{足|あし}を{引|ひ}きずることと{腱|けん}の{痛|いた}み",
+   "descriptionSv": "Lär dig beskriva olika sätt att gå och springa, och berätta om skador som kommer av att man tränar eller arbetar för mycket.",
+   "descriptionJa": "いろいろな{歩|ある}き{方|かた}・{走|はし}り{方|かた}を{表現|ひょうげん}し、{運動|うんどう}や{作業|さぎょう}のしすぎで{起|お}こるけがについて{話|はな}せるようになります。",
    "categoryId": "R02-A01-T06",
    "tags": [
-    "kropp",
-    "muskler"
+    "vardag",
+    "hälsa",
+    "kroppen"
    ],
-   "level": "A2",
+   "level": "B2",
    "prerequisites": [],
    "related": [],
    "recommendedOrder": 700.7007000000001,
@@ -22094,24 +22095,26 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v4-007.json"
+   "bodyFile": "halta-och-ont-i-senorna.json"
   },
   {
    "id": "m.blodcirkulationen",
    "contentVersion": 5,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-17",
    "titleSv": "Blodcirkulationen",
    "titleJa": "{血液循環|けつえきじゅんかん}",
-   "descriptionSv": "Lär dig hur blodet går runt i kroppen och vad de olika delarna av blodet gör. Du lär dig också prata om blodtryck och puls och om att ge blod.",
-   "descriptionJa": "{血液|けつえき}が{体|からだ}の{中|なか}をどのように{巡|めぐ}るか、{血液|けつえき}のそれぞれの{成分|せいぶん}が{何|なに}をするかを{学|まな}びます。{血圧|けつあつ}や{脈|みゃく}、{献血|けんけつ}についても{話|はな}せるようになります。",
+   "descriptionSv": "Lär dig hur blodet går runt i kroppen och vad blodplättarna gör, och prata om blodtryck, puls och om att ge blod.",
+   "descriptionJa": "{血液|けつえき}が{体|からだ}をどう{巡|めぐ}るか、{血小板|けっしょうばん}が{何|なに}をするかを{学|まな}び、{血圧|けつあつ}や{脈拍|みゃくはく}、{献血|けんけつ}について{話|はな}せるようになります。",
    "categoryId": "R02-A01-T05",
    "tags": [
-    "kropp",
-    "funktion",
-    "blod"
+    "vardag",
+    "hälsa",
+    "kroppen"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.halta-och-ont-i-senorna"
+   ],
    "related": [],
    "recommendedOrder": 700.7016000000001,
    "words": [
@@ -22162,18 +22165,21 @@
   {
    "id": "m.leder-och-ledband",
    "contentVersion": 6,
-   "updatedAt": "2026-12-03",
+   "updatedAt": "2026-12-17",
    "titleSv": "Leder och ledband",
    "titleJa": "{関節|かんせつ}と{靭帯|じんたい}",
-   "descriptionSv": "Lär dig hur en led är byggd, vilka sorters leder som finns och vad vanliga ledsjukdomar och knäskador heter.",
-   "descriptionJa": "{関節|かんせつ}のしくみと{種類|しゅるい}、よくある{関節|かんせつ}の{病気|びょうき}やひざのけがの{名前|なまえ}を{学|まな}びます。",
+   "descriptionSv": "Lär dig hur lederna i kroppen fungerar och berätta om en skada i knät och vad läkaren säger.",
+   "descriptionJa": "{体|からだ}の{関節|かんせつ}のしくみを{学|まな}び、ひざのけがと{医師|いし}の{説明|せつめい}について{話|はな}せるようになります。",
    "categoryId": "R02-A01-T02",
    "tags": [
-    "kropp",
-    "skelett"
+    "vardag",
+    "hälsa",
+    "kroppen"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.blodcirkulationen"
+   ],
    "related": [],
    "recommendedOrder": 700.7056,
    "words": [
@@ -22222,20 +22228,23 @@
    "bodyFile": "leder-och-ledband.json"
   },
   {
-   "id": "m.v4-063",
-   "contentVersion": 3,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Ben och skelettdelar (utkast)",
-   "titleJa": "{骨|ほね}と{骨格|こっかく}",
-   "descriptionSv": "Lär dig namnen på skelettets viktigaste ben och vad de gör, och hur man pratar om benskörhet och om att hålla skelettet starkt.",
-   "descriptionJa": "{骨格|こっかく}の{主|おも}な{骨|ほね}の{名前|なまえ}とその{働|はたら}きを{学|まな}び、{骨粗|こつそ}しょう{症|しょう}や{骨|ほね}を{強|つよ}く{保|たも}つことについて{話|はな}せるようになります。",
+   "id": "m.skelettet-och-ett-cykelfall",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-17",
+   "titleSv": "Ben och skelettdelar",
+   "titleJa": "{骨|ほね}と{骨格|こっかく}の{部分|ぶぶん}",
+   "descriptionSv": "Lär dig vad de viktigaste delarna av skelettet heter och berätta om en olycka där man bryter något.",
+   "descriptionJa": "{骨格|こっかく}のおもな{部分|ぶぶん}の{名前|なまえ}を{覚|おぼ}え、{骨|ほね}を{折|お}った{事故|じこ}について{話|はな}せるようになります。",
    "categoryId": "R02-A01-T02",
    "tags": [
-    "kropp",
-    "skelett"
+    "vardag",
+    "kroppen",
+    "skador"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.leder-och-ledband"
+   ],
    "related": [],
    "recommendedOrder": 700.7063,
    "words": [
@@ -22281,23 +22290,26 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v4-063.json"
+   "bodyFile": "skelettet-och-ett-cykelfall.json"
   },
   {
-   "id": "m.v4-079",
-   "contentVersion": 3,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Njurar och urinvägar (utkast)",
+   "id": "m.njurar-urinvagar-och-blaskatarr",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-17",
+   "titleSv": "Njurar och urinvägar",
    "titleJa": "{腎臓|じんぞう}と{尿路|にょうろ}",
-   "descriptionSv": "Lär dig hur njurarna rensar blodet och gör urin, och hur du pratar om vanliga besvär och behandlingar i vården.",
-   "descriptionJa": "{腎臓|じんぞう}が{血液|けつえき}をきれいにして{尿|にょう}を{作|つく}るしくみを{知|し}り、よくある{不調|ふちょう}や{治療|ちりょう}について{病院|びょういん}で{話|はな}せるようになります。",
+   "descriptionSv": "Lär dig hur njurarna och urinvägarna fungerar, och berätta om en vanlig infektion och ett besök på vårdcentralen.",
+   "descriptionJa": "{腎臓|じんぞう}と{尿路|にょうろ}のしくみを{学|まな}び、よくある{感染症|かんせんしょう}や{診療所|しんりょうじょ}での{受診|じゅしん}について{話|はな}せるようになります。",
    "categoryId": "R02-A01-T03",
    "tags": [
-    "kropp",
-    "organ"
+    "vardag",
+    "kroppen",
+    "hälsa"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.skelettet-och-ett-cykelfall"
+   ],
    "related": [],
    "recommendedOrder": 700.7079,
    "words": [
@@ -22343,24 +22355,26 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v4-079.json"
+   "bodyFile": "njurar-urinvagar-och-blaskatarr.json"
   },
   {
-   "id": "m.v4-086",
-   "contentVersion": 4,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Beskriva kroppsliga kännetecken (utkast)",
-   "titleJa": "{脳|のう}と{神経系|しんけいけい}",
-   "descriptionSv": "Lär dig hur hjärnan och nerverna styr kroppen, och hur man pratar om skador och sjukdomar i nervsystemet.",
-   "descriptionJa": "{脳|のう}と{神経|しんけい}が{体|からだ}をどう{動|うご}かしているかを{知|し}り、{神経系|しんけいけい}のけがや{病気|びょうき}について{話|はな}せるようになります。",
+   "id": "m.hjarnans-delar-och-sjukdomar",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-17",
+   "titleSv": "Hjärnans delar och sjukdomar",
+   "titleJa": "{脳|のう}の{部分|ぶぶん}と{病気|びょうき}",
+   "descriptionSv": "Lär dig vad hjärnans delar heter och vad de gör, och berätta om sjukdomar och skador som kan drabba hjärnan.",
+   "descriptionJa": "{脳|のう}の{各部分|かくぶぶん}の{名前|なまえ}と{働|はたら}きを{覚|おぼ}え、{脳|のう}に{起|お}こる{病気|びょうき}やけがについて{話|はな}せるようになります。",
    "categoryId": "R02-A01-T01",
    "tags": [
-    "kropp",
-    "organ",
-    "hjärna"
+    "vardag",
+    "kroppen",
+    "hälsa"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.njurar-urinvagar-och-blaskatarr"
+   ],
    "related": [],
    "recommendedOrder": 700.7086,
    "words": [
@@ -22406,7 +22420,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v4-086.json"
+   "bodyFile": "hjarnans-delar-och-sjukdomar.json"
   },
   {
    "id": "m.v4-112",
@@ -25052,21 +25066,20 @@
    "bodyFile": "infektionssjukdomar.json"
   },
   {
-   "standard": 2,
-   "id": "m.v4-004",
-   "contentVersion": 3,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Stukning och fraktur (utkast)",
-   "titleJa": "ねんざと{骨折|こっせつ}",
-   "descriptionSv": "Lär dig vad man gör när någon har stukat foten eller brutit ett ben: hur man minskar svullnaden, när man ska söka vård och vad som händer på akuten.",
-   "descriptionJa": "{足|あし}をねんざしたときや{骨|ほね}を{折|お}ったときにすることを{学|まな}びます。{腫|は}れを{抑|おさ}える{方法|ほうほう}、{病院|びょういん}に{行|い}くべきとき、{救急外来|きゅうきゅうがいらい}で{何|なに}をするかがわかるようになります。",
+   "id": "m.en-stukad-fot",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-17",
+   "titleSv": "En stukad fot",
+   "titleJa": "ねんざした{足|あし}",
+   "descriptionSv": "Lär dig berätta om en skada på foten, säga vad man ska göra vid en stukning och förstå vad läkaren säger.",
+   "descriptionJa": "{足|あし}のけがについて{話|はな}し、ねんざのときにすべきことを{言|い}い、{医師|いし}の{説明|せつめい}を{理解|りかい}できるようになります。",
    "categoryId": "R02-A02-T05",
    "tags": [
+    "vardag",
     "hälsa",
-    "första hjälpen",
-    "skada"
+    "skador"
    ],
-   "level": "A2",
+   "level": "B1",
    "prerequisites": [],
    "related": [],
    "recommendedOrder": 800.7004000000001,
@@ -25112,24 +25125,27 @@
      "active": true
     }
    ],
-   "bodyFile": "v4-004.json"
+   "standard": 2,
+   "bodyFile": "en-stukad-fot.json"
   },
   {
-   "standard": 2,
-   "id": "m.v4-020",
-   "contentVersion": 4,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Medvetslöshet (utkast)",
-   "titleJa": "{意識|いしき}を{失|うしな}う",
-   "descriptionSv": "Lär dig hjälpa någon som har svimmat eller är medvetslös: hur du tar reda på om personen är vaken och andas, och hur du lägger den så att den kan andas fritt tills hjälpen kommer.",
-   "descriptionJa": "{気|き}を{失|うしな}った{人|ひと}や{意識|いしき}のない{人|ひと}を{助|たす}ける{方法|ほうほう}を{学|まな}びます。{目|め}が{覚|さ}めているか、{息|いき}をしているかを{確|たし}かめる{方法|ほうほう}と、{助|たす}けが{来|く}るまで{楽|らく}に{息|いき}ができるように{寝|ね}かせる{方法|ほうほう}がわかるようになります。",
+   "id": "m.medvetsloshet-och-forsta-hjalpen",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-17",
+   "titleSv": "Medvetslöshet och första hjälpen",
+   "titleJa": "{意識不明|いしきふめい}と{応急手当|おうきゅうてあて}",
+   "descriptionSv": "Lär dig vad man gör när någon har svimmat eller är medvetslös, och förstå orden som används vid första hjälpen.",
+   "descriptionJa": "{人|ひと}が{気絶|きぜつ}したり{意識|いしき}を{失|うしな}ったりしたときにすることと、{応急手当|おうきゅうてあて}で{使|つか}う{言葉|ことば}が{分|わ}かるようになります。",
    "categoryId": "R02-A02-T05",
    "tags": [
+    "vardag",
     "hälsa",
     "första hjälpen"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.en-stukad-fot"
+   ],
    "related": [],
    "recommendedOrder": 800.702,
    "words": [
@@ -25174,24 +25190,27 @@
      "active": true
     }
    ],
-   "bodyFile": "v4-020.json"
+   "standard": 2,
+   "bodyFile": "medvetsloshet-och-forsta-hjalpen.json"
   },
   {
-   "standard": 2,
-   "id": "m.v4-026",
-   "contentVersion": 5,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Symtom & besvär, fortsättning 2 (utkast)",
-   "titleJa": "{慢性|まんせい}の{病気|びょうき}",
-   "descriptionSv": "Lär dig prata om sjukdomar som inte går över, om skillnaden mellan att bota och att lindra, och om hur man kan leva ett bra liv med en kronisk sjukdom.",
-   "descriptionJa": "{治|なお}らない{病気|びょうき}について、{治|なお}すことと{和|やわ}らげることの{違|ちが}いについて、そして{慢性|まんせい}の{病気|びょうき}とともにどうよく{生|い}きるかについて{話|はな}せるようになります。",
+   "id": "m.leva-med-en-kronisk-sjukdom",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-17",
+   "titleSv": "Leva med en kronisk sjukdom",
+   "titleJa": "{慢性|まんせい}の{病気|びょうき}とともに{生|い}きる",
+   "descriptionSv": "Lär dig prata om sjukdomar som inte går över, förstå skillnaden mellan att bota och att lindra och berätta hur man lever med en sjukdom.",
+   "descriptionJa": "{治|なお}らない{病気|びょうき}について{話|はな}し、「{治|なお}す」と「{和|やわ}らげる」の{違|ちが}いを{理解|りかい}し、{病気|びょうき}とともにどう{暮|く}らすかを{話|はな}せるようになります。",
    "categoryId": "R02-A02-T01",
    "tags": [
+    "vardag",
     "hälsa",
-    "sjukdom"
+    "sjukdomar"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.medvetsloshet-och-forsta-hjalpen"
+   ],
    "related": [],
    "recommendedOrder": 800.7026000000001,
    "words": [
@@ -25236,25 +25255,27 @@
      "active": true
     }
    ],
-   "bodyFile": "v4-026.json"
+   "standard": 2,
+   "bodyFile": "leva-med-en-kronisk-sjukdom.json"
   },
   {
-   "standard": 2,
-   "id": "m.v4-040",
-   "contentVersion": 5,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Sömnvanor (utkast)",
+   "id": "m.somnvanor-och-insomningsproblem",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-17",
+   "titleSv": "Sömnvanor",
    "titleJa": "{睡眠習慣|すいみんしゅうかん}",
-   "descriptionSv": "Lär dig prata om hur du sover och vad du kan göra för att sova bättre, till exempel med fasta tider och en lugn kväll utan skärmar.",
-   "descriptionJa": "どのように{眠|ねむ}っているか、そしてよく{眠|ねむ}るために{何|なに}ができるか（{決|き}まった{時間|じかん}や、{画面|がめん}を{見|み}ない{静|しず}かな{夜|よる}など）について{話|はな}せるようになります。",
+   "descriptionSv": "Lär dig berätta hur du sover, beskriva problem med sömnen och förstå råd från vården om hur man sover bättre.",
+   "descriptionJa": "{自分|じぶん}の{睡眠|すいみん}について{話|はな}し、{睡眠|すいみん}の{悩|なや}みを{説明|せつめい}し、よく{眠|ねむ}るための{医療者|いりょうしゃ}のアドバイスが{分|わ}かるようになります。",
    "categoryId": "R02-A02-T06",
    "tags": [
+    "vardag",
     "hälsa",
-    "förebyggande",
     "sömn"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.leva-med-en-kronisk-sjukdom"
+   ],
    "related": [],
    "recommendedOrder": 800.7040000000001,
    "words": [
@@ -25299,25 +25320,27 @@
      "active": true
     }
    ],
-   "bodyFile": "v4-040.json"
+   "standard": 2,
+   "bodyFile": "somnvanor-och-insomningsproblem.json"
   },
   {
-   "standard": 2,
    "id": "m.undersokning-och-provtagning",
    "contentVersion": 7,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-17",
    "titleSv": "Undersökning och provtagning",
    "titleJa": "{診察|しんさつ}と{検査|けんさ}",
-   "descriptionSv": "Lär dig förstå vad läkaren säger under en undersökning och vilka prover och bilder som kan behövas.",
-   "descriptionJa": "{診察中|しんさつちゅう}に{医者|いしゃ}が{言|い}うことや、どんな{検査|けんさ}や{画像|がぞう}が{必要|ひつよう}になるかがわかるようになります。",
+   "descriptionSv": "Lär dig förstå vad som händer vid undersökningar i vården och känna igen tecken på allvarliga sjukdomar.",
+   "descriptionJa": "{医療機関|いりょうきかん}での{検査|けんさ}で{何|なに}が{行|おこな}われるかを{理解|りかい}し、{重|おも}い{病気|びょうき}のサインに{気|き}づけるようになります。",
    "categoryId": "R02-A02-T02",
    "tags": [
+    "vardag",
     "hälsa",
-    "vård",
-    "vårdbesök"
+    "vården"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.somnvanor-och-insomningsproblem"
+   ],
    "related": [],
    "recommendedOrder": 800.7045,
    "words": [
@@ -25362,25 +25385,27 @@
      "active": true
     }
    ],
+   "standard": 2,
    "bodyFile": "undersokning-och-provtagning.json"
   },
   {
-   "standard": 2,
-   "id": "m.v4-050",
-   "contentVersion": 4,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Skillnaden mellan symtom och diagnos (utkast)",
+   "id": "m.fran-symtom-till-diagnos",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-17",
+   "titleSv": "Skillnaden mellan symtom och diagnos",
    "titleJa": "{症状|しょうじょう}と{診断|しんだん}の{違|ちが}い",
-   "descriptionSv": "Lär dig förstå hur läkaren går från dina symtom till en diagnos, och vad det betyder när läkaren misstänker, utreder eller utesluter en sjukdom.",
-   "descriptionJa": "{医師|いし}が{症状|しょうじょう}からどのように{診断|しんだん}にたどり{着|つ}くのか、そして{病気|びょうき}を{疑|うたが}う、{調|しら}べる、{除外|じょがい}するとはどういうことかがわかるようになります。",
+   "descriptionSv": "Lär dig förstå hur en läkare går från symtom till diagnos och prata om misstankar, undersökningar och svar.",
+   "descriptionJa": "{医師|いし}が{症状|しょうじょう}から{診断|しんだん}にたどり{着|つ}く{流|なが}れを{理解|りかい}し、{疑|うたが}い・{検査|けんさ}・{結果|けっか}について{話|はな}せるようになります。",
    "categoryId": "R02-A02-T03",
    "tags": [
+    "vardag",
     "hälsa",
-    "sjukdom",
-    "vård"
+    "vården"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.undersokning-och-provtagning"
+   ],
    "related": [],
    "recommendedOrder": 800.705,
    "words": [
@@ -25425,25 +25450,27 @@
      "active": true
     }
    ],
-   "bodyFile": "v4-050.json"
+   "standard": 2,
+   "bodyFile": "fran-symtom-till-diagnos.json"
   },
   {
-   "standard": 2,
    "id": "m.halsoundersokningar",
    "contentVersion": 4,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-17",
    "titleSv": "Hälsoundersökningar",
    "titleJa": "{健康診断|けんこうしんだん}",
-   "descriptionSv": "Lär dig vad som händer när du går på en hälsokontroll eller screening: vilka prov som tas, vad mätvärdena betyder och varför det är bra att upptäcka sjukdomar tidigt.",
-   "descriptionJa": "{健康診断|けんこうしんだん}やスクリーニングを{受|う}けるときに{何|なに}をするか、どんな{検査|けんさ}があるか、{測定値|そくていち}が{何|なに}を{意味|いみ}するか、そして{病気|びょうき}を{早|はや}く{見|み}つけることがなぜ{大切|たいせつ}かがわかるようになります。",
+   "descriptionSv": "Lär dig förstå vilka kontroller och undersökningar man kallas till i Sverige och berätta om en hälsokontroll.",
+   "descriptionJa": "スウェーデンで{受|う}けるよう{呼|よ}ばれる{検査|けんさ}や{健診|けんしん}が{分|わ}かり、{健康|けんこう}チェックについて{話|はな}せるようになります。",
    "categoryId": "R02-A02-T06",
    "tags": [
+    "vardag",
     "hälsa",
-    "förebyggande",
-    "vård"
+    "vården"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.fran-symtom-till-diagnos"
+   ],
    "related": [],
    "recommendedOrder": 800.7053000000001,
    "words": [
@@ -25488,25 +25515,27 @@
      "active": true
     }
    ],
+   "standard": 2,
    "bodyFile": "halsoundersokningar.json"
   },
   {
-   "standard": 2,
-   "id": "m.v4-082",
-   "contentVersion": 6,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Vårdbesök, fortsättning 1 (utkast)",
-   "titleJa": "{発疹|ほっしん}とかゆみ",
-   "descriptionSv": "Lär dig beskriva hur huden ser ut och känns när den kliar, svider eller har utslag, och vad som kan ha orsakat det.",
-   "descriptionJa": "かゆいとき、ひりひりするとき、{発疹|ほっしん}が{出|で}たときに、{皮膚|ひふ}がどう{見|み}えてどう{感|かん}じるか、{何|なに}が{原因|げんいん}かもしれないかを{説明|せつめい}できるようになります。",
+   "id": "m.vardbesok-och-hudbesvar",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-17",
+   "titleSv": "Vårdbesök och hudbesvär",
+   "titleJa": "{受診|じゅしん}と{肌|はだ}のトラブル",
+   "descriptionSv": "Lär dig berätta om vanliga besvär som åksjuka och problem med huden, och förstå vart man vänder sig när vårdcentralen är stängd.",
+   "descriptionJa": "{乗|の}り{物酔|ものよ}いや{肌|はだ}のトラブルなどよくある{不調|ふちょう}について{話|はな}し、{診療所|しんりょうじょ}が{閉|し}まっているときにどこへ{行|い}けばよいかが{分|わ}かるようになります。",
    "categoryId": "R02-A02-T02",
    "tags": [
+    "vardag",
     "hälsa",
-    "symtom",
-    "hud"
+    "vården"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.halsoundersokningar"
+   ],
    "related": [],
    "recommendedOrder": 800.7082,
    "words": [
@@ -25551,25 +25580,27 @@
      "active": true
     }
    ],
-   "bodyFile": "v4-082.json"
+   "standard": 2,
+   "bodyFile": "vardbesok-och-hudbesvar.json"
   },
   {
-   "standard": 2,
-   "id": "m.v4-089",
-   "contentVersion": 3,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Allergier och astma (utkast)",
-   "titleJa": "アレルギーと{喘息|ぜんそく}",
-   "descriptionSv": "Lär dig berätta om allergier och astma, förstå vad som orsakar besvären och känna igen en svår allergisk reaktion som kräver hjälp direkt.",
-   "descriptionJa": "アレルギーや{喘息|ぜんそく}について{話|はな}し、{症状|しょうじょう}の{原因|げんいん}を{理解|りかい}し、すぐに{助|たす}けが{必要|ひつよう}な{重|おも}いアレルギー{反応|はんのう}に{気|き}づけるようになります。",
+   "id": "m.allergier-pa-forskolan",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-17",
+   "titleSv": "Allergier i vardagen",
+   "titleJa": "{日常|にちじょう}のアレルギー",
+   "descriptionSv": "Lär dig förstå information om allergier, till exempel från en förskola, och prata om pollen, pälsdjur och svåra allergiska reaktioner.",
+   "descriptionJa": "{保育園|ほいくえん}などからのアレルギーのお{知|し}らせを{理解|りかい}し、{花粉|かふん}・{動物|どうぶつ}・{重|おも}いアレルギー{反応|はんのう}について{話|はな}せるようになります。",
    "categoryId": "R02-A02-T03",
    "tags": [
+    "vardag",
     "hälsa",
-    "sjukdom",
     "allergi"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.vardbesok-och-hudbesvar"
+   ],
    "related": [],
    "recommendedOrder": 800.7089000000001,
    "words": [
@@ -25614,25 +25645,27 @@
      "active": true
     }
    ],
-   "bodyFile": "v4-089.json"
+   "standard": 2,
+   "bodyFile": "allergier-pa-forskolan.json"
   },
   {
-   "standard": 2,
    "id": "m.brannskador",
    "contentVersion": 3,
-   "updatedAt": "2026-12-03",
+   "updatedAt": "2026-12-17",
    "titleSv": "Brännskador",
    "titleJa": "やけど",
-   "descriptionSv": "Lär dig ta hand om brännskador, från skållning och solbränna till frätskador och elolyckor, och prata om hur man undviker brand.",
-   "descriptionJa": "{熱湯|ねっとう}によるやけどや{日焼|ひや}けから、{化学|かがく}やけどや{感電事故|かんでんじこ}まで、やけどの{手当|てあ}てを{学|まな}び、{火事|かじ}を{防|ふせ}ぐ{方法|ほうほう}について{話|はな}せるようになります。",
+   "descriptionSv": "Lär dig vad man gör vid en brännskada och prata om hur man undviker olyckor med hett vatten och eld hemma.",
+   "descriptionJa": "やけどをしたときの{対処法|たいしょほう}を{学|まな}び、{家|いえ}で{熱湯|ねっとう}や{火|ひ}による{事故|じこ}を{防|ふせ}ぐ{方法|ほうほう}について{話|はな}せるようになります。",
    "categoryId": "R02-A02-T05",
    "tags": [
+    "vardag",
     "hälsa",
-    "första hjälpen",
-    "brännskada"
+    "säkerhet"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.allergier-pa-forskolan"
+   ],
    "related": [],
    "recommendedOrder": 800.7101,
    "words": [
@@ -25677,24 +25710,27 @@
      "active": true
     }
    ],
+   "standard": 2,
    "bodyFile": "brannskador.json"
   },
   {
-   "standard": 2,
    "id": "m.biverkningar-och-varningar",
    "contentVersion": 8,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-17",
    "titleSv": "Biverkningar och varningar",
-   "titleJa": "{副作用|ふくさよう}と{警告|けいこく}",
-   "descriptionSv": "Lär dig förstå varningarna i bipacksedeln, prata om biverkningar och veta när ett läkemedel kan påverka bilkörning, amning eller andra mediciner.",
-   "descriptionJa": "{添付文書|てんぷぶんしょ}の{注意書|ちゅういが}きを{理解|りかい}し、{副作用|ふくさよう}について{話|はな}し、{薬|くすり}が{運転|うんてん}や{授乳|じゅにゅう}、ほかの{薬|くすり}に{影響|えいきょう}するのはどんなときかがわかるようになります。",
+   "titleJa": "{副作用|ふくさよう}と{注意書|ちゅういが}き",
+   "descriptionSv": "Lär dig förstå varningar och information om biverkningar när du får ett nytt läkemedel.",
+   "descriptionJa": "{新|あたら}しい{薬|くすり}をもらったとき、{注意書|ちゅういが}きや{副作用|ふくさよう}の{説明|せつめい}が{分|わ}かるようになります。",
    "categoryId": "R02-A02-T04",
    "tags": [
+    "vardag",
     "hälsa",
     "läkemedel"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.brannskador"
+   ],
    "related": [],
    "recommendedOrder": 800.7104,
    "words": [
@@ -25739,6 +25775,7 @@
      "active": true
     }
    ],
+   "standard": 2,
    "bodyFile": "biverkningar-och-varningar.json"
   },
   {
@@ -29289,20 +29326,20 @@
    "bodyFile": "beslut-och-tvekan.json"
   },
   {
-   "standard": 2,
-   "id": "m.v4-011",
-   "contentVersion": 5,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Vanor och beteendeförändring (utkast)",
+   "id": "m.vanor-och-att-andra-dem",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-17",
+   "titleSv": "Vanor och beteendeförändring",
    "titleJa": "{習慣|しゅうかん}と{行動|こうどう}の{変化|へんか}",
-   "descriptionSv": "Lär dig prata om vanor och om hur man ändrar dem, till exempel med nyårslöften och små steg.",
-   "descriptionJa": "{習慣|しゅうかん}について、また{新年|しんねん}の{抱負|ほうふ}や{小|ちい}さな{一歩|いっぽ}など、{習慣|しゅうかん}を{変|か}える{方法|ほうほう}について{話|はな}せるようになります。",
+   "descriptionSv": "Lär dig prata om vanor, varför de är svåra att ändra och hur man kan göra för att ändra dem lite i taget.",
+   "descriptionJa": "{習慣|しゅうかん}について、それを{変|か}えるのがなぜ{難|むずか}しいか、どうすれば{少|すこ}しずつ{変|か}えられるかを{話|はな}せるようになります。",
    "categoryId": "R02-A03-T06",
    "tags": [
-    "motivation",
-    "vanor"
+    "vardag",
+    "vanor",
+    "hälsa"
    ],
-   "level": "B1",
+   "level": "B2",
    "prerequisites": [],
    "related": [],
    "recommendedOrder": 900.7011,
@@ -29348,23 +29385,27 @@
      "active": true
     }
    ],
-   "bodyFile": "v4-011.json"
+   "standard": 2,
+   "bodyFile": "vanor-och-att-andra-dem.json"
   },
   {
-   "id": "m.v4-030",
-   "contentVersion": 5,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Personlighet & temperament, fortsättning 1 (utkast)",
-   "titleJa": "{動|うご}きと{可動域|かどういき}",
-   "descriptionSv": "Lär dig beskriva hur väl kroppen rör sig: hur långt en led kan böjas, hur länge man orkar och hur barn lär sig styra sina rörelser.",
-   "descriptionJa": "{体|からだ}がどれだけよく{動|うご}くかを{描写|びょうしゃ}することを{学|まな}びます。{関節|かんせつ}がどこまで{曲|ま}がるか、どれだけ{長|なが}く{続|つづ}けられるか、{子|こ}どもがどう{動|うご}きを{身|み}につけるかを{言|い}えるようになります。",
+   "id": "m.stretching-och-rorlighet",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-17",
+   "titleSv": "Stretching och rörlighet",
+   "titleJa": "ストレッチと{体|からだ}の{柔|やわ}らかさ",
+   "descriptionSv": "Lär dig prata om hur rörlig kroppen är, förstå instruktioner vid stretching och berätta om muskler som är spända eller ömmar.",
+   "descriptionJa": "{体|からだ}がどのくらい{動|うご}くかについて{話|はな}し、ストレッチの{指示|しじ}を{理解|りかい}し、こわばった{筋肉|きんにく}や{痛|いた}む{場所|ばしょ}について{話|はな}せるようになります。",
    "categoryId": "R02-A03-T04",
    "tags": [
-    "kropp",
-    "rörelse"
+    "vardag",
+    "kroppen",
+    "träning"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.vanor-och-att-andra-dem"
+   ],
    "related": [],
    "recommendedOrder": 900.7030000000001,
    "words": [
@@ -29410,23 +29451,26 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v4-030.json"
+   "bodyFile": "stretching-och-rorlighet.json"
   },
   {
-   "id": "m.v4-070",
-   "contentVersion": 4,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Stress & återhämtning, fortsättning 1 (utkast)",
-   "titleJa": "{運動器|うんどうき}のけが",
-   "descriptionSv": "Lär dig berätta om en skada i ben, armar eller muskler och om vården efteråt, från röntgen till träning med sjukgymnast.",
-   "descriptionJa": "{脚|あし}や{腕|うで}や{筋肉|きんにく}のけがと、その{後|あと}の{治療|ちりょう}について{話|はな}すことを{学|まな}びます。レントゲンから{理学療法士|りがくりょうほうし}とのリハビリまで{扱|あつか}います。",
+   "id": "m.kryckor-och-ett-hett-temperament",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-17",
+   "titleSv": "Kryckor och ett hett temperament",
+   "titleJa": "{松葉杖|まつばづえ}と{短気|たんき}な{性格|せいかく}",
+   "descriptionSv": "Lär dig beskriva hur en person reagerar och tar hand om andra, och berätta om hjälpmedel och träning efter en skada.",
+   "descriptionJa": "{人|ひと}の{反応|はんのう}の{仕方|しかた}や{人|ひと}への{気配|きくば}りを{説明|せつめい}し、けがのあとの{補助具|ほじょぐ}やリハビリについて{話|はな}せるようになります。",
    "categoryId": "R02-A03-T05",
    "tags": [
-    "kropp",
-    "skada"
+    "vardag",
+    "personlighet",
+    "hälsa"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.stretching-och-rorlighet"
+   ],
    "related": [],
    "recommendedOrder": 900.707,
    "words": [
@@ -29472,7 +29516,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v4-070.json"
+   "bodyFile": "kryckor-och-ett-hett-temperament.json"
   },
   {
    "standard": 2,
@@ -33217,19 +33261,20 @@
    "bodyFile": "flort-smicker-och-karleksbevis.json"
   },
   {
-   "id": "m.v4-034",
-   "contentVersion": 5,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Vänskap, fortsättning 2 (utkast)",
-   "titleJa": "{動|うご}きと{可動域|かどういき}",
-   "descriptionSv": "Lär dig beskriva hur väl kroppen rör sig: hur långt en led kan böjas, hur länge man orkar och hur barn lär sig styra sina rörelser.",
-   "descriptionJa": "{体|からだ}がどれだけよく{動|うご}くかを{描写|びょうしゃ}することを{学|まな}びます。{関節|かんせつ}がどこまで{曲|ま}がるか、どれだけ{長|なが}く{続|つづ}けられるか、{子|こ}どもがどう{動|うご}きを{身|み}につけるかを{言|い}えるようになります。",
+   "id": "m.benbrott-aterhamtning-och-omtanke",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-17",
+   "titleSv": "Benbrott, återhämtning och omtanke",
+   "titleJa": "{骨折|こっせつ}、{回復|かいふく}、そして{思|おも}いやり",
+   "descriptionSv": "Lär dig berätta om ett benbrott och träningen efteråt, och om hur man visar omtanke och tackar en vän som har hjälpt till.",
+   "descriptionJa": "{骨折|こっせつ}とその{後|ご}のリハビリについて{話|はな}し、{助|たす}けてくれた{友|とも}だちへの{思|おも}いやりや{感謝|かんしゃ}の{伝|つた}え{方|かた}が{分|わ}かるようになります。",
    "categoryId": "R02-A04-T02",
    "tags": [
-    "kropp",
-    "rörelse"
+    "vardag",
+    "hälsa",
+    "vänskap"
    ],
-   "level": "A2",
+   "level": "B2",
    "prerequisites": [],
    "related": [],
    "recommendedOrder": 1000.7034000000001,
@@ -33276,25 +33321,26 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v4-034.json"
+   "bodyFile": "benbrott-aterhamtning-och-omtanke.json"
   },
   {
-   "standard": 2,
-   "id": "m.v4-093",
-   "contentVersion": 5,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Högtider & familjehändelser, fortsättning 1 (utkast)",
-   "titleJa": "{妊娠|にんしん}と{出産|しゅっさん}",
-   "descriptionSv": "Lär dig prata om en graviditet, om besöken hos barnmorskan och om vad som händer när ett barn föds.",
-   "descriptionJa": "{妊娠|にんしん}について、また{助産師|じょさんし}の{健診|けんしん}や、{赤|あか}ちゃんが{生|う}まれるときに{起|お}こることについて{話|はな}せるようになります。",
+   "id": "m.ett-nytt-barn-i-familjen",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-17",
+   "titleSv": "Ett nytt barn i familjen",
+   "titleJa": "{家族|かぞく}に{赤|あか}ちゃんが{生|う}まれる",
+   "descriptionSv": "Lär dig berätta om en förlossning, om livet som föräldraledig och om en fest med hela släkten.",
+   "descriptionJa": "{出産|しゅっさん}、{育休中|いくきゅうちゅう}の{生活|せいかつ}、{親戚|しんせき}みんなで{開|ひら}くお{祝|いわ}いについて{話|はな}せるようになります。",
    "categoryId": "R02-A04-T05",
    "tags": [
+    "vardag",
     "familj",
-    "graviditet",
-    "barn"
+    "föräldraledighet"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.benbrott-aterhamtning-och-omtanke"
+   ],
    "related": [],
    "recommendedOrder": 1000.7093000000001,
    "words": [
@@ -33339,7 +33385,8 @@
      "active": true
     }
    ],
-   "bodyFile": "v4-093.json"
+   "standard": 2,
+   "bodyFile": "ett-nytt-barn-i-familjen.json"
   },
   {
    "standard": 2,
@@ -43428,18 +43475,18 @@
   {
    "id": "m.hantera-stressiga-perioder",
    "contentVersion": 6,
-   "updatedAt": "2026-12-03",
+   "updatedAt": "2026-12-17",
    "titleSv": "Hantera stressiga perioder",
    "titleJa": "{忙|いそが}しい{時期|じき}を{乗|の}り{切|き}る",
-   "descriptionSv": "Lär dig beskriva en stressig tid och berätta hur du väljer bort saker, sänker kraven och tar hand om dig själv.",
-   "descriptionJa": "{忙|いそが}しい{時期|じき}の{様子|ようす}を{説明|せつめい}し、{何|なに}かをあきらめたり{求|もと}めるレベルを{下|さ}げたりして{自分|じぶん}を{大切|たいせつ}にする{方法|ほうほう}を{話|はな}せるようになります。",
+   "descriptionSv": "Lär dig berätta om en stressig tid i livet, ge råd om hur man klarar den och prata förtroligt med en vän.",
+   "descriptionJa": "{人生|じんせい}の{忙|いそが}しい{時期|じき}について{話|はな}し、それを{乗|の}り{切|き}る{方法|ほうほう}をアドバイスし、{友|とも}だちと{打|う}ち{解|と}けて{話|はな}せるようになります。",
    "categoryId": "R02-A06-T06",
    "tags": [
-    "motgångar",
+    "vardag",
     "stress",
-    "vardag"
+    "relationer"
    ],
-   "level": "B1",
+   "level": "B2",
    "prerequisites": [],
    "related": [],
    "recommendedOrder": 1200.7023000000002,
@@ -43491,18 +43538,21 @@
   {
    "id": "m.utvardera-framsteg",
    "contentVersion": 4,
-   "updatedAt": "2026-12-03",
+   "updatedAt": "2026-12-17",
    "titleSv": "Utvärdera framsteg",
    "titleJa": "{進歩|しんぽ}を{評価|ひょうか}する",
-   "descriptionSv": "Lär dig prata om hur man ser och mäter sina framsteg, om tider när det inte går framåt och om hur man utvärderar ett arbete.",
-   "descriptionJa": "{自分|じぶん}の{進歩|しんぽ}をどう{確|たし}かめ、どう{測|はか}るか、{進|すす}まない{時期|じき}のこと、そして{取|と}り{組|く}みをどう{評価|ひょうか}するかについて{話|はな}せるようになります。",
+   "descriptionSv": "Lär dig berätta om att lära sig något nytt som vuxen, beskriva framsteg och bakslag och se tillbaka på hur det har gått.",
+   "descriptionJa": "{大人|おとな}になってから{何|なに}かを{新|あたら}しく{学|まな}ぶことについて{話|はな}し、{進歩|しんぽ}や{後退|こうたい}を{説明|せつめい}し、これまでを{振|ふ}り{返|かえ}れるようになります。",
    "categoryId": "R02-A06-T04",
    "tags": [
+    "vardag",
     "lärande",
-    "utvärdering"
+    "livet"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.hantera-stressiga-perioder"
+   ],
    "related": [],
    "recommendedOrder": 1200.7037,
    "words": [
@@ -43551,20 +43601,23 @@
    "bodyFile": "utvardera-framsteg.json"
   },
   {
-   "id": "m.v4-059",
-   "contentVersion": 6,
-   "updatedAt": "2026-12-12",
-   "titleSv": "Förändra sin självbild (utkast)",
+   "id": "m.se-sig-sjalv-med-nya-ogon",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-17",
+   "titleSv": "Förändra sin självbild",
    "titleJa": "{自己像|じこぞう}を{変|か}える",
-   "descriptionSv": "Lär dig prata om hur man kan se på sig själv på ett nytt sätt och bli snällare mot sig själv.",
-   "descriptionJa": "{自分|じぶん}を{新|あたら}しい{見方|みかた}で{見|み}ることや、{自分|じぶん}にもっとやさしくすることについて{話|はな}せるようになります。",
+   "descriptionSv": "Lär dig prata om hur man ser på sig själv, om att bli äldre och om att vara vänligare mot sig själv.",
+   "descriptionJa": "{自分|じぶん}をどう{見|み}ているか、{年|とし}をとること、{自分|じぶん}にもっとやさしくすることについて{話|はな}せるようになります。",
    "categoryId": "R02-A06-T05",
    "tags": [
-    "identitet",
-    "personlig utveckling"
+    "vardag",
+    "självbild",
+    "livet"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.utvardera-framsteg"
+   ],
    "related": [],
    "recommendedOrder": 1200.7059000000002,
    "words": [
@@ -43610,24 +43663,26 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v4-059.json"
+   "bodyFile": "se-sig-sjalv-med-nya-ogon.json"
   },
   {
    "id": "m.skolbarnets-vardag",
    "contentVersion": 8,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Skolbarnets vardag",
-   "titleJa": "{学童|がくどう}の{日常|にちじょう}",
-   "descriptionSv": "Lär dig beskriva en vanlig vardag för ett skolbarn i Sverige, från skolvägen och fritiden till kompisar och problem som mobbning.",
-   "descriptionJa": "スウェーデンの{小学生|しょうがくせい}の{普通|ふつう}の{毎日|まいにち}を{説明|せつめい}できるようになります。{通学|つうがく}や{放課後|ほうかご}の{活動|かつどう}から、{友達|ともだち}やいじめなどの{問題|もんだい}までです。",
+   "updatedAt": "2026-12-17",
+   "titleSv": "Från skolbarn till pension",
+   "titleJa": "{小学生|しょうがくせい}から{定年|ていねん}まで",
+   "descriptionSv": "Lär dig prata om olika skeden i livet: barnens vardag i skolan, kroppens förändringar runt 50 och tiden när barnen flyttar och pensionen närmar sig.",
+   "descriptionJa": "{学校|がっこう}での{子|こ}どもの{日常|にちじょう}、50{歳前後|さいぜんご}の{体|からだ}の{変化|へんか}、{子|こ}どもが{巣立|すだ}ち{定年|ていねん}が{近|ちか}づく{時期|じき}など、{人生|じんせい}のさまざまな{段階|だんかい}について{話|はな}せるようになります。",
    "categoryId": "R02-A06-T01",
    "tags": [
-    "barndom",
-    "skola",
-    "livsfaser"
+    "vardag",
+    "familj",
+    "livet"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.se-sig-sjalv-med-nya-ogon"
+   ],
    "related": [],
    "recommendedOrder": 1200.7067,
    "words": [
@@ -43676,21 +43731,23 @@
    "bodyFile": "skolbarnets-vardag.json"
   },
   {
-   "id": "m.v4-074",
-   "contentVersion": 4,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Bilda familj (utkast)",
+   "id": "m.bilda-familj-och-bli-foralder",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-17",
+   "titleSv": "Bilda familj",
    "titleJa": "{家庭|かてい}を{築|きず}く",
-   "descriptionSv": "Lär dig prata om att bilda familj: att vilja ha barn, vägar till föräldraskap när det är svårt, livet som barnfamilj och olika sorters familjer.",
-   "descriptionJa": "{家庭|かてい}を{築|きず}くことについて{話|はな}せるようになります：{子|こ}どもがほしいという{気持|きも}ち、{難|むずか}しいときの{親|おや}になる{方法|ほうほう}、{子育|こそだ}て{世帯|せたい}の{生活|せいかつ}、そしていろいろな{形|かたち}の{家族|かぞく}です。",
+   "descriptionSv": "Lär dig prata om att träffa en partner, vilja ha barn och bli förälder, och förstå hur vården kan hjälpa par som har svårt att få barn.",
+   "descriptionJa": "パートナーとの{出会|であ}い、{子|こ}どもがほしい{気持|きも}ち、{親|おや}になることについて{話|はな}し、{子|こ}どもができにくいカップルを{医療|いりょう}がどう{助|たす}けるかが{分|わ}かるようになります。",
    "categoryId": "R02-A06-T02",
    "tags": [
-    "vuxenliv",
+    "vardag",
     "familj",
-    "livsfaser"
+    "relationer"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.skolbarnets-vardag"
+   ],
    "related": [],
    "recommendedOrder": 1200.7074,
    "words": [
@@ -43736,24 +43793,26 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v4-074.json"
+   "bodyFile": "bilda-familj-och-bli-foralder.json"
   },
   {
    "id": "m.spadbarnstid",
    "contentVersion": 5,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Spädbarnstid",
-   "titleJa": "{乳児期|にゅうじき}",
-   "descriptionSv": "Lär dig prata om en bebis första år: hur barnet knyter an till sina föräldrar, leker, lär sig röra sig och får sina första tänder.",
-   "descriptionJa": "{赤|あか}ちゃんの{最初|さいしょ}の1{年|ねん}について{話|はな}せるようになります：{親|おや}との{愛着|あいちゃく}、{遊|あそ}び、{体|からだ}の{動|うご}かし{方|かた}、そして{最初|さいしょ}の{歯|は}が{生|は}えることです。",
+   "updatedAt": "2026-12-17",
+   "titleSv": "Dags att gå i pension",
+   "titleJa": "{定年退職|ていねんたいしょく}のとき",
+   "descriptionSv": "Lär dig prata om att gå i pension, förstå vanliga ord om den svenska pensionen och berätta om livet efter arbetet.",
+   "descriptionJa": "{定年退職|ていねんたいしょく}について{話|はな}し、スウェーデンの{年金|ねんきん}のよく{使|つか}う{言葉|ことば}を{理解|りかい}し、{仕事|しごと}をやめたあとの{生活|せいかつ}について{話|はな}せるようになります。",
    "categoryId": "R02-A06-T01",
    "tags": [
-    "barndom",
-    "bebis",
-    "livsfaser"
+    "vardag",
+    "pension",
+    "livet"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.bilda-familj-och-bli-foralder"
+   ],
    "related": [],
    "recommendedOrder": 1200.7096000000001,
    "words": [
