@@ -1,20 +1,21 @@
 {
- "standard": 2,
  "id": "m.forklara-orsak-och-konsekvens",
  "contentVersion": 8,
- "updatedAt": "2026-12-13",
- "titleSv": "Förklara orsak och konsekvens",
- "titleJa": "{原因|げんいん}と{結果|けっか}を{説明|せつめい}する",
- "descriptionSv": "Lär dig förklara varför något händer och vad det leder till, från en enkel orsak till en lång kedja av följder.",
- "descriptionJa": "{物事|ものごと}がなぜ{起|お}こるのか、そしてそれが{何|なに}につながるのかを、{簡単|かんたん}な{原因|げんいん}から{長|なが}い{連鎖|れんさ}まで{説明|せつめい}できるようになります。",
+ "updatedAt": "2026-12-17",
+ "titleSv": "Småprat och gentjänster",
+ "titleJa": "{雑談|ざつだん}とお{返|かえ}し",
+ "descriptionSv": "Lär dig småprata med kollegor, undvika känsliga ämnen och be artigt om en tjänst och tacka genom att ge något tillbaka.",
+ "descriptionJa": "{同僚|どうりょう}と{雑談|ざつだん}をし、デリケートな{話題|わだい}を{避|さ}け、ていねいに{頼|たの}みごとをして、お{返|かえ}しで{感謝|かんしゃ}を{示|しめ}せるようになります。",
  "categoryId": "R02-A05-T02",
  "tags": [
+  "vardag",
   "samtal",
-  "argument",
-  "orsak"
+  "artighet"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.klavertramp-och-pinsamma-stunder"
+ ],
  "related": [],
  "recommendedOrder": 1100.6036,
  "words": [
@@ -60,95 +61,88 @@
   }
  ],
  "reading": {
-  "titleSv": "En trött vecka",
+  "titleSv": "Fika, tystnad och en flytt",
   "paragraphs": [
-   "Kenji är trött på jobbet hela veckan. Hans kollega Lina frågar vad det beror på. Kenji vet inte riktigt. Det är svårt att se vad som ligger bakom.",
-   "Lina tror att mobilen kan bidra till problemet. Kenji läser nämligen nyheter i sängen varje kväll. Ljuset från skärmen kan orsaka dålig sömn, och dålig sömn leder till trötthet.",
-   "Det har blivit en ond cirkel. När Kenji är trött dricker han mycket kaffe. Kaffet medför att han sover ännu sämre, och nästa dag är han ännu tröttare. Det är orsak och verkan.",
-   "I tisdags utlöste ett litet misstag en kedjereaktion. Kenji försov sig, missade bussen och kom för sent till ett viktigt möte. Det fick konsekvenser: chefen blev irriterad. En följd av det var att Kenji fick jobba över.",
-   "Kenji hittade lösningen av en slump. En kväll glömde han mobilen på jobbet, och han sov hela natten. Nu lägger han mobilen i köket på kvällen. Tack vare det sover han bättre, och en positiv bieffekt är att han läser mer. Lina skrattar: – Det var oundvikligt att du blev trött. Det kunde jag ha förutsagt!"
+   "Yuki har bott i Sverige i ett år. I början tyckte hon att svenskarna var tysta. På fikat på jobbet var det ofta en pinsam tystnad, tyckte hon. Men hennes kollega Anna sa: – Det är en kulturskillnad. Här är det helt okej att vara tyst en stund.",
+   "Nu vet Yuki vad man pratar om på fikat: vädret, helgen och semestern. Det blir ett ganska ytligt samtal, men det är trevligt. Lön är däremot ett känsligt ämne. Och skvaller om kollegor tycker Anna inte om.",
+   "En kollega, Per, kan prata på i en halvtimme om sin båt. Yuki lyssnar och nickar. Hon har lärt sig att man inte måste säga så mycket själv.",
+   "En dag behövde Yuki hjälp. Hon skulle flytta och hade ingen bil. Hon frågade Anna: – Kan du hjälpa mig att flytta på lördag, om det inte är för mycket begärt? – Med nöje! svarade Anna. Anna blev glad att Yuki frågade.",
+   "Efter flytten ville Yuki återgälda hjälpen. Hon bjöd Anna på japansk middag i sin nya lägenhet. – Det här är en gentjänst, sa Yuki. Anna skrattade: – Då hjälper jag dig gärna fler gånger!"
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Vad tror Lina kan bidra till Kenjis problem?",
+    "focus": "detail",
+    "promptSv": "Vad tyckte Yuki om fikat på jobbet i början?",
     "options": [
-     "Chefen",
-     "Bussen",
-     "Köket",
-     "Mobilen"
+     "Alla pratade om lön.",
+     "Det var för mycket skvaller.",
+     "Ingen drack kaffe.",
+     "Det var ofta en pinsam tystnad."
     ],
     "correctIndex": 3,
-    "explanationSv": "Lina tror att mobilen kan bidra till problemet.",
-    "explanationJa": "{携帯|けいたい}が{原因|げんいん}の{一|ひと}つだと{思|おも}っています。"
+    "explanationSv": "På fikat på jobbet var det ofta en pinsam tystnad, tyckte hon.",
+    "explanationJa": "{最初|さいしょ}は、{職場|しょくば}のお{茶|ちゃ}の{時間|じかん}によく{気|き}まずい{沈黙|ちんもく}があると{感|かん}じていました。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "usage",
-    "promptSv": "Varför är det en ond cirkel?",
+    "promptSv": "Varför säger Yuki ”om det inte är för mycket begärt” till Anna?",
     "options": [
-     "Kenji tycker om kaffe",
-     "Kenji sover för mycket",
-     "Tröttheten leder till kaffe, och kaffet leder till mer trötthet",
-     "Mötet var för långt"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "När Kenji är trött dricker han kaffe, och kaffet gör att han sover sämre och blir ännu tröttare.",
-    "explanationJa": "{疲|つか}れるとコーヒーを{飲|の}み、コーヒーのせいでさらに{眠|ねむ}れなくなり、もっと{疲|つか}れるからです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad blev en följd av att Kenji kom för sent?",
-    "options": [
-     "Han fick ledigt",
-     "Han fick jobba över",
-     "Han fick en ny mobil",
-     "Han missade lunchen"
+     "Hon vill inte ha hjälp.",
+     "Hon ber om en stor tjänst och vill vara artig.",
+     "Hon är arg på Anna.",
+     "Hon vill betala Anna."
     ],
     "correctIndex": 1,
-    "explanationSv": "En följd av det var att Kenji fick jobba över.",
-    "explanationJa": "{残業|ざんぎょう}することになりました。"
+    "explanationSv": "Hon skulle flytta och hade ingen bil.",
+    "explanationJa": "{引|ひ}っ{越|こ}しの{手伝|てつだ}いは{大|おお}きな{頼|たの}みごとなので、ていねいに「もしご{迷惑|めいわく}でなければ」と{言|い}っています。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Anna tycker om skvaller om kollegor.",
+    "correct": false,
+    "explanationSv": "Och skvaller om kollegor tycker Anna inte om.",
+    "explanationJa": "アンナは{同僚|どうりょう}についてのうわさ{話|ばなし}が{好|す}きではありません。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Kenji hittade lösningen av en slump.",
+    "focus": "inference",
+    "statementSv": "Anna ville gärna hjälpa Yuki.",
     "correct": true,
-    "explanationSv": "En kväll glömde han mobilen på jobbet, och han sov hela natten.",
-    "explanationJa": "ある{晩|ばん}{携帯|けいたい}を{職場|しょくば}に{忘|わす}れて、{一晩中|ひとばんじゅう}{眠|ねむ}れました。"
+    "explanationSv": "Anna blev glad att Yuki frågade.",
+    "explanationJa": "アンナは「{喜|よろこ}んで」と{答|こた}え、ユキに{頼|たの}まれてうれしく{思|おも}いました。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Lina blev förvånad över att Kenji var trött.",
-    "correct": false,
-    "explanationSv": "Lina säger att det var oundvikligt och att hon kunde ha förutsagt det.",
-    "explanationJa": "リナは{避|さ}けられなかったことで、{予測|よそく}できたと{言|い}っています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "1177 råder att undvika skärmar strax före sänggåendet och kaffe på kvällen, eftersom det kan göra det svårare att sova.",
-    "source": "1177 (1177.se), råd vid sömnbesvär",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "promptSv": "Varför bjöd Yuki Anna på middag?",
+    "options": [
+     "Det var Annas födelsedag.",
+     "Anna var hungrig.",
+     "Yuki skulle flytta igen.",
+     "Hon ville göra något tillbaka för hjälpen."
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Efter flytten ville Yuki återgälda hjälpen.",
+    "explanationJa": "{引|ひ}っ{越|こ}しを{手伝|てつだ}ってもらったお{返|かえ}しをしたかったからです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni förklarar orsaker och konsekvenser i vardagen, till exempel varför någon är trött.",
+  "scenarioSv": "Ni pratar om småprat med kollegor och om att be om och ge tillbaka tjänster.",
   "discussionPoints": [
-   "Vad beror det på när du sover dåligt?",
-   "Berätta om en kedjereaktion som du har varit med om.",
-   "Har du någon gång hamnat i en ond cirkel? Hur kom du ur den?",
-   "Har du träffat någon viktig person av en slump?"
+   "Vad pratar man om på en fikapaus i ditt land?",
+   "Vilka ämnen är känsliga att prata om med en kollega?",
+   "Hur ber du en vän om en stor tjänst?",
+   "Hur brukar du göra en gentjänst när någon har hjälpt dig?"
   ]
- }
+ },
+ "standard": 2
 }
