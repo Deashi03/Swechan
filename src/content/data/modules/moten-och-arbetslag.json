@@ -1,18 +1,21 @@
 {
  "id": "m.moten-och-arbetslag",
  "contentVersion": 11,
- "updatedAt": "2026-12-13",
- "titleSv": "Möten och arbetslag",
- "titleJa": "{会議|かいぎ}とチーム",
- "descriptionSv": "Här lär du dig att delta i möten på jobbet. Du förstår hur ett möte är ordnat med dagordning, ordförande och protokoll, och du kan ta upp en fråga, följa upp ett beslut och samarbeta i ett arbetslag.",
- "descriptionJa": "{職場|しょくば}の{会議|かいぎ}に{参加|さんか}できるようになります。{議題|ぎだい}、{議長|ぎちょう}、{議事録|ぎじろく}など{会議|かいぎ}の{進|すす}め{方|かた}がわかり、{問題|もんだい}を{出|だ}したり、{決|き}まったことを{確|たし}かめたり、チームで{協力|きょうりょく}したりできるようになります。",
+ "updatedAt": "2026-12-17",
+ "titleSv": "Möten, ledighet och försäkringar",
+ "titleJa": "{会議|かいぎ}、{休暇|きゅうか}、{保険|ほけん}",
+ "descriptionSv": "Här lär du dig att delta i möten på jobbet och prata om vad som gäller när någon är ledig med barn eller behöver försäkringar genom jobbet.",
+ "descriptionJa": "{職場|しょくば}の{会議|かいぎ}に{参加|さんか}し、{子|こ}どものために{休|やす}むときのことや、{職場|しょくば}を{通|つう}じた{保険|ほけん}について{話|はな}せるようになります。",
  "categoryId": "R03-A03-T02",
  "tags": [
+  "vardag",
   "arbete",
   "möten"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.skatt-pa-inkomsten"
+ ],
  "related": [],
  "recommendedOrder": 1500.6136,
  "words": [
@@ -60,10 +63,10 @@
  "reading": {
   "titleSv": "Måndagsmötet",
   "paragraphs": [
-   "Erik arbetar som lärare på högstadiet. Han ingår i ett arbetslag med fem andra lärare. Arbetslaget har veckomöte varje måndag i det lilla mötesrummet. Ibland är det videomöte, när någon är hemma.",
+   "Erik arbetar som lärare på högstadiet. Han ingår i ett arbetslag med fem andra lärare. Arbetslaget har veckomöte varje måndag i det lilla mötesrummet. I dag saknas en kollega. Hennes son har feber, så hon vabbar.",
    "Förra veckan var det arbetsplatsträff, och rektorn Karin kallade till möte. Hon skickade dagordningen några dagar innan. På mötet var Karin ordförande, och Erik var sekreterare. Han antecknade allt och skrev sedan protokollet.",
-   "Karin började med att ta upp frågan om skolans nya schema. Sedan fick Erik lägga fram ett förslag: lärarna i arbetslaget skulle samarbeta mer och planera lektioner tillsammans. Alla tyckte att det var en bra idé.",
-   "Till slut fattade de beslutet att prova Eriks förslag under fyra veckor. – Vi följer upp det på nästa arbetsplatsträff, sa Karin. Fram till dess ska arbetslaget ha en kort avstämning varje fredag.",
+   "Karin började med att berätta att alla anställda har en livförsäkring och en olycksfallsförsäkring genom jobbet. Sedan tog hon upp en fråga om personalen: Anders ska snart vara hemma med sin dotter. Under hans föräldraledighet måste någon annan ta hans lektioner.",
+   "Till sist fick Erik lägga fram ett förslag: lärarna i arbetslaget skulle samarbeta mer och planera lektioner tillsammans. De beslutade att prova förslaget under fyra veckor. – Vi följer upp det på nästa arbetsplatsträff, sa Karin. Fram till dess ska arbetslaget ha en kort avstämning varje fredag.",
    "Efter mötet skickade Erik protokollet till alla. Han tycker om möten när de är korta och när man fattar beslut. – Det värsta är möten där vi bara pratar och pratar, säger han och skrattar."
   ],
   "questions": [
@@ -75,7 +78,7 @@
     "options": [
      "Karin",
      "Erik",
-     "Rektorn och Erik",
+     "Anders",
      "Ingen"
     ],
     "correctIndex": 1,
@@ -85,17 +88,17 @@
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vilket förslag lade Erik fram?",
+    "focus": "inference",
+    "promptSv": "Varför saknas en kollega på veckomötet?",
     "options": [
-     "Att lärarna skulle samarbeta mer",
-     "Att mötena skulle bli längre",
-     "Att skolan skulle ha nytt schema",
-     "Att arbetslaget skulle få en ny rektor"
+     "Hon är föräldraledig.",
+     "Hon är hemma med sin sjuka son.",
+     "Hon har semester.",
+     "Hon är på ett annat möte."
     ],
-    "correctIndex": 0,
-    "explanationSv": "Lärarna i arbetslaget skulle samarbeta mer och planera lektioner tillsammans.",
-    "explanationJa": "{教師|きょうし}たちがもっと{協力|きょうりょく}するという{提案|ていあん}です。"
+    "correctIndex": 1,
+    "explanationSv": "Hennes son har feber, så hon vabbar.",
+    "explanationJa": "{息子|むすこ}が{熱|ねつ}を{出|だ}したので、{看病|かんびょう}のために{仕事|しごと}を{休|やす}んでいます。"
    },
    {
     "kind": "choice",
@@ -103,14 +106,14 @@
     "focus": "usage",
     "promptSv": "Vad betyder det att de ska följa upp förslaget?",
     "options": [
-     "De ska senare kontrollera hur det har gått",
-     "De ska glömma förslaget",
-     "De ska skriva ett nytt förslag",
-     "De ska fråga eleverna"
+     "De ska senare kontrollera hur det har gått.",
+     "De ska glömma förslaget.",
+     "De ska skriva ett nytt förslag.",
+     "De ska fråga eleverna."
     ],
     "correctIndex": 0,
-    "explanationSv": "Vi följer upp det på nästa arbetsplatsträff.",
-    "explanationJa": "{後|あと}でうまくいったかを{確|たし}かめるという{意味|いみ}です。"
+    "explanationSv": "– Vi följer upp det på nästa arbetsplatsträff, sa Karin.",
+    "explanationJa": "{後|あと}でうまくいったかどうかを{確|たし}かめるという{意味|いみ}です。"
    },
    {
     "kind": "truefalse",
@@ -119,34 +122,26 @@
     "statementSv": "Arbetslaget har veckomöte på fredagar.",
     "correct": false,
     "explanationSv": "Arbetslaget har veckomöte varje måndag i det lilla mötesrummet.",
-    "explanationJa": "{週例会議|しゅうれいかいぎ}は{月曜日|げつようび}です。"
+    "explanationJa": "{週例会議|しゅうれいかいぎ}は{毎週月曜日|まいしゅうげつようび}です。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Erik tycker inte om långa möten utan beslut.",
+    "statementSv": "Anders ska vara borta från jobbet en tid.",
     "correct": true,
-    "explanationSv": "Det värsta är möten där vi bara pratar och pratar …",
-    "explanationJa": "{決定|けってい}のない{長|なが}い{会議|かいぎ}は{好|す}きではありません。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Arbetsplatsträffar (APT) är vanliga på svenska arbetsplatser, särskilt i offentlig sektor, där de ofta finns i lokala samverkansavtal. De är inte lagstadgade.",
-    "source": "Suntarbetsliv: Arbetsplatsträffar; Arbetsmiljöverket: Samverkan på arbetsplatsen",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "explanationSv": "Under hans föräldraledighet måste någon annan ta hans lektioner.",
+    "explanationJa": "アンデシュは{育休|いくきゅう}を{取|と}るので、ほかの{人|ひと}が{授業|じゅぎょう}を{代|か}わりにします。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om möten och om att arbeta i grupp.",
+  "scenarioSv": "Ni pratar om möten och om att vara borta från jobbet.",
   "discussionPoints": [
    "Vad gör ett möte bra eller dåligt?",
    "Har du varit ordförande eller sekreterare på ett möte?",
-   "Föredrar du videomöten eller möten i ett mötesrum?",
-   "Vad är viktigt när man samarbetar i ett arbetslag?"
+   "Hur fungerar föräldraledighet i ditt land?",
+   "Vad gör man i ditt land när ett barn är sjukt och föräldrarna jobbar?"
   ]
  },
  "standard": 2
