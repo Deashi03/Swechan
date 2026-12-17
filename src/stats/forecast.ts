@@ -14,6 +14,8 @@ export type Forecast = {
   days: { date: StudyDate; count: number }[];
   /** Tomorrow's review: the words that will be planned (at most the daily cap) and those that must wait. */
   tomorrow: { words: number; waiting: number; minutes: number };
+  /** 1.17: the measured seconds per task (computeForecast only), for "ungefär 6 min" on the home screen. */
+  secondsPerTask?: number;
 };
 
 /** Seconds a review task takes when there is no history to measure from. */
@@ -66,11 +68,9 @@ export async function computeForecast(day: DailySessionRecord, at: Date = clockN
   const cards = await db.cards.where('due').below(bound).toArray();
   const dueDates = cards.filter((c) => repo.hasSense(c.senseId)).map((c) => ({ id: c.id, date: toStudyDate(new Date(c.due), settings.timeZone) }));
   const events = await db.reviewEvents.where('date').aboveOrEqual(addDays(today, -14)).toArray();
-  return forecastFrom({
-    dueDates,
-    today,
-    remainingToday: new Set(day.reviewPlan.slice(day.reviewIndex)),
-    cap: settings.dailyReviewCount,
-    secondsPerTask: secondsPerTask(events),
-  });
+  const sec = secondsPerTask(events);
+  return {
+    ...forecastFrom({ dueDates, today, remainingToday: new Set(day.reviewPlan.slice(day.reviewIndex)), cap: settings.dailyReviewCount, secondsPerTask: sec }),
+    secondsPerTask: sec,
+  };
 }

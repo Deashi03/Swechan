@@ -24,19 +24,28 @@ describe('1.16: stigar', () => {
     expect(all.length).toBe(path.modulesOf('vardag').length + path.modulesOf('universitet').length);
   });
 
-  it('a drawn stig shows finished modules, marks the next one, and draws more on request', async () => {
+  it('1.17 (punkt 1): the whole stig can be scrolled to its last module; only the part near the screen is drawn, no "Visa fler"', async () => {
     const path = await loadTrackPath();
-    const ids = path.modulesOfPath('studiesvenska').filter((id) => getContent().getModule(id));
+    const ids = path.modulesOf('universitet').filter((id) => getContent().getModule(id));
     const done = new Set(ids.slice(0, 5));
-    render(<StigView path={path} ids={ids} done={done} tone="grund" title="Grundsvenska" newWordsOf={() => 5} />);
+    const { container } = render(<StigView path={path} ids={ids} done={done} tone="universitet" title="Universitet" newWordsOf={() => 5} />);
     const stig = screen.getByRole('region', { name: 'Stigen' });
-    expect(stig.querySelectorAll('.path-step.done')).toHaveLength(3);
+    expect(screen.queryByRole('button', { name: /^Visa fler|^Visa tidigare/ })).toBeNull();
+    expect(stig.querySelectorAll('.path-step.done').length).toBeGreaterThan(0);
     expect(stig.querySelectorAll('.path-step.next')).toHaveLength(1);
-    const before = stig.querySelectorAll('.path-step').length;
-    act(() => { screen.getByRole('button', { name: /^Visa fler/ }).click(); });
-    expect(stig.querySelectorAll('.path-step').length).toBeGreaterThan(before);
-    act(() => { screen.getByRole('button', { name: /^Visa tidigare/ }).click(); });
-    expect(stig.querySelectorAll('.path-step.done')).toHaveLength(5);
+    const drawn = stig.querySelectorAll('.path-step').length;
+    expect(drawn).toBeLessThan(40);
+    // The canvas is as tall as the whole stig.
+    const canvas = container.querySelector<HTMLElement>('.path-canvas')!;
+    expect(parseInt(canvas.style.height, 10)).toBeGreaterThan(ids.length * 100);
+    // Scroll to the top of the panel: the last module of the stig is drawn.
+    const scroller = container.querySelector<HTMLElement>('.path-scroll')!;
+    Object.defineProperty(scroller, 'clientHeight', { configurable: true, value: 500 });
+    scroller.scrollTop = 0;
+    await act(async () => { scroller.dispatchEvent(new Event('scroll')); await new Promise((r) => requestAnimationFrame(() => r(null))); });
+    const last = getContent().getModule(ids[ids.length - 1]!)!;
+    expect(stig.querySelector(`[aria-label^="${last.titleSv},"]`)).toBeTruthy();
+    expect(stig.querySelectorAll('.path-step').length).toBeLessThan(40);
   });
 
   it('Urara hops once from the module just finished: the scene starts, lands and ends', async () => {

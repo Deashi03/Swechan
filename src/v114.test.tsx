@@ -280,8 +280,11 @@ describe('etapp 11: screens', () => {
     await screen.findByText(/Fokus:/);
     const tabs = screen.getByRole('tablist', { name: 'Stigar' }).querySelectorAll('[role="tab"]');
     expect([...tabs].map((t) => t.textContent)).toEqual(['STEM', 'Humaniora', 'Samhälle']);
-    const cols = screen.getByRole('list', { name: 'Stigar i STEM' }).querySelectorAll('li strong');
+    const cols = screen.getByRole('list', { name: 'Stigar i STEM' }).querySelectorAll('.stig-column-title');
     expect([...cols].map((c) => c.textContent)).toEqual(['Naturvetenskap', 'Matematik', 'Teknik & data']);
+    // 1.17 (D3): every column is a stig of its own that can be scrolled, not a picture with "Öppna stigen".
+    expect(screen.getByRole('region', { name: 'Stigen Naturvetenskap' })).toBeTruthy();
+    expect(screen.queryByText(/Öppna stigen/)).toBeNull();
     fireEvent.click(screen.getByText(/Fokus:/));
     expect(screen.queryByRole('radio', { name: /Grundsvenska/ })).toBeNull();
     fireEvent.click(await screen.findByRole('radio', { name: /Humaniora/ }));

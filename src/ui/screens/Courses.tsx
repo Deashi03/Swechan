@@ -7,11 +7,11 @@
 import { PageSkeleton } from '../components/Skeleton';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
-import type { CourseSpan, SystemId, TrackPath } from '../../content/tracks';
+import type { SystemId, TrackPath } from '../../content/tracks';
 import { getContent } from '../../content/repository';
 import { getDb } from '../../storage/db';
 import { updateSettings } from '../../storage/settings';
-import { useSettings, useTrackPath } from '../app/hooks';
+import { useSettings, useToday, useTrackPath } from '../app/hooks';
 import { goBack, href } from '../app/router';
 import { Art } from '../art/LazyArt';
 import { BottomSheet } from '../components/BottomSheet';
@@ -23,6 +23,7 @@ import { toast } from '../components/Toast';
 import { StigView } from '../home/StigView';
 import { homeStigar } from '../home/stigar';
 import { reduced } from '../../feedback/fx';
+import { recommendedModule } from '../../modules/moduleService';
 
 const fmt = (n: number) => n.toLocaleString('sv-SE');
 
@@ -30,52 +31,67 @@ function useDone(): Set<string> | undefined {
   return useLiveQuery(async () => new Set((await getDb().moduleProgress.where('status').equals('completed').toArray()).map((p) => p.moduleId)), []);
 }
 
+/** The senses the learner has cards for (learned words). */
+export function useLearned(): Set<string> | undefined {
+  return useLiveQuery(async () => new Set((await getDb().cards.orderBy('senseId').uniqueKeys()) as string[]), []);
+}
+
+/** 1.17: today's recommended module, so that the stig marks it "Rekommenderad i dag". */
+function useRecommendedId(): string | undefined {
+  return useLiveQuery(async () => (await recommendedModule())?.id, []);
+}
+
 function useOpened(): Set<string> {
   return useLiveQuery(async () => new Set((await getDb().rewards.toArray()).map((r) => r.id)), [], new Set<string>());
 }
 
-/** "Grundkurs · 4 av 274": how far the learner has come in the course she is in. */
-function courseLine(path: TrackPath, c: CourseSpan | undefined, done: Set<string>): { title: string; done: number; total: number } | null {
-  if (!c) return null;
-  const ids = path.modulesOfCourse(c);
-  return { title: c.titleSv, done: ids.filter((id) => done.has(id)).length, total: ids.length };
-}
-
-/** Kurser, at the top: one card per stig (1.16: Vardagssvenska, Grundsvenska and Universitet), plus the chapters and trophies. */
+/**
+ * Kurser, at the top. 1.17 (del 2, punkt 9): the stigar live here (until 1.17 on the home screen). Three buttons
+ * choose the stig; Vardagssvenska and Grundsvenska are drawn below, whole and freely scrollable, and Universitet
+ * opens STEM, Humaniora and Samhälle. Urara hops here from the module she finished to the next one.
+ */
 export function SystemsOverview() {
   const path = useTrackPath();
   const done = useDone();
-  const settings = useSettings();
+  const learned = useLearned();
+  const recId = useRecommendedId();
+  const today = useToday();
+  const day = useLiveQuery(() => (today ? getDb().dailySessions.get(today) : undefined), [today]);
+  const [stig, setStig] = useState<string>(() => { try { return localStorage.getItem('swechan.homeStig') ?? 'vardag'; } catch { return 'vardag'; } });
+  const choose = (id: string) => { setStig(id); try { localStorage.setItem('swechan.homeStig', id); } catch { /* private mode */ } };
+  const hopFrom = day?.modulesCompleted[day.modulesCompleted.length - 1];
+  const hop = useMemo(() => {
+    if (!hopFrom) return undefined;
+    try { if (localStorage.getItem('swechan.hopSeen') === hopFrom) return undefined; } catch { return undefined; }
+    return { from: hopFrom, onStart: () => { try { localStorage.setItem('swechan.hopSeen', hopFrom); } catch { /* private mode */ } } };
+  }, [hopFrom]);
   if (!path || !done) return null;
-  const focusTitle = settings.focusPath ? path.studyPaths.find((p) => p.id === settings.focusPath)?.titleSv : undefined;
+  const repo = getContent();
+  const newWordsOf = (id: string) => (repo.getModule(id)?.words ?? []).filter((w) => !learned?.has(w.senseId)).length;
+  const stigar = homeStigar(path);
+  const shown = stigar.find((st) => st.id === stig && st.id !== 'universitet') ?? stigar[0]!;
   return (
     <section className="stack-sm" aria-label="Tre stigar">
-      <div className="section-title" style={{ marginTop: 0 }}>Tre stigar</div>
-      {homeStigar(path).map((st) => {
-        const all = st.ids;
-        const n = all.filter((m) => done.has(m)).length;
-        const line = st.system ? courseLine(path, path.currentCourse(st.system, done), done) : null;
-        return (
-          <a key={st.id} className={`card clickable system-card ${st.tone}`} href={href(st.route)} style={{ textDecoration: 'none', color: 'inherit' }}>
-            <div className="row between"><strong>{st.titleSv}</strong><Icon name="chevron" size={18} /></div>
-            {line && st.id !== 'universitet' ? (
-              <>
-                <div className="xsmall muted">{line.title} · {fmt(line.done)} av {fmt(line.total)} moduler</div>
-                <ProgressBar value={line.done} max={line.total} label={`${st.titleSv}, ${line.title}`} />
-              </>
-            ) : <ProgressBar value={n} max={all.length} label={st.titleSv} />}
-            <div className="xsmall muted">
-              {fmt(n)} av {fmt(all.length)} moduler{st.system ? ' i hela stigen' : ''}
-              {st.id === 'universitet' && <> · STEM, Humaniora och Samhälle · Fokus: {focusTitle ?? 'inget'}</>}
-            </div>
-          </a>
-        );
-      })}
-      <a className="list-item card" href={href({ name: 'chapters' })} style={{ padding: '10px 16px' }}>
-        <span className="icon-circle" aria-hidden><Icon name="chest" size={18} /></span>
-        <span className="grow"><strong>Kapitel och pokaler</strong><br /><span className="xsmall muted">En kista efter var tionde modul, en pokal för varje kurs</span></span>
-        <Icon name="chevron" size={18} />
-      </a>
+      <div className="system-bars three" role="group" aria-label="Stigar">
+        {stigar.map((st) => {
+          const course = st.system && st.id !== 'universitet' ? path.currentCourse(st.system, done) : undefined;
+          const ids = course ? path.modulesOfCourse(course) : st.ids;
+          const doneN = ids.filter((id) => done.has(id)).length;
+          const label = `${st.titleSv}${course ? `, ${course.titleSv}` : ''}: ${doneN} av ${ids.length} moduler`;
+          const body = (
+            <>
+              <strong>{st.titleSv}</strong>
+              <ProgressBar value={doneN} max={ids.length} label={st.titleSv} onPrimary />
+              <span className="xsmall">{course ? `${course.titleSv} · ` : ''}{fmt(doneN)} av {fmt(ids.length)}</span>
+            </>
+          );
+          return st.id === 'universitet'
+            ? <a key={st.id} className={`system-bar ${st.tone}`} href={href(st.route)} aria-label={`${label}. Öppna Universitet`}>{body}</a>
+            : <button key={st.id} type="button" className={`system-bar ${st.tone}${shown.id === st.id ? ' on' : ''}`} aria-pressed={shown.id === st.id} aria-label={label} onClick={() => choose(st.id)}>{body}</button>;
+        })}
+      </div>
+      <StigView key={shown.id} path={path} ids={shown.ids} done={done} tone={shown.tone} title={shown.titleSv} newWordsOf={newWordsOf} currentId={recId} hop={hop} urara={{ name: 'urara', play: false, label: 'Urara' }} />
+      <a className="row xsmall stig-open" href={href(shown.route)}>Kurser och spår i {shown.titleSv} <Icon name="chevron" size={14} /></a>
     </section>
   );
 }
@@ -161,6 +177,9 @@ let lastUniPage: string | null = null;
 function UniversityView({ path, done, opened, initialPath }: { path: TrackPath; done: Set<string>; opened: Set<string>; initialPath?: string }) {
   const settings = useSettings();
   const repo = getContent();
+  const learned = useLearned();
+  const newWordsOf = (id: string) => (repo.getModule(id)?.words ?? []).filter((w) => !learned?.has(w.senseId)).length;
+  const recId = useRecommendedId();
   const paths = path.universityPaths();
   const sys = path.systems.find((s) => s.id === 'universitet')!;
   const [picking, setPicking] = useState(false);
@@ -208,25 +227,20 @@ function UniversityView({ path, done, opened, initialPath }: { path: TrackPath; 
                 <span className="xsmall muted">{fmt(n)} av {fmt(mods.length)} moduler klara</span>
                 {sp.courses !== false && <CourseRow path={path} systemId="universitet" pathId={sp.id} done={done} opened={opened} />}
               </div>
+              {/* 1.17 (del 2, punkt 3, D3): every column is a real stig that scrolls on its own; the heading shows it on the whole screen. */}
               <ul className="stig-columns" aria-label={`Stigar i ${sp.titleSv}`} style={{ gridTemplateColumns: `repeat(${Math.min(3, sections.length)}, minmax(0, 1fr))` }}>
                 {sections.map((sec) => {
                   const ids = sec.ids.filter((m) => repo.getModule(m));
                   const dn = ids.filter((m) => done.has(m)).length;
-                  const next = ids.filter((m) => !done.has(m)).slice(0, 3);
                   return (
-                    <li key={sec.key}>
-                      <a className="stig-column" href={href({ name: 'studyPath', id: sp.id, section: sec.key })} aria-label={`${sec.titleSv}: ${dn} av ${ids.length} moduler. Öppna stigen`}>
+                    <li key={sec.key} className="stig-column">
+                      <a className="stig-column-head" href={href({ name: 'studyPath', id: sp.id, section: sec.key })} aria-label={`${sec.titleSv}: ${dn} av ${ids.length} moduler. Visa stigen på hela skärmen`}>
                         <strong className="stig-column-title">{sec.titleSv}</strong>
-                        <span className="xsmall muted">{fmt(dn)} av {fmt(ids.length)}</span>
-                        <span className="stig-mini" aria-hidden>
-                          {next.length === 0 && <span className="ok-dot"><Icon name="check" size={14} /></span>}
-                          {[...next].reverse().map((m, k) => (
-                            <span key={m} className={`stig-mini-node${k === next.length - 1 ? ' next' : ''}`}><Art id={m} size={k === next.length - 1 ? 40 : 30} /></span>
-                          ))}
-                        </span>
-                        <span className="xsmall stig-column-next">{next[0] ? repo.getModule(next[0])!.titleSv : 'Alla klara'}</span>
-                        <span className="stig-column-open">Öppna stigen <Icon name="chevron" size={14} /></span>
+                        <span className="xsmall muted">{fmt(dn)} av {fmt(ids.length)} <Icon name="chevron" size={12} /></span>
                       </a>
+                      {i === page || Math.abs(i - page) === 1
+                        ? <StigView path={path} ids={ids} done={done} tone={sp.id} title={sec.titleSv} newWordsOf={newWordsOf} currentId={recId} compact />
+                        : <div className="path-panel compact placeholder" aria-hidden />}
                     </li>
                   );
                 })}
@@ -338,7 +352,8 @@ export function CourseScreen({ id }: { id: string }) {
 /** A whole stig: its header with the progress, and the drawn stig. */
 function StigScreen({ path, back, onBack, title, art, ids, intro, tone }: { path: TrackPath; back: string; onBack: () => void; title: string; art: string; ids: readonly string[]; intro?: React.ReactNode; tone: string }) {
   const done = useDone();
-  const learned = useLiveQuery(async () => new Set((await getDb().cards.orderBy('senseId').uniqueKeys()) as string[]), []);
+  const learned = useLearned();
+  const recId = useRecommendedId();
   const repo = getContent();
   const mods = useMemo(() => ids.filter((id) => repo.getModule(id)), [ids, repo]);
   if (!done) return <PageSkeleton />;
@@ -356,7 +371,7 @@ function StigScreen({ path, back, onBack, title, art, ids, intro, tone }: { path
         </div>
       </header>
       {intro}
-      <StigView path={path} ids={mods} done={done} tone={tone} newWordsOf={newWordsOf} />
+      <StigView path={path} ids={mods} done={done} tone={tone} newWordsOf={newWordsOf} currentId={recId} fill />
     </div>
   );
 }
