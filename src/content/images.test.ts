@@ -16,8 +16,8 @@ import { exerciseTypeFor } from '../ui/screens/ReviewSession';
 import { Scene, migrateScene, compileScene, renderFrame, frameToSvg } from '../ui/anim/player';
 
 const repo = getContent();
-/** 0.6 pilot: every word in these modules has a picture. */
-const PILOT = ['m.trojor-och-skjortor', 'm.byxor-och-kjolar', 'm.klanningar-och-kostymer', 'm.underklader-och-strumpor', 'm.jackor-och-ytterplagg', 'm.sportiga-vardagsklader', 'm.att-beskriva-en-outfit'];
+/** 0.6 pilot (1.13: the clothes modules after the recut of Vardag 2–4): every word in these modules has a picture. */
+const PILOT = ['m.trojor-skjortor-och-blusar', 'm.klader-for-varma-och-kalla-dagar', 'm.kla-upp-sig-och-hitta-sin-stil', 'm.underklader-och-strumpor', 'm.jackor-och-ytterplagg', 'm.sportiga-vardagsklader', 'm.att-beskriva-en-outfit'];
 
 describe('word images – data', () => {
   it('every pilot word has a picture', () => {
@@ -152,7 +152,7 @@ describe('word images – picture exercises never offer a confusable option', ()
 
 describe('word images – where pictures are used', () => {
   it('step 1 uses picture exercises in the recognition round for words with a quiz picture', () => {
-    const words = repo.getModule('m.trojor-och-skjortor')!.words;
+    const words = repo.getModule('m.trojor-skjortor-och-blusar')!.words;
     const plan = buildLearnPlan(words, repo, 7);
     const types = new Set(plan.flatMap((p) => (p.kind === 'exercise' ? [p.exerciseType] : [])));
     expect(types.has('image_choice') && types.has('image_pick')).toBe(true);
@@ -167,7 +167,7 @@ describe('word images – where pictures are used', () => {
     expect(days.some((d) => exerciseTypeFor(card(noPicture), d, false).startsWith('image'))).toBe(false);
   });
   it('spelling shows the picture; context sentences and inflection never do', () => {
-    const pool = repo.getModule('m.trojor-och-skjortor')!.words.map((w) => w.senseId);
+    const pool = repo.getModule('m.trojor-skjortor-och-blusar')!.words.map((w) => w.senseId);
     expect((generateExercise('spelling', 's.skjorta.1', { repo, poolSenseIds: pool, seed: 1 }) as { image?: string } | null)?.image).toBe('s.skjorta.1');
     for (const t of ['context_choice', 'inflection', 'reverse_choice'] as const) {
       const ex = generateExercise(t, 's.skjorta.1', { repo, poolSenseIds: pool, seed: 1 });

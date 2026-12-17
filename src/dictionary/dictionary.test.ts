@@ -70,6 +70,6 @@ describe('global search', () => {
     expect(r.some((x) => x.type === 'word')).toBe(true);
   });
   it('finds modules by Japanese title', () => {
-    expect(globalSearch('城', repo, index).some((x) => x.type === 'module' && x.id === 'm.medeltida-borgar')).toBe(true);
+    expect(globalSearch('城', repo, index).some((x) => x.type === 'module' && x.id === 'm.borggard-och-karntorn')).toBe(true);
   });
 });

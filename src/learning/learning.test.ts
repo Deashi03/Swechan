@@ -108,8 +108,8 @@ describe('exercise generation', () => {
       for (const w of m.words.filter((x) => x.active)) {
         const ref = repo.getSense(w.senseId)!;
         for (const f of inflectionFramesFor(ref)) {
-          expect(f.sentence).not.toMatch(/\balla\b/); // "alla ___" accepts both sängar and sängarna
-          expect(f.sentence).not.toMatch(GRAMMAR);
+          if (!/\balla\b/.test(ref.entry.lemma)) expect(f.sentence).not.toMatch(/\balla\b/); // "alla ___" accepts both sängar and sängarna (not "svara alla", 1.13)
+          if (!GRAMMAR.test(ref.entry.lemma)) expect(f.sentence).not.toMatch(GRAMMAR); // 1.13: "kategoriska imperativet" is the word itself
         }
         for (let seed = 0; seed < 4; seed++) {
           const ex = genInflection(ref, { ...ctx(), seed });

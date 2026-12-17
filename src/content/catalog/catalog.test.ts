@@ -15,16 +15,16 @@ const withoutLinks = (prefix: string) => ({ ...mapping, links: mapping.links.fil
 const plannedIndex = new CatalogIndex(realCatalog, withoutLinks('SWC-KUL-06-'), publishedIds);
 
 describe('real planning catalog (planning/catalog/swechan-catalog.v2.json)', () => {
-  it('has 388 categories (8 → 51 → 329) and 2 109 planned modules', () => {
-    expect(index.categories.length).toBe(388);
+  it('has 403 categories (8 → 51 → 344) and 2 109 planned modules', () => {
+    expect(index.categories.length).toBe(403);
     expect(index.modules.length).toBe(2109);
     const roots = index.childCategories(null);
     expect(roots.length).toBe(8);
     const areas = roots.flatMap((r) => index.childCategories(r.catalogCategoryId));
     expect(areas.length).toBe(51);
     const topics = areas.flatMap((a) => index.childCategories(a.catalogCategoryId));
-    expect(topics.length).toBe(329);
-    // etapp 6 and 7: the T07/T08 groups hold ten-word modules of the Grundkurs and Vardag 1 only; the new areas
+    expect(topics.length).toBe(344);
+    // etapp 6, 7 and 10: the T07/T08 groups hold ten-word modules of the courses only; the new areas
     // Kompissvenska (R02-A07) and Småord & sambandsord (R02-A08) have ten-word entries, 5–7 per topic group;
     // merged entries are not on the menus
     const merged = new Set(index.mapping.mergedEntries.map((e) => e.catalogId));
@@ -52,7 +52,7 @@ describe('real planning catalog (planning/catalog/swechan-catalog.v2.json)', () 
     for (const area of index.categories.filter((c) => c.catalogCategoryId.length === 7))
       expect(index.menuItems(area.catalogCategoryId).every((i) => i.kind === 'category'), area.catalogCategoryId).toBe(true);
     expect(index.menuItems('R06-A04-T01').length).toBe(8); // 7 planned + Material och ämnen
-    expect(index.menuItems('R04-A02-T02').length).toBe(8); // 7 planned + Medeltida slott och belägringar
+    expect(index.menuItems('R04-A02-T02').length).toBe(7); // the original module + six ten-word modules of Fördjupning (1.13)
   });
 
   it('keeps the catalog order and real titles; all entries are planned without Japanese titles yet', () => {
@@ -81,12 +81,12 @@ describe('real planning catalog (planning/catalog/swechan-catalog.v2.json)', () 
     expect(index.menuItems('R04-A02-T02').filter((i) => i.kind === 'published').map((i) => i.id)).toContain('m.medeltida-borgar');
     expect(index.menuItems('R04-A02-T03').filter((i) => i.kind === 'published').map((i) => i.id)).toContain('m.krig-forsvar');
     const linkedMilitary = index.mapping.links.filter((l) => l.catalogId.startsWith('SWC-HIS-02-')).length;
-    expect(index.countBelow('R04-A02').published).toBe(2 + linkedMilitary);
+    expect(index.countBelow('R04-A02').published).toBeGreaterThanOrEqual(2 + linkedMilitary); // + ten-word modules placed there
   });
 
   it('links the 0.4 modules 1:1 to exactly the catalog entries they were written for', () => {
     const pairs = index.mapping.links.map((l) => [l.catalogId, l.moduleId]);
-    for (const p of [['SWC-VAR-02-01-01', 'm.vanliga-gronsaker'], ['SWC-VAR-02-03-01', 'm.skara-och-hacka'], ['SWC-VAR-02-03-02', 'm.koka-och-sjuda']]) expect(pairs).toContainEqual(p);
+    for (const p of [['SWC-VAR-02-01-01', 'm.vanliga-gronsaker'], ['SWC-VAR-02-03-01', 'm.skara-och-hacka'], ['SWC-VAR-02-03-03', 'm.steka-och-bryna']]) expect(pairs).toContainEqual(p);
     for (const l of index.mapping.links) {
       const entry = index.getModule(l.catalogId)!;
       expect(getContent().getModule(l.moduleId)!.titleSv).toBe(entry.titleSv);
@@ -96,7 +96,7 @@ describe('real planning catalog (planning/catalog/swechan-catalog.v2.json)', () 
     // the link replaces the planned entry, so the group shows its 7 entries plus a ten-word module of Vardag 1 (etapp 7)
     const items = index.menuItems('R01-A02-T03');
     expect(items.length).toBeLessThanOrEqual(MAX_MODULES_PER_TOPIC);
-    expect(items.filter((i) => i.kind === 'published').map((i) => i.id)).toEqual(expect.arrayContaining(['m.skara-och-hacka', 'm.koka-och-sjuda']));
+    expect(items.filter((i) => i.kind === 'published').map((i) => i.id)).toEqual(expect.arrayContaining(['m.skara-och-hacka', 'm.steka-och-bryna']));
   });
 
   it('hides merged entries (etapp 6) from menus and search, and checks them', () => {
@@ -115,7 +115,7 @@ describe('real planning catalog (planning/catalog/swechan-catalog.v2.json)', () 
   it('search uses metadata only and finds real titles', () => {
     const r = index.search('belägring');
     expect(r.some((x) => x.kind === 'category' && x.titleSv === 'Medeltida belägringar')).toBe(true);
-    expect(r.some((x) => x.kind === 'planned' && x.id === 'SWC-HIS-02-03-01')).toBe(true);
+    expect(r.some((x) => x.kind === 'planned' && x.id === 'SWC-HIS-02-03-05')).toBe(true);
   });
 });
 
@@ -123,7 +123,7 @@ describe('planned modules cannot be started as lessons', () => {
   it('no catalog entry is startable, published lessons are', () => {
     expect(index.modules.some((m) => index.isStartable(m.catalogId))).toBe(false);
     for (const id of publishedIds) expect(index.isStartable(id)).toBe(true);
-    expect(plannedIndex.menuItems('R08-A06-T01').every((i) => i.kind === 'planned')).toBe(true);
+    expect(plannedIndex.menuItems('R08-A06-T01').filter((i) => i.kind !== 'published').every((i) => i.kind === 'planned')).toBe(true); // 1.13: a ten-word module sits there too
   });
   it('the lesson services reject a planned ID and never recommend one', async () => {
     await setupTestEnv();
