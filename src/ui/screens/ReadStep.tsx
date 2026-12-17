@@ -13,6 +13,7 @@ import { getDictionaryIndex } from '../../dictionary/dictionaryService';
 import { segmentText } from '../../dictionary/segmentText';
 import { emit } from '../../feedback/events';
 import { completeStep, getModuleProgress, saveReadState } from '../../modules/moduleService';
+import { getPendingRewards } from '../../rewards/rewards';
 import { saveTextEntries } from '../../daily/textReview';
 import { isNewInText, newWordContext, type NewWordContext } from '../../content/newWords';
 import { navigate } from '../app/router';
@@ -64,7 +65,12 @@ export function ReadStep({ id }: { id: string }) {
           initial={progress?.read}
           onAnswer={(answers, questionIndex) => saveReadState(id, { answers, questionIndex, textRead: true })}
           finishLabel="Klar med läsningen"
-          onFinish={async () => { await completeStep(id, 'read'); setPhase('done'); }}
+          onFinish={async () => {
+            await completeStep(id, 'read');
+            // 1.11 (etapp 8): a finished chapter or course opens its chest or trophy instead of the usual celebration.
+            if ((await getPendingRewards().catch(() => [])).length) navigate({ name: 'reward' }, { replace: true });
+            else setPhase('done');
+          }}
         />
       )}
       {phase === 'done' && (

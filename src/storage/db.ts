@@ -7,13 +7,14 @@
  * The current version is also written into backups (see backup.ts).
  */
 import { mergeCards, migrateDailyV3 } from './migrateV3';
+import { seedChapters } from '../rewards/chapters';
 import Dexie, { type Table } from 'dexie';
 import type {
-  DailySessionRecord, MetaKey, ModuleProgressRecord, ReadTextRecord, ReviewCardRecord, ReviewEventRecord, SavedWordRecord, TextReviewRecord,
+  DailySessionRecord, MetaKey, ModuleProgressRecord, ReadTextRecord, ReviewCardRecord, ReviewEventRecord, RewardRecord, SavedWordRecord, TextReviewRecord,
 } from './types';
 
 export const DB_NAME = 'swechan';
-export const DATA_VERSION = 4;
+export const DATA_VERSION = 5;
 
 export class SwechanDB extends Dexie {
   meta!: Table<{ key: MetaKey; value: unknown }, MetaKey>;
@@ -24,6 +25,7 @@ export class SwechanDB extends Dexie {
   savedWords!: Table<SavedWordRecord, string>;
   textReviews!: Table<TextReviewRecord, string>;
   readTexts!: Table<ReadTextRecord, string>;
+  rewards!: Table<RewardRecord, string>;
 
   constructor(name = DB_NAME) {
     super(name);
@@ -58,6 +60,12 @@ export class SwechanDB extends Dexie {
     // New tables only; nothing existing changes. Modules learned over several days (etapp 2) keep their
     // parts in moduleProgress.learnParts, an optional field that older records simply lack.
     this.version(4).stores({ textReviews: 'date, moduleId', readTexts: 'moduleId' }).upgrade(async () => {});
+    // 1.11 (etapp 8): opened chests and trophies. Chapters already finished are recorded as opened without being
+    // shown, so that nobody who updates gets a row of old chests.
+    this.version(5).stores({ rewards: 'id, kind' }).upgrade(async (tx) => {
+      const progress = await tx.table('moduleProgress').toArray();
+      await tx.table('rewards').bulkPut(seedChapters(progress, Date.now()));
+    });
   }
 }
 
@@ -75,7 +83,7 @@ export async function resetDbForTests(): Promise<SwechanDB> {
   return db;
 }
 
-export const USER_TABLES = ['meta', 'cards', 'reviewEvents', 'moduleProgress', 'dailySessions', 'savedWords', 'textReviews', 'readTexts'] as const;
+export const USER_TABLES = ['meta', 'cards', 'reviewEvents', 'moduleProgress', 'dailySessions', 'savedWords', 'textReviews', 'readTexts', 'rewards'] as const;
 export type UserTable = (typeof USER_TABLES)[number];
 
 export async function getMeta<T>(key: MetaKey): Promise<T | undefined> {

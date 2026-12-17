@@ -556,3 +556,49 @@ html[data-theme='dark'] .path-side.vardag { color: var(--c-vardag); }
 
 .module-sheet .fore-words { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .fore-word { padding: 6px 12px; border-radius: 12px; border: 1.5px dashed var(--c-primary-soft, var(--c-border)); background: var(--c-primary-tint); display: inline-flex; gap: 8px; align-items: baseline; }
+
+/* 1.11 (etapp 8): courses, inriktning, chapters, chests and trophies. */
+.system-bar { text-decoration: none; }
+.home-top .pill.chapter-pill { color: var(--c-text); text-decoration: none; }
+.system-card { display: grid; gap: 6px; border-left: 5px solid var(--c-uni); }
+.system-card.vardag { border-left-color: var(--c-vardag); }
+.system-title.universitet { border-left: 5px solid var(--c-uni); padding-left: 10px; }
+.system-title.vardag { border-left: 5px solid var(--c-vardag); padding-left: 10px; }
+.course-row { list-style: none; margin: 0; padding: 0; display: flex; gap: 8px; overflow-x: auto; }
+.course-chip { flex: 1 0 auto; display: grid; gap: 2px; padding: 8px 12px; border-radius: 12px; background: var(--c-surface); border: 1px solid var(--c-border); font-size: var(--fs-sm); position: relative; }
+.course-chip.current { border-color: var(--c-primary); box-shadow: 0 2px 0 var(--c-primary); }
+.course-chip.done { background: var(--c-success-tint); }
+.course-chip .trophy-mini { position: absolute; top: 6px; right: 8px; color: #b8860b; }
+.card.focus-row { display: flex; width: 100%; gap: 12px; align-items: center; background: var(--c-uni-tint); border: none; font: inherit; color: inherit; }
+.track-list { display: grid; gap: var(--sp-2); }
+.card.track-card { display: flex; gap: 12px; align-items: center; }
+.stack-xs { display: grid; gap: 4px; }
+.badge.universitet { background: var(--c-uni-tint); color: var(--c-uni); font-weight: 700; }
+.badge.vardag { background: var(--c-vardag-tint); color: var(--c-vardag-strong); font-weight: 700; }
+.badge.focus { background: var(--c-accent); color: #3a2c00; font-weight: 700; }
+.track-next { background: var(--c-primary-tint); border-radius: 10px; }
+.focus-option { width: 100%; background: none; border: none; font: inherit; color: inherit; gap: 12px; }
+.focus-option.selected { background: var(--c-primary-tint); border-radius: 10px; }
+.radio-dot { width: 20px; height: 20px; border-radius: 50%; border: 2px solid var(--c-border-strong, var(--c-border)); flex: none; }
+.radio-dot.on { border: 6px solid var(--c-primary); }
+.card.reward-card { display: flex; width: 100%; gap: 12px; align-items: center; background: var(--c-accent-tint, #fff6d5); border: 1px solid var(--c-accent); font: inherit; color: inherit; }
+.chest-circle { background: #fff1c9; color: #8a5a12; }
+.trophy-circle { background: #fff1c9; color: #b8860b; }
+.reward-screen { align-items: center; text-align: center; }
+.reward-figures { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--sp-2); width: 100%; }
+.reward-figure { display: grid; gap: 2px; padding: 12px 6px; border-radius: 14px; background: var(--c-surface); border: 1px solid var(--c-border); box-shadow: 0 2px 0 var(--c-border); }
+.reward-figure strong { font-size: 28px; color: var(--c-primary); line-height: 1.1; }
+.reward-figure span { font-size: var(--fs-sm); color: var(--c-text-muted); }
+.chest-content { width: 100%; text-align: left; border: 1px solid var(--c-accent); }
+.talk-link { display: inline-flex; gap: 6px; align-items: center; font-weight: 700; }
+.chest-art .chest-lid { transform-origin: 18px 46px; transform-box: view-box; }
+.chest-art.open .chest-lid { animation: chest-open 0.7s 0.3s cubic-bezier(0.3, 1.4, 0.5, 1) both; }
+@keyframes chest-open { from { transform: rotate(0deg); } to { transform: rotate(-14deg); } }
+.trophy-art { animation: trophy-in 0.6s cubic-bezier(0.3, 1.4, 0.5, 1) both; }
+@keyframes trophy-in { from { transform: scale(0.6); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  html:not(.full-motion) .chest-art.open .chest-lid { animation: none; transform: rotate(-14deg); }
+  html:not(.full-motion) .trophy-art { animation: none; }
+}
+html.reduce-motion .chest-art.open .chest-lid { animation: none; transform: rotate(-14deg); }
+html.reduce-motion .trophy-art { animation: none; }

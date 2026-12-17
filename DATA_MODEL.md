@@ -69,7 +69,7 @@ Båda filerna är innehåll, inte användardata; ingen Dexie-version behövs. In
 
 `catalogId` (planering) och `moduleId` (publicerad lektion) är olika identiteter. Användardata refererar alltid `moduleId`/`senseId`, aldrig `catalogId`.
 
-## Användardata (IndexedDB `swechan`, Dexie-version 4)
+## Användardata (IndexedDB `swechan`, Dexie-version 5)
 
 | Tabell | Nyckel | Innehåll |
 |---|---|---|
@@ -81,6 +81,7 @@ Båda filerna är innehåll, inte användardata; ingen Dexie-version behövs. In
 | `savedWords` | `senseId` | Sparade ord, kö för inlärning utanför modul, `learnedAt` |
 | `textReviews` | `date` (index `moduleId`) | Från version 4 (1.6): dagens textrepetition – `moduleId`, de tre frågorna `questionIds`, position `index`, svaren `answers`, de svåra orden i texten när den valdes `hardEntryIds`, `chosenAt`, `completedAt`. Ändrar aldrig repetitionsschemat |
 | `readTexts` | `moduleId` | Från version 4 (1.6): uppslagsorden (`entryIds`) i en modultext, sparade när texten läses, och `contentVersion`. Används för textrepetitionens vikter |
+| `rewards` | `id` (index `kind`) | Från version 5 (1.11): öppnade kistor (`chapter:<n>`, efter var tionde klara modul) och pokaler (`course:<kurs-id>`), så att ingen öppnas två gånger. `kind`, `number`, för pokaler `courseId` och `systemId`, `openedAt`, `seeded` (registrerad utan att visas), kapitlets `moduleIds`, siffrorna `words`, `streak` och `days` när den öppnades, Uraras stund `moment` och `talkDoneAt` (det frivilliga samtalet om kapitlets ord, räknas inte in i något) |
 
 Ingen persondata utöver inlärningsdata lagras (inga namn, ingen e-post, ingen spårning).
 
@@ -90,7 +91,7 @@ Ingen persondata utöver inlärningsdata lagras (inga namn, ingen e-post, ingen 
 - **Statistik** (`stats/stats.ts`).
 
 ### Inställningar (meta `settings`)
-Utöver tidigare fält finns från 1.0 `sound` (ljudeffekter), `haptics` (vibration), `audioLag` (ljudfördröjning 0–300 ms) och `jaInstruction` (instruktion på japanska), från 1.4.3 `avatarJonathan` och `avatarUrara`, och från 1.5 `theme` (`system | light | dark`). Saknade fält får standardvärden när inställningarna läses, så ingen migrering behövs.
+Utöver tidigare fält finns från 1.0 `sound` (ljudeffekter), `haptics` (vibration), `audioLag` (ljudfördröjning 0–300 ms) och `jaInstruction` (instruktion på japanska), från 1.4.3 `avatarJonathan` och `avatarUrara`, från 1.5 `theme` (`system | light | dark`) och från 1.11 `focusTrack` (inriktningen: ett spår-id i Universitetsord eller `null`). Saknade fält får standardvärden när inställningarna läses, så ingen migrering behövs.
 
 ### Meta-nycklar från 1.5
 Alla är valfria, saknas de används standardvärdet, och de följer med säkerhetskopian (hela `meta` exporteras). Ingen ny databasversion.
@@ -109,6 +110,7 @@ Studiedagen börjar kl. 04.00 lokal tid (`sessionConfig.dayStartHour`, 1.0). Ett
 - `localStorage` `swechan.offlineModules.<version>` (enhetsdata, ingen progression): vilka lektioner som har laddats på enheten. Från 1.2 skrivs den högst en gång per sekund.
 - Egna uttal (`pronunciations`) och godkända svar (`acceptedAnswers`, 1.1) följer med säkerhetskopian och finns kvar när utvecklarverktyget nollställer framstegen. 1.1 kräver ingen ny databasversion: nyckeln och fältet är valfria.
 - Version 4 (1.6): nya tabeller `textReviews` och `readTexts`; inget befintligt ändras. Säkerhetskopior från version 3 får tomma tabeller i `migrateBackup()`. Förvalet för repetitionens tak är 250 (högst 250); ett sparat värde står kvar.
+- Version 5 (1.11): ny tabell `rewards`. Kapitel som redan var klara (tio klara moduler i den ordning de blev klara) registreras som öppnade med `seeded: true`, så att ingen får en rad gamla kistor. Säkerhetskopior från version 4 får samma registrering i `migrateBackup()`. Kursernas pokaler registreras inte i förväg: en kurs som redan är klar ger sin pokal.
 - Schemaändring: lägg till `this.version(n).stores({...}).upgrade(tx => ...)` i `storage/db.ts`, öka `DATA_VERSION`.
 - Säkerhetskopior har `backupVersion`; `migrateBackup()` i `storage/backup.ts` uppgraderar äldre format. Filer från en *nyare* version avvisas.
 - Import: hela filen valideras med Zod först; nuvarande data sparas som `restorePoint`; ersättning sker i en enda transaktion (allt eller inget).

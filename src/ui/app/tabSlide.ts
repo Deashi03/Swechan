@@ -11,8 +11,8 @@ import { reduced } from '../../feedback/fx';
 import { navigate, type Route } from './router';
 
 export const TABS: { route: Route; label: string; icon: string; match: Route['name'][] }[] = [
-  { route: { name: 'home' }, label: 'Hem', icon: 'home', match: ['home', 'settings'] },
-  { route: { name: 'explore' }, label: 'Kurser', icon: 'explore', match: ['explore', 'module', 'catalogModule'] },
+  { route: { name: 'home' }, label: 'Hem', icon: 'home', match: ['home', 'settings', 'chapters'] },
+  { route: { name: 'explore' }, label: 'Kurser', icon: 'explore', match: ['explore', 'module', 'catalogModule', 'system', 'track'] },
   { route: { name: 'review' }, label: 'Repetition', icon: 'review', match: ['review'] },
   { route: { name: 'stats' }, label: 'Statistik', icon: 'chart', match: ['stats'] },
   { route: { name: 'dictionary' }, label: 'Ordbok', icon: 'book', match: ['dictionary'] },

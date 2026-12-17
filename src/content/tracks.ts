@@ -42,10 +42,24 @@ export type Track = z.infer<typeof Track>;
 export const SYSTEM_IDS = ['vardag', 'universitet'] as const;
 export type SystemId = (typeof SYSTEM_IDS)[number];
 
+/**
+ * Etapp 8 (1.11): a course is a stretch of a system's days – Grundkurs, Fortsättning and Fördjupning in
+ * Universitetsord, Vardag 1–4 in Vardagssvenska. `modules` is its length in modules; the last course has none
+ * and takes the rest. A finished course gives a trophy.
+ */
+export const Course = z.object({
+  id: z.string().regex(/^[a-z0-9]+$/),
+  titleSv: z.string(),
+  titleJa: z.string(),
+  modules: z.number().int().positive().optional(),
+});
+export type Course = z.infer<typeof Course>;
+
 export const TrackSystem = z.object({
   id: z.enum(SYSTEM_IDS),
   titleSv: z.string(),
   descriptionSv: z.string(),
+  courses: z.array(Course).min(1),
   tracks: z.array(Track).min(1).max(8),
 });
 export type TrackSystem = z.infer<typeof TrackSystem>;
@@ -117,6 +131,39 @@ export function configProblems(config: TrackConfig, topicIds: string[]): string[
   return out;
 }
 
+/**
+ * Etapp 8 (1.11): the inriktning. The chosen track of Universitetsord gets every other university day that is
+ * not a lead day (Studiesvenska keeps its days), so it comes back every fourth day instead of every fourteenth.
+ * Within each track the ladder order is kept; when one side runs out the other fills the days. Pure.
+ */
+export function focusOrder<T extends readonly [string, string]>(rows: readonly T[], focus: string, isLead: (moduleId: string) => boolean): T[] {
+  const mine = rows.filter((r) => !isLead(r[0]) && r[1] === focus);
+  const others = rows.filter((r) => !isLead(r[0]) && r[1] !== focus);
+  const out: T[] = [];
+  let focusTurn = true;
+  for (const r of rows) {
+    if (isLead(r[0])) { out.push(r); continue; }
+    const pick = (focusTurn && mine.length) || !others.length ? mine.shift()! : others.shift()!;
+    out.push(pick);
+    focusTurn = !focusTurn;
+  }
+  return out;
+}
+
+/** A course with its place in the system's order: modules `from` (inclusive) to `to` (exclusive), 0-based. */
+export type CourseSpan = Course & { systemId: SystemId; number: number; from: number; to: number };
+
+export function courseSpans(system: TrackSystem, moduleCount: number): CourseSpan[] {
+  let from = 0;
+  return system.courses.map((c, i) => {
+    const last = i === system.courses.length - 1;
+    const to = last ? moduleCount : Math.min(moduleCount, from + (c.modules ?? 0));
+    const span = { ...c, systemId: system.id, number: i + 1, from, to };
+    from = to;
+    return span;
+  }).filter((c) => c.to > c.from);
+}
+
 export type ModulePlace = {
   systemId: SystemId;
   systemTitle: string;
@@ -134,17 +181,49 @@ export class TrackPath {
   private readonly lists: Record<SystemId, string[]>;
   private readonly places = new Map<string, ModulePlace>();
 
-  constructor(config: TrackConfig, order: TrackOrderFile) {
+  /** Etapp 8: the chosen track of Universitetsord (inriktning), or null. */
+  readonly focus: string | null;
+  private readonly spans: Record<SystemId, CourseSpan[]>;
+
+  constructor(config: TrackConfig, order: TrackOrderFile, focus?: { trackId: string; isLead: (moduleId: string) => boolean } | null) {
     this.systems = config.systems;
     this.lists = { vardag: [], universitet: [] };
+    const uni = config.systems.find((s) => s.id === 'universitet');
+    this.focus = focus && uni?.tracks.some((t) => t.id === focus.trackId) ? focus.trackId : null;
     for (const system of config.systems) {
-      const rows = order.systems[system.id];
+      const rows = system.id === 'universitet' && this.focus && focus ? focusOrder(order.systems[system.id], this.focus, focus.isLead) : order.systems[system.id];
       const titles = new Map(system.tracks.map((t) => [t.id, t.titleSv]));
       rows.forEach(([moduleId, trackId], i) => {
         this.lists[system.id].push(moduleId);
         this.places.set(moduleId, { systemId: system.id, systemTitle: system.titleSv, trackId, trackTitle: titles.get(trackId) ?? trackId, position: i + 1, of: rows.length });
       });
     }
+    this.spans = { vardag: [], universitet: [] };
+    for (const system of config.systems) this.spans[system.id] = courseSpans(system, this.lists[system.id].length);
+  }
+
+  /** Etapp 8: the courses of a system with their places in the order. */
+  coursesOf(systemId: SystemId): readonly CourseSpan[] { return this.spans[systemId]; }
+
+  /** The course a module belongs to. */
+  courseOf(moduleId: string): CourseSpan | undefined {
+    const p = this.places.get(moduleId);
+    return p ? this.spans[p.systemId].find((c) => p.position - 1 >= c.from && p.position - 1 < c.to) : undefined;
+  }
+
+  /** The course the learner is in: the one with the first module that is not done (the last one when all are). */
+  currentCourse(systemId: SystemId, done: ReadonlySet<string>): CourseSpan | undefined {
+    const list = this.lists[systemId];
+    const spans = this.spans[systemId];
+    return spans.find((c) => list.slice(c.from, c.to).some((id) => !done.has(id))) ?? spans.at(-1);
+  }
+
+  /** The modules of a course, in order. */
+  modulesOfCourse(course: CourseSpan): readonly string[] { return this.lists[course.systemId].slice(course.from, course.to); }
+
+  /** The modules of a track, in the order they come in the system. */
+  modulesOfTrack(systemId: SystemId, trackId: string): string[] {
+    return this.lists[systemId].filter((id) => this.places.get(id)?.trackId === trackId);
   }
 
   /** The modules of a system in recommended order. */

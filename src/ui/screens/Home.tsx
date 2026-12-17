@@ -18,16 +18,17 @@ import { getModuleProgress, isStepUnlocked, learnPartLabel, learnPartWaiting, re
 import { openModuleQueue } from '../../modules/moduleQueue';
 import { pathWindow } from '../../modules/pathWindow';
 import { learnConfig } from '../../config/appConfig';
-import type { TrackPath } from '../../content/tracks';
 import { PathView } from '../home/PathView';
-import { loadTrackPath, modulePlace, trackPathIfLoaded } from '../../content/trackPathRuntime';
+import { modulePlace } from '../../content/trackPathRuntime';
+import { chapterState } from '../../rewards/chapters';
+import { getPendingRewards, unlockedMoments } from '../../rewards/rewards';
 import { ensureTextReview, getTextReview } from '../../daily/textReview';
 import { calendarDays } from '../../streak/streak';
 import { getDb, getMeta } from '../../storage/db';
 import type { ModuleProgressRecord, StepId } from '../../storage/types';
 import { weekOf, weekdayShortSv } from '../../lib/date';
 import { href, navigate, type Route } from '../app/router';
-import { useStreak, useToday } from '../app/hooks';
+import { useStreak, useToday, useTrackPath } from '../app/hooks';
 import { homeMoment, markHomeMoment, readHomeMemory, type HomeMoment } from '../avatar/moments';
 import { Icon } from '../components/Icon';
 import { Ja } from '../components/Ja';
@@ -37,7 +38,12 @@ import { useDictionarySheet } from '../dictionary/DictionarySheet';
 const MARK_SV = { completed: 'klar', frozen: 'skyddad av freeze', missed: 'missad', today: 'idag, inte klar än', 'today-done': 'idag, klar', future: 'kommande', 'before-start': 'före start' } as const;
 const DATE_FMT = new Intl.DateTimeFormat('sv-SE', { weekday: 'long', day: 'numeric', month: 'long' });
 
-const HOME_LABEL: Partial<Record<HomeMoment['name'], string>> = { 'urara-peace': 'Urara hälsar', 'urara-ganbaru': 'Urara peppar dig', 'urara-vilar': 'Urara säger god natt' };
+const HOME_LABEL: Partial<Record<HomeMoment['name'], string>> = {
+  'urara-peace': 'Urara hälsar', 'urara-ganbaru': 'Urara peppar dig', 'urara-vilar': 'Urara säger god natt',
+  // 1.11 (etapp 8): moments from the chests
+  'urara-beslutsam': 'Urara knyter näven', 'urara-forvanad': 'Urara blir förvånad', 'urara-rodnar': 'Urara rodnar',
+  'urara-tanker': 'Urara får en idé', 'urara-ratt-svar': 'Urara blir glad', 'urara-jubel': 'Urara jublar',
+};
 
 const capitalize = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
 
@@ -53,11 +59,12 @@ export function Home() {
   const day = useLiveQuery(() => (today ? getDb().dailySessions.get(today) : undefined), [today, ready]);
   const streak = useStreak();
   const installDate = useLiveQuery(() => getMeta<string>('installDate'), []);
-  const rec = useLiveQuery(() => recommendedModule(), [day?.modulesCompleted.length, day?.learnPartsDone?.length]);
+  const path = useTrackPath();
+  const rec = useLiveQuery(() => recommendedModule(), [day?.modulesCompleted.length, day?.learnPartsDone?.length, path]);
   const recProgress = useLiveQuery(() => (rec ? getModuleProgress(rec.id) : undefined), [rec?.id, day?.learnPartsDone?.length]);
   // 1.6 (etapp 1): which system and track the recommended module belongs to.
   const [recPlace, setRecPlace] = useState<Awaited<ReturnType<typeof modulePlace>>>(null);
-  useEffect(() => { if (rec) modulePlace(rec.id).then(setRecPlace).catch(() => setRecPlace(null)); else setRecPlace(null); }, [rec]);
+  useEffect(() => { if (rec) modulePlace(rec.id).then(setRecPlace).catch(() => setRecPlace(null)); else setRecPlace(null); }, [rec, path]);
   // 1.6 (etapp 3): the day's text review is chosen once the word review is done (outside the live query: it writes).
   const reviewFinished = !!day?.reviewCompletedAt || !!day?.noReviewMaterial;
   useEffect(() => { if (ready && reviewFinished) void ensureTextReview(); }, [ready, reviewFinished]);
@@ -68,11 +75,12 @@ export function Home() {
   useEffect(() => { if (ready && today && day === undefined) void ensureDailySession(); }, [ready, today, day]);
   const dict = useDictionarySheet();
   // 1.7 (etapp 4): data for the path.
-  const [path, setPath] = useState<TrackPath | null>(trackPathIfLoaded());
-  useEffect(() => { if (!path) loadTrackPath().then(setPath, () => {}); }, [path]);
   const progressList = useLiveQuery(() => getDb().moduleProgress.toArray(), []);
   const queue = useLiveQuery(() => openModuleQueue((id) => !!getContent().getModule(id)), [rec?.id]);
   const learnedSenses = useLiveQuery(async () => new Set((await getDb().cards.orderBy('senseId').uniqueKeys()) as string[]), [day?.reviewIndex, day?.learnPartsDone?.length, day?.modulesCompleted.length]);
+  // 1.11 (etapp 8): the chapter (ten completed modules) and rewards that are due.
+  const chapter = progressList ? chapterState(progressList.filter((p) => p.status === 'completed').length) : null;
+  const pending = useLiveQuery(() => (path ? getPendingRewards(path) : []), [path, progressList]);
   const completedIds = useMemo(() => new Set((progressList ?? []).filter((p) => p.status === 'completed').map((p) => p.moduleId)), [progressList]);
   const newWordsOf = (id: string) => (getContent().getModule(id)?.words ?? []).filter((w) => !learnedSenses?.has(w.senseId)).length;
   const daysOf = (id: string) => Math.max(1, Math.ceil(newWordsOf(id) / learnConfig.maxNewWordsPerDay));
@@ -85,12 +93,14 @@ export function Home() {
   const allDone = !!day?.completedAt;
   // 1.4: the avatar in the header (Urara from 1.4.1). The moment is chosen once per visit, when the day's session is known.
   const [moment, setMoment] = useState<HomeMoment | null>(null);
+  // 1.11 (etapp 8): the moments the learner's chests have unlocked.
+  const unlocked = useLiveQuery(() => unlockedMoments(), []);
   useEffect(() => {
-    if (moment || !today || !day) return;
-    const m = homeMoment(today, clockNow().getHours(), allDone, readHomeMemory());
+    if (moment || !today || !day || !unlocked) return;
+    const m = homeMoment(today, clockNow().getHours(), allDone, readHomeMemory(), unlocked);
     markHomeMoment(m, today);
     setMoment(m);
-  }, [moment, today, day, allDone]);
+  }, [moment, today, day, allDone, unlocked]);
   const doneModule = day?.modulesCompleted[0] ? getContent().getModule(day.modulesCompleted[0]) : undefined;
   const now = clockNow();
   const forecast = useLiveQuery(() => (ready && day ? computeForecast(day) : undefined), [ready, day]);
@@ -159,23 +169,42 @@ export function Home() {
         )}
         {learnedSenses && <span className="pill">{learnedSenses.size} ord</span>}
         <span className="grow" />
+        {chapter && (
+          <a className="pill chapter-pill" href={href({ name: 'chapters' })} aria-label={`Kapitel ${chapter.chapter}, modul ${chapter.done + 1} av 10. Kapitel och pokaler`}>
+            Kapitel {chapter.chapter} · dag {chapter.done + 1}
+          </a>
+        )}
         <a className="icon-btn" href={href({ name: 'settings' })} aria-label="Inställningar"><Icon name="gear" /></a>
       </header>
 
       {path && (
         <div className="system-bars">
           {path.systems.map((sys) => {
-            const total = path.modulesOf(sys.id).length;
-            const doneN = path.modulesOf(sys.id).filter((id) => completedIds.has(id)).length;
+            // 1.11 (etapp 8): the course the learner is in (Vardag 1, Grundkurs …), not the whole system.
+            const course = path.currentCourse(sys.id, completedIds);
+            const ids = course ? path.modulesOfCourse(course) : path.modulesOf(sys.id);
+            const total = ids.length;
+            const doneN = ids.filter((id) => completedIds.has(id)).length;
             return (
-              <div key={sys.id} className={`system-bar ${sys.id}`}>
-                <strong>{sys.titleSv}</strong>
-                <ProgressBar value={doneN} max={total} label={sys.titleSv} onPrimary />
-                <span className="xsmall">{doneN} av {total} moduler</span>
-              </div>
+              <a key={sys.id} className={`system-bar ${sys.id}`} href={href({ name: 'system', id: sys.id })} aria-label={`${sys.titleSv}, ${course?.titleSv ?? ''}: ${doneN} av ${total} moduler`}>
+                <span className="row between"><strong>{course?.titleSv ?? sys.titleSv}</strong><span className="xsmall">{doneN} av {total}</span></span>
+                <ProgressBar value={doneN} max={total} label={course?.titleSv ?? sys.titleSv} onPrimary />
+                <span className="xsmall">{sys.titleSv}</span>
+              </a>
             );
           })}
         </div>
+      )}
+
+      {pending && pending.length > 0 && (
+        <button className="card clickable reward-card row" onClick={() => navigate({ name: 'reward' })}>
+          <span className="icon-circle chest-circle" aria-hidden><Icon name={pending[0]!.kind === 'chapter' ? 'chest' : 'trophy'} size={20} /></span>
+          <span className="grow small" style={{ textAlign: 'left' }}>
+            <strong>{pending[0]!.kind === 'chapter' ? `Kapitel ${pending[0]!.number} är klart!` : `${pending[0]!.course.titleSv} är klar!`}</strong><br />
+            <span className="muted">{pending[0]!.kind === 'chapter' ? 'Öppna kistan' : 'Hämta pokalen'}</span>
+          </span>
+          <Icon name="chevron" size={18} />
+        </button>
       )}
 
       {showBackup && (

@@ -6,6 +6,9 @@
  * npm run tracks:order -- --save-baseline   sparar måttet för den inlagda ordningen utan att räkna om den (etapp 6:
  *                                      ordningen är fryst medan texterna skrivs om; en ny ordning flyttar vad som är känt)
  *
+ * npm run tracks:order -- --focus     etapp 8: visar vad varje inriktning gör med måttet (skriver inget). Inriktningen
+ *                                      är ett val i appen; måttet och spärren gäller vägen utan inriktning.
+ *
  * Arbetslistan (ett fall per rad: modul, text, okända ord) skrivs till quality/backlog/forhandsord.json.
  */
 import fs from 'node:fs';
@@ -41,7 +44,7 @@ const serialise = (o: TrackOrderFile) => {
 };
 
 let order: TrackOrderFile;
-if (check || keepOrder) {
+if (check || keepOrder || a.includes('--focus')) {
   if (!fs.existsSync(ORDER)) { console.error(`${ORDER} saknas – kör \`npm run tracks:order\`.`); process.exit(1); }
   order = TrackOrderFile.parse(JSON.parse(fs.readFileSync(ORDER, 'utf8')));
 } else {
@@ -51,6 +54,23 @@ if (check || keepOrder) {
 }
 const structural = orderProblems(config, modules, order);
 if (structural.length) { console.error(structural.slice(0, 40).join('\n')); process.exit(1); }
+
+if (a.includes('--focus')) {
+  const lead = new Set(config.systems.flatMap((s) => s.tracks.flatMap((t) => t.areas.filter((x) => x.lead).map((x) => x.area))));
+  const isLead = (id: string) => lead.has(repo.getModule(id)?.categoryId.slice(0, 7) ?? '');
+  const uni = config.systems.find((s) => s.id === 'universitet')!;
+  const first = uni.courses[0]?.modules ?? 274;
+  console.log(`Inriktning: tiomoduler i ämnet och okända ordformer i Universitetsords första ${first} moduler (${uni.courses[0]?.titleSv ?? 'första kursen'}), och på hela vägen.`);
+  for (const t of [null, ...uni.tracks.map((x) => x.id)]) {
+    const tp = new TrackPath(config, order, t ? { trackId: t, isLead } : null);
+    const seq = tp.sequence().map((id) => ({ id, system: tp.placeOf(id)!.systemId }));
+    const walked = walkPath(repo, core, seq);
+    const u = walked.filter((m) => m.system === 'universitet').slice(0, first);
+    const mine = tp.modulesOf('universitet').slice(0, first).filter((id) => t && tp.placeOf(id)?.trackId === t && !isLead(id)).length;
+    console.log(`${(t ?? 'ingen').padEnd(18)} ${t ? `${mine} i ämnet, ` : ''}${u.reduce((n, m) => n + m.unknown.length, 0)} okända ordformer i ${u.filter((m) => m.unknown.length).length} moduler; hela vägen ${summarisePath(walked).unknownForms}`);
+  }
+  process.exit(0);
+}
 
 const tp = new TrackPath(config, order);
 const sequence = tp.sequence().map((id) => ({ id, system: tp.placeOf(id)!.systemId }));
