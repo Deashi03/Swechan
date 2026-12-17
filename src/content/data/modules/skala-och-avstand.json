@@ -1,11 +1,11 @@
 {
  "id": "m.skala-och-avstand",
  "contentVersion": 9,
- "updatedAt": "2026-12-13",
- "titleSv": "Skala och avstånd",
- "titleJa": "{縮尺|しゅくしゃく}と{距離|きょり}",
- "descriptionSv": "Lär dig räkna ut avstånd med hjälp av kartans skala, jämföra fågelvägen med vägen och uppskatta hur lång tid en resa tar.",
- "descriptionJa": "{地図|ちず}の{縮尺|しゅくしゃく}を{使|つか}って{距離|きょり}を{計算|けいさん}し、{直線距離|ちょくせんきょり}と{道|みち}のりを{比|くら}べ、{移動|いどう}にかかる{時間|じかん}を{見積|みつ}もれるようになります。",
+ "updatedAt": "2026-12-17",
+ "titleSv": "Kartor, höjder och tidsskillnad",
+ "titleJa": "{地図|ちず}、{高|たか}さ、{時差|じさ}",
+ "descriptionSv": "Lär dig läsa skala och höjdkurvor på en karta för att planera en vandring, och förklara tidsskillnaden mellan Sverige och andra länder.",
+ "descriptionJa": "{地図|ちず}の{縮尺|しゅくしゃく}や{等高線|とうこうせん}を{読|よ}んでハイキングの{計画|けいかく}を{立|た}て、スウェーデンとほかの{国|くに}との{時差|じさ}を{説明|せつめい}できるようになります。",
  "categoryId": "R05-A06-T01",
  "tags": [
   "natur",
@@ -13,7 +13,9 @@
   "kartor"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.geografiska-koordinatsystem"
+ ],
  "related": [],
  "recommendedOrder": 3000.7072,
  "words": [
@@ -59,13 +61,13 @@
   }
  ],
  "reading": {
-  "titleSv": "Hur långt är det egentligen?",
+  "titleSv": "Upp på berget",
   "paragraphs": [
-   "Yuki och hennes kompis Emma planerar en cykeltur till en sjö. Först tittar de på en översiktskarta över hela regionen. Där ser sjön ut att ligga nära, men det är svårt att se de små vägarna.",
-   "Därför tar Emma fram en mer detaljerad karta. Den har skalan 1:50 000. – Vad betyder det? frågar Yuki. – Att en centimeter på kartan motsvarar 50 000 centimeter i verkligheten, alltså en halv kilometer, säger Emma.",
-   "Yuki tar en linjal och mäter. Fågelvägen är det tolv centimeter till sjön. Hon räknar ut att det är sex kilometer. Men vägen går inte rakt. Emma lägger ett snöre längs vägen på kartan och jämför det med skalstocken. Hela sträckan är ungefär tio kilometer, alltså en mil.",
-   "– Hur lång blir restiden? undrar Yuki. Emma uppskattar att de cyklar femton kilometer i timmen. – Då tar det ungefär 40 minuter, säger hon.",
-   "Hemma förstorar Yuki kartan på datorn. Nu ser hon varje liten stig. – En karta är bara en förminskad bild av verkligheten, säger Emma. Avståndet i verkligheten är alltid detsamma, även om bilden blir större eller mindre."
+   "Yuki och hennes kompis Emma bor i en stuga i Jämtland och ska vandra upp på ett berg. Först tittar de på en översiktskarta över hela området. Där ser berget ut att ligga nära, men det är svårt att se stigarna.",
+   "Därför tar Emma fram en mer detaljerad karta med skalan 1:50 000. – En centimeter på kartan är en halv kilometer i verkligheten, säger hon. Yuki lägger ett snöre längs stigen och jämför det med skalstocken. Sträckan är ungefär sju kilometer.",
+   "– Men titta på höjdkurvorna, säger Emma. Nära toppen ligger de mycket tätt, så där är det brant. Höjdskillnaden från stugan till toppen är nästan 400 meter. Det kommer att ta tid.",
+   "Innan de går tittar Emma på vindflöjeln på taket. Den rör sig nästan inte, så det blåser bara lite. En stare sitter på den och sjunger.",
+   "På kvällen vill Yuki ringa sin mamma i Tokyo, men hon kommer ihåg tidsskillnaden. På sommaren ligger Japan sju timmar före Sverige, så där är det redan mitt i natten. I stället ringer hon sin bror på Hawaii. – Mellan Japan och Hawaii går datumgränsen, säger hon till Emma. När det är måndag morgon i Tokyo är det fortfarande söndag på Hawaii."
   ],
   "questions": [
    {
@@ -75,79 +77,85 @@
     "promptSv": "Varför tar Emma fram en annan karta?",
     "options": [
      "Översiktskartan är för gammal",
-     "Sjön finns inte på översiktskartan",
+     "Berget finns inte på översiktskartan",
      "Yuki vill ha en karta på japanska",
-     "Översiktskartan visar inte de små vägarna"
+     "Det är svårt att se stigarna på översiktskartan"
     ],
     "correctIndex": 3,
-    "explanationSv": "Där ser sjön ut att ligga nära, men det är svårt att se de små vägarna.",
-    "explanationJa": "{広域図|こういきず}では{細|ほそ}い{道|みち}が{見|み}えにくいからです。"
+    "explanationSv": "Där ser berget ut att ligga nära, men det är svårt att se stigarna.",
+    "explanationJa": "{広域図|こういきず}では{山道|やまみち}が{見|み}えにくいからです。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad motsvarar en centimeter på kartan i verkligheten?",
+    "focus": "usage",
+    "promptSv": "Hur ser Emma att det är brant nära toppen?",
     "options": [
-     "En kilometer",
-     "En mil",
-     "Femtio meter",
-     "En halv kilometer"
+     "Höjdkurvorna ligger tätt där",
+     "Skalstocken är kort där",
+     "Stigen är röd där",
+     "Vindflöjeln visar det"
     ],
-    "correctIndex": 3,
-    "explanationSv": "… alltså en halv kilometer, säger Emma.",
-    "explanationJa": "5{万分|まんぶん}の1の{地図|ちず}では、1センチは500メートルです。"
+    "correctIndex": 0,
+    "explanationSv": "Nära toppen ligger de mycket tätt, så där är det brant.",
+    "explanationJa": "{頂上|ちょうじょう}の{近|ちか}くでは{等高線|とうこうせん}の{間隔|かんかく}がとても{狭|せま}いので、{急|きゅう}な{斜面|しゃめん}だとわかります。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "usage",
-    "promptSv": "Hur lång är hela sträckan längs vägen?",
+    "focus": "detail",
+    "promptSv": "Vad sitter på vindflöjeln?",
     "options": [
-     "Sex kilometer",
-     "Tolv centimeter",
-     "Femtio kilometer",
-     "Ungefär en mil"
+     "En kråka",
+     "En katt",
+     "En flagga",
+     "En stare"
     ],
     "correctIndex": 3,
-    "explanationSv": "Hela sträckan är ungefär tio kilometer, alltså en mil.",
-    "explanationJa": "{道|みち}に{沿|そ}った{距離|きょり}は{約|やく}10キロ、つまり1ミールです。"
+    "explanationSv": "En stare sitter på den och sjunger.",
+    "explanationJa": "{風見|かざみ}の{上|うえ}にはホシムクドリがとまって{鳴|な}いています。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "inference",
-    "statementSv": "Vägen till sjön är längre än avståndet fågelvägen.",
+    "statementSv": "Yuki väntar med att ringa sin mamma, eftersom det är natt i Tokyo.",
     "correct": true,
-    "explanationSv": "Fågelvägen är det tolv centimeter till sjön. … Men vägen går inte rakt.",
-    "explanationJa": "{道|みち}はまっすぐではないので、{直線距離|ちょくせんきょり}より{長|なが}くなります。"
+    "explanationSv": "På sommaren ligger Japan sju timmar före Sverige, så där är det redan mitt i natten.",
+    "explanationJa": "{夏|なつ}は{日本|にほん}がスウェーデンより7{時間|じかん}{進|すす}んでいるので、{東京|とうきょう}はもう{真夜中|まよなか}です。だからお{母|かあ}さんには{電話|でんわ}しません。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "detail",
-    "statementSv": "Avståndet i verkligheten blir längre när Yuki förstorar kartan.",
+    "statementSv": "Höjdskillnaden från stugan till toppen är ungefär 100 meter.",
     "correct": false,
-    "explanationSv": "Avståndet i verkligheten är alltid detsamma, även om bilden blir större eller mindre.",
-    "explanationJa": "{地図|ちず}を{拡大|かくだい}しても、{実際|じっさい}の{距離|きょり}は{変|か}わりません。"
+    "explanationSv": "Höjdskillnaden från stugan till toppen är nästan 400 meter.",
+    "explanationJa": "{小屋|こや}から{頂上|ちょうじょう}までの{高低差|こうていさ}は400メートル{近|ちか}くあります。"
    }
   ],
   "factSources": [
    {
-    "text": "Skalan 1:50 000 betyder att 1 centimeter på kartan motsvarar 50 000 centimeter, alltså 500 meter, i verkligheten. En svensk mil är 10 kilometer.",
-    "source": "Lantmäteriet, ”Kartans skala”; Nationalencyklopedin, ”mil”",
-    "checked": "2026-12-09",
+    "text": "Skalan 1:50 000 betyder att 1 centimeter på kartan motsvarar 500 meter i verkligheten.",
+    "source": "Lantmäteriet, ”Kartans skala”",
+    "checked": "2026-12-17",
     "recheck": "aldrig"
+   },
+   {
+    "text": "Japan ligger 8 timmar före Sverige på vintern och 7 timmar före under svensk sommartid; datumgränsen går i Stilla havet mellan Japan och Hawaii.",
+    "source": "timeanddate.com; Nationalencyklopedin, ”datumgräns”",
+    "checked": "2026-12-17",
+    "recheck": "årligen"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om avstånd, kartor och hur långt det är mellan olika platser.",
+  "scenarioSv": "Ni pratar om kartor, avstånd och tid på olika platser i världen.",
   "discussionPoints": [
-   "Hur långt är det fågelvägen från ditt hem till din arbetsplats eller skola?",
-   "Använder du kilometer eller mil när du pratar om avstånd?",
-   "Vilken skala har kartan i din mobil, tror du?",
-   "Hur bra är du på att uppskatta avstånd?"
+   "Hur läser du helst kartor: i mobilen eller på papper?",
+   "Vilket är det högsta berg du har gått upp på?",
+   "Hur gör du när du ska ringa någon i ett land med stor tidsskillnad?",
+   "Har du rest över datumgränsen? Hur kändes det?"
   ]
  },
  "standard": 2
