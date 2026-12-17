@@ -8,7 +8,7 @@ import { useLiveQuery } from 'dexie-react-hooks';
 import { getDb } from '../../storage/db';
 import { href, navigate, type Route } from '../app/router';
 import { Avatar } from '../avatar/Avatar';
-import { BottomSheet } from '../components/BottomSheet';
+import { SideDrawer } from '../components/SideDrawer';
 import { Icon } from '../components/Icon';
 import { Ja } from '../components/Ja';
 
@@ -22,7 +22,7 @@ export function UraraMenu({ chapter, onClose }: { chapter: { chapter: number; do
     { route: { name: 'settings' }, icon: 'gear', title: 'Inställningar', sub: 'Ljud, figurer, repetition, säkerhetskopia och nivåtest' },
   ];
   return (
-    <BottomSheet title="Urara" onClose={onClose}>
+    <SideDrawer title="Urara" onClose={onClose}>
       <div className="stack urara-menu">
         <div className="row urara-profile" style={{ gap: 14 }}>
           <span className="urara-profile-pic"><Avatar name="urara" size={84} play={false} always label="Uraras profilbild" /></span>
@@ -43,6 +43,6 @@ export function UraraMenu({ chapter, onClose }: { chapter: { chapter: number; do
           ))}
         </ul>
       </div>
-    </BottomSheet>
+    </SideDrawer>
   );
 }

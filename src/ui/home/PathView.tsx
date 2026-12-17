@@ -6,7 +6,7 @@
  * 11c: with `only` (the home screen) the path shows one system, straight up the middle: Vardagssvenska. On a
  * university day Urara waits at the next Vardagssvenska module; the blue card above leads to the university paths.
  */
-import { useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
+import { startTransition, useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
 import { HOP, hopScene, reduced } from '../../feedback/fx';
 import { getContent } from '../../content/repository';
 import type { SystemId, TrackPath } from '../../content/tracks';
@@ -27,7 +27,7 @@ const PAD_BOTTOM = 110;
 /** 1.17 (del 2): the narrow stigar side by side in Universitet. */
 const COMPACT = { row: 78, above: 8, below: 46, top: 40, bottom: 90 };
 /** 1.17 (del 2, punkt 1): only the steps within this distance (px) of the visible part are drawn. */
-const BUFFER = 700;
+const BUFFER = 1500;
 /** jsdom and hidden panels have no height: assume a phone's panel. */
 const FALLBACK_VIEW = 520;
 const SIDE_X = { vardag: 28, universitet: 72 } as const;
@@ -36,7 +36,7 @@ const SIDE_X = { vardag: 28, universitet: 72 } as const;
 const big = (s: PathStep) => s.state === 'current' || !!s.next;
 
 /** 1.17.1: the stig is drawn again only when the visible part has moved this far (px), not on every frame. */
-const STEP = 300;
+const STEP = 700;
 
 type View = { top: number; bottom: number };
 /** The visible part, in the canvas's coordinates: of the panel's own scroller, or (`page`) of the screen. */
@@ -111,7 +111,8 @@ export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, ti
   const frame = useRef(0);
   const sync = (force = false) => {
     const v = readView(canvasRef.current, scroller.current, page);
-    if (v) setView((old) => (!force && Math.abs(old.top - v.top) < STEP ? old : v));
+    // 1.17.2: as a transition, so that React never holds up a frame of the scroll.
+    if (v) startTransition(() => setView((old) => (!force && Math.abs(old.top - v.top) < STEP ? old : v)));
   };
   const onScroll = () => {
     if (frame.current) return;
@@ -139,11 +140,14 @@ export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, ti
   };
   useLayoutEffect(() => {
     if (current < 0) return;
-    if (autoScroll) scrollToY(pts[current]!.y);
-    const v = readView(canvasRef.current, scroller.current, page);
     const y = pts[current]!.y;
-    // Where the scroll could not reach (or nothing is laid out yet), draw around Urara's module.
-    setView(v && (!autoScroll || (v.top <= y && y <= v.bottom)) ? v : around(y));
+    if (!autoScroll) { const v = readView(canvasRef.current, scroller.current, page); setView(v ?? around(y)); return; }
+    // Draw around Urara's module, and scroll there in the next frame (1.17.2): a window.scrollTo in the same task
+    // as the layout change can leave layers blank in iOS Safari (WebKit 310087).
+    setView(around(y));
+    if (!page) { scrollToY(y); return; }
+    const f = requestAnimationFrame(() => scrollToY(y));
+    return () => cancelAnimationFrame(f);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [currentId]);
 
@@ -194,6 +198,8 @@ export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, ti
   const walkedTo = Math.min(hi, hopping ? hopFrom : current);
   const walked = current > 0 && walkedTo > lo ? curve(lo, walkedTo) : '';
   const hopRoad = hopping ? curve(hopFrom, current) : '';
+  const roadTop = n ? Math.max(0, Math.floor(Math.min(pts[hi]?.y ?? 0, hopping ? pts[current]!.y : Infinity) - 80)) : 0;
+  const roadH = n ? Math.max(1, Math.min(height, Math.ceil(Math.max(pts[lo]?.y ?? 0, hopping ? pts[hopFrom]!.y : 0) + 80)) - roadTop) : 1;
   const aheadFrom = Math.max(lo, current);
   const ahead = current >= 0 && current < n - 1 && hi > aheadFrom ? curve(aheadFrom, hi) : '';
 
@@ -211,7 +217,9 @@ export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, ti
         </div>
         {above}
         <div className="path-canvas" ref={canvasRef} style={{ height }}>
-          <svg className="path-road" viewBox={`0 0 100 ${height}`} preserveAspectRatio="none" width="100%" height={height} aria-hidden>
+          {/* 1.17.1: the road is drawn only around the drawn steps, so no layer is tens of thousands of pixels tall
+              (iOS Safari can leave such a layer blank). */}
+          <svg className="path-road" viewBox={`0 ${roadTop} 100 ${roadH}`} preserveAspectRatio="none" width="100%" height={roadH} style={{ top: roadTop, height: roadH, bottom: 'auto' }} aria-hidden>
             {whole && <path d={whole} className="road" vectorEffect="non-scaling-stroke" />}
             {walked && <path d={walked} className="walked" vectorEffect="non-scaling-stroke" />}
             {ahead && <path d={ahead} className="ahead" vectorEffect="non-scaling-stroke" />}
