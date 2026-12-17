@@ -1,17 +1,21 @@
 {
  "id": "m.sangar-och-sovrumsmobler",
  "contentVersion": 5,
- "updatedAt": "2026-11-26",
+ "updatedAt": "2026-12-16",
  "titleSv": "Sängar och sovrumsmöbler",
  "titleJa": "ベッドと{寝室|しんしつ}の{家具|かぐ}",
- "descriptionSv": "Lär dig prata om sängen och sovrummet, om sängkläder och om att sova, både på natten och mitt på dagen.",
- "descriptionJa": "ベッドと{寝室|しんしつ}、{寝具|しんぐ}、{夜|よる}や{昼間|ひるま}に{眠|ねむ}ることについて{話|はな}せるようになります。",
+ "descriptionSv": "Lär dig prata om olika sängar och sängkläder, berätta hur man bäddar en säng och ordna sovplatser när det kommer gäster.",
+ "descriptionJa": "いろいろなベッドや{寝具|しんぐ}について{話|はな}し、ベッドの{整|ととの}え{方|かた}を{説明|せつめい}して、お{客|きゃく}さんが{来|く}るときの{寝|ね}る{場所|ばしょ}を{用意|ようい}できるようになります。",
  "categoryId": "R01-A01-T02",
  "tags": [
-  "hemmet"
+  "vardag",
+  "hemmet",
+  "sovrum"
  ],
  "level": "A2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.planlosning-och-boyta"
+ ],
  "related": [],
  "recommendedOrder": 200.6109,
  "words": [
@@ -57,88 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Sova gott",
+  "titleSv": "Gäster till helgen",
   "paragraphs": [
-   "I den gamla lägenheten sov Aiko och Erik i en enkelsäng som var för smal. Nu köper de en dubbelsäng.",
-   "I affären provar de madrasser. Erik vill ha en hård madrass, Aiko en mjuk. Till slut köper de en hård madrass och en mjuk bäddmadrass ovanpå. ”Då blir båda nöjda”, säger säljaren.",
-   "Sängen har en hög sänggavel av trä. På varsin sida står ett nattduksbord med en lampa och en väckarklocka.",
-   "Aiko köper nya sängkläder: lakan, påslakan och örngott i ljust blått. På vintern har de ett tjockt täcke.",
-   "Till gästrummet köper de två enkelsängar. Eriks syster har barn, så i det lilla rummet ställer de en våningssäng och en spjälsäng.",
-   "På söndagar tycker Erik om att sova middag. ”I Japan sover många på futon på golvet”, berättar Aiko. ”Men en svensk säng är också skön.”"
+   "På fredag kommer Eriks syster och hennes man på besök. De ska sova två nätter hos familjen. Aiko och Erik har mycket att göra innan dess.",
+   "Mia och Leo sover i en våningssäng i sitt rum. Mia sover alltid uppe. Nu ska Leo flytta in till henne, och Mia får sova nere. – Bara i två nätter, säger Aiko.",
+   "I Leos rum står en enkelsäng. Den är för liten för två vuxna. Erik hämtar en gammal dubbelsäng från förrådet. Madrassen är lite hård, så han lägger en bäddmadrass ovanpå. – Nu blir den skönare, säger han.",
+   "Sedan gör Aiko sängen med rena sängkläder. Först lägger hon lakanet på madrassen. Hon tar fram två täcken och sätter påslakan på dem. Till sist sätter hon örngott på kuddarna.",
+   "På fredag kväll visar Mia rummet för sin faster. – Sängen är jättefin, säger fastern. Mia ler: – Det var jag som valde påslakanen!"
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför köper de en dubbelsäng?",
+    "focus": "detail",
+    "promptSv": "Hur länge ska gästerna stanna?",
     "options": [
-     "Den gamla sängen var trasig.",
-     "Den gamla enkelsängen var för smal.",
-     "De fick den gratis.",
-     "De ska ha gäster."
+     "En vecka",
+     "Två nätter",
+     "En natt",
+     "Tre nätter"
     ],
     "correctIndex": 1,
-    "explanationSv": "De sov i en enkelsäng som var för smal.",
-    "explanationJa": "{古|ふる}いシングルベッドが{狭|せま}すぎたからです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "detail",
-    "promptSv": "Hur löser de att Erik vill ha hård och Aiko mjuk madrass?",
-    "options": [
-     "Två olika sängar",
-     "En mjuk madrass",
-     "De köper ingen madrass",
-     "En hård madrass med en mjuk bäddmadrass ovanpå"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "De köper en hård madrass och en mjuk bäddmadrass ovanpå.",
-    "explanationJa": "{固|かた}いマットレスの{上|うえ}にやわらかいトッパーを{敷|し}きます。"
+    "explanationSv": "De ska sova två nätter hos familjen.",
+    "explanationJa": "お{客|きゃく}さんは2{晩|ばん}{泊|と}まります。"
    },
    {
     "kind": "truefalse",
-    "id": "q3",
+    "id": "q2",
     "focus": "detail",
-    "statementSv": "Sängkläderna är röda.",
+    "statementSv": "Mia brukar sova nere i våningssängen.",
     "correct": false,
-    "explanationSv": "De är i ljust blått.",
-    "explanationJa": "{寝具|しんぐ}は{水色|みずいろ}です。"
+    "explanationSv": "Mia sover alltid uppe.",
+    "explanationJa": "ミアはいつも2{段|だん}ベッドの{上|うえ}で{寝|ね}ています。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "inference",
+    "promptSv": "Varför hämtar Erik en dubbelsäng?",
+    "options": [
+     "Leos säng är trasig.",
+     "Mia vill ha en ny säng.",
+     "Enkelsängen är för liten för två vuxna.",
+     "Han vill sälja den."
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Den är för liten för två vuxna.",
+    "explanationJa": "シングルベッドは{大人|おとな}2{人|ふたり}には{小|ちい}さすぎるからです。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vad ställer de i det lilla rummet?",
+    "focus": "usage",
+    "promptSv": "Vad lägger Erik på madrassen för att sängen ska bli skönare?",
     "options": [
-     "En dubbelsäng",
-     "Två fåtöljer",
-     "En våningssäng och en spjälsäng",
-     "Ett skrivbord"
+     "En bäddmadrass",
+     "Ett påslakan",
+     "Ett örngott",
+     "Ett täcke"
     ],
-    "correctIndex": 2,
-    "explanationSv": "I det lilla rummet ställer de en våningssäng och en spjälsäng.",
-    "explanationJa": "2{段|だん}ベッドとベビーベッドを{置|お}きます。"
+    "correctIndex": 0,
+    "explanationSv": "Madrassen är lite hård, så han lägger en bäddmadrass ovanpå.",
+    "explanationJa": "マットレスが{少|すこ}し{固|かた}いので、{上|うえ}にトッパーを{敷|し}きます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Erik tycker om att vila på dagen på söndagar.",
+    "focus": "detail",
+    "statementSv": "Aiko sätter örngott på kuddarna sist.",
     "correct": true,
-    "explanationSv": "Han tycker om att sova middag på söndagar.",
-    "explanationJa": "{日曜日|にちようび}に{昼寝|ひるね}をするのが{好|す}きです。"
+    "explanationSv": "Till sist sätter hon örngott på kuddarna.",
+    "explanationJa": "{最後|さいご}に、アイコは{枕|まくら}に{枕|まくら}カバーをつけます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om sängar och sömn: vilken säng du har, futon och säng, och vad man behöver för att sova gott.",
+  "scenarioSv": "Ni pratar om sängar, sängkläder och om att ha gäster.",
   "discussionPoints": [
-   "Sover du i säng eller på futon?",
-   "Tycker du om hård eller mjuk madrass?",
+   "Sover man oftast i säng eller på futon i Japan? Vad föredrar du?",
    "Hur ofta byter du sängkläder?",
-   "Sover du middag ibland?"
+   "Har du sovit i en våningssäng? Uppe eller nere?",
+   "Var får gäster sova när de besöker dig?"
   ]
  },
  "standard": 2

@@ -1,17 +1,21 @@
 {
  "id": "m.farskhet-och-mognad",
  "contentVersion": 3,
- "updatedAt": "2026-11-28",
+ "updatedAt": "2026-12-16",
  "titleSv": "Färskhet och mognad",
- "titleJa": "{鮮度|せんど}と{熟|じゅく}し{具合|ぐあい}",
- "descriptionSv": "Hur man säger om maten är färsk eller för gammal, och hur man beskriver frukt som ännu inte går att äta eller som har legat för länge.",
- "descriptionJa": "{食|た}べ{物|もの}が{新鮮|しんせん}か{古|ふる}すぎるかを{言|い}う{表現|ひょうげん}と、まだ{食|た}べられない{果物|くだもの}や{置|お}きすぎた{果物|くだもの}の{説明|せつめい}のしかたを{学|まな}びます。",
+ "titleJa": "{新鮮|しんせん}さと{熟|じゅく}し{具合|ぐあい}",
+ "descriptionSv": "Lär dig säga om mat är färsk, mogen eller har blivit dålig, och berätta vad du gör med mat som inte går att äta längre.",
+ "descriptionJa": "{食|た}べ{物|もの}が{新鮮|しんせん}か、{熟|じゅく}しているか、{悪|わる}くなったかを{言|い}い、もう{食|た}べられない{食|た}べ{物|もの}をどうするかを{話|はな}せるようになります。",
  "categoryId": "R01-A02-T04",
  "tags": [
-  "mat"
+  "vardag",
+  "mat",
+  "kylskåp"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.husmanskost-hos-mormor"
+ ],
  "related": [],
  "recommendedOrder": 5.6113,
  "words": [
@@ -57,88 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Är det här fortfarande bra?",
+  "titleSv": "Jonas rensar kylskåpet",
   "paragraphs": [
-   "Aiko och Erik har varit borta på resa i två veckor. Nu öppnar de kylskåpet. ”Oj”, säger Erik.",
-   "Salladen har blivit slokig, och persiljan är vissen. Det är mögel på en bit ost. ”Släng den mögliga osten”, säger Aiko.",
-   "Mjölken luktar konstigt. ”Den är skämd”, säger Erik. I skafferiet hittar de en påse nötter som smakar illa. ”Härskna”, säger Aiko. Skafferiet luktar unket, så de öppnar fönstret.",
-   "På bordet låg det bananer. Nu är de bruna och övermogna. ”De kan vi baka bananbröd av”, säger Aiko. Men ett äpple har ruttnat. Det ruttna äpplet slänger de.",
-   "De går och handlar. I affären köper de dagsfärsk fisk, fräsch sallad och nybakat bröd. Bananerna är gröna och omogna.",
-   "”De får mogna hemma”, säger Erik. ”Om två dagar är de perfekta.”"
+   "Jonas har börjat med en ny diet. Läkaren har sagt att han ska äta mer grönsaker och frukt och mindre socker. På söndagen öppnar han kylskåpet för att se vad som finns.",
+   "Det ser inte bra ut. Salladen har blivit slokig, och persiljan är vissen och brun. Längst in står en mjölk som är skämd. Den luktar illa. I fruktskålen ligger ett ruttet äpple. Jonas slänger allt i soporna.",
+   "Men det finns också bananer som är övermogna. – De kastar jag inte, säger han till sin syster Sara på telefonen. – Gör bananbröd, säger Sara. Det är jättegott, men det passar kanske inte i din diet.",
+   "Sedan går Jonas till torget. Han köper fräsch sallad och dagsfärsk fisk. Tomaterna är fortfarande lite gröna. – Låt dem ligga i solen på fönstret, säger mannen i ståndet. Då mognar de på några dagar.",
+   "På vägen hem går Jonas förbi ett bageri. Det luktar nybakat bröd. Han stannar en stund vid dörren, men går sedan hem. – Bara i dag, tänker han och ler."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur länge har de varit borta?",
+    "promptSv": "Vad har läkaren sagt till Jonas?",
     "options": [
-     "Två veckor",
-     "Två dagar",
-     "En månad",
-     "En helg"
+     "Han ska äta mer bröd.",
+     "Han ska sluta äta fisk.",
+     "Han ska dricka mer mjölk.",
+     "Han ska äta mer grönsaker och frukt och mindre socker."
     ],
-    "correctIndex": 0,
-    "explanationSv": "De har varit borta på resa i två veckor.",
-    "explanationJa": "2{週間|しゅうかん}{留守|るす}にしていました。"
+    "correctIndex": 3,
+    "explanationSv": "Läkaren har sagt att han ska äta mer grönsaker och frukt och mindre socker.",
+    "explanationJa": "{医者|いしゃ}は、{野菜|やさい}や{果物|くだもの}をもっと{食|た}べて、{砂糖|さとう}を{減|へ}らすように{言|い}いました。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad är det för fel på osten?",
+    "focus": "usage",
+    "promptSv": "Hur vet Jonas att mjölken är skämd?",
     "options": [
-     "Den är för gammal att lukta på.",
-     "Den är härsken.",
-     "Det är mögel på den.",
-     "Den är omogen."
+     "Den är grön.",
+     "Den luktar illa.",
+     "Den är för kall.",
+     "Den är dagsfärsk."
     ],
-    "correctIndex": 2,
-    "explanationSv": "Det är mögel på en bit ost.",
-    "explanationJa": "チーズにカビが{生|は}えています。"
+    "correctIndex": 1,
+    "explanationSv": "Den luktar illa.",
+    "explanationJa": "{悪|わる}いにおいがするので、{牛乳|ぎゅうにゅう}が{傷|いた}んでいると{分|わ}かります。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "De slänger de övermogna bananerna.",
+    "statementSv": "Jonas slänger de övermogna bananerna.",
     "correct": false,
-    "explanationSv": "De ska baka bananbröd av dem. Det ruttna äpplet slänger de.",
-    "explanationJa": "バナナはパンにして、{腐|くさ}ったりんごだけ{捨|す}てます。"
+    "explanationSv": "– De kastar jag inte, säger han till sin syster Sara på telefonen.",
+    "explanationJa": "ヨナスは{熟|じゅく}しすぎたバナナを{捨|す}てないと{言|い}っています。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "cause",
-    "promptSv": "Varför öppnar de fönstret?",
+    "focus": "inference",
+    "promptSv": "Varför ska Jonas lägga tomaterna i solen?",
     "options": [
-     "Det är varmt.",
-     "De vill se ut.",
-     "Skafferiet luktar unket.",
-     "Brödet är nybakat."
+     "De är ruttna.",
+     "De är inte mogna än.",
+     "De är för kalla.",
+     "De ska bli torra."
     ],
-    "correctIndex": 2,
-    "explanationSv": "Skafferiet luktar unket, så de öppnar fönstret.",
-    "explanationJa": "パントリーがかび{臭|くさ}いからです。"
+    "correctIndex": 1,
+    "explanationSv": "Tomaterna är fortfarande lite gröna.",
+    "explanationJa": "トマトはまだ{少|すこ}し{青|あお}いので、{日|ひ}に{当|あ}てて{熟|じゅく}させます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "De nya bananerna är inte färdiga att äta än.",
-    "correct": true,
-    "explanationSv": "De är gröna och omogna, och de ska mogna hemma.",
-    "explanationJa": "{青|あお}くて{熟|じゅく}していないので、{家|いえ}で{熟|じゅく}させます。"
+    "statementSv": "Jonas köper bröd på bageriet.",
+    "correct": false,
+    "explanationSv": "Han stannar en stund vid dörren, men går sedan hem.",
+    "explanationJa": "ヨナスはパン{屋|や}の{前|まえ}で{少|すこ}し{止|と}まりますが、{何|なに}も{買|か}わずに{帰|かえ}ります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur man vet om mat är färsk eller gammal: mogen och omogen frukt, mögel, och vad man kan göra av mat som snart blir dålig.",
+  "scenarioSv": "Ni pratar om färsk mat och om mat som har blivit gammal.",
   "discussionPoints": [
-   "Hur vet du att frukt är mogen?",
-   "Vad gör du med övermogna bananer eller gammalt bröd?",
-   "Har du hittat något mögligt eller skämt i kylskåpet?",
-   "Var köper du dagsfärsk fisk eller nybakat bröd?"
+   "Vad gör du med frukt som har blivit övermogen?",
+   "Var köper du fräsch frukt och grönsaker?",
+   "Är det vanligt att köpa dagsfärsk fisk i Japan?",
+   "Hur ofta går du igenom ditt kylskåp?"
   ]
  },
  "standard": 2

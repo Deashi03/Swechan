@@ -1,19 +1,21 @@
 {
  "id": "m.kassa-och-betalning",
  "contentVersion": 3,
- "updatedAt": "2026-12-02",
+ "updatedAt": "2026-12-16",
  "titleSv": "Kassa och betalning",
  "titleJa": "レジと{支払|しはら}い",
- "descriptionSv": "Lär dig vad som händer i kassan i en svensk butik, från det att du ställer dig i kö eller scannar själv tills du har betalat och har varorna i påsen.",
- "descriptionJa": "スウェーデンの{店|みせ}のレジで{何|なに}が{起|お}きるかを{学|まな}びます。{列|れつ}に{並|なら}ぶか{自分|じぶん}でスキャンするところから、{支払|しはら}いを{済|す}ませて{商品|しょうひん}を{袋|ふくろ}に{入|い}れるまでです。",
+ "descriptionSv": "Lär dig betala i en svensk mataffär, använda självscanning och snabbkassa, och betala räkningar som kommer på nätet eller med posten.",
+ "descriptionJa": "スウェーデンのスーパーで{支払|しはら}いをし、セルフスキャンや{少量|しょうりょう}{専用|せんよう}レジを{使|つか}い、ネットや{郵便|ゆうびん}で{届|とど}く{請求書|せいきゅうしょ}を{支払|しはら}えるようになります。",
  "categoryId": "R01-A05-T01",
  "tags": [
-  "handel",
-  "butik",
-  "pengar"
+  "vardag",
+  "handla",
+  "betalning"
  ],
- "level": "A2",
- "prerequisites": [],
+ "level": "B1",
+ "prerequisites": [
+  "m.apotek-och-hygienbutiker"
+ ],
  "related": [],
  "recommendedOrder": 500.61350000000004,
  "words": [
@@ -59,88 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "I kassan",
+  "titleSv": "Lördag i affären och räkningar på söndag",
   "paragraphs": [
-   "Erik och Mia har handlat klart. Det är lång kö till alla kassor. ”Vi har för många varor för snabbkassan”, säger Erik.",
-   "Aiko brukar använda självscanning. Då tar hon en handskanner vid ingången och scannar varorna medan hon handlar. Ibland blir det stickprov.",
-   "Men i dag ställer sig Erik och Mia i kö. Mia lägger varorna på kassabandet, och Erik lägger en varuavdelare efter dem.",
-   "Kassören hälsar och läser av streckkoderna. ”Det blir 412 kronor. Vill du ha en bärkasse?” – ”Två papperspåsar, tack.”",
-   "Erik blippar sitt kort på kortterminalen. ”Godkänt”, står det.",
-   "Mia packar ner varorna. Mjölken och köttet lägger hon i samma påse, så att det håller sig kallt."
+   "På lördagen handlar Anna och Kenji mat för hela veckan. Vid ingången tar Anna en handskanner. – Med självscanning går det fortare, säger hon. Hon scannar varorna medan hon lägger dem i kassen.",
+   "Kenji vill hellre handla på det vanliga sättet. Han har bara tre saker, så han går till snabbkassan. Där lägger han varorna på kassabandet och lägger en varuavdelare efter dem, så att kassören ser var hans varor slutar.",
+   "När han ska betala fungerar inte kortterminalen. – Förlåt, det tar en minut, säger kassören. Till slut går det, och Kenji får sitt kvitto.",
+   "På söndagen sitter Anna vid datorn och betalar räkningar. Det mesta kommer som e-faktura direkt till banken. Hon kontrollerar beloppet och trycker på Betala.",
+   "Men en räkning från tandläkaren har kommit som pappersfaktura med posten. Anna skriver in numret och beloppet själv och betalar in pengarna på tandläkarens konto. – Jag ska be dem skicka e-faktura nästa gång, säger hon. Det är mycket lättare."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför går de inte till snabbkassan?",
+    "focus": "detail",
+    "promptSv": "Vad tar Anna vid ingången?",
     "options": [
-     "Den är stängd",
-     "Det är lång kö där",
-     "Mia vill inte",
-     "De har för många varor"
+     "En varuavdelare",
+     "En handskanner",
+     "Ett kvitto",
+     "En pappersfaktura"
     ],
-    "correctIndex": 3,
-    "explanationSv": "”Vi har för många varor för snabbkassan.”",
-    "explanationJa": "{商品|しょうひん}が{多|おお}すぎるからです。"
+    "correctIndex": 1,
+    "explanationSv": "Vid ingången tar Anna en handskanner.",
+    "explanationJa": "アンナは{入|い}り{口|ぐち}でハンドスキャナーを{取|と}ります。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad brukar Aiko använda?",
+    "focus": "inference",
+    "promptSv": "Varför går Kenji till snabbkassan?",
     "options": [
-     "Snabbkassan",
-     "Kortterminalen",
-     "Självscanning",
-     "En bärkasse"
+     "Han har bara tre saker.",
+     "Han vill använda självscanning.",
+     "De andra kassorna är stängda.",
+     "Han vill betala med kontanter."
     ],
-    "correctIndex": 2,
-    "explanationSv": "Aiko brukar använda självscanning.",
-    "explanationJa": "セルフスキャンです。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q3",
-    "focus": "detail",
-    "statementSv": "Erik lägger en varuavdelare efter varorna.",
-    "correct": true,
-    "explanationSv": "Erik lägger en varuavdelare efter dem.",
-    "explanationJa": "{仕切|しき}り{棒|ぼう}を{置|お}きます。"
+    "correctIndex": 0,
+    "explanationSv": "Han har bara tre saker, så han går till snabbkassan.",
+    "explanationJa": "{商品|しょうひん}が3つだけなので、{少量|しょうりょう}{専用|せんよう}レジに{行|い}きます。"
    },
    {
     "kind": "choice",
-    "id": "q4",
-    "focus": "detail",
-    "promptSv": "Hur betalar Erik?",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Vad är en varuavdelare till för?",
     "options": [
-     "Med kontanter",
-     "Han blippar sitt kort",
-     "Med mobilen",
-     "Mia betalar"
+     "Att scanna varorna",
+     "Att visa var ens varor slutar på kassabandet",
+     "Att betala med kort",
+     "Att bära varorna hem"
     ],
     "correctIndex": 1,
-    "explanationSv": "Erik blippar sitt kort på kortterminalen.",
-    "explanationJa": "カードをかざします。"
+    "explanationSv": "Där lägger han varorna på kassabandet och lägger en varuavdelare efter dem, så att kassören ser var hans varor slutar.",
+    "explanationJa": "{仕切|しき}り{棒|ぼう}は、{自分|じぶん}の{商品|しょうひん}がどこで{終|お}わるかを{示|しめ}すためのものです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
+    "focus": "detail",
+    "statementSv": "Räkningen från tandläkaren kommer som e-faktura.",
+    "correct": false,
+    "explanationSv": "Men en räkning från tandläkaren har kommit som pappersfaktura med posten.",
+    "explanationJa": "{歯医者|はいしゃ}の{請求書|せいきゅうしょ}は{紙|かみ}で{郵便|ゆうびん}で{届|とど}きました。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Erik och Mia har egna kassar med sig.",
-    "correct": false,
-    "explanationSv": "De har inga egna kassar. Erik ber om två papperspåsar.",
-    "explanationJa": "{自分|じぶん}の{袋|ふくろ}はなく、{紙袋|かみぶくろ}を2{枚|まい}もらいます。"
+    "statementSv": "Anna tycker att e-faktura är bättre än pappersfaktura.",
+    "correct": true,
+    "explanationSv": "Det är mycket lättare.",
+    "explanationJa": "アンナは{電子|でんし}{請求書|せいきゅうしょ}のほうがずっと{楽|らく}だと{言|い}っています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om kassan i mataffären: kö, självscanning, hur ni betalar och vilka påsar ni använder.",
+  "scenarioSv": "Ni pratar om att handla och betala.",
   "discussionPoints": [
-   "Använder du självscanning? Varför eller varför inte?",
-   "Hur betalar du oftast i kassan?",
-   "Tar du med en egen kasse, eller köper du en påse?",
-   "Hur ser kassan ut i en japansk mataffär?"
+   "Använder du självscanning när du handlar? Varför eller varför inte?",
+   "Hur betalar du oftast i affären?",
+   "Får du räkningar som e-faktura eller på papper?",
+   "Hur betalar man räkningar i Japan? Jämför med Sverige."
   ]
  },
  "standard": 2
