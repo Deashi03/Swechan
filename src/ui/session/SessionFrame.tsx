@@ -22,6 +22,17 @@ import { useDictionarySheet } from '../dictionary/DictionarySheet';
 import { setNoListen, useNoListen } from './listening';
 
 const FootContext = createContext<HTMLElement | null>(null);
+/**
+ * 1.17 (punkt 5): the ⋯ button sits in a slot of its own at the left of the foot, in the same row as Nästa.
+ * Until 1.16 it was fixed to the bottom of the screen, and on newer iPhones only its upper edge showed above the foot.
+ */
+const MoreSlot = createContext<HTMLElement | null>(null);
+export function FrameMore({ children }: { children: ReactNode }) {
+  const el = useContext(MoreSlot);
+  const inFrame = useContext(InFrame);
+  if (!inFrame) return <>{children}</>;
+  return el ? createPortal(children, el) : null;
+}
 
 /** Render children in the frame's foot. Outside a frame (tests of a single exercise) they render in place. */
 export function FrameFoot({ children }: { children: ReactNode }) {
@@ -82,6 +93,7 @@ export function SessionFrame({ onExit, exitLabel = 'Pausa och gå tillbaka', pro
   const root = useRef<HTMLDivElement>(null);
   const body = useRef<HTMLDivElement>(null);
   const [foot, setFoot] = useState<HTMLElement | null>(null);
+  const [more, setMore] = useState<HTMLElement | null>(null);
   const [menu, setMenu] = useState(false);
   const best = useRef(0);
   best.current = Math.max(best.current, Math.min(1, Math.max(0, progress)));
@@ -96,11 +108,11 @@ export function SessionFrame({ onExit, exitLabel = 'Pausa och gå tillbaka', pro
   // The strip is fetched a few answers ahead, so the figure appears on the beat.
   useEffect(() => {
     if (tally.combo % 10 === 7 && fs.avatarJonathan) new Image().src = avatarUrl('jonathan-skylt');
-    const fifth = fifthMoment(tally.combo + 2);
-    if (tally.combo % 10 === 3 && fifth && fs.avatarUrara) new Image().src = avatarUrl(fifth);
+    const fifth = fifthMoment(tally.combo + 2, fs);
+    if (tally.combo % 10 === 3 && fifth) new Image().src = avatarUrl(fifth);
   }, [tally.combo, fs.avatarJonathan, fs.avatarUrara]);
   const t = tally.toast;
-  const signName = !t ? null : t.level ? (fs.avatarJonathan ? 'jonathan-skylt' as const : null) : fs.avatarUrara ? fifthMoment(t.n) : null;
+  const signName = !t ? null : t.level ? (fs.avatarJonathan ? 'jonathan-skylt' as const : null) : fifthMoment(t.n, fs);
   const sign = t && signName && t.id !== signDone ? t : null;
   // 1.5: under "Minska rörelse" there is no animation whose end clears the toast, so a timer does it too.
   useEffect(() => {
@@ -113,6 +125,7 @@ export function SessionFrame({ onExit, exitLabel = 'Pausa och gå tillbaka', pro
   return (
     <InFrame.Provider value={true}>
       <FootContext.Provider value={foot}>
+      <MoreSlot.Provider value={more}>
         <div className="frame" ref={root}>
           <header className="frame-top">
             <button className="icon-btn" onClick={onExit} aria-label={exitLabel}><Icon name="close" /></button>
@@ -131,7 +144,7 @@ export function SessionFrame({ onExit, exitLabel = 'Pausa och gå tillbaka', pro
             <div className={`combo-sign${signOut === sign.id ? ' out' : ''}`} key={sign.id} role="status" aria-label={`${sign.n} rätt i rad!`}>
               {signName === 'jonathan-skylt'
                 ? <Avatar name="jonathan-skylt" size={118} text={String(sign.n)} label="Jonathan håller upp en skylt" onEnd={() => endSign(sign.id)} />
-                : <Avatar name={signName!} size={118} label="Urara jublar" onEnd={() => endSign(sign.id)} />}
+                : <Avatar name={signName!} size={118} label={signName === 'jonathan-applad' ? 'Jonathan applåderar' : signName === 'jonathan-stolt' ? 'Jonathan är stolt' : 'Urara jublar'} onEnd={() => endSign(sign.id)} />}
             </div>
           )}
           {t && !signName && (
@@ -143,9 +156,13 @@ export function SessionFrame({ onExit, exitLabel = 'Pausa och gå tillbaka', pro
             {notice}
             {children}
           </div>
-          <footer className="frame-foot" ref={setFoot} />
+          <div className="frame-foot-row">
+            <div className="frame-more" ref={setMore} />
+            <footer className="frame-foot" ref={setFoot} />
+          </div>
           {menu && <FrameMenu onClose={() => setMenu(false)} devItems={devItems} listening={listening} />}
         </div>
+      </MoreSlot.Provider>
       </FootContext.Provider>
     </InFrame.Provider>
   );

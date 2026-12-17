@@ -95,7 +95,7 @@ export function WelcomeScreen() {
       <Avatar name="jonathan-valkommen" size={184} className="avatar-welcome" label="Jonathan vinkar och säger hej" />
       <h1>Välkommen till Swechan!</h1>
       <Ja as="p" text="Swechan へようこそ！{毎日|まいにち}{少|すこ}しずつ、スウェーデン{語|ご}の{言葉|ことば}を{増|ふ}やしていきましょう。" />
-      <p className="muted">Varje dag: repetera tidigare ord och lär dig en ny modul med 15–20 ord.</p>
+      <p className="muted">Varje dag: repetera tidigare ord och lär dig tio nya ord (fem i Grundsvenska).</p>
       <span className="badge">Version {APP_VERSION}</span>
       <button className="btn block" onClick={() => navigate({ name: 'placement' }, { replace: true })}>Gör ett kort nivåtest</button>
       <button className="btn ghost block" onClick={async () => {

@@ -13,6 +13,7 @@ import type { ReadingQuestion } from '../../content/schema';
 import { getDictionaryIndex } from '../../dictionary/dictionaryService';
 import { segmentText } from '../../dictionary/segmentText';
 import { emit } from '../../feedback/events';
+import { endSessionFx, startSessionFx } from '../../feedback/sessionFx';
 import { completeStep, getModuleProgress, saveReadState } from '../../modules/moduleService';
 import { getPendingRewards } from '../../rewards/rewards';
 import { saveTextEntries } from '../../daily/textReview';
@@ -127,9 +128,11 @@ export function ReadingText({ moduleId, onDone, doneLabel = 'Jag har läst texte
         {paragraphs.map((spans, pi) => (
           <p key={pi}>
             {spans.map((s, si) => {
-              if (!s.isWord) return <span key={si}>{s.text}</span>;
+              // 1.17 (punkt 7): a word whose link would be misleading has no entries (linkGuard) and is plain text.
+              if (!s.isWord || !s.entryIds.length) return <span key={si}>{s.text}</span>;
               const key = `${pi}-${si}`;
-              const entryId = s.entryIds[0];
+              // A form of several headwords: the module's own word if it is one of them, otherwise the learner chooses.
+              const entryId = s.entryIds.find((id) => targetEntries.has(id)) ?? (s.entryIds.length === 1 ? s.entryIds[0] : undefined);
               const isTarget = !!entryId && targetEntries.has(entryId);
               const isHard = !!entryId && !!hardEntryIds?.has(entryId);
               const isNewWord = !isTarget && !!ctx && s.isWord && isNewInText(s.entryIds, ctx, repo);
@@ -140,7 +143,7 @@ export function ReadingText({ moduleId, onDone, doneLabel = 'Jag har läst texte
                   onClick={() => {
                     setActive(key);
                     if (entryId) dict.open({ entryId, senseId: isTarget ? senseFor(entryId) : undefined });
-                    else dict.open({ query: s.text });
+                    else dict.open({ choices: { text: s.text, entryIds: s.entryIds } });
                   }}
                 >
                   {s.text}
@@ -150,7 +153,7 @@ export function ReadingText({ moduleId, onDone, doneLabel = 'Jag har läst texte
           </p>
         ))}
       </div>
-      <button className="btn block" onClick={() => { getSpeech().stop(); onDone([...new Set(paragraphs.flatMap((spans) => spans.flatMap((sp) => (sp.isWord && sp.entryIds[0] ? [sp.entryIds[0]] : []))))]); }}>{doneLabel}</button>
+      <button className="btn block" onClick={() => { getSpeech().stop(); onDone([...new Set(paragraphs.flatMap((spans) => spans.flatMap((sp) => { const id = sp.isWord ? sp.entryIds.find((x) => targetEntries.has(x)) ?? (sp.entryIds.length === 1 ? sp.entryIds[0] : undefined) : undefined; return id ? [id] : []; })))]); }}>{doneLabel}</button>
     </div>
   );
 }
@@ -167,6 +170,9 @@ export function Questions({ questions, initial, onAnswer, onFinish, finishLabel 
   const [answers, setAnswers] = useState<Record<string, boolean>>(initial?.answers ?? {});
   const [picked, setPicked] = useState<number | null>(null);
   const q = questions[index];
+  // 1.17 (punkt 8): the questions make the same sounds as the word exercises. The sound engine only listens
+  // while a session runs, and the reading had none, so its "rätt" and "fel" were never heard.
+  useEffect(() => { startSessionFx(); return () => endSessionFx(1500); }, []);
 
   if (!q) {
     const correct = Object.values(answers).filter(Boolean).length;

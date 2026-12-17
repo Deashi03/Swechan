@@ -5,6 +5,7 @@
  */
 import { tokenize } from '../content/morphology';
 import type { DictionaryIndex } from './searchIndex';
+import { isNoLink } from './linkGuard';
 
 export type TextSpan = { text: string; entryIds: string[]; isWord: boolean };
 
@@ -34,7 +35,8 @@ export function segmentText(text: string, index: DictionaryIndex, maxWords = 3):
       }
     }
     if (matched) continue;
-    out.push({ text: t.text, entryIds: index.lookupForm(t.text), isWord: true });
+    // 1.17 (punkt 7): a core word spelled like another headword has no link until its sense is noted.
+    out.push({ text: t.text, entryIds: isNoLink(t.text) ? [] : index.lookupForm(t.text), isWord: true });
     i++;
   }
   return out;

@@ -38,8 +38,14 @@ describe('switching a figure off', () => {
 describe('Urara at five in a row', () => {
   it('cheers at 5, 15, 25 … alternating, and leaves 10, 20 … to Jonathan', () => {
     expect(fifthMoment(5)).toBe('urara-jubel');
-    expect(fifthMoment(15)).toBe('urara-ratt-svar');
-    expect(fifthMoment(25)).toBe('urara-jubel');
+    expect(fifthMoment(15)).toBe('jonathan-applad');
+    expect(fifthMoment(25)).toBe('urara-ratt-svar');
+    expect(fifthMoment(35)).toBe('jonathan-stolt');
+    expect(fifthMoment(45)).toBe('urara-jubel');
+    // 1.17: a figure switched off leaves the moment to the other one; both off gives the toast.
+    expect(fifthMoment(15, { avatarJonathan: false, avatarUrara: true })).toBe('urara-ratt-svar');
+    expect(fifthMoment(5, { avatarJonathan: true, avatarUrara: false })).toBe('jonathan-applad');
+    expect(fifthMoment(5, { avatarJonathan: false, avatarUrara: false })).toBeNull();
     for (const n of [0, 3, 10, 20, 30, 6]) expect(fifthMoment(n)).toBeNull();
   });
 });

@@ -10,6 +10,7 @@ import { useState, type ReactNode } from 'react';
 import { fx } from '../../feedback/fx';
 import { BottomSheet } from '../components/BottomSheet';
 import { Icon } from '../components/Icon';
+import { FrameMore } from './SessionFrame';
 
 export type DrawerItem = { key: string; title: string; note?: string; icon?: 'check' | 'close' | 'search' | 'hide' | 'flag' | 'speaker'; tone?: 'good' | 'bad' | 'neutral'; onSelect: () => void };
 
@@ -18,9 +19,11 @@ export function EdgeDrawer({ items, label = 'Fler val', children }: { items: Dra
   if (!items.length) return null;
   return (
     <>
-      <button type="button" className="more-btn" aria-haspopup="dialog" aria-expanded={open} aria-label={label} onClick={() => { fx.tap(); setOpen(true); }}>
-        <Icon name="dots" size={24} />
-      </button>
+      <FrameMore>
+        <button type="button" className="more-btn" aria-haspopup="dialog" aria-expanded={open} aria-label={label} onClick={() => { fx.tap(); setOpen(true); }}>
+          <Icon name="dots" size={24} />
+        </button>
+      </FrameMore>
       {open && (
         <BottomSheet title={label} onClose={() => setOpen(false)}>
           <div className="more-list" role="menu">

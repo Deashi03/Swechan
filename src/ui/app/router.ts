@@ -28,6 +28,8 @@ export type Route =
   | { name: 'track'; system: 'vardag' | 'universitet'; track: string }
   /* Etapp 11: a path of Universitetssvenska */
   | { name: 'studyPath'; id: string; /** 1.16: a stig inside the path (a track or a subject). */ section?: string }
+  /* 1.17 (punkt 4): one course (Vardag 1, Fortsättning i Samhälle …) as a stig */
+  | { name: 'course'; id: string }
   | { name: 'chapters' }
   | { name: 'reward' }
   | { name: 'chapterTalk'; chapter: number };
@@ -58,6 +60,7 @@ export function parseHash(hash: string): Route {
     case 'placement': return { name: 'placement' };
     case 'welcome': return { name: 'welcome' };
     case 'courses':
+      if (b === 'kurs' && c) return { name: 'course', id: c };
       if (b !== 'vardag' && b !== 'universitet') return { name: 'explore' };
       if (b === 'universitet' && c === 'stig' && d) return parts[4] ? { name: 'studyPath', id: d, section: parts[4] } : { name: 'studyPath', id: d };
       return c ? { name: 'track', system: b, track: c } : { name: 'system', id: b };
@@ -85,6 +88,7 @@ export function href(r: Route): string {
     case 'system': return `#/courses/${r.id}`;
     case 'track': return `#/courses/${r.system}/${e(r.track)}`;
     case 'studyPath': return `#/courses/universitet/stig/${e(r.id)}${r.section ? `/${e(r.section)}` : ''}`;
+    case 'course': return `#/courses/kurs/${e(r.id)}`;
     case 'chapterTalk': return `#/chapters/${r.chapter}/talk`;
     case 'dictionary': return r.tab === 'saved' ? '#/dictionary/saved' : r.entryId ? `#/dictionary/${e(r.entryId)}` : '#/dictionary';
     default: return `#/${r.name}`;

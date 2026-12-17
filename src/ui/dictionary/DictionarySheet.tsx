@@ -8,7 +8,8 @@ import { EntryView } from './EntryView';
 import { EntryGate } from '../app/useSenses';
 import { SearchResults } from './SearchResults';
 
-type OpenArg = { senseId?: string; entryId?: string; query?: string };
+/** 1.17 (punkt 7): `choices` = a text form of several headwords; the sheet lists them instead of guessing one. */
+type OpenArg = { senseId?: string; entryId?: string; query?: string; choices?: { text: string; entryIds: string[] } };
 type Ctx = { open: (arg?: OpenArg) => void };
 const DictCtx = createContext<Ctx>({ open: () => {} });
 export const useDictionarySheet = () => useContext(DictCtx);
@@ -48,6 +49,15 @@ function SheetContent({ arg, push }: { arg: OpenArg; push: (a: OpenArg) => void 
   const entryId = arg.entryId ?? (arg.senseId ? repo.getLex(arg.senseId)?.entry.id : undefined);
   if (entryId && repo.getLexEntry(entryId)) {
     return <EntryGate entryId={entryId}>{(entry) => <EntryView entry={entry} focusSenseId={arg.senseId} onOpenSense={(senseId) => push({ senseId })} />}</EntryGate>;
+  }
+  if (arg.choices) {
+    const hits = arg.choices.entryIds.map((id) => ({ entryId: id, kind: 'form' as const, matchedKey: arg.choices!.text.toLowerCase(), quality: 0 as const }));
+    return (
+      <div className="stack">
+        <p className="small muted" style={{ margin: 0 }}>”{arg.choices.text}” kan vara flera ord. Välj det som passar i meningen.</p>
+        <SearchResults hits={hits} onOpen={(entryId, senseId) => push({ entryId, senseId })} />
+      </div>
+    );
   }
   return (
     <div className="stack">

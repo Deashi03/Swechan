@@ -105,8 +105,18 @@ export function celebrationFor(s: FigureSettings, together: () => TogetherName):
   return null;
 }
 
-/** 5, 15, 25 … in a row: Urara cheers, alternating between two animations. 10, 20 … is Jonathan's sign. */
-export function fifthMoment(n: number): AvatarName | null {
+/**
+ * 5, 15, 25 … in a row (10, 20 … is Jonathan's sign). 1.17 (punkt 13): Urara and Jonathan take turns:
+ * 5 Urara cheers, 15 Jonathan applauds, 25 Urara "rätt svar", 35 Jonathan proud, then again from the start.
+ * A figure switched off in Settings leaves the moment to the other one; both off gives the toast (null).
+ */
+const FIFTHS: readonly AvatarName[] = ['urara-jubel', 'jonathan-applad', 'urara-ratt-svar', 'jonathan-stolt'];
+export function fifthMoment(n: number, s: FigureSettings = { avatarJonathan: true, avatarUrara: true }): AvatarName | null {
   if (n < 5 || n % 10 !== 5) return null;
-  return Math.floor(n / 10) % 2 === 0 ? 'urara-jubel' : 'urara-ratt-svar';
+  const i = Math.floor(n / 10) % FIFTHS.length;
+  const name = FIFTHS[i]!;
+  if (avatarAllowed(name, s)) return name;
+  // The other figure's nearest moment.
+  const other = FIFTHS[(i + 1) % FIFTHS.length]!;
+  return avatarAllowed(other, s) ? other : null;
 }

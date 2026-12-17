@@ -27,24 +27,40 @@ function CountUp({ to, suffix = '', delayMs = 0 }: { to: number; suffix?: string
   return <>{n}{suffix}</>;
 }
 
+/**
+ * 1.17 (punkt 6): the figures grow with the screen, so that a tall iPhone is not half empty at the bottom.
+ * About a fifth of the visible height (a little less on the smallest phones), between 92 and 230 px.
+ */
+function useFigureSize(): number {
+  const get = () => Math.round(Math.min(230, Math.max(92, (window.visualViewport?.height ?? window.innerHeight) * 0.2 - (window.innerHeight < 700 ? 30 : 0))));
+  const [size, setSize] = useState(get);
+  useEffect(() => {
+    const on = () => setSize(get());
+    window.addEventListener('resize', on);
+    return () => window.removeEventListener('resize', on);
+  }, []);
+  return size;
+}
+
 export type SummaryTile = { value: number; suffix?: string; label: string };
 
 export function SessionSummary({ title, tiles, note, actions, onDone, doneLabel }: { title: string; tiles: SummaryTile[]; note?: ReactNode; actions?: ReactNode; onDone: () => void; doneLabel: string }) {
   const played = useRef(false);
   useEffect(() => { if (!played.current) { played.current = true; finishSessionFx(); } }, []);
   useEnterToContinue(onDone);
+  const figure = useFigureSize();
   const at = (s: number) => `calc(var(--lag, 0ms) + ${Math.round(s * 1000)}ms)`;
   return (
     <div className="summary celebrate">
-      <div className="summary-rays" aria-hidden />
       <div className="medal-wrap" aria-hidden>
+        <div className="summary-rays" />
         {HIT_TIMES.map((t, i) => <i className={`shock${t === FINALE_AT ? ' big' : ''}`} style={{ animationDelay: at(t) }} key={i} />)}
         <div className="medal" style={{ animationDelay: at(FINALE_AT) }}><Icon name="check" size={52} /></div>
       </div>
       <h1 className="done-title" aria-label={title}>
         {[...title].map((ch, i) => <span aria-hidden key={i} style={{ animationDelay: at(0.25 + i * 0.03) }}>{ch === ' ' ? ' ' : ch}</span>)}
       </h1>
-      <TogetherAvatar delayMs={600} />
+      <TogetherAvatar delayMs={600} size={figure} />
       <div className="summary-tiles">
         {tiles.map((t, i) => {
           const d = HIT_TIMES[Math.min(i, HIT_TIMES.length - 1)]!;
