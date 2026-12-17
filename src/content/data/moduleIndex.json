@@ -59884,19 +59884,21 @@
   {
    "id": "m.stadshus-och-myndighetskontor",
    "contentVersion": 12,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-17",
    "titleSv": "Stadshus och myndighetskontor",
-   "titleJa": "{市庁舎|しちょうしゃ}と{役所|やくしょ}",
-   "descriptionSv": "Du lär dig uträtta ärenden hos kommunen och statliga myndigheter, ta reda på öppettider och hur man bokar tid och förstå skillnaden mellan kommunal och statlig service.",
-   "descriptionJa": "{市町村|しちょうそん}や{国|くに}の{行政機関|ぎょうせいきかん}で{用事|ようじ}を{済|す}ませ、{受付時間|うけつけじかん}や{予約|よやく}のしかたを{調|しら}べ、{市町村|しちょうそん}のサービスと{国|くに}のサービスの{違|ちが}いがわかるようになります。",
+   "titleJa": "{市役所|しやくしょ}と{役所|やくしょ}の{窓口|まどぐち}",
+   "descriptionSv": "Lär dig hur du får hjälp av kommunen i telefon, på nätet och på ett kontor, till exempel när en äldre förälder behöver stöd.",
+   "descriptionJa": "{年|とし}をとった{親|おや}に{支援|しえん}が{必要|ひつよう}なときなどに、{電話|でんわ}、インターネット、{窓口|まどぐち}で{自治体|じちたい}の{手助|てだす}けを{受|う}ける{方法|ほうほう}がわかるようになります。",
    "categoryId": "R03-A05-T02",
    "tags": [
     "samhälle",
-    "stad",
-    "offentliga byggnader"
+    "kommunen",
+    "service"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.raddningstjanst"
+   ],
    "related": [],
    "recommendedOrder": 1700.7060000000001,
    "words": [
@@ -59947,18 +59949,21 @@
   {
    "id": "m.sophamtning-och-atervinning",
    "contentVersion": 8,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-17",
    "titleSv": "Sophämtning och återvinning",
    "titleJa": "ごみ{収集|しゅうしゅう}とリサイクル",
-   "descriptionSv": "Lär dig hur sophämtningen fungerar i en svensk kommun: hur man sorterar förpackningar och matavfall, vart elavfallet ska och vad som händer med soporna efteråt.",
-   "descriptionJa": "スウェーデンの{自治体|じちたい}でごみ{収集|しゅうしゅう}がどのように{行|おこな}われているかを{学|まな}びます。{容器|ようき}・{包装|ほうそう}や{生|なま}ごみの{分|わ}け{方|かた}、{電気|でんき}ごみの{出|だ}し{先|さき}、そしてごみがその{後|あと}どうなるのかがわかるようになります。",
+   "descriptionSv": "Lär dig förstå hur man sorterar sopor där man bor och vart man ska med stora saker.",
+   "descriptionJa": "{住|す}んでいる{所|ところ}でのごみの{分|わ}け{方|かた}と、{大|おお}きなものをどこへ{持|も}っていけばいいかがわかるようになります。",
    "categoryId": "R03-A05-T03",
    "tags": [
-    "samhällsservice",
-    "avfall"
+    "samhälle",
+    "sopor",
+    "återvinning"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.stadshus-och-myndighetskontor"
+   ],
    "related": [],
    "recommendedOrder": 1700.7076,
    "words": [
@@ -60009,18 +60014,20 @@
   {
    "id": "m.kollektivtrafikens-ansvar",
    "contentVersion": 7,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-17",
    "titleSv": "Kollektivtrafikens ansvar",
    "titleJa": "{公共交通|こうきょうこうつう}の{責任|せきにん}",
-   "descriptionSv": "Lär dig vem som bestämmer över och betalar för kollektivtrafiken, varför busslinjer ibland dras in och vilken hjälp den som har svårt att resa kan få.",
-   "descriptionJa": "{公共交通|こうきょうこうつう}をだれが{決|き}めて、だれがお{金|かね}を{払|はら}っているのか、なぜバス{路線|ろせん}が{廃止|はいし}されることがあるのか、そして{移動|いどう}が{難|むずか}しい{人|ひと}がどんな{支援|しえん}を{受|う}けられるのかを{学|まな}びます。",
+   "descriptionSv": "Lär dig förstå och diskutera hur bussar och tåg ordnas och betalas, och vad det betyder för människor när en linje försvinner.",
+   "descriptionJa": "バスや{電車|でんしゃ}がどのように{運営|うんえい}され、お{金|かね}がどう{払|はら}われているか、{路線|ろせん}がなくなると{人々|ひとびと}にどんな{影響|えいきょう}があるかを{理解|りかい}し、{話|はな}し{合|あ}えるようになります。",
    "categoryId": "R03-A05-T03",
    "tags": [
-    "samhällsservice",
+    "samhälle",
     "kollektivtrafik"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.sophamtning-och-atervinning"
+   ],
    "related": [],
    "recommendedOrder": 1700.7106,
    "words": [
@@ -60069,20 +60076,23 @@
    "bodyFile": "kollektivtrafikens-ansvar.json"
   },
   {
-   "id": "m.v4-124",
-   "contentVersion": 10,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Samhällsservice, fortsättning 2 (utkast)",
-   "titleJa": "{高齢者介護|こうれいしゃかいご}",
-   "descriptionSv": "Lär dig hur äldre personer i Sverige får hjälp av kommunen när de inte längre klarar allt själva, och vilket stöd deras anhöriga kan få.",
-   "descriptionJa": "スウェーデンの{高齢者|こうれいしゃ}が{自分|じぶん}ですべてをこなせなくなったとき、{市|し}からどのように{手助|てだす}けを{受|う}けるのか、そしてその{家族|かぞく}がどんな{支援|しえん}を{受|う}けられるのかを{学|まな}びます。",
+   "id": "m.omsorg-om-aldre-i-vardagen",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-17",
+   "titleSv": "Omsorg om äldre i vardagen",
+   "titleJa": "{日常|にちじょう}の{高齢者介護|こうれいしゃかいご}",
+   "descriptionSv": "Lär dig förstå och prata om vilken hjälp en äldre person och hens anhöriga kan få från kommunen, hemma och på boende.",
+   "descriptionJa": "{高齢者|こうれいしゃ}とその{家族|かぞく}が、{自宅|じたく}や{施設|しせつ}で{自治体|じちたい}からどんな{支援|しえん}を{受|う}けられるかを{理解|りかい}し、{話|はな}せるようになります。",
    "categoryId": "R03-A05-T03",
    "tags": [
-    "samhällsservice",
-    "äldreomsorg"
+    "samhälle",
+    "äldreomsorg",
+    "hemtjänst"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.kollektivtrafikens-ansvar"
+   ],
    "related": [],
    "recommendedOrder": 1700.7124000000001,
    "words": [
@@ -60128,7 +60138,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v4-124.json"
+   "bodyFile": "omsorg-om-aldre-i-vardagen.json"
   },
   {
    "id": "m.lokalt-engagemang",
@@ -108324,18 +108334,20 @@
   {
    "id": "m.skrivbord-och-fonster",
    "contentVersion": 6,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-17",
    "titleSv": "Skrivbord och fönster",
    "titleJa": "デスクトップとウィンドウ",
-   "descriptionSv": "Hur man hittar runt på datorns skärm: öppna program med musen, byta mellan fönster, göra dem mindre eller större och visa någon annan vad som står på skärmen.",
-   "descriptionJa": "パソコンの{画面|がめん}の{使|つか}い{方|かた}を{学|まな}びます。マウスでプログラムを{開|ひら}く、ウィンドウを{切|き}り{替|か}える、ウィンドウを{小|ちい}さくしたり{大|おお}きくしたりする、そして{画面|がめん}に{出|で}ていることをほかの{人|ひと}に{見|み}せる{方法|ほうほう}です。",
+   "descriptionSv": "Lär dig förklara hur man hittar och ordnar program på datorn och löser vanliga små problem.",
+   "descriptionJa": "パソコンでプログラムを{見|み}つけて{整理|せいり}する{方法|ほうほう}や、よくある{小|ちい}さなトラブルの{解決|かいけつ}{方法|ほうほう}を{説明|せつめい}できるようになります。",
    "categoryId": "R07-A01-T02",
    "tags": [
-    "teknik",
-    "datorer"
+    "vardag",
+    "dator"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.installningar-och-behorighet"
+   ],
    "related": [],
    "recommendedOrder": 3710.7092,
    "words": [
