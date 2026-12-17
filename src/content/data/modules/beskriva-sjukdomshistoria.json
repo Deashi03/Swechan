@@ -1,8 +1,7 @@
 {
- "standard": 2,
  "id": "m.beskriva-sjukdomshistoria",
  "contentVersion": 4,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-17",
  "titleSv": "Beskriva sjukdomshistoria",
  "titleJa": "{病歴|びょうれき}を{説明|せつめい}する",
  "descriptionSv": "Lär dig berätta om dina tidigare sjukdomar, operationer och mediciner när du träffar en ny läkare eller fyller i en blankett.",
@@ -65,9 +64,9 @@
    "Meis mormor har flyttat från Japan till Sverige. I dag har hon sin första tid hos en läkare, och Mei följer med och hjälper till med svenskan.",
    "I väntrummet får mormor en hälsodeklaration. Där ska hon uppge sina sjukdomar och om hon har någon stående medicin. Mormor tar en tablett mot högt blodtryck varje dag.",
    "Det finns också en fråga om överkänslighet. Mormor kan inte ta en viss sorts medicin, för då får hon utslag.",
-   "Läkaren frågar om hennes sjukdomshistoria. – Jag hade alla barnsjukdomar när jag var liten, och jag är vaccinerad mot det mesta, säger mormor. För tio år sedan genomgick hon en operation. Hon blev opererad i höften och var inlagd i två veckor. Det var hennes enda sjukhusvistelse.",
+   "Läkaren frågar om hennes sjukdomshistoria. – Jag hade alla barnsjukdomar när jag var liten, och jag är vaccinerad mot det mesta, säger mormor. För tio år sedan genomgick hon en operation. Hon blev opererad i höften och var inlagd i två veckor. Det är den enda gången hon har legat på sjukhus.",
    "– Finns det något ärftligt? frågar läkaren. – Ja, högt blodtryck ligger i släkten, säger mormor. Min mamma hade det också.",
-   "Läkaren skriver allt i journalen. – Du är frisk och kry för din ålder, säger han och ler."
+   "Läkaren skriver allt i journalen. Sedan gör han en kort undersökning och lyssnar på hjärtat. – Du är frisk och stark för din ålder, säger han och ler. – Om några veckor kommer du att bli kallad till ett nytt besök, så att vi kan ta ett blodprov."
   ],
   "questions": [
    {
@@ -77,13 +76,13 @@
     "promptSv": "Varför följer Mei med?",
     "options": [
      "För att hon är sjuk",
-     "För att boka en tid",
      "För att hjälpa mormor med svenskan",
+     "För att boka en tid",
      "För att hämta medicin"
     ],
-    "correctIndex": 2,
-    "explanationSv": "… och Mei följer med och hjälper till med svenskan.",
-    "explanationJa": "スウェーデン{語|ご}を{手伝|てつだ}うためです。"
+    "correctIndex": 1,
+    "explanationSv": "I dag har hon sin första tid hos en läkare, och Mei följer med och hjälper till med svenskan.",
+    "explanationJa": "メイはおばあさんのスウェーデン{語|ご}を{手伝|てつだ}うためです。"
    },
    {
     "kind": "choice",
@@ -98,7 +97,7 @@
     ],
     "correctIndex": 0,
     "explanationSv": "Mormor tar en tablett mot högt blodtryck varje dag.",
-    "explanationJa": "{高血圧|こうけつあつ}の{薬|くすり}です。"
+    "explanationJa": "{毎日|まいにち}、{高血圧|こうけつあつ}の{錠剤|じょうざい}を{飲|の}んでいます。"
    },
    {
     "kind": "truefalse",
@@ -106,23 +105,23 @@
     "focus": "detail",
     "statementSv": "Mormor har legat på sjukhus många gånger.",
     "correct": false,
-    "explanationSv": "Det var hennes enda sjukhusvistelse.",
-    "explanationJa": "{入院|にゅういん}は1{回|かい}だけです。"
+    "explanationSv": "Det är den enda gången hon har legat på sjukhus.",
+    "explanationJa": "{入院|にゅういん}したのはその1{回|かい}だけです。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vad ligger i släkten?",
+    "focus": "usage",
+    "promptSv": "Varför frågar hälsodeklarationen om överkänslighet?",
     "options": [
-     "Allergi",
-     "Högt blodtryck",
-     "Migrän",
-     "Huvudvärk"
+     "Läkaren vill veta vad hon tycker om",
+     "Den frågar om hennes familj",
+     "Den frågar om hon är trött",
+     "Vissa mediciner kan ge en stark reaktion"
     ],
-    "correctIndex": 1,
-    "explanationSv": "– Ja, högt blodtryck ligger i släkten …",
-    "explanationJa": "{高血圧|こうけつあつ}です。"
+    "correctIndex": 3,
+    "explanationSv": "Mormor kan inte ta en viss sorts medicin, för då får hon utslag.",
+    "explanationJa": "「överkänslighet（{過敏症|かびんしょう}）」は、{体|からだ}がある{薬|くすり}などに{強|つよ}く{反応|はんのう}することです。おばあさんはある{薬|くすり}を{飲|の}むと{発疹|ほっしん}が{出|で}ます。"
    },
    {
     "kind": "truefalse",
@@ -130,8 +129,8 @@
     "focus": "inference",
     "statementSv": "Läkaren tycker att mormor mår bra.",
     "correct": true,
-    "explanationSv": "– Du är frisk och kry för din ålder …",
-    "explanationJa": "{年齢|ねんれい}のわりに{元気|げんき}だと{言|い}っています。"
+    "explanationSv": "– Du är frisk och stark för din ålder, säger han och ler.",
+    "explanationJa": "{医者|いしゃ}は「{年齢|ねんれい}のわりに{元気|げんき}で{丈夫|じょうぶ}だ」と{言|い}っています。"
    }
   ]
  },
@@ -143,5 +142,6 @@
    "Har du varit inlagd på sjukhus någon gång?",
    "Skulle du vilja läsa din egen journal?"
   ]
- }
+ },
+ "standard": 2
 }
