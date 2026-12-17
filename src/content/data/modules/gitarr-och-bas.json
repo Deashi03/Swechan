@@ -1,19 +1,21 @@
 {
  "id": "m.gitarr-och-bas",
  "contentVersion": 2,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-17",
  "titleSv": "Gitarr och bas",
  "titleJa": "ギターとベース",
- "descriptionSv": "Du lär dig att prata om gitarr, elbas och liknande instrument: vad delarna heter, hur man stämmer och håller ner strängarna och vad gitarristen och basisten gör när de spelar tillsammans med andra.",
- "descriptionJa": "ギター、エレキベースなどの{楽器|がっき}について{話|はな}せるようになります。{各部|かくぶ}の{名前|なまえ}、{音|おと}の{合|あ}わせ{方|かた}や{弦|げん}の{押|お}さえ{方|かた}、そしてほかの{人|ひと}と{一緒|いっしょ}に{演奏|えんそう}するときのギタリストとベーシストの{役割|やくわり}を{学|まな}びます。",
+ "descriptionSv": "Lär dig prata om gitarr och elbas: vad delarna heter, hur man stämmer och vad gitarristen och basisten gör när de spelar tillsammans.",
+ "descriptionJa": "ギターとエレキベースについて{話|はな}せるようになります。{各部|かくぶ}の{名前|なまえ}、{音|おと}の{合|あ}わせ{方|かた}、ほかの{人|ひと}と{一緒|いっしょ}に{演奏|えんそう}するときのギタリストとベーシストの{役割|やくわり}を{学|まな}びます。",
  "categoryId": "R08-A02-T02",
  "tags": [
-  "musik",
-  "instrument",
-  "kultur"
+  "vardag",
+  "fritid",
+  "musik"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.regi-och-repetition"
+ ],
  "related": [],
  "recommendedOrder": 4410.702499999999,
  "words": [
@@ -63,9 +65,9 @@
   "paragraphs": [
    "Kenji har alltid velat spela gitarr. I höstas började han på en kvällskurs på ett studieförbund i Uppsala. Gruppen har sex deltagare och en lärare, Daniel, som är gitarrist i ett dansband.",
    "Kenji köper en billig akustisk gitarr och en stämapparat. På den första lektionen visar Daniel hur man stämmer: man vrider på stämskruvarna tills stämapparaten visar grönt.",
-   "Sedan lär de sig tre enkla grepp. Fingrarna gör ont när Kenji håller ner strängarna mot greppbrädan. Han slår an strängarna med ett plektrum, men det ramlar ofta ner på golvet.",
-   "En kväll tar Daniel med sig en elgitarr, en förstärkare, en elbas och en gammal banjo. En annan deltagare, Elin, provar elbasen. – Basisten och den som spelar trummor håller ihop gruppen, säger Daniel.",
-   "Den sista kvällen övar alla in en visa. Elin sjunger, och Kenji kompar henne. Låten ligger lite för lågt för hennes röst, så Kenji sätter en kapodaster på gitarren. Nu låter det mycket bättre. Efter kursen köper Kenji också en ukulele – den får plats i väskan när han åker till Japan."
+   "Sedan lär de sig tre enkla grepp. Fingrarna gör ont när Kenji håller ner strängarna mot greppbrädan. Han slår på strängarna med ett plektrum, men det ramlar ofta ner på golvet.",
+   "En kväll tar Daniel med sig en elgitarr, en förstärkare och en elbas. En annan deltagare, Elin, provar elbasen. – Basisten och den som spelar trummor håller ihop gruppen, säger Daniel.",
+   "Den sista kvällen övar alla in en visa. Elin sjunger, och Kenji spelar till. Låten ligger lite för lågt för hennes röst, så Daniel visar Kenji hur han kan spela den med andra grepp. Nu låter det mycket bättre. Efter kursen bestämmer sig Kenji för att fortsätta, och han vill ta med gitarren när han åker hem till Japan."
   ],
   "questions": [
    {
@@ -74,10 +76,10 @@
     "focus": "detail",
     "promptSv": "Hur stämmer man gitarren enligt Daniel?",
     "options": [
-     "Man byter strängar",
-     "Man flyttar kapodastern",
-     "Man vrider på stämskruvarna tills stämapparaten visar grönt",
-     "Man slår an strängarna hårt"
+     "Man byter alla strängar.",
+     "Man spelar med andra grepp.",
+     "Man vrider på stämskruvarna tills stämapparaten visar grönt.",
+     "Man slår hårt på strängarna."
     ],
     "correctIndex": 2,
     "explanationSv": "På den första lektionen visar Daniel hur man stämmer: man vrider på stämskruvarna tills stämapparaten visar grönt.",
@@ -86,32 +88,26 @@
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför gör fingrarna ont?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att Kenjis gitarr är akustisk?",
     "options": [
-     "Gitarren är för stor",
-     "Plektrumet är för hårt",
-     "Han spelar för länge",
-     "Kenji håller ner strängarna mot greppbrädan"
+     "Den låter utan el och förstärkare.",
+     "Den har fyra tjocka strängar.",
+     "Den är mycket dyr.",
+     "Den måste ha en förstärkare."
     ],
-    "correctIndex": 3,
-    "explanationSv": "Fingrarna gör ont när Kenji håller ner strängarna mot greppbrädan.",
-    "explanationJa": "{指板|しばん}に{弦|げん}を{押|お}さえつけるからです。"
+    "correctIndex": 0,
+    "explanationSv": "Kenji köper en billig akustisk gitarr och en stämapparat.",
+    "explanationJa": "アコースティックギターは、{電気|でんき}やアンプを{使|つか}わずにそれ{自体|じたい}で{鳴|な}るギターです。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför sätter Kenji en kapodaster på gitarren?",
-    "options": [
-     "Gitarren är trasig",
-     "Han har tappat plektrumet",
-     "Daniel säger åt honom",
-     "Låten ligger för lågt för Elins röst"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Låten ligger lite för lågt för hennes röst, så Kenji sätter en kapodaster på gitarren.",
-    "explanationJa": "{曲|きょく}がエリンの{声|こえ}には{少|すこ}し{低|ひく}すぎるからです。"
+    "focus": "inference",
+    "statementSv": "Kenji är ännu inte van att spela med plektrum.",
+    "correct": true,
+    "explanationSv": "Han slår på strängarna med ett plektrum, men det ramlar ofta ner på golvet.",
+    "explanationJa": "ピックがよく{床|ゆか}に{落|お}ちるので、まだピックに{慣|な}れていないことがわかります。"
    },
    {
     "kind": "truefalse",
@@ -123,13 +119,19 @@
     "explanationJa": "ダニエルはダンスバンドのギタリストです。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "detail",
-    "statementSv": "Kenji köper en elgitarr till kursen.",
-    "correct": false,
-    "explanationSv": "Kenji köper en billig akustisk gitarr och en stämapparat.",
-    "explanationJa": "ケンジが{買|か}ったのはアコースティックギターです。"
+    "focus": "inference",
+    "promptSv": "Varför spelar Kenji visan med andra grepp?",
+    "options": [
+     "Gitarren är trasig.",
+     "Så att låten passar bättre för Elins röst.",
+     "Han har tappat plektrumet.",
+     "Elin vill spela elbas."
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Låten ligger lite för lågt för hennes röst, så Daniel visar Kenji hur han kan spela den med andra grepp.",
+    "explanationJa": "{曲|きょく}がエリンの{声|こえ}には{少|すこ}し{低|ひく}すぎるので、{別|べつ}のコードで{弾|ひ}いて{合|あ}わせます。"
    }
   ]
  },
