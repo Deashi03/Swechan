@@ -1,11 +1,11 @@
 {
  "id": "m.rock-och-pop",
  "contentVersion": 3,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Rock och pop",
  "titleJa": "ロックとポップ",
- "descriptionSv": "Du lär dig att prata om rock och pop och om svenska musikformer som schlager, dansband och allsång: hur en låt är uppbyggd, vad ett band gör från första spelningen till en turné och hur man berättar om sin favoritmusik.",
- "descriptionJa": "ロックとポップ、そしてシュラーゲル、ダンスバンド、みんなで{歌|うた}う「allsång」などのスウェーデンの{音楽|おんがく}について{話|はな}せるようになります。{曲|きょく}の{組|く}み{立|た}て、{最初|さいしょ}のライブからツアーまでのバンドの{活動|かつどう}、そして{好|す}きな{音楽|おんがく}について{話|はな}す{方法|ほうほう}を{学|まな}びます。",
+ "descriptionSv": "Lär dig prata om rock och pop, om vad ett band gör från första spelningen till en turné och om hur man berättar om sin favoritmusik.",
+ "descriptionJa": "ロックとポップについて、バンドが{最初|さいしょ}のライブからツアーまでに{何|なに}をするか、{好|す}きな{音楽|おんがく}をどう{話|はな}すかを{学|まな}びます。",
  "categoryId": "R08-A02-T03",
  "tags": [
   "musik",
@@ -13,7 +13,9 @@
   "rock och pop"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.klassisk-balett"
+ ],
  "related": [],
  "recommendedOrder": 4410.601500000001,
  "words": [
@@ -62,9 +64,9 @@
   "titleSv": "Kenji vill spela i ett band",
   "paragraphs": [
    "Kenji har alltid lyssnat på rock. I höstas började han på en kurs i rock på ett studieförbund. Nu vill han spela i ett band. På kursen träffar han Sara, som är sångare, och Oskar, som spelar trummor.",
-   "De börjar med coverlåtar, för det är lättare än att skriva egna låtar. Sara vill spela pop, men Oskar tycker mest om punk. Till slut väljer de en låt som alla tycker om, en gammal svensk poplåt med en refräng som alla kan.",
-   "I mars får bandet sin första spelning, på en liten restaurang. Det kommer tjugo personer, och de flesta är vänner. Men när de spelar refrängen sjunger alla med. – Ni har redan fans! skrattar ägaren.",
-   "På sommaren åker Kenji och Sara till Skansen och tittar på allsång. Tusentals människor sjunger samma schlager. Sara berättar att hennes föräldrar träffades när de dansade till ett dansband i en park.",
+   "De börjar med coverlåtar, för det är lättare än att skriva egna låtar. Sara vill spela pop, men Oskar tycker mest om hård rock. Till slut väljer de en gammal svensk poplåt som alla tycker om.",
+   "I mars får bandet sin första spelning, på en liten restaurang. Det kommer tjugo personer, och de flesta är vänner. Men när de spelar den gamla poplåten sjunger alla med. – Ni har redan fans! skrattar ägaren. Efteråt säger läraren på kursen att de måste tänka mer på dynamiken. – Ni spelar allt lika starkt. Börja svagt och spela starkt först i slutet.",
+   "På sommaren åker Kenji och Sara till Skansen och tittar på allsång. Tusentals människor sjunger samma gamla sånger. Sara berättar att hennes föräldrar träffades när de dansade till ett dansband i en park.",
    "Sara drömmer om att bli en känd artist, slå igenom, åka på turné och spela in ett album. Kenji drömmer inte så stort. – Jag är glad om vi får en spelning till, säger han."
   ],
   "questions": [
@@ -101,23 +103,23 @@
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad gör publiken på restaurangen när bandet spelar refrängen?",
+    "focus": "usage",
+    "promptSv": "Vad menar läraren med att bandet ska tänka mer på dynamiken?",
     "options": [
-     "Alla går hem",
-     "Alla dansar bugg",
-     "Alla sjunger med",
-     "Ingen lyssnar"
+     "Att de ska spela snabbare",
+     "Att de ska växla mellan svagt och starkt",
+     "Att de ska sjunga på engelska",
+     "Att de ska spela fler låtar"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Men när de spelar refrängen sjunger alla med.",
-    "explanationJa": "サビになると、みんながいっしょに{歌|うた}います。"
+    "correctIndex": 1,
+    "explanationSv": "– Ni spelar allt lika starkt.",
+    "explanationJa": "{全部|ぜんぶ}{同|おな}じ{強|つよ}さで{演奏|えんそう}しているので、{弱|よわ}い{音|おと}と{強|つよ}い{音|おと}の{変化|へんか}をつけてほしい、という{意味|いみ}です。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Saras föräldrar träffades på en spelning med punk.",
+    "statementSv": "Saras föräldrar träffades på en restaurang.",
     "correct": false,
     "explanationSv": "Sara berättar att hennes föräldrar träffades när de dansade till ett dansband i en park.",
     "explanationJa": "{両親|りょうしん}は{公園|こうえん}でダンスバンドの{音楽|おんがく}で{踊|おど}っていたときに{出会|であ}いました。"
@@ -144,12 +146,6 @@
     "source": "SVT, Melodifestivalen",
     "checked": "2026-11-26",
     "recheck": "årligen"
-   },
-   {
-    "text": "Dansbandsmusik är en musikform som framför allt finns i Sverige och Norge.",
-    "source": "Nationalencyklopedin, dansband",
-    "checked": "2026-11-26",
-    "recheck": "aldrig"
    }
   ]
  },

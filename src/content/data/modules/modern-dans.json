@@ -1,11 +1,11 @@
 {
  "id": "m.modern-dans",
  "contentVersion": 7,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-16",
  "titleSv": "Modern dans",
  "titleJa": "モダンダンス",
- "descriptionSv": "Hur man talar om modern dans och om att gå på en dansföreställning: dansarnas rörelser och kroppsspråk, hur man beskriver en föreställning som är abstrakt eller experimentell och hur man gör sin egen tolkning.",
- "descriptionJa": "モダンダンスとダンス{公演|こうえん}を{見|み}に{行|い}くことについて{話|はな}すための{言葉|ことば}：ダンサーの{動|うご}きやボディーランゲージ、{抽象的|ちゅうしょうてき}な{公演|こうえん}や{実験的|じっけんてき}な{公演|こうえん}の{言|い}い{表|あらわ}し{方|かた}、{自分|じぶん}なりの{解釈|かいしゃく}のしかたを{学|まな}びます。",
+ "descriptionSv": "Lär dig tala om modern dans och om att gå på en dansföreställning: hur dansarna rör sig, hur man beskriver en föreställning som är svår att förstå och hur det känns att dansa själv.",
+ "descriptionJa": "モダンダンスとダンス{公演|こうえん}について、ダンサーの{動|うご}き、わかりにくい{公演|こうえん}の{言|い}い{表|あらわ}し{方|かた}、{自分|じぶん}で{踊|おど}るときの{気持|きも}ちを{話|はな}せるようになります。",
  "categoryId": "R08-A02-T06",
  "tags": [
   "dans",
@@ -13,7 +13,9 @@
   "fritid"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.tonhojd-och-tonart"
+ ],
  "related": [],
  "recommendedOrder": 4410.6068000000005,
  "words": [
@@ -62,10 +64,10 @@
   "titleSv": "En kväll på Dansens hus",
   "paragraphs": [
    "Sara har två biljetter till en dansföreställning på Dansens hus i Stockholm och frågar om Kenji vill följa med. ”Det är modern dans”, säger hon. ”Ett danskompani från Göteborg.” Kenji har bara sett balett på tv, men han säger ja.",
-   "Scenen är nästan tom. Sex dansare kommer in, alla barfota och i enkla grå kläder. Det finns ingen musik i början. Man hör bara hur de andas. Sedan börjar en långsam rörelse som går från dansare till dansare, som en våg.",
-   "Dansarna faller mot golvet, rullar och reser sig igen. De bär varandra och leker med kroppens tyngd. Ibland står en dansare helt stilla, och bara händerna rör sig. Deras kroppsspråk är så uttrycksfullt att Kenji nästan hör vad de säger.",
+   "Scenen är nästan tom. Sex dansare kommer in, alla barfota och i enkla grå kläder. Det finns ingen musik i början. Man hör bara hur de andas. Sedan börjar en långsam, graciös rörelse som går från dansare till dansare, som en våg.",
+   "Dansarna faller mot golvet, rullar och reser sig igen. De bär varandra och leker med kroppens tyngd. Ibland står en dansare helt stilla, och bara händerna rör sig. Plötsligt tar en annan dansare ett stort språng över hela scenen. Deras kroppsspråk är så uttrycksfullt att Kenji nästan hör vad de säger.",
    "Efteråt, på vägen hem, säger Kenji: ”Jag förstod inte riktigt vad det handlade om. Det var väldigt abstrakt och experimentellt.” Sara skrattar. ”Det finns inget rätt svar. Var och en gör sin egen tolkning. Vad kände du?” Kenji tänker efter. ”Lugn. Och lite sorg.”",
-   "På söndagen går de på en workshop för publiken. Ledaren ber dem gå runt i salen och improvisera till musik. Kenji känner sig dum i början, men efter en stund glömmer han att andra tittar. ”Det här var frigörande”, säger han. ”Lite som att sjunga högt hemma, fast med kroppen.”"
+   "I juni tar Sara med Kenji till en dansbana vid en sjö. Där dansar man vals och bugg till ett band. Kenji har köpt nya dansskor, men han trampar ändå Sara på fötterna. – Det känns frigörande att bara dansa utan att tänka, säger han och skrattar."
   ],
   "questions": [
    {
@@ -75,7 +77,7 @@
     "promptSv": "Vad hör publiken i början av föreställningen?",
     "options": [
      "Bara hur dansarna andas",
-     "En stor orkester",
+     "Ett stort band",
      "En kör",
      "Publiken som klappar"
     ],
@@ -92,7 +94,7 @@
      "I vita tutuer",
      "I kostym och klänning",
      "Barfota och i enkla grå kläder",
-     "I färgglada kläder och skor"
+     "I röda kläder och skor"
     ],
     "correctIndex": 2,
     "explanationSv": "Sex dansare kommer in, alla barfota och i enkla grå kläder.",
@@ -126,10 +128,10 @@
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "På workshopen slutade Kenji till slut att tänka på att andra tittade.",
-    "correct": true,
-    "explanationSv": "… efter en stund glömmer han att andra tittar.",
-    "explanationJa": "しばらくすると、{人|ひと}に{見|み}られていることを{忘|わす}れました。"
+    "statementSv": "Kenji dansar perfekt på dansbanan.",
+    "correct": false,
+    "explanationSv": "Kenji har köpt nya dansskor, men han trampar ändå Sara på fötterna.",
+    "explanationJa": "{新|あたら}しいダンスシューズを{買|か}いましたが、それでもサラの{足|あし}を{踏|ふ}んでしまいます。"
    }
   ],
   "factSources": [
@@ -146,7 +148,7 @@
   "discussionPoints": [
    "Har du sett modern dans? Vad tyckte du?",
    "Måste en föreställning ha en berättelse för att vara bra?",
-   "Vad är frigörande för dig: att dansa, sjunga, springa eller något annat?",
+   "Har du dansat på en dansbana? Hur var det?",
    "Finns det en modern dansform från Japan som du kan berätta om?"
   ]
  },
