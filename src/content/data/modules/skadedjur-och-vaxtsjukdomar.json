@@ -1,7 +1,7 @@
 {
  "id": "m.skadedjur-och-vaxtsjukdomar",
  "contentVersion": 8,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-17",
  "titleSv": "Skadedjur och växtsjukdomar",
  "titleJa": "{害虫|がいちゅう}と{植物|しょくぶつ}の{病気|びょうき}",
  "descriptionSv": "Du lär dig prata om djur och sjukdomar som skadar växterna i trädgården, och om sätt att skydda växterna utan gift.",
@@ -13,7 +13,9 @@
   "trädgård"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.vilda-varblommor"
+ ],
  "related": [],
  "recommendedOrder": 2800.7171,
  "words": [
@@ -62,10 +64,11 @@
   "titleSv": "Vem äter mina grönsaker?",
   "paragraphs": [
    "Naoko har odlat på sin kolonilott i två år. I år har hon fått problem med skadedjur. Först angrep bladlöss hennes bönor. Sedan kom mördarsniglarna. En morgon hade de ätit upp nästan all sallad.",
-   "Kålen klarade sig bättre, eftersom Naoko hade lagt fiberduk över den. Då kunde kålfjärilarna inte lägga ägg på bladen. Men på hösten såg hon att en sork hade gnagt på rötterna, och en natt kom ett rådjur och åt av hennes blommor.",
-   "Naoko vill inte använda bekämpningsmedel. I stället sprutar hon såpvatten på bladlössen. Hon försöker också få fler nyttodjur till kolonilotten. Nyckelpigorna äter massor av bladlöss, och en igelkott äter sniglar på natten.",
+   "Kålen klarade sig bättre, eftersom Naoko hade lagt fiberduk över den. Då kunde kålfjärilarna inte lägga ägg på bladen.",
+   "Naoko vill inte använda gift. I stället sprutar hon såpvatten på bladlössen. Hon försöker också få fler nyttodjur till kolonilotten. Nyckelpigorna äter massor av bladlöss, och en igelkott äter sniglar på natten.",
    "I juli blev det varmt och fuktigt. Då kom också växtsjukdomarna. Gurkorna fick mjöldagg, och bladen blev vita. Jordgubbarna fick gråmögel, och många bär blev missfärgade och bruna.",
-   "– Det är normalt, säger grannen. Alla som odlar har sådana år. Naoko tar bort de sjuka bladen och lägger dem i soporna, inte på komposten. Nästa år ska hon plantera med mer avstånd mellan växterna."
+   "– Det är normalt, säger grannen. Alla som odlar har sådana år. Naoko tar bort de sjuka bladen och lägger dem i soporna, inte på komposten. Nästa år ska hon plantera med mer avstånd mellan växterna.",
+   "Men allt gick inte dåligt. Morötterna i hennes pallkrage blev stora och fina. Hon lägger dem i en låda i källaren, där de håller sig länge. När en geting stack henne i handen, gav grannen henne en salva. – Odling är inte bara roligt, skrattar Naoko."
   ],
   "questions": [
    {
@@ -86,7 +89,7 @@
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
+    "focus": "detail",
     "promptSv": "Varför klarade sig kålen bättre?",
     "options": [
      "Naoko sprutade gift på den",
@@ -102,7 +105,7 @@
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad gör Naoko i stället för att använda bekämpningsmedel?",
+    "promptSv": "Vad gör Naoko i stället för att använda gift?",
     "options": [
      "Hon flyttar till en annan stad",
      "Hon köper nya plantor varje vecka",
@@ -136,26 +139,20 @@
    {
     "text": "Nyckelpigor och deras larver äter bladlöss, och igelkottar äter sniglar.",
     "source": "Nationalencyklopedin (nyckelpigor, igelkott)",
-    "checked": "2026-12-03",
+    "checked": "2026-12-17",
     "recheck": "aldrig"
    },
    {
     "text": "Fiberduk skyddar kål mot kålfjärilar och unga plantor mot kyla.",
     "source": "Riksförbundet Svensk Trädgård (fiberduk)",
-    "checked": "2026-12-03",
+    "checked": "2026-12-17",
     "recheck": "aldrig"
    },
    {
     "text": "Mjöldagg och gråmögel är svampsjukdomar som gynnas av fukt och dålig luftcirkulation. Sjuka växtdelar bör inte läggas i en vanlig trädgårdskompost.",
     "source": "Jordbruksverket (växtskydd); Riksförbundet Svensk Trädgård",
-    "checked": "2026-12-03",
+    "checked": "2026-12-17",
     "recheck": "aldrig"
-   },
-   {
-    "text": "Privatpersoner i Sverige får bara köpa och använda växtskyddsmedel i klass 3.",
-    "source": "Kemikalieinspektionen (behörighetsklasser för växtskyddsmedel)",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
    }
   ]
  },
@@ -163,7 +160,7 @@
   "scenarioSv": "Ni pratar om skadedjur och sjukdomar i trädgården och hur man kan skydda växterna.",
   "discussionPoints": [
    "Vilka skadedjur finns där du bor?",
-   "Tycker du att det är okej att använda bekämpningsmedel? Varför eller varför inte?",
+   "Tycker du att det är okej att använda gift mot skadedjur? Varför eller varför inte?",
    "Vilka nyttodjur känner du till?",
    "Vad kan man göra för att växter inte ska bli sjuka?"
   ]
