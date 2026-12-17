@@ -1,19 +1,21 @@
 {
  "id": "m.forsakringar",
  "contentVersion": 8,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-17",
  "titleSv": "Försäkringar",
  "titleJa": "{保険|ほけん}",
  "descriptionSv": "Här lär du dig hur försäkringar fungerar i Sverige. Du lär dig välja en hemförsäkring och en bilförsäkring, förstå vad premie och villkor betyder och berätta vad du gör när något går sönder.",
  "descriptionJa": "スウェーデンの{保険|ほけん}のしくみを{学|まな}びます。{家財保険|かざいほけん}や{自動車保険|じどうしゃほけん}の{選|えら}び{方|かた}、{保険料|ほけんりょう}や{約款|やっかん}の{意味|いみ}がわかり、{何|なに}かが{壊|こわ}れたときにどうするかを{話|はな}せるようになります。",
  "categoryId": "R03-A03-T01",
  "tags": [
-  "ekonomi",
+  "vardag",
   "privatekonomi",
   "försäkring"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.fran-loneansprak-till-loneforhojning"
+ ],
  "related": [],
  "recommendedOrder": 1500.6105,
  "words": [
@@ -65,7 +67,7 @@
    "Hon läser försäkringsvillkoren och ser att hemförsäkringen gäller vid till exempel inbrott, brand och vattenskador. Den ger också ett försäkringsskydd när hon reser. För 20 kronor extra i månaden kan hon lägga till en drulleförsäkring.",
    "Två månader senare tappar Ida mobilen i golvet, och skärmen går sönder. Hon gör en skadeanmälan på nätet. Självrisken är 1 500 kronor, och resten får hon i ersättning från försäkringsbolaget.",
    "Idas bror Johan har köpt en begagnad bil och ska teckna en bilförsäkring. Han vet att trafikförsäkring är ett krav enligt lag. Men ska han välja halvförsäkring eller helförsäkring? Helförsäkringen kostar mer, men betalar också om han själv kör på något och skadar bilen.",
-   "Deras föräldrar har försäkrat båda barnen med en barnförsäkring sedan de var små. De har också en livförsäkring, så att familjen klarar sig om någon av dem dör, och en olycksfallsförsäkring genom jobbet."
+   "Deras föräldrar har försäkrat båda barnen med en barnförsäkring sedan de var små. Pappa har också sparpengar på banken. – Men höga priser urholkar sparpengarna, säger han. När penningvärdet går ner kan man köpa mindre för samma summa."
   ],
   "questions": [
    {
@@ -81,7 +83,7 @@
     ],
     "correctIndex": 3,
     "explanationSv": "Ida jämför tre försäkringsbolag på nätet.",
-    "explanationJa": "3つの{保険会社|ほけんがいしゃ}を{比|くら}べています。"
+    "explanationJa": "イーダはネットで3つの{保険会社|ほけんがいしゃ}を{比|くら}べています。"
    },
    {
     "kind": "choice",
@@ -96,7 +98,7 @@
     ],
     "correctIndex": 2,
     "explanationSv": "Självrisken är 1 500 kronor, och resten får hon i ersättning från försäkringsbolaget.",
-    "explanationJa": "{自己負担額|じこふたんがく}の1,500クローナです。"
+    "explanationJa": "{自己負担額|じこふたんがく}の1,500クローナを{払|はら}います。"
    },
    {
     "kind": "choice",
@@ -111,7 +113,7 @@
     ],
     "correctIndex": 3,
     "explanationSv": "Helförsäkringen kostar mer, men betalar också om han själv kör på något och skadar bilen.",
-    "explanationJa": "{自分|じぶん}で{何|なに}かにぶつけたときの{自分|じぶん}の{車|くるま}の{損害|そんがい}です。"
+    "explanationJa": "{自分|じぶん}で{何|なに}かにぶつけたときの、{自分|じぶん}の{車|くるま}の{損害|そんがい}です。"
    },
    {
     "kind": "truefalse",
@@ -126,29 +128,23 @@
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Idas drulleförsäkring hjälpte henne när mobilen gick sönder.",
+    "statementSv": "Pappa tror att sparpengarna blir mindre värda när priserna är höga.",
     "correct": true,
-    "explanationSv": "För 20 kronor extra i månaden kan hon lägga till en drulleförsäkring. … resten får hon i ersättning från försäkringsbolaget.",
-    "explanationJa": "{破損補償|はそんほしょう}のおかげで{補償|ほしょう}を{受|う}けられました。"
+    "explanationSv": "– Men höga priser urholkar sparpengarna, säger han.",
+    "explanationJa": "{物価|ぶっか}が{上|あ}がると{貯金|ちょきん}が{目減|めべ}りする、とお{父|とう}さんは{言|い}っています。"
    }
   ],
   "factSources": [
    {
-    "text": "Hemförsäkringen gäller vanligen vid till exempel inbrott, brand och vattenskador, och en bilförsäkring finns som trafik-, halv- och helförsäkring.",
-    "source": "Konsumenternas Försäkringsbyrå: Hemförsäkring och Bilförsäkring (konsumenternas.se)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Ett fordon som används i trafik måste ha trafikförsäkring.",
+    "text": "Trafikförsäkring är obligatorisk för fordon i trafik.",
     "source": "Trafikskadelagen (1975:1410)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "checked": "2026-12-17",
+    "recheck": "aldrig"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om försäkringar.",
+  "scenarioSv": "Ni pratar om försäkringar och om vad pengar är värda.",
   "discussionPoints": [
    "Vilka försäkringar tycker du att alla behöver?",
    "Har du någon gång gjort en skadeanmälan? Vad hände?",
