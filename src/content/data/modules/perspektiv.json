@@ -1,11 +1,11 @@
 {
  "id": "m.perspektiv",
  "contentVersion": 12,
- "updatedAt": "2026-12-13",
- "titleSv": "Perspektiv",
- "titleJa": "{遠近法|えんきんほう}",
- "descriptionSv": "Hur man talar om djup i en bild: att rita i perspektiv mot en försvinningspunkt, att skapa djupverkan och rätta proportioner på ett platt papper och att visa något i fågelperspektiv eller grodperspektiv.",
- "descriptionJa": "{絵|え}の{奥行|おくゆ}きについて{話|はな}すための{言葉|ことば}：{消失点|しょうしつてん}に{向|む}かって{遠近法|えんきんほう}で{描|か}くこと、{平|たい}らな{紙|かみ}の{上|うえ}で{奥行|おくゆ}き{感|かん}や{正|ただ}しい{比率|ひりつ}を{出|だ}すこと、そして{鳥瞰|ちょうかん}や{下|した}からの{視点|してん}でものを{見|み}せることを{学|まな}びます。",
+ "updatedAt": "2026-12-17",
+ "titleSv": "Perspektiv och ytor",
+ "titleJa": "{遠近法|えんきんほう}と{表面|ひょうめん}",
+ "descriptionSv": "Lär dig tala om djup i en bild – att rita i perspektiv, skapa djupverkan och få rätt proportioner – och beskriva hur en yta ser ut och känns när du ritar av den.",
+ "descriptionJa": "{絵|え}の{奥行|おくゆ}きについて、{遠近法|えんきんほう}で{描|か}くこと、{奥行|おくゆ}き{感|かん}を{出|だ}すこと、{正|ただ}しい{比率|ひりつ}にすることを{話|はな}し、{描|か}き{写|うつ}すものの{表面|ひょうめん}の{見|み}た{目|め}や{手|て}ざわりを{説明|せつめい}できるようになります。",
  "categoryId": "R08-A03-T01",
  "tags": [
   "konst",
@@ -13,7 +13,9 @@
   "fritid"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.linje-och-form"
+ ],
  "related": [],
  "recommendedOrder": 4510.7186,
  "words": [
@@ -63,25 +65,26 @@
   "paragraphs": [
    "Kenji är på semester i fjällen i Jämtland. Han brukar fotografera, men i år vill han också rita. Första morgonen sätter han sig vid en lång, rak väg som går mot bergen.",
    "Vägens kanter är parallella i verkligheten, men på papperet möts de i en försvinningspunkt på horisonten. Det är perspektiv, tänker Kenji. Saker på avstånd ska ritas mindre, och linjerna ska gå mot samma punkt.",
-   "Han ritar en stuga i förgrunden och en tall som överlappar berget bakom. Bergen längst bort gör han blekare, och det ger djupverkan. Papperet är tvådimensionellt, men bilden ser nästan tredimensionell ut. – Allt är en illusion, säger han för sig själv och skrattar.",
-   "Svårast är proportionerna. När Kenji ritar en ren framifrån blir huvudet alldeles för stort. Han försöker igen och mäter med pennan, och den andra renen blir mer realistisk.",
-   "På kvällen visar han sina teckningar och foton för Elin, som jobbar på hotellet. Hon har en bild av byn i fågelperspektiv, tagen ovanifrån från ett litet flygplan. Kenji visar ett foto av en hög gran i grodperspektiv. Han berättar att japanska konstnärer under 1700-talet lärde sig europeiskt perspektiv och använde det i sina träsnitt."
+   "Han ritar en stuga i förgrunden och en tall som överlappar berget bakom. Bergen längst bort gör han blekare, och det ger djupverkan. Papperet är tvådimensionellt, men bilden ser nästan tredimensionell ut.",
+   "Andra dagen regnar det, och Kenji stannar inne på hotellet. Elin ger honom tunt papper och en tjock penna. – Prova frottage, säger hon. Kenji lägger papperet mot den knottriga stenväggen och gnuggar med pennan. Sedan gnuggar han fram mönstret från en räfflad dörr av trä. Vid dörren hänger en gammal skylt av koppar med en spiral på. Den har fått en vacker grön patina.",
+   "Svårast är proportionerna. När Kenji ritar en ren framifrån blir huvudet alldeles för stort. Han försöker igen, och den andra renen blir mer realistisk.",
+   "På kvällen visar han sina teckningar och foton för Elin, som jobbar på hotellet. Hon har en bild av byn i fågelperspektiv, tagen ovanifrån från ett litet flygplan."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Varför har Kenji åkt till fjällen?",
+    "promptSv": "Vad gör Kenji när det regnar?",
     "options": [
-     "Han jobbar på ett hotell",
-     "Han är på semester",
-     "Han ska gå en kurs",
-     "Han hälsar på Elin"
+     "Han gnuggar fram mönster med en penna",
+     "Han fotograferar bergen",
+     "Han går en lång promenad",
+     "Han sover hela dagen"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Kenji är på semester i fjällen i Jämtland.",
-    "explanationJa": "ケンジはイェムトランドの{山|やま}で{休暇|きゅうか}を{過|す}ごしています。"
+    "correctIndex": 0,
+    "explanationSv": "Kenji lägger papperet mot den knottriga stenväggen och gnuggar med pennan.",
+    "explanationJa": "{雨|あめ}の{日|ひ}、ケンジはぶつぶつした{石|いし}の{壁|かべ}に{紙|かみ}を{当|あ}てて、{鉛筆|えんぴつ}でこすります。"
    },
    {
     "kind": "choice",
@@ -133,12 +136,6 @@
    }
   ],
   "factSources": [
-   {
-    "text": "Under 1700-talet började japanska konstnärer använda europeiskt perspektiv i sina träsnitt.",
-    "source": "Encyclopædia Britannica, uppslaget ”ukiyo-e”",
-    "checked": "2026-11-27",
-    "recheck": "aldrig"
-   },
    {
     "text": "Linjer som är parallella i verkligheten ritas mot en gemensam försvinningspunkt i centralperspektiv.",
     "source": "Nationalencyklopedin, uppslaget ”perspektiv”",
