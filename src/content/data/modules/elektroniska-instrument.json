@@ -1,19 +1,21 @@
 {
  "id": "m.elektroniska-instrument",
  "contentVersion": 7,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-17",
  "titleSv": "Elektroniska instrument",
  "titleJa": "{電子楽器|でんしがっき}",
- "descriptionSv": "Du lär dig att prata om syntar och andra elektroniska instrument: vad apparaterna gör, hur man kopplar in dem och ändrar ljudet med rattar och pedaler, och hur man gör musik av ljud som man har spelat in.",
- "descriptionJa": "シンセサイザーなどの{電子楽器|でんしがっき}について{話|はな}せるようになります。{機器|きき}の{働|はたら}き、つなぎ{方|かた}、つまみやペダルでの{音|おと}の{変|か}え{方|かた}、そして{録音|ろくおん}した{音|おと}から{音楽|おんがく}を{作|つく}る{方法|ほうほう}を{学|まな}びます。",
+ "descriptionSv": "Lär dig prata om syntar och andra elektroniska instrument: vad apparaterna gör, hur man ändrar ljudet med rattar och pedaler, och vad man säger när en ton låter fel.",
+ "descriptionJa": "シンセサイザーなどの{電子楽器|でんしがっき}について{話|はな}せるようになります。{機器|きき}の{働|はたら}き、つまみやペダルでの{音|おと}の{変|か}え{方|かた}、そして{音|おと}がおかしく{聞|き}こえるときの{言|い}い{方|かた}を{学|まな}びます。",
  "categoryId": "R08-A02-T02",
  "tags": [
   "musik",
   "instrument",
   "teknik"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.musikaliska-uttryck"
+ ],
  "related": [],
  "recommendedOrder": 4410.7149,
  "words": [
@@ -61,11 +63,11 @@
  "reading": {
   "titleSv": "En kväll med syntar",
   "paragraphs": [
-   "Albin och hans kollega Saki går på en kurs i elektronisk musik på kulturhuset. Läraren, Ida, har ställt fram en synt, ett keyboard, en trummaskin och en dator på bordet. Allt är elektroniskt, och överallt ligger sladdar.",
-   "Först ska de koppla in synten i högtalarna. Ida vrider på en ratt, och ljudet ändras från en mjuk flöjt till ett djupt och mörkt ljud. – Med en synt kan man skapa nästan vilket ljud som helst, säger hon.",
-   "Sedan sätter Albin på trummaskinen. Han gör en loop på fyra takter som spelas om och om igen. Saki samplar sin egen röst och lägger den ovanpå. Hon har hörlurar på sig och skruvar upp volymen.",
+   "Albin och hans kollega Saki går på en kurs i elektronisk musik på kulturhuset. Läraren, Ida, har ställt fram en synt, ett keyboard, en trummaskin och en dator på bordet. Överallt ligger sladdar.",
+   "Först kopplar de in synten i högtalarna. Ida vrider på en ratt, och ljudet ändras från en mjuk flöjt till ett djupt och mörkt ljud. – Med en synt kan man skapa nästan vilket ljud som helst, säger hon. Sedan sätter Albin på trummaskinen. Den spelar samma rytm om och om igen.",
    "Ida visar också en effektpedal till en elgitarr. När hon trampar på den får ljudet mycket distorsion, och med en annan pedal blir det eko.",
-   "Till sist tar hon fram en theremin. Den spelar man utan att röra vid den – man rör bara händerna i luften. – Thereminen är ett av de äldsta elektroniska instrumenten, säger Ida. Den kom för ungefär hundra år sedan."
+   "Sedan tar hon fram en theremin. Den spelar man utan att röra vid den – man rör bara händerna i luften. – Thereminen är ett av de äldsta elektroniska instrumenten, säger Ida.",
+   "Till sist ska Saki sjunga en låt, och Albin ska kompa henne på keyboardet. Men två toner skär sig i ett ackord, och det låter fel. Ida tittar i noterna. – Här står det ett kryss, så tonen ska vara lite högre, säger hon. Albin spelar igen, och nu låter det fint."
   ],
   "questions": [
    {
@@ -86,32 +88,32 @@
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad gör Albin med trummaskinen?",
+    "focus": "usage",
+    "promptSv": "Vad gör Albin när han kompar Saki?",
     "options": [
-     "En sång om Japan",
-     "En loop på fyra takter",
-     "Ett eko",
-     "En ny synt"
+     "Han sjunger melodin själv",
+     "Han spelar ackord till hennes sång",
+     "Han lyssnar och klappar",
+     "Han trampar på en pedal"
     ],
     "correctIndex": 1,
-    "explanationSv": "Han gör en loop på fyra takter som spelas om och om igen.",
-    "explanationJa": "{四小節|よんしょうせつ}のループを{作|つく}ります。"
+    "explanationSv": "Till sist ska Saki sjunga en låt, och Albin ska kompa henne på keyboardet.",
+    "explanationJa": "サキが{歌|うた}い、アルビンはキーボードでコードを{弾|ひ}いて{伴奏|ばんそう}します。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad samplar Saki?",
+    "focus": "inference",
+    "promptSv": "Varför låter det fel i ackordet först?",
     "options": [
-     "Fåglarnas sång",
-     "En gammal låt",
-     "Sin egen röst",
-     "Ljudet från thereminen"
+     "Saki sjunger för högt",
+     "Högtalaren är trasig",
+     "Thereminen stör",
+     "Albin spelar en ton som är för låg"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Saki samplar sin egen röst och lägger den ovanpå.",
-    "explanationJa": "{自分|じぶん}の{声|こえ}をサンプリングします。"
+    "correctIndex": 3,
+    "explanationSv": "– Här står det ett kryss, så tonen ska vara lite högre, säger hon.",
+    "explanationJa": "シャープがあるので、その{音|おと}は{少|すこ}し{高|たか}く{弾|ひ}くべきでした。アルビンは{低|ひく}すぎる{音|おと}を{弾|ひ}いていたのです。"
    },
    {
     "kind": "truefalse",
@@ -136,7 +138,7 @@
    {
     "text": "Thereminen uppfanns omkring år 1920 och är ett av de äldsta elektroniska instrumenten.",
     "source": "Nationalencyklopedin, theremin",
-    "checked": "2026-11-26",
+    "checked": "2026-12-17",
     "recheck": "aldrig"
    }
   ]
@@ -145,9 +147,9 @@
   "scenarioSv": "Ni pratar om elektroniska instrument och om att göra musik med dator.",
   "discussionPoints": [
    "Har du provat att spela på en synt eller ett keyboard?",
-   "Lyssnar du på musik där man har samplat andra låtar?",
+   "Har du kompat någon som sjunger, eller sjungit när någon annan kompat?",
    "Tycker du att elektroniska instrument är riktiga instrument?",
-   "Vilket ljud skulle du vilja sampla?"
+   "Vilket ljud skulle du vilja skapa med en synt?"
   ]
  },
  "standard": 2

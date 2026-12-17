@@ -19,7 +19,7 @@ reading = ('En dag full av ljud', [
   tf('q3', 'detail', 'Trålen är tom när fiskarna drar upp den.', False,
      'Fiskarna drar upp trålen, och den är full av fisk.', 'トロール{網|あみ}は{魚|さかな}でいっぱいです。'),
   ch('q4', 'inference', 'Varför förstår Karin allt som kvinnan sjunger?', ['Kvinnan uttalar orden tydligt', 'Kvinnan sjunger mycket högt', 'Karin har läst texten förut', 'Högtalaren i kyrkan är ny'],
-     'En kvinna sjunger, och hon artikulerar varje ord så tydligt att Karin förstår allt.', '{女性|じょせい}が{一語一語|いちごいちご}をとてもはっきり{発音|はつおん}するので、カーリンには{全部|ぜんぶ}わかります。'),
+     'En kvinna sjunger, och hon artikulerar varje ord så tydligt att Karin förstår allt.', '{女性|じょせい}が{一語一語|いちごいちご}をとてもはっきり{発音|はつおん}するので、カリンには{全部|ぜんぶ}わかります。'),
   tf('q5', 'inference', 'Det blir tyst i kyrkan när konserten ska börja.', True,
      'När ljuset blir svagare tystnar alla.', '{照明|しょうめい}が{暗|くら}くなると、みんな{静|しず}かになります。'),
  ])
