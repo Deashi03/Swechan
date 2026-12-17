@@ -1,7 +1,7 @@
 {
  "id": "m.angerratt-och-retur",
  "contentVersion": 5,
- "updatedAt": "2026-12-02",
+ "updatedAt": "2026-12-17",
  "titleSv": "Ångerrätt och retur",
  "titleJa": "クーリングオフと{返品|へんぴん}",
  "descriptionSv": "Lär dig hur ångerrätten fungerar när du handlar på nätet, och hur du skickar tillbaka en vara som du inte vill ha.",
@@ -11,8 +11,10 @@
   "handel",
   "internet"
  ],
- "level": "A2",
- "prerequisites": [],
+ "level": "B1",
+ "prerequisites": [
+  "m.bokningar-och-avbokningar"
+ ],
  "related": [],
  "recommendedOrder": 500.7176,
  "words": [
@@ -71,7 +73,7 @@
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
+    "focus": "detail",
     "promptSv": "Varför vill Mia skicka tillbaka skorna?",
     "options": [
      "De är trasiga",
@@ -81,22 +83,22 @@
     ],
     "correctIndex": 2,
     "explanationSv": "När hon provar dem är de för små.",
-    "explanationJa": "{小|ちい}さすぎるからです。"
+    "explanationJa": "ミアが{履|は}いてみると、{靴|くつ}は{小|ちい}さすぎました。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Hur länge har man ångerrätt i Sverige?",
+    "focus": "usage",
+    "promptSv": "Vad betyder ångerrätt?",
     "options": [
-     "Fjorton dagar",
-     "Sju dagar",
-     "Trettio dagar",
-     "Ett år"
+     "Rätten att lämna tillbaka en vara som man har köpt på nätet",
+     "Rätten att få en vara gratis",
+     "Rätten att betala senare",
+     "Rätten att byta butik"
     ],
     "correctIndex": 0,
     "explanationSv": "Vid distansköp har man fjorton dagars ångerrätt i Sverige.",
-    "explanationJa": "14{日間|にちかん}です。"
+    "explanationJa": "「ångerrätt」は、ネットなどで{買|か}った{商品|しょうひん}を{返品|へんぴん}できる{権利|けんり}です。スウェーデンでは14{日間|にちかん}あります。"
    },
    {
     "kind": "truefalse",
@@ -105,7 +107,7 @@
     "statementSv": "Mia måste betala returfrakten.",
     "correct": false,
     "explanationSv": "Butiken har fri retur, så Mia behöver inte betala returfrakten.",
-    "explanationJa": "{無料|むりょう}です。"
+    "explanationJa": "この{店|みせ}は{返品|へんぴん}が{無料|むりょう}なので、ミアは{返送料|へんそうりょう}を{払|はら}わなくていいです。"
    },
    {
     "kind": "choice",
@@ -114,13 +116,13 @@
     "promptSv": "Hur vill butiken att skorna ska vara?",
     "options": [
      "Rena och torra",
-     "I en ny kartong",
      "Oanvända och i nyskick",
+     "I en ny kartong",
      "Med en rosett"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "explanationSv": "Butiken vill att skorna ska vara oanvända och i nyskick.",
-    "explanationJa": "{未使用|みしよう}で{新品|しんぴん}{同様|どうよう}です。"
+    "explanationJa": "{店|みせ}は、{靴|くつ}が{未使用|みしよう}で{新品|しんぴん}{同様|どうよう}であることを{求|もと}めています。"
    },
    {
     "kind": "truefalse",
@@ -128,8 +130,8 @@
     "focus": "inference",
     "statementSv": "Mia valde fel storlek.",
     "correct": true,
-    "explanationSv": "”Nästa gång tittar jag i storleksguiden.”",
-    "explanationJa": "サイズを{間違|まちが}えました。"
+    "explanationSv": "”Nästa gång tittar jag i storleksguiden”, säger hon.",
+    "explanationJa": "{次|つぎ}はサイズ{表|ひょう}を{見|み}ると{言|い}っているので、ミアはサイズを{間違|まちが}えたとわかります。"
    }
   ],
   "factSources": [
