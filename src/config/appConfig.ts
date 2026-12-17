@@ -40,8 +40,9 @@ export const sessionConfig = {
   /**
    * 1.0: a study day starts at 04:00 local time, not at midnight (as in the Japanese app). Practising
    * at 01:00 still counts for the evening before, for the streak, the daily session and "i morgon".
+   * 1.17 (del 2, D4): 03:00, the same hour as the daily greeting – one rule for everything.
    */
-  dayStartHour: 4,
+  dayStartHour: 3,
 } as const;
 
 export const learnConfig = {

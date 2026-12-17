@@ -4,6 +4,7 @@
  * the goal of 90 %), what is coming (the forecast for seven days), the study days (calendar and answers per day)
  * and how far the words have come (the knowledge staircase).
  */
+import { PageHeader } from '../components/PageHeader';
 import { PageSkeleton } from '../components/Skeleton';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useEffect, useState } from 'react';
@@ -14,7 +15,7 @@ import { computeStats, RETENTION_DAYS, type Stats } from '../../stats/stats';
 import { getDb, getMeta } from '../../storage/db';
 import type { StreakState } from '../../storage/types';
 import { useStreak, useToday } from '../app/hooks';
-import { navigate } from '../app/router';
+import { goBack, navigate } from '../app/router';
 import { Avatar } from '../avatar/Avatar';
 import { Icon } from '../components/Icon';
 
@@ -50,6 +51,8 @@ export function StatsScreen() {
 
   return (
     <div className="stack">
+      {/* 1.17 (del 2, D2): Statistik opens from Urara's menu on the home screen. */}
+      <PageHeader title="Statistik" onBack={() => goBack({ name: 'home' })} backLabel="Hem" />
       <h1>Statistik</h1>
 
       {empty && (

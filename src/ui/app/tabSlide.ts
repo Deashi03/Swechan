@@ -11,10 +11,10 @@ import { reduced } from '../../feedback/fx';
 import { navigate, type Route } from './router';
 
 export const TABS: { route: Route; label: string; icon: string; match: Route['name'][] }[] = [
-  { route: { name: 'home' }, label: 'Hem', icon: 'home', match: ['home', 'settings', 'chapters'] },
+  // 1.17 (del 2, D2): Statistik is in Urara's menu on the home screen, so it belongs to Hem.
+  { route: { name: 'home' }, label: 'Hem', icon: 'home', match: ['home', 'settings', 'chapters', 'stats'] },
   { route: { name: 'explore' }, label: 'Kurser', icon: 'explore', match: ['explore', 'module', 'catalogModule', 'system', 'track', 'studyPath', 'course'] },
   { route: { name: 'review' }, label: 'Repetition', icon: 'review', match: ['review'] },
-  { route: { name: 'stats' }, label: 'Statistik', icon: 'chart', match: ['stats'] },
   { route: { name: 'dictionary' }, label: 'Ordbok', icon: 'book', match: ['dictionary'] },
 ];
 

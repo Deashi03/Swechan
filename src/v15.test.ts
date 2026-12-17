@@ -237,10 +237,10 @@ describe('P7: Träna paret', () => {
 });
 
 describe('U5 / 1.4.4 point 4: tabs', () => {
-  it('has five tabs in the glide order, and sub-pages belong to their tab', () => {
-    expect(TABS.map((t) => t.label)).toEqual(['Hem', 'Kurser', 'Repetition', 'Statistik', 'Ordbok']);
+  it('has four tabs in the glide order (1.17: Statistik is in Urara\'s menu), and sub-pages belong to their tab', () => {
+    expect(TABS.map((t) => t.label)).toEqual(['Hem', 'Kurser', 'Repetition', 'Ordbok']);
     expect(tabIndexOf({ name: 'module', id: 'm.x' })).toBe(1);
-    expect(tabIndexOf({ name: 'stats' })).toBe(3);
+    expect(tabIndexOf({ name: 'stats' })).toBe(0);
     expect(tabIndexOf({ name: 'settings' })).toBe(0);
     expect(tabIndexOf({ name: 'reviewSession', mode: 'daily' })).toBe(-1);
   });

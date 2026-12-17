@@ -172,11 +172,17 @@ async function runExercises(doneText, { dictCheckAt = -1, drawerCheck = false } 
 
 // 1.6: the study day of the fake clock (November 2026). `toDay` moves the clock and reloads the page.
 let day = 2;
-async function toDay(d) {
+/** 1.17 (del 2): the daily greeting comes on the first open of a new day; `greet` lets it show (once in the run). */
+async function toDay(d, { greet = false } = {}) {
   day = d;
+  if (!greet) await page.evaluate((iso) => localStorage.setItem('swechan.greeted', iso), `2026-11-${String(d).padStart(2, '0')}`);
   await page.clock.setSystemTime(new Date(`2026-11-${String(d).padStart(2, '0')}T08:30:00+01:00`));
   await page.reload();
 }
+/** 1.17 (del 2): the home screen's cards. */
+const homeReady = () => page.getByRole('heading', { name: 'Dagens repetition' }).waitFor();
+const startReview = () => page.locator('section[aria-labelledby="review-title"]').getByRole('button', { name: /^(Börja|Fortsätt|Repetera också \(frivilligt\))$/ }).click();
+const startModule = () => page.locator('section[aria-labelledby="module-title"]').getByRole('button', { name: /^(Börja|Fortsätt)$/ }).click();
 const isoDay = () => `2026-11-${String(day).padStart(2, '0')}`;
 
 /**
@@ -249,7 +255,7 @@ async function answerQuestions(doneLabel) {
 try {
   // 1–2: first launch, placement test (skip-able) ------------------------
   await page.goto(BASE);
-  await page.getByText('Välkommen till Swechan!').waitFor();
+  await page.getByText('Välkommen till Swechan, Urara!').waitFor();
   await shot('01-welcome');
   await click('Gör ett kort nivåtest');
   await click('Starta testet');
@@ -262,30 +268,45 @@ try {
     const p2 = await context.browser().newContext({ ...devices['iPhone 13'], deviceScaleFactor: 1 }).then((c) => c.newPage());
     await p2.goto(BASE);
     await p2.getByRole('button', { name: 'Hoppa över' }).click();
-    assert(await visible(p2.getByText('DAGENS PASS', { exact: true })), '"Hoppa över" on the welcome screen leads to the home screen');
+    assert(await visible(p2.getByRole('heading', { name: 'Dagens repetition' })), '"Hoppa över" on the welcome screen leads to the home screen');
     await p2.context().close();
   }
 
   // 3–4: home with streak + two tasks ------------------------------------
-  await page.getByText('DAGENS PASS', { exact: true }).waitFor();
+  await homeReady();
   assert(await visible(page.getByText('Inga tidigare ord ännu')), 'day 1: no review material → review counts as done');
   assert(await visible(page.getByLabel(/Streak: 0 dagar/)), 'streak starts at 0');
   await shot('02-home-day1');
-  // 1.7 (etapp 4), 11c: the path – Vardagssvenska only, straight – the recommended module, and a coming module's sheet
+  // 1.17 (del 2, punkt 9): the home screen is the day's routine – no stig; Urara's face opens her menu.
+  assert((await page.getByRole('region', { name: 'Stigen' }).count()) === 0, '1.17: the home screen has no stig');
+  assert(await visible(page.locator('section[aria-labelledby="module-title"]').getByRole('button', { name: 'Börja' })), '1.17: today\'s module has its own card with "Börja"');
+  await page.getByRole('button', { name: /^Uraras meny/ }).click();
+  assert(await visible(page.getByRole('list', { name: 'Uraras meny' }).getByRole('link', { name: /Inställningar/ })), '1.17: Urara\'s menu has Statistik, Kapitel och pokaler, Inställningar');
+  await shot('02a-urara-menu');
+  await page.getByRole('button', { name: 'Stäng' }).click();
+  // 1.7 (etapp 4), 1.17: the stig is in Kurser – the recommended module, and a coming module's menu
+  await page.getByRole('navigation', { name: 'Huvudnavigering' }).getByRole('link', { name: 'Kurser' }).click();
   {
     const pathRegion = page.getByRole('region', { name: 'Stigen' });
-    assert(await visible(pathRegion.getByRole('button', { name: /Vardagssvenska, rekommenderad i dag$/ })), 'the path shows the recommended module in Vardagssvenska');
-    assert((await pathRegion.getByRole('button', { name: /Universitetsord/ }).count()) === 0, '11c: the home screen\'s path has no university modules');
-    await pathRegion.getByRole('button', { name: /Vardagssvenska, om \d+ dagar$/ }).first().click();
+    assert(await visible(pathRegion.getByRole('button', { name: /Vardagssvenska, rekommenderad i dag$/ })), 'Kurser: the stig shows the recommended module in Vardagssvenska');
+    assert((await pathRegion.getByRole('button', { name: /Universitetsord/ }).count()) === 0, 'the Vardagssvenska stig has no university modules');
+    await pathRegion.getByRole('button', { name: /Vardagssvenska, kommande$/ }).first().click();
     const sheet = page.getByRole('dialog');
     assert(await visible(sheet.getByText('Förhandsord')), 'a coming module opens its sheet with fore-words');
     assert(await visible(sheet.getByRole('button', { name: 'Lägg i Min kö' })), 'the sheet offers Min kö');
     await shot('02b-module-sheet');
     await sheet.getByRole('button', { name: 'Stäng' }).click();
+    // 1.17 (punkt 1): the whole stig scrolls; its last module is reachable.
+    await page.locator('.path-scroll').first().evaluate((el) => { el.scrollTop = 0; el.dispatchEvent(new Event('scroll')); });
+    await page.waitForTimeout(200);
+    const lastTitle = await page.evaluate(() => document.querySelector('.path-step:last-child .path-label strong')?.textContent ?? '');
+    assert((await page.locator('.path-canvas').first().evaluate((el) => parseInt(el.style.height, 10))) > 20000 && lastTitle.length > 0, `1.17: the Vardagssvenska stig scrolls to its far end (${lastTitle})`);
   }
+  await page.getByRole('navigation', { name: 'Huvudnavigering' }).getByRole('link', { name: 'Hem' }).click();
+  await homeReady();
 
   // 5–15: day 1 – the first part of module A (1.6: at most ten new words a day) --------------------
-  await click('Starta dagens modul');
+  await startModule();
   // 1.10: the first module is a ten-word module (Vardag 1) and fits in one day; the day checks below run
   // after the first day part of a longer module, or after the whole ten-word module
   let partDone = false;
@@ -297,13 +318,18 @@ try {
       await shot('06-home-day1-done');
       // 21: persists after closing the app
       await page.reload();
-      await page.getByText('DAGENS PASS', { exact: true }).waitFor();
+      await homeReady();
       assert(await visible(page.getByLabel(/Streak: 1 dag$/)), 'progress survives reload');
       // 20: next day – review the first part's words, then the rest of the module
-      await toDay(3);
-      assert(await visible(page.getByText(/0 av \d+ ord/)), 'day 2: review of yesterday\'s words (1.3: what is due, one card per word)');
+      await toDay(3, { greet: true });
+      // 1.17 (del 2): the first open of a new day greets with Jonathan's welcome
+      assert(await visible(page.getByRole('heading', { name: /, Urara!$/ })), '1.17: the daily greeting is the first screen of a new day');
+      await shot('06b-greeting');
+      await click('Till dagens pass');
+      await homeReady();
+      assert(await visible(page.getByText(/\d+ ord kvar/)), 'day 2: review of yesterday\'s words (1.3: what is due, one card per word)');
       await shot('07-home-day2');
-      await click('Starta dagens pass');
+      await startReview();
       await runExercises('Dagens repetition är klar!');
       await shot('08-review-done');
       await click('Till startsidan');
@@ -311,7 +337,7 @@ try {
       assert(await visible(page.getByText('Dagen är klar')), 'day 2 is complete after the review alone');
       assert(await visible(page.getByLabel(/Streak: 2 dagar/)), 'streak is 2 after day 2');
       // 1.6 (etapp 3): no earlier text yet, so no text review
-      if (partDone) assert(!(await page.getByLabel('Dagens textrepetition').isVisible().catch(() => false)), 'no text review before a text has been read');
+      if (partDone) assert(!(await page.locator('.today-sub').getByText(/Dagens text/).isVisible().catch(() => false)), 'no text review before a text has been read');
   };
   await doModule('Hemmet', { checks: true, onPart: async () => { partDone = true; await dayOneAndTwo(); } });
   if (!partDone) {
@@ -322,58 +348,62 @@ try {
 
   // 1.6 (etapp 1): after a Vardagssvenska module the recommended module is in Universitetsord
   await toDay(4);
-  assert(await visible(page.locator('.today-rows').getByText(/^Universitetsord/)), 'day 3: the recommended module is in Universitetsord');
-  // 11c: the path stays Vardagssvenska; Urara waits at the next Vardagssvenska module, and the blue card leads to the university paths
-  assert(await visible(page.getByRole('region', { name: 'Stigen' }).getByRole('button', { name: /Vardagssvenska, nästa på stigen, i morgon$/ })), 'day 3: the path waits at the next Vardagssvenska module');
+  assert(await visible(page.locator('.today-kicker').getByText(/Universitetsord/)), 'day 3: the recommended module is in Universitetsord');
   await shot('07b-home-university-day');
+  // 1.17 (del 2): in Kurser the Vardagssvenska stig waits at its next module; the blue card leads to the university stigar
+  await page.goto(`${BASE}#/explore`);
+  assert(await visible(page.getByRole('region', { name: 'Stigen' }).getByRole('button', { name: /Vardagssvenska, nästa på stigen$/ })), 'day 3: the Vardagssvenska stig waits at its next module');
   await page.locator('a.system-bar.universitet').click();
   assert(await visible(page.getByRole('tablist', { name: 'Stigar' })), 'the blue card opens the university view');
-  // 1.16 (etapp 2–4): the back arrow returns to where the learner came from, the three stigar, the university
-  // view side by side, and the module menu
+  // 1.16 (etapp 2–4), 1.17 (D3): the back arrow returns to where the learner came from, the columns are stigar
+  // of their own, and the module menu
   {
     await page.getByRole('button', { name: 'Tillbaka' }).click();
-    await page.getByText('DAGENS PASS', { exact: true }).waitFor();
-    assert(/#\/?$/.test(new URL(page.url()).hash || '#/'), '1.16: Hem → Universitet → tillbaka leads to Hem');
+    assert(await visible(page.getByRole('heading', { name: 'Kurser', level: 1 })), '1.16: Kurser → Universitet → tillbaka leads to Kurser');
     await page.locator('a.system-bar.universitet').click();
     assert(await visible(page.getByRole('list', { name: 'Stigar i STEM' })), '1.16: STEM shows its stigar side by side');
+    assert(await visible(page.getByRole('region', { name: 'Stigen Naturvetenskap' }).getByRole('button', { name: /nästa på stigen$/ })), '1.17 (D3): a column is a stig of its own with its next module');
     await page.getByRole('tab', { name: /Samhälle/ }).click();
-    await page.getByRole('link', { name: /^Samhällsvetenskap: .*Öppna stigen$/ }).click();
+    await page.getByRole('link', { name: /^Samhällsvetenskap: .*Visa stigen på hela skärmen$/ }).click();
     assert(await visible(page.getByRole('heading', { name: 'Samhällsvetenskap' })), '1.16: a stig inside Samhälle opens as a drawn stig');
     assert(await visible(page.getByRole('region', { name: 'Stigen' }).getByRole('button', { name: /nästa på stigen$/ })), '1.16: the drawn stig marks the next module');
     await page.getByRole('button', { name: 'Tillbaka' }).click();
     assert(await visible(page.getByRole('tab', { name: /Samhälle/, selected: true })), '1.16: back from a stig returns to the same page of the university view');
     await page.getByRole('button', { name: 'Tillbaka' }).click();
-    await page.getByText('DAGENS PASS', { exact: true }).waitFor();
+    await page.getByRole('heading', { name: 'Kurser', level: 1 }).waitFor();
     await page.getByRole('button', { name: /^Grundsvenska: / }).click();
-    assert(await visible(page.getByRole('region', { name: 'Stigen' }).getByRole('button', { name: /Universitetsord, nästa på stigen$/ })), '1.16: Grundsvenska is drawn as a stig of its own on the home screen');
-    await page.getByRole('region', { name: 'Stigen' }).getByRole('button', { name: /nästa på stigen$/ }).click();
+    assert(await visible(page.getByRole('region', { name: 'Stigen' }).getByRole('button', { name: /Universitetsord, (nästa på stigen|rekommenderad i dag)$/ })), '1.16: Grundsvenska is drawn as a stig of its own');
+    await page.getByRole('region', { name: 'Stigen' }).getByRole('button', { name: /(nästa på stigen|rekommenderad i dag)$/ }).click();
     const menu = page.getByRole('dialog');
     assert(await visible(menu.getByRole('button', { name: 'Mer om modulen' })), '1.16: a module on a stig opens the module menu');
     await menu.getByRole('button', { name: 'Mer om modulen' }).click();
     await page.getByRole('button', { name: 'Tillbaka' }).click();
-    await page.getByText('DAGENS PASS', { exact: true }).waitFor();
+    await page.getByRole('heading', { name: 'Kurser', level: 1 }).waitFor();
     await page.getByRole('button', { name: /^Vardagssvenska, / }).click();
-    assert(await visible(page.getByRole('region', { name: 'Stigen' }).getByRole('button', { name: /Vardagssvenska, nästa på stigen, i morgon$/ })), '1.16: the Vardagssvenska card draws the day path again');
+    assert(await visible(page.getByRole('region', { name: 'Stigen' }).getByRole('button', { name: /Vardagssvenska, nästa på stigen$/ })), '1.16: the Vardagssvenska card draws its stig again');
   }
   await page.goto(BASE);
-  await page.getByText('DAGENS PASS', { exact: true }).waitFor();
-  await click('Starta dagens pass');
+  await homeReady();
+  await startReview();
   await runExercises('Dagens repetition är klar!');
   await click('Till startsidan');
   // 1.6 (etapp 3): the text review comes after the word review
-  await click('Läs dagens text (3 frågor)');
+  await page.getByRole('link', { name: 'Läs dagens text (3 frågor)' }).click();
   await page.getByRole('heading', { level: 1 }).first().waitFor();
   await shot('08a-text-review');
   await click(/Jag har läst texten/);
   await answerQuestions('Klar med textrepetitionen');
   assert(await visible(page.getByText('Textrepetitionen är klar!')), 'the text review is done after three questions');
   await click('Till startsidan');
-  assert(await visible(page.getByLabel('Dagens textrepetition')), 'the home screen shows the day\'s text');
-  await click('Starta dagens modul');
+  assert(await visible(page.locator('.today-sub').getByText(/Dagens text/)), 'the home screen shows the day\'s text');
+  await startModule();
   await doModule('Ordklasser');
 
-  // 1.5 (U5, 1.4.4 point 4): Statistik is a tab, and switching tabs glides without errors.
-  await page.getByRole('navigation', { name: 'Huvudnavigering' }).getByRole('link', { name: 'Statistik' }).click();
+  // 1.17 (D2): Statistik opens from Urara's menu; switching tabs glides without errors.
+  await page.goto(BASE);
+  await homeReady();
+  await page.getByRole('button', { name: /^Uraras meny/ }).click();
+  await page.getByRole('list', { name: 'Uraras meny' }).getByRole('link', { name: /Statistik/ }).click();
   assert(await visible(page.getByRole('heading', { name: 'Statistik' })), 'Statistik tab opens');
   await shot('08b-stats');
 
@@ -439,7 +469,7 @@ try {
   assert(await visible(page.getByRole('button', { name: /Starta: Lär dig orden/ })), 'another module is found by search and can be started');
   await toDay(day + 1);
   await page.goto(BASE);
-  await click('Starta dagens pass');
+  await startReview();
   await runExercises('Dagens repetition är klar!');
   await page.goto(`${BASE}#/settings`);
   const [dl2] = await Promise.all([page.waitForEvent('download'), click('Spara säkerhetskopia')]);

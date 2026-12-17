@@ -23,6 +23,8 @@ export type Route =
   | { name: 'stats' }
   | { name: 'placement' }
   | { name: 'welcome' }
+  /* 1.17 (del 2): the daily greeting, the first screen once a day after 03:00 */
+  | { name: 'greeting' }
   /* 1.11 (etapp 8) */
   | { name: 'system'; id: 'vardag' | 'universitet' }
   | { name: 'track'; system: 'vardag' | 'universitet'; track: string }
@@ -59,6 +61,7 @@ export function parseHash(hash: string): Route {
     case 'stats': return { name: 'stats' };
     case 'placement': return { name: 'placement' };
     case 'welcome': return { name: 'welcome' };
+    case 'greeting': return { name: 'greeting' };
     case 'courses':
       if (b === 'kurs' && c) return { name: 'course', id: c };
       if (b !== 'vardag' && b !== 'universitet') return { name: 'explore' };
@@ -156,5 +159,5 @@ export function useRoute(): Route {
 
 /** Routes that hide the tab bar so the learner can focus. */
 export function isFocusRoute(r: Route): boolean {
-  return ['learn', 'read', 'converse', 'reviewSession', 'textReview', 'personalLearn', 'pairDrill', 'placement', 'welcome', 'reward', 'chapterTalk'].includes(r.name);
+  return ['learn', 'read', 'converse', 'reviewSession', 'textReview', 'personalLearn', 'pairDrill', 'placement', 'welcome', 'greeting', 'reward', 'chapterTalk'].includes(r.name);
 }
