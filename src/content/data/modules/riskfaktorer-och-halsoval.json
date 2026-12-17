@@ -1,8 +1,7 @@
 {
- "standard": 2,
  "id": "m.riskfaktorer-och-halsoval",
  "contentVersion": 3,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-17",
  "titleSv": "Riskfaktorer och hälsoval",
  "titleJa": "リスク{要因|よういん}と{健康|けんこう}のための{選択|せんたく}",
  "descriptionSv": "Lär dig prata om vad som ökar risken för sjukdom och om vanor du själv kan ändra, som rökning, alkohol, mat och rörelse.",
@@ -14,7 +13,9 @@
   "livsstil"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.beskriva-sjukdomshistoria"
+ ],
  "related": [],
  "recommendedOrder": 800.6049,
  "words": [
@@ -62,8 +63,8 @@
  "reading": {
   "titleSv": "Bättre levnadsvanor",
   "paragraphs": [
-   "Emils pappa har varit på hälsokontroll. Han har högt blodtryck och för högt kolesterol. – Du har flera riskfaktorer, säger läkaren. Du röker, du har ett stillasittande jobb och du väger för mycket. Fetma ökar också risken.",
-   "– Ärftlighet spelar också roll. Din pappa hade hjärtinfarkt, så du hör till en riskgrupp. Men levnadsvanor betyder mycket. Vi kan förebygga många sjukdomar. En livsstilssjukdom som diabetes typ 2 kommer ofta av hur man lever.",
+   "Emils pappa har varit hos läkaren. Läkaren undersöker honom och tar ett blodprov. Han har högt blodtryck och för mycket fett i blodet. – Du har flera riskfaktorer, säger läkaren. Du röker, du har ett stillasittande jobb och du väger för mycket. Fetma ökar också risken.",
+   "– Ärftlighet spelar också roll. Din pappa hade problem med hjärtat, så du hör till en riskgrupp. Men levnadsvanor betyder mycket. Vi kan förebygga många sjukdomar. En livsstilssjukdom som diabetes typ 2 kommer ofta av hur man lever.",
    "– Det bästa du kan göra är att sluta röka, säger läkaren. Snus är inte heller bra. Och tänk på barnbarnen. Passiv rökning är farligt för barn.",
    "Läkaren frågar också om alkohol. Pappa dricker vin varje kväll. – Det kan vara riskbruk. Försök att hålla det på en måttlig nivå.",
    "Efter besöket bestämmer Emil och hans pappa att de ska ändra sin livsstil tillsammans. De ska ta promenader på kvällarna och äta mer grönsaker. – Varje litet hälsoval är viktigt, säger Emil."
@@ -76,22 +77,28 @@
     "promptSv": "Vilka problem har Emils pappa?",
     "options": [
      "Ont i ryggen",
-     "Högt blodtryck och för högt kolesterol",
+     "Högt blodtryck och för mycket fett i blodet",
      "Dålig syn",
      "Tandvärk"
     ],
     "correctIndex": 1,
-    "explanationSv": "Han har högt blodtryck och för högt kolesterol.",
-    "explanationJa": "{高血圧|こうけつあつ}とコレステロールが{高|たか}すぎることです。"
+    "explanationSv": "Han har högt blodtryck och för mycket fett i blodet.",
+    "explanationJa": "{高血圧|こうけつあつ}で、{血液中|けつえきちゅう}の{脂肪|しぼう}が{多|おお}すぎます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "statementSv": "Ärftlighet spelar ingen roll.",
-    "correct": false,
-    "explanationSv": "– Ärftlighet spelar också roll.",
-    "explanationJa": "{遺伝|いでん}も{関係|かんけい}します。"
+    "focus": "usage",
+    "promptSv": "Vad menar läkaren när han säger att vinet kan vara riskbruk?",
+    "options": [
+     "Vinet är för gammalt",
+     "Pappa dricker för lite vatten",
+     "Pappa dricker så mycket att det kan bli farligt för hälsan",
+     "Vin är bra för hjärtat"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "– Det kan vara riskbruk.",
+    "explanationJa": "「riskbruk」は、{健康|けんこう}に{危険|きけん}になるほどお{酒|さけ}を{飲|の}む{習慣|しゅうかん}のことです。{毎晩|まいばん}ワインを{飲|の}むのは{多|おお}すぎるかもしれません。"
    },
    {
     "kind": "choice",
@@ -105,8 +112,8 @@
      "Sluta röka"
     ],
     "correctIndex": 3,
-    "explanationSv": "– Det bästa du kan göra är att sluta röka …",
-    "explanationJa": "たばこをやめることです。"
+    "explanationSv": "– Det bästa du kan göra är att sluta röka, säger läkaren.",
+    "explanationJa": "{医者|いしゃ}は、たばこをやめるのが{一番|いちばん}だと{言|い}います。"
    },
    {
     "kind": "choice",
@@ -121,7 +128,7 @@
     ],
     "correctIndex": 3,
     "explanationSv": "Pappa dricker vin varje kväll.",
-    "explanationJa": "{毎晩|まいばん}です。"
+    "explanationJa": "お{父|とう}さんは{毎晩|まいばん}ワインを{飲|の}みます。"
    },
    {
     "kind": "truefalse",
@@ -129,34 +136,8 @@
     "focus": "inference",
     "statementSv": "Emil vill hjälpa sin pappa.",
     "correct": true,
-    "explanationSv": "… de ska ändra sin livsstil tillsammans.",
-    "explanationJa": "{一緒|いっしょ}に{生活|せいかつ}を{変|か}えようとしています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Rökning, högt blodtryck, höga blodfetter, fetma, stillasittande och ärftlighet ökar risken för hjärt-kärlsjukdom.",
-    "source": "1177: Hjärt-kärlsjukdom",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Riskbruk av alkohol räknas som 10 standardglas eller mer i veckan, eller 4 standardglas eller mer vid samma tillfälle en gång i månaden eller oftare.",
-    "source": "Socialstyrelsen: Nationella riktlinjer för prevention och behandling vid ohälsosamma levnadsvanor",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Snus får inte säljas i andra EU-länder än Sverige.",
-    "source": "Tobaksproduktdirektivet 2014/40/EU, artikel 17",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Det är förbjudet att röka bland annat på uteserveringar, lekplatser och busshållplatser.",
-    "source": "Lag (2018:2088) om tobak och liknande produkter",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "explanationSv": "Efter besöket bestämmer Emil och hans pappa att de ska ändra sin livsstil tillsammans.",
+    "explanationJa": "エミルはお{父|とう}さんと{一緒|いっしょ}に{生活|せいかつ}を{変|か}えようとしています。"
    }
   ]
  },
@@ -168,5 +149,6 @@
    "Vad är ett enkelt hälsoval som du kan göra i dag?",
    "Hur skulle du vilja ändra din livsstil?"
   ]
- }
+ },
+ "standard": 2
 }
