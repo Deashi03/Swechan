@@ -78,3 +78,24 @@ export async function foreWords(moduleId: string, repo: ContentRepository = getC
   }
   return out;
 }
+
+/** Etapp 11: a module that teaches some of the words a text uses, and which of them. */
+export type BeforeModule = { moduleId: string; words: ForeWord[] };
+
+/**
+ * Etapp 11: "Rekommenderad före denna" – the not-done modules that teach the words of a text the learner has not
+ * learned yet, earliest on her path first (`rank`: the module's place on the path). A word taught by several
+ * modules counts for the earliest one.
+ */
+export function recommendedBefore(moduleId: string, words: readonly ForeWord[], done: ReadonlySet<string>, rank: (moduleId: string) => number, repo: ContentRepository = getContent()): BeforeModule[] {
+  const by = new Map<string, ForeWord[]>();
+  for (const w of words) {
+    const e = repo.getLexEntry(w.entryId);
+    const teachers = [...new Set((e?.senses ?? []).flatMap((s) => repo.modulesForSense(s.id).map((m) => m.id)))]
+      .filter((id) => id !== moduleId && !done.has(id))
+      .sort((a, b) => rank(a) - rank(b));
+    const t = teachers[0];
+    if (t) by.set(t, [...(by.get(t) ?? []), w]);
+  }
+  return [...by].map(([id, ws]) => ({ moduleId: id, words: ws })).sort((a, b) => rank(a.moduleId) - rank(b.moduleId));
+}

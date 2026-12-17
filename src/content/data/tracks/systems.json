@@ -1,5 +1,5 @@
 {
- "_comment": "Två system (produktägarens beslut 2026-12-12, docs/TRACKS_PLAN.md): vilka ämnen och ämnesgrupper som hör till Vardagssvenska och Universitetsord, spåren i varje system och reglerna som räknar fram ordningen. Ordningen i order.json räknas fram med `npm run tracks:order`. Redigera den här filen, aldrig order.json. Version 2 (etapp 5): Studiesvenska (R08-A07) leder Universitetsord med en modul den första universitetsdagen och sedan var tredje (lead). Version 3 (etapp 7): Kompissvenska (R02-A07) och Småord & sambandsord (R02-A08) i spåret Samtal & umgänge; Vardag 1 ligger först i Vardagssvenska (tools/production/vardag1/order.py). Etapp 8: courses delar varje system i kurser (antal moduler; den sista kursen tar resten). De påverkar inte ordningen, så versionen är oförändrad.",
+ "_comment": "Två system (produktägarens beslut 2026-12-12, docs/TRACKS_PLAN.md): vilka ämnen och ämnesgrupper som hör till Vardagssvenska och Universitetsord, spåren i varje system och reglerna som räknar fram ordningen. Ordningen i order.json räknas fram med `npm run tracks:order`. Redigera den här filen, aldrig order.json. Version 2 (etapp 5): Studiesvenska (R08-A07) leder Universitetsord med en modul den första universitetsdagen och sedan var tredje (lead). Version 3 (etapp 7): Kompissvenska (R02-A07) och Småord & sambandsord (R02-A08) i spåret Samtal & umgänge; Vardag 1 ligger först i Vardagssvenska (tools/production/vardag1/order.py). Etapp 8: courses delar varje system i kurser (antal moduler; den sista kursen tar resten). De påverkar inte ordningen, så versionen är oförändrad. Etapp 11: paths delar Universitetssvenska i stigar (Studiesvenska, STEM, Humaniora, Samhälle) av spår, ämnen eller enstaka moduler. De påverkar inte ordningen utan fokus.",
  "version": 3,
  "systems": [
   {
@@ -7,10 +7,29 @@
    "titleSv": "Vardagssvenska",
    "descriptionSv": "Språket för att bo, umgås och arbeta i Sverige.",
    "courses": [
-    { "id": "vardag1", "titleSv": "Vardag 1", "titleJa": "{日常|にちじょう} 1", "modules": 274 },
-    { "id": "vardag2", "titleSv": "Vardag 2", "titleJa": "{日常|にちじょう} 2", "modules": 274 },
-    { "id": "vardag3", "titleSv": "Vardag 3", "titleJa": "{日常|にちじょう} 3", "modules": 274 },
-    { "id": "vardag4", "titleSv": "Vardag 4", "titleJa": "{日常|にちじょう} 4" }
+    {
+     "id": "vardag1",
+     "titleSv": "Vardag 1",
+     "titleJa": "{日常|にちじょう} 1",
+     "modules": 274
+    },
+    {
+     "id": "vardag2",
+     "titleSv": "Vardag 2",
+     "titleJa": "{日常|にちじょう} 2",
+     "modules": 274
+    },
+    {
+     "id": "vardag3",
+     "titleSv": "Vardag 3",
+     "titleJa": "{日常|にちじょう} 3",
+     "modules": 274
+    },
+    {
+     "id": "vardag4",
+     "titleSv": "Vardag 4",
+     "titleJa": "{日常|にちじょう} 4"
+    }
    ],
    "tracks": [
     {
@@ -210,9 +229,23 @@
    "titleSv": "Universitetsord",
    "descriptionSv": "Orden som behövs för att läsa på universitetet, från grunderna i varje ämne.",
    "courses": [
-    { "id": "grundkurs", "titleSv": "Grundkurs", "titleJa": "{基礎|きそ}コース", "modules": 274 },
-    { "id": "fortsattning", "titleSv": "Fortsättning", "titleJa": "{発展|はってん}コース", "modules": 274 },
-    { "id": "fordjupning", "titleSv": "Fördjupning", "titleJa": "{応用|おうよう}コース" }
+    {
+     "id": "grundkurs",
+     "titleSv": "Grundkurs",
+     "titleJa": "{基礎|きそ}コース",
+     "modules": 274
+    },
+    {
+     "id": "fortsattning",
+     "titleSv": "Fortsättning",
+     "titleJa": "{発展|はってん}コース",
+     "modules": 274
+    },
+    {
+     "id": "fordjupning",
+     "titleSv": "Fördjupning",
+     "titleJa": "{応用|おうよう}コース"
+    }
    ],
    "tracks": [
     {
@@ -448,6 +481,75 @@
       }
      ]
     }
+   ],
+   "paths": [
+    {
+     "id": "studiesvenska",
+     "titleSv": "Studiesvenska",
+     "titleJa": "{学習|がくしゅう}のスウェーデン{語|ご}",
+     "descriptionSv": "Orden för att läsa, skriva och följa en kurs. Kort och tät, och den tar slut när orden är inlärda.",
+     "members": [
+      {
+       "area": "R08-A07"
+      },
+      {
+       "module": "m.ordklasser-och-satsdelar"
+      }
+     ],
+     "lead": {
+      "first": 1,
+      "every": 3
+     },
+     "courses": false
+    },
+    {
+     "id": "stem",
+     "titleSv": "STEM",
+     "titleJa": "{理系|りけい}",
+     "descriptionSv": "Matematik, naturvetenskap, teknik och data.",
+     "members": [
+      {
+       "track": "natur"
+      },
+      {
+       "track": "matematik"
+      },
+      {
+       "track": "teknik"
+      }
+     ]
+    },
+    {
+     "id": "humaniora",
+     "titleSv": "Humaniora",
+     "titleJa": "{人文学|じんぶんがく}",
+     "descriptionSv": "Historia, filosofi, religion, språk och litteratur.",
+     "members": [
+      {
+       "track": "historia"
+      },
+      {
+       "area": "R08-A01"
+      }
+     ]
+    },
+    {
+     "id": "samhalle",
+     "titleSv": "Samhälle",
+     "titleJa": "{社会|しゃかい}",
+     "descriptionSv": "Samhällsvetenskap, utbildning och medier.",
+     "members": [
+      {
+       "track": "samhallsvetenskap"
+      },
+      {
+       "area": "R03-A04"
+      },
+      {
+       "area": "R03-A06"
+      }
+     ]
+    }
    ]
   }
  ],
@@ -514,8 +616,17 @@
    "priorityWeight": 0.4
   },
   "universitet": {
-   "_comment": "Varje ämne är en trappa i katalogens ordning. Spåren turas om efter vikt, och ett ämne börjar när spåret har kommit till dess start (0 = först, 1 = sist). unmetWeight väger in hur många ord i modulens texter som ännu inte är inlärda.",
-   "unmetWeight": 0.04
+   "_comment": "Varje ämne är en trappa i katalogens ordning. Spåren turas om efter vikt, och ett ämne börjar när spåret har kommit till dess start (0 = först, 1 = sist). unmetWeight väger in hur många ord i modulens texter som ännu inte är inlärda. Etapp 11: focusPattern är mönstret för universitetsdagarna med en stig i fokus (focus = nästa modul i fokusstigen, natural = nästa modul i ordningen utan fokus). Studiesvenska har egna dagar (lead i stigen) med eller utan fokus.",
+   "unmetWeight": 0.04,
+   "focusPattern": [
+    "focus",
+    "focus",
+    "natural"
+   ],
+   "rewriteLimits": {
+    "grundkurs": 2,
+    "fortsattning": 4
+   }
   }
  }
 }

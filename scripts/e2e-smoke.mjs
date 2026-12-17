@@ -352,12 +352,26 @@ try {
   assert(await visible(page.getByRole('button', { name: /molekyl/ }).first()), 'dictionary finds lemma from inflected form');
   await shot('09-dictionary');
 
+  // Etapp 11: the university view, choosing a focus, and a module outside the order ----------------
+  await page.goto(`${BASE}#/courses/universitet`);
+  assert(await visible(page.getByRole('list', { name: 'Stigar' })), 'Universitetssvenska shows its paths');
+  await page.getByText(/Fokus:/).first().click();
+  await page.getByRole('radio', { name: /Humaniora/ }).click();
+  await click('Spara');
+  assert(await visible(page.getByText('★ Fokus').first()), 'the focus path is marked');
+  await page.goto(`${BASE}#/courses/universitet/stig/stem`);
+  assert(await visible(page.getByRole('list', { name: 'Kurser' })), 'a path shows its courses');
+  await page.goto(`${BASE}#/module/m.kvantmekanikens-grundideer`);
+  assert(await visible(page.getByText('Utanför ordningen').first()), 'a module far ahead says it is outside the order');
+  assert(await visible(page.getByText('Rekommenderad före denna').first()), 'and lists the modules recommended before it');
+  await shot('10-outside-order');
+
   // 22: export -----------------------------------------------------------------
   await page.goto(`${BASE}#/settings`);
   const [dl] = await Promise.all([page.waitForEvent('download'), click('Spara säkerhetskopia')]);
   const file = await dl.path();
   const backup = JSON.parse(fs.readFileSync(file, 'utf8'));
-  assert(backup.format === 'swechan-backup' && backup.backupVersion === 5 && Array.isArray(backup.data.rewards) && backup.data.cards.length >= 20 && backup.data.dailySessions.length >= 3 && backup.data.textReviews.length >= 1, `export contains progress and the text review (cards ${backup.data.cards.length}, days ${backup.data.dailySessions.length}, text reviews ${backup.data.textReviews.length}; 1.10: two ten-word modules; 1.11: rewards)`);
+  assert(backup.format === 'swechan-backup' && backup.backupVersion === 6 && Array.isArray(backup.data.rewards) && backup.data.cards.length >= 20 && backup.data.dailySessions.length >= 3 && backup.data.textReviews.length >= 1, `export contains progress and the text review (cards ${backup.data.cards.length}, days ${backup.data.dailySessions.length}, text reviews ${backup.data.textReviews.length}; 1.10: two ten-word modules; 1.11: rewards)`);
 
   // 0.4 phase F: the catalog menu ------------
   await toDay(day + 1);

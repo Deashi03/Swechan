@@ -38,7 +38,7 @@ export function useSavedSet(): Set<string> {
 
 /** 1.11 (etapp 8): the learner's path, rebuilt when the inriktning changes. null while it loads. */
 export function useTrackPath(): TrackPath | null {
-  const focus = useLiveQuery(async () => (await getSettings()).focusTrack ?? '', []);
+  const focus = useLiveQuery(async () => (await getSettings()).focusPath ?? '', []);
   const [path, setPath] = useState<TrackPath | null>(trackPathIfLoaded());
   useEffect(() => {
     if (focus === undefined) return;

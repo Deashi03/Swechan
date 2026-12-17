@@ -6,7 +6,8 @@
  * npm run tracks:order -- --save-baseline   sparar måttet för den inlagda ordningen utan att räkna om den (etapp 6:
  *                                      ordningen är fryst medan texterna skrivs om; en ny ordning flyttar vad som är känt)
  *
- * npm run tracks:order -- --focus     etapp 8: visar vad varje inriktning gör med måttet (skriver inget). Inriktningen
+ * npm run tracks:order -- --focus     etapp 11: visar per stig i fokus och kurs vad fokus gör med måttet och skriver arbetslistan
+ *                                      quality/backlog/forhandsord-fokus.json (--dry: skriver inget). Fokus
  *                                      är ett val i appen; måttet och spärren gäller vägen utan inriktning.
  *
  * Arbetslistan (ett fall per rad: modul, text, okända ord) skrivs till quality/backlog/forhandsord.json.
@@ -18,6 +19,7 @@ import configJson from '../../src/content/data/tracks/systems.json';
 import { allModuleBodies } from '../../src/content/tooling';
 import { TrackConfig, TrackOrderFile, TrackPath, type SystemId } from '../../src/content/tracks';
 import { buildOrder, computeNeeds, orderModules, orderProblems, summarisePath, walkPath, type PathSummary } from '../../src/content/tools/trackOrder';
+import { allForms } from '../../src/content/morphology';
 import { args, loadAll } from './_shared';
 
 const ORDER = 'src/content/data/tracks/order.json';
@@ -56,18 +58,55 @@ const structural = orderProblems(config, modules, order);
 if (structural.length) { console.error(structural.slice(0, 40).join('\n')); process.exit(1); }
 
 if (a.includes('--focus')) {
-  const lead = new Set(config.systems.flatMap((s) => s.tracks.flatMap((t) => t.areas.filter((x) => x.lead).map((x) => x.area))));
-  const isLead = (id: string) => lead.has(repo.getModule(id)?.categoryId.slice(0, 7) ?? '');
+  // Etapp 11: each path of Universitetssvenska in focus (two of three university days). Per path and course:
+  // unknown word forms, and the texts that need more not-done modules before them than the course allows
+  // (order.universitet.rewriteLimits). The worklist for the care pass is quality/backlog/forhandsord-fokus.json.
+  const areaOf = (id: string) => repo.getModule(id)?.categoryId.slice(0, 7);
   const uni = config.systems.find((s) => s.id === 'universitet')!;
+  const limits = config.order.universitet.rewriteLimits ?? {};
   const first = uni.courses[0]?.modules ?? 274;
-  console.log(`Inriktning: tiomoduler i ämnet och okända ordformer i Universitetsords första ${first} moduler (${uni.courses[0]?.titleSv ?? 'första kursen'}), och på hela vägen.`);
-  for (const t of [null, ...uni.tracks.map((x) => x.id)]) {
-    const tp = new TrackPath(config, order, t ? { trackId: t, isLead } : null);
+  const plain = new TrackPath(config, order, null, null, areaOf);
+  // Which module teaches a word form first on the path without focus.
+  const teacher = new Map<string, string>();
+  for (const id of plain.sequence()) {
+    const m = repo.getModule(id);
+    for (const w of m?.words ?? []) { const ref = repo.getSense(w.senseId); if (ref) for (const f of allForms(ref.entry)) if (!teacher.has(f)) teacher.set(f, id); }
+  }
+  type Row = { focus: string; moduleId: string; path: string; course: string; unknown: string[]; needs: string[]; limit: number | null };
+  const work: Row[] = [];
+  console.log(`Fokus: okända ordformer i universitetsmodulerna (de första ${first} längs vägen), per stig och kurs. En text skrivs om när den kräver fler ogjorda moduler än kursens gräns (${Object.entries(limits).map(([k, v]) => `${k} ${v}`).join(', ') || 'inga gränser'}).`);
+  for (const f of [null, ...plain.focusablePaths().map((p) => p.id)]) {
+    const tp = new TrackPath(config, order, f, null, areaOf);
     const seq = tp.sequence().map((id) => ({ id, system: tp.placeOf(id)!.systemId }));
     const walked = walkPath(repo, core, seq);
-    const u = walked.filter((m) => m.system === 'universitet').slice(0, first);
-    const mine = tp.modulesOf('universitet').slice(0, first).filter((id) => t && tp.placeOf(id)?.trackId === t && !isLead(id)).length;
-    console.log(`${(t ?? 'ingen').padEnd(18)} ${t ? `${mine} i ämnet, ` : ''}${u.reduce((n, m) => n + m.unknown.length, 0)} okända ordformer i ${u.filter((m) => m.unknown.length).length} moduler; hela vägen ${summarisePath(walked).unknownForms}`);
+    const done = new Set<string>();
+    const byKey = new Map<string, { forms: number; modules: number; over: number }>();
+    let uniN = 0;
+    let firstForms = 0;
+    for (const m of walked) {
+      if (m.system === 'universitet') {
+        uniN++;
+        if (uniN <= first) firstForms += m.unknown.length;
+        const sp = tp.pathOf(m.moduleId)?.id ?? '?';
+        const course = tp.courseOf(m.moduleId)?.id ?? '?';
+        const needs = [...new Set(m.unknown.map((u) => teacher.get(u)).filter((x): x is string => !!x && !done.has(x) && x !== m.moduleId))];
+        const limit = limits[course] ?? null;
+        const k = `${sp}/${course}`;
+        const e = byKey.get(k) ?? { forms: 0, modules: 0, over: 0 };
+        e.forms += m.unknown.length;
+        if (m.unknown.length) e.modules++;
+        if (limit !== null && needs.length > limit) { e.over++; work.push({ focus: f ?? 'ingen', moduleId: m.moduleId, path: sp, course, unknown: m.unknown, needs, limit }); }
+        byKey.set(k, e);
+      }
+      done.add(m.moduleId);
+    }
+    console.log(`\n${(f ?? 'ingen').padEnd(10)} ${firstForms} okända ordformer i de första ${first}; hela vägen ${summarisePath(walked).unknownForms}`);
+    for (const [k, e] of [...byKey].sort()) if (e.forms) console.log(`  ${k.padEnd(28)} ${String(e.forms).padStart(5)} ordformer i ${String(e.modules).padStart(4)} moduler, ${e.over} över gränsen`);
+  }
+  if (!a.includes('--dry')) {
+    fs.mkdirSync('quality/backlog', { recursive: true });
+    fs.writeFileSync('quality/backlog/forhandsord-fokus.json', JSON.stringify({ _comment: 'GENERERAD av `npm run tracks:order -- --focus` (etapp 11). Texter som med en stig i fokus kräver fler ogjorda moduler än kursens gräns: underlaget för omsorgspasset.', rows: work }, null, 1) + '\n');
+    console.log(`\n${work.length} fall över gränsen. Skrev quality/backlog/forhandsord-fokus.json.`);
   }
   process.exit(0);
 }

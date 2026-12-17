@@ -142,6 +142,12 @@ export type ModuleProgressRecord = {
    * part enter the review pool when the part is done. Missing = one part (all modules before 1.6).
    */
   learnParts?: { parts: string[][]; index: number; doneDates: StudyDate[] };
+  /**
+   * Etapp 11: the module was completed as the day's recommended module. false = free study (or the learner's own
+   * queue), which moves neither the turn between the systems nor the focus pattern. Missing = recommended
+   * (all modules before etapp 11).
+   */
+  recommended?: boolean;
 };
 
 export type DailySessionRecord = {
@@ -265,8 +271,13 @@ export type Settings = {
   avatarUrara: boolean;
   /** 1.5 (U7): colour theme. 'system' follows the device. */
   theme: 'system' | 'light' | 'dark';
-  /** 1.11 (etapp 8): the inriktning – the track of Universitetsord that gets half of the university days. null = none. */
-  focusTrack: string | null;
+  /**
+   * Etapp 11: the path of Universitetssvenska in focus (`stem`, `humaniora`, `samhalle`), which gets two of three
+   * university days. null = none: the path is exactly the order without focus. Replaces `focusTrack` (etapp 8).
+   */
+  focusPath: string | null;
+  /** Etapp 11: when the focus was chosen (ms). The focus pattern counts from here, so a new focus starts it over. */
+  focusPathSince: number | null;
 };
 
 export type PlacementResult = {

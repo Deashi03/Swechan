@@ -7,7 +7,6 @@
 import { isUnlockAll } from '../../dev/devTools';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useMemo, useState } from 'react';
-import { loadTrackPath } from '../../content/trackPathRuntime';
 import type { CourseSpan, SystemId, TrackPath } from '../../content/tracks';
 import { getContent } from '../../content/repository';
 import { getDb } from '../../storage/db';
@@ -47,7 +46,7 @@ export function SystemsOverview() {
   const done = useDone();
   const settings = useSettings();
   if (!path || !done) return null;
-  const focusTitle = settings.focusTrack ? path.systems.find((s) => s.id === 'universitet')?.tracks.find((t) => t.id === settings.focusTrack)?.titleSv : undefined;
+  const focusTitle = settings.focusPath ? path.studyPaths.find((p) => p.id === settings.focusPath)?.titleSv : undefined;
   const order: SystemId[] = ['universitet', 'vardag'];
   return (
     <section className="stack-sm" aria-label="Två system">
@@ -67,7 +66,7 @@ export function SystemsOverview() {
             )}
             <div className="xsmall muted">
               {fmt(all.filter((m) => done.has(m)).length)} av {fmt(all.length)} moduler i hela systemet
-              {id === 'universitet' && <> · Inriktning: {focusTitle ?? 'inte vald'}</>}
+              {id === 'universitet' && <> · Fokus: {focusTitle ?? 'inget'}</>}
             </div>
           </a>
         );
@@ -82,11 +81,12 @@ export function SystemsOverview() {
 }
 
 /** The courses of a system as a row of chips; a finished course has its trophy. */
-function CourseRow({ path, systemId, done, opened }: { path: TrackPath; systemId: SystemId; done: Set<string>; opened: Set<string> }) {
-  const current = path.currentCourse(systemId, done);
+function CourseRow({ path, systemId, pathId, done, opened }: { path: TrackPath; systemId: SystemId; pathId?: string; done: Set<string>; opened: Set<string> }) {
+  const current = pathId ? path.currentPathCourse(pathId, done) : path.currentCourse(systemId, done);
+  const courses = pathId ? path.pathCourses(pathId) : path.coursesOf(systemId);
   return (
     <ol className="course-row" aria-label="Kurser">
-      {path.coursesOf(systemId).map((c) => {
+      {courses.map((c) => {
         const ids = path.modulesOfCourse(c);
         const n = ids.filter((id) => done.has(id)).length;
         const finished = n === ids.length;
@@ -112,8 +112,10 @@ export function SystemScreen({ id }: { id: SystemId }) {
   if (!path || !done) return <p className="muted">Laddar …</p>;
   const sys = path.systems.find((s) => s.id === id)!;
   const repo = getContent();
-  const focus = id === 'universitet' ? settings.focusTrack : null;
-  const focusTitle = focus ? sys.tracks.find((t) => t.id === focus)?.titleSv : undefined;
+  // Etapp 11: Universitetssvenska is shown as its paths (Studiesvenska, STEM, Humaniora, Samhälle), each with its own courses.
+  const paths = id === 'universitet' ? path.studyPaths : [];
+  const focus = id === 'universitet' ? settings.focusPath : null;
+  const focusTitle = focus ? paths.find((p) => p.id === focus)?.titleSv : undefined;
   return (
     <div className="stack">
       <PageHeader title="Kurser" onBack={() => navigate({ name: 'explore' })} />
@@ -121,85 +123,101 @@ export function SystemScreen({ id }: { id: SystemId }) {
         <h1 className={`system-title ${id}`}>{sys.titleSv}</h1>
         <p className="small muted" style={{ margin: 0 }}>{sys.descriptionSv}</p>
       </header>
-      <CourseRow path={path} systemId={id} done={done} opened={opened} />
-      {id === 'universitet' && (
+      {!paths.length && <CourseRow path={path} systemId={id} done={done} opened={opened} />}
+      {paths.length > 0 && (
         <button className="card clickable focus-row row" onClick={() => setPicking(true)}>
-          <span className="grow small" style={{ textAlign: 'left' }}>Inriktning: <strong>{focusTitle ?? 'inte vald'}</strong>{focusTitle && <><br /><span className="xsmall muted">Får hälften av universitetsdagarna</span></>}</span>
+          <span className="grow small" style={{ textAlign: 'left' }}>Fokus: <strong>{focusTitle ?? 'inget'}</strong><br /><span className="xsmall muted">{focusTitle ? 'Får två av tre universitetsdagar' : 'Alla stigar turas om i ordningen'}</span></span>
           <span className="small" style={{ color: 'var(--c-primary)', fontWeight: 700 }}>{focusTitle ? 'Ändra' : 'Välj'} ›</span>
         </button>
       )}
-      <ul className="list track-list" aria-label="Spår">
-        {sys.tracks.map((t) => {
-          const mods = path.modulesOfTrack(id, t.id);
-          const n = mods.filter((m) => done.has(m)).length;
-          const next = mods.find((m) => !done.has(m) && repo.getModule(m));
-          const course = next ? path.courseOf(next) : undefined;
-          return (
-            <li key={t.id}>
-              <a className={`card clickable track-card ${id}`} href={href({ name: 'track', system: id, track: t.id })} style={{ textDecoration: 'none', color: 'inherit' }}>
-                <Art id={t.areas[0]!.area} size={44} />
-                <span className="grow stack-xs">
-                  <span className="row" style={{ gap: 6, flexWrap: 'wrap' }}>
-                    <strong>{t.titleSv}</strong>
-                    {course && <span className={`badge ${id}`}>{course.titleSv}</span>}
-                    {focus === t.id && <span className="badge focus">Inriktning</span>}
+      {paths.length > 0 && (
+        <ul className="list track-list" aria-label="Stigar">
+          {paths.map((sp) => {
+            const mods = path.modulesOfPath(sp.id);
+            const n = mods.filter((m) => done.has(m)).length;
+            const next = path.nextInPath(sp.id, done, (m) => !!repo.getModule(m));
+            const course = path.currentPathCourse(sp.id, done);
+            const first = sp.members.find((m) => 'area' in m);
+            const art = first && 'area' in first ? first.area : mods[0] ?? sp.id;
+            const finished = n === mods.length;
+            return (
+              <li key={sp.id}>
+                <a className={`card clickable track-card ${id} path-${sp.id}`} href={href({ name: 'studyPath', id: sp.id })} style={{ textDecoration: 'none', color: 'inherit' }} aria-label={`${sp.titleSv}${focus === sp.id ? ', i fokus' : ''}: ${n} av ${mods.length} moduler`}>
+                  <Art id={art} size={44} />
+                  <span className="grow stack-xs">
+                    <span className="row" style={{ gap: 6, flexWrap: 'wrap' }}>
+                      <strong>{sp.titleSv}</strong>
+                      {focus === sp.id && <span className="badge focus" aria-hidden>★ Fokus</span>}
+                      {course && !finished && sp.courses !== false && <span className={`badge ${id}`}>{course.titleSv.replace(` i ${sp.titleSv}`, '')}</span>}
+                      {finished && <span className="badge">Klar</span>}
+                    </span>
+                    <ProgressBar value={n} max={mods.length} label={`${sp.titleSv}: ${n} av ${mods.length}`} />
+                    <span className="xsmall muted">{next ? <>Nästa: {repo.getModule(next)!.titleSv} · </> : finished ? 'Alla klara · ' : ''}{fmt(n)} av {fmt(mods.length)}</span>
                   </span>
-                  <ProgressBar value={n} max={mods.length} label={`${t.titleSv}: ${n} av ${mods.length}`} />
-                  <span className="xsmall muted">{next ? <>Nästa: {repo.getModule(next)!.titleSv} · </> : 'Alla klara · '}{fmt(n)} av {fmt(mods.length)}</span>
-                </span>
-              </a>
-            </li>
-          );
-        })}
-      </ul>
-      {picking && <FocusSheet path={path} current={settings.focusTrack} onClose={() => setPicking(false)} />}
+                </a>
+              </li>
+            );
+          })}
+        </ul>
+      )}
+      {!paths.length && (
+        <ul className="list track-list" aria-label="Spår">
+          {sys.tracks.map((t) => {
+            const mods = path.modulesOfTrack(id, t.id);
+            const n = mods.filter((m) => done.has(m)).length;
+            const next = mods.find((m) => !done.has(m) && repo.getModule(m));
+            const course = next ? path.courseOf(next) : undefined;
+            return (
+              <li key={t.id}>
+                <a className={`card clickable track-card ${id}`} href={href({ name: 'track', system: id, track: t.id })} style={{ textDecoration: 'none', color: 'inherit' }}>
+                  <Art id={t.areas[0]!.area} size={44} />
+                  <span className="grow stack-xs">
+                    <span className="row" style={{ gap: 6, flexWrap: 'wrap' }}>
+                      <strong>{t.titleSv}</strong>
+                      {course && <span className={`badge ${id}`}>{course.titleSv}</span>}
+                    </span>
+                    <ProgressBar value={n} max={mods.length} label={`${t.titleSv}: ${n} av ${mods.length}`} />
+                    <span className="xsmall muted">{next ? <>Nästa: {repo.getModule(next)!.titleSv} · </> : 'Alla klara · '}{fmt(n)} av {fmt(mods.length)}</span>
+                  </span>
+                </a>
+              </li>
+            );
+          })}
+        </ul>
+      )}
+      {picking && <FocusSheet path={path} current={settings.focusPath} onClose={() => setPicking(false)} />}
     </div>
   );
 }
 
 /**
- * The inriktning: the chosen track gets half of the university days. The sheet says what that means in the
- * Grundkurs and, honestly, that the texts of the later modules in the track are not yet reworked for the new order.
+ * Etapp 11: the focus. The chosen path gets two of three university days (the third is the module that comes
+ * naturally next); Studiesvenska keeps its days. The sheet says honestly that the texts are written for the
+ * order without focus, and that "Rekommenderad före denna" shows what to do first.
  */
 function FocusSheet({ path, current, onClose }: { path: TrackPath; current: string | null; onClose: () => void }) {
-  const uni = path.systems.find((s) => s.id === 'universitet')!;
   const [choice, setChoice] = useState<string | null>(current);
-  // Studiesvenska keeps its own days whatever the inriktning: it is not counted as part of the track.
-  const lead = new Set(uni.tracks.flatMap((t) => t.areas.filter((a) => a.lead).map((a) => a.area)));
-  const counts = useLiveQuery(async () => {
-    const out: Record<string, number> = {};
-    for (const t of [null, ...uni.tracks.map((x) => x.id)]) {
-      const p = await loadTrackPath(t);
-      const first = p.coursesOf('universitet')[0];
-      const ids = first ? p.modulesOfCourse(first) : [];
-      for (const tr of uni.tracks) if (t === null || t === tr.id) out[`${t ?? ''}|${tr.id}`] = ids.filter((m) => p.placeOf(m)?.trackId === tr.id && !lead.has(getContent().getModule(m)?.categoryId.slice(0, 7) ?? '')).length;
-    }
-    return out;
-  }, [uni]);
-  const firstTitle = path.coursesOf('universitet')[0]?.titleSv ?? 'Grundkursen';
+  const options = path.focusablePaths();
   const save = async () => {
-    await updateSettings({ focusTrack: choice });
-    toast(choice ? `Inriktning: ${uni.tracks.find((t) => t.id === choice)?.titleSv}` : 'Ingen inriktning');
+    await updateSettings({ focusPath: choice, focusPathSince: choice ? Date.now() : null });
+    toast(choice ? `Fokus: ${options.find((p) => p.id === choice)?.titleSv}` : 'Inget fokus');
     onClose();
   };
   return (
-    <BottomSheet title="Inriktning" onClose={onClose}>
+    <BottomSheet title="Fokus" onClose={onClose}>
       <div className="stack focus-sheet">
-        <p className="small" style={{ margin: 0 }}>Välj ämnet du ska läsa. Det får hälften av universitetsdagarna och kommer tillbaka var fjärde dag. De andra ämnena fortsätter i lugnare takt, och Studiesvenska behåller sina dagar.</p>
-        <Ja as="p" className="xsmall muted" text="{大学|だいがく}で{学|まな}ぶ{分野|ぶんや}を{選|えら}ぶと、{大学|だいがく}の{日|ひ}の{半分|はんぶん}がその{分野|ぶんや}になります。" />
-        <ul className="list" role="radiogroup" aria-label="Inriktning">
-          {[null, ...uni.tracks.map((t) => t.id)].map((t) => {
-            const title = t ? uni.tracks.find((x) => x.id === t)!.titleSv : 'Ingen inriktning';
-            const now = t && counts ? counts[`|${t}`] : undefined;
-            const after = t && counts ? counts[`${t}|${t}`] : undefined;
+        <p className="small" style={{ margin: 0 }}>Välj stigen du ska läsa. Den får två av tre universitetsdagar, och den tredje dagen kommer modulen som står på tur i den vanliga ordningen. Studiesvenska behåller sina dagar.</p>
+        <Ja as="p" className="xsmall muted" text="{選|えら}んだ{道|みち}が{大学|だいがく}の{日|ひ}の3{分|ぶん}の2になります。" />
+        <ul className="list" role="radiogroup" aria-label="Fokus">
+          {[null, ...options.map((p) => p.id)].map((t) => {
+            const sp = t ? options.find((x) => x.id === t)! : null;
             return (
               <li key={t ?? 'none'}>
                 <button className={`list-item focus-option ${choice === t ? 'selected' : ''}`} role="radio" aria-checked={choice === t} onClick={() => setChoice(t)}>
                   <span className={`radio-dot ${choice === t ? 'on' : ''}`} aria-hidden />
                   <span className="grow" style={{ textAlign: 'left' }}>
-                    <strong>{title}</strong>
-                    {t && now !== undefined && after !== undefined && <><br /><span className="xsmall muted">{firstTitle}: {after} moduler i ämnet i stället för {now}</span></>}
-                    {!t && <><br /><span className="xsmall muted">Alla sex ämnen turas om lika mycket</span></>}
+                    <strong>{sp ? sp.titleSv : 'Inget fokus'}</strong><br />
+                    <span className="xsmall muted">{sp ? `${sp.descriptionSv} ${fmt(path.modulesOfPath(sp.id).length)} moduler.` : 'Stigarna turas om i den vanliga ordningen'}</span>
                   </span>
                 </button>
               </li>
@@ -208,7 +226,7 @@ function FocusSheet({ path, current, onClose }: { path: TrackPath; current: stri
         </ul>
         {choice && (
           <p className="xsmall muted" style={{ margin: 0 }}>
-            Modulerna i ditt ämne kommer tidigare än deras texter är skrivna för. Ord som du inte har lärt dig än är streckade i texterna och har japansk förklaring. Det du redan har gjort är kvar, och du kan ändra inriktning när du vill.
+            Modulerna i stigen kommer tidigare än texterna räknade med. Ord som du inte har lärt dig än är streckade och har japansk förklaring, och modulen visar vilka moduler som är rekommenderade före den. Det du redan har gjort är kvar, och du kan byta fokus när du vill. Ett nytt fokus börjar mönstret om.
           </p>
         )}
         <button className="btn block" onClick={() => void save()} disabled={choice === current}>Spara</button>
@@ -222,35 +240,62 @@ const TRACK_PAGE = 6;
 /** A track: its modules in the order they come, six at a time, starting at the page with the next module. */
 export function TrackScreen({ system, track }: { system: SystemId; track: string }) {
   const path = useTrackPath();
-  const done = useDone();
-  const progress = useLiveQuery(async () => new Map((await getDb().moduleProgress.toArray()).map((p) => [p.moduleId, p] as [string, ModuleProgressRecord])), [], new Map<string, ModuleProgressRecord>());
-  const repo = getContent();
-  const mods = useMemo(() => (path ? path.modulesOfTrack(system, track).filter((id) => repo.getModule(id)) : []), [path, system, track, repo]);
-  const nextIndex = done ? mods.findIndex((id) => !done.has(id)) : -1;
-  const [page, setPage] = useState<number | null>(null);
-  if (!path || !done) return <p className="muted">Laddar …</p>;
+  if (!path) return <p className="muted">Laddar …</p>;
   const sys = path.systems.find((s) => s.id === system);
   const t = sys?.tracks.find((x) => x.id === track);
   if (!sys || !t) return <div className="stack"><p>Spåret finns inte.</p><a className="btn secondary" href={href({ name: 'explore' })}>Till Kurser</a></div>;
+  return <ModuleList path={path} back={sys.titleSv} onBack={() => navigate({ name: 'system', id: system })} title={t.titleSv} art={t.areas[0]!.area} ids={path.modulesOfTrack(system, track)} />;
+}
+
+/** Etapp 11: a path of Universitetssvenska – its courses (a trophy for each finished one) and its modules in order. */
+export function PathScreen({ id }: { id: string }) {
+  const path = useTrackPath();
+  const done = useDone();
+  const opened = useOpened();
+  const settings = useSettings();
+  if (!path || !done) return <p className="muted">Laddar …</p>;
+  const sp = path.studyPaths.find((p) => p.id === id);
+  if (!sp) return <div className="stack"><p>Stigen finns inte.</p><a className="btn secondary" href={href({ name: 'explore' })}>Till Kurser</a></div>;
+  const first = sp.members.find((m) => 'area' in m);
+  const ids = path.modulesOfPath(id);
+  const art = first && 'area' in first ? first.area : ids[0] ?? id;
+  return (
+    <ModuleList path={path} back="Universitetssvenska" onBack={() => navigate({ name: 'system', id: 'universitet' })} title={sp.titleSv} art={art} ids={ids} className={`path-${id}`}
+      intro={<>
+        <p className="small muted" style={{ margin: 0 }}>{sp.descriptionSv}{settings.focusPath === id ? ' ★ I fokus: två av tre universitetsdagar.' : ''}</p>
+        {sp.courses !== false && <CourseRow path={path} systemId="universitet" pathId={id} done={done} opened={opened} />}
+      </>} />
+  );
+}
+
+function ModuleList({ path, back, onBack, title, art, ids, intro, className }: { path: TrackPath; back: string; onBack: () => void; title: string; art: string; ids: readonly string[]; intro?: React.ReactNode; className?: string }) {
+  const done = useDone();
+  const progress = useLiveQuery(async () => new Map((await getDb().moduleProgress.toArray()).map((p) => [p.moduleId, p] as [string, ModuleProgressRecord])), [], new Map<string, ModuleProgressRecord>());
+  const repo = getContent();
+  const mods = useMemo(() => ids.filter((id) => repo.getModule(id)), [ids, repo]);
+  const nextIndex = done ? mods.findIndex((id) => !done.has(id)) : -1;
+  const [page, setPage] = useState<number | null>(null);
+  if (!done) return <p className="muted">Laddar …</p>;
   const pages = Math.max(1, Math.ceil(mods.length / TRACK_PAGE));
   const p = page ?? Math.max(0, Math.floor(Math.max(0, nextIndex) / TRACK_PAGE));
   const visible = mods.slice(p * TRACK_PAGE, (p + 1) * TRACK_PAGE);
   const n = mods.filter((m) => done.has(m)).length;
   return (
-    <div className="stack">
-      <PageHeader title={sys.titleSv} onBack={() => navigate({ name: 'system', id: system })} />
+    <div className={`stack ${className ?? ''}`}>
+      <PageHeader title={back} onBack={onBack} />
       <header className="row" style={{ gap: 12 }}>
-        <Art id={t.areas[0]!.area} size={52} />
+        <Art id={art} size={52} />
         <div className="grow stack-xs">
-          <h1 style={{ margin: 0 }}>{t.titleSv}</h1>
-          <ProgressBar value={n} max={mods.length} label={`${t.titleSv}: ${n} av ${mods.length}`} />
+          <h1 style={{ margin: 0 }}>{title}</h1>
+          <ProgressBar value={n} max={mods.length} label={`${title}: ${n} av ${mods.length}`} />
           <span className="xsmall muted">{fmt(n)} av {fmt(mods.length)} moduler klara</span>
         </div>
       </header>
-      <ol className="list card" style={{ padding: '0 16px' }} aria-label="Moduler i spåret" start={p * TRACK_PAGE + 1}>
+      {intro}
+      <ol className="list card" style={{ padding: '0 16px' }} aria-label="Moduler" start={p * TRACK_PAGE + 1}>
         {visible.map((id, i) => {
           const m = repo.getModule(id)!;
-          const course = path.courseOf(id);
+          const course = path.pathCourseOf(id) ?? path.courseOf(id);
           const isNext = p * TRACK_PAGE + i === nextIndex;
           // 1.12 (etapp 9): a blandmodul that is not open yet (started ones stay open).
           const pr = progress.get(id);
