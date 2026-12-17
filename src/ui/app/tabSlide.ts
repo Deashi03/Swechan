@@ -30,8 +30,10 @@ const isTabRoot = (r: Route, i: number) => JSON.stringify(r) === JSON.stringify(
 const scrollOf = new Map<number, number>();
 /** The last page of each tab, so coming back to Kurser shows the module you were in. */
 const routeOf = new Map<number, Route>();
+/** 1.17.2: tabs that have been shown once. Their data is in memory, so the slide starts without waiting. */
+const seen = new Set<number>();
 
-type VT = { finished: Promise<void>; ready: Promise<void> };
+type VT = { finished: Promise<void>; ready: Promise<void>; updateCallbackDone?: Promise<void> };
 type DocVT = Document & { startViewTransition?: (cb: () => void | Promise<void>) => VT };
 
 /** The new page reads its data from the database first. Wait (at most `maxMs`) until it has, so the page
@@ -63,13 +65,20 @@ export function slideTo(current: Route, target: number): void {
   const route = routeOf.get(target) ?? TABS[target]!.route;
   const y = scrollOf.get(target) ?? 0;
   const go = () => { navigate(route, { viaTab: true }); window.scrollTo(0, y); };
+  const wait = !seen.has(target);
+  if (from >= 0) seen.add(from);
+  seen.add(target);
   const doc = document as DocVT;
   if (!doc.startViewTransition) { go(); return; }
   const html = document.documentElement;
   html.dataset.tabSlide = reduced() ? 'fade' : from < 0 || target > from ? 'left' : 'right';
   try {
-    const vt = doc.startViewTransition(async () => { flushSync(go); await settled(); window.scrollTo(0, y); });
-    vt.finished.finally(() => { delete html.dataset.tabSlide; });
+    const vt = doc.startViewTransition(async () => { flushSync(go); if (wait) { await settled(); window.scrollTo(0, y); } });
+    // 1.17.2: an aborted slide (the viewport changed size, another slide started) is not an error: the page has
+    // already changed. Catch every promise of the transition so nothing is left unhandled.
+    vt.ready.catch(() => {});
+    vt.updateCallbackDone?.catch(() => {});
+    vt.finished.catch(() => {}).finally(() => { delete html.dataset.tabSlide; });
   } catch {
     delete html.dataset.tabSlide;
     go();

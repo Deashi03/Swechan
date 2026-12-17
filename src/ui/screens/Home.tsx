@@ -12,7 +12,6 @@
  */
 import { useEffect, useMemo, useState } from 'react';
 import { getContent } from '../../content/repository';
-import { imageFor } from '../../content/images';
 import { now as clockNow } from '../../lib/clock';
 import { ensureDailySession, reviewLoad } from '../../daily/dailySession';
 import { computeForecast } from '../../stats/forecast';
@@ -39,7 +38,6 @@ import { Ja } from '../components/Ja';
 import { useDictionarySheet } from '../dictionary/DictionarySheet';
 import { Avatar } from '../avatar/Avatar';
 import { Art } from '../art/LazyArt';
-import { WordImage } from '../components/WordImage';
 import { UraraMenu } from '../home/UraraMenu';
 
 const MARK_SV = { completed: 'klar', frozen: 'skyddad av freeze', missed: 'missad', today: 'idag, inte klar än', 'today-done': 'idag, klar', future: 'kommande', 'before-start': 'före start' } as const;
@@ -150,7 +148,6 @@ export function Home() {
   // 1.17: what the cards show.
   const reviewLeft = Math.max(0, (day?.reviewTarget ?? 0) - (day?.reviewIndex ?? 0));
   const reviewMinutes = reviewLeft > 0 ? Math.max(1, Math.round((reviewLeft * (forecast?.secondsPerTask ?? 15)) / 60)) : 0;
-  const recWords = rec ? rec.words.map((w) => w.senseId).filter((sid) => !learnedSenses?.has(sid) && imageFor(sid)).slice(0, 10) : [];
 
   // 1.7 (etapp 4): the path – completed modules below, the recommended one in the middle, coming ones above.
   const partLabel = learnPartLabel(recProgress);
@@ -188,18 +185,26 @@ export function Home() {
     return () => clearTimeout(t);
   }, [today]);
 
+  const hour = now.getHours();
+  const hello = hour >= 3 && hour < 10 ? 'God morgon' : hour < 18 && hour >= 10 ? 'Hej' : 'God kväll';
   return (
-    <div className="stack">
-      <header className="row home-top" style={{ gap: 8 }}>
-        {/* 1.17 (punkt 10, D6): Urara's face – the picture that stood in the top left corner in 1.4.1 – opens her menu. */}
+    <div className="stack home">
+      {/* 1.17.2 (produktägaren, punkt 3): a calmer home screen. Urara and the day at the top, the two tasks of the
+          day, the week as one line, and Dagens ord. No word pictures before the module starts. */}
+      <header className="home-head">
+        {/* 1.17 (punkt 10, D6): Urara's face opens her menu (1.17.2: it slides out from this corner). */}
         <button type="button" className="urara-face" onClick={() => setMenuOpen(true)} aria-label="Uraras meny: Statistik, Kapitel och pokaler, Inställningar" aria-haspopup="dialog">
-          <Avatar name={moment?.name ?? 'urara'} size={64} play={moment?.play ?? false} always label={HOME_LABEL[moment?.name ?? 'urara'] ?? 'Urara'} />
+          <Avatar name={moment?.name ?? 'urara'} size={56} play={moment?.play ?? false} always label={HOME_LABEL[moment?.name ?? 'urara'] ?? 'Urara'} />
         </button>
+        <div className="home-hello" aria-live="polite">
+          <div className="xsmall muted home-date">{capitalize(DATE_FMT.format(now))}</div>
+          <h1 id="today-title" className="home-title">
+            {allDone ? <><span className="ok-dot"><Icon name="check" size={14} /></span> Dagen är klar</> : `${hello}!`}
+          </h1>
+        </div>
         {streak && (
           <span className="pill streak" aria-label={`Streak: ${streak.current} ${streak.current === 1 ? 'dag' : 'dagar'}`}><Icon name="flame" size={16} />{streak.current}</span>
         )}
-        {learnedSenses && <span className="pill">{learnedSenses.size} ord</span>}
-        <span className="grow" />
       </header>
       {menuOpen && <UraraMenu chapter={chapter} onClose={() => setMenuOpen(false)} />}
 
@@ -227,49 +232,14 @@ export function Home() {
         </section>
       )}
 
-      <div className="today-head" aria-live="polite">
-        <div className="xsmall muted" style={{ fontWeight: 800, letterSpacing: '0.08em' }}>{capitalize(DATE_FMT.format(now)).toUpperCase()}</div>
-        <h1 id="today-title" className="row" style={{ margin: 0, gap: 8, fontSize: 'var(--fs-lg)' }}>
-          {allDone ? <><span className="ok-dot"><Icon name="check" size={16} /></span> Dagen är klar</> : 'Dagens pass'}
-        </h1>
-        <div className="xsmall muted">
-          {allDone ? `Sviten är ${streak?.current ?? 0} ${streak?.current === 1 ? 'dag' : 'dagar'}. Resten är frivilligt.` : day?.noReviewMaterial ? 'I dag räknas dagen när modulen är klar.' : 'Repetitionen eller modulen räcker för dagen. Båda ger mest.'}
-        </div>
-      </div>
+      <div className="section-head home-section"><span>Dagens pass</span>{!allDone && <span className="xsmall muted">{day?.noReviewMaterial ? 'Modulen räcker i dag' : 'En av dem räcker'}</span>}</div>
 
-      {/* 1.17 (punkt 9): today's review, with the day's text after it. */}
-      <section className={`card today-card stack-sm${next?.route === reviewRoute || next?.route === textRoute ? ' up-next' : ''}`} aria-labelledby="review-title">
-        <div className="row" style={{ gap: 12 }}>
-          <span className={`icon-circle big ${reviewDone || day?.noReviewMaterial ? 'done' : ''}`} aria-hidden><Icon name={reviewDone || day?.noReviewMaterial ? 'check' : 'review'} size={22} /></span>
-          <span className="grow">
-            <h2 id="review-title" className="today-card-title">Dagens repetition</h2>
-            <span className="xsmall muted">
-              {!day ? 'Förbereds…' : day.noReviewMaterial ? 'Inga tidigare ord ännu. Repetitionen börjar när du har lärt dig dina första ord.'
-                : reviewDone ? `Klar · ${day?.reviewTarget ?? 0} ord`
-                : `${reviewLeft} ord kvar${reviewMinutes ? ` · ungefär ${reviewMinutes} min` : ''}`}
-            </span>
-          </span>
-        </div>
-        {reviewOpen && (
-          <button className={`btn block today-go${allDone ? ' secondary' : ''}`} onClick={() => navigate(reviewRoute)}>
-            <span className="today-go-main">{(day?.reviewIndex ?? 0) > 0 ? 'Fortsätt' : allDone ? 'Repetera också (frivilligt)' : 'Börja'}</span>
-          </button>
-        )}
-        {text && (
-          <div className="today-sub row" style={{ gap: 10 }}>
-            <span className={`ok-dot ${text.completedAt ? '' : 'todo'}`}>{text.completedAt && <Icon name="check" size={14} />}</span>
-            <span className="grow small">Dagens text · <span className="muted">{getContent().getModule(text.moduleId)?.titleSv} · {Object.keys(text.answers).length} av {text.questionIds.length} frågor</span></span>
-            {textOpen && <a className={`btn small ${reviewOpen ? 'secondary' : ''}`} href={href(textRoute)} aria-label={textLabel}>{text.index > 0 ? 'Fortsätt' : 'Läs'}</a>}
-          </div>
-        )}
-      </section>
-
-      {/* 1.17 (punkt 9): today's module – its picture, title, the new words as small pictures, and "Börja". */}
-      <section className={`card today-card stack-sm${next?.route === moduleRoute && moduleRoute ? ' up-next' : ''}`} aria-labelledby="module-title">
+      {/* 1.17 (punkt 9): today's module first – its picture, title and "Börja". */}
+      <section className={`card today-card${next?.route === moduleRoute && moduleRoute ? ' up-next' : ''}`} aria-labelledby="module-title">
         {moduleDone && doneModule ? (
           <>
-            <div className="row" style={{ gap: 12 }}>
-              <span className="today-art done"><Art id={doneModule.id} size={56} /><span className="path-check" aria-hidden><Icon name="check" size={14} /></span></span>
+            <div className="today-row">
+              <span className="today-art done"><Art id={doneModule.id} size={52} /><span className="path-check" aria-hidden><Icon name="check" size={14} /></span></span>
               <span className="grow">
                 <span className="xsmall muted today-kicker">Dagens modul är klar</span>
                 <h2 id="module-title" className="today-card-title">{doneModule.titleSv}</h2>
@@ -283,19 +253,14 @@ export function Home() {
           </>
         ) : rec ? (
           <>
-            <div className="row" style={{ gap: 12 }}>
-              <a className="today-art" href={href({ name: 'module', id: rec.id })} aria-label={`Om modulen ${rec.titleSv}`}><Art id={rec.id} size={56} /></a>
+            <div className="today-row">
+              <a className="today-art" href={href({ name: 'module', id: rec.id })} aria-label={`Om modulen ${rec.titleSv}`}><Art id={rec.id} size={52} /></a>
               <span className="grow">
                 <span className="xsmall muted today-kicker">{partDone ? 'Dagens ord är klara' : 'Dagens modul'}{recPlace?.systemTitle ? ` · ${recPlace.systemTitle}` : ''}</span>
                 <h2 id="module-title" className="today-card-title">{rec.titleSv}</h2>
                 <span className="xsmall muted">{newWordsOf(rec.id)} nya ord{partLabel ? ` · del ${partLabel.part} av ${partLabel.parts}` : ''}{waiting ? ' · nästa del i morgon' : ''}</span>
               </span>
             </div>
-            {recWords.length > 0 && (
-              <ul className="today-words" aria-label="Nya ord">
-                {recWords.map((sid) => <li key={sid}><WordImage senseId={sid} size={40} label="" /></li>)}
-              </ul>
-            )}
             {moduleRoute && !partDone && (
               <button className={`btn block today-go${next?.route === moduleRoute ? '' : ' secondary'}`} onClick={() => navigate(moduleRoute)}>
                 <span className="today-go-main">{recProgress ? 'Fortsätt' : 'Börja'}</span>
@@ -303,58 +268,66 @@ export function Home() {
             )}
           </>
         ) : <div className="small muted" id="module-title">Alla moduler är klara.</div>}
-        {tomorrow && <div className="xsmall muted" style={{ textAlign: 'center' }}>I morgon: {tomorrow}</div>}
       </section>
 
-      {!next && <div className="small muted" style={{ textAlign: 'center' }}>Allt för i dag är gjort. Vill du göra mer? Prova extra repetition under Repetition.</div>}
-
-      {load && load.debt > 0 && reviewDone && (
-        <div className={`card ${load.warn ? 'tint-warning' : ''} small row between`}>
-          <span><strong>{load.debt} förfallna ord</strong> ryms inte i dagens repetition.</span>
-          <a className="btn secondary small" href={href({ name: 'review' })}>Extra</a>
-        </div>
-      )}
-
-      {forecast && forecast.tomorrow.words + forecast.tomorrow.waiting > 0 && (
-        <a className="card clickable row" style={{ gap: 12, textDecoration: 'none', color: 'inherit' }} href={href({ name: 'stats' })} aria-label="Prognos för i morgon">
-          <span className="icon-circle"><Icon name="clock" size={18} /></span>
-          <span className="grow small">
-            <strong>I morgon väntar {forecast.tomorrow.words} {forecast.tomorrow.words === 1 ? 'ord' : 'ord'}</strong>, ungefär {forecast.tomorrow.minutes} min
-            {forecast.tomorrow.waiting > 0 && <><br /><span className="muted xsmall">{forecast.tomorrow.waiting} ord till får vänta till dagen efter.</span></>}
+      {/* 1.17 (punkt 9): today's review, with the day's text after it. */}
+      <section className={`card today-card${next?.route === reviewRoute || next?.route === textRoute ? ' up-next' : ''}`} aria-labelledby="review-title">
+        <div className="today-row">
+          <span className={`icon-circle big ${reviewDone || day?.noReviewMaterial ? 'done' : ''}`} aria-hidden><Icon name={reviewDone || day?.noReviewMaterial ? 'check' : 'review'} size={22} /></span>
+          <span className="grow">
+            <h2 id="review-title" className="today-card-title">Dagens repetition</h2>
+            <span className="xsmall muted">
+              {!day ? 'Förbereds…' : day.noReviewMaterial ? 'Börjar när du har lärt dig dina första ord.'
+                : reviewDone ? `Klar · ${day?.reviewTarget ?? 0} ord`
+                : `${reviewLeft} ord kvar${reviewMinutes ? ` · ungefär ${reviewMinutes} min` : ''}`}
+            </span>
           </span>
-          <Icon name="chevron" size={18} />
-        </a>
-      )}
-
-      <div>
-        <div className="section-head"><span>Veckan</span><a href={href({ name: 'stats' })}>Statistik</a></div>
-        {streak && today && (
-          <section className="card row between" aria-label="Veckans streak">
-            <div className="week" style={{ flex: 1, maxWidth: 250 }}>
-              {calendarDays(streak, weekOf(today), today, installDate ?? today).map((d) => (
-                <div key={d.date} className="day">
-                  <span className={`dot ${d.mark}`} aria-label={`${d.date}: ${MARK_SV[d.mark]}`}>{d.mark === 'frozen' ? <Icon name="snow" size={15} /> : d.mark === 'completed' || d.mark === 'today-done' ? <Icon name="check" size={15} /> : ''}</span>
-                  {weekdayShortSv(d.date)}
-                </div>
-              ))}
-            </div>
-            <div style={{ textAlign: 'right' }}>
-              <div className="row" style={{ gap: 4, justifyContent: 'flex-end', fontSize: 22, fontWeight: 800, lineHeight: 1, color: 'var(--c-streak)' }} aria-label={`Streak: ${streak.current} ${streak.current === 1 ? 'dag' : 'dagar'}`}><Icon name="flame" size={20} />{streak.current}</div>
-              <div className="xsmall muted row" style={{ gap: 3, justifyContent: 'flex-end' }}>{streak.current === 1 ? 'dag' : 'dagar'} · <Icon name="snow" size={12} label="Freezes" /> {streak.freezes}</div>
-            </div>
-          </section>
+        </div>
+        {reviewOpen && (
+          <button className={`btn block today-go${allDone || next?.route !== reviewRoute ? ' secondary' : ''}`} onClick={() => navigate(reviewRoute)}>
+            <span className="today-go-main">{(day?.reviewIndex ?? 0) > 0 ? 'Fortsätt' : allDone ? 'Repetera också (frivilligt)' : 'Börja'}</span>
+          </button>
         )}
-      </div>
+        {text && (
+          <div className="today-sub row" style={{ gap: 10 }}>
+            <span className={`ok-dot ${text.completedAt ? '' : 'todo'}`}>{text.completedAt && <Icon name="check" size={14} />}</span>
+            <span className="grow small">Dagens text · <span className="muted">{getContent().getModule(text.moduleId)?.titleSv} · {Object.keys(text.answers).length} av {text.questionIds.length} frågor</span></span>
+            {textOpen && <a className={`btn small ${reviewOpen ? 'secondary' : ''}`} href={href(textRoute)} aria-label={textLabel}>{text.index > 0 ? 'Fortsätt' : 'Läs'}</a>}
+          </div>
+        )}
+        {load && load.debt > 0 && reviewDone && (
+          <div className="today-sub row between small">
+            <span><strong>{load.debt} förfallna ord</strong> <span className="muted">ryms inte i dagens repetition.</span></span>
+            <a className="btn secondary small" href={href({ name: 'review' })}>Extra</a>
+          </div>
+        )}
+      </section>
+
+      {tomorrow && <div className="xsmall muted home-tomorrow">I morgon: {tomorrow}</div>}
 
       {wotd && (
-        <button className="card clickable word-of-day" style={{ display: "flex", alignItems: "center", gap: 12 }} onClick={() => dict.open({ senseId: wotd.sense.id })}>
-          <span className="flag-mini" aria-hidden />
+        <button className="card clickable word-of-day" onClick={() => dict.open({ senseId: wotd.sense.id })} aria-label={`Dagens ord: ${wotd.entry.lemma}`}>
           <span className="grow">
-            <strong>Dagens svenska ord: {wotd.entry.lemma}</strong><br />
+            <span className="xsmall muted today-kicker">Dagens ord</span>
+            <strong className="wotd-lemma">{wotd.entry.lemma}</strong>
             <Ja text={wotd.sense.ja} className="small ja-gloss" />
           </span>
           <Icon name="chevron" size={18} />
         </button>
+      )}
+
+      {streak && today && (
+        <a className="card clickable home-week" href={href({ name: 'stats' })} aria-label={`Veckans streak: ${streak.current} ${streak.current === 1 ? 'dag' : 'dagar'}. Statistik`}>
+          <div className="week">
+            {calendarDays(streak, weekOf(today), today, installDate ?? today).map((d) => (
+              <div key={d.date} className="day">
+                <span className={`dot ${d.mark}`} aria-label={`${d.date}: ${MARK_SV[d.mark]}`}>{d.mark === 'frozen' ? <Icon name="snow" size={13} /> : d.mark === 'completed' || d.mark === 'today-done' ? <Icon name="check" size={13} /> : ''}</span>
+                {weekdayShortSv(d.date)}
+              </div>
+            ))}
+          </div>
+          <Icon name="chevron" size={18} />
+        </a>
       )}
     </div>
   );

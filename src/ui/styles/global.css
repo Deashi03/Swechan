@@ -128,14 +128,14 @@ html.no-furigana rt { display: none; }
 /* Tab bar */
 .tabbar {
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; view-transition-name: tabbar;
-  background: rgba(255, 255, 255, 0.97); background: color-mix(in srgb, var(--c-surface) 97%, transparent); backdrop-filter: blur(10px);
+  background: var(--c-surface); /* 1.17.2: opaque, no backdrop-filter – iOS redrew the blur on every frame of a scroll */
   border-top: 1px solid var(--c-border);
   padding-bottom: env(safe-area-inset-bottom);
 }
 .tabbar nav { max-width: var(--content-max); margin: 0 auto; display: grid; grid-template-columns: repeat(4, 1fr); height: var(--tabbar-h); }
 .tabbar a {
   display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
-  color: var(--c-text-faint); text-decoration: none; font-size: var(--fs-xs); font-weight: var(--fw-medium);
+  color: var(--c-text-faint); text-decoration: none; font-size: var(--fs-xs); font-weight: var(--fw-medium); touch-action: manipulation; -webkit-tap-highlight-color: transparent;
 }
 .tabbar a[aria-current='page'] { color: var(--c-primary); }
 
@@ -358,9 +358,9 @@ span.xsmall.muted, span.small.muted, span.xsmall.faint { display: inline-block; 
    between them, and the tab bar stays still. The curve is a critically damped spring (x = 1 − (1 + ωt)·e^(−ωt), ωT = 8.4), sampled
    into linear() so it is the same every time. */
 :root { --spring: linear(0, 0.067, 0.2057, 0.3589, 0.5005, 0.6204, 0.7168, 0.7917, 0.8486, 0.8909, 0.922, 0.9446, 0.9609, 0.9725, 0.9808, 0.9866, 0.9907, 0.9935, 0.9955, 0.9969, 1); }
-html[data-tab-slide]::view-transition-group(root) { animation-duration: 0.32s; }
+html[data-tab-slide]::view-transition-group(root) { animation-duration: 0.22s; }
 html[data-tab-slide]::view-transition-old(root), html[data-tab-slide]::view-transition-new(root) {
-  animation-duration: 0.32s; animation-timing-function: var(--spring); animation-fill-mode: both; mix-blend-mode: normal;
+  animation-duration: 0.22s; animation-timing-function: var(--spring); animation-fill-mode: both; mix-blend-mode: normal;
 }
 html[data-tab-slide='left']::view-transition-old(root) { animation-name: tab-out-left; }
 html[data-tab-slide='left']::view-transition-new(root) { animation-name: tab-in-right; }
@@ -839,9 +839,14 @@ html.reduce-motion .module-menu > * { animation: none; }
 .word-list-row .word-thumb .word-image { border-radius: 10px; }
 
 /* 1.17.1 (S1, S2): the stig is part of the page. The page scrolls it, so there is no scroller inside the scroller
-   that traps the finger; overflow: clip keeps the rounded corners without making the panel a scroll container,
-   so the system labels stay at the top of the screen. */
-.path-panel.page { overflow: clip; }
+   that traps the finger. No clipping on the panel: iOS Safari left a stig tens of thousands of pixels tall with
+   clipped rounded corners blank (the background still has its rounded corners). */
+.path-panel.page { overflow: visible; background: var(--path-ground); isolation: isolate; }
+/* 1.17.2: the sky is a gradient of at most 400 px at the top; the rest of a stig tens of thousands of pixels
+   tall is one plain colour, so there is no huge gradient for iOS to paint. */
+.path-panel.page::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 400px; border-radius: inherit; background: linear-gradient(180deg, var(--path-sky), var(--path-ground)); pointer-events: none; z-index: -1; }
+/* 1.17.2: the word pictures on a stig are still pictures (no animation while the page scrolls). */
+.path-node svg, .path-node svg * { animation: none !important; }
 .path-panel.page .path-scroll { height: auto; overflow: visible; overscroll-behavior: auto; }
 .path-panel.page .path-sides { top: env(safe-area-inset-top); }
 .kurser-seg { align-self: start; }
@@ -850,3 +855,47 @@ html.reduce-motion .module-menu > * { animation: none; }
 .stig-column:has(> .path-panel.page) { display: flex; flex-direction: column; }
 .stig-column > .path-panel.page { flex: 1; display: flex; flex-direction: column; }
 .stig-column > .path-panel.page > .path-scroll { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; }
+/* 1.17.1: the Universitet tabs on an opaque band at the top of the screen, so the stigar pass under it. */
+.uni-tabs-bar { position: sticky; top: env(safe-area-inset-top); z-index: 5; margin: 0 calc(-1 * var(--sp-4)); padding: 6px var(--sp-4) 8px; background: var(--c-bg); }
+.uni-tabs-bar .uni-tabs { position: static; }
+.path-panel.placeholder { height: 520px; }
+/* 1.17.2 (punkt 4): Urara's menu slides out from the top left corner, where her face is. */
+.drawer-backdrop { position: fixed; inset: 0; background: var(--c-overlay); z-index: 40; animation: fade-in 0.2s ease-out both; }
+.drawer {
+  position: fixed; top: 0; left: 0; bottom: 0; z-index: 41; width: min(88vw, 360px); display: flex; flex-direction: column;
+  background: var(--c-bg); border-radius: 0 var(--r-xl) var(--r-xl) 0; box-shadow: var(--shadow-md); outline: none;
+  padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
+  transform-origin: top left; animation: drawer-in 0.28s cubic-bezier(0.22, 1, 0.36, 1) both; touch-action: pan-y;
+}
+.drawer-head { display: flex; align-items: center; gap: var(--sp-2); padding: var(--sp-4) var(--sp-4) var(--sp-2); }
+.drawer-body { overflow-y: auto; padding: 0 var(--sp-4) var(--sp-6); -webkit-overflow-scrolling: touch; overscroll-behavior: contain; }
+@keyframes drawer-in { from { transform: translateX(-100%) scale(0.96); opacity: 0.6; } to { transform: none; opacity: 1; } }
+@keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { html:not(.full-motion) .drawer, html:not(.full-motion) .drawer-backdrop { animation: none; } }
+html.reduce-motion .drawer, html.reduce-motion .drawer-backdrop { animation: none; }
+/* 1.17.2 (punkt 3): the calmer home screen. */
+.home { gap: var(--sp-3); }
+.home-head { display: flex; align-items: center; gap: 12px; padding-bottom: var(--sp-1); }
+.home-head .urara-face { width: 56px; height: 56px; }
+.home-hello { flex: 1; min-width: 0; display: grid; gap: 2px; }
+.home-date { font-weight: 700; }
+.home-title { margin: 0; font-size: var(--fs-lg); display: flex; align-items: center; gap: 8px; }
+.home-head .pill { display: inline-flex; align-items: center; gap: 4px; padding: 6px 12px; border-radius: 999px; background: var(--c-surface); border: 1px solid var(--c-border); font-weight: 800; font-size: var(--fs-sm); }
+.home-head .pill.streak { color: var(--c-streak); }
+.home-section { margin-top: var(--sp-2); align-items: baseline; }
+.today-card { display: grid; gap: var(--sp-3); padding: var(--sp-4); }
+.today-row { display: flex; align-items: center; gap: 14px; }
+.today-row .today-art { width: 58px; height: 58px; }
+.today-row .grow { display: grid; gap: 2px; min-width: 0; }
+.today-card.up-next { border-width: 2px; }
+.home-tomorrow { text-align: center; }
+.home .word-of-day { display: flex; align-items: center; gap: 12px; text-align: left; margin-top: var(--sp-2); }
+.home .word-of-day .grow { display: grid; gap: 2px; }
+.wotd-lemma { font-size: var(--fs-lg); line-height: 1.2; }
+.home a.home-week { display: flex; align-items: center; gap: 12px; text-decoration: none; color: inherit; padding: 12px 16px; }
+.home a.home-week .week { flex: 1; min-width: 0; max-width: none; }
+.home a.home-week > svg { flex: none; }
+/* 1.17.2: Universitet shows one page at a time (no animation: a moving page as tall as a stig would be one huge
+   layer for iOS to paint). */
+.uni-pages { touch-action: pan-y; }
+.uni-pages .uni-page { padding: 0; }

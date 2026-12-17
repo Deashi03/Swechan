@@ -274,16 +274,17 @@ describe('etapp 11: screens', () => {
     expect(parseHash(href(r))).toEqual(r);
   });
 
-  it('1.16: Universitet shows STEM, Humaniora and Samhälle side by side with their stigar; choosing a focus saves it with the time', async () => {
+  it('1.16, 1.17.2: Universitet shows STEM, Humaniora and Samhälle, one stig each; choosing a focus saves it with the time', async () => {
     await setupTestEnv();
     render(<SystemScreen id="universitet" />);
     await screen.findByText(/Fokus:/);
     const tabs = screen.getByRole('tablist', { name: 'Stigar' }).querySelectorAll('[role="tab"]');
     expect([...tabs].map((t) => t.textContent)).toEqual(['STEM', 'Humaniora', 'Samhälle']);
-    const cols = screen.getByRole('list', { name: 'Stigar i STEM' }).querySelectorAll('.stig-column-title');
-    expect([...cols].map((c) => c.textContent)).toEqual(['Naturvetenskap', 'Matematik', 'Teknik & data']);
-    // 1.17 (D3): every column is a stig of its own that can be scrolled, not a picture with "Öppna stigen".
-    expect(screen.getByRole('region', { name: 'Stigen Naturvetenskap' })).toBeTruthy();
+    // 1.17.2 (produktägaren): three stigar and no further division – no columns, no courses.
+    expect(document.querySelector('.stig-columns')).toBeNull();
+    expect(screen.queryByRole('list', { name: 'Kurser' })).toBeNull();
+    const stig = await screen.findByRole('region', { name: 'Stigen' });
+    expect(stig.querySelectorAll('.path-step.next')).toHaveLength(1);
     expect(screen.queryByText(/Öppna stigen/)).toBeNull();
     fireEvent.click(screen.getByText(/Fokus:/));
     expect(screen.queryByRole('radio', { name: /Grundsvenska/ })).toBeNull();
@@ -294,14 +295,13 @@ describe('etapp 11: screens', () => {
     await screen.findAllByText('★ Fokus');
   });
 
-  it('1.16: a path opens the university view on its page with its courses; a stig inside it is drawn', async () => {
+  it('1.16, 1.17.2: a path opens the university view on its page; an old link to a stig inside it opens the whole path', async () => {
     await setupTestEnv();
     const { unmount } = render(<PathScreen id="stem" />);
     await screen.findByRole('tab', { name: 'STEM', selected: true });
-    expect(screen.getByRole('list', { name: 'Kurser' }).textContent).toContain('Grundkurs i STEM');
     unmount();
     render(<PathScreen id="stem" section="matematik" />);
-    await screen.findByRole('heading', { name: 'Matematik' });
+    await screen.findByRole('tab', { name: 'STEM', selected: true });
     const stig = await screen.findByRole('region', { name: 'Stigen' });
     expect(stig.querySelectorAll('.path-step').length).toBeGreaterThan(5);
     expect(stig.querySelectorAll('.path-step.next')).toHaveLength(1);

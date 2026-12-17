@@ -181,6 +181,17 @@ async function toDay(d, { greet = false } = {}) {
   await page.reload();
 }
 /** 1.17 (del 2): the home screen's cards. */
+// 1.17.2: nothing painted in Kurser is taller than 4 000 px (iOS Safari leaves such surfaces blank and flickers).
+async function tallSurfaces(where) {
+  const tall = await page.evaluate(() => [...document.querySelectorAll('main *, .screen *')].filter((el) => {
+    const r = el.getBoundingClientRect();
+    if (r.height <= 4000) return false;
+    const cs = getComputedStyle(el);
+    const paints = el instanceof SVGSVGElement || cs.backgroundImage !== 'none' || (cs.backgroundColor !== 'rgba(0, 0, 0, 0)' && cs.backgroundColor !== 'transparent' && !el.classList.contains('path-panel')) || cs.overflow !== 'visible' || cs.filter !== 'none';
+    return paints;
+  }).map((el) => `${el.tagName.toLowerCase()}.${[...el.classList].join('.')} ${Math.round(el.getBoundingClientRect().height)}`));
+  assert(tall.length === 0, `1.17.2: nothing painted in ${where} is taller than 4 000 px (${tall.slice(0, 4).join(', ') || 'none'})`);
+}
 // 1.17.1: Kurser shows the stigar first; the topics and Min kö are one tap away.
 const toTopics = () => page.getByRole('button', { name: 'Ämnen och Min kö' }).click();
 const homeReady = () => page.getByRole('heading', { name: 'Dagens repetition' }).waitFor();
@@ -277,7 +288,7 @@ try {
 
   // 3–4: home with streak + two tasks ------------------------------------
   await homeReady();
-  assert(await visible(page.getByText('Inga tidigare ord ännu')), 'day 1: no review material → review counts as done');
+  assert(await visible(page.getByText('Börjar när du har lärt dig dina första ord.')), 'day 1: no review material → review counts as done');
   assert(await visible(page.getByLabel(/Streak: 0 dagar/)), 'streak starts at 0');
   await shot('02-home-day1');
   // 1.17 (del 2, punkt 9): the home screen is the day's routine – no stig; Urara's face opens her menu.
@@ -316,6 +327,21 @@ try {
     await page.waitForTimeout(250);
     const firstSeen = await page.evaluate(() => { const el = document.querySelector('.path-step:first-child'); const r = el?.getBoundingClientRect(); return !!r && r.bottom > 0 && r.top < window.innerHeight; });
     assert(firstSeen, '1.17.1: the bottom of the page shows the first module of the stig');
+    await tallSurfaces('Kurser');
+    // 1.17.2: the stig is drawn again seldom – count the changes to the page while scrolling 4 000 px.
+    const changes = await page.evaluate(async () => {
+      window.scrollTo(0, Math.floor(document.documentElement.scrollHeight / 2));
+      await new Promise((r) => setTimeout(r, 300));
+      let n = 0;
+      const mo = new MutationObserver((l) => { for (const m of l) n += m.addedNodes.length + m.removedNodes.length; });
+      mo.observe(document.querySelector('.path-canvas'), { childList: true, subtree: true });
+      for (let i = 0; i < 100; i++) { window.scrollBy(0, -40); await new Promise((r) => requestAnimationFrame(() => r(0))); }
+      await new Promise((r) => setTimeout(r, 300));
+      mo.disconnect();
+      return n;
+    });
+    log(`stig scroll: ${changes} nodes added or removed per 4 000 px (${Math.round(changes / 4)} per 1 000 px)`);
+    assert(changes / 4 < 120, `1.17.2: scrolling 1 000 px changes few nodes on the stig (${Math.round(changes / 4)})`);
     // 1.17.1: smooth scrolling. With the CPU slowed down four times, a frame takes under 20 ms (median).
     const cdp = await context.newCDPSession(page);
     await cdp.send('Emulation.setCPUThrottlingRate', { rate: 4 });
@@ -394,16 +420,18 @@ try {
     await page.getByRole('button', { name: 'Tillbaka' }).click();
     assert(await visible(page.getByRole('heading', { name: 'Kurser', level: 1 })), '1.16: Kurser → Universitet → tillbaka leads to Kurser');
     await page.locator('a.system-bar.universitet').click();
-    assert(await visible(page.getByRole('list', { name: 'Stigar i STEM' })), '1.16: STEM shows its stigar side by side');
-    assert(await visible(page.getByRole('region', { name: 'Stigen Naturvetenskap' }).getByRole('button', { name: /nästa på stigen$/ })), '1.17 (D3): a column is a stig of its own with its next module');
+    // 1.17.2: three stigar in Universitet, one per tab, with no further division.
+    const uniStig = page.locator('#uni-page-stem').getByRole('region', { name: 'Stigen' });
+    assert(await visible(uniStig.getByRole('button', { name: /nästa på stigen$/ })), '1.17.2: STEM is one stig with its next module');
+    assert((await page.locator('.stig-columns').count()) === 0, '1.17.2: no columns inside STEM');
     await page.waitForTimeout(300);
-    await shot('07c-university-columns');
+    await shot('07c-university-stig');
+    await tallSurfaces('Universitet');
     await page.getByRole('tab', { name: /Samhälle/ }).click();
-    await page.getByRole('link', { name: /^Samhällsvetenskap: .*Visa stigen på hela skärmen$/ }).click();
-    assert(await visible(page.getByRole('heading', { name: 'Samhällsvetenskap' })), '1.16: a stig inside Samhälle opens as a drawn stig');
-    assert(await visible(page.getByRole('region', { name: 'Stigen' }).getByRole('button', { name: /nästa på stigen$/ })), '1.16: the drawn stig marks the next module');
-    await page.getByRole('button', { name: 'Tillbaka' }).click();
-    assert(await visible(page.getByRole('tab', { name: /Samhälle/, selected: true })), '1.16: back from a stig returns to the same page of the university view');
+    await page.waitForTimeout(600);
+    assert((await page.locator('.uni-page').count()) === 1 && (await page.locator('#uni-page-samhalle').count()) === 1, '1.17.2: the Samhälle tab shows its page alone');
+    assert(await visible(page.locator('#uni-page-samhalle').getByRole('region', { name: 'Stigen' }).getByRole('button', { name: /nästa på stigen$/ })), '1.17.2: Samhälle is one stig with its next module');
+    await shot('07d-university-samhalle');
     await page.getByRole('button', { name: 'Tillbaka' }).click();
     await page.getByRole('heading', { name: 'Kurser', level: 1 }).waitFor();
     await page.getByRole('button', { name: /^Grundsvenska: / }).click();
@@ -488,7 +516,7 @@ try {
   await click('Spara');
   assert(await visible(page.getByText('★ Fokus').first()), 'the focus path is marked');
   await page.goto(`${BASE}#/courses/universitet/stig/stem`);
-  assert(await visible(page.getByRole('list', { name: 'Kurser' })), 'a path shows its courses');
+  assert(await visible(page.getByRole('tab', { name: /STEM/, selected: true })) && (await page.getByRole('list', { name: 'Kurser' }).count()) === 0, '1.17.2: a path opens its one stig, without courses');
   await page.goto(`${BASE}#/module/m.kvantmekanikens-grundideer`);
   assert(await visible(page.getByText('Utanför ordningen').first()), 'a module far ahead says it is outside the order');
   assert(await visible(page.getByText('Rekommenderad före denna').first()), 'and lists the modules recommended before it');
