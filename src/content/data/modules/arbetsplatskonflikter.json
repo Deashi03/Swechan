@@ -1,18 +1,21 @@
 {
  "id": "m.arbetsplatskonflikter",
  "contentVersion": 6,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-17",
  "titleSv": "Arbetsplatskonflikter",
  "titleJa": "{職場|しょくば}の{対立|たいりつ}",
- "descriptionSv": "Här lär du dig att tala om problem mellan människor på jobbet. Du kan skilja på konflikt, mobbning, trakasserier och diskriminering och vet vem du kan vända dig till för att få hjälp.",
- "descriptionJa": "{職場|しょくば}での{人間関係|にんげんかんけい}の{問題|もんだい}について{話|はな}せるようになります。{対立|たいりつ}、いじめ、{嫌|いや}がらせ、{差別|さべつ}を{区別|くべつ}し、{助|たす}けを{求|もと}めるときに{誰|だれ}に{相談|そうだん}すればよいかがわかるようになります。",
+ "descriptionSv": "Lär dig berätta om problem med kollegor och förstå vem du kan vända dig till, och vad du gör när du blir sjuk av stress.",
+ "descriptionJa": "{同僚|どうりょう}との{問題|もんだい}について{話|はな}し、{誰|だれ}に{相談|そうだん}できるか、ストレスで{体調|たいちょう}を{崩|くず}したときにどうするかがわかるようになります。",
  "categoryId": "R03-A03-T02",
  "tags": [
   "arbete",
-  "konflikter"
+  "konflikt",
+  "arbetsmiljö"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.hushallets-ekonomi-i-balans"
+ ],
  "related": [],
  "recommendedOrder": 1500.7152,
  "words": [
@@ -58,101 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Problem på avdelningen",
+  "titleSv": "Det blev för mycket",
   "paragraphs": [
-   "Elsa arbetar på en stor avdelning på ett företag i Göteborg. Tidigare var arbetsklimatet gott, men efter en omorganisation har det blivit dålig stämning. Det finns en konflikt mellan två grupper, och osämjan märks på varje möte.",
-   "Chefen pratar om samarbetssvårigheter, men Elsa tycker att det är värre än så. Det finns mycket skvaller, och en ny kollega, Nils, blir ofta utfryst. Ingen sätter sig bredvid honom i lunchrummet. Elsa tror att det är mobbning, eller kränkande särbehandling, som det kallas i reglerna.",
-   "En dag säger en annan kollega något elakt om Nils ursprung. Det är inte bara mobbning, det är trakasserier. Nils känner sig också orättvist behandlad när han inte får samma uppgifter som de andra. Han undrar om det är diskriminering.",
-   "Elsa uppmuntrar Nils att vända sig till personalavdelningen. Hon föreslår också att han pratar med det fackliga ombudet, eftersom Nils är med i en fackförening. Ombudet följer med Nils till ett möte med chefen. Enligt lagen måste arbetsgivaren utreda vad som har hänt.",
-   "Efter mötet får alla chefer gå en kurs i konflikthantering. Avdelningen tar också hjälp av en medlare för att lösa konflikten mellan grupperna. Det tar tid, men stämningen blir bättre med tiden. Nu har arbetsplatsen en plan för likabehandling."
+   "Maria har arbetat på ett lager i fem år. Förut var arbetsklimatet gott, men sedan en ny kollega kom har det blivit sämre.",
+   "Den nya kollegan skämtar ofta om Marias ursprung och säger elaka saker när chefen inte hör. Några andra skrattar med. Ibland får Maria inte veta när det är möten.",
+   "En morgon orkar Maria inte gå till jobbet. Hon sjukanmäler sig och går till vårdcentralen. Läkaren säger att hon är mycket stressad, och Maria blir sjukskriven i tre veckor. Hon får ett sjukintyg som hon skickar till arbetsgivaren.",
+   "Maria är med i facket, så hon ringer det fackliga ombudet på lagret. – Det du berättar låter som trakasserier och kränkande särbehandling, säger han. Det är inte bara samarbetssvårigheter. Arbetsgivaren måste göra något.",
+   "Tillsammans går de till personalavdelningen. Efter det får chefen gå en kurs i konflikthantering, och den nya kollegan får ett allvarligt samtal. När Maria kommer tillbaka känns det lite bättre."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "När började stämningen på avdelningen bli dålig?",
+    "focus": "detail",
+    "promptSv": "När blev arbetsklimatet sämre?",
     "options": [
-     "När Nils fick ett nytt jobb",
-     "När chefen gick en kurs",
-     "Efter en lång semester",
-     "Efter en omorganisation"
+     "När Maria blev sjuk",
+     "När en ny kollega kom",
+     "När lagret fick en ny chef",
+     "När Maria gick med i facket"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Efter en omorganisation har det blivit dålig stämning.",
-    "explanationJa": "{組織再編|そしきさいへん}の{後|あと}です。"
+    "correctIndex": 1,
+    "explanationSv": "Förut var arbetsklimatet gott, men sedan en ny kollega kom har det blivit sämre.",
+    "explanationJa": "{新|あたら}しい{同僚|どうりょう}が{来|き}てから、{職場|しょくば}の{雰囲気|ふんいき}が{悪|わる}くなりました。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad händer med Nils i lunchrummet?",
-    "options": [
-     "Ingen sätter sig bredvid honom",
-     "Alla skrattar med honom",
-     "Han äter alltid ensam med chefen",
-     "Han får mycket beröm"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Ingen sätter sig bredvid honom i lunchrummet.",
-    "explanationJa": "{誰|だれ}も{彼|かれ}の{隣|となり}に{座|すわ}りません。"
+    "focus": "usage",
+    "statementSv": "Maria säger till jobbet att hon är sjuk.",
+    "correct": true,
+    "explanationSv": "Hon sjukanmäler sig och går till vårdcentralen.",
+    "explanationJa": "マリアは{職場|しょくば}に{病欠|びょうけつ}の{連絡|れんらく}をしてから、{診療所|しんりょうじょ}へ{行|い}きます。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "usage",
-    "promptSv": "Varför säger texten att de elaka orden är trakasserier?",
+    "focus": "detail",
+    "promptSv": "Vad skickar Maria till arbetsgivaren?",
     "options": [
-     "De handlar om Nils ursprung",
-     "De är ett skämt mellan vänner",
-     "De kommer från chefen",
-     "De gäller arbetstiderna"
+     "Ett brev från facket",
+     "En plan mot trakasserier",
+     "Ett sjukintyg",
+     "Ett mejl till kollegan"
     ],
-    "correctIndex": 0,
-    "explanationSv": "En dag säger en annan kollega något elakt om Nils ursprung. Det är inte bara mobbning, det är trakasserier.",
-    "explanationJa": "{出身|しゅっしん}についての{意地悪|いじわる}な{発言|はつげん}だからです。"
+    "correctIndex": 2,
+    "explanationSv": "Hon får ett sjukintyg som hon skickar till arbetsgivaren.",
+    "explanationJa": "マリアは{病気|びょうき}の{証明書|しょうめいしょ}を{雇用主|こようぬし}に{送|おく}ります。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Det fackliga ombudet följer med Nils till mötet med chefen.",
-    "correct": true,
-    "explanationSv": "Ombudet följer med Nils till ett möte med chefen.",
-    "explanationJa": "{組合|くみあい}の{代表|だいひょう}がいっしょに{行|い}きます。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q5",
     "focus": "inference",
-    "statementSv": "Konflikten blir löst på en gång.",
+    "statementSv": "Det fackliga ombudet tycker att problemet är Marias eget fel.",
     "correct": false,
-    "explanationSv": "Det tar tid, men stämningen blir bättre med tiden.",
-    "explanationJa": "{解決|かいけつ}には{時間|じかん}がかかります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Diskrimineringslagen har sju diskrimineringsgrunder. En arbetsgivare som får veta att en arbetstagare anser sig ha blivit utsatt för trakasserier i arbetet måste utreda det och göra det som behövs för att stoppa dem. Diskrimineringsombudsmannen (DO) har tillsyn.",
-    "source": "Diskrimineringslagen (2008:567), 1 kap. 1 § och 2 kap. 3 §",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "explanationSv": "Arbetsgivaren måste göra något.",
+    "explanationJa": "{組合|くみあい}の{代表|だいひょう}は、これは{嫌|いや}がらせであり、{雇用主|こようぬし}が{対応|たいおう}しなければならないと{言|い}っています。"
    },
    {
-    "text": "Arbetsgivaren ska klargöra att kränkande särbehandling inte accepteras och ha rutiner för hur den ska hanteras.",
-    "source": "Arbetsmiljöverkets föreskrifter om organisatorisk och social arbetsmiljö (AFS 2023:2)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "kind": "choice",
+    "id": "q5",
+    "focus": "detail",
+    "promptSv": "Vad händer efter mötet med personalavdelningen?",
+    "options": [
+     "Maria får ett nytt jobb.",
+     "Den nya kollegan blir sjukskriven.",
+     "Chefen går en kurs i konflikthantering.",
+     "Maria lämnar facket."
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Efter det får chefen gå en kurs i konflikthantering, och den nya kollegan får ett allvarligt samtal.",
+    "explanationJa": "{人事部|じんじぶ}との{話|はな}し{合|あ}いの{後|あと}、{上司|じょうし}は{対立|たいりつ}への{対処|たいしょ}の{講座|こうざ}を{受|う}けます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om konflikter och problem på en arbetsplats.",
+  "scenarioSv": "Du pratar med en kollega om hur man har det på jobbet.",
   "discussionPoints": [
-   "Vad gör ett arbetsklimat gott eller dåligt?",
-   "Vem kan man vända sig till om man har problem på jobbet?",
-   "Hur skulle du göra om en kollega blev utfryst?",
-   "Vad tycker du är viktigt i konflikthantering?"
+   "Vad gör ett gott arbetsklimat för dig?",
+   "Vem skulle du prata med om du hade problem med en kollega?",
+   "Vad tycker du att en chef ska göra när det finns en konflikt?",
+   "Hur sjukanmäler man sig i Sverige och i Japan?"
   ]
  },
  "standard": 2
