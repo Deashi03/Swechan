@@ -1,17 +1,21 @@
 {
  "id": "m.kuvert-och-frimarken",
  "contentVersion": 4,
- "updatedAt": "2026-12-02",
+ "updatedAt": "2026-12-17",
  "titleSv": "Kuvert och frimärken",
  "titleJa": "{封筒|ふうとう}と{切手|きって}",
- "descriptionSv": "Lär dig välja kuvert, sätta på frimärken och betala porto, så att ditt brev kommer fram.",
- "descriptionJa": "{封筒|ふうとう}を{選|えら}び、{切手|きって}を{貼|は}って{郵便|ゆうびん}{料金|りょうきん}を{払|はら}い、{手紙|てがみ}がきちんと{届|とど}くようにする{方法|ほうほう}を{学|まな}びます。",
+ "descriptionSv": "Lär dig berätta hur du gör i ordning och skickar ett brev, och fråga vad det kostar.",
+ "descriptionJa": "{手紙|てがみ}を{準備|じゅんび}して{送|おく}る{手順|てじゅん}を{話|はな}し、{料金|りょうきん}をたずねられるようになります。",
  "categoryId": "R01-A05-T05",
  "tags": [
-  "post"
+  "vardag",
+  "post",
+  "brev"
  ],
- "level": "A2",
- "prerequisites": [],
+ "level": "B1",
+ "prerequisites": [
+  "m.vaxel-och-aterbetalning"
+ ],
  "related": [],
  "recommendedOrder": 500.6272,
  "words": [
@@ -57,96 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Frimärken och kuvert",
+  "titleSv": "Ett brev till Kyoto",
   "paragraphs": [
-   "Mia ska skicka ett nytt brev till Yui. Hon skriver på fint brevpapper och lägger det i ett kuvert. Fakturor kommer ofta i fönsterkuvert, men Mia vill ha ett vackert kuvert.",
-   "Hon skickar också en liten bok. Den lägger hon i ett vadderat kuvert, så att den inte går sönder. Sedan förseglar hon båda kuverten.",
-   "Mia behöver frimärken. Erik har ett frimärksark i lådan. ”Klistra på frimärket uppe till höger”, säger han.",
-   "Portot till Japan är dyrare än inom Sverige. Mia väger brevet på en brevvåg. Det har övervikt, så hon behöver två frimärken.",
-   "Erik använder hellre en portokod. Han köper den i en app och skriver koden på kuvertet. ”Alla brev måste vara frankerade”, säger han.",
-   "Till boken skriver Mia ut en adressetikett. Sedan går hon till postlådan."
+   "Eva har en gammal vän i Kyoto som heter Naoko. De träffades när de studerade i Lund för många år sedan. Nu fyller Naoko femtio, och Eva vill skicka ett riktigt brev i stället för ett mejl.",
+   "Hon köper fint brevpapper med blommor och skriver två sidor för hand. Hon lägger också i en liten bok om Skåne. Eftersom boken kan gå sönder väljer hon ett vadderat kuvert i stället för ett vanligt kuvert.",
+   "Hon förseglar kuvertet med lite extra tejp, så att det inte öppnas på vägen. Sedan skriver hon Naokos adress mitt på och sin egen adress på baksidan.",
+   "Hemma har hon ett frimärksark som hon köpte förra året, men hon vet inte om de räcker. Portot till Japan är högre än för brev inom Sverige, och ett tjockt kuvert kostar mer. Hon frågar i butiken där hon lämnar post. – Du behöver tre frimärken, säger mannen i kassan.",
+   "Eva klistrar på frimärkena uppe till höger på kuvertet. På bordet hemma ligger ett fönsterkuvert från banken som hon inte har öppnat. – Det kan vänta, tänker hon. I dag är det roligare att skicka post än att få den."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "detail",
-    "promptSv": "Vad lägger Mia boken i?",
+    "focus": "inference",
+    "promptSv": "Varför väljer Eva ett vadderat kuvert?",
     "options": [
-     "Ett fönsterkuvert",
-     "En kartong",
-     "Ett vadderat kuvert",
-     "En påse"
+     "Det är billigare.",
+     "Boken kan gå sönder.",
+     "Hon har inga andra kuvert.",
+     "Naoko vill ha det."
     ],
-    "correctIndex": 2,
-    "explanationSv": "Den lägger hon i ett vadderat kuvert, så att den inte går sönder.",
-    "explanationJa": "クッション{封筒|ふうとう}です。"
+    "correctIndex": 1,
+    "explanationSv": "Eftersom boken kan gå sönder väljer hon ett vadderat kuvert i stället för ett vanligt kuvert.",
+    "explanationJa": "{本|ほん}が{傷|いた}まないように、クッション{封筒|ふうとう}を{選|えら}びます。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Var ska frimärket sitta?",
+    "promptSv": "Hur förseglar Eva kuvertet?",
     "options": [
-     "Nere till vänster",
-     "På baksidan",
-     "Uppe till höger",
-     "I mitten"
+     "Med ett frimärke",
+     "Med lite extra tejp",
+     "Hon gör det inte.",
+     "Med lim"
     ],
-    "correctIndex": 2,
-    "explanationSv": "”Klistra på frimärket uppe till höger.”",
-    "explanationJa": "{右上|みぎうえ}です。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför behöver Mia två frimärken?",
-    "options": [
-     "Portot är gratis",
-     "Hon har två brev",
-     "Brevet har övervikt",
-     "Erik säger det"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Det har övervikt, så hon behöver två frimärken.",
-    "explanationJa": "{重量|じゅうりょう}オーバーだからです。"
+    "correctIndex": 1,
+    "explanationSv": "Hon förseglar kuvertet med lite extra tejp, så att det inte öppnas på vägen.",
+    "explanationJa": "エヴァは{途中|とちゅう}で{開|あ}かないように、テープを{多|おお}めに{使|つか}って{封|ふう}をします。"
    },
    {
     "kind": "truefalse",
-    "id": "q4",
+    "id": "q3",
     "focus": "detail",
-    "statementSv": "Erik köper en portokod i en app.",
-    "correct": true,
-    "explanationSv": "Han köper den i en app och skriver koden på kuvertet.",
-    "explanationJa": "アプリで{買|か}います。"
+    "statementSv": "Det kostar lika mycket att skicka brevet till Japan som inom Sverige.",
+    "correct": false,
+    "explanationSv": "Portot till Japan är högre än för brev inom Sverige, och ett tjockt kuvert kostar mer.",
+    "explanationJa": "{日本|にほん}{宛|あ}ての{郵便|ゆうびん}{料金|りょうきん}は、スウェーデン{国内|こくない}より{高|たか}いです。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "usage",
+    "promptSv": "Var sätter Eva frimärkena?",
+    "options": [
+     "Mitt på kuvertet",
+     "På baksidan",
+     "Uppe till höger",
+     "Nere till vänster"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Eva klistrar på frimärkena uppe till höger på kuvertet.",
+    "explanationJa": "エヴァは{切手|きって}を{封筒|ふうとう}の{右上|みぎうえ}に{貼|は}ります。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Man kan skicka ett brev utan frimärke eller portokod.",
-    "correct": false,
-    "explanationSv": "”Alla brev måste vara frankerade.”",
-    "explanationJa": "{切手|きって}か{料金|りょうきん}コードが{必要|ひつよう}です。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Ett brev till ett annat land kostar mer än ett brev inom Sverige (50 gram: 22 kronor inrikes, 44 kronor utrikes).",
-    "source": "PostNord, Postage rates for letters (postnord.se, privatpersoner)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "statementSv": "Fönsterkuvertet från banken är inte viktigt för Eva i dag.",
+    "correct": true,
+    "explanationSv": "– Det kan vänta, tänker hon.",
+    "explanationJa": "エヴァは{銀行|ぎんこう}からの{窓|まど}つき{封筒|ふうとう}を、{今日|きょう}は{開|あ}けなくていいと{思|おも}っています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om kuvert och frimärken: hur man frankerar ett brev i Sverige och Japan och vad det kostar.",
+  "scenarioSv": "Ni pratar om att skriva och skicka brev.",
   "discussionPoints": [
-   "Har du frimärken hemma?",
-   "Vet du vad portot är för ett brev inom Sverige?",
-   "Har du använt en portokod?",
-   "Hur ser japanska frimärken ut?"
+   "När skrev du ett brev för hand senast?",
+   "Vad skickar du hellre: ett brev, ett kort eller ett mejl? Varför?",
+   "Var sätter man frimärket i Japan?",
+   "Vad får du mest av i brevlådan i dag?"
   ]
  },
  "standard": 2
