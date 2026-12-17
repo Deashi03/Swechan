@@ -32,7 +32,7 @@ describe('1.17 del 2: startsidan', () => {
     expect(screen.queryByRole('link', { name: 'Inställningar' })).toBeNull();
     fireEvent.click(screen.getByRole('button', { name: /^Uraras meny/ }));
     const menu = await screen.findByRole('list', { name: 'Uraras meny' });
-    expect([...menu.querySelectorAll('strong')].map((s) => s.textContent)).toEqual(['Statistik', 'Kapitel och pokaler', 'Inställningar']);
+    expect([...menu.querySelectorAll('strong')].map((s) => s.textContent)).toEqual(['Mina listor', 'Statistik', 'Kapitel och pokaler', 'Inställningar']);
     expect(screen.getByRole('img', { name: 'Uraras profilbild' })).toBeTruthy();
   });
 

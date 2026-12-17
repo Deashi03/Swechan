@@ -19,7 +19,8 @@ function useAddable(senseIds: string[]): Set<string> {
   }, [key], new Set<string>());
 }
 
-export function SearchResults({ hits, onOpen }: { hits: DictionaryHit[]; onOpen: (entryId: string, senseId?: string) => void }) {
+/** 1.17 (del 3): with `selected`, a tap chooses the word (its matched sense) instead of opening it. */
+export function SearchResults({ hits, onOpen, selected, onToggle }: { hits: DictionaryHit[]; onOpen: (entryId: string, senseId?: string) => void; selected?: string[]; onToggle?: (senseId: string) => void }) {
   const repo = getContent();
   const seen = new Set<string>();
   const rows = hits.filter((h) => { const k = h.senseId ?? h.entryId; if (seen.has(h.entryId)) return false; seen.add(h.entryId); return !!k; });
@@ -33,7 +34,8 @@ export function SearchResults({ hits, onOpen }: { hits: DictionaryHit[]; onOpen:
         const sense = (h.senseId && repo.getLex(h.senseId)?.sense) || e.senses[0]!;
         return (
           <li key={h.entryId} className="hit-row">
-            <button className="list-item" onClick={() => onOpen(h.entryId, h.senseId)}>
+            <button className="list-item" aria-pressed={selected ? selected.includes(sense.id) : undefined} onClick={() => (selected && onToggle ? onToggle(sense.id) : onOpen(h.entryId, h.senseId))}>
+              {selected && <span className={`pick-mark${selected.includes(sense.id) ? ' on' : ''}`} aria-hidden>{selected.includes(sense.id) && <Icon name="check" size={14} />}</span>}
               <span className="grow">
                 <strong>{e.lemma}</strong> <span className="xsmall muted">{posSv(e.pos)}</span>
                 {h.kind === 'form' && <span className="xsmall faint"> ← {h.matchedKey}</span>}
@@ -41,9 +43,9 @@ export function SearchResults({ hits, onOpen }: { hits: DictionaryHit[]; onOpen:
                 <Ja text={sense.ja} className="small ja-gloss" />
                 {e.senses.length > 1 && <span className="xsmall faint"> (+{e.senses.length - 1} betydelse{e.senses.length > 2 ? 'r' : ''})</span>}
               </span>
-              <Icon name="chevron" size={18} />
+              {!selected && <Icon name="chevron" size={18} />}
             </button>
-            {addable.has(sense.id) && (
+            {!selected && addable.has(sense.id) && (
               <button type="button" className="icon-btn" aria-label={`Lägg till ${e.lemma} i repetitionen`} onClick={async () => { await queueForLearning(sense.id); toast(`”${e.lemma}” introduceras först och kommer sedan i repetitionen`); }}>
                 <Icon name="plus" size={18} />
               </button>

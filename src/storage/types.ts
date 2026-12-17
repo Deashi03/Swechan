@@ -236,6 +236,17 @@ export type SavedWordRecord = {
   learnedAt?: number;
 };
 
+/** 1.17 (del 3, punkt 12): a word list the learner saved from the dictionary ("Mina listor"). */
+export type WordListRecord = {
+  id: string;
+  name: string;
+  /** Senses in the order they were chosen. */
+  senseIds: string[];
+  createdAt: number;
+  updatedAt: number;
+  lastPracticedAt?: number;
+};
+
 export type DayMark = 'completed' | 'frozen';
 
 export type StreakState = {
@@ -289,4 +300,5 @@ export type PlacementResult = {
 };
 
 export type MetaKey = 'settings' | 'streak' | 'placement' | 'installDate' | 'restorePoint' | 'personalLearn' | 'onboarded' | 'appVersion' | 'dev' | 'resetNotice' | 'pronunciations' | 'acceptedAnswers'
-  /** 1.5 */ | 'lastBackupAt' | 'moduleQueue' | 'excludedWords' | 'errorReports' | 'recentLookups';
+  /** 1.5 */ | 'lastBackupAt' | 'moduleQueue' | 'excludedWords' | 'errorReports' | 'recentLookups'
+  /** 1.17 (del 3) */ | 'wordPractice';

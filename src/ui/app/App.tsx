@@ -12,6 +12,8 @@ import { Home } from '../screens/Home';
 import { ModuleLearnScreen } from '../screens/ModuleSteps';
 import { ModuleOverview } from '../screens/ModuleOverview';
 import { PersonalLearnScreen } from '../screens/PersonalLearn';
+import { WordPracticeScreen } from '../screens/WordPractice';
+import { ListScreen, ListsScreen } from '../screens/MyLists';
 import { GreetingScreen, PlacementScreen, WelcomeScreen } from '../screens/Placement';
 import { greetingDue, markGreeted } from '../avatar/greeting';
 import { ReadStep } from '../screens/ReadStep';
@@ -43,6 +45,9 @@ function Screen({ route }: { route: Route }) {
     case 'reviewSession': return <ReviewSession key={route.mode} mode={route.mode} />;
     case 'textReview': return <TextReviewScreen />;
     case 'personalLearn': return <PersonalLearnScreen />;
+    case 'wordPractice': return <WordPracticeScreen />;
+    case 'lists': return <ListsScreen />;
+    case 'list': return <ListScreen key={route.id} id={route.id} />;
     case 'pairDrill': return <PairDrillScreen key={`${route.a}|${route.b}`} a={route.a} b={route.b} />;
     case 'dictionary': return <DictionaryScreen key={`${route.entryId}${route.tab}`} entryId={route.entryId} tab={route.tab} />;
     case 'settings': return <SettingsScreen />;

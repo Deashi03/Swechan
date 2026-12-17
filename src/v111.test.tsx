@@ -140,7 +140,7 @@ describe('etapp 8: opening rewards (storage)', () => {
     old.backupVersion = 4;
     delete old.data.rewards;
     const m = migrateBackup(old) as typeof b;
-    expect(m.backupVersion).toBe(6); // migrated all the way (etapp 11: v6)
+    expect(m.backupVersion).toBe(DATA_VERSION); // migrated all the way
     expect(m.data.rewards.map((r) => [r.id, r.seeded])).toEqual([['chapter:1', true]]);
     expect((await importBackup(JSON.stringify(old))).ok).toBe(true);
     expect(await getPendingRewards(null)).toEqual([]);
