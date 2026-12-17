@@ -8,7 +8,7 @@
  * exchange (a building with a board of arrows), the state (parliament with flag) and an older figure
  * for pension. Amounts and ages are digits only; a grey version is the contrast.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, waGrow, waIn, waSway, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, waGrow, waIn, waSway, moving, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, T, arm, globe } from './people';
 import { P as F, type Mood, greyed } from './blindFix';
@@ -225,7 +225,7 @@ export const BANKING_MOTIFS: Record<string, Svg> = {
   'bank.inkomstpension': all(flagSE(4, 4, 0.8), briefcase(18, 34, 0.8), bill(44, 34, 0.7), bill(44, 26, 0.7), bill(44, 18, 0.7), arrow(62, 26, 76, 26, C.green, 2), g('translate(0 -54)', elder(102, 'laugh', 0.42)), column(84, 58, 26, 12), line('M4 62 L116 62', C.grey2, 1.4, '3 3'), greyed(briefcase(18, 86, 0.8), bill(44, 86, 0.7), arrow(62, 86, 76, 86, C.green, 2), column(84, 108, 8, 12), elder(102, 'smile', 0.36))),
   'bank.premiepension': all(bill(24, 30, 1.4), path('M42 21 L48 21 L48 39 L42 39 Z', HL, C.ink, 1.2), curveArrow('M46 44 C50 56 52 60 54 64', 54, 64, 80, HL, 2), fund(56, 82, 0.9, fundShares(3)), arrow(80, 84, 90, 84, C.green, 2), elder(104, 'smile', 0.6), ground),
   'bank.privat-pensionssparande': all(...[0, 1, 2].map((i) => rect(10 + i * 34, 58, 30, 50, i === 2 ? '#e2f2dc' : 'rgba(200,200,200,0.4)', 2, C.ink, 1.3)), greyed(flagSE(15, 66, 1), mini(59, 80, 1)), jar(93, 84, 0.6, 0.6), ring(93, 82, 20), rect(6, 50, 104, 8, C.grey, 2, C.ink, 1.4), g('translate(0 -62)', elder(56, 'smile', 0.42))),
-  'bank.pensionsspara': all(fig(20, C.orange, 'smile', { h: 0.82 }), reach(20, 0.82, 1, 42, 60), coin(46, 58, 5), jar(62, 86, 0.8, 0.5), line('M76 86 L90 86', C.grey, 1.6, '3 2'), elder(104, 'smile', 0.82, C.orange), arrow(30, 16, 90, 16, C.grey, 1.6), ground),
+  'bank.pensionsspara': all(fig(20, C.orange, 'smile', { h: 0.82 }), reach(20, 0.82, 1, 42, 60), moving('bank-pensionsspara', '0%,30%{transform:translate(0,0);opacity:1}75%{transform:translate(16px,24px);opacity:0}76%{transform:translate(0,0);opacity:0}100%{transform:translate(0,0);opacity:1}', { dur: 2.8 }, coin(46, 58, 5)), jar(62, 86, 0.8, 0.5), line('M76 86 L90 86', C.grey, 1.6, '3 2'), elder(104, 'smile', 0.82, C.orange), waIn('bank-pensionsspara-pil', -12, 0, arrow(30, 16, 90, 16, C.grey, 1.6)), ground),
   'bank.pensionskapital': all(jar(46, 74, 1.6, 0.9), elder(98, 'laugh', 0.76), sparkle(26, 22, 5), ground),
   'bank.pensionsprognos': all(screenL(46, 82, 1.5, all(line('M-16 -6 L-2 -12', C.navy, 1.6), line('M-2 -12 L14 -20', C.navy, 1.6, '2 2'), q(14, -10, 8))), think(96, 0.6, -1, 26, 18, (cx, cy) => all(stack(cx - 4, cy + 6, 3, 5), q(cx + 7, cy, 9))), fig(100, C.orange, 'calm', { h: 0.6 }), ground),
   'bank.riktålder': all(line('M8 30 L112 30', C.ink, 2), ...[20, 40, 60, 80, 100].map((x, i) => all(line(`M${x} 26 L${x} 34`, C.ink, 1.6), i < 4 ? T(x, 48, String([27, 37, 47, 57][i]), 9, C.grey) : '')), rect(86, 18, 28, 36, 'none', 3, HL, 2.4), T(100, 48, '67', 12, HL), fig(30, C.orange, 'calm', { h: 0.4 }), briefcase(40, 102, 0.5), elder(100, 'laugh', 0.4), arrow(52, 96, 84, 96, HL, 2)),

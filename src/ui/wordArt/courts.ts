@@ -9,7 +9,7 @@
  * The three court levels are drawn as courthouses growing larger on three steps. No words in the
  * pictures; numerals and § only where they count or number things.
  */
-import { C, all, arrow, circle, ellipse, g, heart, line, path, rect, star, waIn, waPulse, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, heart, line, path, rect, star, waIn, waPulse, waSway, waBob, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, T, arm } from './people';
 import { P as F, type Mood, greyed } from './blindFix';
@@ -219,7 +219,7 @@ export const COURT_MOTIFS: Record<string, Svg> = {
 
   // ── 1437 Bevisvärdering ──
   'domst.bevisning': all(ellipse(60, 64, 50, 40, 'rgba(242,193,78,0.16)', HL, 2), doc(36, 50, 0.8), photo(70, 42, 1.1), fprint(40, 86, 1.1), ebag(80, 82, 1.1, knife(0, 2, 0.9, 30)), mobile(58, 70, 0.8)),
-  'domst.bevisvärdering': all(scales(60, 60, 2.2, -10), photo(25, 54, 0.8), fprint(98, 66, 0.7), mag(92, 26, 1)),
+  'domst.bevisvärdering': all(waSway('domst-bevisvardering', 4, scales(60, 60, 2.2, -10)), photo(25, 54, 0.8), fprint(98, 66, 0.7), waBob('domst-bevisvardering-2', 3, mag(92, 26, 1))),
   'domst.fri-bevisprövning': all(greyed(lawBook(20, 30, 0.6)), cross(20, 30, 1.4), scales(66, 46, 1.4), doc(30, 92, 0.6), photo(58, 96, 0.7), fprint(86, 96, 0.7), mobile(108, 94, 0.6), ground),
   'domst.bevisvärde': all(...[[24, 0.9, photo(24, 100, 0.8)], [60, 0.55, doc(60, 100, 0.5)], [96, 0.2, say(96, 100, 18, 12, 88, 108, q(96, 100, 8))]].map(([x, v, ic]) => all(rect((x as number) - 8, 88 - 70 * (v as number), 16, 70 * (v as number), (v as number) > 0.5 ? HL : C.grey2, 1, C.ink, 1.2), ic as Svg)), line('M8 88 L112 88', C.ink, 1.4)),
   'domst.bevisbörda': all(rect(6, 46, 28, 26, C.tan, 2, C.ink, 1.6), doc(14, 59, 0.36), fprint(26, 59, 0.5), fig(44, PROS, 'frown', { h: 0.86 }), reach(44, 0.86, -1, 30, 56), drops(60, 30), fig(92, DEFN, 'calm', { h: 0.8 }), ground),
