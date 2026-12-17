@@ -1,18 +1,21 @@
 {
- "id": "m.v3-212",
- "contentVersion": 5,
- "updatedAt": "2026-12-13",
- "titleSv": "Anställningsformer (utkast)",
- "titleJa": "{雇用形態|こようけいたい}",
- "descriptionSv": "Lär dig skillnaden mellan olika sorters anställning, till exempel tillsvidare, på prov, vikariat och timanställning, och hur man talar om heltid, deltid och inhyrd personal.",
- "descriptionJa": "{期間|きかん}の{定|さだ}めのない{雇用|こよう}、{試用期間|しようきかん}、{代替雇用|だいたいこよう}、{時給|じきゅう}での{雇用|こよう}など、さまざまな{雇用形態|こようけいたい}の{違|ちが}いと、フルタイム、パートタイム、{派遣|はけん}スタッフについての{話|はな}し{方|かた}を{学|まな}びます。",
+ "id": "m.olika-sorters-anstallningar",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Olika sorters anställningar",
+ "titleJa": "いろいろな{雇用形態|こようけいたい}",
+ "descriptionSv": "Lär dig förstå vilka sorters anställningar som finns i Sverige och vad de betyder för hur länge och hur mycket du arbetar.",
+ "descriptionJa": "スウェーデンにどんな{雇用|こよう}の{種類|しゅるい}があるか、そしてそれが{働|はたら}く{期間|きかん}や{時間|じかん}にとってどんな{意味|いみ}を{持|も}つかがわかるようになります。",
  "categoryId": "R03-A03-T03",
  "tags": [
+  "vardag",
   "arbete",
   "anställning"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.att-lamna-ett-jobb"
+ ],
  "related": [],
  "recommendedOrder": 1500.6211999999998,
  "words": [
@@ -64,7 +67,7 @@
    "Anna har arbetat där i femton år och har en tillsvidareanställning. Många säger att hon har en fast anställning. Hon har ett starkt anställningsskydd och jobbar heltid. Simon började i januari på en provanställning. En provanställning får vara högst sex månader. Om ingen säger något innan den slutar, blir den en tillsvidareanställning.",
    "Maria har ett vikariat. Hon är vikarie för en sjuksköterska som är föräldraledig i ett år, så hennes anställning är tidsbegränsad. Johan är student och har en visstidsanställning som sommarjobb. Han är också timanställd och jobbar några kvällar när det behövs.",
    "Lisa jobbar deltid. Hennes sysselsättningsgrad är 80 procent, eftersom hon vill ha mer tid med sina barn. På fredagarna är hon ledig.",
-   "Ibland räcker inte personalen till. Då hyr vårdcentralen in en läkare från ett bemanningsföretag. Den inhyrda läkaren är anställd av bemanningsföretaget, inte av vårdcentralen. I våras tog vårdcentralen också in en konsult som hjälpte till med ett nytt system i datorerna."
+   "Ibland räcker inte personalen till. Då hyr vårdcentralen in en läkare från ett bemanningsföretag. Läkaren som de hyr in är anställd av bemanningsföretaget, inte av vårdcentralen."
   ],
   "questions": [
    {
@@ -76,7 +79,7 @@
      "Tillsvidareanställning",
      "Vikariat",
      "Provanställning",
-     "Inhyrd från ett bemanningsföretag"
+     "Hon jobbar via ett bemanningsföretag"
     ],
     "correctIndex": 0,
     "explanationSv": "Anna har arbetat där i femton år och har en tillsvidareanställning.",
@@ -100,26 +103,26 @@
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
+    "focus": "usage",
     "promptSv": "Varför är Marias anställning tidsbegränsad?",
     "options": [
-     "Hon är vikarie för någon som är föräldraledig",
-     "Hon är student",
-     "Hon jobbar deltid",
-     "Hon är inhyrd"
+     "Hon är vikarie för någon som är föräldraledig.",
+     "Hon är student.",
+     "Hon jobbar deltid.",
+     "Hon jobbar via ett bemanningsföretag."
     ],
     "correctIndex": 0,
     "explanationSv": "Hon är vikarie för en sjuksköterska som är föräldraledig i ett år, så hennes anställning är tidsbegränsad.",
-    "explanationJa": "{育児休業中|いくじきゅうぎょうちゅう}の{看護師|かんごし}の{代|か}わりだからです。"
+    "explanationJa": "{育児休業中|いくじきゅうぎょうちゅう}の{看護師|かんごし}の{代|か}わりに{働|はたら}いているからです。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Den inhyrda läkaren är anställd av vårdcentralen.",
+    "statementSv": "Läkaren som vårdcentralen hyr in är anställd av vårdcentralen.",
     "correct": false,
-    "explanationSv": "Den inhyrda läkaren är anställd av bemanningsföretaget, inte av vårdcentralen.",
-    "explanationJa": "{雇用主|こようぬし}は{人材派遣会社|じんざいはけんがいしゃ}です。"
+    "explanationSv": "Läkaren som de hyr in är anställd av bemanningsföretaget, inte av vårdcentralen.",
+    "explanationJa": "その{医師|いし}の{雇用主|こようぬし}は{人材派遣会社|じんざいはけんがいしゃ}です。"
    },
    {
     "kind": "truefalse",
@@ -127,27 +130,15 @@
     "focus": "inference",
     "statementSv": "Lisa arbetar färre timmar än Anna.",
     "correct": true,
-    "explanationSv": "Anna … jobbar heltid. … Lisa jobbar deltid. Hennes sysselsättningsgrad är 80 procent …",
-    "explanationJa": "アンナはフルタイム、リサは80パーセントで{働|はたら}いています。"
+    "explanationSv": "Hennes sysselsättningsgrad är 80 procent, eftersom hon vill ha mer tid med sina barn.",
+    "explanationJa": "アンナはフルタイムで、リサは80パーセントで{働|はたら}いています。"
    }
   ],
   "factSources": [
    {
-    "text": "Huvudregeln är att en anställning gäller tills vidare. Tidsbegränsade anställningar är bland annat särskild visstidsanställning och vikariat. En provanställning får vara högst sex månader och blir en tillsvidareanställning om den inte avbryts i tid.",
-    "source": "Lagen (1982:80) om anställningsskydd 4–6 §§, i lydelse från 1 oktober 2022",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Den ordinarie arbetstiden får vara högst 40 timmar i veckan.",
-    "source": "Arbetstidslagen (1982:673) 5 §",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Den som hyrs ut av ett bemanningsföretag är anställd av bemanningsföretaget.",
-    "source": "Lagen (2012:854) om uthyrning av arbetstagare",
-    "checked": "2026-12-02",
+    "text": "Tillsvidareanställning är huvudregeln; en provanställning får vara högst sex månader och övergår annars i en tillsvidareanställning.",
+    "source": "Lagen (1982:80) om anställningsskydd 4 och 6 §§",
+    "checked": "2026-12-17",
     "recheck": "årligen"
    }
   ]
