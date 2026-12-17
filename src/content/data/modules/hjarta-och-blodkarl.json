@@ -1,18 +1,21 @@
 {
  "id": "m.hjarta-och-blodkarl",
  "contentVersion": 6,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-17",
  "titleSv": "Hjärta och blodkärl",
  "titleJa": "{心臓|しんぞう}と{血管|けっかん}",
- "descriptionSv": "Lär dig hur hjärtat och blodkärlen fungerar och hur man pratar om vanliga hjärtsjukdomar och behandlingar.",
- "descriptionJa": "{心臓|しんぞう}と{血管|けっかん}のしくみ、そしてよくある{心臓|しんぞう}の{病気|びょうき}や{治療|ちりょう}について{話|はな}せるようになります。",
+ "descriptionSv": "Lär dig prata om hjärtat och blodkärlen, förstå vad läkaren säger om vanliga sjukdomar i hjärtat och njurarna och berätta om att donera.",
+ "descriptionJa": "{心臓|しんぞう}と{血管|けっかん}について{話|はな}し、{心臓|しんぞう}や{腎臓|じんぞう}のよくある{病気|びょうき}について{医師|いし}の{説明|せつめい}を{理解|りかい}し、{臓器提供|ぞうきていきょう}について{話|はな}せるようになります。",
  "categoryId": "R02-A01-T03",
  "tags": [
-  "kropp",
-  "organ"
+  "hälsa",
+  "kroppen",
+  "vård"
  ],
- "level": "A2",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.andningens-forlopp"
+ ],
  "related": [],
  "recommendedOrder": 700.6235,
  "words": [
@@ -58,108 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Hjärtat – en pump",
+  "titleSv": "Pappas hjärta",
   "paragraphs": [
-   "I biologin lär sig Meis klass om hjärtat. Läraren visar en bild.",
-   "– Hjärtat har fyra rum: två förmak högst upp och två kammare längst ner. Hjärtklaffarna gör att blodet bara går åt ett håll.",
-   "– Från vänster kammare går blodet ut i aortan, den största pulsådern. Sedan går det ut i allt mindre blodkärl. Venerna för blodet tillbaka. Ett annat ord för blodkärl är åder.",
-   "– Hjärtat gör ungefär 100 000 hjärtslag om dagen. Själva hjärtat får blod genom kranskärlen.",
-   "– Om en blodpropp stoppar blodet i ett kranskärl får man en hjärtinfarkt. I vardagen säger man hjärtattack. Åderförkalkning ökar risken.",
-   "Mei tänker på sin morfar. Han har en pacemaker som hjälper hans hjärta att slå jämnt."
+   "En söndag i mars fick Simons pappa Lars ont i bröstet. Smärtan gick ut i vänster arm. – Jag tror att jag har en hjärtattack, sa han. Simon ringde 112 direkt.",
+   "På sjukhuset förklarade läkaren att det var en hjärtinfarkt. En blodpropp hade stoppat blodet i ett av hjärtats blodkärl. – Det var bra att ni ringde så snabbt, sa hon. Då blir skadan på hjärtat mindre.",
+   "Läkaren berättade också att Lars hade åderförkalkning. Hans blodkärl hade blivit trånga och hårda efter många år med cigaretter och mycket fet mat. Dessutom slog hjärtat ibland för långsamt, så han fick en pacemaker.",
+   "Simon satt länge vid pappans säng. Han tittade på de blå ådrorna på pappans händer och tänkte på sin moster Eva. Hon har njursvikt och väntar på en ny njure. Simon har funderat på att donera en njure till henne.",
+   "Nu är Lars hemma igen. Han har slutat röka och går en promenad varje dag. Sjuksköterskan har sagt att han ska dricka lagom mycket, så att vätskebalansen blir bra. – Jag har fått en ny chans, säger han."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur många rum har hjärtat?",
+    "promptSv": "Vad gjorde Simon när pappan fick ont i bröstet?",
     "options": [
-     "Två",
-     "Fyra",
-     "Tre",
-     "Sex"
+     "Han körde pappan till vårdcentralen.",
+     "Han gav pappan vatten.",
+     "Han ringde 112 direkt.",
+     "Han väntade till nästa dag."
     ],
-    "correctIndex": 1,
-    "explanationSv": "Hjärtat har fyra rum.",
-    "explanationJa": "{四|よっ}つです。"
+    "correctIndex": 2,
+    "explanationSv": "Simon ringde 112 direkt.",
+    "explanationJa": "シモンはすぐに112{番|ばん}に{電話|でんわ}しました。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad gör hjärtklaffarna?",
+    "focus": "usage",
+    "promptSv": "Vad hade hänt i pappans hjärta?",
     "options": [
-     "Pumpar blodet",
-     "Gör att blodet bara går åt ett håll",
-     "För blodet tillbaka",
-     "Ger hjärtat syre"
+     "Hjärtat hade blivit större.",
+     "En blodpropp hade stoppat blodet i ett blodkärl.",
+     "Pappan hade fått en ny njure.",
+     "Ett blodkärl hade blivit längre."
     ],
     "correctIndex": 1,
-    "explanationSv": "Hjärtklaffarna gör att blodet bara går åt ett håll.",
-    "explanationJa": "{血|ち}を{一方向|いっぽうこう}に{流|なが}します。"
+    "explanationSv": "En blodpropp hade stoppat blodet i ett av hjärtats blodkärl.",
+    "explanationJa": "{血栓|けっせん}が{心臓|しんぞう}の{血管|けっかん}の{一|ひと}つで{血|ち}の{流|なが}れを{止|と}めていました。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "Aortan är den minsta pulsådern.",
-    "correct": false,
-    "explanationSv": "… aortan, den största pulsådern.",
-    "explanationJa": "いちばん{大|おお}きい{動脈|どうみゃく}です。"
-   },
-   {
-    "kind": "choice",
-    "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vad kan orsaka en hjärtinfarkt?",
-    "options": [
-     "En ny hjärtklaff",
-     "En pacemaker",
-     "För många hjärtslag",
-     "En blodpropp i ett kranskärl"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Om en blodpropp stoppar blodet i ett kranskärl får man en hjärtinfarkt.",
-    "explanationJa": "{冠動脈|かんどうみゃく}の{血栓|けっせん}です。"
+    "statementSv": "Lars fick en pacemaker eftersom hjärtat ibland slog för långsamt.",
+    "correct": true,
+    "explanationSv": "Dessutom slog hjärtat ibland för långsamt, så han fick en pacemaker.",
+    "explanationJa": "{心臓|しんぞう}がときどき{遅|おそ}く{打|う}つので、ペースメーカーを{入|い}れました。"
    },
    {
     "kind": "truefalse",
-    "id": "q5",
+    "id": "q4",
     "focus": "inference",
-    "statementSv": "Meis morfar har haft problem med hjärtat.",
-    "correct": true,
-    "explanationSv": "Han har en pacemaker som hjälper hans hjärta.",
-    "explanationJa": "そうです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Hjärtat har två förmak och två kammare, klaffarna gör att blodet går åt rätt håll, aortan är kroppens största pulsåder, venerna för blodet tillbaka till hjärtat och kranskärlen ger hjärtmuskeln näring och syre.",
-    "source": "1177: Hjärta och blodomlopp (Så fungerar kroppen)",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "statementSv": "Simons moster har redan fått en ny njure.",
+    "correct": false,
+    "explanationSv": "Hon har njursvikt och väntar på en ny njure.",
+    "explanationJa": "エヴァはまだ{新|あたら}しい{腎臓|じんぞう}を{待|ま}っています。"
    },
    {
-    "text": "Den vanligaste orsaken till hjärtinfarkt är att ett kranskärl blivit trångt av åderförfettning (åderförkalkning), där en blodpropp sedan bildas.",
-    "source": "1177: Hjärtinfarkt",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "I vila slår hjärtat 60–80 slag i minuten; omkring 70 slag i minuten blir ungefär 100 000 slag per dygn (70 × 60 × 24 ≈ 100 800).",
-    "source": "1177: Hjärta och blodomlopp (Så fungerar kroppen), omräknat per dygn",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "kind": "choice",
+    "id": "q5",
+    "focus": "detail",
+    "promptSv": "Vad har Lars ändrat efter sin hjärtinfarkt?",
+    "options": [
+     "Han har bytt jobb.",
+     "Han har flyttat till Simon.",
+     "Han har slutat röka och promenerar varje dag.",
+     "Han äter bara fet mat."
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Han har slutat röka och går en promenad varje dag.",
+    "explanationJa": "たばこをやめ、{毎日散歩|まいにちさんぽ}をしています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hjärtat och om hur man håller det friskt.",
+  "scenarioSv": "Ni pratar om hjärtat och om att ta hand om sin hälsa.",
   "discussionPoints": [
    "Vad gör du för att ha ett friskt hjärta?",
-   "Kan du känna din puls? Var?",
-   "Känner du någon som har en pacemaker?",
-   "Vad ska man göra om någon får ont i bröstet?"
+   "Vet du vad man ska göra om någon får en hjärtattack?",
+   "Skulle du kunna tänka dig att donera blod eller ett organ?",
+   "Hur anmäler man att man vill donera organ i Japan?"
   ]
  },
  "standard": 2
