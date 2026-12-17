@@ -1,9 +1,9 @@
 {
- "id": "m.v4-164",
- "contentVersion": 5,
- "updatedAt": "2026-12-02",
- "titleSv": "Försenat eller saknat paket (utkast)",
- "titleJa": "{遅|おく}れた・{届|とど}かない{荷物|にもつ}",
+ "id": "m.paketet-som-inte-kom",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Paketet som inte kom",
+ "titleJa": "{届|とど}かなかった{荷物|にもつ}",
  "descriptionSv": "Lär dig vad du kan säga och göra när ett paket är försenat, har kommit bort eller kommer fram trasigt.",
  "descriptionJa": "{荷物|にもつ}が{遅|おく}れたとき、なくなったとき、{壊|こわ}れて{届|とど}いたときに{言|い}えることとできることを{学|まな}びます。",
  "categoryId": "R01-A05-T05",
@@ -11,8 +11,10 @@
   "post",
   "problem"
  ],
- "level": "A2",
- "prerequisites": [],
+ "level": "B1",
+ "prerequisites": [
+  "m.produktbeskrivningar-och-recensioner"
+ ],
  "related": [],
  "recommendedOrder": 500.71639999999996,
  "words": [
@@ -80,23 +82,23 @@
      "En månad"
     ],
     "correctIndex": 1,
-    "explanationSv": "Nu har det dröjt två veckor.",
-    "explanationJa": "2{週間|しゅうかん}です。"
+    "explanationSv": "Leveranstiden skulle vara tre dagar, men nu har det dröjt två veckor.",
+    "explanationJa": "{配達|はいたつ}までは3{日|か}のはずでしたが、もう2{週間|しゅうかん}も{待|ま}っています。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad står det på butikens sida?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att paketet har kommit bort?",
     "options": [
-     "Att de har leveransproblem",
-     "Att paketet är levererat",
-     "Att lampan är slutsåld",
-     "Att butiken är stängd"
+     "Det har kommit fram.",
+     "Det är på väg tillbaka till butiken.",
+     "Ingen vet var det är.",
+     "Det är trasigt."
     ],
-    "correctIndex": 0,
-    "explanationSv": "”Vi har tyvärr leveransproblem just nu.”",
-    "explanationJa": "{配送|はいそう}トラブルがあることです。"
+    "correctIndex": 2,
+    "explanationSv": "Paketet har kommit bort.",
+    "explanationJa": "「komma bort」は、どこにあるか{誰|だれ}にもわからなくなる、つまり{紛失|ふんしつ}するという{意味|いみ}です。"
    },
    {
     "kind": "truefalse",
@@ -105,7 +107,7 @@
     "statementSv": "Grannens lapp gällde Eriks paket.",
     "correct": false,
     "explanationSv": "Men det var grannens eget.",
-    "explanationJa": "{隣|となり}の{人|ひと}{自身|じしん}の{荷物|にもつ}でした。"
+    "explanationJa": "{隣|となり}の{人|ひと}の{不在票|ふざいひょう}は、エリックのではなく{隣|となり}の{人|ひと}{自身|じしん}の{荷物|にもつ}のものでした。"
    },
    {
     "kind": "choice",
@@ -119,8 +121,8 @@
      "Lampan har en transportskada"
     ],
     "correctIndex": 3,
-    "explanationSv": "Kartongen är skadad, och lampan har en transportskada.",
-    "explanationJa": "{輸送中|ゆそうちゅう}に{壊|こわ}れました。"
+    "explanationSv": "Men kartongen är skadad, och lampan har en transportskada.",
+    "explanationJa": "{新|あたら}しい{荷物|にもつ}は{箱|はこ}がへこんでいて、ランプは{輸送中|ゆそうちゅう}に{壊|こわ}れていました。"
    },
    {
     "kind": "truefalse",
@@ -129,7 +131,7 @@
     "statementSv": "Erik hittade det första paketet till slut.",
     "correct": false,
     "explanationSv": "Det har försvunnit spårlöst.",
-    "explanationJa": "{見|み}つかりませんでした。"
+    "explanationJa": "{最初|さいしょ}の{荷物|にもつ}は{跡形|あとかた}もなく{消|き}えてしまい、{見|み}つかりませんでした。"
    }
   ]
  },
