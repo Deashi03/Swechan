@@ -33,7 +33,7 @@ const routeOf = new Map<number, Route>();
 /** 1.17.2: tabs that have been shown once. Their data is in memory, so the slide starts without waiting. */
 const seen = new Set<number>();
 
-type VT = { finished: Promise<void>; ready: Promise<void> };
+type VT = { finished: Promise<void>; ready: Promise<void>; updateCallbackDone?: Promise<void> };
 type DocVT = Document & { startViewTransition?: (cb: () => void | Promise<void>) => VT };
 
 /** The new page reads its data from the database first. Wait (at most `maxMs`) until it has, so the page
@@ -74,7 +74,11 @@ export function slideTo(current: Route, target: number): void {
   html.dataset.tabSlide = reduced() ? 'fade' : from < 0 || target > from ? 'left' : 'right';
   try {
     const vt = doc.startViewTransition(async () => { flushSync(go); if (wait) { await settled(); window.scrollTo(0, y); } });
-    vt.finished.finally(() => { delete html.dataset.tabSlide; });
+    // 1.17.2: an aborted slide (the viewport changed size, another slide started) is not an error: the page has
+    // already changed. Catch every promise of the transition so nothing is left unhandled.
+    vt.ready.catch(() => {});
+    vt.updateCallbackDone?.catch(() => {});
+    vt.finished.catch(() => {}).finally(() => { delete html.dataset.tabSlide; });
   } catch {
     delete html.dataset.tabSlide;
     go();
