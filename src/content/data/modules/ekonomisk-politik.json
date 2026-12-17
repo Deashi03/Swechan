@@ -1,24 +1,33 @@
 {
  "id": "m.ekonomisk-politik",
- "contentVersion": 5,
- "updatedAt": "2026-12-13",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-17",
  "titleSv": "Ekonomisk politik",
  "titleJa": "{経済政策|けいざいせいさく}",
- "descriptionSv": "Lär dig hur regeringen och Riksbanken styr ekonomin med skatter, utgifter och räntor, och varför det är viktigt att priserna är stabila.",
- "descriptionJa": "{政府|せいふ}と{中央銀行|ちゅうおうぎんこう}が{税金|ぜいきん}、{支出|ししゅつ}、{金利|きんり}を{使|つか}ってどのように{経済|けいざい}を{動|うご}かしているか、そしてなぜ{物価|ぶっか}の{安定|あんてい}が{大切|たいせつ}なのかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur regeringen och Riksbanken styr ekonomin med skatter, utgifter och räntor, och hur handeln med andra länder påverkar priserna.",
+ "descriptionJa": "{政府|せいふ}と{中央銀行|ちゅうおうぎんこう}が{税金|ぜいきん}、{支出|ししゅつ}、{金利|きんり}を{使|つか}ってどのように{経済|けいざい}を{動|うご}かしているか、そして{外国|がいこく}との{貿易|ぼうえき}が{物価|ぶっか}にどう{影響|えいきょう}するかを{説明|せつめい}できるようになります。",
  "categoryId": "R03-A03-T05",
  "tags": [
   "ekonomi",
   "politik"
  ],
- "level": "B1",
- "prerequisites": [
-  "m.handel-och-import",
-  "m.anstallningsavtal"
- ],
+ "level": "B2",
+ "prerequisites": [],
  "related": [],
- "recommendedOrder": 1547,
+ "recommendedOrder": 1500.6002999999998,
  "words": [
+  {
+   "senseId": "s.containerfartyg.1",
+   "active": true
+  },
+  {
+   "senseId": "s.leveranskedja.1",
+   "active": true
+  },
+  {
+   "senseId": "s.ursprungsland.1",
+   "active": true
+  },
   {
    "senseId": "s.ekonomisk-politik.1",
    "active": true
@@ -28,20 +37,12 @@
    "active": true
   },
   {
-   "senseId": "s.finansminister.1",
-   "active": true
-  },
-  {
-   "senseId": "s.statsbudget.1",
-   "active": true
-  },
-  {
    "senseId": "s.skattesänkning.1",
    "active": true
   },
   {
    "senseId": "s.subvention.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.stimulera.1",
@@ -49,93 +50,57 @@
   },
   {
    "senseId": "s.budgetunderskott.1",
-   "active": false
-  },
-  {
-   "senseId": "s.statsskuld.1",
    "active": true
   },
   {
    "senseId": "s.Riksbanken.1",
    "active": true
-  },
-  {
-   "senseId": "s.styrränta.1",
-   "active": true
-  },
-  {
-   "senseId": "s.inflation.1",
-   "active": true
-  },
-  {
-   "senseId": "s.inflationsmål.1",
-   "active": true
-  },
-  {
-   "senseId": "s.prisstabilitet.1",
-   "active": false
-  },
-  {
-   "senseId": "s.deflation.1",
-   "active": false
-  },
-  {
-   "senseId": "s.räntehöjning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.penningpolitik.1",
-   "active": true
-  },
-  {
-   "senseId": "s.åtstramning.1",
-   "active": false
   }
  ],
  "reading": {
   "titleSv": "Vem styr ekonomin?",
   "paragraphs": [
-   "Den ekonomiska politiken i Sverige har två delar: finanspolitik och penningpolitik. Finanspolitiken bestäms av regeringen och riksdagen. Penningpolitiken bestäms av Riksbanken.",
-   "Finanspolitiken handlar om statens pengar. Varje höst lämnar finansministern ett förslag till statsbudget. Där står hur mycket staten ska få in i skatt och vad pengarna ska användas till. I en lågkonjunktur kan regeringen stimulera ekonomin, till exempel med skattesänkningar eller subventioner. Då kan det bli ett budgetunderskott, och statsskulden växer.",
-   "Efter krisen i början av 1990-talet hade Sverige en mycket stor statsskuld. Då kom flera år av åtstramningar, och riksdagen bestämde regler för att statens budget inte ska få stora underskott år efter år.",
-   "Penningpolitiken handlar om att hålla priserna stabila. Riksbanken är självständig, vilket betyder att regeringen inte får bestämma över den. Riksbanken har ett inflationsmål på två procent. Om inflationen blir mycket högre än målet gör Riksbanken en räntehöjning, alltså höjer styrräntan. Då blir det dyrare att låna, människor köper mindre och priserna stiger långsammare.",
-   "Om priserna i stället börjar sjunka kan det bli deflation, vilket också är dåligt för ekonomin. Då kan Riksbanken sänka styrräntan. Målet är prisstabilitet: att pengarna ska vara ungefär lika mycket värda nästa år som i år."
+   "Den ekonomiska politiken i Sverige har två delar. Finanspolitiken handlar om skatter och statens utgifter, och den bestäms av regeringen och riksdagen. Den andra delen handlar om räntor och priser, och den bestäms av Riksbanken.",
+   "Varje höst lämnar finansministern ett förslag till statsbudget. Där står hur mycket staten ska få in i skatt och vad pengarna ska användas till. I en lågkonjunktur kan regeringen stimulera ekonomin, till exempel med skattesänkningar eller subventioner till företag. Då kan det bli ett budgetunderskott, och statsskulden växer.",
+   "Efter krisen i början av 1990-talet hade Sverige en mycket stor statsskuld. Då sparade staten under flera år, och riksdagen bestämde regler för att statens budget inte ska få stora underskott år efter år.",
+   "Riksbanken arbetar för att hålla priserna stabila. Regeringen får inte bestämma över Riksbanken. Riksbanken har ett inflationsmål på två procent. Om inflationen blir mycket högre än målet höjer Riksbanken styrräntan. Då blir det dyrare att låna, människor köper mindre och priserna stiger långsammare. Om priserna i stället börjar sjunka är det också dåligt för ekonomin, och då kan Riksbanken sänka styrräntan.",
+   "Priserna i Sverige påverkas också av handeln med andra länder. Många varor kommer till Göteborgs hamn med containerfartyg, och på kött, frukt och grönsaker ska det stå vilket ursprungsland varan har. För några år sedan fick många leveranskedjor i världen problem. Varor blev försenade och dyrare, och det var en av orsakerna till att inflationen steg."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vem bestämmer penningpolitiken i Sverige?",
+    "promptSv": "Vem bestämmer styrräntan i Sverige?",
     "options": [
-     "Riksbanken",
      "Regeringen",
      "Riksdagen",
+     "Riksbanken",
      "Finansministern"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Penningpolitiken bestäms av Riksbanken.",
-    "explanationJa": "{中央銀行|ちゅうおうぎんこう}が{決|き}めます。"
+    "correctIndex": 2,
+    "explanationSv": "Om inflationen blir mycket högre än målet höjer Riksbanken styrräntan.",
+    "explanationJa": "{政策金利|せいさくきんり}を{決|き}めるのはスウェーデン{国立|こくりつ}{銀行|ぎんこう}です。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad har Riksbanken för inflationsmål?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? Regeringen sänker skatten för att … ekonomin.",
     "options": [
-     "Noll procent",
-     "Fem procent",
-     "Tio procent",
-     "Två procent"
+     "subventionera",
+     "låna",
+     "stimulera",
+     "spara"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Riksbanken har ett inflationsmål på två procent.",
-    "explanationJa": "2パーセントです。"
+    "correctIndex": 2,
+    "explanationSv": "I en lågkonjunktur kan regeringen stimulera ekonomin, till exempel med skattesänkningar eller subventioner till företag.",
+    "explanationJa": "{不景気|ふけいき}のとき、{政府|せいふ}は{減税|げんぜい}などで{経済|けいざい}を{刺激|しげき}できます。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför höjer Riksbanken styrräntan när inflationen är hög?",
     "options": [
      "För att staten ska få mer skatt",
@@ -145,7 +110,7 @@
     ],
     "correctIndex": 3,
     "explanationSv": "Då blir det dyrare att låna, människor köper mindre och priserna stiger långsammare.",
-    "explanationJa": "{借|か}りるのが{高|たか}くなり、{物価|ぶっか}の{上昇|じょうしょう}がゆっくりになるからです。"
+    "explanationJa": "{借|か}りるのが{高|たか}くなり、{人|ひと}びとが{買|か}う{量|りょう}が{減|へ}って、{物価|ぶっか}の{上昇|じょうしょう}がゆっくりになるからです。"
    },
    {
     "kind": "truefalse",
@@ -153,8 +118,8 @@
     "focus": "detail",
     "statementSv": "Regeringen får bestämma vad Riksbanken ska göra med räntan.",
     "correct": false,
-    "explanationSv": "Riksbanken är självständig, vilket betyder att regeringen inte får bestämma över den.",
-    "explanationJa": "{中央銀行|ちゅうおうぎんこう}は{独立|どくりつ}しています。"
+    "explanationSv": "Regeringen får inte bestämma över Riksbanken.",
+    "explanationJa": "{政府|せいふ}はスウェーデン{国立|こくりつ}{銀行|ぎんこう}に{指示|しじ}を{出|だ}すことはできません。"
    },
    {
     "kind": "truefalse",
@@ -163,33 +128,7 @@
     "statementSv": "Skattesänkningar i en lågkonjunktur kan göra att statsskulden växer.",
     "correct": true,
     "explanationSv": "Då kan det bli ett budgetunderskott, och statsskulden växer.",
-    "explanationJa": "{財政赤字|ざいせいあかじ}になり、{借金|しゃっきん}が{増|ふ}えることがあります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Riksbankens inflationsmål är att inflationen, mätt med KPIF, ska vara två procent per år.",
-    "source": "Riksbanken (riksbank.se)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Riksbanken bestämmer styrräntan och är självständig: ingen myndighet får bestämma hur Riksbanken ska besluta i frågor om penningpolitiken.",
-    "source": "Riksbankslagen (2022:1568); regeringsformen 9 kap. 13 §",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Regeringen lägger fram statsbudgeten och riksdagen beslutar om den. Det finanspolitiska ramverket innehåller bland annat ett mål för den offentliga sektorns sparande och ett tak för statens utgifter.",
-    "source": "Regeringen och Finansdepartementet (regeringen.se); budgetlagen (2011:203)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Riksgälden sköter statens lån och statsskulden.",
-    "source": "Riksgälden (riksgalden.se)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "explanationJa": "{財政赤字|ざいせいあかじ}になり、{国|くに}の{借金|しゃっきん}が{増|ふ}えることがあります。"
    }
   ]
  },
@@ -198,8 +137,8 @@
   "discussionPoints": [
    "Vad tycker du att staten ska göra i en lågkonjunktur?",
    "Vad skulle du vilja att staten subventionerar mer?",
-   "Varför tror du att det är bra att Riksbanken är självständig?",
-   "Hur märker du av inflationen eller en räntehöjning i din vardag?"
+   "Varför tror du att det är bra att regeringen inte bestämmer över Riksbanken?",
+   "Brukar du titta på vilket ursprungsland en vara har när du handlar?"
   ]
  },
  "standard": 2

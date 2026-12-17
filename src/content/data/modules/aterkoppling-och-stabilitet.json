@@ -1,23 +1,22 @@
 {
  "id": "m.aterkoppling-och-stabilitet",
- "contentVersion": 11,
- "updatedAt": "2026-12-13",
- "titleSv": "Återkoppling och stabilitet",
- "titleJa": "フィードバックと{安定性|あんていせい}",
- "descriptionSv": "Du lär dig att förklara varför vissa system lugnar ner sig och andra skenar iväg: hur en fördröjning kan få ett värde att svänga, hur man rättar till en förändring och hur små orsaker kan växa sig stora, både i tekniken och i livet.",
- "descriptionJa": "なぜ{落|お}ち{着|つ}くシステムと{暴走|ぼうそう}するシステムがあるのかを{説明|せつめい}できるようになります。{遅|おく}れがあると{値|あたい}がなぜ{揺|ゆ}れるのか、{変化|へんか}をどう{直|なお}すのか、そして{小|ちい}さな{原因|げんいん}がどう{大|おお}きく{育|そだ}つのかを、{技術|ぎじゅつ}と{生活|せいかつ}の{両方|りょうほう}から{学|まな}びます。",
+ "contentVersion": 12,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Återkoppling och smarta hem",
+ "titleJa": "フィードバックとスマートホーム",
+ "descriptionSv": "Lär dig förklara hur återkoppling kan göra ett system stabilt eller få en förändring att växa, med exempel från kroppen, klimatet och hemmet.",
+ "descriptionJa": "フィードバックがシステムを{安定|あんてい}させたり、{変化|へんか}を{大|おお}きくしたりするしくみを、{体|からだ}や{気候|きこう}、{家|いえ}の{例|れい}を{使|つか}って{説明|せつめい}できるようになります。",
  "categoryId": "R07-A03-T06",
  "tags": [
-  "el",
   "teknik",
-  "automation"
+  "styrning"
  ],
  "level": "B2",
  "prerequisites": [
-  "m.industrirobotar"
+  "m.programmerbara-styrsystem"
  ],
  "related": [],
- "recommendedOrder": 3966,
+ "recommendedOrder": 3910.6276,
  "words": [
   {
    "senseId": "s.återkoppling.2",
@@ -32,47 +31,7 @@
    "active": true
   },
   {
-   "senseId": "s.fördröjning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.trög.1",
-   "active": true
-  },
-  {
-   "senseId": "s.överreagera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.dämpa.1",
-   "active": true
-  },
-  {
-   "senseId": "s.förstärka.1",
-   "active": true
-  },
-  {
-   "senseId": "s.korrigera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.motverka.1",
-   "active": true
-  },
-  {
-   "senseId": "s.jämvikt.1",
-   "active": false
-  },
-  {
-   "senseId": "s.balans.1",
-   "active": false
-  },
-  {
    "senseId": "s.självreglerande.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ond-cirkel.1",
    "active": true
   },
   {
@@ -80,92 +39,108 @@
    "active": true
   },
   {
-   "senseId": "s.eskalera.1",
-   "active": false
+   "senseId": "s.röststyrning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.robotgräsklippare.1",
+   "active": true
+  },
+  {
+   "senseId": "s.hemlarm.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kodlås.1",
+   "active": true
+  },
+  {
+   "senseId": "s.bekvämlighet.1",
+   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Duschen som aldrig blir rätt",
+  "titleSv": "System som rättar sig själva",
   "paragraphs": [
-   "Kenji bor i en gammal studentkorridor i Lund. Varje morgon kämpar han med duschen. Först är vattnet för kallt, så han vrider kranen mot varmt. Ingenting händer. Han vrider lite till. Plötsligt blir det alldeles för varmt.",
-   "Han vrider tillbaka, och snart är det iskallt igen. Temperaturen pendlar fram och tillbaka. – Problemet är fördröjningen, förklarar Elsa, som bor i samma korridor och läser till ingenjör. Det tar flera sekunder innan det nya vattnet kommer fram. Systemet är trögt, och då överreagerar du.",
-   "– Det du gör är en sorts återkoppling, fortsätter Elsa. Du känner på vattnet och korrigerar. Men om du ändrar för mycket och för snabbt blir det aldrig stabilt. Vänta lite mellan varje ändring, så dämpar du ändringarna.",
-   "Elsa berättar att samma sak finns överallt. En termostat motverkar kylan: när det blir kallt ger den mer värme. Kroppen är också självreglerande. När du blir varm börjar du svettas, och då kyls du ner. Det kallas negativ återkoppling, och den skapar jämvikt och balans.",
-   "– Men det finns också positiv återkoppling, säger Elsa. Den förstärker en förändring i stället. Tänk på ett gräl som eskalerar: ett argt ord leder till ett ännu argare svar. Det blir en ond cirkel, en snöbollseffekt som är svår att stoppa."
+   "Ett viktigt begrepp i tekniken är återkoppling. Det betyder att resultatet av en förändring påverkar förändringen igen. Återkopplingen kan göra förändringen mindre eller större.",
+   "Om återkopplingen gör förändringen mindre blir systemet stabilt. En termostat är ett bra exempel. När rummet blir för varmt minskar värmen, och när det blir för kallt ökar den. Temperaturen håller sig nästan likadan hela tiden. Även kroppen är självreglerande: den svettas när den blir varm och darrar när den blir kall, och på så sätt håller den runt 37 grader.",
+   "Ett system kan också reagera för hårt. Den som har duschat i ett gammalt badrum vet hur det kan bli: man vrider på det varma vattnet, det blir för varmt, man vrider tillbaka, och det blir för kallt. Temperaturen pendlar fram och tillbaka. Samma sak kan hända i en dålig reglerkrets.",
+   "Om återkopplingen i stället gör förändringen större uppstår en snöbollseffekt. Ett exempel finns i klimatet. När det blir varmare smälter isen i Arktis. Då blir det mindre vit yta som kastar tillbaka solljuset, och jorden blir ännu varmare.",
+   "Även i det smarta hemmet finns återkoppling. En robotgräsklippare känner när den kör mot något och svänger. Ett hemlarm märker om en dörr öppnas och kan skicka ett meddelande till mobilen. Ytterdörren kan ha ett kodlås, och med röststyrning kan man tända lampor utan att resa sig. Allt detta ger mer bekvämlighet, men det kräver också att man tänker på säkerheten, eftersom apparaterna är kopplade till internet."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad är problemet med duschen enligt Elsa?",
+    "promptSv": "Hur håller kroppen sin temperatur?",
     "options": [
-     "Det tar flera sekunder innan det nya vattnet kommer fram",
-     "Kranen är trasig",
-     "Vattnet är för smutsigt",
-     "Kenji duschar för länge"
+     "Den pendlar mellan för varmt och för kallt",
+     "Den svettas när den blir varm och darrar när den blir kall",
+     "Den använder röststyrning",
+     "Den får en snöbollseffekt"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Problemet är fördröjningen … Det tar flera sekunder innan det nya vattnet kommer fram.",
-    "explanationJa": "{新|あたら}しい{水|みず}が{届|とど}くまでに{数秒|すうびょう}かかる「{遅|おく}れ」が{問題|もんだい}です。"
+    "correctIndex": 1,
+    "explanationSv": "Även kroppen är självreglerande: den svettas när den blir varm och darrar när den blir kall, och på så sätt håller den runt 37 grader.",
+    "explanationJa": "{人間|にんげん}の{体|からだ}も{自分|じぶん}で{調節|ちょうせつ}しています。{暑|あつ}くなると{汗|あせ}をかき、{寒|さむ}くなると{震|ふる}えて、37{度|ど}くらいを{保|たも}ちます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "usage",
-    "promptSv": "Vad råder Elsa Kenji att göra?",
-    "options": [
-     "Vänta lite mellan varje ändring",
-     "Vrida kranen snabbare",
-     "Duscha på kvällen i stället",
-     "Byta till en ny dusch"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Vänta lite mellan varje ändring, så dämpar du ändringarna.",
-    "explanationJa": "{変|か}えるたびに{少|すこ}し{待|ま}つようにと{言|い}っています。"
+    "focus": "detail",
+    "statementSv": "När isen i Arktis smälter blir jorden ännu varmare.",
+    "correct": true,
+    "explanationSv": "Då blir det mindre vit yta som kastar tillbaka solljuset, och jorden blir ännu varmare.",
+    "explanationJa": "そうなると、{太陽|たいよう}の{光|ひかり}をはね{返|かえ}す{白|しろ}い{面|めん}が{減|へ}り、{地球|ちきゅう}はさらに{暖|あたた}かくなります。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad gör kroppen när den blir varm?",
+    "focus": "usage",
+    "promptSv": "Vad gör temperaturen i en gammal dusch när man vrider för mycket fram och tillbaka?",
     "options": [
-     "Den börjar darra",
-     "Den blir trög",
-     "Den slutar reagera",
-     "Den börjar svettas"
+     "Den pendlar",
+     "Den blir stabil",
+     "Den blir självreglerande",
+     "Den ger bekvämlighet"
     ],
-    "correctIndex": 3,
-    "explanationSv": "När du blir varm börjar du svettas, och då kyls du ner.",
-    "explanationJa": "{暑|あつ}くなると{汗|あせ}をかき、それで{体|からだ}が{冷|ひ}えます。"
+    "correctIndex": 0,
+    "explanationSv": "Temperaturen pendlar fram och tillbaka.",
+    "explanationJa": "{温度|おんど}が{行|い}ったり{来|き}たりします。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Positiv återkoppling gör en förändring mindre.",
-    "correct": false,
-    "explanationSv": "Den förstärker en förändring i stället.",
-    "explanationJa": "{正|せい}のフィードバックは、{変化|へんか}を{小|ちい}さくするのではなく{大|おお}きくします。"
+    "focus": "inference",
+    "promptSv": "Vilken sorts återkoppling gör ett system stabilt?",
+    "options": [
+     "En som gör förändringen större",
+     "En som gör förändringen mindre",
+     "En snöbollseffekt",
+     "Ingen återkoppling alls"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Om återkopplingen gör förändringen mindre blir systemet stabilt.",
+    "explanationJa": "フィードバックが{変化|へんか}を{小|ちい}さくするなら、システムは{安定|あんてい}します。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Kenji gör för stora ändringar när han vrider på kranen.",
-    "correct": true,
-    "explanationSv": "Systemet är trögt, och då överreagerar du.",
-    "explanationJa": "{反応|はんのう}が{遅|おそ}いシステムなので、ケンジは{変|か}えすぎています。"
+    "statementSv": "Smarta apparater i hemmet har bara fördelar.",
+    "correct": false,
+    "explanationSv": "Allt detta ger mer bekvämlighet, men det kräver också att man tänker på säkerheten, eftersom apparaterna är kopplade till internet.",
+    "explanationJa": "これらはどれも{便利|べんり}ですが、{機器|きき}がインターネットにつながっているので、{安全|あんぜん}についても{考|かんが}える{必要|ひつよう}があります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om saker som svänger fram och tillbaka och om saker som växer av sig själva.",
+  "scenarioSv": "Ni pratar om system som styr sig själva och om smarta saker i hemmet.",
   "discussionPoints": [
-   "Har du haft en dusch som var svår att få lagom varm? Vad gjorde du?",
-   "När överreagerar du lätt, och när tar du det lugnt?",
-   "Kan du ge ett exempel på en ond cirkel från vardagen eller från nyheterna?",
-   "Vad gör du för att hålla balans i livet?"
+   "Vilka smarta saker har du hemma, eller skulle vilja ha?",
+   "Har du varit med om en snöbollseffekt i livet eller på jobbet?",
+   "Är det viktigare med bekvämlighet eller säkerhet för dig?",
+   "Kan du komma på ett annat exempel på återkoppling i naturen?"
   ]
  },
  "standard": 2

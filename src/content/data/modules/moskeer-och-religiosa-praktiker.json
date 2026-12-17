@@ -1,11 +1,11 @@
 {
  "id": "m.moskeer-och-religiosa-praktiker",
- "contentVersion": 7,
- "updatedAt": "2026-12-13",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-17",
  "titleSv": "Moskéer och religiösa praktiker",
- "titleJa": "モスクと{宗教的|しゅうきょうてき}な{実践|じっせん}",
- "descriptionSv": "Lär dig hur en moské ser ut och används, vad de fem pelarna i islam är och hur bönen och livet i församlingen kan se ut i Sverige.",
- "descriptionJa": "モスクがどのような{建物|たてもの}でどう{使|つか}われるか、イスラム{教|きょう}の{五行|ごぎょう}とは{何|なに}か、そしてスウェーデンでの{礼拝|れいはい}や{信徒|しんと}の{共同体|きょうどうたい}の{様子|ようす}について{学|まな}びます。",
+ "titleJa": "モスクと{宗教的|しゅうきょうてき}な{慣習|かんしゅう}",
+ "descriptionSv": "Lär dig berätta om ett besök i en moské och om islams fem pelare.",
+ "descriptionJa": "モスクの{訪問|ほうもん}と、イスラム{教|きょう}の{五行|ごぎょう}について{話|はな}せるようになります。",
  "categoryId": "R04-A03-T03",
  "tags": [
   "historia",
@@ -17,30 +17,10 @@
   "m.kalifaten"
  ],
  "related": [],
- "recommendedOrder": 2124,
+ "recommendedOrder": 2100.5263,
  "words": [
   {
-   "senseId": "s.moské.1",
-   "active": true
-  },
-  {
-   "senseId": "s.minaret.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kupol.1",
-   "active": true
-  },
-  {
-   "senseId": "s.mosaik.1",
-   "active": false
-  },
-  {
    "senseId": "s.imam.1",
-   "active": true
-  },
-  {
-   "senseId": "s.predika.1",
    "active": true
   },
   {
@@ -49,7 +29,7 @@
   },
   {
    "senseId": "s.böneutropare.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.bönematta.1",
@@ -57,10 +37,6 @@
   },
   {
    "senseId": "s.tvagning.1",
-   "active": false
-  },
-  {
-   "senseId": "s.bönerum.1",
    "active": true
   },
   {
@@ -68,15 +44,7 @@
    "active": true
   },
   {
-   "senseId": "s.trosbekännelse.1",
-   "active": false
-  },
-  {
    "senseId": "s.allmosa.1",
-   "active": false
-  },
-  {
-   "senseId": "s.halal.1",
    "active": true
   },
   {
@@ -84,7 +52,11 @@
    "active": true
   },
   {
-   "senseId": "s.gemenskap.1",
+   "senseId": "s.nymåne.1",
+   "active": true
+  },
+  {
+   "senseId": "s.ramadan.1",
    "active": true
   }
  ],
@@ -93,9 +65,9 @@
   "paragraphs": [
    "Klass 9B i Göteborg gör ett besök i en moské. Redan på långt håll ser de den höga minareten och den stora kupolen. Imamen Yusuf möter dem vid dörren.",
    "– Innan vi går in tar vi av oss skorna, säger han. Innanför dörren finns ett rum med vatten för tvagning. – Innan man ber tvättar man händerna, ansiktet och fötterna, förklarar Yusuf.",
-   "Den stora salen har en mjuk matta på golvet och vackra mönster av mosaik på väggarna. Det finns inga bilder av människor. Alla ber i samma riktning, mot Mecka. På fredagar kommer flera hundra personer till fredagsbönen, och då predikar imamen.",
-   "Yusuf berättar om de fem pelarna: trosbekännelsen, att be fem gånger om dagen, att ge allmosa, att fasta en månad om året och att resa till Mecka. I många länder ropar en böneutropare från minareten när det är dags att be. I Sverige har många i stället en app i mobilen som säger när det är dags.",
-   "Amina i klassen är muslim. Hon har med sig sin egen bönematta och bär slöja. – I skolan finns ett bönerum där jag kan be, säger hon. – För mig handlar moskén mest om gemenskap. Efter besöket bjuder Yusuf på te och kakor. All mat som serveras i moskén är halal."
+   "I det stora rummet ligger en mjuk matta på golvet, och på väggarna finns vackra mönster. Det finns inga bilder av människor. Alla ber i samma riktning, mot Mecka. På fredagar kommer flera hundra personer till fredagsbönen, och då predikar imamen.",
+   "Yusuf berättar om de fem pelarna: trosbekännelsen, att be fem gånger om dagen, att ge allmosa, att fasta en månad om året och att resa till Mecka. Fastan sker under ramadan, och månaden börjar när man ser den första smala biten av månen efter nymåne. I många länder ropar en böneutropare från minareten när det är dags att be. I Sverige har många i stället en app i mobilen.",
+   "Amina i klassen är muslim. Hon har med sig sin egen bönematta och bär slöja. – I skolan finns ett rum där jag kan be, säger hon. – För mig handlar moskén mest om gemenskap. Efter besöket bjuder Yusuf på te och kakor."
   ],
   "questions": [
    {
@@ -111,86 +83,80 @@
     ],
     "correctIndex": 1,
     "explanationSv": "– Innan vi går in tar vi av oss skorna, säger han.",
-    "explanationJa": "{靴|くつ}を{脱|ぬ}ぎます。"
+    "explanationJa": "モスクに{入|はい}る{前|まえ}に{靴|くつ}を{脱|ぬ}ぎます。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad finns på väggarna i den stora salen?",
+    "promptSv": "Vad finns det inte på väggarna i moskén?",
     "options": [
+     "Vackra mönster",
+     "Färger",
      "Bilder av människor",
-     "Kartor",
-     "Mönster av mosaik",
-     "Klockor"
+     "Något alls"
     ],
     "correctIndex": 2,
-    "explanationSv": "Den stora salen har … vackra mönster av mosaik på väggarna. Det finns inga bilder av människor.",
-    "explanationJa": "モザイクの{模様|もよう}があります。"
+    "explanationSv": "Det finns inga bilder av människor.",
+    "explanationJa": "モスクには{人|ひと}の{絵|え}がありません。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "När predikar imamen?",
+    "promptSv": "När börjar ramadan enligt texten?",
     "options": [
-     "Varje morgon",
-     "På fredagar",
-     "Bara under sommaren",
-     "Aldrig"
+     "Den första januari",
+     "När solen går upp",
+     "När man ser den första smala biten av månen efter nymåne",
+     "På fredagar"
     ],
-    "correctIndex": 1,
-    "explanationSv": "På fredagar kommer flera hundra personer till fredagsbönen, och då predikar imamen.",
-    "explanationJa": "{金曜日|きんようび}です。"
+    "correctIndex": 2,
+    "explanationSv": "Fastan sker under ramadan, och månaden börjar när man ser den första smala biten av månen efter nymåne.",
+    "explanationJa": "ラマダンは、{新月|しんげつ}の{後|あと}に{最初|さいしょ}の{細|ほそ}い{月|つき}が{見|み}えたときに{始|はじ}まります。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "I dag ropar alltid en böneutropare från minareten.",
+    "focus": "inference",
+    "statementSv": "I Sverige ropar alltid en böneutropare från minareten.",
     "correct": false,
-    "explanationSv": "Förr ropade en böneutropare från minareten … Nu har de flesta en app i mobilen.",
-    "explanationJa": "{今|いま}は{多|おお}くの{人|ひと}が{携帯電話|けいたいでんわ}のアプリを{使|つか}っています。"
+    "explanationSv": "I Sverige har många i stället en app i mobilen.",
+    "explanationJa": "スウェーデンでは、{代|か}わりに{携帯電話|けいたいでんわ}のアプリを{使|つか}う{人|ひと}が{多|おお}いです。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
+    "focus": "detail",
     "statementSv": "Amina kan be även när hon är i skolan.",
     "correct": true,
-    "explanationSv": "– I skolan finns ett bönerum där jag kan be, säger hon.",
-    "explanationJa": "{学校|がっこう}には{礼拝室|れいはいしつ}があります。"
+    "explanationSv": "– I skolan finns ett rum där jag kan be, säger hon.",
+    "explanationJa": "{学校|がっこう}には、アミーナが{礼拝|れいはい}できる{部屋|へや}があります。"
    }
   ],
   "factSources": [
    {
     "text": "De fem pelarna är trosbekännelsen (shahada), den rituella bönen fem gånger om dagen, allmosan (zakat), fastan under ramadan och vallfärden till Mecka (hajj).",
     "source": "Nationalencyklopedin, uppslagsordet islam",
-    "checked": "2026-12-03",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    },
    {
-    "text": "Före bönen gör man rituell tvagning (wudu) av händer, mun, näsa, ansikte, armar och fötter. Man ber i riktning mot Mecka.",
-    "source": "Nationalencyklopedin, uppslagsordet salat",
-    "checked": "2026-12-03",
+    "text": "Före bönen gör man rituell tvagning av händer, mun, näsa, ansikte, armar och fötter. Man ber i riktning mot Mecka. Imamen leder bönen och predikar vid fredagsbönen.",
+    "source": "Nationalencyklopedin, uppslagsorden salat och imam",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    },
    {
-    "text": "Islam har inget prästerskap i kristen mening. Imamen leder bönen och predikar vid fredagsbönen.",
-    "source": "Nationalencyklopedin, uppslagsordet imam",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Zakat beräknas vanligen till 2,5 procent av det sparade kapitalet.",
-    "source": "Nationalencyklopedin, uppslagsordet zakat",
-    "checked": "2026-12-03",
+    "text": "Ramadan är den nionde månaden i den islamiska månkalendern. En ny månad börjar traditionellt när nymånens första skära syns.",
+    "source": "Nationalencyklopedin, uppslagsorden ramadan och islamisk tideräkning",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    },
    {
     "text": "Klassens besök är en påhittad vardagsscen.",
-    "source": "Påhittad scen i lästexten",
-    "checked": "2026-12-03",
+    "source": "påhittad scen",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    }
   ]
@@ -199,9 +165,9 @@
   "scenarioSv": "Ni pratar om moskéer och andra religiösa byggnader som ni har besökt.",
   "discussionPoints": [
    "Har du varit i en moské eller i en annan religiös byggnad? Hur såg den ut?",
-   "Finns det ett bönerum på din skola eller din arbetsplats?",
+   "Finns det ett rum för bön på din skola eller din arbetsplats?",
    "Vad tycker du är viktigt att tänka på när man besöker en religiös byggnad?",
-   "Vad betyder gemenskap för dig?"
+   "Har du fastat någon gång? Varför?"
   ]
  },
  "standard": 2

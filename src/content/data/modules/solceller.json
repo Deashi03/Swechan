@@ -1,23 +1,22 @@
 {
  "id": "m.solceller",
- "contentVersion": 10,
- "updatedAt": "2026-12-13",
+ "contentVersion": 11,
+ "updatedAt": "2026-12-17",
  "titleSv": "Solceller",
  "titleJa": "{太陽電池|たいようでんち}",
- "descriptionSv": "Hur solceller på ett hus gör el av solljus, vad som påverkar hur mycket el de ger och hur man räknar på om det lönar sig att göra och sälja sin egen el.",
- "descriptionJa": "{家|いえ}の{太陽電池|たいようでんち}が{太陽|たいよう}の{光|ひかり}からどうやって{電気|でんき}をつくるか、{発電量|はつでんりょう}は{何|なに}によって{変|か}わるか、そして{自分|じぶん}で{電気|でんき}をつくって{売|う}るのが{得|とく}かどうかをどう{計算|けいさん}するかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur solceller på ett hus gör el av solljus, vad som påverkar hur mycket el de ger och hur man räknar på om det lönar sig.",
+ "descriptionJa": "{家|いえ}の{太陽電池|たいようでんち}が{太陽|たいよう}の{光|ひかり}からどのように{電気|でんき}を{作|つく}るか、{発電量|はつでんりょう}に{影響|えいきょう}するもの、そして{元|もと}が{取|と}れるかどうかの{計算|けいさん}のしかたを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A03-T03",
  "tags": [
   "energi",
-  "teknik",
-  "elproduktion"
+  "solenergi"
  ],
  "level": "B1",
  "prerequisites": [
   "m.vindkraftverk"
  ],
  "related": [],
- "recommendedOrder": 3933,
+ "recommendedOrder": 3910.6049,
  "words": [
   {
    "senseId": "s.solenergi.1",
@@ -32,18 +31,6 @@
    "active": true
   },
   {
-   "senseId": "s.söderläge.1",
-   "active": true
-  },
-  {
-   "senseId": "s.skugga.1",
-   "active": true
-  },
-  {
-   "senseId": "s.molnig.1",
-   "active": true
-  },
-  {
    "senseId": "s.solcellsanläggning.1",
    "active": true
   },
@@ -53,23 +40,11 @@
   },
   {
    "senseId": "s.växelriktare.1",
-   "active": false
-  },
-  {
-   "senseId": "s.elnät.1",
-   "active": true
-  },
-  {
-   "senseId": "s.överskott.2",
-   "active": true
-  },
-  {
-   "senseId": "s.elbolag.1",
    "active": true
   },
   {
    "senseId": "s.mikroproducent.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.löna-sig.1",
@@ -77,7 +52,7 @@
   },
   {
    "senseId": "s.återbetalningstid.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.solfångare.1",
@@ -85,97 +60,77 @@
   }
  ],
  "reading": {
-  "titleSv": "Solceller på villan",
+  "titleSv": "El och värme från solen",
   "paragraphs": [
-   "Naoko och Anders bor i en villa med ett stort tak i söderläge. Elpriset har varit högt, och nu funderar de på solenergi. En säljare kommer hem till dem för att titta på taket.",
-   "– Ert tak passar bra för solceller, säger säljaren. Det blir ingen skugga från träden. Men solpanelerna gör mindre el när det är molnigt, och mitt i vintern blir det nästan ingenting.",
-   "Säljaren berättar hur en solcellsanläggning fungerar. Två elektriker kommer och installerar panelerna på en dag. Elen från panelerna går till en växelriktare i garaget. Den gör om elen, så att familjen kan använda den i huset.",
-   "På sommaren gör panelerna ofta mer el än familjen använder. Då går överskottet ut på elnätet, och elbolaget betalar för det. Familjen blir alltså mikroproducent. – Men kommer det att löna sig? frågar Anders. Säljaren räknar och säger att återbetalningstiden är ungefär tolv år.",
-   "Naoko frågar om en solfångare också. – En solfångare ger bara varmt vatten, inte el, svarar säljaren. Till slut väljer de solceller. Nu tittar Naoko i appen varje kväll och ser hur mycket el taket har gjort."
+   "Solenergi är energi från solens strålning. Man kan använda den på två sätt: för att göra el och för att värma vatten. En solcell är en liten platta som gör el direkt av solljus. Många solceller tillsammans bildar en solpanel, och på taket på en villa kan det sitta tjugo eller trettio solpaneler.",
+   "Hur mycket el panelerna ger beror på hur mycket sol de får. Ett tak som ligger mot söder och inte har skugga från träd passar bäst. När det är molnigt ger panelerna mindre el, och i Sverige blir det nästan ingenting mitt i vintern. På sommaren, när solen står högt och dagarna är långa, ger de mest.",
+   "En solcellsanläggning består av mer än panelerna. Kablar leder elen till en växelriktare, en apparat som gör om elen så att den kan användas i huset. En elektriker måste installera solcellsanläggningen. På en vanlig villa tar det ofta bara en eller ett par dagar.",
+   "På sommaren gör panelerna ofta mer el än huset behöver. Då kan man sälja det som blir över till ett elbolag. Den som gör det kallas mikroproducent. På natten och på vintern köper mikroproducenten el som vanligt. Om solcellerna lönar sig beror på vad solcellsanläggningen kostar och på elpriset. Återbetalningstiden, alltså den tid det tar innan solcellerna har sparat lika mycket pengar som den kostade, är ofta många år. Den blir kortare när elpriset är högt.",
+   "En solfångare liknar en solpanel men gör ingen el. I stället värmer solen vatten i rör, och det varma vattnet används i huset, till exempel i duschen. Solceller ger alltså el, medan en solfångare ger varmt vatten. Man kan ha båda på samma tak."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför funderar Naoko och Anders på solenergi?",
+    "focus": "detail",
+    "promptSv": "Vad är en solpanel?",
     "options": [
-     "De har fått ett nytt tak",
-     "Elpriset har varit högt",
-     "Säljaren är en vän",
-     "Huset har ingen el"
+     "En apparat som gör om elen",
+     "En panel som värmer vatten",
+     "Många solceller tillsammans",
+     "En kabel på taket"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Elpriset har varit högt, och nu funderar de på solenergi.",
-    "explanationJa": "{電気料金|でんきりょうきん}が{高|たか}かったからです。"
+    "correctIndex": 2,
+    "explanationSv": "Många solceller tillsammans bildar en solpanel, och på taket på en villa kan det sitta tjugo eller trettio solpaneler.",
+    "explanationJa": "たくさんの{太陽電池|たいようでんち}が{集|あつ}まってソーラーパネルになります。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "När gör solpanelerna minst el?",
-    "options": [
-     "Mitt i vintern",
-     "På sommaren",
-     "När det är soligt",
-     "På dagen i juni"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Men solpanelerna gör mindre el när det är molnigt, och mitt i vintern blir det nästan ingenting.",
-    "explanationJa": "{真冬|まふゆ}にはほとんど{発電|はつでん}しません。"
+    "statementSv": "I Sverige ger panelerna mest el mitt i vintern.",
+    "correct": false,
+    "explanationSv": "När det är molnigt ger panelerna mindre el, och i Sverige blir det nästan ingenting mitt i vintern.",
+    "explanationJa": "スウェーデンでは{真冬|まふゆ}にはほとんど{発電|はつでん}しません。いちばん{多|おお}いのは{夏|なつ}です。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad gör växelriktaren?",
+    "promptSv": "Vad gör en växelriktare?",
     "options": [
      "Den värmer vatten till duschen",
+     "Den gör om elen så att den kan användas i huset",
      "Den räknar ut återbetalningstiden",
-     "Den tar bort skuggan på taket",
-     "Den gör om elen så att den kan användas i huset"
+     "Den tar bort skugga från taket"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Den gör om elen, så att familjen kan använda den i huset.",
-    "explanationJa": "{家|いえ}で{使|つか}えるように{電気|でんき}を{変換|へんかん}します。"
+    "correctIndex": 1,
+    "explanationSv": "Kablar leder elen till en växelriktare, en apparat som gör om elen så att den kan användas i huset.",
+    "explanationJa": "インバーターは、{家|いえ}で{使|つか}えるように{電気|でんき}を{変換|へんかん}する{装置|そうち}です。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Familjen kan sälja el som de inte använder själva.",
+    "focus": "inference",
+    "statementSv": "När elpriset är högt lönar sig solceller snabbare.",
     "correct": true,
-    "explanationSv": "Då går överskottet ut på elnätet, och elbolaget betalar för det.",
-    "explanationJa": "{余|あま}った{電気|でんき}は{電力会社|でんりょくがいしゃ}が{買|か}い{取|と}ります。"
+    "explanationSv": "Den blir kortare när elpriset är högt.",
+    "explanationJa": "{電気料金|でんきりょうきん}が{高|たか}いと{投資回収期間|とうしかいしゅうきかん}が{短|みじか}くなるので、{早|はや}く{元|もと}が{取|と}れます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "En solfångare hade gett familjen el till huset.",
-    "correct": false,
-    "explanationSv": "– En solfångare ger bara varmt vatten, inte el, svarar säljaren.",
-    "explanationJa": "{太陽熱温水器|たいようねつおんすいき}はお{湯|ゆ}をつくるだけで、{電気|でんき}はつくりません。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Solceller i Sverige ger mest el mellan april och september och mycket lite mitt i vintern.",
-    "source": "Energimyndigheten, ”Solceller” (solel över året)",
-    "checked": "2026-11-21",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Den som säljer överskottsel från sina solceller behöver ett avtal med ett elhandelsföretag som köper elen.",
-    "source": "Energimarknadsinspektionen, ”Sälja egenproducerad el”",
-    "checked": "2026-11-21",
-    "recheck": "årligen"
-   },
-   {
-    "text": "En solfångare värmer vatten, medan solceller gör el.",
-    "source": "Energimyndigheten, ”Solvärme”",
-    "checked": "2026-11-21",
-    "recheck": "aldrig"
+    "promptSv": "Vad passar för en familj som bara vill ha varmt vatten från solen?",
+    "options": [
+     "En växelriktare",
+     "En solfångare",
+     "Fler solceller",
+     "Ett avtal med ett elbolag"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Solceller ger alltså el, medan en solfångare ger varmt vatten.",
+    "explanationJa": "{太陽電池|たいようでんち}は{電気|でんき}を、{太陽熱温水器|たいようねつおんすいき}はお{湯|ゆ}を{作|つく}ります。お{湯|ゆ}だけが{欲|ほ}しいなら{太陽熱温水器|たいようねつおんすいき}です。"
    }
   ]
  },

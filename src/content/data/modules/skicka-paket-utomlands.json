@@ -1,0 +1,149 @@
+{
+ "id": "m.skicka-paket-utomlands",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-16",
+ "titleSv": "Skicka paket utomlands",
+ "titleJa": "{海外|かいがい}に{送|おく}る",
+ "descriptionSv": "Lär dig skicka ett paket till ett annat land: fylla i papper för tullen, välja hur det ska skickas och förstå vilka avgifter som kan komma.",
+ "descriptionJa": "{海外|かいがい}に{荷物|にもつ}を{送|おく}る{方法|ほうほう}を{学|まな}びます。{税関|ぜいかん}の{書類|しょるい}に{記入|きにゅう}し、{送|おく}り{方|かた}を{選|えら}び、どんな{料金|りょうきん}がかかるかを{理解|りかい}できるようになります。",
+ "categoryId": "R01-A05-T05",
+ "tags": [
+  "vardag",
+  "post",
+  "utlandet"
+ ],
+ "level": "B2",
+ "prerequisites": [
+  "m.handla-pa-torget-och-i-butiken"
+ ],
+ "related": [],
+ "recommendedOrder": 500.5041,
+ "words": [
+  {
+   "senseId": "s.utrikes.1",
+   "active": true
+  },
+  {
+   "senseId": "s.inrikes.1",
+   "active": true
+  },
+  {
+   "senseId": "s.tull.1",
+   "active": true
+  },
+  {
+   "senseId": "s.tullavgift.1",
+   "active": true
+  },
+  {
+   "senseId": "s.tulldeklaration.1",
+   "active": true
+  },
+  {
+   "senseId": "s.deklarera.1",
+   "active": true
+  },
+  {
+   "senseId": "s.värde.1",
+   "active": true
+  },
+  {
+   "senseId": "s.hanteringsavgift.1",
+   "active": true
+  },
+  {
+   "senseId": "s.förbjuden.1",
+   "active": true
+  },
+  {
+   "senseId": "s.spårbar.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Ett paket till Osaka",
+  "paragraphs": [
+   "Yuki bor i Uppsala, men hennes mamma bor i Osaka. Mamma fyller år snart, och Yuki vill skicka en present: en tröja och lite svenskt godis.",
+   "På posten frågar hon vad det kostar. – Inrikes paket är billigare, men det här är ett utrikes paket, säger mannen i kassan. Japan ligger utanför EU, så du måste fylla i en tulldeklaration.",
+   "Yuki skriver vad som finns i paketet och vad det har för värde. – Måste man deklarera godis också? frågar hon. – Ja, allt ska stå med, svarar han. Vissa saker är förbjudna att skicka med flyg, till exempel vissa batterier, men godis går bra.",
+   "Hon väljer ett spårbart paket. Då kan hon följa det i en app hela vägen till Osaka.",
+   "En vecka senare ringer mamma. Paketet har kommit, men det stod en stund i tullen i Japan. – Jag fick betala lite, säger mamma. Det var både tullavgift och en liten hanteringsavgift.",
+   "Yuki blir lite ledsen. Nästa gång ska hon fråga om reglerna i Japan innan hon skickar något."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Varför måste Yuki fylla i en tulldeklaration?",
+    "options": [
+     "Japan ligger utanför EU.",
+     "Paketet är mycket tungt.",
+     "Hon skickar ett inrikes paket.",
+     "Hon skickar pengar."
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Japan ligger utanför EU, så du måste fylla i en tulldeklaration.",
+    "explanationJa": "{日本|にほん}はEUの{外|そと}にあるので、{税関|ぜいかん}{告知書|こくちしょ}に{記入|きにゅう}しなければなりません。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Det är förbjudet att skicka godis med flyg.",
+    "correct": false,
+    "explanationSv": "Vissa saker är förbjudna att skicka med flyg, till exempel vissa batterier, men godis går bra.",
+    "explanationJa": "{一部|いちぶ}の{電池|でんち}などは{禁止|きんし}されていますが、お{菓子|かし}は{送|おく}ってもかまいません。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Vad kan Yuki göra eftersom paketet är spårbart?",
+    "options": [
+     "Följa paketet i en app",
+     "Skicka det billigare",
+     "Slippa tullen",
+     "Skicka det inrikes"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Då kan hon följa det i en app hela vägen till Osaka.",
+    "explanationJa": "{追跡|ついせき}できる{荷物|にもつ}なので、{大阪|おおさか}に{着|つ}くまでアプリで{追|お}うことができます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "detail",
+    "promptSv": "Vad fick mamma betala?",
+    "options": [
+     "Bara tullavgift",
+     "Ingenting",
+     "Tullavgift och hanteringsavgift",
+     "Pengar för en ny tröja"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Det var både tullavgift och en liten hanteringsavgift.",
+    "explanationJa": "{関税|かんぜい}と{少|すこ}しの{手数料|てすうりょう}の{両方|りょうほう}を{払|はら}いました。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "inference",
+    "statementSv": "Yuki tänker läsa på om Japans regler nästa gång.",
+    "correct": true,
+    "explanationSv": "Nästa gång ska hon fråga om reglerna i Japan innan hon skickar något.",
+    "explanationJa": "{次|つぎ}は{送|おく}る{前|まえ}に{日本|にほん}のきまりについて{聞|き}くつもりです。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om att skicka och få paket från andra länder.",
+  "discussionPoints": [
+   "Har du skickat ett paket till ett annat land? Vad skickade du?",
+   "Har du fått betala något extra för ett paket?",
+   "Vad tycker du är bäst att skicka till någon i Japan från Sverige?",
+   "Väljer du alltid spårbara paket? Varför eller varför inte?"
+  ]
+ },
+ "standard": 2
+}

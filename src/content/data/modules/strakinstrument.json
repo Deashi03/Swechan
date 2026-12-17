@@ -1,7 +1,7 @@
 {
  "id": "m.strakinstrument",
- "contentVersion": 4,
- "updatedAt": "2026-12-13",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-17",
  "titleSv": "Stråkinstrument",
  "titleJa": "{弦楽器|げんがっき}",
  "descriptionSv": "Du lär dig att prata om stråkinstrumenten i orkestern och i folkmusiken: vad de heter, hur de skiljer sig i storlek och klang och vad man gör med stråken och strängarna när man spelar och stämmer.",
@@ -14,19 +14,11 @@
  ],
  "level": "B1",
  "prerequisites": [
-  "m.musikaliska-uttryck"
+  "m.filmmusik-och-spelmusik"
  ],
  "related": [],
- "recommendedOrder": 4421,
+ "recommendedOrder": 4410.615400000001,
  "words": [
-  {
-   "senseId": "s.instrument.1",
-   "active": true
-  },
-  {
-   "senseId": "s.sträng-noun.1",
-   "active": true
-  },
   {
    "senseId": "s.stråke.1",
    "active": true
@@ -53,10 +45,6 @@
   },
   {
    "senseId": "s.kolofonium.1",
-   "active": false
-  },
-  {
-   "senseId": "s.stämma.2",
    "active": true
   },
   {
@@ -70,18 +58,6 @@
   {
    "senseId": "s.harpa.1",
    "active": true
-  },
-  {
-   "senseId": "s.nyckelharpa.1",
-   "active": false
-  },
-  {
-   "senseId": "s.spelman.1",
-   "active": true
-  },
-  {
-   "senseId": "s.stråkkvartett.1",
-   "active": false
   }
  ],
  "reading": {
@@ -90,7 +66,7 @@
    "Naoko spelade fiol som barn i Osaka, men hon slutade när hon var tolv. Nu bor hon i Göteborg och vill börja spela igen. Hon väljer ett annat instrument: cello. Hon tycker om den djupa klangen.",
    "På ett studieförbund får hon spela på en cello som hon lånar. Läraren visar hur man håller stråken och hur man stämmer cellon. – Stråkinstrument är svåra i början, säger läraren. Man måste lyssna mycket.",
    "Före varje lektion stryker Naoko kolofonium på stråken. Ibland knäpper hon på strängarna med fingrarna i stället. En dag går en sträng sönder. Läraren hjälper henne att sätta på en ny.",
-   "I mars går Naoko på konsert i Göteborgs konserthus. Först spelar en stråkkvartett: två fioler, en altfiol och en cello. Efter pausen spelar hela orkestern, med kontrabasarna längst bak och en harpa vid sidan.",
+   "I mars går Naoko på konsert i Göteborgs konserthus. Först spelar fyra musiker: två fioler, en altfiol och en cello. Efter pausen kommer nästan hundra musiker in på scenen, med kontrabasarna längst bak och en harpa vid sidan.",
    "På midsommar åker hon till Dalarna. Där spelar en spelman fiol, och en annan spelar nyckelharpa. Alla dansar runt midsommarstången. – Nästa år vill jag spela med, säger Naoko och skrattar."
   ],
   "questions": [
@@ -112,31 +88,31 @@
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad gör Naoko före varje lektion?",
+    "focus": "usage",
+    "promptSv": "Vad gör Naoko när hon knäpper på strängarna?",
     "options": [
      "Hon byter strängar",
-     "Hon sätter stallet rätt",
-     "Hon lyssnar på en konsert",
+     "Hon stämmer cellon",
+     "Hon spelar med fingrarna i stället för med stråken",
      "Hon stryker kolofonium på stråken"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Före varje lektion stryker Naoko kolofonium på stråken.",
-    "explanationJa": "レッスンの{前|まえ}に、{弓|ゆみ}に{松脂|まつやに}を{塗|ぬ}ります。"
+    "correctIndex": 2,
+    "explanationSv": "Ibland knäpper hon på strängarna med fingrarna i stället.",
+    "explanationJa": "「knäppa」は、{弓|ゆみ}を{使|つか}わずに{指|ゆび}で{弦|げん}をはじいて{弾|ひ}くことです。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "detail",
-    "promptSv": "Vilka instrument spelar stråkkvartetten?",
+    "promptSv": "Vilka instrument spelar de fyra musikerna i början?",
     "options": [
-     "Fyra fioler",
      "Två fioler, en altfiol och en cello",
+     "Fyra fioler",
      "En fiol, en harpa och två cellor",
      "En kontrabas och tre altfioler"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Först spelar en stråkkvartett: två fioler, en altfiol och en cello.",
+    "correctIndex": 0,
+    "explanationSv": "Först spelar fyra musiker: två fioler, en altfiol och en cello.",
     "explanationJa": "バイオリン{二|ふた}つ、ビオラ、チェロです。"
    },
    {
@@ -156,20 +132,6 @@
     "correct": true,
     "explanationSv": "– Nästa år vill jag spela med, säger Naoko och skrattar.",
     "explanationJa": "{来年|らいねん}は{一緒|いっしょ}に{弾|ひ}きたいと{言|い}っています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "En stråkkvartett består av två fioler, en altfiol och en cello.",
-    "source": "Nationalencyklopedin, stråkkvartett",
-    "checked": "2026-11-26",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Nyckelharpan är ett traditionellt svenskt folkmusikinstrument, särskilt förknippat med Uppland.",
-    "source": "Nationalencyklopedin, nyckelharpa",
-    "checked": "2026-11-26",
-    "recheck": "aldrig"
    }
   ]
  },

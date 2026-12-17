@@ -1,26 +1,33 @@
 {
  "id": "m.kemiskt-avfall",
- "contentVersion": 10,
- "updatedAt": "2026-12-09",
- "titleSv": "Kemiskt avfall",
- "titleJa": "{化学廃棄物|かがくはいきぶつ}",
- "descriptionSv": "Du lär dig känna igen farliga produkter hemma, förstå vad varningarna på förpackningarna betyder och förklara hur man blir av med resterna på ett säkert sätt.",
- "descriptionJa": "{家|いえ}にある{危険|きけん}な{製品|せいひん}を{見分|みわ}け、{容器|ようき}の{警告|けいこく}の{意味|いみ}を{理解|りかい}し、{残|のこ}ったものを{安全|あんぜん}に{処分|しょぶん}する{方法|ほうほう}を{説明|せつめい}できるようになります。",
+ "contentVersion": 11,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Kemiskt avfall och mikroplast",
+ "titleJa": "{化学廃棄物|かがくはいきぶつ}とマイクロプラスチック",
+ "descriptionSv": "Lär dig förklara var mikroplast och kemiskt avfall kommer ifrån, och hur man tar hand om farligt avfall och sorterar sina sopor.",
+ "descriptionJa": "マイクロプラスチックや{化学廃棄物|かがくはいきぶつ}がどこから{来|く}るか、そして{有害|ゆうがい}なごみの{扱|あつか}い{方|かた}とごみの{分別|ぶんべつ}のしかたを{説明|せつめい}できるようになります。",
  "categoryId": "R05-A05-T04",
  "tags": [
-  "natur",
   "miljö",
   "avfall"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
-  "m.plast-och-mikroplast"
+  "m.markfororeningar"
  ],
  "related": [],
- "recommendedOrder": 2935,
+ "recommendedOrder": 2900.6493,
  "words": [
   {
-   "senseId": "s.kemikalie.1",
+   "senseId": "s.däckslitage.1",
+   "active": true
+  },
+  {
+   "senseId": "s.konstgräs.1",
+   "active": true
+  },
+  {
+   "senseId": "s.spöknät.1",
    "active": true
   },
   {
@@ -28,51 +35,11 @@
    "active": true
   },
   {
-   "senseId": "s.farligt-avfall.1",
-   "active": true
-  },
-  {
    "senseId": "s.varningssymbol.1",
    "active": true
   },
   {
-   "senseId": "s.miljöfarlig.1",
-   "active": true
-  },
-  {
-   "senseId": "s.hälsofarlig.1",
-   "active": true
-  },
-  {
-   "senseId": "s.frätande.1",
-   "active": false
-  },
-  {
-   "senseId": "s.brandfarlig.1",
-   "active": false
-  },
-  {
-   "senseId": "s.lösningsmedel.1",
-   "active": true
-  },
-  {
    "senseId": "s.färgrest.1",
-   "active": true
-  },
-  {
-   "senseId": "s.lysrör.1",
-   "active": true
-  },
-  {
-   "senseId": "s.batteri.1",
-   "active": true
-  },
-  {
-   "senseId": "s.elavfall.1",
-   "active": true
-  },
-  {
-   "senseId": "s.läkemedel.1",
    "active": true
   },
   {
@@ -81,121 +48,99 @@
   },
   {
    "senseId": "s.miljöstation.1",
-   "active": false
+   "active": true
   },
   {
-   "senseId": "s.återvinningscentral.1",
+   "senseId": "s.källsortering.1",
+   "active": true
+  },
+  {
+   "senseId": "s.restavfall.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Städdag i källaren",
+  "titleSv": "Avfall som inte syns",
   "paragraphs": [
-   "En lördag städar Elin och hennes familj i källaren. De hittar gamla burkar med färgrester, en flaska lösningsmedel, två trasiga lysrör, en låda med batterier och en påse med gamla läkemedel.",
-   "Pappa vill hälla ut det sista lösningsmedlet i avloppet. – Nej! säger dottern Elin. Det är kemiskt avfall. Det kan förorena vattnet, och reningsverken kan inte ta bort alla kemikalier.",
-   "På flaskorna finns varningssymboler. En symbol med en död fisk och ett dött träd betyder att något är miljöfarligt. Andra symboler visar att ett ämne är brandfarligt, frätande eller hälsofarligt.",
-   "Allt farligt avfall ska lämnas på rätt ställe. Färg, lösningsmedel, lysrör och elavfall kör familjen till återvinningscentralen. Batterierna lämnar de på en miljöstation vid en bensinstation, och läkemedlen lämnar de på apoteket.",
-   "När de kommer hem gör Elin en lista över alla kemikalier i huset. – Nu förvarar vi allt i sina egna förpackningar, högt upp, säger hon. Då kan inte lillebror nå dem."
+   "Det mesta av plasten i havet syns inte. Den har blivit mikroplast, alltså så små bitar att man knappt kan se dem. I Sverige kommer en stor del av mikroplasten från däckslitage. När bilen kör, nöts små bitar av däcken bort mot vägen, och regnet för dem vidare till diken, sjöar och hav.",
+   "En annan källa är konstgräs. På många fotbollsplaner ligger små gummibitar mellan plastgräset, och de följer med spelarnas skor och kläder eller sköljs bort av regnet. I havet finns också större plast. Ett spöknät är ett nät för fisk som har kommit bort och som fortsätter att fånga fiskar och fåglar i många år.",
+   "Kemiskt avfall är ett annat problem som inte syns. Det kan vara rester av färg, lösningsmedel, olja eller rengöringsmedel. Om förpackningen har en varningssymbol, till exempel en eld eller en död fisk, är innehållet farligt för människor eller för naturen.",
+   "Man får aldrig hälla ut sådant avfall i avloppet eller i naturen. Reningsverken kan inte ta bort alla kemikalier, och de kan skada livet i vattnet. En färgrest i burken ska i stället lämnas på kommunens återvinningscentral. Små mängder farligt avfall kan man ofta lämna på en miljöstation, till exempel vid en bensinstation.",
+   "Hemma börjar det med källsortering. Matavfall, förpackningar av papper, plast, glas och metall sorteras var för sig. Det som blir kvar kallas restavfall, och det bränns och blir värme och el. Farligt avfall får inte ligga bland restavfallet."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad ville pappa göra med lösningsmedlet?",
+    "promptSv": "Var kommer en stor del av mikroplasten i Sverige ifrån?",
     "options": [
-     "Sälja det",
-     "Ge det till grannen",
-     "Lämna det på apoteket",
-     "Hälla ut det i avloppet"
+     "Från spöknät",
+     "Från färgrester",
+     "Från däckslitage",
+     "Från restavfall"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Pappa vill hälla ut det sista lösningsmedlet i avloppet.",
-    "explanationJa": "{排水口|はいすいこう}に{流|なが}そうとしました。"
+    "correctIndex": 2,
+    "explanationSv": "I Sverige kommer en stor del av mikroplasten från däckslitage.",
+    "explanationJa": "スウェーデンでは、マイクロプラスチックの{多|おお}くがタイヤの{摩耗|まもう}から{来|き}ています。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför sa Elin nej?",
-    "options": [
-     "Det luktar illa",
-     "Det kan förorena vattnet",
-     "Det är dyrt",
-     "Det kan behövas senare"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Det kan förorena vattnet, och reningsverken kan inte ta bort alla kemikalier.",
-    "explanationJa": "{水|みず}を{汚染|おせん}するおそれがあるからです。"
+    "focus": "detail",
+    "statementSv": "Ett spöknät slutar fånga fisk när det har kommit bort.",
+    "correct": false,
+    "explanationSv": "Ett spöknät är ett nät för fisk som har kommit bort och som fortsätter att fånga fiskar och fåglar i många år.",
+    "explanationJa": "ゴーストネットは、なくなったあとも{何年|なんねん}も{魚|さかな}や{鳥|とり}を{捕|と}らえ{続|つづ}けます。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad betyder symbolen med en död fisk och ett dött träd?",
+    "promptSv": "Vad visar en varningssymbol på en förpackning?",
     "options": [
-     "Att något är miljöfarligt",
-     "Att något är brandfarligt",
-     "Att något går att äta",
-     "Att något är tungt"
+     "Att man kan källsortera den",
+     "Att den är gjord av plast",
+     "Att den är billig",
+     "Att innehållet är farligt"
     ],
-    "correctIndex": 0,
-    "explanationSv": "En symbol med en död fisk och ett dött träd betyder att något är miljöfarligt.",
-    "explanationJa": "{環境|かんきょう}に{有害|ゆうがい}だという{意味|いみ}です。"
+    "correctIndex": 3,
+    "explanationSv": "Om förpackningen har en varningssymbol, till exempel en eld eller en död fisk, är innehållet farligt för människor eller för naturen.",
+    "explanationJa": "{容器|ようき}に{警告|けいこく}マークがあれば、{中身|なかみ}は{人|ひと}や{自然|しぜん}にとって{危険|きけん}です。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Familjen lämnar läkemedlen på apoteket.",
-    "correct": true,
-    "explanationSv": "… och läkemedlen lämnar de på apoteket.",
-    "explanationJa": "{薬|くすり}は{薬局|やっきょく}に{持|も}って{行|い}きます。"
+    "focus": "inference",
+    "promptSv": "Varför får man inte hälla ut färg i avloppet?",
+    "options": [
+     "Avloppet blir för fullt",
+     "Reningsverken kan inte ta bort alla kemikalier",
+     "Färgen blir restavfall",
+     "Det kostar pengar"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Reningsverken kan inte ta bort alla kemikalier, och de kan skada livet i vattnet.",
+    "explanationJa": "{下水処理場|げすいしょりじょう}ではすべての{化学物質|かがくぶっしつ}を{取|と}り{除|のぞ}けず、{水|みず}の{中|なか}の{生|い}き{物|もの}を{傷|きず}つけることがあるからです。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Familjen slänger lysrören i soptunnan hemma.",
-    "correct": false,
-    "explanationSv": "Färg, lösningsmedel, lysrör och elavfall kör familjen till återvinningscentralen.",
-    "explanationJa": "{蛍光灯|けいこうとう}はリサイクルセンターに{持|も}って{行|い}きます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Färg, lösningsmedel, lysrör, batterier och elavfall räknas som farligt avfall eller elavfall och ska lämnas på återvinningscentral eller annan insamling, inte i hushållssoporna.",
-    "source": "Avfall Sverige, Sorteringsguiden; Naturvårdsverket",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Överblivna läkemedel ska lämnas på apotek.",
-    "source": "Läkemedelsverket",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Varningssymbolerna på kemikalier följer EU:s CLP-förordning; symbolen för miljöfara visar en död fisk och ett dött träd.",
-    "source": "Kemikalieinspektionen, ”Faropiktogram”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "I många kommuner finns miljöstationer, ofta vid bensinstationer, där man kan lämna små mängder farligt avfall; systemet skiljer sig mellan kommuner.",
-    "source": "Avfall Sverige; kommunernas avfallsföreskrifter",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "focus": "detail",
+    "statementSv": "Restavfallet bränns och blir värme och el.",
+    "correct": true,
+    "explanationSv": "Det som blir kvar kallas restavfall, och det bränns och blir värme och el.",
+    "explanationJa": "{残|のこ}ったごみは{燃|も}やされ、{熱|ねつ}や{電気|でんき}になります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om kemikalier hemma och om hur man blir av med dem på rätt sätt.",
+  "scenarioSv": "Ni pratar om sopor och farligt avfall hemma.",
   "discussionPoints": [
-   "Vilka kemikalier har du hemma?",
-   "Vet du var den närmaste återvinningscentralen eller miljöstationen finns?",
-   "Hur slänger man farligt avfall där du kommer ifrån?",
-   "Tittar du på varningssymbolerna när du köper rengöringsmedel?"
+   "Hur sorterar man sopor där du bor? Är det svårt?",
+   "Vad gör du med färg eller batterier som du inte behöver längre?",
+   "Tycker du att man ska sluta bygga fotbollsplaner med konstgräs?",
+   "Hur skiljer sig källsorteringen i Japan från den i Sverige?"
   ]
  },
  "standard": 2

@@ -1,30 +1,38 @@
 {
  "id": "m.hallristningar",
- "contentVersion": 9,
- "updatedAt": "2026-12-13",
+ "contentVersion": 10,
+ "updatedAt": "2026-12-17",
  "titleSv": "Hällristningar",
  "titleJa": "{岩面|がんめん}{彫刻|ちょうこく}",
- "descriptionSv": "Lär dig vad hällristningarna från bronsåldern visar och hur forskare försöker förstå dem. Du får veta vilka motiv som är vanligast, hur en hällristning skiljer sig från en hällmålning och varför världsarvet måste skyddas.",
- "descriptionJa": "{青銅器時代|せいどうきじだい}の{岩面|がんめん}{彫刻|ちょうこく}に{何|なに}が{描|えが}かれているか、そして{研究者|けんきゅうしゃ}がそれをどう{理解|りかい}しようとしているかを{学|まな}びます。どんな{題材|だいざい}が{一番|いちばん}{多|おお}いか、{岩面|がんめん}{彫刻|ちょうこく}と{岩絵|いわえ}はどう{違|ちが}うか、そしてなぜ{世界遺産|せかいいさん}を{守|まも}らなければならないのかがわかります。",
+ "descriptionSv": "Lär dig berätta vad hällristningar och runstenar visar och hur forskare tolkar dem. Du kan också förklara på svenska varför bilderna kanske handlar om ett gott år för bönderna.",
+ "descriptionJa": "{岩面|がんめん}{彫刻|ちょうこく}とルーン{石碑|せきひ}が{何|なに}を{表|あらわ}しているか、{研究者|けんきゅうしゃ}がそれをどう{解釈|かいしゃく}するかを{説明|せつめい}できるようになります。また、{絵|え}が{農民|のうみん}のよい{年|とし}への{願|ねが}いに{関係|かんけい}しているかもしれない{理由|りゆう}を、スウェーデン{語|ご}で{話|はな}せるようになります。",
  "categoryId": "R04-A05-T02",
  "tags": [
   "historia",
-  "arkeologi",
-  "fornlämningar"
+  "bronsålder",
+  "runor"
  ],
- "level": "B2",
+ "level": "C1",
  "prerequisites": [
-  "m.runstenar-och-inskrifter"
+  "m.gravhogar-och-gravfalt"
  ],
  "related": [],
- "recommendedOrder": 2313,
+ "recommendedOrder": 2300.624,
  "words": [
   {
-   "senseId": "s.hällristning.1",
+   "senseId": "s.ornamentik.1",
    "active": true
   },
   {
-   "senseId": "s.häll.2",
+   "senseId": "s.färglägga.1",
+   "active": true
+  },
+  {
+   "senseId": "s.till-minne-av.1",
+   "active": true
+  },
+  {
+   "senseId": "s.runolog.1",
    "active": true
   },
   {
@@ -32,31 +40,11 @@
    "active": true
   },
   {
-   "senseId": "s.motiv.2",
-   "active": true
-  },
-  {
    "senseId": "s.avbilda.1",
-   "active": false
-  },
-  {
-   "senseId": "s.symbol.1",
    "active": true
   },
   {
    "senseId": "s.solhjul.1",
-   "active": true
-  },
-  {
-   "senseId": "s.fotsula.1",
-   "active": true
-  },
-  {
-   "senseId": "s.jakt.1",
-   "active": true
-  },
-  {
-   "senseId": "s.yxa.1",
    "active": true
   },
   {
@@ -68,142 +56,92 @@
    "active": true
   },
   {
-   "senseId": "s.procession.1",
-   "active": false
-  },
-  {
    "senseId": "s.fruktbarhet.1",
-   "active": false
-  },
-  {
-   "senseId": "s.hällmålning.1",
-   "active": false
-  },
-  {
-   "senseId": "s.världsarv.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Bilder i berget",
+  "titleSv": "Bilder i berget och text på sten",
   "paragraphs": [
-   "Aiko besöker kusten norr om Göteborg med sin vän Johan. Här finns hundratals hällristningar från bronsåldern. Tillsammans med en grupp går de ut på en stor, slät häll i skogen.",
-   "Guiden visar först några små runda gropar. – Det här är skålgropar, säger hon. De är de vanligaste hällristningarna i hela Sverige. Sedan pekar hon på hällen. – Det vanligaste motivet här är skepp. Man har avbildat hundratals skepp, men också djur, människor och vapen.",
-   "Aiko ser en man med en stor yxa och ett solhjul. – Solhjulet är kanske en symbol för solen, säger guiden. Längre bort finns två fotsulor, en bild av jakt och en bonde som plöjer en åker. På en annan bild hoppar en akrobat över ett skepp.",
-   "– Varför gjorde de bilderna? frågar Johan. – Vi vet inte säkert, svarar guiden. Kanske var hällen en plats för ceremonier. Här ser ni en procession. Många tror att bilderna handlar om fruktbarhet, om att få bra skördar och många djur. En hällmålning är något annat: den är målad på berget, inte ristad.",
-   "Bilderna är röda, men guiden berättar att färgen inte är gammal. Den målades dit för att besökare skulle se bilderna bättre, men i dag är det inte alla som tycker att man ska göra så. Platsen är ett världsarv, och därför är det viktigt att ingen går på bilderna."
+   "En hällristning är en bild som någon har huggit eller knackat in i en slät berghäll. De flesta hällristningar i Sverige är från bronsåldern, för ungefär 3 000 år sedan. De vanligaste är skålgropar, små runda gropar som är lika stora som en kopp. Ingen vet säkert vad de betydde, men kanske lade man offer i dem.",
+   "På många hällar har man också avbildat skepp, djur, vapen och människor. En vanlig symbol är solhjulet, en ring med ett kors i. Det finns också bilder av män som plöjer en åker med hjälp av djur, och figurer som hoppar högt över ett skepp. Forskare kallar dem ibland för akrobater, eftersom de ser ut att göra svåra hopp.",
+   "Många forskare tror att bilderna handlar om fruktbarhet. För bönderna var det en fråga om liv och död att jorden gav mat och att djuren fick ungar. Solen, åkern och paren av män och kvinnor kan alltså vara en bön om ett gott år.",
+   "Runstenarna kommer mycket senare, från vikingatiden. Här är det texten som är det viktigaste. Ofta står det att någon lät resa stenen till minne av en far, en son eller en man. Runorna sitter ofta i en lång orm, och runt den finns djur som går in i varandra. Den här ornamentiken ändrades med tiden, så den hjälper forskarna att datera stenen.",
+   "Från början färglade man runstenarna med starka färger, men färgen har försvunnit i regn och sol. När en ny runsten hittas kommer en runolog för att läsa och tolka inskriften. Det är inte alltid lätt, eftersom vissa runor kan saknas och samma runa kan stå för flera ljud."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vilka hällristningar är vanligast i hela Sverige?",
+    "promptSv": "Vilka hällristningar är vanligast i Sverige?",
     "options": [
-     "Skålgropar",
-     "Skepp",
      "Solhjul",
-     "Fotsulor"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "– Det här är skålgropar, säger hon. De är de vanligaste hällristningarna i hela Sverige.",
-    "explanationJa": "スウェーデン{全体|ぜんたい}で{一番|いちばん}{多|おお}いのはカップマークです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vilket motiv är vanligast på hällen som Aiko besöker?",
-    "options": [
-     "Hästar",
-     "Hus",
-     "Fiskar",
-     "Skepp"
+     "Skepp",
+     "Akrobater",
+     "Skålgropar"
     ],
     "correctIndex": 3,
-    "explanationSv": "– Det vanligaste motivet här är skepp.",
-    "explanationJa": "この{岩|いわ}の{面|めん}で{一番|いちばん}{多|おお}い{題材|だいざい}は{船|ふね}です。"
+    "explanationSv": "De vanligaste är skålgropar, små runda gropar som är lika stora som en kopp.",
+    "explanationJa": "{最|もっと}も{多|おお}いのはカップマークで、カップくらいの{大|おお}きさの{小|ちい}さな{丸|まる}いくぼみです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Runstenarna är äldre än hällristningarna från bronsåldern.",
+    "correct": false,
+    "explanationSv": "Runstenarna kommer mycket senare, från vikingatiden.",
+    "explanationJa": "ルーン{石碑|せきひ}はずっと{後|あと}の、ヴァイキング{時代|じだい}のものです。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Hur skiljer sig en hällmålning från en hällristning?",
+    "promptSv": "Vad gör en runolog när en ny runsten hittas?",
     "options": [
-     "Den är mycket större",
-     "Den är målad på berget, inte ristad",
-     "Den finns bara i Sverige",
-     "Den är gjord av metall"
+     "Färglägger stenen",
+     "Läser och tolkar inskriften",
+     "Reser stenen igen",
+     "Plöjer runt stenen"
     ],
     "correctIndex": 1,
-    "explanationSv": "En hällmålning är något annat: den är målad på berget, inte ristad.",
-    "explanationJa": "{岩絵|いわえ}は{岩|いわ}に{彫|ほ}ったものではなく、{塗料|とりょう}で{描|か}いたものです。"
+    "explanationSv": "När en ny runsten hittas kommer en runolog för att läsa och tolka inskriften.",
+    "explanationJa": "{新|あたら}しいルーン{石碑|せきひ}が{見|み}つかると、ルーン{学者|がくしゃ}が{碑文|ひぶん}を{読|よ}んで{解釈|かいしゃく}しに{来|き}ます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Den röda färgen på bilderna är från bronsåldern.",
-    "correct": false,
-    "explanationSv": "Bilderna är röda, men guiden berättar att färgen inte är gammal.",
-    "explanationJa": "{赤|あか}い{色|いろ}は{青銅器時代|せいどうきじだい}のものではなく、{後|のち}の{時代|じだい}に{塗|ぬ}られたものです。"
+    "focus": "inference",
+    "promptSv": "Varför kan ornamentiken hjälpa forskarna?",
+    "options": [
+     "Den visar vem som ristade stenen",
+     "Stilen ändrades med tiden",
+     "Den är alltid färglagd",
+     "Den finns bara på hällar"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Den här ornamentiken ändrades med tiden, så den hjälper forskarna att datera stenen.",
+    "explanationJa": "{装飾|そうしょく}{文様|もんよう}の{様式|ようしき}は{時代|じだい}とともに{変|か}わったので、{石|いし}の{年代|ねんだい}を{決|き}める{手|て}がかりになります。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Forskarna vet inte säkert varför man gjorde hällristningarna.",
+    "statementSv": "Bilderna av åkrar och solhjul kan ha varit en bön om god mat.",
     "correct": true,
-    "explanationSv": "– Vi vet inte säkert, svarar guiden.",
-    "explanationJa": "{理由|りゆう}ははっきりわかっていません。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Hällristningarna i Tanum i Bohuslän, norr om Göteborg, är huvudsakligen från bronsåldern (omkring 1700–500 f.Kr.) och blev världsarv 1994.",
-    "source": "Unesco, ”Rock Carvings in Tanum”; Riksantikvarieämbetet, ”Hällristningar”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Vanliga motiv i Tanum är skepp, människor, djur, vapen, fotsulor, solhjul och scener med plöjning.",
-    "source": "Unesco, ”Rock Carvings in Tanum”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Skålgropar är den vanligaste typen av hällristning i Sverige. Ännu in på 1900-talet lade folk ibland offer i dem.",
-    "source": "Nationalencyklopedin, ”skålgrop”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Hällmålningar i Sverige finns främst i Norrland, är oftast från stenåldern och är målade med rödockra. Vanliga motiv är älgar, människor och båtar.",
-    "source": "Nationalencyklopedin, ”hällmålning”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Ristningarna har i modern tid målats röda för att synas. Metoden är omdiskuterad och används i dag mer sällan.",
-    "source": "Riksantikvarieämbetet, ”Hällristningar”",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Sverige har femton världsarv (2024), bland dem hällristningarna i Tanum, Birka och Drottningholm.",
-    "source": "Unesco, World Heritage List",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "explanationSv": "Solen, åkern och paren av män och kvinnor kan alltså vara en bön om ett gott år.",
+    "explanationJa": "{太陽|たいよう}や{畑|はたけ}や{男女|だんじょ}の{組|くみ}は、よい{年|とし}を{願|ねが}う{祈|いの}りだったのかもしれません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om bilder i berget och om vad de kan betyda.",
+  "scenarioSv": "Ni pratar om bilder och texter som människor har lämnat efter sig i sten.",
   "discussionPoints": [
-   "Vilket motiv på hällristningarna tycker du är mest intressant?",
-   "Varför tror du att människor gjorde bilder i berget?",
-   "Tycker du att man ska måla ristningarna röda så att de syns bättre?",
-   "Finns det gamla bilder på stenar eller i grottor i Japan?"
+   "Finns det hällristningar eller gamla stenar med text i Japan? Vad vet du om dem?",
+   "Varför tror du att människor ville rista bilder i berget?",
+   "Vad skulle du vilja skriva på en sten till minne av någon?",
+   "Ska man måla i gamla ristningar så att de syns bättre, eller ska man låta dem vara? Varför?"
   ]
  },
  "standard": 2

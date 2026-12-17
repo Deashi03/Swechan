@@ -1,38 +1,50 @@
 {
  "id": "m.navigationssystem",
- "contentVersion": 9,
- "updatedAt": "2026-12-13",
+ "contentVersion": 10,
+ "updatedAt": "2026-12-17",
  "titleSv": "Navigationssystem",
- "titleJa": "ナビゲーションシステム",
- "descriptionSv": "Du lär dig hur ett flygplan hittar rätt väg och hur flygledarna håller ordning på trafiken, och kan förstå nyheter om förseningar och plan som måste landa någon annanstans.",
- "descriptionJa": "{飛行機|ひこうき}がどのように{正|ただ}しい{道|みち}を{見|み}つけるのか、{管制官|かんせいかん}がどのように{空|そら}の{交通|こうつう}を{整理|せいり}しているのかを{学|まな}びます。{遅|おく}れや、{別|べつ}の{空港|くうこう}に{着陸|ちゃくりく}しなければならなくなった{飛行機|ひこうき}についてのニュースが{理解|りかい}できるようになります。",
+ "titleJa": "{航法|こうほう}システム",
+ "descriptionSv": "Lär dig förklara hur en pilot planerar en flygning, styr planet och hittar rätt även när hon inte ser marken.",
+ "descriptionJa": "パイロットがどのように{飛行|ひこう}を{計画|けいかく}し、{飛行機|ひこうき}を{操縦|そうじゅう}し、{地面|じめん}が{見|み}えないときにも{正|ただ}しい{方向|ほうこう}を{見|み}つけるかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A06-T04",
  "tags": [
   "flyg",
   "teknik",
-  "fordon"
+  "navigation"
  ],
  "level": "B2",
  "prerequisites": [
   "m.flygplansinstrument"
  ],
  "related": [],
- "recommendedOrder": 4246,
+ "recommendedOrder": 4210.6315,
  "words": [
   {
+   "senseId": "s.knop.2",
+   "active": true
+  },
+  {
+   "senseId": "s.konstgjord-horisont.1",
+   "active": true
+  },
+  {
+   "senseId": "s.bränslemätare.1",
+   "active": true
+  },
+  {
+   "senseId": "s.styrspak.1",
+   "active": true
+  },
+  {
+   "senseId": "s.gasreglage.1",
+   "active": true
+  },
+  {
+   "senseId": "s.instrumentflygning.1",
+   "active": true
+  },
+  {
    "senseId": "s.navigation.1",
-   "active": true
-  },
-  {
-   "senseId": "s.position.1",
-   "active": true
-  },
-  {
-   "senseId": "s.satellit.1",
-   "active": true
-  },
-  {
-   "senseId": "s.GPS.1",
    "active": true
   },
   {
@@ -45,151 +57,91 @@
   },
   {
    "senseId": "s.färdplan.1",
-   "active": false
-  },
-  {
-   "senseId": "s.radiofyr.1",
-   "active": false
-  },
-  {
-   "senseId": "s.radar.1",
-   "active": true
-  },
-  {
-   "senseId": "s.transponder.1",
-   "active": false
-  },
-  {
-   "senseId": "s.flygtrafik.1",
-   "active": true
-  },
-  {
-   "senseId": "s.luftrum.1",
-   "active": false
-  },
-  {
-   "senseId": "s.flygledare.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kontrolltorn.1",
-   "active": true
-  },
-  {
-   "senseId": "s.anropa.1",
-   "active": true
-  },
-  {
-   "senseId": "s.anflygning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.omdirigera.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "En morgon i tornet",
+  "titleSv": "Att hitta rätt i luften",
   "paragraphs": [
-   "Saki läser till ingenjör i Göteborg. Hennes vän Johan är flygledare på flygplatsen utanför stan, och en morgon får hon följa med honom upp i kontrolltornet.",
-   "Från tornet ser man ut över hela flygplatsen. På skärmarna syns all flygtrafik i luftrummet runt Göteborg. – Varje prick är ett plan, säger Johan. Radarn hittar planen, och transpondern i varje plan skickar planets kod och flyghöjd.",
-   "Johan berättar att piloterna lämnar in en färdplan före varje resa. Där står flygrutten, flyghöjden och tiderna. Under resan sköts navigationen mest med GPS och satelliter, men det finns också radiofyrar på marken. – Ett plan vet alltid sin position och sin kurs, säger han.",
-   "En pilot anropar tornet över radion. Planet kommer från Tyskland och är på anflygning. – Ni får landa på landningsbana 21, svarar Johan lugnt.",
-   "Plötsligt kommer det tät dimma. Två plan kan inte landa, och Johan måste omdirigera dem till Stockholm. – Det är tråkigt för passagerarna, men säkerheten går först, säger Johan. Saki förstår att jobbet kräver lugn och koncentration."
+   "Navigation handlar om två frågor: Var är jag nu, och åt vilket håll ska jag åka för att komma fram? Förr använde piloter kompass, kartor och sådant de kunde se på marken. I dag får flygplanen sin position från satelliter, men frågorna är fortfarande samma.",
+   "Arbetet börjar före starten. Piloten lämnar in en färdplan, där det står varifrån och vart planet ska, vilken flygrutt det ska följa, på vilken höjd det ska flyga och när det beräknas landa. En flygrutt är alltså vägen genom luften, och kursen är den riktning som planet åker i just nu. Kursen anges i grader: 90 grader är öster och 180 grader är söder.",
+   "I cockpiten har piloten två viktiga reglage. Med styrspaken styr hon vart planet ska: drar hon den bakåt pekar nosen uppåt. Med gasreglaget bestämmer hon hur mycket kraft motorn ska ge. Farten läser hon av i knop, inte i kilometer i timmen. En knop är ungefär 1,85 kilometer i timmen. Bränslemätaren visar hur mycket bränsle som finns kvar, och den måste hon hålla koll på under hela resan.",
+   "I moln eller mörker kan piloten inte se marken eller horisonten. Då flyger hon efter mätarna, och det kallas instrumentflygning. Det kräver ett särskilt certifikat, eftersom kroppen kan lura en. Man kan tro att planet flyger rakt fast det lutar.",
+   "Den viktigaste mätaren i molnen är den konstgjorda horisonten. Den visar en linje mellan himlen, som är blå, och marken, som är brun. Lutar planet, lutar linjen också. Så vet piloten hur planet ligger i luften, även när hon inte ser något utanför fönstret."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Var arbetar Johan?",
+    "promptSv": "Vad står det i en färdplan, enligt texten?",
     "options": [
-     "På en skola i Göteborg",
-     "I kontrolltornet på flygplatsen",
-     "På ett flygbolag i Tyskland",
-     "I en hangar i Stockholm"
+     "Namnen på alla passagerare",
+     "Flygrutt, flyghöjd och tider",
+     "Priset på biljetterna",
+     "Vad det blir för mat"
     ],
     "correctIndex": 1,
-    "explanationSv": "Hennes vän Johan är flygledare på flygplatsen utanför stan …",
-    "explanationJa": "ヨハンは{町|まち}の{外|そと}にある{空港|くうこう}の{管制官|かんせいかん}です。"
+    "explanationSv": "Piloten lämnar in en färdplan, där det står varifrån och vart planet ska, vilken flygrutt det ska följa, på vilken höjd det ska flyga och när det beräknas landa.",
+    "explanationJa": "{飛行計画|ひこうけいかく}には、ルート、{高度|こうど}、{時刻|じこく}などが{書|か}いてあります。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad skickar transpondern?",
+    "focus": "usage",
+    "promptSv": "Vilken kurs har ett plan som flyger mot söder?",
     "options": [
-     "Vädret på flygplatsen",
-     "Musik till passagerarna",
-     "Namnen på piloterna",
-     "Planets kod och flyghöjd"
+     "180 grader",
+     "90 grader",
+     "0 grader",
+     "270 grader"
     ],
-    "correctIndex": 3,
-    "explanationSv": "… transpondern i varje plan skickar planets kod och flyghöjd.",
-    "explanationJa": "トランスポンダーは{飛行機|ひこうき}のコードと{高度|こうど}を{送|おく}ります。"
+    "correctIndex": 0,
+    "explanationSv": "Kursen anges i grader: 90 grader är öster och 180 grader är söder.",
+    "explanationJa": "{針路|しんろ}は{度|ど}で{表|あらわ}し、180{度|ど}は{南|みなみ}です。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför måste två plan omdirigeras till Stockholm?",
-    "options": [
-     "Banan är för kort",
-     "Planen har för lite bränsle",
-     "Det kommer tät dimma",
-     "Piloterna är sjuka"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Plötsligt kommer det tät dimma. Två plan kan inte landa, och Johan måste omdirigera dem till Stockholm.",
-    "explanationJa": "{急|きゅう}に{濃|こ}い{霧|きり}が{出|で}たからです。"
+    "focus": "detail",
+    "statementSv": "Piloten bestämmer motorns kraft med styrspaken.",
+    "correct": false,
+    "explanationSv": "Med gasreglaget bestämmer hon hur mycket kraft motorn ska ge.",
+    "explanationJa": "エンジンの{力|ちから}を{決|き}めるのは{操縦桿|そうじゅうかん}ではなく、スロットルレバーです。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "I dag sköts navigationen bara med radiofyrar.",
-    "correct": false,
-    "explanationSv": "Under resan sköts navigationen mest med GPS och satelliter, men det finns också radiofyrar på marken.",
-    "explanationJa": "ナビゲーションはおもにGPSと{衛星|えいせい}で{行|おこな}われます。"
+    "focus": "inference",
+    "statementSv": "Vid instrumentflygning kan piloten inte lita på vad kroppen känner.",
+    "correct": true,
+    "explanationSv": "Det kräver ett särskilt certifikat, eftersom kroppen kan lura en.",
+    "explanationJa": "{体|からだ}の{感覚|かんかく}はだまされることがあるので、{計器|けいき}だけを{頼|たよ}りにします。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Johan blir stressad när piloten anropar tornet.",
-    "correct": false,
-    "explanationSv": "– Ni får landa på landningsbana 21, svarar Johan lugnt.",
-    "explanationJa": "ヨハンは{落|お}ち{着|つ}いて{答|こた}えています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Göteborgs flygplats Landvetter har en landningsbana med beteckningen 03/21.",
-    "source": "Swedavia, ”Göteborg Landvetter Airport”",
-    "checked": "2026-11-23",
-    "recheck": "årligen"
-   },
-   {
-    "text": "En transponder i flygplanet svarar på signaler från markradarn och skickar bland annat planets kod och flyghöjd.",
-    "source": "Nationalencyklopedin, uppslaget ”transponder”",
-    "checked": "2026-11-23",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Flygplan navigerar i dag främst med satellitnavigering (GPS), men radiofyrar på marken finns kvar som stöd.",
-    "source": "Luftfartsverket (LFV), ”Navigation”",
-    "checked": "2026-11-23",
-    "recheck": "årligen"
+    "promptSv": "Vad visar det att linjen i den konstgjorda horisonten lutar?",
+    "options": [
+     "Att bränslet tar slut",
+     "Att planet flyger fort",
+     "Att planet har bytt flygrutt",
+     "Att planet lutar"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Lutar planet, lutar linjen också.",
+    "explanationJa": "{人工水平儀|じんこうすいへいぎ}の{線|せん}が{傾|かたむ}いているのは、{飛行機|ひこうき}が{傾|かたむ}いているということです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om navigation, GPS och yrket som flygledare.",
+  "scenarioSv": "Ni pratar om hur man hittar rätt, i luften och på marken.",
   "discussionPoints": [
-   "Hur hittar du vägen i en ny stad: med karta, GPS eller genom att fråga någon?",
-   "Skulle du vilja arbeta som flygledare? Vad tror du är svårast?",
-   "Har ditt plan någon gång blivit försenat eller omdirigerat? Vad hände?",
-   "Vad skulle hända om GPS:en slutade fungera i hela världen en dag?"
+   "Hur hittar du vägen i en stad som du inte känner?",
+   "Har du någon gång gått vilse? Vad gjorde du då?",
+   "Skulle du kunna flyga ett plan efter bara mätarna? Varför eller varför inte?",
+   "Vad tror du att piloter gjorde innan det fanns satelliter?"
   ]
  },
  "standard": 2

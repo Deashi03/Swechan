@@ -1,24 +1,23 @@
 {
- "standard": 2,
  "id": "m.halsoundersokningar",
- "contentVersion": 4,
- "updatedAt": "2026-12-13",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-17",
  "titleSv": "Hälsoundersökningar",
  "titleJa": "{健康診断|けんこうしんだん}",
- "descriptionSv": "Lär dig vad som händer när du går på en hälsokontroll eller screening: vilka prov som tas, vad mätvärdena betyder och varför det är bra att upptäcka sjukdomar tidigt.",
- "descriptionJa": "{健康診断|けんこうしんだん}やスクリーニングを{受|う}けるときに{何|なに}をするか、どんな{検査|けんさ}があるか、{測定値|そくていち}が{何|なに}を{意味|いみ}するか、そして{病気|びょうき}を{早|はや}く{見|み}つけることがなぜ{大切|たいせつ}かがわかるようになります。",
+ "descriptionSv": "Lär dig förstå vilka kontroller och undersökningar man kallas till i Sverige och berätta om en hälsokontroll.",
+ "descriptionJa": "スウェーデンで{受|う}けるよう{呼|よ}ばれる{検査|けんさ}や{健診|けんしん}が{分|わ}かり、{健康|けんこう}チェックについて{話|はな}せるようになります。",
  "categoryId": "R02-A02-T06",
  "tags": [
+  "vardag",
   "hälsa",
-  "förebyggande",
-  "vård"
+  "vården"
  ],
  "level": "B1",
  "prerequisites": [
-  "m.mun-och-tandhalsa"
+  "m.fran-symtom-till-diagnos"
  ],
  "related": [],
- "recommendedOrder": 856,
+ "recommendedOrder": 800.7053000000001,
  "words": [
   {
    "senseId": "s.hälsoundersökning.1",
@@ -29,27 +28,11 @@
    "active": true
   },
   {
-   "senseId": "s.hälsosamtal.1",
-   "active": true
-  },
-  {
    "senseId": "s.väga-sig.1",
    "active": true
   },
   {
-   "senseId": "s.BMI.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kolesterol.1",
-   "active": true
-  },
-  {
    "senseId": "s.blodvärde.1",
-   "active": true
-  },
-  {
-   "senseId": "s.mätvärde.1",
    "active": true
   },
   {
@@ -75,114 +58,99 @@
   {
    "senseId": "s.rutinkontroll.1",
    "active": true
-  },
-  {
-   "senseId": "s.förebyggande.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "En vanlig kontroll",
+  "titleSv": "En vecka med kontroller",
   "paragraphs": [
-   "Max mamma har fyllt femtio. Hon har fått en kallelse till en hälsoundersökning på vårdcentralen. Det är en hälsokontroll som regionen erbjuder alla som är femtio år.",
-   "Först har hon ett hälsosamtal med en sjuksköterska. De pratar om mat, motion, sömn och stress. Sedan får hon väga sig, och sjuksköterskan räknar ut hennes BMI.",
-   "Sjuksköterskan tar också ett blodprov för att mäta kolesterol och andra blodvärden. Efter blodtrycksmätningen skickar hon alla mätvärden till läkaren.",
-   "Max mamma går också på screening för cancer. Hon har gjort mammografi och tagit ett cellprov hos barnmorskan.",
-   "Hon har också gjort ett hörseltest, eftersom hon har svårt att höra när många pratar. – En rutinkontroll är förebyggande, säger läkaren. Om man hittar en sjukdom tidigt är den ofta lättare att behandla."
+   "Karin är 52 år och tycker inte om att gå till vården. Men den här hösten har hon fått tre brev på samma gång. Hon bestämmer sig för att ta allt på en vecka.",
+   "På måndagen går hon på en hälsoundersökning som hennes jobb betalar. Hon får väga sig, och sköterskan gör en blodtrycksmätning och tar blodprov. – Det är en vanlig hälsokontroll, säger sköterskan. Blodvärdena får du om en vecka.",
+   "På onsdagen är det mammografi. Alla kvinnor i hennes ålder kallas regelbundet, och det kostar inget. – Det är en screening, förklarar sköterskan. Vi undersöker alla, så att vi kan hitta cancer innan den ger symtom.",
+   "På torsdagen tar en barnmorska ett cellprov. Det går på några minuter. Karin tänker att det inte var så farligt som hon trodde. Och på fredagen gör hon ett hörseltest, eftersom hon har svårt att höra vad folk säger på möten.",
+   "Veckan efter kommer svaren. Alla blodvärden är bra, och hörseln är bara lite sämre än förut. – Nu är jag klar för den här gången, säger Karin till sin man. – Bra, säger han. Men en rutinkontroll om några år behöver du ändå."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Varför går Max mamma till vårdcentralen?",
+    "promptSv": "Vem betalar Karins hälsoundersökning?",
     "options": [
-     "Hon är sjuk",
-     "Hon har ont i ryggen",
-     "Hon ska vaccinera sig",
-     "Hon har fått en kallelse till en hälsoundersökning"
+     "Hennes jobb",
+     "Hennes man",
+     "Hon själv",
+     "Hennes läkare"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Hon har fått en kallelse till en hälsoundersökning på vårdcentralen.",
-    "explanationJa": "{健康診断|けんこうしんだん}の{案内|あんない}が{届|とど}いたからです。"
+    "correctIndex": 0,
+    "explanationSv": "På måndagen går hon på en hälsoundersökning som hennes jobb betalar.",
+    "explanationJa": "{健康診断|けんこうしんだん}は{会社|かいしゃ}が{払|はら}います。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad pratar hon om i hälsosamtalet?",
+    "focus": "usage",
+    "promptSv": "Vad är en screening enligt sköterskan?",
     "options": [
-     "Mat, motion, sömn och stress",
-     "Arbete och pengar",
-     "Resor",
-     "Familjen"
+     "Man undersöker många för att hitta sjukdom tidigt.",
+     "Man tittar på en skärm.",
+     "Man undersöker bara den som är sjuk.",
+     "Man mäter blodtrycket."
     ],
     "correctIndex": 0,
-    "explanationSv": "De pratar om mat, motion, sömn och stress.",
-    "explanationJa": "{食事|しょくじ}・{運動|うんどう}・{睡眠|すいみん}・ストレスです。"
+    "explanationSv": "Vi undersöker alla, så att vi kan hitta cancer innan den ger symtom.",
+    "explanationJa": "{症状|しょうじょう}が{出|で}る{前|まえ}にがんを{見|み}つけるため、{全員|ぜんいん}を{調|しら}べることです。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "Sjuksköterskan mäter kolesterol med ett blodprov.",
-    "correct": true,
-    "explanationSv": "Sjuksköterskan tar också ett blodprov för att mäta kolesterol …",
-    "explanationJa": "{血液検査|けつえきけんさ}でコレステロールを{測|はか}ります。"
-   },
-   {
-    "kind": "choice",
-    "id": "q4",
-    "focus": "detail",
-    "promptSv": "Varför gör hon ett hörseltest?",
-    "options": [
-     "Hon har ont i örat",
-     "Hon ska börja ett nytt jobb",
-     "Hon har svårt att höra när många pratar",
-     "Hennes son vill det"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "… eftersom hon har svårt att höra när många pratar.",
-    "explanationJa": "{大勢|おおぜい}が{話|はな}していると{聞|き}こえにくいからです。"
+    "statementSv": "Cellprovet tar lång tid.",
+    "correct": false,
+    "explanationSv": "Det går på några minuter.",
+    "explanationJa": "{数分|すうふん}で{終|お}わります。"
    },
    {
     "kind": "truefalse",
-    "id": "q5",
+    "id": "q4",
     "focus": "inference",
-    "statementSv": "Läkaren tycker att hälsokontroller är bra.",
+    "statementSv": "Karin var orolig innan hon gick till barnmorskan.",
     "correct": true,
-    "explanationSv": "Om man hittar en sjukdom tidigt är den ofta lättare att behandla.",
-    "explanationJa": "{早|はや}く{見|み}つかれば{治療|ちりょう}しやすいと{言|い}っています。"
+    "explanationSv": "Karin tänker att det inte var så farligt som hon trodde.",
+    "explanationJa": "{思|おも}っていたほど{大変|たいへん}ではなかったので、{前|まえ}は{心配|しんぱい}していたと{分|わ}かります。"
+   },
+   {
+    "kind": "choice",
+    "id": "q5",
+    "focus": "detail",
+    "promptSv": "Varför gör Karin ett hörseltest?",
+    "options": [
+     "Hennes man vill det.",
+     "Hon har ont i örat.",
+     "Alla på jobbet måste göra det.",
+     "Hon har svårt att höra på möten."
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Och på fredagen gör hon ett hörseltest, eftersom hon har svårt att höra vad folk säger på möten.",
+    "explanationJa": "{会議|かいぎ}で{人|ひと}の{話|はなし}が{聞|き}き{取|と}りにくいからです。"
    }
   ],
   "factSources": [
    {
-    "text": "Mammografi erbjuds kvinnor mellan 40 och 74 år.",
-    "source": "Socialstyrelsen; 1177: Mammografi",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Cellprov för att upptäcka cellförändringar i livmoderhalsen erbjuds kvinnor mellan 23 och 70 år.",
-    "source": "Socialstyrelsen; 1177: Cellprovtagning",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Hälsosamtal för vissa åldrar, till exempel 40, 50 och 60 år, erbjuds i flera regioner men inte i alla.",
-    "source": "1177",
-    "checked": "2026-12-02",
+    "text": "I Sverige kallas kvinnor regelbundet till mammografi, och screeningen är avgiftsfri.",
+    "source": "1177: Mammografi och cellprovtagning",
+    "checked": "2026-12-17",
     "recheck": "årligen"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hälsokontroller.",
+  "scenarioSv": "Ni pratar om hälsokontroller och om att gå till vården fast man inte är sjuk.",
   "discussionPoints": [
-   "Går du på hälsokontroll varje år i Japan?",
-   "Vad brukar man undersöka på en hälsokontroll?",
-   "Tycker du om att väga dig?",
-   "Vad tycker du om screening?"
+   "Brukar du gå på hälsoundersökningar? Hur ofta?",
+   "Vad tycker du om att väga sig?",
+   "Varför tror du att screening är viktigt?",
+   "Hur fungerar hälsokontroller på jobbet i Japan och i Sverige?"
   ]
- }
+ },
+ "standard": 2
 }

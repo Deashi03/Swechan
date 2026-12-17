@@ -16,7 +16,7 @@ function OpenDict() {
 }
 
 describe('ExerciseView – pictures (0.6)', () => {
-  const pool = repo.getModule('m.trojor-och-skjortor')!.words.map((w) => w.senseId);
+  const pool = repo.getModule('m.trojor-skjortor-och-blusar')!.words.map((w) => w.senseId);
   it('picture → word: shows the picture and four words', () => {
     const ex = genImageChoice(repo.getSense('s.kofta.1')!, { repo, poolSenseIds: pool, seed: 2 })!;
     render(<DictionarySheetProvider><ExerciseView exercise={ex} onDone={() => undefined} /></DictionarySheetProvider>);
@@ -139,7 +139,7 @@ describe('Japanese about the word is large and dark (0.15)', () => {
     for (const el of word) expect(el.classList.contains('muted')).toBe(false);
   });
   it('picture exercise feedback shows the Japanese gloss with ja-word', () => {
-    const pool = repo.getModule('m.ansiktsuttryck-och-miner')!.words.map((w) => w.senseId);
+    const pool = repo.getModule('m.miner-och-leenden')!.words.map((w) => w.senseId);
     const ex = genImageChoice(repo.getSense('s.rynka-pannan.1')!, { repo, poolSenseIds: pool, seed: 1 })!;
     render(<DictionarySheetProvider><ExerciseView exercise={ex} onDone={() => undefined} /></DictionarySheetProvider>);
     const right = ex.options[ex.correctIndex]!;
@@ -153,7 +153,7 @@ describe('Japanese about the word is large and dark (0.15)', () => {
 describe('picture → word shows the Japanese word and plays an animation once (0.16)', () => {
   it('the Japanese word of the target is shown under the picture', () => {
     const sense = repo.getSense('s.rynka-pannan.1')!;
-    const pool = repo.getModule('m.ansiktsuttryck-och-miner')!.words.map((w) => w.senseId);
+    const pool = repo.getModule('m.miner-och-leenden')!.words.map((w) => w.senseId);
     const ex = genImageChoice(sense, { repo, poolSenseIds: pool, seed: 1 })!;
     expect(ex.prompt).toBe(sense.sense.ja);
     expect(ex.promptLang).toBe('ja');

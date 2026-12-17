@@ -7,7 +7,7 @@
  * drops. Abstract words and adjectives are small symbolic scenes where the coloured idea dominates and a grey copy
  * stands beside it as contrast. Digits only; no words, no brands and no pointing fingers.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, waIn, waPulse, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, waIn, waPulse, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, arm } from './people';
 import { P as F, type Mood, greyed } from './blindFix';
@@ -126,7 +126,7 @@ export const GARDENING_MOTIFS: Record<string, Svg> = {
   /** regntunna: rain falls on a roof; a drainpipe from the gutter leads into a big green barrel full of water, and from a tap at the bottom water runs into a watering can. */
   'odl.regntunna': all(bg('#c8d4de'), ...[[20, 10], [40, 16], [60, 8], [80, 14], [100, 10]].map(([a, b]) => line(`M${a} ${b} l-3 8`, WATER2, 1.4)), rect(4, 24, 50, 88, '#e8d8c0', 0, C.ink, 1.2), path('M2 26 L56 26 L56 22 L2 22 Z', C.dark, C.ink, 1), path('M50 26 L50 40 L64 40 L64 52', 'none', C.ink, 6), path('M50 26 L50 40 L64 40 L64 52', 'none', '#9aa3ad', 4), path('M56 52 L96 52 L94 104 L58 104 Z', '#3f8a5a', C.ink, 1.5), ellipse(76, 52, 20, 3, WATER, C.ink, 1), line('M58 66 L94 66 M58 88 L94 88', '#2f6e4a', 1.4), rect(92, 92, 8, 4, '#9aa3ad', 1, C.ink, 1), line('M99 96 L100 104', WATER2, 1.6), can(98, 112, 0.6, 0, '#5a8ad0'), ring(76, 78, 24, 30)),
   /** droppbevattning: a thin black hose lies along a row of plants on the soil, and from a small hole next to each plant a single drop falls into the ground, one drop ringed in orange. */
-  'odl.droppbevattning': all(bg(SKY), soilCut(84), line('M4 82 L116 82', C.ink, 3.4), line('M4 82 L116 82', '#3d3f4a', 2.2), ...[22, 48, 74, 100].map((x) => all(plant(x + 6, 84, 36, LEAF, 4), circle(x, 82, 0.9, WATER2, null), drop(x, 90, 0.8), ellipse(x, 98, 5, 2, 'rgba(63,134,192,0.4)', null))), ring(48, 90, 8), sunG(100, 18)),
+  'odl.droppbevattning': all(bg(SKY), soilCut(84), line('M4 82 L116 82', C.ink, 3.4), line('M4 82 L116 82', '#3d3f4a', 2.2), ...[22, 48, 74, 100].map((x) => all(plant(x + 6, 84, 36, LEAF, 4), circle(x, 82, 0.9, WATER2, null), moving(`odl-droppbevattning-${x}`, '0%{transform:translate(0,-7px);opacity:0}20%{opacity:1}70%,100%{transform:translate(0,0);opacity:1}', { dur: 2, delay: x / 100 }, drop(x, 90, 0.8)), ellipse(x, 98, 5, 2, 'rgba(63,134,192,0.4)', null))), ring(48, 90, 8), sunG(100, 18)),
   /** dräneringshål: a pot is cut open so you see the soil inside and a round hole in its bottom; water drips out through the hole into a saucer; the hole is ringed in orange. */
   'odl.dräneringshål': all(bg(), ground, path('M30 30 L90 30 L80 96 L40 96 Z', TERRA, C.ink, 1.6), path('M35 40 L85 40 L78 92 L42 92 Z', SOIL, C.ink, 1), dots(36, 42, 46, 48, 40, SOIL2, 5, 0.8), rect(52, 92, 16, 4, PAPER, 1, C.ink, 1), plant(60, 40, 22, LEAF, 3), drop(60, 100, 0.8), drop(60, 108, 0.6), ellipse(60, 110, 30, 3, '#b8574a', C.ink, 1.2), ring(60, 94, 14, 7)),
   // ── 2853 Jord och kompost ──

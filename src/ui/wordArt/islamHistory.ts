@@ -9,7 +9,7 @@
  * letters or verses. A grey copy stands beside the coloured one where the contrast carries the meaning.
  * Digits only; no words in the pictures and no pointing fingers.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, waIn, waPulse, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, waIn, waPulse, moving, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, T, arm, bubble, heart } from './people';
 import { P as F, type Mood, greyed } from './blindFix';
@@ -264,8 +264,8 @@ export const ISLAM_MOTIFS: Record<string, Svg> = {
     rug(4, 104, 112, 8, RED), ...[18, 44, 70, 96].map((x, i) => kneel(x, 0.62, ['#e8eef2', '#c9d8e6', '#d8c9a0', '#e8eef2'][i]!, '#6b7a8a', { hat: kCap }))),
   'islam.böneutropare': all(sky('#f6d9a8', 112), minaretT(52, 112, 1.3, CREAM, GREEN), bust(52, 34, C.white, bCap, 1.2), hand(62, 32, 0.5, -20), waves(68, 34, 4, HL), greyed(at(98, 112, 1, rect(-14, -24, 28, 24, CREAM, 1, C.ink, 1.2), rect(-4, -12, 8, 12, '#6b4a2e', 1, null))), ground),
   'islam.bönematta': all(g('translate(60 70) rotate(-8)', rug(-40, -26, 80, 52, RED, '#f2d48a')), g('translate(60 70) rotate(-8)', star8(0, 6, 7, '#f2d48a', C.ink), path('M40 -26 C48 -26 48 26 40 26', '#8a2a24', C.ink, 1.3))),
-  'islam.tvagning': all(rect(4, 4, 112, 108, '#e8f0f2', 3, null), rect(4, 40, 112, 6, '#c9d2d6', 1, C.ink, 1.2), ...[24, 60, 96].map((x) => all(path(`M${x - 3} 46 L${x - 3} 52 L${x + 4} 52`, 'none', C.silver, 3), drop(x + 4, 58, 0.8), drop(x + 4, 66, 0.7))),
-    rect(4, 90, 112, 6, '#c9d2d6', 1, C.ink, 1), sit(60, 0.9, '#e8eef2', { cap: sCap }), hand(70, 74, 0.6, 180), drop(64, 82, 0.8), drop(70, 84, 0.7), greyed(sit(24, 0.7, C.grey), sit(96, 0.7, C.grey))),
+  'islam.tvagning': all(rect(4, 4, 112, 108, '#e8f0f2', 3, null), rect(4, 40, 112, 6, '#c9d2d6', 1, C.ink, 1.2), ...[24, 60, 96].map((x) => all(path(`M${x - 3} 46 L${x - 3} 52 L${x + 4} 52`, 'none', C.silver, 3), waIn(`islam-tvagning-${x}`, 0, -6, drop(x + 4, 58, 0.8), drop(x + 4, 66, 0.7)))),
+    rect(4, 90, 112, 6, '#c9d2d6', 1, C.ink, 1), sit(60, 0.9, '#e8eef2', { cap: sCap }), hand(70, 74, 0.6, 180), waIn('islam-tvagning-h', 0, -6, drop(64, 82, 0.8), drop(70, 84, 0.7)), greyed(sit(24, 0.7, C.grey), sit(96, 0.7, C.grey))),
   'islam.de-fem-pelarna': all(path('M8 30 L60 8 L112 30 Z', GREEN, C.ink, 1.6), finial(60, 9, 1.2), rect(8, 30, 104, 8, '#d9c9a0', 1, C.ink, 1.3), rect(8, 104, 104, 8, '#d9c9a0', 1, C.ink, 1.3),
     ...[20, 40, 60, 80, 100].map((x) => all(rect(x - 6, 38, 12, 66, CREAM, 1, C.ink, 1.3), line(`M${x - 2} 42 L${x - 2} 100 M${x + 2} 42 L${x + 2} 100`, '#d9c9a0', 1))),
     bubble(20, 60, 12, T(20, 63, '1', 8, NIGHT), true), at(40, 64, 0.5, rug(-10, -8, 20, 16, RED)), coin(60, 62, 5), at(80, 62, 1, crescent(0, 0, 5, GOLD, C.ink)), kaaba(100, 70, 0.55)),
@@ -273,7 +273,7 @@ export const ISLAM_MOTIFS: Record<string, Svg> = {
   'islam.slöja': all(woman(60, 1.02, '#3f6fb5', '#c96b3c'), on(60, 1.02, path('M-12 -48 C-6 -44 6 -44 12 -48', 'none', '#e8a07a', 1.4)), ground),
 
   // ── 2125 Islamiska högtider ──
-  'islam.nymåne': all(sky(NIGHT, 112), rect(4, 86, 112, 26, '#1f2a4a', 0, null), path('M4 92 C30 84 60 90 80 86 C96 84 108 88 116 86 L116 112 L4 112 Z', '#3a3a3a', null), circle(60, 50, 16, 'none', '#5a6a8a', 1.2, ), crescent(60, 50, 16, '#f6e08a', null), ...[[16, 16], [100, 20], [30, 40], [96, 64], [80, 14]].map(([x, y]) => starDot(x!, y!))),
+  'islam.nymåne': all(sky(NIGHT, 112), rect(4, 86, 112, 26, '#1f2a4a', 0, null), path('M4 92 C30 84 60 90 80 86 C96 84 108 88 116 86 L116 112 L4 112 Z', '#3a3a3a', null), circle(60, 50, 16, 'none', '#5a6a8a', 1.2, ), moving('islam-nymane', '0%{opacity:.2}50%,100%{opacity:1}', { dur: 3.2 }, crescent(60, 50, 16, '#f6e08a', null)), ...[[16, 16], [100, 20], [30, 40], [96, 64], [80, 14]].map(([x, y]) => starDot(x!, y!))),
   'islam.ramadan': all(sky(NIGHT, 112), crescent(60, 26, 13, '#f6e08a', null), ...[[18, 18], [100, 22], [32, 46], [92, 48]].map(([x, y]) => starDot(x!, y!)), line('M4 54 C30 64 90 64 116 54', '#c9b98a', 1.2),
     ...[[20, 66, GOLD], [40, 70, RED], [60, 72, GREEN], [80, 70, TILE], [100, 66, GOLD]].map(([x, y, col]) => all(glow(+x!, +y! - 4, 7), lantern(+x!, +y!, 0.7, col as string))), at(60, 112, 0.7, mosque(0, 0, 1, { minarets: 2, wall: '#3a4a7a', dome: '#4a5a8a', door: '#f6e08a' }))),
   'islam.soluppgång': all(sky('#f8d9b0', 82), path('M4 82 L116 82 L116 112 L4 112 Z', '#7ab07a', null), waIn('islam-soluppg-sol', 0, 12, path('M26 82 A34 34 0 0 1 94 82 Z', C.yellow, C.ink, 1.4)), waPulse('islam-soluppg-stralar', ...[-60, -30, 0, 30, 60].map((a) => { const r = Math.PI * (a - 90) / 180; return line(`M${f1(60 + Math.cos(r) * 40)} ${f1(82 + Math.sin(r) * 40)} L${f1(60 + Math.cos(r) * 50)} ${f1(82 + Math.sin(r) * 50)}`, GOLD, 2.4); })), waIn('islam-soluppg-pil', 0, 10, arrow(108, 74, 108, 44, HL, 3)), line('M4 82 L116 82', C.ink, 1.4)),

@@ -1,23 +1,23 @@
 {
- "standard": 2,
  "id": "m.forkylning-och-influensa",
- "contentVersion": 3,
- "updatedAt": "2026-12-03",
+ "contentVersion": 4,
+ "updatedAt": "2026-12-17",
  "titleSv": "Förkylning och influensa",
  "titleJa": "{風邪|かぜ}とインフルエンザ",
- "descriptionSv": "Lär dig berätta hur du mår när du är förkyld eller har influensa, förstå råd om hur man undviker att smitta andra och veta när en infektion brukar gå över av sig själv.",
- "descriptionJa": "{風邪|かぜ}やインフルエンザのときに{自分|じぶん}の{体調|たいちょう}を{伝|つた}え、{人|ひと}にうつさないためのアドバイスを{理解|りかい}し、{感染症|かんせんしょう}がいつごろ{自然|しぜん}に{治|なお}るかがわかるようになります。",
+ "descriptionSv": "Lär dig beskriva hur du mår när du är förkyld eller har influensa, förstå råd från vården och berätta hur en sjukdom utvecklas.",
+ "descriptionJa": "{風邪|かぜ}やインフルエンザのときの{体調|たいちょう}を{説明|せつめい}し、{医療機関|いりょうきかん}の{助言|じょげん}を{理解|りかい}し、{病気|びょうき}がどう{進|すす}むかを{話|はな}せるようになります。",
  "categoryId": "R02-A02-T03",
  "tags": [
   "hälsa",
-  "sjukdom"
+  "sjukdom",
+  "vård"
  ],
- "level": "A2",
+ "level": "B1",
  "prerequisites": [
-  "m.patientens-fragor"
+  "m.naring-och-kostvanor"
  ],
  "related": [],
- "recommendedOrder": 821,
+ "recommendedOrder": 800.6252000000001,
  "words": [
   {
    "senseId": "s.bli-förkyld.1",
@@ -44,15 +44,7 @@
    "active": true
   },
   {
-   "senseId": "s.halsfluss.1",
-   "active": true
-  },
-  {
    "senseId": "s.bihåleinflammation.1",
-   "active": true
-  },
-  {
-   "senseId": "s.insjukna.1",
    "active": true
   },
   {
@@ -66,123 +58,91 @@
   {
    "senseId": "s.influensavaccin.1",
    "active": true
-  },
-  {
-   "senseId": "s.covid.1",
-   "active": true
-  },
-  {
-   "senseId": "s.smittspridning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.hosta-i-armvecket.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Förkylning eller influensa?",
+  "titleSv": "En vinter med virus",
   "paragraphs": [
-   "Nu börjar förkylningssäsongen. I Meis klass är hälften av eleverna snuviga, och läraren påminner alla om att hosta i armvecket.",
-   "Leo har blivit förkyld igen. Han är krasslig men går ändå till skolan. Läraren säger att man ska stanna hemma vid feber, för att minska smittspridningen.",
-   "Mei insjuknar plötsligt på torsdagen. Hon får hög feber och muskelvärk i hela kroppen. – Det låter som influensa, inte en vanlig förkylning, säger pappa. Influensa har ett snabbare sjukdomsförlopp.",
-   "Sjuksköterskan på 1177 förklarar att båda är luftvägsinfektioner som orsakas av virus. En luftvägsinfektion brukar gå över av sig själv, och antibiotika hjälper inte. Men halsfluss med vita fläckar kan behöva antibiotika.",
-   "Efter två veckor är Mei frisk, men Leo får bihåleinflammation efter sin förkylning. Det gör ont i ansiktet när han böjer sig fram.",
-   "Mormor säger att hon tar influensavaccin varje höst. Under covid tog de flesta vuxna vaccin, säger hon, men nu är det mest gamla och sjuka som gör det."
+   "Nu har förkylningssäsongen börjat. På Annas jobb är hälften av kollegorna hemma. Själv vaknar Anna en måndag och känner sig krasslig. Hon är snuvig och har lite ont i halsen. – Jag har nog blivit förkyld, tänker hon.",
+   "Hennes sambo Omar mår mycket sämre. Han fick plötsligt hög feber och muskelvärk i hela kroppen. Han kan knappt gå upp ur sängen. Det låter som influensa.",
+   "Anna ringer 1177 för att få råd. Sjuksköterskan förklarar att båda har en luftvägsinfektion som kommer av virus. – Förkylningen kommer att gå över av sig själv på en vecka. Influensa har ett snabbare sjukdomsförlopp, men man kan vara trött länge efteråt. Vila och drick mycket.",
+   "Efter en vecka är Omar frisk, men Anna är fortfarande täppt i näsan. Nu gör det ont i ansiktet när hon böjer sig framåt. Hon går till vårdcentralen, och läkaren säger att hon har fått en bihåleinflammation.",
+   "– Nästa höst tar vi influensavaccin båda två, säger Omar. Vi har inte tid att vara sjuka en hel vinter!"
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad påminner läraren om?",
+    "promptSv": "Hur mår Anna på måndagen?",
     "options": [
-     "Att ta medicin",
-     "Att äta frukost",
-     "Att sova mer",
-     "Att hosta i armvecket"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "… läraren påminner alla om att hosta i armvecket.",
-    "explanationJa": "ひじの{内側|うちがわ}で{咳|せき}をすることです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vilka symtom får Mei?",
-    "options": [
-     "Hög feber och muskelvärk",
-     "Bara snuva",
-     "Ont i magen",
-     "Utslag"
+     "Hon är krasslig och snuvig.",
+     "Hon har hög feber.",
+     "Hon mår helt bra.",
+     "Hon har ont i magen."
     ],
     "correctIndex": 0,
-    "explanationSv": "Hon får hög feber och muskelvärk i hela kroppen.",
-    "explanationJa": "{高熱|こうねつ}と{筋肉痛|きんにくつう}です。"
+    "explanationSv": "Själv vaknar Anna en måndag och känner sig krasslig.",
+    "explanationJa": "アンナは{少|すこ}し{体調|たいちょう}が{悪|わる}く、{鼻水|はなみず}が{出|で}ています。"
    },
    {
     "kind": "truefalse",
-    "id": "q3",
+    "id": "q2",
     "focus": "detail",
-    "statementSv": "Antibiotika hjälper mot förkylning.",
-    "correct": false,
-    "explanationSv": "En luftvägsinfektion brukar gå över av sig själv, och antibiotika hjälper inte.",
-    "explanationJa": "{抗生物質|こうせいぶっしつ}は{効|き}きません。"
+    "statementSv": "Omar har muskelvärk och hög feber.",
+    "correct": true,
+    "explanationSv": "Han fick plötsligt hög feber och muskelvärk i hela kroppen.",
+    "explanationJa": "オマルは{高熱|こうねつ}と{全身|ぜんしん}の{筋肉痛|きんにくつう}があります。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att förkylningen går över av sig själv?",
+    "options": [
+     "Den försvinner utan medicin.",
+     "Den blir värre.",
+     "Man måste gå till läkaren.",
+     "Den kommer tillbaka varje vecka."
+    ],
+    "correctIndex": 0,
+    "explanationSv": "– Förkylningen kommer att gå över av sig själv på en vecka.",
+    "explanationJa": "「gå över av sig själv」は、{薬|くすり}がなくても{自然|しぜん}に{治|なお}るという{意味|いみ}です。"
    },
    {
     "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "promptSv": "Vad får Leo efter förkylningen?",
+    "promptSv": "Vad får Anna efter förkylningen?",
     "options": [
+     "Bihåleinflammation",
      "Influensa",
-     "Halsfluss",
-     "Covid",
-     "Bihåleinflammation"
+     "Muskelvärk",
+     "Feber"
     ],
-    "correctIndex": 3,
-    "explanationSv": "… Leo får bihåleinflammation efter sin förkylning.",
-    "explanationJa": "{副鼻腔炎|ふくびくうえん}です。"
+    "correctIndex": 0,
+    "explanationSv": "Hon går till vårdcentralen, och läkaren säger att hon har fått en bihåleinflammation.",
+    "explanationJa": "{医師|いし}によると、{副鼻腔炎|ふくびくうえん}になりました。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Leo borde ha stannat hemma.",
+    "statementSv": "Omar vill skydda sig mot influensa nästa år.",
     "correct": true,
-    "explanationSv": "Han är krasslig men går ändå till skolan. Läraren säger att man ska stanna hemma vid feber …",
-    "explanationJa": "{家|いえ}で{休|やす}むべきでした。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Förkylning och influensa orsakas av virus, och antibiotika hjälper inte mot virus.",
-    "source": "1177: Förkylning; 1177: Influensa",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Halsfluss som orsakas av streptokocker kan behandlas med antibiotika.",
-    "source": "1177: Halsfluss",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Vaccination mot influensa och covid-19 rekommenderas främst till äldre och till personer i riskgrupper.",
-    "source": "Folkhälsomyndigheten: rekommendationer om vaccination mot influensa och covid-19",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "explanationSv": "– Nästa höst tar vi influensavaccin båda två, säger Omar.",
+    "explanationJa": "{来年|らいねん}の{秋|あき}はインフルエンザワクチンを{接種|せっしゅ}するつもりです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om förkylning och influensa.",
+  "scenarioSv": "Ni pratar om förkylningar, influensa och om att vara sjuk.",
   "discussionPoints": [
-   "Hur många gånger per år blir du förkyld?",
-   "Hur känner man skillnad på förkylning och influensa?",
-   "Bär man munskydd i Japan när man är förkyld?",
-   "Tar du influensavaccin?"
+   "Hur ofta blir du förkyld?",
+   "Vad gör du när du är krasslig?",
+   "Tar du influensavaccin? Varför eller varför inte?",
+   "Vad gör man i Japan för att inte bli förkyld?"
   ]
- }
+ },
+ "standard": 2
 }

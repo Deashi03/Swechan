@@ -1,23 +1,23 @@
 {
  "id": "m.gastfrihet-och-vardskap",
- "contentVersion": 6,
- "updatedAt": "2026-12-09",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-17",
  "titleSv": "Gästfrihet och värdskap",
  "titleJa": "おもてなしとホスト{役|やく}",
  "descriptionSv": "Lär dig vad som gäller när du är gäst eller värd i ett svenskt hem: från skorna i hallen och värdinnepresenten till hur du tackar och går hem i rätt tid.",
  "descriptionJa": "スウェーデンの{家庭|かてい}でお{客|きゃく}になるときや、お{客|きゃく}を{迎|むか}えるときの{習慣|しゅうかん}を{学|まな}びます。{玄関|げんかん}で{靴|くつ}を{脱|ぬ}ぐことや{手土産|てみやげ}から、お{礼|れい}の{言|い}い{方|かた}やちょうどよい{時間|じかん}に{帰|かえ}ることまでわかるようになります。",
  "categoryId": "R02-A05-T03",
  "tags": [
+  "vardag",
   "artighet",
-  "gäster",
-  "hemma"
+  "gäster"
  ],
  "level": "B1",
  "prerequisites": [
-  "m.smaprata"
+  "m.andra-uppfattning"
  ],
  "related": [],
- "recommendedOrder": 1126,
+ "recommendedOrder": 1100.6264999999999,
  "words": [
   {
    "senseId": "s.gästfri.1",
@@ -28,16 +28,8 @@
    "active": true
   },
   {
-   "senseId": "s.värd.1",
-   "active": true
-  },
-  {
-   "senseId": "s.värdinna.1",
-   "active": true
-  },
-  {
    "senseId": "s.värdskap.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.välkommen-in.1",
@@ -53,7 +45,7 @@
   },
   {
    "senseId": "s.hänga-av-sig.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.känn-dig-som-hemma.1",
@@ -61,37 +53,17 @@
   },
   {
    "senseId": "s.värdinnepresent.1",
-   "active": false
-  },
-  {
-   "senseId": "s.bjuda-på.1",
    "active": true
   },
   {
-   "senseId": "s.ta-för-sig.1",
+   "senseId": "s.hålla-sig-på-sin-kant.1",
    "active": true
-  },
-  {
-   "senseId": "s.sju-sorters-kakor.1",
-   "active": false
-  },
-  {
-   "senseId": "s.tack-för-maten.1",
-   "active": true
-  },
-  {
-   "senseId": "s.dröja-sig-kvar.1",
-   "active": false
-  },
-  {
-   "senseId": "s.bryta-upp.1",
-   "active": false
   }
  ],
  "reading": {
   "titleSv": "Middag hos Eva och Johan",
   "paragraphs": [
-   "Aiko är bjuden på middag hos sin kollega Eva och hennes man Johan. Hon har köpt blommor som värdinnepresent. När hon ringer på öppnar Eva och säger: – Hej, välkommen in!",
+   "Aiko är bjuden på middag hos sin kollega Eva och hennes man Johan. Eva höll sig på sin kant det första året på jobbet, men nu är de goda vänner. Aiko har köpt blommor som värdinnepresent. När hon ringer på öppnar Eva och säger: – Hej, välkommen in!",
    "I hallen ser hon att alla tar av sig skorna, precis som i Japan. Aiko har tagit med sig inneskor, för det gör många svenskar när de går på fest. Hon hänger av sig jackan, och Johan säger: – Känn dig som hemma!",
    "Eva och Johan är mycket gästfria. Johan är en glad värd som står vid grillen, och Eva är en fin värdinna. De bjuder på lax, potatis och sallad. – Ta för er! säger Eva. Allt är så gott, och Aiko vågar ta för sig.",
    "Till kaffet kommer Johans mamma med ett fat fullt av kakor. – Det är nästan sju sorters kakor, skrattar hon. Hon berättar att en bra värdinna förr skulle baka exakt sju sorter. Aiko tycker att svensk gästfrihet och japanskt värdskap är ganska lika.",
@@ -110,22 +82,22 @@
      "Kakor"
     ],
     "correctIndex": 0,
-    "explanationSv": "Hon har köpt blommor som värdinnepresent.",
-    "explanationJa": "{花|はな}です。"
+    "explanationSv": "Aiko har köpt blommor som värdinnepresent.",
+    "explanationJa": "アイコは{手土産|てみやげ}に{花|はな}を{買|か}いました。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför har Aiko tagit med sig inneskor?",
     "options": [
-     "Hennes skor är smutsiga",
-     "Alla tar av sig skorna, och många svenskar tar med inneskor på fest",
-     "Eva bad henne om det",
-     "Det är kallt ute"
+     "Hennes skor är smutsiga.",
+     "Alla tar av sig skorna, och många svenskar tar med inneskor på fest.",
+     "Eva bad henne om det.",
+     "Det är kallt ute."
     ],
     "correctIndex": 1,
-    "explanationSv": "… alla tar av sig skorna … det gör många svenskar när de går på fest.",
+    "explanationSv": "Aiko har tagit med sig inneskor, för det gör många svenskar när de går på fest.",
     "explanationJa": "みんな{玄関|げんかん}で{靴|くつ}を{脱|ぬ}ぎ、パーティーに{室内履|しつないば}きを{持|も}っていくスウェーデン{人|じん}が{多|おお}いからです。"
    },
    {
@@ -140,7 +112,7 @@
      "Att Aiko ska känna sig fri och inte vara blyg"
     ],
     "correctIndex": 3,
-    "explanationSv": "Känn dig som hemma säger värden för att gästen ska känna sig fri.",
+    "explanationSv": "Hon hänger av sig jackan, och Johan säger: – Känn dig som hemma!",
     "explanationJa": "{遠慮|えんりょ}せずにくつろいでほしい、という{意味|いみ}です。"
    },
    {
@@ -149,8 +121,8 @@
     "focus": "detail",
     "statementSv": "Förr skulle en bra värdinna baka sju sorters kakor.",
     "correct": true,
-    "explanationSv": "… en bra värdinna förr skulle baka exakt sju sorter.",
-    "explanationJa": "{昔|むかし}はちょうど7{種類|しゅるい}{焼|や}くものとされていました。"
+    "explanationSv": "Hon berättar att en bra värdinna förr skulle baka exakt sju sorter.",
+    "explanationJa": "{昔|むかし}は、よいホステスはちょうど7{種類|しゅるい}のお{菓子|かし}を{焼|や}くものとされていました。"
    },
    {
     "kind": "choice",
@@ -158,22 +130,14 @@
     "focus": "inference",
     "promptSv": "Varför säger Aiko att hon måste bryta upp?",
     "options": [
-     "Hon tycker inte om maten",
-     "Det är sent och hon vill inte stanna för länge",
-     "Hon är arg på Johan",
-     "Hon måste jobba på natten"
+     "Hon tycker inte om maten.",
+     "Det är sent och hon vill inte stanna för länge.",
+     "Hon är arg på Johan.",
+     "Hon måste jobba på natten."
     ],
     "correctIndex": 1,
-    "explanationSv": "Klockan blir elva, och Aiko vill inte dröja sig kvar för länge.",
+    "explanationSv": "Aiko vill inte dröja sig kvar för länge, så hon säger: – Nu måste jag nog bryta upp.",
     "explanationJa": "{遅|おそ}くなったので、{長居|ながい}したくないからです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Kokboken Sju sorters kakor gavs ut första gången 1945.",
-    "source": "ICA bokförlag; Nationalencyklopedin, Sju sorters kakor",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
    }
   ]
  },

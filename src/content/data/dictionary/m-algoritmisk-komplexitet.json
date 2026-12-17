@@ -32,8 +32,8 @@
      ],
      "labelSv": "algoritmer",
      "explanation": {
-      "sv": "Komplexiteten säger inte hur många sekunder ett program tar, utan hur tiden växer när det programmet ska arbeta med blir större. Om tiden fördubblas när listan blir dubbelt så lång, växer den linjärt. Om tiden i stället blir fyra gånger så lång, växer den med kvadraten. I vardagen betyder komplexitet hur svårt något är att förstå, till exempel komplexiteten i ett problem.",
-      "ja": "「komplexitet」は、プログラムが{何秒|なんびょう}かかるかではなく、{入力|にゅうりょく}データが{大|おお}きくなると{時間|じかん}がどう{増|ふ}えるかを{表|あらわ}します。リストが{二倍|にばい}になると{時間|じかん}も{二倍|にばい}になるなら{線形|せんけい}に{増|ふ}え、{時間|じかん}が{四倍|よんばい}になるなら{二乗|にじょう}で{増|ふ}えます。ふだんの{言葉|ことば}では「{複雑|ふくざつ}さ」という{意味|いみ}で、{問題|もんだい}の{複雑|ふくざつ}さなどについて{使|つか}います。"
+      "sv": "Komplexiteten säger inte hur många sekunder en algoritm tar, utan hur tiden växer när det som den ska arbeta med blir större. Om tiden fördubblas när listan blir dubbelt så lång, växer den i samma takt som listan. Om tiden i stället blir fyra gånger så lång, växer den med kvadraten. I vardagen betyder komplexitet hur svårt något är att förstå, till exempel komplexiteten i ett problem.",
+      "ja": "「komplexitet」は、アルゴリズムが{何秒|なんびょう}かかるかではなく、{扱|あつか}うデータが{大|おお}きくなると{時間|じかん}がどう{増|ふ}えるかを{表|あらわ}します。リストが{二倍|にばい}になると{時間|じかん}も{二倍|にばい}になるなら、{時間|じかん}はリストと{同|おな}じ{割合|わりあい}で{増|ふ}えます。{時間|じかん}が{四倍|よんばい}になるなら{二乗|にじょう}で{増|ふ}えます。ふだんの{言葉|ことば}では「{複雑|ふくざつ}さ」という{意味|いみ}で、{問題|もんだい}の{複雑|ふくざつ}さなどについて{使|つか}います。"
      },
      "tags": [
       "matematik",
@@ -91,7 +91,7 @@
     {
      "id": "s.körtid.1",
      "ja": "{実行時間|じっこうじかん}",
-     "defSv": "Den tid det tar för en dator att köra ett program eller en algoritm.",
+     "defSv": "Den tid det tar för en dator att köra ett datorprogram eller en algoritm.",
      "defJa": "コンピューターがプログラムやアルゴリズムを{実行|じっこう}するのにかかる{時間|じかん}。",
      "concept": false,
      "examples": [
@@ -105,8 +105,8 @@
       }
      ],
      "explanation": {
-      "sv": "Körtid är hur lång tid ett program behöver från start till slut. Den beror både på hur snabb datorn är och på hur bra algoritmen är. Ordet kommer från verbet köra, som man också använder om program: man kör ett program på datorn.",
-      "ja": "「körtid」は、プログラムが{始|はじ}まってから{終|お}わるまでにかかる{時間|じかん}です。コンピューターの{速|はや}さと、アルゴリズムのよさの{両方|りょうほう}で{決|き}まります。{動詞|どうし}「köra（{運転|うんてん}する）」から{来|き}た{言葉|ことば}で、「köra ett program（プログラムを{実行|じっこう}する）」のようにも{使|つか}います。"
+      "sv": "Körtid är hur lång tid ett datorprogram behöver från start till slut. Den beror både på hur snabb datorn är och på hur bra algoritmen är. Ordet kommer från verbet köra, som man också använder om datorer: man kör en app eller en algoritm på datorn.",
+      "ja": "「körtid」は、プログラムが{始|はじ}まってから{終|お}わるまでにかかる{時間|じかん}です。コンピューターの{速|はや}さと、アルゴリズムのよさの{両方|りょうほう}で{決|き}まります。{動詞|どうし}「köra（{運転|うんてん}する）」から{来|き}た{言葉|ことば}で、コンピューターについても「köra en app（アプリを{実行|じっこう}する）」のように{使|つか}います。"
      },
      "tags": [
       "matematik",
@@ -216,8 +216,8 @@
     {
      "id": "s.sorteringsalgoritm.1",
      "ja": "{並|なら}べ{替|か}えアルゴリズム、ソートアルゴリズム",
-     "defSv": "En algoritm som ordnar saker i en bestämd ordning, till exempel tal från minst till störst.",
-     "defJa": "{数|かず}を{小|ちい}さい{順|じゅん}に{並|なら}べるなど、ものを{決|き}まった{順番|じゅんばん}に{並|なら}べるアルゴリズム。",
+     "defSv": "Ett sätt för en dator att ställa saker i en bestämd ordning, till exempel tal från minst till störst.",
+     "defJa": "コンピューターが、{数|かず}を{小|ちい}さい{順|じゅん}に{並|なら}べるなど、ものを{決|き}まった{順番|じゅんばん}に{並|なら}べる{方法|ほうほう}。",
      "concept": false,
      "examples": [
       {
@@ -230,8 +230,8 @@
       }
      ],
      "explanation": {
-      "sv": "En sorteringsalgoritm tar en lista där sakerna ligger i fel ordning och ger tillbaka samma saker i ordning, till exempel i alfabetisk ordning eller efter storlek. Det finns många olika sorteringsalgoritmer. Enkla algoritmer jämför alla saker med alla andra och blir långsamma för långa listor, medan bättre algoritmer delar upp listan i mindre delar.",
-      "ja": "「sorteringsalgoritm」は、ばらばらのリストを{受|う}け{取|と}り、アルファベット{順|じゅん}や{大|おお}きさの{順|じゅん}などに{並|なら}べて{返|かえ}します。いろいろな{種類|しゅるい}があります。{簡単|かんたん}なものは、すべてをほかのすべてと{比|くら}べるので{長|なが}いリストでは{遅|おそ}くなります。よりよいものはリストを{小|ちい}さな{部分|ぶぶん}に{分|わ}けます。"
+      "sv": "En sorteringsalgoritm tar en lista där sakerna ligger i fel ordning och ger tillbaka samma saker i ordning, till exempel i alfabetisk ordning eller efter storlek. Det finns många olika sätt att göra det. Enkla sätt jämför alla saker med alla andra och blir långsamma för långa listor, medan bättre sätt delar upp listan i mindre delar.",
+      "ja": "「sorteringsalgoritm」は、ばらばらのリストを{受|う}け{取|と}り、アルファベット{順|じゅん}や{大|おお}きさの{順|じゅん}などに{並|なら}べて{返|かえ}します。いろいろな{方法|ほうほう}があります。{簡単|かんたん}な{方法|ほうほう}は、すべてをほかのすべてと{比|くら}べるので{長|なが}いリストでは{遅|おそ}くなります。よりよい{方法|ほうほう}はリストを{小|ちい}さな{部分|ぶぶん}に{分|わ}けます。"
      },
      "tags": [
       "matematik",

@@ -1,15 +1,15 @@
 {
  "id": "m.fiskeforvaltning",
- "contentVersion": 8,
- "updatedAt": "2026-12-09",
- "titleSv": "Fiskeförvaltning",
- "titleJa": "{漁業資源|ぎょぎょうしげん}の{管理|かんり}",
- "descriptionSv": "Du lär dig prata om hur fiskebestånden skyddas, om kvoter, förbud och regler för fritidsfiske, och om varför torsken har blivit sällsynt i Östersjön.",
- "descriptionJa": "{魚|さかな}の{資源|しげん}をどう{守|まも}るか、{漁獲枠|ぎょかくわく}や{禁漁|きんりょう}、{趣味|しゅみ}の{釣|つ}りの{決|き}まり、そしてバルト{海|かい}でタラが{少|すく}なくなった{理由|りゆう}について{話|はな}せるようになります。",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Att förvalta skog och fisk",
+ "titleJa": "{森|もり}と{魚|さかな}の{資源管理|しげんかんり}",
+ "descriptionSv": "Lär dig beskriva hur skogen avverkas och planteras igen och hur man kan förvalta skog och fisk så att de inte tar slut.",
+ "descriptionJa": "{森|もり}がどのように{伐採|ばっさい}され、また{植|う}えられるかを{説明|せつめい}し、{森|もり}や{魚|さかな}がなくならないように{管理|かんり}する{方法|ほうほう}を{説明|せつめい}できるようになります。",
  "categoryId": "R05-A05-T05",
  "tags": [
-  "natur",
   "miljö",
+  "skog",
   "fiske"
  ],
  "level": "B2",
@@ -17,14 +17,34 @@
   "m.skogsbruk"
  ],
  "related": [],
- "recommendedOrder": 2945,
+ "recommendedOrder": 2900.6511,
  "words": [
   {
-   "senseId": "s.fiskebestånd.1",
+   "senseId": "s.skördare.1",
    "active": true
   },
   {
-   "senseId": "s.överfiske.1",
+   "senseId": "s.kalhygge.1",
+   "active": true
+  },
+  {
+   "senseId": "s.pappersbruk.1",
+   "active": true
+  },
+  {
+   "senseId": "s.massaved.1",
+   "active": true
+  },
+  {
+   "senseId": "s.gallring.1",
+   "active": true
+  },
+  {
+   "senseId": "s.återplantera.1",
+   "active": true
+  },
+  {
+   "senseId": "s.hyggesfri.1",
    "active": true
   },
   {
@@ -32,164 +52,104 @@
    "active": true
   },
   {
-   "senseId": "s.fiskekvot.1",
-   "active": true
-  },
-  {
-   "senseId": "s.fiskare.1",
-   "active": true
-  },
-  {
-   "senseId": "s.fiskebåt.1",
-   "active": true
-  },
-  {
-   "senseId": "s.trål.1",
-   "active": false
-  },
-  {
-   "senseId": "s.torsk.1",
-   "active": true
-  },
-  {
    "senseId": "s.fångst.1",
-   "active": true
-  },
-  {
-   "senseId": "s.bifångst.1",
    "active": true
   },
   {
    "senseId": "s.fiskeförbud.1",
    "active": true
-  },
-  {
-   "senseId": "s.återhämta-sig.2",
-   "active": true
-  },
-  {
-   "senseId": "s.minimimått.1",
-   "active": true
-  },
-  {
-   "senseId": "s.fredad.1",
-   "active": false
-  },
-  {
-   "senseId": "s.fredningstid.1",
-   "active": false
-  },
-  {
-   "senseId": "s.fritidsfiske.1",
-   "active": true
-  },
-  {
-   "senseId": "s.fiskodling.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Var är torsken?",
+  "titleSv": "Att ta ut utan att ta slut på",
   "paragraphs": [
-   "Göran är fiskare på västkusten, precis som hans pappa och morfar var. Förr kom fiskebåten in med en stor fångst av torsk nästan varje dag. I dag är det annorlunda.",
-   "Under många år fiskade man för mycket. Överfiske gjorde att fiskebestånden blev små. I östra Östersjön har torsken ännu inte återhämtat sig, och sedan 2019 är det fiskeförbud för torsk där.",
-   "Nu försöker man förvalta haven bättre. Forskare räknar ut hur mycket fisk som kan tas upp, och EU bestämmer en fiskekvot för varje land. Trålarna har också fått större hål, så att det blir mindre bifångst.",
-   "Det finns regler för fritidsfiske också. Fiskar som är mindre än minimimåttet ska släppas tillbaka. Under fredningstiden, när fiskarna lägger sina ägg, är vissa arter fredade.",
-   "Mycket av den fisk vi äter i dag kommer från fiskodling. – Det är inte samma sak som vild fisk, säger Göran, men jag hoppas att mina barnbarn också kan bli fiskare."
+   "Skog och fisk är förnybara resurser. De växer till igen, men bara om vi inte tar mer än naturen hinner ge tillbaka. Att förvalta en resurs betyder att ta hand om den så att den räcker länge, även för kommande generationer.",
+   "I svensk skog gör en skördare det mesta av arbetet. Maskinen tar ner trädet, tar bort grenarna och delar stammen i bitar, allt på några sekunder. De tjockaste delarna blir plankor. Tunna träd och toppar kallas massaved och körs till ett pappersbruk, där de blir papper och kartong.",
+   "Det vanligaste sättet är att ta ner alla träd på en gång. Efteråt ligger ett kalhygge kvar, en öppen yta med stubbar. Enligt lagen måste skogsägaren se till att ny skog växer upp. Därför återplanterar man med små plantor. Efter tio eller tjugo år gör man en gallring: man tar bort en del av de unga träden, så att de som står kvar får mer ljus och växer bättre.",
+   "Många vill se mer hyggesfritt skogsbruk. Då tar man bara ut några träd i taget, och det finns alltid skog kvar. Det är bättre för djur, växter och friluftsliv, men det kan vara dyrare och svårare att planera.",
+   "Med fisken är det liknande. Om fångsten varje år är större än det antal fiskar som växer upp, blir det till slut för få kvar. Det har hänt med torsken i Östersjön. Där har EU infört ett fiskeförbud i stora delar av havet, för att ge torsken en chans att bli fler igen."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur var fisket förr?",
+    "promptSv": "Vart körs massaveden?",
     "options": [
-     "Det fanns ingen torsk alls",
-     "Man fick bara fiska på sommaren",
-     "Man fiskade bara i sjöar",
-     "Båten kom in med mycket torsk nästan varje dag"
+     "Till ett pappersbruk",
+     "Till ett sågverk för plankor",
+     "Till kalhygget",
+     "Till ett värmeverk"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Förr kom fiskebåten in med en stor fångst av torsk nästan varje dag.",
-    "explanationJa": "{昔|むかし}はほとんど{毎日|まいにち}タラがたくさん{獲|と}れました。"
+    "correctIndex": 0,
+    "explanationSv": "Tunna träd och toppar kallas massaved och körs till ett pappersbruk, där de blir papper och kartong.",
+    "explanationJa": "{細|ほそ}い{木|き}や{先端|せんたん}はパルプ{材|ざい}と{呼|よ}ばれ、{製紙工場|せいしこうじょう}に{運|はこ}ばれます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför blev fiskebestånden små?",
-    "options": [
-     "Vattnet blev för kallt",
-     "Man fiskade för mycket",
-     "Fiskarna flyttade till sjöar",
-     "Det kom för många fiskodlingar"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Överfiske gjorde att fiskebestånden blev små.",
-    "explanationJa": "{獲|と}りすぎたからです。"
+    "focus": "detail",
+    "statementSv": "Skogsägaren måste se till att ny skog växer upp efter ett kalhygge.",
+    "correct": true,
+    "explanationSv": "Enligt lagen måste skogsägaren se till att ny skog växer upp.",
+    "explanationJa": "{法律|ほうりつ}により、{森林所有者|しんりんしょゆうしゃ}は{新|あたら}しい{森|もり}が{育|そだ}つようにしなければなりません。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad är en fiskekvot i texten?",
+    "promptSv": "Varför gör man en gallring?",
     "options": [
-     "Ett nät med stora hål",
-     "En båt som fiskar torsk",
-     "Hur mycket fisk ett land får ta upp",
-     "En regel om fiskens längd"
+     "För att träden som står kvar ska få mer ljus",
+     "För att ta ner alla träd på en gång",
+     "För att plantera nya träd",
+     "För att göra papper av unga träd"
     ],
-    "correctIndex": 2,
-    "explanationSv": "… EU bestämmer en fiskekvot för varje land.",
-    "explanationJa": "{国|くに}ごとに{獲|と}ってよい{魚|さかな}の{量|りょう}です。"
+    "correctIndex": 0,
+    "explanationSv": "Efter tio eller tjugo år gör man en gallring: man tar bort en del av de unga träden, så att de som står kvar får mer ljus och växer bättre.",
+    "explanationJa": "{間伐|かんばつ}では{若|わか}い{木|き}の{一部|いちぶ}を{取|と}り{除|のぞ}き、{残|のこ}った{木|き}がもっと{光|ひかり}を{受|う}けてよく{育|そだ}つようにします。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "En fisk som är mindre än minimimåttet får man behålla.",
-    "correct": false,
-    "explanationSv": "Fiskar som är mindre än minimimåttet ska släppas tillbaka.",
-    "explanationJa": "{水|みず}に{戻|もど}さなければなりません。"
+    "focus": "inference",
+    "statementSv": "I ett hyggesfritt skogsbruk blir det aldrig ett kalhygge.",
+    "correct": true,
+    "explanationSv": "Då tar man bara ut några träd i taget, och det finns alltid skog kvar.",
+    "explanationJa": "{皆伐|かいばつ}をしない{林業|りんぎょう}では、{一度|いちど}に{数本|すうほん}だけ{切|き}るので、いつも{森|もり}が{残|のこ}ります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Göran hoppas att det finns fisk kvar i framtiden.",
-    "correct": true,
-    "explanationSv": "… jag hoppas att mina barnbarn också kan bli fiskare.",
-    "explanationJa": "{孫|まご}も{漁師|りょうし}になれることを{願|ねが}っています。"
+    "promptSv": "Varför finns det ett fiskeförbud för torsk i Östersjön?",
+    "options": [
+     "Torsken är giftig att äta",
+     "Ingen vill köpa torsk",
+     "Fångsten har varit större än det som växer upp",
+     "Det finns för många torskar"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Om fångsten varje år är större än det antal fiskar som växer upp, blir det till slut för få kvar.",
+    "explanationJa": "{毎年|まいとし}の{漁獲|ぎょかく}が{育|そだ}つ{魚|さかな}の{数|かず}より{多|おお}いと、やがて{魚|さかな}が{少|すく}なくなりすぎます。"
    }
   ],
   "factSources": [
    {
-    "text": "Torskbestånden i Östersjön minskade kraftigt, bland annat på grund av överfiske, och sedan 2019 är riktat fiske efter torsk i östra Östersjön stängt.",
-    "source": "Europeiska unionens råd; Havs- och vattenmyndigheten",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "EU fastställer varje år fiskekvoter för bestånden i Östersjön och Västerhavet utifrån vetenskapliga råd från Internationella havsforskningsrådet (ICES).",
-    "source": "Havs- och vattenmyndigheten",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "För fritidsfisket finns minimimått och fredningstider för vissa arter, och reglerna kan skilja sig mellan olika vatten; i havet och i de största sjöarna är fiske med handredskap i regel fritt.",
-    "source": "Havs- och vattenmyndigheten",
-    "checked": "2026-12-03",
+    "text": "EU har infört ett fiskeförbud för torsk i stora delar av Östersjön.",
+    "source": "Havs- och vattenmyndigheten, havochvatten.se (torskfiske i Östersjön)",
+    "checked": "2026-12-16",
     "recheck": "årligen"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om fiske och om hur man kan skydda fisken i haven.",
+  "scenarioSv": "Ni pratar om hur man kan använda skog och fisk utan att de tar slut.",
   "discussionPoints": [
-   "Äter du ofta fisk? Vilken sort?",
-   "Har du fiskat någon gång? Berätta!",
-   "Är det bättre att äta vild fisk eller fisk från en fiskodling? Varför?",
-   "Vad tycker du om fiskeförbud när ett fiskebestånd är litet?"
+   "Har du sett ett kalhygge eller en skördare? Vad tänkte du?",
+   "Vilket skogsbruk tycker du är bäst? Varför?",
+   "Vilken fisk äter man mycket i Japan? Finns det tillräckligt av den?",
+   "Vem ska bestämma hur mycket man får fiska: länderna, EU eller fiskarna själva?"
   ]
  },
  "standard": 2

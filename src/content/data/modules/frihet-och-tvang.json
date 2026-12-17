@@ -1,11 +1,11 @@
 {
  "id": "m.frihet-och-tvang",
- "contentVersion": 8,
- "updatedAt": "2026-12-09",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-17",
  "titleSv": "Frihet och tvång",
  "titleJa": "{自由|じゆう}と{強制|きょうせい}",
- "descriptionSv": "Lär dig hur filosofer skiljer mellan olika sorters frihet och när staten kan ha rätt att begränsa människors frihet.",
- "descriptionJa": "{哲学者|てつがくしゃ}がさまざまな{種類|しゅるい}の{自由|じゆう}をどう{区別|くべつ}するか、そして{国家|こっか}が{人々|ひとびと}の{自由|じゆう}を{制限|せいげん}してよいのはどんなときかを{学|まな}びます。",
+ "descriptionSv": "Lär dig tala om olika sorters frihet och om när staten får begränsa den.",
+ "descriptionJa": "いろいろな{種類|しゅるい}の{自由|じゆう}と、{国家|こっか}がそれを{制限|せいげん}してよいのはいつかについて{話|はな}せるようになります。",
  "categoryId": "R04-A04-T04",
  "tags": [
   "filosofi",
@@ -14,50 +14,13 @@
  ],
  "level": "B2",
  "prerequisites": [
-  "m.etiska-dilemman",
-  "m.upplysningens-tankande"
+  "m.etiska-dilemman"
  ],
  "related": [],
- "recommendedOrder": 2231,
+ "recommendedOrder": 2200.5253,
  "words": [
   {
-   "senseId": "s.frihet.1",
-   "active": true
-  },
-  {
-   "senseId": "s.tvång.1",
-   "active": true
-  },
-  {
-   "senseId": "s.tvinga.1",
-   "active": true
-  },
-  {
-   "senseId": "s.frivillig.1",
-   "active": true
-  },
-  {
-   "senseId": "s.begränsa.1",
-   "active": true
-  },
-  {
-   "senseId": "s.inskränka.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ingrepp.1",
-   "active": false
-  },
-  {
-   "senseId": "s.negativ-frihet.1",
-   "active": true
-  },
-  {
    "senseId": "s.positiv-frihet.1",
-   "active": true
-  },
-  {
-   "senseId": "s.valfrihet.1",
    "active": true
   },
   {
@@ -70,11 +33,7 @@
   },
   {
    "senseId": "s.påtvinga.1",
-   "active": false
-  },
-  {
-   "senseId": "s.ofri.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.skadeprincip.1",
@@ -86,7 +45,19 @@
   },
   {
    "senseId": "s.autonomi.1",
-   "active": false
+   "active": true
+  },
+  {
+   "senseId": "s.stat.1",
+   "active": true
+  },
+  {
+   "senseId": "s.laglig.1",
+   "active": true
+  },
+  {
+   "senseId": "s.legitimitet.1",
+   "active": true
   }
  ],
  "reading": {
@@ -95,8 +66,8 @@
    "Frihet är ett av de viktigaste orden i politisk filosofi. Men vad betyder det att vara fri? Är man fri när ingen tvingar en, eller först när man verkligen kan välja hur man ska leva?",
    "Filosofen Isaiah Berlin talade 1958 om två sorters frihet. Negativ frihet är frihet från tvång: ingen stoppar dig. Positiv frihet är frihet till något: du har kunskap, pengar och hälsa nog att styra ditt eget liv. En människa som inte kan läsa lever kanske inte under förtryck, men hon har mindre positiv frihet.",
    "Redan 1859 skrev John Stuart Mill boken Om friheten. Där finns skadeprincipen: staten får bara begränsa en människas handlingsfrihet för att skydda andra. Om du skadar dig själv är det ditt eget val. Ett ingrepp i ditt liv för ditt eget bästa är enligt Mill fel.",
-   "Men lagar inskränker vår frihet hela tiden. Vi måste betala skatt och gå i skolan, fast vi inte har valt det frivilligt, och vi får inte köra hur fort vi vill. Är det tvång? Många menar att vissa regler gör oss friare, eftersom de ger trygghet och valfrihet.",
-   "Kant talade om autonomi: en fri människa följer regler som hon själv kan förstå och acceptera. Därför är det fel att påtvinga någon en tro eller en åsikt. I historien har många folk varit ofria och kämpat för självbestämmande. Frågan om var gränsen går mellan frihet och tvång är fortfarande lika viktig."
+   "Men lagar begränsar vår frihet hela tiden. Vi måste betala skatt och gå i skolan, och vi får inte köra hur fort vi vill. Är det tvång? Många menar att det är rätt, så länge staten har legitimitet, alltså att folket accepterar dess makt. Men allt som är lagligt är inte alltid rätt.",
+   "Kant talade om autonomi: en fri människa följer regler som hon själv kan förstå och acceptera. Därför är det fel att påtvinga någon en tro eller en åsikt. I historien har många folk kämpat för självbestämmande, och frågan om var gränsen går mellan frihet och tvång är fortfarande lika viktig."
   ],
   "questions": [
    {
@@ -112,7 +83,7 @@
     ],
     "correctIndex": 3,
     "explanationSv": "Negativ frihet är frihet från tvång: ingen stoppar dig.",
-    "explanationJa": "{強制|きょうせい}からの{自由|じゆう}、つまり{誰|だれ}にも{妨|さまた}げられないことです。"
+    "explanationJa": "{消極的自由|しょうきょくてきじゆう}とは、{強制|きょうせい}からの{自由|じゆう}です。"
    },
    {
     "kind": "choice",
@@ -126,8 +97,8 @@
      "Aldrig"
     ],
     "correctIndex": 1,
-    "explanationSv": "… staten får bara begränsa en människas handlingsfrihet för att skydda andra.",
-    "explanationJa": "{他人|たにん}を{守|まも}るためだけです。"
+    "explanationSv": "Där finns skadeprincipen: staten får bara begränsa en människas handlingsfrihet för att skydda andra.",
+    "explanationJa": "{危害原理|きがいげんり}によれば、{国家|こっか}はほかの{人|ひと}を{守|まも}るためにだけ{自由|じゆう}を{制限|せいげん}できます。"
    },
    {
     "kind": "choice",
@@ -142,44 +113,44 @@
     ],
     "correctIndex": 0,
     "explanationSv": "Positiv frihet är frihet till något: du har kunskap, pengar och hälsa nog att styra ditt eget liv.",
-    "explanationJa": "{知識|ちしき}がないと、{自分|じぶん}の{人生|じんせい}を{自分|じぶん}で{決|き}めにくいからです。"
+    "explanationJa": "{積極的自由|せっきょくてきじゆう}には{知識|ちしき}が{必要|ひつよう}なので、{字|じ}が{読|よ}めないと{自分|じぶん}の{人生|じんせい}を{決|き}めにくくなります。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Mill tyckte att staten ska stoppa människor från att skada sig själva.",
+    "focus": "usage",
+    "statementSv": "Enligt texten är allt som är lagligt också rätt.",
     "correct": false,
-    "explanationSv": "Om du skadar dig själv är det ditt eget val.",
-    "explanationJa": "ミルは、{自分|じぶん}を{傷|きず}つけるのはその{人|ひと}の{選択|せんたく}だと{考|かんが}えました。"
+    "explanationSv": "Men allt som är lagligt är inte alltid rätt.",
+    "explanationJa": "{合法|ごうほう}なことがいつも{正|ただ}しいとはかぎりません。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "usage",
-    "statementSv": "I texten betyder autonomi att man följer regler som man själv kan förstå och acceptera.",
-    "correct": true,
-    "explanationSv": "… en fri människa följer regler som hon själv kan förstå och acceptera.",
-    "explanationJa": "カントの{言|い}う{自律|じりつ}とは、そういう{意味|いみ}です。"
+    "focus": "detail",
+    "statementSv": "Mill tyckte att staten ska stoppa människor från att skada sig själva.",
+    "correct": false,
+    "explanationSv": "Om du skadar dig själv är det ditt eget val.",
+    "explanationJa": "ミルによれば、{自分|じぶん}を{傷|きず}つけるのはその{人|ひと}{自身|じしん}の{選択|せんたく}です。"
    }
   ],
   "factSources": [
    {
-    "text": "Isaiah Berlin skilde mellan negativ och positiv frihet i föreläsningen ”Two Concepts of Liberty” (1958).",
-    "source": "Nationalencyklopedin, ”Berlin, Isaiah”; ”frihet”",
-    "checked": "2026-12-03",
+    "text": "Isaiah Berlin skilde mellan negativ och positiv frihet i föreläsningen Two Concepts of Liberty (1958).",
+    "source": "Nationalencyklopedin, uppslagsorden Berlin, Isaiah och frihet",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    },
    {
     "text": "John Stuart Mill formulerade skadeprincipen i On Liberty (1859, sv. Om friheten): makt får bara utövas över en människa mot hennes vilja för att hindra skada på andra.",
-    "source": "Nationalencyklopedin, ”Mill, John Stuart”",
-    "checked": "2026-12-03",
+    "source": "Nationalencyklopedin, uppslagsordet Mill, John Stuart",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    },
    {
     "text": "Immanuel Kant beskrev människans autonomi som förmågan att ge sig själv den moraliska lagen genom förnuftet.",
-    "source": "Nationalencyklopedin, ”autonomi”; ”Kant”",
-    "checked": "2026-12-03",
+    "source": "Nationalencyklopedin, uppslagsorden autonomi och Kant",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    }
   ]
@@ -190,7 +161,7 @@
    "Vilken frihet är viktigast för dig, negativ eller positiv frihet?",
    "Ska staten få förbjuda något som bara skadar den som gör det?",
    "Finns det regler som gör dig friare?",
-   "Har du någon gång känt dig tvingad att göra något?"
+   "Vad gör att en regering har legitimitet?"
   ]
  },
  "standard": 2

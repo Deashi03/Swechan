@@ -1,37 +1,37 @@
 {
  "id": "m.diagramtyper",
- "contentVersion": 11,
- "updatedAt": "2026-12-13",
- "titleSv": "Diagramtyper",
- "titleJa": "グラフの{種類|しゅるい}",
- "descriptionSv": "Lär dig vilket diagram som passar bäst för det du vill visa, till exempel en jämförelse mellan grupper, en andel av helheten eller en förändring över tid.",
- "descriptionJa": "グループどうしの{比較|ひかく}、{全体|ぜんたい}に{占|し}める{割合|わりあい}、{時間|じかん}による{変化|へんか}など、{示|しめ}したいことに{合|あ}ったグラフの{選|えら}び{方|かた}を{学|まな}びます。",
+ "contentVersion": 12,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Diagram och spridning",
+ "titleJa": "グラフとばらつき",
+ "descriptionSv": "Lär dig välja ett diagram som passar det du vill visa och beskriva hur mycket resultat i en datamängd skiljer sig från varandra.",
+ "descriptionJa": "{示|しめ}したい{内容|ないよう}に{合|あ}ったグラフを{選|えら}び、データの{結果|けっか}がどのくらいばらついているかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A01-T06",
  "tags": [
   "matematik",
   "statistik"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
-  "m.typvarde-och-variationsbredd"
+  "m.medelvarde-och-median"
  ],
  "related": [],
- "recommendedOrder": 3155,
+ "recommendedOrder": 3100.5024,
  "words": [
   {
-   "senseId": "s.diagram.1",
+   "senseId": "s.spridning.2",
    "active": true
   },
   {
-   "senseId": "s.illustrera.1",
-   "active": false
-  },
-  {
-   "senseId": "s.jämföra.1",
+   "senseId": "s.utspridd.1",
    "active": true
   },
   {
-   "senseId": "s.stapeldiagram.1",
+   "senseId": "s.skilja-sig-åt.1",
+   "active": true
+  },
+  {
+   "senseId": "s.spridningsmått.1",
    "active": true
   },
   {
@@ -43,10 +43,6 @@
    "active": true
   },
   {
-   "senseId": "s.andel.2",
-   "active": true
-  },
-  {
    "senseId": "s.linjediagram.1",
    "active": true
   },
@@ -55,42 +51,22 @@
    "active": true
   },
   {
-   "senseId": "s.över-tid.1",
-   "active": true
-  },
-  {
-   "senseId": "s.trend.2",
-   "active": true
-  },
-  {
    "senseId": "s.stolpdiagram.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.histogram.1",
-   "active": true
-  },
-  {
-   "senseId": "s.intervall.2",
-   "active": true
-  },
-  {
-   "senseId": "s.spridningsdiagram.1",
-   "active": false
-  },
-  {
-   "senseId": "s.rubrik.1",
    "active": true
   }
  ],
  "reading": {
   "titleSv": "Rätt diagram för rätt data",
   "paragraphs": [
-   "Siffror i en tabell kan vara svåra att läsa. Ett diagram kan illustrera samma data så att man förstår den snabbare. Men vilket diagram ska man välja? Det beror på vad man vill visa.",
-   "Ett stapeldiagram passar bra när man vill jämföra grupper, till exempel hur många som åker buss, cyklar eller går. Varje stapel visar en grupp. Ju högre stapel, desto fler personer. Ett cirkeldiagram visar i stället hur stor andel varje grupp är av helheten.",
-   "Ett linjediagram lämpar sig för att visa förändringar över tid, till exempel temperaturen varje månad under ett år. Linjen gör det lätt att se en trend: går det uppåt eller nedåt?",
+   "Siffror i en tabell kan vara svåra att läsa. Ett diagram visar samma data så att man förstår den snabbare. Men vilket diagram ska man välja? Det beror på vad man vill visa.",
+   "Ett stapeldiagram passar bra när man vill jämföra grupper, till exempel hur många som åker buss, cyklar eller går. Varje stapel visar en grupp. Ju högre stapel, desto fler personer. Ett cirkeldiagram visar i stället hur stor andel varje grupp är av helheten. Ett linjediagram lämpar sig för att visa förändringar över tid, till exempel temperaturen varje månad under ett år.",
    "Ett stolpdiagram ser ut som ett stapeldiagram, men stolparna är smala linjer. Det används ofta för tal som man räknar, till exempel antal syskon. Ett histogram har breda staplar utan mellanrum. Varje stapel visar ett intervall, till exempel längder mellan 150 och 160 centimeter.",
-   "Ett spridningsdiagram består av många punkter. Varje punkt visar två värden för samma person, till exempel längd och skostorlek. Vilket diagram man än väljer behöver det en tydlig rubrik, så att läsaren vet vad det handlar om."
+   "Ett diagram visar också spridning, alltså hur mycket värdena skiljer sig åt. Tänk på två klasser som har samma medelvärde på ett prov. I den ena klassen har nästan alla fått mellan 20 och 25 poäng. I den andra är resultaten utspridda från 4 till 38 poäng. I ett histogram syns skillnaden direkt: staplarna står tätt i mitten för den första klassen men är låga och breda för den andra.",
+   "För att beskriva spridningen med ett tal använder man ett spridningsmått. Ett vanligt och lätt spridningsmått är variationsbredden, skillnaden mellan det största och det minsta värdet. För den andra klassen är den 38 − 4 = 34 poäng."
   ],
   "questions": [
    {
@@ -102,10 +78,10 @@
      "Ett cirkeldiagram",
      "Ett linjediagram",
      "Ett stolpdiagram",
-     "En tabell"
+     "Ett histogram"
     ],
     "correctIndex": 1,
-    "explanationSv": "Ett linjediagram lämpar sig för att visa förändringar över tid …",
+    "explanationSv": "Ett linjediagram lämpar sig för att visa förändringar över tid, till exempel temperaturen varje månad under ett år.",
     "explanationJa": "{時間|じかん}による{変化|へんか}には{折|お}れ{線|せん}グラフが{向|む}いています。"
    },
    {
@@ -115,64 +91,56 @@
     "promptSv": "Vad visar ett cirkeldiagram?",
     "options": [
      "Hur temperaturen ändras under ett år",
-     "Två värden för varje person",
+     "Hur många syskon varje person har",
      "Hur stor andel varje grupp är av helheten",
      "Längder i olika intervall"
     ],
     "correctIndex": 2,
     "explanationSv": "Ett cirkeldiagram visar i stället hur stor andel varje grupp är av helheten.",
-    "explanationJa": "{円|えん}グラフは{全体|ぜんたい}に{占|し}める{割合|わりあい}を{示|しめ}します。"
+    "explanationJa": "{円|えん}グラフは、それぞれのグループが{全体|ぜんたい}に{占|し}める{割合|わりあい}を{示|しめ}します。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "promptSv": "Hur skiljer sig ett histogram från ett vanligt stapeldiagram?",
-    "options": [
-     "Staplarna är smala linjer",
-     "Det har bara en stapel",
-     "Staplarna står utan mellanrum",
-     "Det är runt"
-    ],
-    "correctIndex": 2,
+    "statementSv": "I ett histogram står staplarna utan mellanrum.",
+    "correct": true,
     "explanationSv": "Ett histogram har breda staplar utan mellanrum.",
     "explanationJa": "ヒストグラムの{棒|ぼう}にはすき{間|ま}がありません。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "I ett spridningsdiagram visar varje punkt två värden.",
-    "correct": true,
-    "explanationSv": "Varje punkt visar två värden för samma person …",
-    "explanationJa": "{点|てん}{一|ひと}つが{二|ふた}つの{値|あたい}を{表|あらわ}します。"
+    "focus": "inference",
+    "statementSv": "Två klasser med samma medelvärde har alltid samma spridning.",
+    "correct": false,
+    "explanationSv": "I den andra är resultaten utspridda från 4 till 38 poäng.",
+    "explanationJa": "{平均値|へいきんち}が{同|おな}じでも、{一|ひと}つのクラスは{結果|けっか}がまとまり、もう{一|ひと}つは{散|ち}らばっています。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Enligt texten behöver bara linjediagram en rubrik.",
-    "correct": false,
-    "explanationSv": "Vilket diagram man än väljer behöver det en tydlig rubrik …",
-    "explanationJa": "どのグラフにも、わかりやすい{見出|みだ}しが{必要|ひつよう}です。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Ett histogram visar hur många värden som finns i varje intervall, och staplarna står utan mellanrum.",
-    "source": "NE, ”histogram”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "focus": "detail",
+    "promptSv": "Hur stor är variationsbredden för den andra klassen?",
+    "options": [
+     "38 poäng",
+     "25 poäng",
+     "5 poäng",
+     "34 poäng"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "För den andra klassen är den 38 − 4 = 34 poäng.",
+    "explanationJa": "38 − 4 ＝ 34 {点|てん}です。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om diagram som ni ser i nyheter, på jobbet eller i skolan.",
+  "scenarioSv": "Ni pratar om diagram som ni har sett i nyheter, på jobbet eller i skolan.",
   "discussionPoints": [
-   "Vilken typ av diagram ser du oftast?",
-   "Vilket diagram skulle du välja för att visa hur du använder dina pengar under en månad?",
-   "Tycker du att diagram är lättare att förstå än tabeller?",
-   "Kan du beskriva ett diagram som du har sett nyligen?"
+   "Vilken sorts diagram ser du oftast i nyheterna?",
+   "Vilket diagram skulle du välja för att visa hur du använder din tid under en dag?",
+   "Har du sett ett diagram som var svårt att förstå? Varför?",
+   "Hur skulle resultaten i din klass eller grupp skilja sig åt på ett svårt prov?"
   ]
  },
  "standard": 2

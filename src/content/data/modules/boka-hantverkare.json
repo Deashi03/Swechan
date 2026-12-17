@@ -1,34 +1,26 @@
 {
  "id": "m.boka-hantverkare",
- "contentVersion": 9,
- "updatedAt": "2026-12-13",
+ "contentVersion": 10,
+ "updatedAt": "2026-12-17",
  "titleSv": "Boka hantverkare",
  "titleJa": "{職人|しょくにん}を{頼|たの}む",
- "descriptionSv": "Lär dig anlita en hantverkare, be om ett kostnadsförslag och förstå vad arbetet kommer att kosta.",
- "descriptionJa": "{職人|しょくにん}に{仕事|しごと}を{頼|たの}み、{見積|みつ}もりを{依頼|いらい}して、{工事|こうじ}にいくらかかるかを{理解|りかい}する{方法|ほうほう}を{学|まな}びます。",
+ "descriptionSv": "Lär dig boka en hantverkare, förstå ett kostnadsförslag och jämföra olika sätt att betala för ett arbete hemma.",
+ "descriptionJa": "{職人|しょくにん}を{予約|よやく}し、{見積|みつ}もりを{理解|りかい}して、{家|いえ}の{工事|こうじ}のいろいろな{支払|しはら}い{方|かた}を{比|くら}べられるようになります。",
  "categoryId": "R01-A05-T06",
  "tags": [
-  "tjänster",
-  "hem"
+  "hemmet",
+  "hantverkare",
+  "pengar"
  ],
- "level": "A2",
+ "level": "B2",
  "prerequisites": [
-  "m.forsenat-eller-saknat-paket",
-  "m.badrumsproblem-och-reparation"
+  "m.skicka-paket-utomlands"
  ],
  "related": [],
- "recommendedOrder": 536,
+ "recommendedOrder": 500.5074,
  "words": [
   {
-   "senseId": "s.elektriker.1",
-   "active": true
-  },
-  {
    "senseId": "s.snickare.1",
-   "active": true
-  },
-  {
-   "senseId": "s.målare.1",
    "active": true
   },
   {
@@ -36,19 +28,7 @@
    "active": true
   },
   {
-   "senseId": "s.behörig.1",
-   "active": false
-  },
-  {
-   "senseId": "s.uppdrag.1",
-   "active": true
-  },
-  {
    "senseId": "s.hembesök.1",
-   "active": true
-  },
-  {
-   "senseId": "s.på-plats.1",
    "active": true
   },
   {
@@ -73,116 +53,96 @@
   },
   {
    "senseId": "s.ROT-avdrag.1",
-   "active": false
+   "active": true
   },
   {
-   "senseId": "s.svartjobb.1",
-   "active": false
+   "senseId": "s.rea.1",
+   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Ett nytt kök",
+  "titleSv": "Ett nytt golv",
   "paragraphs": [
-   "Aiko och Erik ska renovera köket. De vill anlita hantverkare: en snickare, en målare och en elektriker.",
-   "”Anlita alltid en behörig elektriker”, säger grannen. ”Det är farligt att arbeta med el själv.”",
-   "Snickaren har många uppdrag, men han kan komma på ett hembesök. Han tittar på köket på plats och skickar sedan ett kostnadsförslag.",
-   "Timpriset är 650 kronor. Arbetskostnaden blir 40 000 kronor, och materialkostnaden kommer till. Erik frågar om de kan få ett fast pris. ”Det går bra”, säger snickaren.",
-   "Med ROT-avdrag blir det billigare, eftersom staten betalar en del av arbetskostnaden.",
-   "En kompis säger att han känner någon som kan göra det billigare utan kvitto. ”Nej tack”, säger Aiko. ”Svartjobb är förbjudet.”"
+   "Lena och Ali har ett gammalt golv i vardagsrummet. Det är slitet, och de vill byta det. Ingen av dem kan arbeta med trä, så de bestämmer sig för att anlita en snickare.",
+   "Lena ringer tre företag. Alla vill komma på hembesök först och titta på rummet. Hembesöken är gratis.",
+   "En vecka senare har de fått tre kostnadsförslag. Det första har ett timpris, så de vet inte riktigt hur mycket det blir till slut. Det andra är mycket dyrt. Det tredje företaget erbjuder ett fast pris.",
+   "– Det fasta priset är tryggast, säger Ali. Då vet vi vad det kostar, även om arbetet tar längre tid.",
+   "I kostnadsförslaget står arbetskostnaden och materialkostnaden var för sig. Eftersom de använder ROT-avdrag betalar staten en del av arbetskostnaden, men inte materialet.",
+   "Snickaren säger att de kan köpa golvet själva. Lena hittar ett fint trägolv på rea i en byggaffär. – Nu blir det ännu billigare, säger hon nöjd."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vilka hantverkare vill de anlita?",
+    "promptSv": "Vem anlitar Lena och Ali?",
     "options": [
-     "En snickare, en målare och en elektriker",
-     "Bara en snickare",
-     "En rörmokare",
-     "En målare och en rörmokare"
+     "En snickare",
+     "En elektriker",
+     "En flyttfirma",
+     "En målare"
     ],
     "correctIndex": 0,
-    "explanationSv": "De vill anlita hantverkare: en snickare, en målare och en elektriker.",
-    "explanationJa": "{大工|だいく}、ペンキ{屋|や}、{電気|でんき}{工事士|こうじし}です。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad är timpriset?",
-    "options": [
-     "40 000 kronor",
-     "4 000 kronor",
-     "65 kronor",
-     "650 kronor"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Timpriset är 650 kronor.",
-    "explanationJa": "650クローナです。"
+    "explanationSv": "Ingen av dem kan arbeta med trä, så de bestämmer sig för att anlita en snickare.",
+    "explanationJa": "リーナとアリは{大工|だいく}さんに{依頼|いらい}することにします。"
    },
    {
     "kind": "truefalse",
-    "id": "q3",
+    "id": "q2",
     "focus": "detail",
-    "statementSv": "Snickaren går med på ett fast pris.",
-    "correct": true,
-    "explanationSv": "”Det går bra”, säger snickaren.",
-    "explanationJa": "{固定|こてい}{料金|りょうきん}にしてくれます。"
+    "statementSv": "Lena och Ali måste betala för hembesöken.",
+    "correct": false,
+    "explanationSv": "Hembesöken är gratis.",
+    "explanationJa": "{訪問|ほうもん}は{無料|むりょう}です。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Varför tycker Ali att ett fast pris är tryggast?",
+    "options": [
+     "Det är alltid billigast.",
+     "Priset ändras inte, även om arbetet tar längre tid.",
+     "Man betalar per timme.",
+     "Staten betalar allt."
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Då vet vi vad det kostar, även om arbetet tar längre tid.",
+    "explanationJa": "{固定|こてい}{料金|りょうきん}なら、{作業|さぎょう}が{長|なが}くかかっても{値段|ねだん}が{変|か}わらないからです。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "cause",
-    "promptSv": "Varför blir det billigare med ROT-avdrag?",
+    "focus": "detail",
+    "promptSv": "Vad betalar staten en del av med ROT-avdrag?",
     "options": [
-     "Materialet blir gratis",
-     "Staten betalar en del av arbetskostnaden",
-     "Snickaren ger rabatt",
-     "Man betalar utan kvitto"
+     "Arbetskostnaden",
+     "Materialkostnaden",
+     "Hembesöket",
+     "Hela golvet"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Med ROT-avdrag blir det billigare, eftersom staten betalar en del av arbetskostnaden.",
-    "explanationJa": "{国|くに}が{一部|いちぶ}を{払|はら}うからです。"
+    "correctIndex": 0,
+    "explanationSv": "Eftersom de använder ROT-avdrag betalar staten en del av arbetskostnaden, men inte materialet.",
+    "explanationJa": "ROT{控除|こうじょ}では、{国|くに}が{工賃|こうちん}の{一部|いちぶ}を{負担|ふたん}しますが、{材料|ざいりょう}{費|ひ}は{負担|ふたん}しません。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Aiko vill inte betala utan kvitto.",
+    "statementSv": "Lena sparar pengar på materialet.",
     "correct": true,
-    "explanationSv": "”Nej tack”, säger Aiko. ”Svartjobb är förbjudet.”",
-    "explanationJa": "{闇|やみ}{仕事|しごと}は{断|ことわ}ります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Elinstallationer ska göras av ett elinstallationsföretag som är registrerat hos Elsäkerhetsverket. Själv får man bara göra enkla saker, till exempel byta vägguttag och strömbrytare i sin bostad.",
-    "source": "Elsäkerhetslag (2016:732); Elsäkerhetsverket",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Med rotavdrag betalar man mindre för arbetskostnaden vid reparation och ombyggnad av bostaden, men avdraget gäller inte materialet.",
-    "source": "Skatteverket, Så fungerar rotavdraget",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Svartjobb, alltså arbete där ingen skatt betalas, är förbjudet.",
-    "source": "Skattebrottslag (1971:69); Skatteverket",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "explanationSv": "Lena hittar ett fint trägolv på rea i en byggaffär.",
+    "explanationJa": "リーナは{床材|ゆかざい}をセールで{見|み}つけたので、{材料|ざいりょう}{費|ひ}が{安|やす}くなります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att boka hantverkare: när man behöver en, hur man jämför kostnadsförslag och vad ROT-avdrag är.",
+  "scenarioSv": "Ni pratar om att anlita hantverkare och om vad arbetet kostar.",
   "discussionPoints": [
-   "Har du anlitat en hantverkare någon gång? Vad gjorde den?",
-   "Vad gör du själv hemma, och vad låter du en hantverkare göra?",
-   "Varför ska man inte betala för svartjobb?",
-   "Finns det något som liknar ROT-avdrag i Japan?"
+   "Har du anlitat en hantverkare någon gång? Vad gjorde hen?",
+   "Vill du hellre ha ett fast pris eller betala per timme? Varför?",
+   "Vad gör du själv hemma, och vad låter du andra göra?",
+   "Hur hittar man en bra hantverkare i Japan?"
   ]
  },
  "standard": 2

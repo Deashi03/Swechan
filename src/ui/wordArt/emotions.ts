@@ -3,7 +3,7 @@
  * shame and guilt, and degrees of intensity. Feelings are drawn as expressive faces and small scenes;
  * intensity adverbs share one level meter so that their differences show as how full it is.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, star, waBob, waGrow, waIn, waPulse, waShake, waSway, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, sparkle, star, waBob, waGrow, waIn, waPulse, waShake, waSway, type Svg } from './kit';
 import { HL, arm, bubble, thought } from './people';
 import { P } from './blindFix';
 import { cal } from './time';
@@ -147,7 +147,7 @@ export const EMOTION_MOTIFS: Record<string, Svg> = {
   'känsla.smälla-i-dörren': all(waShake('kn-smalla', door(60, 64, 1)), ...[[30, 30], [26, 64], [30, 98], [90, 30], [94, 64], [90, 98]].map(([x, y]) => path(`M${x} ${y} l${x! < 60 ? -8 : 8} ${y! < 60 ? -4 : y! > 70 ? 4 : 0}`, 'none', HL, 2.4)), impact0(84, 20)),
   'känsla.tjura': all(ground, P({ x: 56, h: 0.8, top: '#f2c14e', mood: 'frown' }), path('M44 60 L68 64 M44 64 L68 60', 'none', C.skin, 5), cloudD(92, 22, 0.6, '#7a8290')),
   'känsla.behärska-sig': all(fc(60, 50, 28, { e: 'closed', b: 'angry', m: 'flat' }), waShake('kn-beharska', ...[[30, 98], [90, 98]].map(([x, y]) => g(`translate(${x} ${y})`, rect(-10, -9, 20, 18, C.skin, 4, C.ink, 1.6), line('M-10 -3 L10 -3 M-10 3 L10 3', C.ink, 0.8)))), g('translate(60 14)', path('M-14 4 L14 4', 'none', C.ink, 3), path('M-12 4 C-8 -4 8 -4 12 4', 'none', '#9aa3ad', 1.6))),
-  'känsla.räkna-till-tio': all(fc(36, 50, 24, { e: 'closed', m: 'flat' }), g('translate(36 98)', rect(-12, -10, 24, 20, C.skin, 5, C.ink, 1.6), ...[-8, -3, 2, 7].map((x) => rect(x - 2, -22, 4, 14, C.skin, 2, C.ink, 1.2))), ...Array.from({ length: 10 }, (_, i) => T(72 + (i % 5) * 10, 34 + Math.floor(i / 5) * 18, String(i + 1), 10, i < 7 ? GR : '#9aa3ad'))),
+  'känsla.räkna-till-tio': all(fc(36, 50, 24, { e: 'closed', m: 'flat' }), g('translate(36 98)', rect(-12, -10, 24, 20, C.skin, 5, C.ink, 1.6), ...[-8, -3, 2, 7].map((x) => rect(x - 2, -22, 4, 14, C.skin, 2, C.ink, 1.2))), ...Array.from({ length: 10 }, (_, i) => moving(`kansla-rakna-${i + 1}`, `0%,${i * 8}%{opacity:.15}${i * 8 + 6}%,100%{opacity:1}`, { dur: 6 }, T(72 + (i % 5) * 10, 34 + Math.floor(i / 5) * 18, String(i + 1), 10, i < 7 ? GR : '#9aa3ad')))),
   // ── 905 Förvåning och förvirring ─────────────────────────────────
   'känsla.överraskning': all(gift(60, 82, 1.6, true), confetti([[30, 30], [44, 20], [60, 14], [78, 22], [92, 34], [36, 48], [86, 50], [60, 34]]), star(26, 16, 4, C.gold), star(96, 18, 4, C.gold)),
   'känsla.överraskad': all(fc(60, 62, 36, { e: 'wide', b: 'up', m: 'o' }), ex(104, 40, 22)),

@@ -1,62 +1,30 @@
 {
  "id": "m.tvarsnitt-och-vyer",
- "contentVersion": 10,
- "updatedAt": "2026-12-13",
+ "contentVersion": 11,
+ "updatedAt": "2026-12-17",
  "titleSv": "Tvärsnitt och vyer",
- "titleJa": "{断面|だんめん}とビュー",
- "descriptionSv": "Hur man beskriver ett föremål från olika håll: hur en sak visas på papper från flera sidor, hur man visar insidan, och hur bilder i monteringsanvisningar visar delarna.",
- "descriptionJa": "{物|もの}をいろいろな{方向|ほうこう}から{説明|せつめい}する{方法|ほうほう}：{物|もの}を{紙|かみ}の{上|うえ}でいくつかの{側|がわ}からどう{示|しめ}すか、{内側|うちがわ}をどう{見|み}せるか、そして{組|く}み{立|た}て{説明書|せつめいしょ}の{図|ず}がどのように{部品|ぶひん}を{示|しめ}すかを{学|まな}びます。",
+ "titleJa": "{断面図|だんめんず}と{投影図|とうえいず}",
+ "descriptionSv": "Lär dig förklara hur man visar en sak från olika håll och inifrån på en ritning, och hur man ritar och sätter ihop delar i datorn.",
+ "descriptionJa": "{図面|ずめん}で{物|もの}をいろいろな{方向|ほうこう}や{内側|うちがわ}から{示|しめ}す{方法|ほうほう}、そしてパソコンで{部品|ぶひん}をかいて{組|く}み{合|あ}わせる{方法|ほうほう}を{説明|せつめい}できるようになります。",
  "categoryId": "R07-A04-T06",
  "tags": [
+  "ritning",
   "teknik",
-  "tillverkning",
-  "ritning"
+  "CAD"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
-  "m.toleranser"
+  "m.mattsattning"
  ],
  "related": [],
- "recommendedOrder": 4064,
+ "recommendedOrder": 4010.6375,
  "words": [
   {
    "senseId": "s.vy.2",
    "active": true
   },
   {
-   "senseId": "s.betrakta.1",
-   "active": false
-  },
-  {
-   "senseId": "s.framifrån.1",
-   "active": true
-  },
-  {
    "senseId": "s.från-sidan.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ovanifrån.1",
-   "active": true
-  },
-  {
-   "senseId": "s.bakifrån.1",
-   "active": true
-  },
-  {
-   "senseId": "s.spegelvänd.1",
-   "active": false
-  },
-  {
-   "senseId": "s.tvådimensionell.1",
-   "active": true
-  },
-  {
-   "senseId": "s.tredimensionell.1",
-   "active": true
-  },
-  {
-   "senseId": "s.perspektiv.2",
    "active": true
   },
   {
@@ -68,104 +36,112 @@
    "active": true
   },
   {
-   "senseId": "s.tvärsnitt.1",
-   "active": true
-  },
-  {
-   "senseId": "s.skraffera.1",
-   "active": false
-  },
-  {
-   "senseId": "s.symmetrisk.1",
-   "active": true
-  },
-  {
    "senseId": "s.sprängskiss.1",
+   "active": true
+  },
+  {
+   "senseId": "s.ritbord.1",
+   "active": true
+  },
+  {
+   "senseId": "s.CAD-program.1",
+   "active": true
+  },
+  {
+   "senseId": "s.CAD-modell.1",
+   "active": true
+  },
+  {
+   "senseId": "s.detalj.2",
+   "active": true
+  },
+  {
+   "senseId": "s.sammanställning.2",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "En låda i tre vyer",
+  "titleSv": "Från ritbord till dator",
   "paragraphs": [
-   "Mia har teknik i skolan. I dag ska klassen lära sig att rita ett föremål i tre vyer. Läraren ställer en liten trälåda på bordet och ber eleverna att betrakta den noga.",
-   "– Framifrån ser ni en rektangel, säger läraren. Från sidan ser ni en smalare rektangel. Ovanifrån ser ni ett runt hål i locket. Bakifrån ser lådan ut som framifrån, men spegelvänd. Varje vy är en tvådimensionell bild av ett tredimensionellt föremål.",
-   "Sedan visar läraren en bild i perspektiv. Där ser man lådan snett ovanifrån, och den ser ut som i verkligheten. – En bild i perspektiv är lätt att förstå, säger läraren. Men på en ritning vill man ha vyer, eftersom man kan skriva exakta mått i dem.",
-   "Men hur ser lådan ut på insidan? Läraren tar fram ett äpple och skär itu det. – Nu ser ni ett tvärsnitt, säger hon. På en ritning gör man likadant: man skär itu föremålet på låtsas och ritar ytan där man har skurit. Den ytan skrafferar man med sneda streck.",
-   "Lådan är symmetrisk, så det räcker att rita halva tvärsnittet. Till sist visar läraren en sprängskiss som följde med en möbel. Där ser man alla delar lite isär. – Den känner jag igen! säger Mia. Vi har en sådan till min säng hemma."
+   "En sak har tre dimensioner, men ett papper har bara två. Därför ritar man saken i flera vyer, alltså bilder från olika håll. Oftast ritar man den framifrån, från sidan och ovanifrån, och lägger vyerna bredvid varandra. Tillsammans visar de hur saken ser ut från alla håll. Från sidan ser man till exempel hur tjock en telefon är, medan man ovanifrån ser hur stor skärmen är.",
+   "Men vyerna visar bara utsidan. Hur ser saken ut på insidan? Tänk dig att du skär itu ett äpple. Då ser du kärnorna, som inte syns utifrån. På en ritning kan man göra likadant: man låtsas skära itu saken och ritar det man då ser. Det kallas ett tvärsnitt.",
+   "En sprängskiss fungerar på ett annat sätt. Där skär man inte igenom saken, utan ritar alla delar en bit från varandra, i rätt ordning. Då ser man hur de sitter ihop. Sprängskisser finns ofta i beskrivningar till möbler som man ska bygga ihop själv.",
+   "Förr ritade man alla ritningar för hand vid ett ritbord, ett stort snett bord med linjaler och pennor. I dag gör nästan alla det i ett CAD-program i datorn. Där kan man ändra ett mått på några sekunder och skriva ut nya ritningar direkt.",
+   "I ett CAD-program bygger man en CAD-modell, en sak som finns i datorn med längd, bredd och höjd. Man kan vrida den och titta på den från alla håll. Först ritar man varje detalj för sig, till exempel ett lock eller en axel. Sedan sätter man ihop detaljerna i en sammanställning, som visar hela produkten. Där kan man se om alla delar passar ihop innan något tillverkas."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad ställer läraren på bordet?",
+    "promptSv": "Vilka vyer ritar man oftast?",
     "options": [
-     "Ett äpple",
-     "En liten trälåda",
-     "En säng",
-     "En ritning"
+     "Bara framifrån",
+     "Underifrån och bakifrån",
+     "Från insidan",
+     "Framifrån, från sidan och ovanifrån"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Läraren ställer en liten trälåda på bordet och ber eleverna att betrakta den noga.",
-    "explanationJa": "{小|ちい}さな{木|き}の{箱|はこ}です。"
+    "correctIndex": 3,
+    "explanationSv": "Oftast ritar man den framifrån, från sidan och ovanifrån, och lägger vyerna bredvid varandra.",
+    "explanationJa": "たいてい、{前|まえ}、{横|よこ}、{上|うえ}から{見|み}た{図|ず}をかきます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "usage",
-    "promptSv": "Hur ser lådan ut bakifrån?",
-    "options": [
-     "Som framifrån, men spegelvänd",
-     "Som ett runt hål",
-     "Som en smal rektangel",
-     "Som ett tvärsnitt"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Bakifrån ser lådan ut som framifrån, men spegelvänd.",
-    "explanationJa": "{前|まえ}から{見|み}たのと{同|おな}じですが、{左右|さゆう}が{反転|はんてん}しています。"
+    "focus": "inference",
+    "statementSv": "Ett tvärsnitt visar det som inte syns utifrån.",
+    "correct": true,
+    "explanationSv": "På en ritning kan man göra likadant: man låtsas skära itu saken och ritar det man då ser.",
+    "explanationJa": "{断面図|だんめんず}は、{物|もの}を{切|き}ったと{考|かんが}えて、{外|そと}からは{見|み}えない{内側|うちがわ}をかいたものです。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför vill man ha vyer på en ritning?",
+    "focus": "usage",
+    "promptSv": "Var hittar man ofta en sprängskiss?",
     "options": [
-     "De är lättare att förstå än perspektiv",
-     "De är finare",
-     "Man behöver inte rita insidan",
-     "Man kan skriva exakta mått i dem"
+     "I beskrivningen till en möbel",
+     "På en karta",
+     "I en bok om äpplen",
+     "På ett kvitto"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Men på en ritning vill man ha vyer, eftersom man kan skriva exakta mått i dem.",
-    "explanationJa": "ビューには{正確|せいかく}な{寸法|すんぽう}を{書|か}き{込|こ}めるからです。"
+    "correctIndex": 0,
+    "explanationSv": "Sprängskisser finns ofta i beskrivningar till möbler som man ska bygga ihop själv.",
+    "explanationJa": "{分解図|ぶんかいず}は、{自分|じぶん}で{組|く}み{立|た}てる{家具|かぐ}の{説明書|せつめいしょ}によく{載|の}っています。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Läraren skär itu ett äpple för att visa ett tvärsnitt.",
-    "correct": true,
-    "explanationSv": "Läraren tar fram ett äpple och skär itu det.",
-    "explanationJa": "リンゴを{切|き}って{断面|だんめん}を{見|み}せます。"
+    "statementSv": "I dag ritar de flesta fortfarande vid ett ritbord.",
+    "correct": false,
+    "explanationSv": "I dag gör nästan alla det i ett CAD-program i datorn.",
+    "explanationJa": "{今|いま}ではほとんどの{人|ひと}がパソコンのCADソフトでかいています。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Mia har aldrig sett en sprängskiss förut.",
-    "correct": false,
-    "explanationSv": "– Den känner jag igen! säger Mia. Vi har en sådan till min säng hemma.",
-    "explanationJa": "{家|いえ}のベッドの{分解図|ぶんかいず}を{見|み}たことがあります。"
+    "promptSv": "Varför sätter man ihop detaljerna i en sammanställning?",
+    "options": [
+     "För att göra delarna mindre",
+     "För att skära itu dem",
+     "För att se om alla delar passar ihop",
+     "För att rita dem för hand"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Där kan man se om alla delar passar ihop innan något tillverkas.",
+    "explanationJa": "{組立図|くみたてず}で、{作|つく}る{前|まえ}にすべての{部品|ぶひん}がうまく{合|あ}うかを{確|たし}かめられます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om bilder och ritningar som visar saker från olika håll.",
+  "scenarioSv": "Ni pratar om ritningar, beskrivningar och att bygga saker.",
   "discussionPoints": [
-   "Har du byggt en möbel med hjälp av en monteringsanvisning? Gick det bra?",
-   "Vilken vy av ett föremål är lättast att förstå, tycker du?",
-   "Vad tycker du om att rita? Ritade du mycket när du var liten?",
-   "Hade ni teknik eller slöjd i skolan i ditt land? Vad gjorde ni?"
+   "Har du byggt ihop en möbel med hjälp av en sprängskiss? Hur gick det?",
+   "Har du provat ett CAD-program eller något annat program för att rita?",
+   "Tror du att det är bättre att lära sig rita för hand först? Varför?",
+   "Vilken sak hemma skulle du vilja se ett tvärsnitt av?"
   ]
  },
  "standard": 2

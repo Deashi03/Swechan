@@ -1,10 +1,10 @@
 {
  "id": "m.bomull-och-linne",
- "contentVersion": 3,
- "updatedAt": "2026-11-28",
+ "contentVersion": 4,
+ "updatedAt": "2026-12-17",
  "titleSv": "Bomull och linne",
  "titleJa": "{綿|めん}とリネン",
- "descriptionSv": "Var bomull och linne kommer ifrån, hur de blir tyg och hur man pratar om vanliga bomullstyger.",
+ "descriptionSv": "Lär dig var bomull och linne kommer ifrån, hur de blir tyg och hur man pratar om vanliga bomullstyger.",
  "descriptionJa": "{綿|めん}とリネンがどこから{来|く}るのか、どのように{布|ぬの}になるのか、そしてよくある{綿|めん}の{生地|きじ}について{話|はな}す{方法|ほうほう}を{学|まな}びます。",
  "categoryId": "R01-A03-T03",
  "tags": [
@@ -13,29 +13,17 @@
  ],
  "level": "B1",
  "prerequisites": [
-  "m.balten-och-sma-tillbehor"
+  "m.syntetiska-textilmaterial"
  ],
  "related": [],
- "recommendedOrder": 315,
+ "recommendedOrder": 300.71479999999997,
  "words": [
   {
    "senseId": "s.naturfiber.1",
    "active": true
   },
   {
-   "senseId": "s.planta.1",
-   "active": true
-  },
-  {
    "senseId": "s.bomullsfält.1",
-   "active": false
-  },
-  {
-   "senseId": "s.lin.1",
-   "active": true
-  },
-  {
-   "senseId": "s.tillverka.1",
    "active": true
   },
   {
@@ -48,7 +36,7 @@
   },
   {
    "senseId": "s.manchester.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.flanell.1",
@@ -56,27 +44,19 @@
   },
   {
    "senseId": "s.trikå.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.canvas.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.linneduk.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.tygbit.1",
    "active": true
-  },
-  {
-   "senseId": "s.tygaffär.1",
-   "active": true
-  },
-  {
-   "senseId": "s.bomullsvadd.1",
-   "active": false
   }
  ],
  "reading": {
@@ -103,22 +83,16 @@
     ],
     "correctIndex": 1,
     "explanationSv": "Det står ”100 % bomull” på lappen.",
-    "explanationJa": "「{綿|めん}100%」と{書|か}いてあります。"
+    "explanationJa": "Tシャツのタグには「{綿|めん}100%」と{書|か}いてあります。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad behöver bomullsfälten?",
-    "options": [
-     "Mycket vatten och sol",
-     "Kyla och snö",
-     "Lite vatten",
-     "Mörker"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Bomullsfälten behöver mycket vatten och sol.",
-    "explanationJa": "たくさんの{水|みず}と{日光|にっこう}です。"
+    "focus": "inference",
+    "statementSv": "Bomull växer bra i ett kallt land.",
+    "correct": false,
+    "explanationSv": "Bomull kommer från en planta som växer i varma länder, till exempel Indien och Egypten.",
+    "explanationJa": "{綿|わた}はインドやエジプトのような{暖|あたた}かい{国|くに}で{育|そだ}つ{植物|しょくぶつ}からとれるので、{寒|さむ}い{国|くに}には{向|む}きません。"
    },
    {
     "kind": "truefalse",
@@ -127,22 +101,22 @@
     "statementSv": "Linne kommer från en växt med blå blommor.",
     "correct": true,
     "explanationSv": "Linne kommer från lin, en växt med blå blommor.",
-    "explanationJa": "{亜麻|あま}は{青|あお}い{花|はな}の{植物|しょくぶつ}です。"
+    "explanationJa": "リネンは{亜麻|あま}からとれます。{亜麻|あま}は{青|あお}い{花|はな}が{咲|さ}く{植物|しょくぶつ}です。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vilket tyg är Leos pyjamas av?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att bomull och linne är naturfibrer?",
     "options": [
-     "Denim",
-     "Manchester",
-     "Flanell",
-     "Canvas"
+     "De kommer från växter.",
+     "De är gjorda av olja.",
+     "De är mycket dyra.",
+     "De är alltid blå."
     ],
-    "correctIndex": 2,
-    "explanationSv": "Leos pyjamas är av flanell.",
-    "explanationJa": "フランネルです。"
+    "correctIndex": 0,
+    "explanationSv": "Bomull och linne är naturfibrer.",
+    "explanationJa": "「naturfiber」は{植物|しょくぶつ}や{動物|どうぶつ}からとれる{天然繊維|てんねんせんい}です。{綿|めん}もリネンも{植物|しょくぶつ}からとれます。"
    },
    {
     "kind": "choice",
@@ -156,8 +130,8 @@
      "Bomullsvadd"
     ],
     "correctIndex": 2,
-    "explanationSv": "Mia köper några tygbitar av olika bomullstyger.",
-    "explanationJa": "{布切|ぬのき}れを{何枚|なんまい}か{買|か}います。"
+    "explanationSv": "Mia köper några tygbitar av olika bomullstyger och sätter dem i sitt skolarbete.",
+    "explanationJa": "ミアはいろいろな{綿|めん}の{生地|きじ}の{布切|ぬのき}れを{何枚|なんまい}か{買|か}って、{宿題|しゅくだい}に{貼|は}ります。"
    }
   ],
   "factSources": [

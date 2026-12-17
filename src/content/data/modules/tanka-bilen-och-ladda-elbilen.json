@@ -1,0 +1,155 @@
+{
+ "id": "m.tanka-bilen-och-ladda-elbilen",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-13",
+ "titleSv": "Tanka bilen och ladda elbilen",
+ "titleJa": "{車|くるま}の{給油|きゅうゆ}と{電気自動車|でんきじどうしゃ}の{充電|じゅうでん}",
+ "descriptionSv": "Lär dig tanka en bil med bensin eller diesel och ladda en elbil, och prata om hur långt bilen kommer innan den behöver mer.",
+ "descriptionJa": "ガソリンや{軽油|けいゆ}で{車|くるま}に{給油|きゅうゆ}したり、{電気自動車|でんきじどうしゃ}を{充電|じゅうでん}したりする{言葉|ことば}と、{次|つぎ}の{給油|きゅうゆ}や{充電|じゅうでん}までどのくらい{走|はし}れるかを{話|はな}す{言葉|ことば}を{学|まな}びます。",
+ "categoryId": "R01-A06-T03",
+ "tags": [
+  "resor",
+  "bil"
+ ],
+ "level": "A2",
+ "prerequisites": [
+  "m.cykelns-delar-och-tillbehor"
+ ],
+ "related": [],
+ "recommendedOrder": 600.5014,
+ "words": [
+  {
+   "senseId": "s.tanka.1",
+   "active": true
+  },
+  {
+   "senseId": "s.diesel.1",
+   "active": true
+  },
+  {
+   "senseId": "s.bensinstation.1",
+   "active": true
+  },
+  {
+   "senseId": "s.mack.1",
+   "active": true
+  },
+  {
+   "senseId": "s.pump.1",
+   "active": true
+  },
+  {
+   "senseId": "s.tanklock.1",
+   "active": true
+  },
+  {
+   "senseId": "s.tanka-fullt.1",
+   "active": true
+  },
+  {
+   "senseId": "s.spolarvätska.1",
+   "active": true
+  },
+  {
+   "senseId": "s.elbil.1",
+   "active": true
+  },
+  {
+   "senseId": "s.laddstolpe.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "På väg norrut",
+  "paragraphs": [
+   "Aiko, Erik och barnen ska köra till en stuga i norra Sverige. De har två bilar med sig: Erik kör den gamla bilen, och Aiko kör deras nya elbil.",
+   "Efter två timmar stannar Erik på en bensinstation. Han ställer sig vid en pump och öppnar tanklocket. Bilen går på diesel, inte bensin. Han tankar fullt och fyller på spolarvätska. Sedan köper han kaffe på macken.",
+   "Aiko kör till en snabbladdare. Hon tar fram laddkabeln och kopplar in bilen. Det tar fyrtio minuter.",
+   "– Elbilens räckvidd är kortare på vintern, säger hon. Det är kallt nu.",
+   "Vid stugan finns en laddstolpe. Där kan Aiko ladda bilen över natten."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Vad går Eriks bil på?",
+    "options": [
+     "Diesel",
+     "Bensin",
+     "El",
+     "Gas"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Bilen går på diesel, inte bensin.",
+    "explanationJa": "エリックの{車|くるま}はディーゼルで{走|はし}ります。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "usage",
+    "promptSv": "Vad gör Erik vid pumpen?",
+    "options": [
+     "Laddar bilen",
+     "Köper en ny bil",
+     "Tankar fullt och fyller på spolarvätska",
+     "Byter en lampa"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Han tankar fullt och fyller på spolarvätska.",
+    "explanationJa": "{満|まん}タンにしてウォッシャー{液|えき}を{補充|ほじゅう}します。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "detail",
+    "promptSv": "Hur lång tid tar det att ladda vid snabbladdaren?",
+    "options": [
+     "Två timmar",
+     "Tio minuter",
+     "Fyrtio minuter",
+     "En hel natt"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Det tar fyrtio minuter.",
+    "explanationJa": "{急速充電|きゅうそくじゅうでん}には40{分|ぷん}かかります。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
+    "focus": "detail",
+    "statementSv": "Räckvidden är längre på vintern.",
+    "correct": false,
+    "explanationSv": "Elbilens räckvidd är kortare på vintern.",
+    "explanationJa": "{電気自動車|でんきじどうしゃ}の{航続距離|こうぞくきょり}は{冬|ふゆ}には{短|みじか}くなります。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "inference",
+    "statementSv": "Aiko behöver inte åka till en snabbladdare på morgonen.",
+    "correct": true,
+    "explanationSv": "Där kan Aiko ladda bilen över natten.",
+    "explanationJa": "{小屋|こや}の{充電|じゅうでん}スタンドで{一晩中|ひとばんじゅう}{充電|じゅうでん}できるので、{朝|あさ}に{急速充電器|きゅうそくじゅうでんき}へ{行|い}く{必要|ひつよう}はありません。"
+   }
+  ],
+  "factSources": [
+   {
+    "text": "En elbil kommer inte lika långt på en laddning när det är kallt.",
+    "source": "SVT Nyheter: ”Så mycket sämre är din elbil på vintern” (svt.se)",
+    "checked": "2026-12-02",
+    "recheck": "aldrig"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om bensin, diesel och elbilar.",
+  "discussionPoints": [
+   "Är elbilar vanliga i Japan?",
+   "Hur ofta tankar eller laddar du, om du har bil?",
+   "Skulle du vilja ha en elbil? Varför?",
+   "Vad köper man på en bensinstation i Japan?"
+  ]
+ },
+ "standard": 2
+}

@@ -1,26 +1,28 @@
 {
  "id": "m.vattna-och-godsla",
- "contentVersion": 10,
- "updatedAt": "2026-12-13",
+ "contentVersion": 11,
+ "updatedAt": "2026-12-17",
  "titleSv": "Vattna och gödsla",
- "titleJa": "{水|みず}やりと{施肥|せひ}",
- "descriptionSv": "Du lär dig prata om hur man ger växter lagom mycket vatten och näring, och vad som händer när de får för lite eller för mycket.",
- "descriptionJa": "{植物|しょくぶつ}に{水|みず}と{栄養|えいよう}をちょうどよく{与|あた}える{方法|ほうほう}と、{足|た}りないときや{多|おお}すぎるときに{何|なに}が{起|お}こるかについて{話|はな}せるようになります。",
+ "titleJa": "{水|みず}やりと{肥料|ひりょう}",
+ "descriptionSv": "Lär dig prata om att ta hand om växter i trädgården och hemma: vatten, jord och näring.",
+ "descriptionJa": "{庭|にわ}や{家|いえ}の{植物|しょくぶつ}の{世話|せわ}について、{水|みず}、{土|つち}、{肥料|ひりょう}の{話|はなし}ができるようになります。",
  "categoryId": "R05-A04-T06",
  "tags": [
-  "växter",
-  "natur",
+  "vardag",
+  "fritid",
   "trädgård"
  ],
- "level": "B1",
- "prerequisites": [
-  "m.sa-och-plantera"
- ],
+ "level": "B2",
+ "prerequisites": [],
  "related": [],
- "recommendedOrder": 2852,
+ "recommendedOrder": 2800.7005999999997,
  "words": [
   {
-   "senseId": "s.vattna.1",
+   "senseId": "s.plantskola.1",
+   "active": true
+  },
+  {
+   "senseId": "s.blomlök.1",
    "active": true
   },
   {
@@ -32,32 +34,12 @@
    "active": true
   },
   {
-   "senseId": "s.fuktig.1",
-   "active": true
-  },
-  {
-   "senseId": "s.uttorkad.1",
-   "active": true
-  },
-  {
-   "senseId": "s.vissna.1",
-   "active": true
-  },
-  {
    "senseId": "s.övervattna.1",
    "active": true
   },
   {
    "senseId": "s.dräneringshål.1",
-   "active": false
-  },
-  {
-   "senseId": "s.regntunna.1",
    "active": true
-  },
-  {
-   "senseId": "s.droppbevattning.1",
-   "active": false
   },
   {
    "senseId": "s.gödsla.1",
@@ -68,128 +50,96 @@
    "active": true
   },
   {
-   "senseId": "s.stallgödsel.1",
+   "senseId": "s.sandjord.1",
    "active": true
   },
   {
-   "senseId": "s.konstgödsel.1",
-   "active": true
-  },
-  {
-   "senseId": "s.växtnäring.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kväve.1",
-   "active": false
-  },
-  {
-   "senseId": "s.näringsbrist.1",
+   "senseId": "s.jordförbättring.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "En torr sommar",
+  "titleSv": "Karins trädgård i maj",
   "paragraphs": [
-   "Det har inte regnat på tre veckor. Karin går ut i trädgården varje kväll och vattnar. Först använde hon en vattenkanna, men nu tar hon vattenslangen. Det går mycket fortare.",
-   "Några av plantorna har ändå börjat vissna. Jorden är helt uttorkad. Karins son Oskar har en idé: – Vi kan sätta upp en regntunna vid huset. Då har vi vatten när det inte regnar. Grannen har också droppbevattning i sina pallkragar. Där kommer vattnet direkt till rötterna.",
-   "Inne i huset är problemet ett annat. Karins blommor i fönstret har gula blad, och jorden är alltid fuktig. – Du övervattnar dem, säger Oskar. Krukorna har inget dräneringshål, så vattnet kan inte rinna ut.",
-   "Oskar tror också att några av plantorna har näringsbrist. De har stått i samma jord länge. Därför köper Karin en flaska växtnäring och blandar lite i vattnet varje vecka.",
-   "I trädgården vill Karin gödsla potatisen. Hon väljer stallgödsel i stället för konstgödsel. – Stallgödsel ger jorden både näring och mer liv, säger hon. I gödseln finns till exempel kväve, som gör bladen stora och gröna."
+   "I maj åker Karin till plantskolan utanför stan. Hon köper tomatplantor, några rosor och en påse jordförbättring. I höstas satte hon blomlökar i trädgården, och nu kommer de första blommorna upp.",
+   "Karins trädgård ligger nära havet, och där är det mest sandjord. Den blir varm tidigt på våren, men den blir också snabbt torr. Därför måste Karin vattna ofta. Hon blandar jordförbättring i jorden innan hon planterar tomaterna.",
+   "Inne i huset har hon många krukväxter. Dem vattnar hon med en vattenkanna. Hennes son Oskar vill hjälpa till, men han ger dem vatten varje dag. – Du får inte övervattna dem, säger Karin. Känn på jorden först.",
+   "En kruka har inget dräneringshål, och där står vattnet kvar i botten. Karin flyttar växten till en annan kruka med hål och ställer ett fat under.",
+   "På kvällen tar hon fram vattenslangen och vattnar rosorna och tomaterna. Sedan ska hon gödsla potatisen. Hon har köpt gödsel i säck. – Med lite näring blir det mer potatis i sommar, säger hon till Oskar."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Varför slutade Karin att använda vattenkannan?",
+    "promptSv": "Vad köper Karin på plantskolan?",
     "options": [
-     "Vattenkannan gick sönder",
-     "Det går fortare med vattenslangen",
-     "Oskar ville ha den",
-     "Det började regna"
+     "Blomlökar och en vattenkanna",
+     "Potatis och gödsel",
+     "Tomatplantor, rosor och jordförbättring",
+     "En vattenslang och krukor"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Först använde hon en vattenkanna, men nu tar hon vattenslangen. Det går mycket fortare.",
-    "explanationJa": "ホースのほうがずっと{早|はや}いからです。"
+    "correctIndex": 2,
+    "explanationSv": "Hon köper tomatplantor, några rosor och en påse jordförbättring.",
+    "explanationJa": "トマトの{苗|なえ}、バラ、{土壌改良材|どじょうかいりょうざい}を{一袋|ひとふくろ}{買|か}います。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "usage",
-    "promptSv": "Vad är Oskars idé med regntunnan?",
-    "options": [
-     "Att samla blommor",
-     "Att ha vatten när det inte regnar",
-     "Att göra gödsel",
-     "Att få bort vatten från krukorna"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Vi kan sätta upp en regntunna vid huset. Då har vi vatten när det inte regnar.",
-    "explanationJa": "{雨|あめ}が{降|ふ}らないときでも{水|みず}があるようにするためです。"
+    "focus": "detail",
+    "statementSv": "Sandjorden i Karins trädgård håller kvar vattnet länge.",
+    "correct": false,
+    "explanationSv": "Den blir varm tidigt på våren, men den blir också snabbt torr.",
+    "explanationJa": "{砂質|さしつ}の{土|つち}はすぐに{乾|かわ}くので、カリンはよく{水|みず}をやらなければなりません。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför har blommorna i fönstret gula blad?",
+    "focus": "usage",
+    "promptSv": "Vad menar Karin med ”Du får inte övervattna dem”?",
     "options": [
-     "De får för lite ljus",
-     "Det är för kallt",
-     "De har fått stallgödsel",
-     "De får för mycket vatten"
+     "Ge dem vatten varje dag.",
+     "Flytta dem till en annan kruka.",
+     "Ge dem inte för mycket vatten.",
+     "Ge dem mer näring."
     ],
-    "correctIndex": 3,
-    "explanationSv": "Du övervattnar dem, säger Oskar. Krukorna har inget dräneringshål.",
-    "explanationJa": "{水|みず}をやりすぎていて、{鉢|はち}に{水抜|みずぬ}き{穴|あな}もないからです。"
+    "correctIndex": 2,
+    "explanationSv": "– Du får inte övervattna dem, säger Karin.",
+    "explanationJa": "「övervattna」は{水|みず}をやりすぎることです。オスカルは{毎日|まいにち}{水|みず}をやっているので、カリンは「やりすぎないで」と{言|い}っています。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Karin blandar växtnäring i vattnet varje dag.",
-    "correct": false,
-    "explanationSv": "Därför köper Karin en flaska växtnäring och blandar lite i vattnet varje vecka.",
-    "explanationJa": "{毎日|まいにち}ではなく、{毎週|まいしゅう}です。"
+    "focus": "inference",
+    "statementSv": "Krukan utan dräneringshål är inte bra för växten.",
+    "correct": true,
+    "explanationSv": "En kruka har inget dräneringshål, och där står vattnet kvar i botten.",
+    "explanationJa": "{水抜|みずぬ}き{穴|あな}がないと{水|みず}が{底|そこ}にたまるので、カリンは{穴|あな}のある{鉢|はち}に{植|う}え{替|か}えます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Karin tycker att naturlig gödsel är bättre för jorden.",
-    "correct": true,
-    "explanationSv": "Hon väljer stallgödsel i stället för konstgödsel. – Stallgödsel ger jorden både näring och mer liv, säger hon.",
-    "explanationJa": "{化学肥料|かがくひりょう}ではなく{厩肥|きゅうひ}を{選|えら}んでいます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Om man vattnar för mycket får rötterna för lite syre och kan ruttna. Ljusa eller gula blad kan också vara ett tecken på kvävebrist.",
-    "source": "Riksförbundet Svensk Trädgård (vattning och gödsling)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Kväve får bladen att växa. Om för mycket gödsel rinner ut i sjöar och hav bidrar det till övergödning.",
-    "source": "Jordbruksverket (växtnäring och övergödning)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Droppbevattning ger vatten direkt vid rötterna, så att mindre vatten går förlorat.",
-    "source": "Jordbruksverket (bevattning)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "promptSv": "Varför vill Karin gödsla potatisen?",
+    "options": [
+     "Jorden är för blöt.",
+     "Potatisen har blivit gul.",
+     "Hon vill att det ska bli mer potatis.",
+     "Oskar har bett henne om det."
+    ],
+    "correctIndex": 2,
+    "explanationSv": "– Med lite näring blir det mer potatis i sommar, säger hon till Oskar.",
+    "explanationJa": "{肥料|ひりょう}をやると、{夏|なつ}にじゃがいもがたくさんとれると{考|かんが}えているからです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur man tar hand om växter: vatten och näring.",
+  "scenarioSv": "Ni pratar om växter, trädgårdar och krukväxter hemma.",
   "discussionPoints": [
-   "Har du blommor eller andra växter hemma? Hur ofta vattnar du dem?",
-   "Har du någon gång övervattnat en växt, eller glömt att vattna den?",
-   "Vad tycker du om konstgödsel och naturlig gödsel?",
-   "Hur kan man spara vatten i trädgården?"
+   "Har du krukväxter hemma? Hur ofta vattnar du dem?",
+   "Har du odlat något själv? Hur gick det?",
+   "Vad tror du är svårast med en trädgård?",
+   "Vilka blommor och växter är vanliga i Japan och i Sverige?"
   ]
  },
  "standard": 2

@@ -1,49 +1,29 @@
 {
  "id": "m.varmekapacitet",
- "contentVersion": 14,
- "updatedAt": "2026-12-13",
+ "contentVersion": 15,
+ "updatedAt": "2026-12-17",
  "titleSv": "Värmekapacitet",
  "titleJa": "{熱容量|ねつようりょう}",
- "descriptionSv": "Lär dig varför vatten blir varmt långsamt och håller värmen länge, hur man räknar energi i joule och hur det påverkar klimatet vid kusten och energin i hemmet.",
- "descriptionJa": "{水|みず}がなかなか{温|あたた}まらず、{熱|ねつ}を{長|なが}く{保|たも}つ{理由|りゆう}、エネルギーをジュールで{計算|けいさん}する{方法|ほうほう}、そしてそれが{海|うみ}の{近|ちか}くの{気候|きこう}や{家庭|かてい}のエネルギーにどう{関係|かんけい}するかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara varför olika ämnen blir varma olika snabbt, och hur det märks i köket, i badrummet och i klimatet vid kusten och i inlandet.",
+ "descriptionJa": "なぜ{物質|ぶっしつ}によって{温|あたた}まる{速|はや}さが{違|ちが}うのかを{説明|せつめい}し、それが{台所|だいどころ}や{浴室|よくしつ}、{海岸|かいがん}と{内陸|ないりく}の{気候|きこう}にどう{表|あらわ}れるかを{理解|りかい}できるようになります。",
  "categoryId": "R06-A03-T05",
  "tags": [
   "fysik",
-  "värmelära"
+  "värme"
  ],
- "level": "B2",
+ "level": "C1",
  "prerequisites": [
   "m.aggregationstillstand"
  ],
  "related": [],
- "recommendedOrder": 3353,
+ "recommendedOrder": 3310.6205,
  "words": [
   {
-   "senseId": "s.värmekapacitet.1",
-   "active": false
-  },
-  {
-   "senseId": "s.joule.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kalori.1",
-   "active": true
-  },
-  {
    "senseId": "s.tillföra.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.temperaturhöjning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.massa.1",
-   "active": true
-  },
-  {
-   "senseId": "s.vattenkokare.1",
    "active": true
   },
   {
@@ -52,14 +32,6 @@
   },
   {
    "senseId": "s.gjutjärnsgryta.1",
-   "active": true
-  },
-  {
-   "senseId": "s.lagra.1",
-   "active": true
-  },
-  {
-   "senseId": "s.svalna.1",
    "active": true
   },
   {
@@ -72,123 +44,103 @@
   },
   {
    "senseId": "s.inlandsklimat.1",
-   "active": false
-  },
-  {
-   "senseId": "s.bastu.1",
-   "active": true
-  },
-  {
-   "senseId": "s.uppvärmning.1",
    "active": true
   },
   {
    "senseId": "s.energiåtgång.1",
-   "active": false
+   "active": true
+  },
+  {
+   "senseId": "s.grytlapp.1",
+   "active": true
+  },
+  {
+   "senseId": "s.värmeförlust.1",
+   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Varför är havet kallt i juni?",
+  "titleSv": "Ämnen som håller värmen",
   "paragraphs": [
-   "Det är en varm dag i juni. Sofia och hennes son Oskar är på en sandstrand utanför Göteborg. Sanden är så varm att det gör ont i fötterna, men vattnet är bara 16 grader. – Varför är havet så kallt när solen har varit framme hela dagen? frågar Oskar.",
-   "– Det beror på värmekapacitet, säger Sofia, som är lärare i fysik. Vatten behöver mycket energi för att bli varmare. Det behövs ungefär 4 200 joule för att ge en liter vatten en temperaturhöjning på en grad. Sand behöver mycket mindre energi, så den blir varm snabbt. Men den svalnar också snabbt på kvällen.",
-   "Havet lagrar värmen från sommaren och ger tillbaka den på hösten. Därför har Göteborg ett kustklimat med ganska mild vinter. Långt från havet är det inlandsklimat, med kallare vinter.",
-   "Hemma kokar Sofia vatten i vattenkokaren. Ju större massa vatten man har, desto mer energi måste man tillföra. Det märks på elräkningen: varmvattenberedaren och uppvärmningen av huset står för en stor del av familjens energiåtgång. Energin i maten mäter man ofta i kalorier, men i fysiken använder man joule.",
-   "På kvällen lagar Sofia soppa i en gjutjärnsgryta. Grytan blir varm långsamt, men den håller värmen länge. – Det är som stenarna i bastun, säger Oskar. De är varma länge efter att man har stängt av den."
+   "Om man tillför lika mycket energi till ett kilo vatten och ett kilo järn, blir temperaturhöjningen inte lika stor. Järnet blir mycket varmare än vattnet. Det beror på att olika ämnen har olika värmekapacitet. Vatten har hög värmekapacitet: det behövs mycket energi för att det ska bli varmare, och det håller värmen länge.",
+   "Det märks i hemmet. En varmvattenberedare kan hålla flera hundra liter vatten varmt i många timmar. Men om hela familjen duschar länge tar det varma vattnet slut, och det tar tid innan nytt vatten har blivit varmt. Energiåtgången för varmvatten är därför en stor del av husets energi.",
+   "I köket finns ett annat exempel. En gjutjärnsgryta är tung, och det tar lång tid innan den blir varm. Men sedan håller den värmen länge, även efter att man har stängt av spisen. Man måste ta i den med en grytlapp, och man ska ställa den på en grytlapp så att bordet inte skadas.",
+   "Värmekapaciteten påverkar också klimatet. En solig dag i juli blir en sandstrand het, medan vattnet fortfarande känns svalt. Havet blir varmt långsamt på sommaren och kallt långsamt på vintern. Därför har platser vid havet ett kustklimat, med mild vinter och inte så varm sommar. Långt från havet är det inlandsklimat, med kall vinter och varm sommar.",
+   "Att något håller värmen länge är inte samma sak som att det isolerar bra. Ett hus med hög värmeförlust släpper ut värmen genom väggar, tak och fönster, hur tunga väggarna än är. För att spara energi behöver man därför både material som lagrar värme och bra isolering."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur varmt är vattnet på stranden?",
+    "promptSv": "Vad händer om man tillför lika mycket energi till ett kilo vatten och ett kilo järn?",
     "options": [
-     "16 grader",
-     "4 grader",
-     "100 grader",
-     "26 grader"
+     "Vattnet blir varmare än järnet",
+     "Båda får samma temperatur",
+     "Inget av dem blir varmare",
+     "Järnet blir varmare än vattnet"
     ],
-    "correctIndex": 0,
-    "explanationSv": "… men vattnet är bara 16 grader.",
-    "explanationJa": "{水|みず}は16{度|ど}しかありません。"
+    "correctIndex": 3,
+    "explanationSv": "Järnet blir mycket varmare än vattnet.",
+    "explanationJa": "{同|おな}じエネルギーを{加|くわ}えると、{鉄|てつ}のほうが{水|みず}よりずっと{熱|あつ}くなります。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför blir sanden varm snabbare än vattnet?",
-    "options": [
-     "Sand är blöt",
-     "Vattnet får ingen sol",
-     "Sand behöver mycket mindre energi för att bli varmare",
-     "Sand har större massa"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Sand behöver mycket mindre energi, så den blir varm snabbt.",
-    "explanationJa": "{砂|すな}は{温|あたた}まるのに{必要|ひつよう}なエネルギーがずっと{少|すく}ないからです。"
+    "focus": "detail",
+    "statementSv": "En gjutjärnsgryta blir varm mycket snabbt.",
+    "correct": false,
+    "explanationSv": "En gjutjärnsgryta är tung, och det tar lång tid innan den blir varm.",
+    "explanationJa": "{鋳鉄|ちゅうてつ}の{鍋|なべ}は{重|おも}く、{温|あたた}まるまで{時間|じかん}がかかります。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad gör havet med värmen från sommaren?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”I Göteborg är vintern mild tack vare …”",
     "options": [
-     "Det lagrar den och ger tillbaka den på hösten",
-     "Det förlorar den på en dag",
-     "Det skickar den till inlandet",
-     "Det gör den till is"
+     "kustklimatet",
+     "inlandsklimatet",
+     "värmeförlusten",
+     "energiåtgången"
     ],
     "correctIndex": 0,
-    "explanationSv": "Havet lagrar värmen från sommaren och ger tillbaka den på hösten.",
-    "explanationJa": "{海|うみ}は{夏|なつ}の{熱|ねつ}を{蓄|たくわ}えて、{秋|あき}に{戻|もど}します。"
+    "explanationSv": "Därför har platser vid havet ett kustklimat, med mild vinter och inte så varm sommar.",
+    "explanationJa": "{海|うみ}の{近|ちか}くの{町|まち}は{海洋性気候|かいようせいきこう}なので、{冬|ふゆ}が{穏|おだ}やかです。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Det behövs mer energi för att värma mycket vatten än lite vatten.",
-    "correct": true,
-    "explanationSv": "Ju större massa vatten man har, desto mer energi måste man tillföra.",
-    "explanationJa": "{水|みず}の{質量|しつりょう}が{大|おお}きいほど、{多|おお}くのエネルギーが{必要|ひつよう}です。"
+    "focus": "inference",
+    "promptSv": "Varför kan det varma vattnet ta slut när familjen duschar?",
+    "options": [
+     "Varmvattenberedaren har låg värmekapacitet",
+     "Vattnet blir kallt i rören på natten",
+     "Det tar tid att värma nytt vatten",
+     "Grytlappen tar värmen"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Men om hela familjen duschar länge tar det varma vattnet slut, och det tar tid innan nytt vatten har blivit varmt.",
+    "explanationJa": "{水|みず}は{温|あたた}まるのに{多|おお}くのエネルギーと{時間|じかん}がかかるので、すぐには{新|あたら}しいお{湯|ゆ}ができません。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Gjutjärnsgrytan blir snabbt kall när man har lagat maten.",
-    "correct": false,
-    "explanationSv": "Grytan blir varm långsamt, men den håller värmen länge.",
-    "explanationJa": "{鋳鉄|ちゅうてつ}の{鍋|なべ}は{熱|ねつ}を{長|なが}く{保|たも}ちます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Vattnets specifika värmekapacitet är ungefär 4,18 kJ/(kg·K). Det behövs alltså cirka 4 200 J för att värma 1 liter vatten 1 grad.",
-    "source": "Nationalencyklopedin, uppslaget ”värmekapacitet”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "1 kalori är ungefär 4,18 joule. Att lyfta 100 gram en meter kräver ungefär 1 joule.",
-    "source": "Nationalencyklopedin, uppslagen ”kalori” och ”joule”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Havsvattnet vid Göteborg håller ofta omkring 15–17 °C i juni, och en varmvattenberedare i en villa rymmer oftast 100–300 liter (ungefärliga värden).",
-    "source": "SMHI, havsvattentemperatur; Energimyndigheten, råd om varmvatten",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "statementSv": "Tunga väggar räcker inte för att ett hus ska hålla värmen.",
+    "correct": true,
+    "explanationSv": "För att spara energi behöver man därför både material som lagrar värme och bra isolering.",
+    "explanationJa": "エネルギーを{節約|せつやく}するには、{熱|ねつ}をためる{材料|ざいりょう}とよい{断熱|だんねつ}の{両方|りょうほう}が{必要|ひつよう}です。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om värme och energi i hemmet och i naturen.",
+  "scenarioSv": "Ni pratar om värme i hemmet och i klimatet.",
   "discussionPoints": [
-   "Är havet eller sjön kall eller varm där du bor på sommaren?",
-   "Vilka saker hemma använder mest energi, tror du?",
-   "Går du i bastu? Hur varmt tycker du att det ska vara?",
-   "Har du ett kök med en tung gryta som håller värmen länge?"
+   "Har det varma vattnet någon gång tagit slut hemma hos dig?",
+   "Lagar du mat i en gjutjärnsgryta? Vad tycker du om den?",
+   "Bor du helst i ett kustklimat eller ett inlandsklimat? Varför?",
+   "Vad kan man göra för att minska värmeförlusten i ett hus?"
   ]
  },
  "standard": 2

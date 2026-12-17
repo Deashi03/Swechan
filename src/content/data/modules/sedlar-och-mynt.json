@@ -1,7 +1,7 @@
 {
  "id": "m.sedlar-och-mynt",
- "contentVersion": 5,
- "updatedAt": "2026-12-13",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-17",
  "titleSv": "Sedlar och mynt",
  "titleJa": "{紙幣|しへい}と{硬貨|こうか}",
  "descriptionSv": "Lär dig känna igen svenska sedlar och mynt, räkna kontanter och prata om att spara pengar och om gamla sedlar som inte gäller längre.",
@@ -13,17 +13,13 @@
  ],
  "level": "A2",
  "prerequisites": [
-  "m.reklamera-livsmedel"
+  "m.soka-efter-en-vara"
  ],
  "related": [],
- "recommendedOrder": 508,
+ "recommendedOrder": 500.605,
  "words": [
   {
    "senseId": "s.sedel.1",
-   "active": true
-  },
-  {
-   "senseId": "s.mynt.1",
    "active": true
   },
   {
@@ -61,32 +57,16 @@
   {
    "senseId": "s.småpengar.1",
    "active": true
-  },
-  {
-   "senseId": "s.slant.1",
-   "active": false
-  },
-  {
-   "senseId": "s.spargris.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ogiltig.1",
-   "active": true
-  },
-  {
-   "senseId": "s.Riksbanken.1",
-   "active": true
   }
  ],
  "reading": {
   "titleSv": "Leos spargris",
   "paragraphs": [
    "Leo har sparat pengar i sin spargris i tre år. I dag ska han räkna dem. Han tar ut alla mynt och sedlar och lägger dem på bordet.",
-   "Det är mest småpengar: många enkronor och femkronor, och några tiokronor. Femkronan och tiokronan är guldfärgade, och tiokronan är lite tyngre.",
+   "Det är mest småpengar: många enkronor och femkronor, och några tiokronor. Femkronan och tiokronan har samma färg som guld, och tiokronan är lite tyngre.",
    "Det finns också några sedlar. Farmor har gett honom en tjugolapp varje födelsedag, och en gång fick han en hundralapp. På sedlarna finns bilder av kända svenskar.",
-   "Längst ner ligger en gammal femhundralapp. ”Den är tyvärr ogiltig”, säger Erik. ”Riksbanken har bytt ut sedlarna. Men man kan kanske lösa in den hos Riksbanken.”",
-   "Leo räknar till 843 kronor. Han vill köpa en ny cykel, men han har inte en slant mer.",
+   "Längst ner ligger en gammal femhundralapp. Den hittade farmor i en låda och gav till honom. – Den är tyvärr ogiltig, säger Erik. Riksbanken har bytt ut sedlarna. Men man kan kanske lösa in den hos Riksbanken.",
+   "Leo räknar till 843 kronor. Han vill köpa en ny cykel, men det räcker inte. Han måste spara ett år till.",
    "Aiko ger honom en portmonnä i present. Mynten lägger han i myntfacket och sedlarna bredvid."
   ],
   "questions": [
@@ -103,37 +83,31 @@
     ],
     "correctIndex": 0,
     "explanationSv": "Leo har sparat pengar i sin spargris i tre år.",
-    "explanationJa": "{三年間|さんねんかん}です。"
+    "explanationJa": "レオは{三年間|さんねんかん}、{豚|ぶた}の{貯金箱|ちょきんばこ}にお{金|かね}をためてきました。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vilka mynt är guldfärgade?",
+    "focus": "usage",
+    "promptSv": "Vad är en tjugolapp?",
     "options": [
-     "Femkronan och tiokronan",
-     "Bara enkronan",
-     "Enkronan och femkronan",
-     "Inga"
+     "Ett mynt som är värt tjugo kronor",
+     "Tjugo enkronor",
+     "En sedel som är värd tjugo kronor",
+     "En lapp med tjugo namn"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Femkronan och tiokronan är guldfärgade, och tiokronan är lite tyngre.",
-    "explanationJa": "5クローナ{硬貨|こうか}と10クローナ{硬貨|こうか}です。"
+    "correctIndex": 2,
+    "explanationSv": "Farmor har gett honom en tjugolapp varje födelsedag, och en gång fick han en hundralapp.",
+    "explanationJa": "「tjugolapp」は20クローナのお{札|さつ}のくだけた{言|い}い{方|かた}です。「lapp」はお{札|さつ}のことです。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "promptSv": "Vad får Leo av farmor varje födelsedag?",
-    "options": [
-     "En tjugolapp",
-     "En hundralapp",
-     "En femkrona",
-     "En spargris"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Farmor har gett honom en tjugolapp varje födelsedag.",
-    "explanationJa": "20クローナ{札|さつ}です。"
+    "statementSv": "Femkronan är tyngre än tiokronan.",
+    "correct": false,
+    "explanationSv": "Femkronan och tiokronan har samma färg som guld, och tiokronan är lite tyngre.",
+    "explanationJa": "10クローナ{硬貨|こうか}のほうが{少|すこ}し{重|おも}いです。"
    },
    {
     "kind": "truefalse",
@@ -141,8 +115,8 @@
     "focus": "detail",
     "statementSv": "Den gamla femhundralappen går att betala med i affären.",
     "correct": false,
-    "explanationSv": "”Den är tyvärr ogiltig.”",
-    "explanationJa": "もう{使|つか}えません。"
+    "explanationSv": "– Den är tyvärr ogiltig, säger Erik.",
+    "explanationJa": "{古|ふる}い500クローナ{札|さつ}は、もう{使|つか}えません。"
    },
    {
     "kind": "truefalse",
@@ -150,8 +124,8 @@
     "focus": "inference",
     "statementSv": "Leo har tillräckligt med pengar för en ny cykel.",
     "correct": false,
-    "explanationSv": "Han vill köpa en ny cykel, men han har inte en slant mer.",
-    "explanationJa": "もうお{金|かね}がありません。"
+    "explanationSv": "Han vill köpa en ny cykel, men det räcker inte.",
+    "explanationJa": "843クローナでは{足|た}りないので、もう1{年|ねん}ためなければなりません。"
    }
   ],
   "factSources": [

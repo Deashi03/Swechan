@@ -1,8 +1,7 @@
 {
- "standard": 2,
  "id": "m.hantera-bakslag",
- "contentVersion": 4,
- "updatedAt": "2026-12-03",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-17",
  "titleSv": "Hantera bakslag",
  "titleJa": "{挫折|ざせつ}への{対処|たいしょ}",
  "descriptionSv": "Lär dig prata om svåra perioder och motgångar, och om hur man orkar vidare och hittar tillbaka.",
@@ -14,10 +13,10 @@
  ],
  "level": "B1",
  "prerequisites": [
-  "m.vila-och-avkoppling"
+  "m.radd-generad-och-stalld"
  ],
  "related": [],
- "recommendedOrder": 945,
+ "recommendedOrder": 900.6029,
  "words": [
   {
    "senseId": "s.bakslag.1",
@@ -58,26 +57,6 @@
   {
    "senseId": "s.orka-vidare.1",
    "active": true
-  },
-  {
-   "senseId": "s.ta-sig-igenom.1",
-   "active": true
-  },
-  {
-   "senseId": "s.det-värsta-är-över.1",
-   "active": true
-  },
-  {
-   "senseId": "s.komma-igen.1",
-   "active": true
-  },
-  {
-   "senseId": "s.hitta-tillbaka.1",
-   "active": true
-  },
-  {
-   "senseId": "s.motståndskraftig.1",
-   "active": true
   }
  ],
  "reading": {
@@ -102,17 +81,23 @@
      "En läcka i köket gör att det måste stänga"
     ],
     "correctIndex": 3,
-    "explanationSv": "… en läcka i köket gör att kaféet måste stänga i två månader.",
-    "explanationJa": "{台所|だいどころ}の{水漏|みずも}れで{休業|きゅうぎょう}します。"
+    "explanationSv": "Det har gått bra, men i oktober kommer ett stort bakslag: en läcka i köket gör att kaféet måste stänga i två månader.",
+    "explanationJa": "10{月|がつ}に{台所|だいどころ}で{水漏|みずも}れがあり、カフェは2か{月|げつ}{休業|きゅうぎょう}しなければなりません。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "statementSv": "Kaféet är stängt i två månader.",
-    "correct": true,
-    "explanationSv": "… kaféet måste stänga i två månader.",
-    "explanationJa": "2か{月|げつ}{閉|し}まります。"
+    "focus": "usage",
+    "promptSv": "Vad menar Emil med att Sara måste bita ihop?",
+    "options": [
+     "Hon måste äta mindre",
+     "Hon måste vara tyst",
+     "Hon måste vara stark och fortsätta fast det är svårt",
+     "Hon måste ge upp kaféet"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "– Det är tufft nu, men du måste bita ihop.",
+    "explanationJa": "「bita ihop」は「{歯|は}を{食|く}いしばる」、つまりつらくても{我慢|がまん}してがんばるという{意味|いみ}です。"
    },
    {
     "kind": "choice",
@@ -127,7 +112,7 @@
     ],
     "correctIndex": 2,
     "explanationSv": "Ta en dag i taget.",
-    "explanationJa": "1{日|にち}ずつ{過|す}ごすように、です。"
+    "explanationJa": "エミルは、{先|さき}のことを{考|かんが}えすぎずに1{日|にち}ずつ{過|す}ごすように{言|い}います。"
    },
    {
     "kind": "choice",
@@ -142,7 +127,7 @@
     ],
     "correctIndex": 3,
     "explanationSv": "I december öppnar kaféet igen.",
-    "explanationJa": "12{月|がつ}です。"
+    "explanationJa": "カフェは12{月|がつ}にまた{開|ひら}きます。"
    },
    {
     "kind": "truefalse",
@@ -151,7 +136,7 @@
     "statementSv": "Sara har blivit starkare efter bakslaget.",
     "correct": true,
     "explanationSv": "– Jag har blivit mer motståndskraftig, säger hon.",
-    "explanationJa": "{打|う}たれ{強|づよ}くなりました。"
+    "explanationJa": "サラは「{前|まえ}より{打|う}たれ{強|づよ}くなった」と{言|い}っています。"
    }
   ]
  },
@@ -163,5 +148,6 @@
    "Brukar du bita ihop eller prata om dina känslor?",
    "Vad betyder det att ta en dag i taget?"
   ]
- }
+ },
+ "standard": 2
 }

@@ -1,22 +1,23 @@
 {
  "id": "m.hamta-och-lamna",
- "contentVersion": 3,
- "updatedAt": "2026-12-02",
+ "contentVersion": 4,
+ "updatedAt": "2026-12-17",
  "titleSv": "Hämta och lämna",
- "titleJa": "{迎|むか}えと{送|おく}り",
- "descriptionSv": "Lär dig prata om att köra, hämta och lämna barn och saker, och om hur familjen delar på det som ska göras.",
- "descriptionJa": "{子|こ}どもや{物|もの}を{車|くるま}で{送|おく}ったり、{迎|むか}えに{行|い}ったり、{届|とど}けたりすることや、{家族|かぞく}でするべきことをどう{分|わ}けるかについて{話|はな}せるようになります。",
+ "titleJa": "{送|おく}り{迎|むか}え",
+ "descriptionSv": "Lär dig prata om att lämna och hämta barn, ge och be om skjuts och dela upp sysslorna i familjen.",
+ "descriptionJa": "{子|こ}どもの{送|おく}り{迎|むか}えや、{車|くるま}で{送|おく}ってもらうこと・{送|おく}ってあげること、{家族|かぞく}での{用事|ようじ}の{分担|ぶんたん}について{話|はな}せるようになります。",
  "categoryId": "R01-A04-T04",
  "tags": [
+  "familj",
   "vardag",
-  "verb"
+  "barn"
  ],
- "level": "A2",
+ "level": "B1",
  "prerequisites": [
-  "m.planera-en-ledig-dag"
+  "m.storlek-fart-och-kyla"
  ],
  "related": [],
- "recommendedOrder": 422,
+ "recommendedOrder": 400.5121,
  "words": [
   {
    "senseId": "s.hämta-upp.1",
@@ -40,7 +41,7 @@
   },
   {
    "senseId": "s.hämtning.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.fritids.1",
@@ -57,37 +58,17 @@
   {
    "senseId": "s.ta-hem.1",
    "active": true
-  },
-  {
-   "senseId": "s.lämna-kvar.1",
-   "active": true
-  },
-  {
-   "senseId": "s.överenskommelse.1",
-   "active": false
-  },
-  {
-   "senseId": "s.i-tur-och-ordning.1",
-   "active": false
-  },
-  {
-   "senseId": "s.köra-hem.1",
-   "active": true
-  },
-  {
-   "senseId": "s.säga-till.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Vem hämtar?",
+  "titleSv": "Vem hämtar i dag?",
   "paragraphs": [
-   "Erik och Aiko har en överenskommelse: Erik lämnar av barnen på morgonen, och Aiko har hämtningen på eftermiddagen.",
-   "Erik skjutsar Mia till skolan och släpper av henne vid hörnet, för hon vill inte att kompisarna ska se pappa. Leo lämnar han av vid skolans dörr.",
-   "Klockan fem åker Aiko för att hämta upp Leo på fritids. Barnen går hem i tur och ordning. ”Ta hem din gympapåse”, säger läraren. ”Du har lämnat kvar den i en vecka!”",
-   "Mia ska till fotbollen. ”Kan jag få skjuts?” frågar hon. ”Säg till i god tid nästa gång”, säger Aiko.",
-   "Hemma hjälper Leo till att bära in kassarna från bilen, och Mia bär ut soporna.",
-   "På kvällen ska Mia på kalas. ”Ring när det är slut, så ska jag köra hem dig”, säger Erik."
+   "Hemma hos Aiko och Erik har de en enkel regel: Erik lämnar av barnen på morgonen, och Aiko har hämtningen på eftermiddagen.",
+   "På morgonen skjutsar Erik Mia och Leo. Mia vill att han släpper av henne vid hörnet, en bit från skolan. Hon vill inte att kompisarna ska se henne i pappas bil. Men Leo lämnar han av vid skolans dörr.",
+   "Efter skolan är Leo på fritids till fem. Klockan kvart i fem åker Aiko för att hämta upp honom. – Glöm inte att ta hem dina gamla skor, säger en fröken. De har stått här i flera veckor.",
+   "Mia har träning på kvällen, men Aiko och Erik måste båda jobba sent. Därför ringer Mia sin kompis Ida. – Kan jag få skjuts med er till träningen? Idas mamma säger ja.",
+   "När Aiko kommer hem med Leo hjälper han henne att bära in matkassarna. Sedan går han och bär ut soporna, utan att någon har bett honom.",
+   "– Vad har hänt med dig? frågar Aiko och skrattar. – Ingenting, säger Leo. Jag vill bara ha lördagsgodis."
   ],
   "questions": [
    {
@@ -97,71 +78,71 @@
     "promptSv": "Vem har hämtningen på eftermiddagen?",
     "options": [
      "Erik",
-     "Farmor",
+     "Idas mamma",
      "Mia",
      "Aiko"
     ],
     "correctIndex": 3,
-    "explanationSv": "Aiko har hämtningen på eftermiddagen.",
-    "explanationJa": "アイコです。"
+    "explanationSv": "Hemma hos Aiko och Erik har de en enkel regel: Erik lämnar av barnen på morgonen, och Aiko har hämtningen på eftermiddagen.",
+    "explanationJa": "{午後|ごご}のお{迎|むか}えはアイコの{担当|たんとう}です。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Var släpper Erik av Mia?",
+    "focus": "inference",
+    "promptSv": "Varför vill Mia bli avsläppt vid hörnet?",
     "options": [
-     "Vid skolans dörr",
-     "På fritids",
-     "Vid hörnet",
-     "Hemma"
+     "Hon vill gå längre.",
+     "Bilen kan inte köra fram till skolan.",
+     "Hon vill inte att kompisarna ser henne i pappas bil.",
+     "Leo vill gå med henne."
     ],
     "correctIndex": 2,
-    "explanationSv": "Han släpper av henne vid hörnet.",
-    "explanationJa": "{角|かど}で{降|お}ろします。"
+    "explanationSv": "Hon vill inte att kompisarna ska se henne i pappas bil.",
+    "explanationJa": "ミアは、お{父|とう}さんの{車|くるま}に{乗|の}っているのを{友|とも}だちに{見|み}られたくないのです。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "Leo har lämnat kvar gympapåsen i en vecka.",
+    "statementSv": "Leo har lämnat kvar sina skor på fritids.",
     "correct": true,
-    "explanationSv": "”Du har lämnat kvar den i en vecka!”",
-    "explanationJa": "1{週間置|しゅうかんお}きっぱなしです。"
+    "explanationSv": "De har stått här i flera veckor.",
+    "explanationJa": "レオの{靴|くつ}は{何週間|なんしゅうかん}も{学童|がくどう}に{置|お}いたままでした。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vad gör Mia hemma?",
+    "focus": "usage",
+    "promptSv": "Vad frågar Mia när hon vill ha skjuts?",
     "options": [
-     "Hon hjälper till att bära in kassarna.",
-     "Hon lagar mat.",
-     "Hon bär ut soporna.",
-     "Hon städar."
+     "Om hon kan låna en cykel",
+     "Om Ida kan komma hem till henne",
+     "Om hon kan åka med i Idas bil",
+     "Om träningen är inställd"
     ],
     "correctIndex": 2,
-    "explanationSv": "Mia bär ut soporna.",
-    "explanationJa": "ごみを{外|そと}に{出|だ}します。"
+    "explanationSv": "– Kan jag få skjuts med er till träningen?",
+    "explanationJa": "「skjuts」は{車|くるま}で{送|おく}ってもらうことです。ミアはイーダの{家族|かぞく}の{車|くるま}に{乗|の}せてもらいたいのです。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Mia vill att kompisarna ser hennes pappa.",
+    "focus": "detail",
+    "statementSv": "Aiko ber Leo att bära ut soporna.",
     "correct": false,
-    "explanationSv": "Hon vill inte att kompisarna ska se pappa.",
-    "explanationJa": "{見|み}られたくありません。"
+    "explanationSv": "Sedan går han och bär ut soporna, utan att någon har bett honom.",
+    "explanationJa": "レオは{誰|だれ}にも{頼|たの}まれずに、{自分|じぶん}からごみを{出|だ}します。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att hämta och lämna: vem som skjutsar vem, och överenskommelser i familjen.",
+  "scenarioSv": "Ni pratar om att hämta och lämna barn, och om att få skjuts.",
   "discussionPoints": [
-   "Vem skjutsade dig när du var liten?",
-   "Har ni överenskommelser hemma om vem som gör vad?",
-   "Går barn själva till skolan i Japan?",
-   "Har du lämnat kvar något viktigt någonstans?"
+   "Vem hämtade och lämnade dig när du var barn?",
+   "Brukar du ge eller få skjuts? Vart?",
+   "Hur delar man upp hämtning och lämning i en familj, tycker du?",
+   "Går barn till skolan själva i Japan? Och i Sverige?"
   ]
  },
  "standard": 2

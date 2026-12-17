@@ -7,7 +7,7 @@
  * picture and a grey copy stands beside it as contrast. Digits and the signs ? ! ≠ ∴ only; no words,
  * no letters and no pointing fingers.
  */
-import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, sparkle, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, sparkle, waIn, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, T, arm, bolt, cloud } from './people';
 import { P as F, type Mood, greyed } from './blindFix';
@@ -130,7 +130,7 @@ export const PHILOSOPHY_BASICS_MOTIFS: Record<string, Svg> = {
   /** Classifying: mixed shapes sorted by arrows into three boxes of their own kind. */
   'filg.klassificera': all(bg(), greyed(dot(30, 22, 5, C.grey2), sq(46, 26, 5, C.grey2), tri(62, 22, 6, C.grey2), dot(76, 28, 5, C.grey2), tri(90, 24, 6, C.grey2)),
     ...[[24, SEA], [60, C.yellow], [96, C.red]].map(([x, col], i) => all(path(`M${+x! - 16} 80 L${+x! + 16} 80 L${+x! + 13} 108 L${+x! - 13} 108 Z`, '#e8dcc6', C.ink, 1.4),
-      i === 0 ? all(dot(+x! - 6, 76, 5, col as string), dot(+x! + 5, 74, 5, col as string)) : i === 1 ? all(sq(+x! - 6, 75, 5, col as string), sq(+x! + 6, 74, 5, col as string)) : all(tri(+x! - 6, 75, 6, col as string), tri(+x! + 6, 74, 6, col as string)),
+      waIn(`filg-klassificera-${i}`, Math.round((60 - +x!) * 0.7), -40, i === 0 ? all(dot(+x! - 6, 76, 5, col as string), dot(+x! + 5, 74, 5, col as string)) : i === 1 ? all(sq(+x! - 6, 75, 5, col as string), sq(+x! + 6, 74, 5, col as string)) : all(tri(+x! - 6, 75, 6, col as string), tri(+x! + 6, 74, 6, col as string))),
       arrow(60, 40, +x!, 62, HL, 2.2)))),
   /** A necessary condition: without flour no cake (grey, crossed); with flour – but flour alone is not enough, something more (?) is needed. */
   'filg.nödvändigt-villkor': all(bg(), at(22, 38, 1, path('M-12 -14 L12 -14 L14 14 L-14 14 Z', C.white, C.ink, 1.4), path('M-12 -14 L-8 -20 L8 -20 L12 -14', C.white, C.ink, 1.2), path('M-6 4 C-2 -6 2 -6 6 4 Z', '#e6d3b3', C.ink, 0.8)), ring(22, 38, 20),
@@ -220,7 +220,7 @@ export const PHILOSOPHY_BASICS_MOTIFS: Record<string, Svg> = {
 
   // ── 2204 Logik och motsägelse ──
   /** To contradict: one bubble says sun, the other night, about the same moment – they clash. */
-  'filg.motsäga': all(bg(), fig(22, C.green, 'angry', { h: 0.66 }), fig(98, C.orange, 'angry', { h: 0.66, hairStyle: 'long' }), say(34, 26, 40, 30, 22, 52, sunI(34, 26, 8)), say(86, 26, 40, 30, 98, 52, all(rect(68, 13, 36, 26, NIGHT, 5, null), moonI(86, 26, 7), starDot(76, 18, 1.2), starDot(96, 34, 1.2))), bolt(60, 26, 0.9), ground),
+  'filg.motsäga': all(bg(), fig(22, C.green, 'angry', { h: 0.66 }), fig(98, C.orange, 'angry', { h: 0.66, hairStyle: 'long' }), say(34, 26, 40, 30, 22, 52, sunI(34, 26, 8)), say(86, 26, 40, 30, 98, 52, all(rect(68, 13, 36, 26, NIGHT, 5, null), moonI(86, 26, 7), starDot(76, 18, 1.2), starDot(96, 34, 1.2))), moving('filg-motsaga', '0%,100%{transform:translate(0,0)}20%,60%{transform:translate(-2.5px,0)}40%,80%{transform:translate(2.5px,0)}', { dur: 0.9 }, bolt(60, 26, 0.9)), ground),
   /** Self-contradiction: one head, two bubbles that say opposite things. */
   'filg.självmotsägelse': all(bg(), fig(60, C.purple, 'shock', { h: 0.82 }), say(26, 26, 36, 28, 52, 46, sunI(26, 26, 7)), say(94, 26, 36, 28, 68, 46, all(rect(78, 14, 32, 24, NIGHT, 5, null), moonI(94, 26, 6))), bolt(60, 16, 0.7), ground),
   /** Full of contradictions: a story scroll where every panel clashes with the next. */
@@ -272,7 +272,7 @@ export const PHILOSOPHY_BASICS_MOTIFS: Record<string, Svg> = {
 
   // ── 2206 Tankeexperiment ──
   /** A thought experiment: the experiment (two stones tied together, falling) happens inside the thought cloud. */
-  'filg.tankeexperiment': all(bg(), sage(24, 0.76, GREEN, 'calm'), think(76, 40, 36, 32, 34, 54, all(line('M66 32 L86 32', C.brown, 1.8), stone(64, 32, 9), stone(88, 32, 5), line('M60 46 L60 58 M64 46 L64 56 M86 42 L86 56 M90 42 L90 54', HL, 1.4), arrow(76, 48, 76, 64, HL, 2.4), line('M50 68 L102 68', C.grey, 1.6), qm(100, 18, 10, HL))),
+  'filg.tankeexperiment': all(bg(), sage(24, 0.76, GREEN, 'calm'), think(76, 40, 36, 32, 34, 54, all(line('M66 32 L86 32', C.brown, 1.8), moving('filg-tankeexperiment-1', '0%,25%{transform:translate(0,0);opacity:1}70%,85%{transform:translate(0,27px);opacity:1}100%{transform:translate(0,27px);opacity:0}', { dur: 3 }, stone(64, 32, 9)), moving('filg-tankeexperiment-2', '0%,25%{transform:translate(0,0);opacity:1}70%,85%{transform:translate(0,31px);opacity:1}100%{transform:translate(0,31px);opacity:0}', { dur: 3 }, stone(88, 32, 5)), line('M60 46 L60 58 M64 46 L64 56 M86 42 L86 56 M90 42 L90 54', HL, 1.4), arrow(76, 48, 76, 64, HL, 2.4), line('M50 68 L102 68', C.grey, 1.6), qm(100, 18, 10, HL))),
     greyed(rect(84, 96, 26, 4, C.grey, 1, null), flask(96, 92, 0.6, C.grey2)), ground),
   /** Imagine: eyes closed, she sees herself flying in the thought cloud. */
   'filg.tänka-sig': all(bg(), fig(30, C.orange, 'calm', { h: 0.8, hairStyle: 'long' }), think(80, 34, 32, 26, 42, 50, all(ellipse(80, 34, 30, 24, '#dff0fb', null), cloud(66, 46, 0.5, C.white), cloud(96, 44, 0.45, C.white), g('translate(0 -64)', fig(80, C.orange, 'laugh', { h: 0.32, hairStyle: 'long' })), bird(98, 22, 0.5, C.sky), sparkle(64, 22, 3, GOLD))), ground),

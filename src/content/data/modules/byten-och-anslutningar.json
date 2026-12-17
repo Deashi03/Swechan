@@ -1,22 +1,23 @@
 {
  "id": "m.byten-och-anslutningar",
- "contentVersion": 4,
- "updatedAt": "2026-12-03",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-17",
  "titleSv": "Byten och anslutningar",
  "titleJa": "{乗|の}り{換|か}えと{接続|せつぞく}",
- "descriptionSv": "Lär dig planera en tågresa med byten, förstå olika sorters tåg och klara dig när du missar en anslutning.",
- "descriptionJa": "{乗|の}り{換|か}えのある{列車|れっしゃ}の{旅|たび}を{計画|けいかく}し、いろいろな{種類|しゅるい}の{列車|れっしゃ}の{違|ちが}いが{分|わ}かるようになります。{接続|せつぞく}に{乗|の}り{遅|おく}れたときにも{困|こま}らないようになります。",
+ "descriptionSv": "Lär dig förstå olika sorters tåg och planera en resa där du måste byta, även när tåget är sent.",
+ "descriptionJa": "いろいろな{種類|しゅるい}の{列車|れっしゃ}を{理解|りかい}し、{列車|れっしゃ}が{遅|おく}れても{乗|の}り{換|か}えのある{旅|たび}を{計画|けいかく}できるようになります。",
  "categoryId": "R01-A06-T05",
  "tags": [
-  "resor",
-  "tåg"
+  "vardag",
+  "tåg",
+  "resa"
  ],
- "level": "A2",
+ "level": "B1",
  "prerequisites": [
-  "m.bagage-pa-taget"
+  "m.cykla-med-barn-och-packning"
  ],
  "related": [],
- "recommendedOrder": 644,
+ "recommendedOrder": 600.6221,
  "words": [
   {
    "senseId": "s.lokaltåg.1",
@@ -57,111 +58,90 @@
   {
    "senseId": "s.invänta.1",
    "active": true
-  },
-  {
-   "senseId": "s.göra-uppehåll.1",
-   "active": true
-  },
-  {
-   "senseId": "s.delsträcka.1",
-   "active": true
-  },
-  {
-   "senseId": "s.resplan.1",
-   "active": true
-  },
-  {
-   "senseId": "s.reseplanerare.1",
-   "active": true
-  },
-  {
-   "senseId": "s.nästa-avgång.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Resan till Örebro",
+  "titleSv": "Två byten till Uppsala",
   "paragraphs": [
-   "Jonas ska hälsa på en vän i Örebro. Enligt reseplaneraren finns det inget direkttåg från hans stad. Han måste byta tåg en gång.",
-   "Resplanen ser ut så här: först ett regionaltåg till Hallsberg, sedan ett lokaltåg till Örebro. Bytestiden är bara åtta minuter.",
-   "Den första delsträckan går bra. Men efter en timme stannar tåget. Ett utrop säger: ”Tåget inväntar ett fjärrtåg från andra hållet.”",
-   "Nu är Jonas orolig att han ska missa anslutningen. Tåget gör uppehåll i två små städer till.",
-   "I Hallsberg springer Jonas till perrongen, men anslutningståget har redan gått. Nästa avgång är om fyrtio minuter.",
-   "Jonas köper en kaffe och väntar. – Nästa gång tar jag snabbtåget och åker buss sista biten, tänker han."
+   "Emma bor i en liten ort utanför Norrköping och ska hälsa på sin bror i Uppsala. Det finns inget direkttåg, så hon måste byta tåg två gånger.",
+   "Först tar hon lokaltåget in till Norrköping. Det stannar på varje liten station, och det tar en halvtimme. Där ska hon byta till ett snabbtåg mot Stockholm. Hon har bara åtta minuter på sig.",
+   "Men lokaltåget står still en stund i skogen. Emma tittar oroligt på klockan. Hon är rädd att hon ska missa anslutningen. Då hör hon ett utrop: ”Snabbtåget mot Stockholm inväntar resenärer från lokaltåget.”",
+   "När hon kommer fram springer hon till spår 2, där anslutningståget står och väntar. Hon hinner precis. Snabbtåget är ett fjärrtåg som kommer ända från Malmö, och det är nästan fullt.",
+   "I Stockholm byter hon igen, till ett regionaltåg som går till Uppsala. Hon hittar en plats vid fönstret och skickar ett meddelande till sin bror: ”Jag fick min anslutning. Vi ses snart!”"
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför måste Jonas byta tåg?",
+    "focus": "detail",
+    "promptSv": "Hur många gånger måste Emma byta tåg?",
     "options": [
-     "Tåget är trasigt",
-     "Det finns inget direkttåg",
-     "Han vill köpa kaffe",
-     "Biljetten säger det"
+     "Två gånger",
+     "En gång",
+     "Tre gånger",
+     "Inte alls"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Det finns inget direkttåg från hans stad.",
-    "explanationJa": "{直通|ちょくつう}{列車|れっしゃ}がないからです。"
+    "correctIndex": 0,
+    "explanationSv": "Det finns inget direkttåg, så hon måste byta tåg två gånger.",
+    "explanationJa": "{直通|ちょくつう}{列車|れっしゃ}がないので、2{回|かい}{乗|の}り{換|か}えます。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Hur lång är bytestiden?",
+    "focus": "usage",
+    "promptSv": "Varför tar lokaltåget en halvtimme?",
     "options": [
-     "Fyrtio minuter",
-     "Åtta minuter",
-     "En timme",
-     "Tjugo minuter"
+     "Det kör en lång väg.",
+     "Det stannar på varje liten station.",
+     "Det är ett snabbtåg.",
+     "Det har ett signalfel."
     ],
     "correctIndex": 1,
-    "explanationSv": "Bytestiden är bara åtta minuter.",
-    "explanationJa": "8{分|ぷん}です。"
+    "explanationSv": "Det stannar på varje liten station, och det tar en halvtimme.",
+    "explanationJa": "{普通|ふつう}{列車|れっしゃ}は{小|ちい}さな{駅|えき}ごとに{止|と}まるので{時間|じかん}がかかります。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
-    "focus": "detail",
-    "statementSv": "Tåget stannar för att invänta ett annat tåg.",
+    "focus": "inference",
+    "statementSv": "Snabbtåget väntar på Emma och de andra från lokaltåget.",
     "correct": true,
-    "explanationSv": "Tåget inväntar ett fjärrtåg från andra hållet.",
-    "explanationJa": "そうです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vad händer i Hallsberg?",
-    "options": [
-     "Jonas hinner med tåget",
-     "Jonass vän möter honom",
-     "Jonas tar en buss",
-     "Anslutningståget har redan gått"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "… anslutningståget har redan gått.",
-    "explanationJa": "{接続|せつぞく}{列車|れっしゃ}はもう{出|で}ていました。"
+    "explanationSv": "”Snabbtåget mot Stockholm inväntar resenärer från lokaltåget.”",
+    "explanationJa": "アナウンスによると、{特急|とっきゅう}は{普通|ふつう}{列車|れっしゃ}から{乗|の}り{換|か}える{客|きゃく}を{待|ま}っています。"
    },
    {
     "kind": "truefalse",
+    "id": "q4",
+    "focus": "detail",
+    "statementSv": "Snabbtåget börjar sin resa i Norrköping.",
+    "correct": false,
+    "explanationSv": "Snabbtåget är ett fjärrtåg som kommer ända från Malmö, och det är nästan fullt.",
+    "explanationJa": "その{特急|とっきゅう}はマルメから{来|き}た{長距離|ちょうきょり}{列車|れっしゃ}です。"
+   },
+   {
+    "kind": "choice",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Jonas kommer fram till Örebro senare än han tänkt.",
-    "correct": true,
-    "explanationSv": "Nästa avgång är om fyrtio minuter.",
-    "explanationJa": "{予定|よてい}より{遅|おそ}くなります。"
+    "focus": "detail",
+    "promptSv": "Vilket tåg tar Emma sist?",
+    "options": [
+     "Ett regionaltåg",
+     "Ett lokaltåg",
+     "Ett direkttåg",
+     "Ett fjärrtåg"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "I Stockholm byter hon igen, till ett regionaltåg som går till Uppsala.",
+    "explanationJa": "ストックホルムで{地域|ちいき}{列車|れっしゃ}に{乗|の}り{換|か}えます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att resa med flera byten.",
+  "scenarioSv": "Ni pratar om att resa med tåg och byta.",
   "discussionPoints": [
-   "Har du missat en anslutning någon gång?",
-   "Vilken reseplanerare använder du?",
-   "Byter du hellre tåg eller tar en längre resa utan byten?",
-   "Hur lång bytestid vill du ha?"
+   "När åkte du tåg senast? Fick du byta?",
+   "Har du någon gång missat en anslutning? Vad gjorde du?",
+   "Vad är skillnaden mellan tågen i Japan och i Sverige?",
+   "Åker du hellre direkttåg, även om det tar längre tid?"
   ]
  },
  "standard": 2

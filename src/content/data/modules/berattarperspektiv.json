@@ -1,10 +1,10 @@
 {
  "id": "m.berattarperspektiv",
- "contentVersion": 7,
- "updatedAt": "2026-12-12",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-17",
  "titleSv": "Berättarperspektiv",
  "titleJa": "{語|かた}りの{視点|してん}",
- "descriptionSv": "Hur man talar om vem som berättar en historia: skillnaden mellan en jagberättare och en allvetande berättare, hur perspektivet styr vad läsaren får veta och hur man diskuterar det i en bokcirkel.",
+ "descriptionSv": "Du lär dig tala om vem som berättar en historia: skillnaden mellan en jagberättare och en allvetande berättare, hur perspektivet styr vad läsaren får veta och hur man diskuterar det i en bokcirkel.",
  "descriptionJa": "{物語|ものがたり}を{誰|だれ}が{語|かた}っているかについて{話|はな}す{方法|ほうほう}：{一人称|いちにんしょう}の{語|かた}り{手|て}と{全知|ぜんち}の{語|かた}り{手|て}の{違|ちが}い、{視点|してん}によって{読者|どくしゃ}が{知|し}ることがどう{変|か}わるか、そしてそれを{読書会|どくしょかい}でどう{話|はな}し{合|あ}うかを{学|まな}びます。",
  "categoryId": "R08-A01-T05",
  "tags": [
@@ -17,8 +17,24 @@
   "m.lyrik-och-poesi"
  ],
  "related": [],
- "recommendedOrder": 4351,
+ "recommendedOrder": 4310.5252,
  "words": [
+  {
+   "senseId": "s.ordlek.1",
+   "active": true
+  },
+  {
+   "senseId": "s.uppläsning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.läsa-upp.1",
+   "active": true
+  },
+  {
+   "senseId": "s.tonsätta.1",
+   "active": true
+  },
   {
    "senseId": "s.berättarperspektiv.1",
    "active": true
@@ -33,55 +49,15 @@
   },
   {
    "senseId": "s.i-tredje-person.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.allvetande-berättare.1",
    "active": true
   },
   {
-   "senseId": "s.perspektiv.1",
-   "active": true
-  },
-  {
-   "senseId": "s.synvinkel.1",
-   "active": true
-  },
-  {
    "senseId": "s.inifrån.1",
    "active": true
-  },
-  {
-   "senseId": "s.utifrån.1",
-   "active": true
-  },
-  {
-   "senseId": "s.inre-monolog.1",
-   "active": true
-  },
-  {
-   "senseId": "s.växla.4",
-   "active": true
-  },
-  {
-   "senseId": "s.skildring.1",
-   "active": false
-  },
-  {
-   "senseId": "s.dagbok.1",
-   "active": true
-  },
-  {
-   "senseId": "s.opålitlig.1",
-   "active": true
-  },
-  {
-   "senseId": "s.avslöja.1",
-   "active": true
-  },
-  {
-   "senseId": "s.dold.1",
-   "active": false
   }
  ],
  "reading": {
@@ -90,8 +66,9 @@
    "Kenji går i en bokcirkel på biblioteket. Den här månaden läser gruppen Ett öga rött av Jonas Hassen Khemiri. Bibliotekarien Ingrid börjar med en fråga om berättarperspektivet: vem berättar, och ur vems perspektiv ser vi det som händer?",
    "Boken är skriven som en dagbok, och berättaren är tonåringen Halim. Han är en jagberättare: han skriver ”jag”, och vi ser allt inifrån, genom hans ögon. Kenji tycker att det är svårt men roligt, eftersom Halim skriver på sin egen svenska.",
    "Ingrid jämför med en allvetande berättare, som vet vad alla personer tänker och känner. En sådan berättare berättar ofta i tredje person och kan växla mellan olika personer. I Halims dagbok får vi bara hans synvinkel. Vi hör hans inre monolog, men vi vet aldrig säkert vad pappan tänker.",
-   "Naoko säger att Halim kanske är en opålitlig berättare. Han tror att han förstår allt, men läsaren ser mer än han. Små detaljer avslöjar dolda känslor, till exempel att han saknar sin mamma. Om boken hade varit en skildring utifrån hade vi bara sett en arg kille.",
-   "Kenji berättar att många japanska romaner också har en jagberättare, och att japanskan har flera olika ord för ”jag”. Valet av ord säger mycket om berättaren. – Precis som Halims egen svenska, säger Ingrid."
+   "Naoko säger att man inte alltid kan lita på Halim som berättare. Han tror att han förstår allt, men läsaren ser mer än han. Små detaljer avslöjar dolda känslor, till exempel att han saknar sin mamma.",
+   "Kenji berättar att många japanska romaner också har en jagberättare, och att japanskan har flera olika ord för ”jag”. Valet av ord säger mycket om berättaren. – Precis som Halims egen svenska, säger Ingrid.",
+   "Innan de går hem berättar Ingrid att biblioteket ordnar en uppläsning nästa månad. En poet ska läsa upp dikter ur sin nya bok, och en musiker har tonsatt några av dem. – Det blir många ordlekar, säger hon. Kenji skrattar. Ordlekar är det svåraste av allt på ett nytt språk."
   ],
   "questions": [
    {
@@ -128,7 +105,7 @@
     "kind": "choice",
     "id": "q3",
     "focus": "inference",
-    "promptSv": "Varför kallar Naoko Halim en opålitlig berättare?",
+    "promptSv": "Varför kan man inte alltid lita på Halim som berättare, enligt Naoko?",
     "options": [
      "Halim ljuger hela tiden för sin pappa",
      "Halim skriver mycket kort",
@@ -154,7 +131,7 @@
     "focus": "detail",
     "statementSv": "Kenji säger att japanskan har flera ord för ”jag”.",
     "correct": true,
-    "explanationSv": "… japanskan har flera olika ord för ”jag”.",
+    "explanationSv": "Kenji berättar att många japanska romaner också har en jagberättare, och att japanskan har flera olika ord för ”jag”.",
     "explanationJa": "{日本語|にほんご}には「{私|わたし}」を{表|あらわ}す{言葉|ことば}がいくつもある、とケンジは{言|い}います。"
    }
   ],

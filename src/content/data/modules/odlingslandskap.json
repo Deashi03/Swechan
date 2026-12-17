@@ -1,30 +1,29 @@
 {
  "id": "m.odlingslandskap",
- "contentVersion": 12,
- "updatedAt": "2026-12-09",
+ "contentVersion": 13,
+ "updatedAt": "2026-12-17",
  "titleSv": "Odlingslandskap",
  "titleJa": "{農村景観|のうそんけいかん}",
- "descriptionSv": "Lär dig beskriva det svenska odlingslandskapet: spåren efter människans odling, varför betande djur behövs och varför många arter har blivit ovanligare.",
- "descriptionJa": "スウェーデンの{農村景観|のうそんけいかん}について、{人|ひと}が{耕|たがや}してきた{跡|あと}、{放牧|ほうぼく}される{家畜|かちく}がなぜ{必要|ひつよう}なのか、そして{多|おお}くの{種|しゅ}がなぜ{少|すく}なくなったのかを{説明|せつめい}できるようになります。",
+ "descriptionSv": "Lär dig beskriva hur människor har format landskapet på landet och förklara varför det gamla odlingslandskapet är viktigt för naturen.",
+ "descriptionJa": "{人|ひと}が{農村|のうそん}の{景色|けしき}をどのようにつくってきたかを{説明|せつめい}し、{昔|むかし}ながらの{農村景観|のうそんけいかん}がなぜ{自然|しぜん}にとって{大切|たいせつ}なのかを{説明|せつめい}できるようになります。",
  "categoryId": "R05-A05-T02",
  "tags": [
-  "natur",
-  "miljö",
-  "jordbruk"
+  "biologi",
+  "landskap"
  ],
  "level": "B2",
  "prerequisites": [
-  "m.fjall-och-tundra"
+  "m.liv-pa-kalfjallet-och-tundran"
  ],
  "related": [],
- "recommendedOrder": 2917,
+ "recommendedOrder": 2900.6414999999997,
  "words": [
   {
-   "senseId": "s.odlingslandskap.1",
+   "senseId": "s.lämmel.1",
    "active": true
   },
   {
-   "senseId": "s.åker.1",
+   "senseId": "s.odlingslandskap.1",
    "active": true
   },
   {
@@ -33,27 +32,19 @@
   },
   {
    "senseId": "s.odlingsröse.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.åkerholme.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.betesdjur.1",
    "active": true
   },
   {
-   "senseId": "s.beta.1",
-   "active": true
-  },
-  {
-   "senseId": "s.betesmark.1",
-   "active": true
-  },
-  {
    "senseId": "s.hagmark.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.gärdsgård.1",
@@ -66,142 +57,90 @@
   {
    "senseId": "s.slåtteräng.1",
    "active": true
-  },
-  {
-   "senseId": "s.humla.1",
-   "active": true
-  },
-  {
-   "senseId": "s.pollinerare.1",
-   "active": false
-  },
-  {
-   "senseId": "s.lärka.1",
-   "active": true
-  },
-  {
-   "senseId": "s.dike.1",
-   "active": true
-  },
-  {
-   "senseId": "s.tofsvipa.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Landskapet som människan skapade",
+  "titleSv": "Ett landskap format av människor",
   "paragraphs": [
-   "Ett odlingslandskap är ett landskap som människor har format genom att odla och ha djur under flera tusen år. Här finns åkrar, ängar, betesmarker och gårdar.",
-   "Nils hälsar på sin mormor Anna på hennes gård på Öland. Runt åkrarna går långa stenmurar. – Stenarna kommer från åkrarna, säger mormor. Förr plockade bönderna bort stenar och lade dem i murar eller i högar. En sådan hög kallas odlingsröse. Mitt på en åker står en åkerholme med några träd och buskar.",
-   "Mormor har får och några kor. Betesdjuren betar i en hagmark med gamla ekar, och runt betesmarken står en gärdsgård av trä. – Djuren är viktiga, säger mormor. När de betar håller de marken öppen. Om ingen betar, kommer marken att växa igen med buskar och träd.",
-   "Längre bort ligger en slåtteräng full av blommor. Där surrar humlor och andra pollinerare. Över åkern sjunger en lärka högt uppe i luften, och vid ett dike springer en tofsvipa.",
-   "– Många arter i odlingslandskapet har blivit ovanligare, säger mormor. Det beror på att många små gårdar har lagts ner och att det finns färre djur som betar. Nils bestämmer sig för att komma tillbaka i juli och hjälpa till med slåttern."
+   "Mycket av den natur vi ser i södra Sverige är inte orörd. Den är ett odlingslandskap, som människor har format under tusentals år genom att odla och ha djur. Där finns åkrar, ängar, betesmarker och gårdar.",
+   "Stenarna berättar mycket om landskapets historia. Under istiden lämnade isen kvar massor av sten i jorden. När bönderna ville plöja, plockade de bort stenarna och lade dem i högar vid åkerkanten. Sådana högar kallas odlingsrösen. Andra stenar blev en stenmur runt åkern. Där berget gick upp ur marken, eller där det fanns för mycket sten, blev det kvar en åkerholme, en liten ö med träd och buskar mitt i fältet.",
+   "Förr hade nästan varje gård både åkrar och ängar. På slåtterängen slog man gräset varje sommar och torkade det till hö åt djuren på vintern. På sommaren gick korna i en hagmark, där stora ekar stod lite här och där. En gärdsgård av trä höll betesdjuren borta från säden.",
+   "Det gamla odlingslandskapet är ett viktigt hem för många växter och djur. Ormar och ödlor trivs i varma odlingsrösen, och fåglar häckar i åkerholmarna. I dag är många ängar och betesmarker hotade. När ingen slår gräset och inga djur betar, börjar marken växa igen: först kommer högt gräs, sedan buskar och till sist skog. Då försvinner blommorna, och insekterna som lever av dem.",
+   "Andra djur har inte alls behov av människans landskap. Lämmeln, en liten gnagare med svart och gulbrun päls, lever högt uppe i fjällen, långt från åkrar och gårdar."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Var kommer stenarna i murarna ifrån?",
+    "promptSv": "Vad gjorde bönderna med stenarna från åkrarna?",
     "options": [
-     "Från stranden",
-     "Från ett berg",
-     "Från en annan gård",
-     "Från åkrarna"
+     "De sålde dem",
+     "De lade dem i högar eller murar",
+     "De kastade dem i sjön",
+     "De lät dem ligga kvar"
     ],
-    "correctIndex": 3,
-    "explanationSv": "– Stenarna kommer från åkrarna, säger mormor.",
-    "explanationJa": "{畑|はたけ}から{来|き}ています。"
+    "correctIndex": 1,
+    "explanationSv": "När bönderna ville plöja, plockade de bort stenarna och lade dem i högar vid åkerkanten.",
+    "explanationJa": "{農民|のうみん}は{石|いし}を{取|と}り{除|のぞ}いて、{畑|はたけ}の{端|はし}に{積|つ}み{上|あ}げました。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "usage",
-    "promptSv": "Vad är ett odlingsröse?",
+    "promptSv": "Vad kallas en äng där man slår gräset varje sommar?",
     "options": [
-     "Ett staket av trä",
-     "En hög med stenar från åkern",
-     "En liten skog mitt på åkern",
-     "Ett hus för djuren"
+     "En hagmark",
+     "En slåtteräng",
+     "En åkerholme",
+     "Ett odlingsröse"
     ],
     "correctIndex": 1,
-    "explanationSv": "Förr plockade bönderna bort stenar och lade dem i murar eller i högar. En sådan hög kallas odlingsröse.",
-    "explanationJa": "{畑|はたけ}から{取|と}り{除|のぞ}いた{石|いし}の{山|やま}です。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför är betesdjuren viktiga enligt mormor?",
-    "options": [
-     "De äter upp stenarna",
-     "De håller marken öppen",
-     "De bygger gärdsgårdar",
-     "De skrämmer bort fåglarna"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "När de betar håller de marken öppen.",
-    "explanationJa": "{草|くさ}を{食|た}べることで、{土地|とち}を{開|ひら}けたままにするからです。"
+    "explanationSv": "På slåtterängen slog man gräset varje sommar och torkade det till hö åt djuren på vintern.",
+    "explanationJa": "{毎年|まいとし}{夏|なつ}に{草|くさ}を{刈|か}る{草地|くさち}は「slåtteräng（{採草地|さいそうち}）」です。"
    },
    {
     "kind": "truefalse",
-    "id": "q4",
+    "id": "q3",
     "focus": "detail",
-    "statementSv": "Runt betesmarken står en gärdsgård av trä.",
+    "statementSv": "Gärdsgården skulle hålla djuren borta från säden.",
     "correct": true,
-    "explanationSv": "… och runt betesmarken står en gärdsgård av trä.",
-    "explanationJa": "{放牧地|ほうぼくち}のまわりには{木|き}の{柵|さく}があります。"
+    "explanationSv": "En gärdsgård av trä höll betesdjuren borta från säden.",
+    "explanationJa": "{木|き}の{柵|さく}は、{家畜|かちく}を{穀物|こくもつ}の{畑|はたけ}に{入|い}れないためのものでした。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "inference",
+    "promptSv": "Varför försvinner blommorna när marken växer igen?",
+    "options": [
+     "Djuren äter upp dem",
+     "Bönderna plockar dem",
+     "Buskar och skog tar över",
+     "Det blir för torrt"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "När ingen slår gräset och inga djur betar, börjar marken växa igen: först kommer högt gräs, sedan buskar och till sist skog.",
+    "explanationJa": "{草刈|くさか}りも{放牧|ほうぼく}もしないと、{低木|ていぼく}や{森|もり}に{覆|おお}われて、{花|はな}が{育|そだ}たなくなります。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Om det finns färre djur som betar, blir landskapet mer öppet.",
+    "focus": "detail",
+    "statementSv": "Lämmeln lever nära åkrar och gårdar.",
     "correct": false,
-    "explanationSv": "Om ingen betar, kommer marken att växa igen med buskar och träd.",
-    "explanationJa": "{家畜|かちく}が{減|へ}ると、{土地|とち}は{低木|ていぼく}や{木|き}に{覆|おお}われてしまいます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Odlingslandskapet har formats av jordbruk och bete under flera tusen år. Stenmurar och odlingsrösen bildades när stenar röjdes från åkrarna.",
-    "source": "Riksantikvarieämbetet; Jordbruksverket",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Betande djur håller hagmarker och betesmarker öppna, och utan bete eller slåtter växer markerna igen.",
-    "source": "Jordbruksverket; Naturvårdsverket",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Gärdsgårdar är traditionella staket av trä.",
-    "source": "Riksantikvarieämbetet; Nordiska museet",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Slåtterängar slås traditionellt på sommaren, ofta i juli, och är mycket artrika.",
-    "source": "Jordbruksverket, ”Slåtterängar”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Antalet gårdar och betesdjur har minskat, och många arter i odlingslandskapet har blivit ovanligare, bland annat tofsvipa och sånglärka.",
-    "source": "Jordbruksverket; SLU Artdatabanken, ”Rödlistade arter i Sverige”",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "explanationSv": "Lämmeln, en liten gnagare med svart och gulbrun päls, lever högt uppe i fjällen, långt från åkrar och gårdar.",
+    "explanationJa": "レミングは{畑|はたけ}や{農家|のうか}から{遠|とお}い{高|たか}い{山|やま}にすんでいます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om odlingslandskapet och om hur det förändras.",
+  "scenarioSv": "Ni pratar om landskapet på landet.",
   "discussionPoints": [
-   "Har du varit på en bondgård? Vad såg du där?",
-   "Hur ser landskapet ut på landsbygden i Japan?",
-   "Varför tror du att det finns färre små gårdar i dag?",
-   "Vad kan man göra för att arter i odlingslandskapet inte ska försvinna?"
+   "Hur ser landskapet ut på landet i Japan, till exempel runt risfälten?",
+   "Har du sett en gärdsgård eller en stenmur i Sverige?",
+   "Varför tror du att det är viktigt att bevara gamla ängar?",
+   "Skulle du vilja hjälpa till med slåtter en sommar?"
   ]
  },
  "standard": 2

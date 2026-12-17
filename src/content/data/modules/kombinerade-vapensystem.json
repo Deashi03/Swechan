@@ -1,46 +1,27 @@
 {
  "id": "m.kombinerade-vapensystem",
- "contentVersion": 5,
- "updatedAt": "2026-12-12",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-17",
  "titleSv": "Kombinerade vapensystem",
  "titleJa": "{諸兵科連合|しょへいかれんごう}",
- "descriptionSv": "Lär dig hur en modern armé är uppbyggd i vapenslag och förband, och hur infanteri, artilleri, stridsfordon och helikoptrar samordnas så att de hjälper varandra i striden.",
- "descriptionJa": "{現代|げんだい}の{軍隊|ぐんたい}が{兵科|へいか}や{部隊|ぶたい}にどのように{分|わ}かれているか、そして{歩兵|ほへい}、{砲兵|ほうへい}、{歩兵戦闘車|ほへいせんとうしゃ}、ヘリコプターが{戦闘|せんとう}で{互|たが}いに{助|たす}け{合|あ}うようにどう{調整|ちょうせい}されるかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur en modern armé låter olika vapen hjälpa varandra och vem som planerar och styr striden. Du kan också beskriva varför kunskap om fienden är så viktig.",
+ "descriptionJa": "{現代|げんだい}の{軍隊|ぐんたい}が{異|こと}なる{兵器|へいき}をどのように{助|たす}け{合|あ}わせるか、{誰|だれ}が{戦闘|せんとう}を{計画|けいかく}し{指揮|しき}するかを{説明|せつめい}できるようになります。また、{敵|てき}についての{情報|じょうほう}がなぜそれほど{大切|たいせつ}かも{説明|せつめい}できます。",
  "categoryId": "R04-A02-T06",
  "tags": [
   "historia",
-  "krig"
+  "krig",
+  "försvar"
  ],
  "level": "B2",
  "prerequisites": [
   "m.civilbefolkning-i-krig"
  ],
  "related": [],
- "recommendedOrder": 2051,
+ "recommendedOrder": 2000.6473999999998,
  "words": [
   {
-   "senseId": "s.infanteri.1",
-   "active": true
-  },
-  {
-   "senseId": "s.artilleri.1",
-   "active": true
-  },
-  {
-   "senseId": "s.vapenslag.1",
-   "active": true
-  },
-  {
-   "senseId": "s.bataljon.1",
-   "active": true
-  },
-  {
-   "senseId": "s.pluton.1",
-   "active": true
-  },
-  {
    "senseId": "s.stab.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.skyddsväst.1",
@@ -56,7 +37,7 @@
   },
   {
    "senseId": "s.haubits.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.attackhelikopter.1",
@@ -67,124 +48,100 @@
    "active": true
   },
   {
-   "senseId": "s.eldkraft.1",
-   "active": true
-  },
-  {
-   "senseId": "s.samordna.1",
-   "active": true
-  },
-  {
    "senseId": "s.manöver.1",
-   "active": false
+   "active": true
   },
   {
-   "senseId": "s.flank.1",
-   "active": false
+   "senseId": "s.underrättelse.1",
+   "active": true
+  },
+  {
+   "senseId": "s.underrättelsetjänst.1",
+   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Alla vapen tillsammans",
+  "titleSv": "Många vapen som arbetar tillsammans",
   "paragraphs": [
-   "I äldre tider arbetade de olika vapenslagen ofta var för sig. Infanteriet anföll, och artilleriet sköt från långt bakom. Under 1900-talet lärde sig arméerna att det var bättre att låta alla vapen arbeta tillsammans. Det kallas för kombinerade vapen.",
-   "En modern bataljon består av flera kompanier, och varje kompani har flera plutoner. I staben planerar och samordnar officerarna alla delar, så att varje pluton vet vad den ska göra och när.",
-   "Soldaterna åker i stridsfordon som skyddar dem. Varje soldat har hjälm och skyddsväst. Stridsfordonet har en egen kanon och kan ge eldunderstöd när soldaterna går ut. I Sverige används till exempel Stridsfordon 90.",
-   "Längre bak står granatkastare och haubitsar. De har stor eldkraft och kan träffa mål långt bort, även bakom berg och skogar. Attackhelikoptrar kan också hjälpa till från luften.",
-   "Tanken är att fienden aldrig ska kunna skydda sig mot allt på samma gång. Om fienden gömmer sig för artilleriet kan infanteriet anfalla, och med en snabb manöver kan stridsfordonen komma runt fiendens flank."
+   "Under 1900-talet lärde sig arméerna en viktig sak: inget vapen klarar sig ensamt. En stridsvagn utan infanteri är lätt att anfalla från sidan, och infanteri utan skydd är lätt att träffa. Därför bygger moderna arméer på kombinerade vapensystem, där olika vapen hjälper varandra.",
+   "Infanteriet åker ofta i ett stridsfordon, en stor och skyddad bil med en kanon, som för soldaterna fram till striden och sedan skyddar dem med sin eld. Soldaterna själva bär hjälm och skyddsväst, som skyddar överkroppen mot kulor. Sverige har tillverkat ett eget stridsfordon som också används i flera andra länder.",
+   "Längre bak står artilleriet. En haubits är en stor kanon som kan skjuta granater flera mil, och en granatkastare är ett mindre rör som skjuter granater högt upp i luften, så att de faller ner bakom ett hinder. När de egna soldaterna ska gå framåt ger artilleriet eldunderstöd: det skjuter mot fienden så att den måste ta skydd. Från luften kan en attackhelikopter anfalla fiendens stridsvagnar.",
+   "För att allt detta ska fungera behövs en stab, en grupp officerare som hjälper befälhavaren att planera och styra. Staben bestämmer när artilleriet ska skjuta och när fordonen ska köra fram. En bra manöver, där trupperna snabbt flyttar sig till ett bättre läge, kan vinna en strid utan stora förluster.",
+   "Men inget av detta går att planera utan underrättelser, alltså kunskap om var fienden är och vad den tänker göra. Underrättelser kommer från soldater som spanar, från flygplan och från satelliter, men också från landets underrättelsetjänst, som i hemlighet samlar in information om andra länder."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "detail",
-    "promptSv": "Vad kallas det när alla vapenslag arbetar tillsammans?",
+    "focus": "inference",
+    "promptSv": "Varför bygger moderna arméer på kombinerade vapensystem?",
     "options": [
-     "Eldunderstöd",
-     "Kombinerade vapen",
-     "Ett kompani",
-     "En manöver"
+     "Det är billigare med ett vapen",
+     "Stridsvagnar behövs inte längre",
+     "Soldaterna vill ha många vapen",
+     "Inget vapen klarar sig ensamt"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Det kallas för kombinerade vapen.",
-    "explanationJa": "「{諸兵科連合|しょへいかれんごう}」と{呼|よ}ばれます。"
+    "correctIndex": 3,
+    "explanationSv": "Under 1900-talet lärde sig arméerna en viktig sak: inget vapen klarar sig ensamt.",
+    "explanationJa": "20{世紀|せいき}に{軍隊|ぐんたい}は、どの{兵器|へいき}も{単独|たんどく}ではうまくいかないという{大切|たいせつ}なことを{学|まな}びました。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad gör officerarna i staben?",
+    "promptSv": "Vad gör ett stridsfordon?",
     "options": [
-     "De kör stridsfordonen",
-     "De skjuter med haubitsarna",
-     "De flyger attackhelikoptrarna",
-     "De planerar hur alla delar ska samordnas"
+     "Skjuter granater flera mil",
+     "Flyger över fienden",
+     "Samlar in hemlig information",
+     "För soldaterna fram och skyddar dem med sin eld"
     ],
     "correctIndex": 3,
-    "explanationSv": "I staben planerar officerarna hur alla delar ska samordnas …",
-    "explanationJa": "{各部隊|かくぶたい}の{動|うご}きをどう{調整|ちょうせい}するかを{計画|けいかく}します。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad kan stridsfordonet göra när soldaterna går ut?",
-    "options": [
-     "Flyga upp i luften",
-     "Bygga en bro",
-     "Hämta mat",
-     "Ge eldunderstöd med sin kanon"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Stridsfordonet har en egen kanon och kan ge eldunderstöd när soldaterna går ut.",
-    "explanationJa": "{自分|じぶん}の{大砲|たいほう}で{火力支援|かりょくしえん}ができます。"
+    "explanationSv": "Infanteriet åker ofta i ett stridsfordon, en stor och skyddad bil med en kanon, som för soldaterna fram till striden och sedan skyddar dem med sin eld.",
+    "explanationJa": "{歩兵|ほへい}はよく{歩兵戦闘車|ほへいせんとうしゃ}に{乗|の}ります。これは{兵士|へいし}を{戦場|せんじょう}まで{運|はこ}び、その{後|あと}{砲火|ほうか}で{守|まも}ります。"
    },
    {
     "kind": "truefalse",
-    "id": "q4",
+    "id": "q3",
     "focus": "detail",
-    "statementSv": "Granatkastare och haubitsar står längst fram, framför infanteriet.",
-    "correct": false,
-    "explanationSv": "Längre bak står granatkastare och haubitsar.",
-    "explanationJa": "{迫撃砲|はくげきほう}と{榴弾砲|りゅうだんほう}は{後方|こうほう}にあります。"
+    "statementSv": "En granatkastare skjuter granater högt upp i luften, så att de faller ner bakom ett hinder.",
+    "correct": true,
+    "explanationSv": "En haubits är en stor kanon som kan skjuta granater flera mil, och en granatkastare är ett mindre rör som skjuter granater högt upp i luften, så att de faller ner bakom ett hinder.",
+    "explanationJa": "{迫撃砲|はくげきほう}は{砲弾|ほうだん}を{高|たか}く{打|う}ち{上|あ}げ、{障害物|しょうがいぶつ}の{向|む}こうに{落|お}とす{小|ちい}さな{筒|つつ}です。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att artilleriet ger eldunderstöd?",
+    "options": [
+     "Det lagar mat åt soldaterna",
+     "Det skjuter så att de egna soldaterna kan gå framåt",
+     "Det tar hand om skadade",
+     "Det kör soldaterna hem"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "När de egna soldaterna ska gå framåt ger artilleriet eldunderstöd: det skjuter mot fienden så att den måste ta skydd.",
+    "explanationJa": "{味方|みかた}の{兵士|へいし}が{前進|ぜんしん}するとき、{砲兵|ほうへい}は{敵|てき}を{撃|う}って{隠|かく}れさせ、{火力支援|かりょくしえん}をします。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Med kombinerade vapen blir det svårare för fienden att skydda sig.",
+    "statementSv": "Utan underrättelser är det svårt att planera en strid.",
     "correct": true,
-    "explanationSv": "Tanken är att fienden aldrig ska kunna skydda sig mot allt på samma gång.",
-    "explanationJa": "{敵|てき}はすべてから{同時|どうじ}に{身|み}を{守|まも}ることができません。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Samverkan mellan infanteri, artilleri, pansar och flyg (”kombinerade vapen”) utvecklades under 1900-talet, särskilt under och efter andra världskriget.",
-    "source": "Nationalencyklopedin, uppslagsorden taktik och armé",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Stridsfordon 90 (CV 90) är ett svenskt stridsfordon som används av Försvarsmakten sedan 1990-talet.",
-    "source": "Försvarsmakten, Stridsfordon 90",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "En pluton består av omkring 30 soldater; flera plutoner bildar ett kompani och flera kompanier en bataljon.",
-    "source": "Försvarsmakten, Arméns förband",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "explanationSv": "Men inget av detta går att planera utan underrättelser, alltså kunskap om var fienden är och vad den tänker göra.",
+    "explanationJa": "{敵|てき}がどこにいて{何|なに}をしようとしているかという{情報|じょうほう}がなければ、どれも{計画|けいかく}できません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur en modern armé är organiserad och hur vapenslagen hjälper varandra.",
+  "scenarioSv": "Ni pratar om hur moderna arméer är uppbyggda.",
   "discussionPoints": [
-   "Varför är det bättre att vapenslagen arbetar tillsammans än var för sig?",
-   "Vilket vapenslag tror du är svårast att arbeta i?",
-   "Vad tror du är det svåraste med att samordna en stor bataljon?",
-   "Använder man ordet samordna i ditt arbete eller i din vardag?"
+   "Varför tror du att det är så viktigt att olika vapen arbetar tillsammans?",
+   "Vad tycker du om att Sverige tillverkar och säljer vapen till andra länder?",
+   "Vilken roll tror du att underrättelsetjänsten har i fredstid?",
+   "Hur ser försvaret ut i Japan, tror du?"
   ]
  },
  "standard": 2

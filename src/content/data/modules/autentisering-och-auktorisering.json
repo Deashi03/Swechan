@@ -1,39 +1,35 @@
 {
  "id": "m.autentisering-och-auktorisering",
- "contentVersion": 6,
- "updatedAt": "2026-12-13",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-17",
  "titleSv": "Autentisering och auktorisering",
  "titleJa": "{認証|にんしょう}と{認可|にんか}",
- "descriptionSv": "Hur ett system skyddar sina uppgifter: hur det kontrollerar vem som loggar in, hur det bestämmer vad varje användare får göra och hur man förhindrar att obehöriga tar sig in.",
- "descriptionJa": "システムがデータをどう{守|まも}るか：ログインするのがだれかをどう{確|たし}かめるか、それぞれの{利用者|りようしゃ}が{何|なに}をしてよいかをどう{決|き}めるか、そして{権限|けんげん}のない{人|ひと}の{侵入|しんにゅう}をどう{防|ふせ}ぐかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara skillnaden mellan att visa vem man är och att få göra något i ett system, och hur man skyddar sitt konto.",
+ "descriptionJa": "システムで{本人|ほんにん}であることを{示|しめ}すことと、{何|なに}かをする{許可|きょか}を{得|え}ることの{違|ちが}い、そして{自分|じぶん}のアカウントを{守|まも}る{方法|ほうほう}を{説明|せつめい}できるようになります。",
  "categoryId": "R07-A02-T03",
  "tags": [
-  "programmering",
   "teknik",
-  "säkerhet"
+  "säkerhet",
+  "it"
  ],
  "level": "B2",
  "prerequisites": [
-  "m.databaser"
+  "m.databaser-och-register"
  ],
  "related": [],
- "recommendedOrder": 3834,
+ "recommendedOrder": 3810.5081,
  "words": [
   {
    "senseId": "s.logga-in.1",
    "active": true
   },
   {
-   "senseId": "s.inloggningsuppgift.1",
+   "senseId": "s.autentisering.1",
    "active": true
   },
   {
-   "senseId": "s.autentisering.1",
-   "active": false
-  },
-  {
    "senseId": "s.auktorisering.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.behörighet.2",
@@ -48,20 +44,12 @@
    "active": true
   },
   {
-   "senseId": "s.hackare.1",
-   "active": true
-  },
-  {
    "senseId": "s.kapa.2",
    "active": true
   },
   {
-   "senseId": "s.spärra.1",
-   "active": true
-  },
-  {
    "senseId": "s.intrång.2",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.åtkomst.1",
@@ -70,98 +58,90 @@
   {
    "senseId": "s.administratör.2",
    "active": true
-  },
-  {
-   "senseId": "s.obehörig.1",
-   "active": true
-  },
-  {
-   "senseId": "s.lösenordshanterare.1",
-   "active": true
   }
  ],
  "reading": {
   "titleSv": "Vem är du, och vad får du göra?",
   "paragraphs": [
-   "Sofia arbetar med ett system där lärare skriver in betyg och föräldrar kan se om deras barn har varit borta från skolan. Hon har ansvar för säkerheten. – Det finns två frågor som vi alltid ställer, säger hon. Vem är du? Och vad får du göra?",
-   "Den första frågan handlar om autentisering. När någon loggar in kontrollerar systemet inloggningsuppgifterna: användarnamn, lösenord och en kod i mobilen. Den andra frågan handlar om auktorisering. En lärare har behörighet att ändra betyg, men en förälder får bara läsa.",
-   "När man har loggat in startar en session. Om man inte gör något på trettio minuter tar sessionen slut, och man loggas ut automatiskt. – Det är bra om någon glömmer att logga ut på en dator i skolan, förklarar Sofia.",
-   "Förra året försökte en hackare ta sig in. Han hade fått tag i en lärares lösenord och ville kapa hennes konto. Men systemet märkte att någon försökte logga in från ett annat land och spärrade kontot. Intrånget stoppades innan han fick åtkomst till några uppgifter.",
-   "Bara två administratörer kan ge nya användare behörighet. – Obehöriga ska inte kunna se någonting, säger Sofia. Hon tipsar också alla lärare om att använda en lösenordshanterare, så att de kan ha långa och olika lösenord på alla sina konton."
+   "När man loggar in på skolans system eller på banken händer två olika kontroller. Den första kallas autentisering. Systemet kontrollerar att du verkligen är den du säger att du är. Det kan ske med något du vet, som ett lösenord, något du har, som en kod i mobilen, eller något du är, som ditt ansikte.",
+   "Den andra kontrollen kallas auktorisering. När systemet vet vem du är, kontrollerar det vilken behörighet du har. En lärare får ändra betyg, men en elev får bara läsa sina egna. Om du försöker öppna en sida som du inte får se, visar systemet att du inte har åtkomst.",
+   "Det är en administratör som bestämmer vem som får göra vad. Administratören kan ge nya användare behörighet och ta bort den när någon slutar. Ju färre som har stor behörighet, desto bättre skyddat är systemet.",
+   "Från det att du loggar in tills du loggar ut pågår en session. Under sessionen kommer systemet ihåg vem du är, så att du inte behöver logga in på varje sida. Många banker avslutar sessionen själva efter en stund om du inte gör något. Därför är det viktigt att logga ut, särskilt på en dator som andra också använder.",
+   "Om en obehörig får tag i ditt lösenord kan hon eller han kapa ditt konto och låtsas vara du. Det är ett intrång, och dataintrång är ett brott i Sverige. Ett bra skydd är att använda en kod i mobilen utöver lösenordet. Då räcker det inte att någon känner till lösenordet."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vilka två frågor ställer Sofia alltid?",
+    "promptSv": "Vad kontrollerar systemet vid autentisering?",
     "options": [
-     "Var bor du, och hur gammal är du?",
-     "Vem är du, och vad får du göra?",
-     "Vilket barn har du, och vilken klass går det i?",
-     "Har du en mobil, och har du en dator?"
+     "Vilka betyg du har",
+     "Hur länge sessionen pågår",
+     "Vem som är administratör",
+     "Att du är den du säger att du är"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Vem är du? Och vad får du göra?",
-    "explanationJa": "「あなたはだれ？」と「あなたは{何|なに}をしてよい？」です。"
+    "correctIndex": 3,
+    "explanationSv": "Systemet kontrollerar att du verkligen är den du säger att du är.",
+    "explanationJa": "システムは、あなたが{本当|ほんとう}に{本人|ほんにん}であるかどうかを{確|たし}かめます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "usage",
-    "promptSv": "Vad är skillnaden mellan en lärare och en förälder i systemet?",
-    "options": [
-     "Läraren får ändra betyg, föräldern får bara läsa",
-     "Föräldern får ändra betyg, läraren får bara läsa",
-     "Båda får ändra betyg",
-     "Ingen av dem får se betygen"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "En lärare har behörighet att ändra betyg, men en förälder får bara läsa.",
-    "explanationJa": "{先生|せんせい}は{成績|せいせき}を{変更|へんこう}でき、{親|おや}は{見|み}るだけです。"
+    "focus": "detail",
+    "statementSv": "En elev får ändra sina egna betyg.",
+    "correct": false,
+    "explanationSv": "En lärare får ändra betyg, men en elev får bara läsa sina egna.",
+    "explanationJa": "{成績|せいせき}を{変|か}えられるのは{先生|せんせい}で、{生徒|せいと}は{自分|じぶん}の{成績|せいせき}を{見|み}るだけです。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad händer om man inte gör något på trettio minuter?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Jag kommer inte in i mitt konto. Någon har ___ det.”",
     "options": [
-     "Kontot spärras för alltid",
-     "Sessionen tar slut och man loggas ut",
-     "Lösenordet byts automatiskt",
-     "Datorn stängs av"
+     "loggat ut",
+     "kapat",
+     "lånat",
+     "köpt"
     ],
     "correctIndex": 1,
-    "explanationSv": "Om man inte gör något på trettio minuter tar sessionen slut, och man loggas ut automatiskt.",
-    "explanationJa": "セッションが{終|お}わり、{自動的|じどうてき}にログアウトされます。"
+    "explanationSv": "Om en obehörig får tag i ditt lösenord kan hon eller han kapa ditt konto och låtsas vara du.",
+    "explanationJa": "ほかの{人|ひと}のアカウントを{奪|うば}って{使|つか}うことを「kapa（{乗|の}っ{取|と}る）」と{言|い}います。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Hackaren fick se elevernas betyg.",
-    "correct": false,
-    "explanationSv": "Intrånget stoppades innan han fick åtkomst till några uppgifter.",
-    "explanationJa": "{情報|じょうほう}にアクセスされる{前|まえ}に{止|と}められました。"
+    "focus": "inference",
+    "statementSv": "Om man inte loggar ut på en dator som andra använder, kan någon annan komma in i ens konto.",
+    "correct": true,
+    "explanationSv": "Därför är det viktigt att logga ut, särskilt på en dator som andra också använder.",
+    "explanationJa": "ほかの{人|ひと}も{使|つか}うパソコンでは、ログアウトしないとセッションが{残|のこ}り、ほかの{人|ひと}に{使|つか}われるおそれがあります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Systemet tyckte att det var konstigt att någon loggade in från ett annat land.",
-    "correct": true,
-    "explanationSv": "Men systemet märkte att någon försökte logga in från ett annat land och spärrade kontot.",
-    "explanationJa": "ほかの{国|くに}からのログインに{気|き}づいて、アカウントを{停止|ていし}しました。"
+    "focus": "detail",
+    "promptSv": "Vem bestämmer vem som får göra vad i systemet?",
+    "options": [
+     "Varje elev",
+     "En administratör",
+     "Banken",
+     "Polisen"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Det är en administratör som bestämmer vem som får göra vad.",
+    "explanationJa": "だれが{何|なに}をしてよいかを{決|き}めるのは{管理者|かんりしゃ}です。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om inloggning, lösenord och säkerhet på nätet.",
+  "scenarioSv": "Ni pratar om hur ni loggar in och skyddar era konton.",
   "discussionPoints": [
-   "Hur många konton tror du att du har på olika webbplatser och i olika appar?",
-   "Hur loggar du helst in: med lösenord, kod i mobilen eller ansiktet?",
-   "Känner du någon som har blivit kapad på sociala medier? Vad hände?",
-   "Vem tycker du ska ha behörighet att se dina uppgifter på jobbet eller i skolan?"
+   "Hur loggar du in på banken och på andra viktiga tjänster?",
+   "Brukar du logga ut, eller är du alltid inloggad i mobilen?",
+   "Har du eller någon du känner fått sitt konto kapat? Vad hände?",
+   "Vilken behörighet frågar appar oftast om i din mobil? Säger du ja?"
   ]
  },
  "standard": 2

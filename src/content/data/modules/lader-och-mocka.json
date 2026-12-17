@@ -1,31 +1,22 @@
 {
  "id": "m.lader-och-mocka",
- "contentVersion": 6,
- "updatedAt": "2026-12-13",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-17",
  "titleSv": "Läder och mocka",
  "titleJa": "{革|かわ}とスエード",
- "descriptionSv": "Att prata om läder, mocka och päls, om skillnaden mellan äkta och konstgjort material och om hur man sköter skor och jackor.",
- "descriptionJa": "{革|かわ}、スエード、{毛皮|けがわ}について、{本物|ほんもの}と{人工|じんこう}の{素材|そざい}の{違|ちが}いや、{靴|くつ}やジャケットの{手入|てい}れの{仕方|しかた}を{話|はな}せるようになります。",
+ "descriptionSv": "Lär dig prata om kläder och skor av läder, päls och konstgjort material och om hur man sköter dem.",
+ "descriptionJa": "{革|かわ}や{毛皮|けがわ}、{人工|じんこう}の{素材|そざい}の{服|ふく}や{靴|くつ}と、その{手入|てい}れについて{話|はな}せるようになります。",
  "categoryId": "R01-A03-T03",
  "tags": [
+  "vardag",
   "kläder",
   "material"
  ],
- "level": "B1",
- "prerequisites": [
-  "m.syntetiska-textilmaterial"
- ],
+ "level": "B2",
+ "prerequisites": [],
  "related": [],
- "recommendedOrder": 318,
+ "recommendedOrder": 300.7015,
  "words": [
-  {
-   "senseId": "s.skinn.1",
-   "active": true
-  },
-  {
-   "senseId": "s.garva.1",
-   "active": false
-  },
   {
    "senseId": "s.skinnjacka.1",
    "active": true
@@ -36,11 +27,11 @@
   },
   {
    "senseId": "s.nubuck.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.fårskinn.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.päls.1",
@@ -48,11 +39,11 @@
   },
   {
    "senseId": "s.pälsmössa.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.fuskpäls.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.konstläder.1",
@@ -63,113 +54,92 @@
    "active": true
   },
   {
-   "senseId": "s.spray.1",
-   "active": true
-  },
-  {
-   "senseId": "s.impregneringsspray.1",
-   "active": false
-  },
-  {
-   "senseId": "s.läderfett.1",
-   "active": false
-  },
-  {
-   "senseId": "s.mjukna.1",
+   "senseId": "s.ullig.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Gamla kängor och ny jacka",
+  "titleSv": "Vinterkläder på loppis",
   "paragraphs": [
-   "Erik har haft samma kängor i tio år. De är gjorda av skinn som man har garvat, och de har blivit mjuka. ”Läder mjuknar ju mer man använder det”, säger han.",
-   "Varje höst smörjer han kängorna med läderfett. Aikos nya skor är av mocka och nubuck. ”De måste du impregnera”, säger Erik och ger henne en impregneringsspray. Sprayen luktar starkt, så Aiko går ut på balkongen.",
-   "Mia vill ha en skinnjacka. ”En jacka av äkta läder är dyr”, säger Aiko. ”Det finns jackor av konstläder också.” Mia är vegan, så hon väljer konstläder.",
-   "Farmor har en gammal päls och en pälsmössa från när hon var ung. ”I dag vill inte så många ha päls”, säger hon. ”Många har fuskpäls i stället.”",
-   "Leo har ett fårskinn i sängen. Det är mjukt och varmt, och han har haft det sedan han var liten.",
-   "”Läder och skinn håller länge om man tar hand om dem”, säger Erik och tittar glatt på sina gamla kängor."
+   "Det är november, och Lisa och Anders går på en stor loppis i Västerås. Det har blivit kallt, och de vill hitta varma kläder utan att betala för mycket.",
+   "Anders hittar en brun skinnjacka. Den är gammal men fin. Bredvid hänger en jacka av konstläder som är mycket billigare. – Den riktiga skinnjackan håller längre, säger Lisa. Anders köper den.",
+   "Lisa provar ett par kängor av nubuck och ett par skor av mocka. Hon tar kängorna. – Men glöm inte att impregnera dem, säger försäljaren. Annars blir de fläckiga i snön.",
+   "Längre bort finns en gammal päls och en pälsmössa. Lisa vill inte ha äkta päls. Hon väljer i stället en mössa av fuskpäls, som ser nästan likadan ut.",
+   "Till sist hittar de ett stort, ulligt fårskinn. – Det kan ligga på stolen ute på balkongen, säger Anders. Då kan vi sitta ute och dricka kaffe även i december."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur länge har Erik haft sina kängor?",
+    "promptSv": "Varför väljer Anders den riktiga skinnjackan?",
     "options": [
-     "I ett år",
-     "I två år",
-     "I tjugo år",
-     "I tio år"
+     "Den håller längre.",
+     "Den är billigare.",
+     "Den är ny.",
+     "Den är av konstläder."
     ],
-    "correctIndex": 3,
-    "explanationSv": "Erik har haft samma kängor i tio år.",
-    "explanationJa": "10{年|ねん}です。"
+    "correctIndex": 0,
+    "explanationSv": "– Den riktiga skinnjackan håller längre, säger Lisa.",
+    "explanationJa": "{本物|ほんもの}の{革|かわ}ジャケットのほうが{長持|ながも}ちするからです。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad gör Erik med kängorna varje höst?",
+    "focus": "usage",
+    "promptSv": "Varför ska Lisa impregnera kängorna?",
     "options": [
-     "Han tvättar dem i maskinen.",
-     "Han säljer dem.",
-     "Han impregnerar dem med spray.",
-     "Han smörjer dem med läderfett."
+     "Så att de blir mjukare.",
+     "Så att de blir blanka.",
+     "Så att vatten inte kommer igenom.",
+     "Så att de blir varmare."
     ],
-    "correctIndex": 3,
-    "explanationSv": "Varje höst smörjer han kängorna med läderfett.",
-    "explanationJa": "{保革油|ほかくゆ}を{塗|ぬ}ります。"
+    "correctIndex": 2,
+    "explanationSv": "Annars blir de fläckiga i snön.",
+    "explanationJa": "{防水加工|ぼうすいかこう}をすると{水|みず}が{通|とお}りにくくなり、{雪|ゆき}でしみができません。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "Mia köper en jacka av äkta läder.",
+    "statementSv": "Lisa köper en mössa av äkta päls.",
     "correct": false,
-    "explanationSv": "Mia är vegan, så hon väljer konstläder.",
-    "explanationJa": "{合成皮革|ごうせいひかく}を{選|えら}びます。"
-   },
-   {
-    "kind": "choice",
-    "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vad har Leo i sängen?",
-    "options": [
-     "En päls",
-     "Ett fårskinn",
-     "En pälsmössa",
-     "En skinnjacka"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Leo har ett fårskinn i sängen.",
-    "explanationJa": "ムートンです。"
+    "explanationSv": "Hon väljer i stället en mössa av fuskpäls, som ser nästan likadan ut.",
+    "explanationJa": "リサは{本物|ほんもの}の{毛皮|けがわ}ではなく、フェイクファーの{帽子|ぼうし}を{選|えら}びます。"
    },
    {
     "kind": "truefalse",
+    "id": "q4",
+    "focus": "inference",
+    "statementSv": "Lisa tycker inte om att man använder djur till päls.",
+    "correct": true,
+    "explanationSv": "Lisa vill inte ha äkta päls.",
+    "explanationJa": "{本物|ほんもの}の{毛皮|けがわ}がほしくないので、フェイクファーを{選|えら}んでいます。"
+   },
+   {
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Erik tycker att man ska ta hand om läder.",
-    "correct": true,
-    "explanationSv": "”Läder och skinn håller länge om man tar hand om dem.”",
-    "explanationJa": "{手入|てい}れすれば{長|なが}もちすると{言|い}っています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Läder är garvat djurskinn. Mocka och nubuck tål vatten dåligt och bör impregneras.",
-    "source": "Nationalencyklopedin (läder, garvning, mocka)",
-    "checked": "2026-11-28",
-    "recheck": "aldrig"
+    "promptSv": "Varför vill Anders ha fårskinnet på balkongen?",
+    "options": [
+     "Det är vackert att titta på.",
+     "Det är varmt att sitta på.",
+     "Det var billigt.",
+     "Det tål regn."
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Då kan vi sitta ute och dricka kaffe även i december.",
+    "explanationJa": "{暖|あたた}かいムートンを{敷|し}けば、12{月|がつ}でも{外|そと}に{座|すわ}れるからです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om läder, mocka och päls: vad ni har av läder, hur man tar hand om det, och vad ni tycker om päls och konstläder.",
+  "scenarioSv": "Ni pratar om varma kläder och material.",
   "discussionPoints": [
-   "Har du något av läder?",
-   "Hur tar du hand om dina skor?",
-   "Vad tycker du om päls?",
-   "Är konstläder lika bra som äkta läder?"
+   "Har du kläder eller skor av läder eller mocka?",
+   "Vad tycker du om äkta päls och fuskpäls?",
+   "Brukar du köpa saker på loppis?",
+   "Hur gör du så att skorna klarar regn och snö?"
   ]
  },
  "standard": 2

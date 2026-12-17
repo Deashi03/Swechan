@@ -1,7 +1,7 @@
 {
  "id": "m.svensk-stormaktstid",
- "contentVersion": 9,
- "updatedAt": "2026-12-09",
+ "contentVersion": 10,
+ "updatedAt": "2026-12-17",
  "titleSv": "Svensk stormaktstid",
  "titleJa": "スウェーデンの{大国時代|たいこくじだい}",
  "descriptionSv": "Lär dig hur Sverige blev en stormakt i norra Europa under 1600-talet och varför stormaktstiden tog slut år 1721. Du får veta vad krigen kostade, vilka områden Sverige vann och förlorade och hur kungen fick mer makt.",
@@ -17,23 +17,11 @@
   "m.kalmarunionen"
  ],
  "related": [],
- "recommendedOrder": 2404,
+ "recommendedOrder": 2400.6124,
  "words": [
   {
-   "senseId": "s.stormakt.1",
-   "active": true
-  },
-  {
-   "senseId": "s.stormaktstid.1",
-   "active": true
-  },
-  {
-   "senseId": "s.fältherre.1",
-   "active": true
-  },
-  {
    "senseId": "s.rikskansler.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.utskrivning.1",
@@ -41,7 +29,7 @@
   },
   {
    "senseId": "s.regalskepp.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.trettioåriga-kriget.1",
@@ -49,30 +37,14 @@
   },
   {
    "senseId": "s.förmyndarregering.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.abdikera.1",
    "active": true
   },
   {
-   "senseId": "s.fredsavtal.1",
-   "active": true
-  },
-  {
    "senseId": "s.landvinning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.erövra.1",
-   "active": true
-  },
-  {
-   "senseId": "s.provins.1",
-   "active": true
-  },
-  {
-   "senseId": "s.envälde.1",
    "active": true
   },
   {
@@ -81,10 +53,10 @@
   },
   {
    "senseId": "s.indelningsverk.1",
-   "active": false
+   "active": true
   },
   {
-   "senseId": "s.nederlag.1",
+   "senseId": "s.frihetstid.1",
    "active": true
   }
  ],
@@ -95,7 +67,7 @@
    "Krigen krävde många soldater och mycket pengar. Genom utskrivning måste bönderna ge unga män till armén, och många kom aldrig hem igen. År 1628 skulle det nya regalskeppet Vasa visa hela världen Sveriges makt. Men skeppet sjönk i Stockholm redan på sin första resa.",
    "År 1630 gick Sverige in i trettioåriga kriget i Tyskland. Två år senare stupade Gustav II Adolf i slaget vid Lützen. Hans dotter Kristina var bara ett barn, och därför styrde en förmyndarregering med Oxenstierna. Kriget slutade år 1648 med freden i Westfalen, och Sverige fick land i norra Tyskland, bland annat en del av Pommern. Kristina abdikerade år 1654 och flyttade senare till Rom.",
    "Sverige fortsatte att erövra land. Genom fredsavtalet i Roskilde år 1658 fick Sverige Skåne, Halland, Blekinge och Bohuslän från Danmark och Norge. Det var de viktigaste landvinningarna, och de nya provinserna är fortfarande en del av Sverige. Under Karl XI fick kungen envälde. Genom reduktionen tog staten tillbaka mycket jord från adeln, och med indelningsverket fick armén fasta soldater.",
-   "Karl XII var i krig under nästan hela sin tid som kung. Hans armé led ett stort nederlag vid Poltava i dagens Ukraina år 1709, och kungen dog i Norge år 1718. När kriget slutade år 1721 hade Sverige förlorat många av sina områden på andra sidan Östersjön. Stormaktstiden var slut."
+   "Karl XII var i krig under nästan hela sin tid som kung. Hans armé led ett stort nederlag vid Poltava i dagens Ukraina år 1709, och kungen dog i Norge år 1718. När kriget slutade år 1721 hade Sverige förlorat många av sina områden på andra sidan Östersjön. Stormaktstiden var slut, och sedan kom frihetstiden, när riksdagen fick mer makt än kungen."
   ],
   "questions": [
    {
@@ -122,7 +94,7 @@
      "Det vann ett stort slag",
      "Det seglade till Rom",
      "Det sjönk på sin första resa",
-     "Det blev en del av Danmarks flotta"
+     "Det fick fler kanoner"
     ],
     "correctIndex": 2,
     "explanationSv": "Men skeppet sjönk i Stockholm redan på sin första resa.",
@@ -131,7 +103,7 @@
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför styrde en förmyndarregering efter år 1632?",
     "options": [
      "Kristina hade abdikerat",
@@ -140,7 +112,7 @@
      "Kriget var slut"
     ],
     "correctIndex": 2,
-    "explanationSv": "Hans dotter Kristina var bara ett barn, och därför styrde en förmyndarregering …",
+    "explanationSv": "Hans dotter Kristina var bara ett barn, och därför styrde en förmyndarregering med Oxenstierna.",
     "explanationJa": "クリスティーナがまだ{子|こ}どもだったからです。"
    },
    {
@@ -149,7 +121,7 @@
     "focus": "detail",
     "statementSv": "Skåne blev svenskt genom ett fredsavtal år 1658.",
     "correct": true,
-    "explanationSv": "Genom fredsavtalet i Roskilde år 1658 fick Sverige Skåne, Halland, Blekinge och Bohuslän …",
+    "explanationSv": "Genom fredsavtalet i Roskilde år 1658 fick Sverige Skåne, Halland, Blekinge och Bohuslän från Danmark och Norge.",
     "explanationJa": "1658{年|ねん}のロスキレ{条約|じょうやく}で、スウェーデンはスコーネを{得|え}ました。"
    },
    {
@@ -158,40 +130,8 @@
     "focus": "inference",
     "statementSv": "Efter år 1721 var Sverige en ännu större stormakt än förut.",
     "correct": false,
-    "explanationSv": "När kriget slutade år 1721 hade Sverige förlorat många av sina områden … Stormaktstiden var slut.",
+    "explanationSv": "När kriget slutade år 1721 hade Sverige förlorat många av sina områden på andra sidan Östersjön.",
     "explanationJa": "1721{年|ねん}に{多|おお}くの{領土|りょうど}を{失|うしな}い、{大国時代|たいこくじだい}は{終|お}わりました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Stormaktstiden räknas från 1611, när Gustav II Adolf blev kung vid 16 års ålder, till freden i Nystad 1721. Axel Oxenstierna var rikskansler 1612–1654.",
-    "source": "Nationalencyklopedin, ”stormaktstiden”; Nationalencyklopedin, ”Axel Oxenstierna”",
-    "checked": "2026-12-09",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Regalskeppet Vasa sjönk i Stockholm på sin första resa den 10 augusti 1628.",
-    "source": "Vasamuseet, ”Vasas historia”",
-    "checked": "2026-12-09",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Sverige gick in i trettioåriga kriget 1630 och Gustav II Adolf stupade vid Lützen 1632. Under Kristinas minderårighet styrde en förmyndarregering. Westfaliska freden 1648 gav Sverige bland annat Vorpommern. Kristina abdikerade 1654.",
-    "source": "Nationalencyklopedin, ”trettioåriga kriget”; Nationalencyklopedin, ”Kristina”",
-    "checked": "2026-12-09",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Freden i Roskilde 1658 gav Sverige Skåne, Blekinge och Bohuslän och gjorde Halland svenskt för alltid. Karl XI fick envälde och genomförde reduktionen från 1680 och indelningsverket.",
-    "source": "Nationalencyklopedin, ”freden i Roskilde”; Nationalencyklopedin, ”reduktion”",
-    "checked": "2026-12-09",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Karl XII:s armé besegrades vid Poltava 1709 och kungen dog vid Fredriksten i Norge 1718. Genom freden i Nystad 1721 förlorade Sverige bland annat Estland och Livland.",
-    "source": "Nationalencyklopedin, ”stora nordiska kriget”",
-    "checked": "2026-12-09",
-    "recheck": "aldrig"
    }
   ]
  },

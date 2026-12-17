@@ -1,33 +1,41 @@
 {
  "id": "m.vilseledande-statistik",
- "contentVersion": 9,
- "updatedAt": "2026-12-13",
+ "contentVersion": 10,
+ "updatedAt": "2026-12-17",
  "titleSv": "Vilseledande statistik",
  "titleJa": "{誤解|ごかい}を{招|まね}く{統計|とうけい}",
- "descriptionSv": "Lär dig känna igen när ett diagram eller en siffra ger en falsk bild, och varför ett samband mellan två saker inte behöver betyda att den ena orsakar den andra.",
- "descriptionJa": "グラフや{数字|すうじ}が{誤|あやま}った{印象|いんしょう}を{与|あた}えるときの{見分|みわ}け{方|かた}と、{二|ふた}つのものに{関係|かんけい}があっても{一方|いっぽう}が{他方|たほう}の{原因|げんいん}とは{限|かぎ}らない{理由|りゆう}を{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur undersökningar görs och varför ett resultat kan vara osäkert, och känna igen vanliga sätt att få siffror och diagram att lura läsaren.",
+ "descriptionJa": "{調査|ちょうさ}がどのように{行|おこな}われ、なぜ{結果|けっか}が{不確|ふたし}かなことがあるのかを{説明|せつめい}し、{数字|すうじ}やグラフで{読|よ}む{人|ひと}をだますよくある{方法|ほうほう}に{気|き}づけるようになります。",
  "categoryId": "R06-A01-T06",
  "tags": [
   "matematik",
   "statistik"
  ],
- "level": "B2",
+ "level": "C1",
  "prerequisites": [
-  "m.urval-och-population"
+  "m.diagramtyper"
  ],
  "related": [],
- "recommendedOrder": 3157,
+ "recommendedOrder": 3100.5037,
  "words": [
   {
-   "senseId": "s.vilseledande.1",
+   "senseId": "s.spridningsdiagram.1",
    "active": true
   },
   {
-   "senseId": "s.manipulera.1",
+   "senseId": "s.population.2",
    "active": true
   },
   {
-   "senseId": "s.källkritik.1",
+   "senseId": "s.totalundersökning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.tillfråga.1",
+   "active": true
+  },
+  {
+   "senseId": "s.felmarginal.1",
    "active": true
   },
   {
@@ -35,27 +43,11 @@
    "active": true
   },
   {
-   "senseId": "s.förvrängd.1",
-   "active": false
-  },
-  {
-   "senseId": "s.överdriva.1",
-   "active": true
-  },
-  {
    "senseId": "s.plocka-russinen-ur-kakan.1",
    "active": true
   },
   {
-   "senseId": "s.utelämna.1",
-   "active": false
-  },
-  {
    "senseId": "s.i-absoluta-tal.1",
-   "active": true
-  },
-  {
-   "senseId": "s.procentenhet.1",
    "active": true
   },
   {
@@ -63,138 +55,92 @@
    "active": true
   },
   {
-   "senseId": "s.orsakssamband.1",
-   "active": true
-  },
-  {
-   "senseId": "s.av-en-slump.1",
-   "active": true
-  },
-  {
    "senseId": "s.statistiskt-säkerställd.1",
-   "active": false
-  },
-  {
-   "senseId": "s.misstolka.1",
-   "active": true
-  },
-  {
-   "senseId": "s.förhastad.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ifrågasätta.1",
    "active": true
   }
  ],
  "reading": {
   "titleSv": "Siffror som lurar",
   "paragraphs": [
-   "Statistik kan vara vilseledande, även när varje siffra stämmer. Ibland vill någon manipulera läsaren, och ibland är det bara ett misstag. Därför behöver man källkritik också när man läser diagram.",
-   "Ett vanligt knep är en bruten axel. Om axeln börjar på 95 i stället för på 0, ser det enormt ut när värdet går från 96 till 98. Bilden blir förvrängd och överdriver skillnaden.",
-   "Ett annat knep är att plocka russinen ur kakan. Ett företag kan visa bara de tre bästa månaderna och utelämna resten av året. Procent kan också lura. ”Brotten ökade med 50 procent!” låter farligt, men i absoluta tal kanske antalet bara har gått från två till tre brott. Och om ett parti går från 4 till 6 procent har det ökat med två procentenheter, inte med två procent.",
-   "Ett vanligt fel är att blanda ihop korrelation och orsakssamband. När det säljs mycket glass drunknar fler människor. Men glassen orsakar inte olyckorna – båda ökar när det är varmt. Ibland finns ett samband bara av en slump.",
-   "Om en skillnad inte är statistiskt säkerställd kan den bero på slumpen. Det är lätt att misstolka ett diagram och dra förhastade slutsatser. Ifrågasätt därför alltid: Vem har gjort statistiken? Var börjar axeln? Vad saknas?"
+   "När man vill veta vad svenskar tycker kan man inte fråga alla. En totalundersökning av hela populationen, alltså alla vuxna i landet, skulle bli alldeles för dyr. I stället tillfrågar man kanske 1 000 personer. Eftersom man bara frågar en del av alla har resultatet alltid en felmarginal.",
+   "Om ett parti har 20 procent och felmarginalen är 2 procentenheter, kan det riktiga stödet vara mellan 18 och 22 procent. Om partiet har gått från 20 till 21 procent är ökningen därför inte statistiskt säkerställd. Den kan bero på vilka personer man råkade fråga.",
+   "Även diagram kan lura. Ett vanligt knep är en bruten axel. Om axeln börjar på 95 i stället för på 0, ser skillnaden mycket stor ut när värdet går från 96 till 98. Ett annat knep är att plocka russinen ur kakan och bara visa de månader som var bäst.",
+   "Procent kan också lura. ”Olyckorna ökade med 50 procent!” låter farligt, men i absoluta tal kanske antalet bara har gått från två till tre.",
+   "I ett spridningsdiagram kan man se om två saker hänger ihop. Varje punkt visar två värden, till exempel hur mycket glass som säljs en dag och hur många olyckor det blir i vattnet. Punkterna går uppåt åt höger, så det finns en korrelation. Men glassen orsakar inte olyckorna. Båda ökar när det är varmt."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad händer när axeln börjar på 95 i stället för på 0?",
+    "promptSv": "Varför gör man inte en totalundersökning av alla vuxna i landet?",
     "options": [
-     "En liten skillnad ser mycket stor ut",
-     "Diagrammet blir lättare att läsa",
-     "Alla siffror blir fel",
-     "Skillnaden syns inte alls"
+     "Den ger fel svar",
+     "Ingen vill svara",
+     "Den har en stor felmarginal",
+     "Den skulle bli alldeles för dyr"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Om axeln börjar på 95 i stället för på 0, ser det enormt ut när värdet går från 96 till 98.",
-    "explanationJa": "{小|ちい}さな{増加|ぞうか}がとても{大|おお}きく{見|み}えます。"
+    "correctIndex": 3,
+    "explanationSv": "En totalundersökning av hela populationen, alltså alla vuxna i landet, skulle bli alldeles för dyr.",
+    "explanationJa": "{国|くに}の{大人|おとな}{全員|ぜんいん}を{調|しら}べる{全数調査|ぜんすうちょうさ}は、{費用|ひよう}がかかりすぎるからです。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "usage",
-    "promptSv": "Vad betyder det att plocka russinen ur kakan i texten?",
-    "options": [
-     "Att bara visa de bästa siffrorna",
-     "Att baka en kaka till ett möte",
-     "Att räkna ut ett medelvärde",
-     "Att fråga fler personer"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Ett företag kan visa bara de tre bästa månaderna och utelämna resten av året.",
-    "explanationJa": "{都合|つごう}のいい{数字|すうじ}だけを{見|み}せることです。"
+    "focus": "inference",
+    "statementSv": "En ökning från 20 till 21 procent visar säkert att fler stöder partiet.",
+    "correct": false,
+    "explanationSv": "Om partiet har gått från 20 till 21 procent är ökningen därför inte statistiskt säkerställd.",
+    "explanationJa": "{誤差|ごさ}が 2 ポイントあるので、1 ポイントの{増加|ぞうか}は{統計的|とうけいてき}に{有意|ゆうい}ではありません。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför drunknar fler människor när det säljs mycket glass?",
+    "focus": "usage",
+    "promptSv": "Vad gör den som plockar russinen ur kakan?",
     "options": [
-     "Glassen gör människor trötta",
-     "Glassen säljs nära vattnet",
-     "Siffrorna är fel",
-     "Båda ökar när det är varmt"
+     "Låter axeln börja på noll",
+     "Frågar alla i populationen",
+     "Räknar i absoluta tal",
+     "Visar bara de månader som var bäst"
     ],
     "correctIndex": 3,
-    "explanationSv": "Men glassen orsakar inte olyckorna – båda ökar när det är varmt.",
-    "explanationJa": "{暑|あつ}いと{両方|りょうほう}が{増|ふ}えるからです。"
+    "explanationSv": "Ett annat knep är att plocka russinen ur kakan och bara visa de månader som var bäst.",
+    "explanationJa": "{都合|つごう}のいい{月|つき}だけを{見|み}せることです。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Om ett parti går från 4 till 6 procent har det ökat med två procentenheter.",
-    "correct": true,
-    "explanationSv": "… har det ökat med två procentenheter, inte med två procent.",
-    "explanationJa": "4から6パーセントへの{増加|ぞうか}は2ポイントです。"
+    "promptSv": "Hur mycket kanske antalet olyckor har ökat i absoluta tal?",
+    "options": [
+     "Från 20 till 21",
+     "Med 50 olyckor",
+     "Från två till tre",
+     "Från 96 till 98"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Procent kan också lura. ”Olyckorna ökade med 50 procent!” låter farligt, men i absoluta tal kanske antalet bara har gått från två till tre.",
+    "explanationJa": "50パーセントの{増加|ぞうか}でも、{実際|じっさい}の{数|かず}では 2 から 3 になっただけかもしれません。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Enligt texten är statistik bara vilseledande när någon vill lura läsaren.",
+    "statementSv": "Enligt texten blir det fler olyckor i vattnet för att folk äter glass.",
     "correct": false,
-    "explanationSv": "Ibland vill någon manipulera läsaren, och ibland är det bara ett misstag.",
-    "explanationJa": "{単|たん}なるミスで{誤解|ごかい}を{招|まね}くこともあります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "En diagramaxel som inte börjar på noll kan få små skillnader att se stora ut.",
-    "source": "Darrell Huff, How to Lie with Statistics (1954), kapitlet ”The Gee-Whiz Graph”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "En ökning från 4 till 6 procent är en ökning med två procentenheter, men med 50 procent.",
-    "source": "Språkrådet (Institutet för språk och folkminnen), språkråd om procent och procentenheter",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "En korrelation mellan två storheter visar inte att den ena orsakar den andra.",
-    "source": "NE, ”korrelation”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "De flesta drunkningsolyckor i Sverige sker under sommarmånaderna. Siffrorna om brott, parti och företag i texten är påhittade.",
-    "source": "Svenska Livräddningssällskapet, drunkningsstatistik",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "explanationSv": "Men glassen orsakar inte olyckorna.",
+    "explanationJa": "アイスが{事故|じこ}の{原因|げんいん}ではなく、{両方|りょうほう}とも{暑|あつ}いときに{増|ふ}えます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om statistik i nyheter och reklam.",
+  "scenarioSv": "Ni pratar om undersökningar och diagram i nyheterna.",
   "discussionPoints": [
-   "Har du sett ett diagram som du tyckte var vilseledande?",
-   "Kan du ge ett exempel på en korrelation som inte är ett orsakssamband?",
-   "Varför tror du att reklam ofta plockar russinen ur kakan?",
-   "Vilka frågor brukar du ställa när du läser statistik i nyheterna?"
+   "Har du blivit tillfrågad i en undersökning? Vad handlade den om?",
+   "Varför tror du att tidningar gärna skriver om ökningar i procent?",
+   "Kan du komma på två saker som har en korrelation men inget orsakssamband?",
+   "Vad skulle du titta på först om du såg ett diagram i en reklam?"
   ]
  },
  "standard": 2

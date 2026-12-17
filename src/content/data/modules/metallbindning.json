@@ -1,22 +1,23 @@
 {
  "id": "m.metallbindning",
- "contentVersion": 11,
- "updatedAt": "2026-12-13",
+ "contentVersion": 12,
+ "updatedAt": "2026-12-17",
  "titleSv": "Metallbindning",
  "titleJa": "{金属結合|きんぞくけつごう}",
- "descriptionSv": "Lär dig hur metallbindningen fungerar och varför den gör att metaller leder ström, glänser och går att forma.",
- "descriptionJa": "{金属結合|きんぞくけつごう}のしくみと、そのために{金属|きんぞく}が{電気|でんき}を{通|とお}し、{光|ひか}り、{形|かたち}を{変|か}えられる{理由|りゆう}を{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur atomerna i en metall hålls ihop och varför metaller glänser, går att böja och leder ström.",
+ "descriptionJa": "{金属|きんぞく}の{原子|げんし}がどのように{結|むす}びついているか、そしてなぜ{金属|きんぞく}が{光|ひか}り、{曲|ま}げられ、{電気|でんき}を{通|とお}すのかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A04-T02",
  "tags": [
+  "natur",
   "kemi",
-  "kemiska bindningar"
+  "metaller"
  ],
  "level": "B2",
  "prerequisites": [
   "m.joner-och-jonbindning"
  ],
  "related": [],
- "recommendedOrder": 3424,
+ "recommendedOrder": 3410.5166,
  "words": [
   {
    "senseId": "s.metallbindning.1",
@@ -24,23 +25,15 @@
   },
   {
    "senseId": "s.metalljon.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.fri-elektron.1",
-   "active": false
-  },
-  {
-   "senseId": "s.ledare.4",
    "active": true
   },
   {
    "senseId": "s.leda-ström.1",
    "active": true
-  },
-  {
-   "senseId": "s.isolator.1",
-   "active": false
   },
   {
    "senseId": "s.koppartråd.1",
@@ -51,23 +44,7 @@
    "active": true
   },
   {
-   "senseId": "s.formbar.1",
-   "active": true
-  },
-  {
-   "senseId": "s.spröd.2",
-   "active": true
-  },
-  {
-   "senseId": "s.legering.1",
-   "active": true
-  },
-  {
    "senseId": "s.mässing.1",
-   "active": false
-  },
-  {
-   "senseId": "s.stål.1",
    "active": true
   },
   {
@@ -79,118 +56,92 @@
    "active": true
   },
   {
-   "senseId": "s.järn.1",
+   "senseId": "s.aktiveringsenergi.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Metaller i köket",
+  "titleSv": "Varför är metaller som de är?",
   "paragraphs": [
-   "Yuki diskar och ser sig omkring i köket. Kastrullen är av rostfritt stål, stekpannan av järn och dörrhandtaget av mässing. Allt är metall, men olika sorters metall.",
-   "På kursen har Karin berättat om metallbindning. I en metall sitter positiva metalljoner tätt i rader. Mellan dem rör sig fria elektroner. De håller ihop jonerna, nästan som ett lim.",
-   "De fria elektronerna gör att metaller leder ström. Därför finns det koppartrådar i sladden till vattenkokaren. Runt kopparn sitter plast, som är en isolator. Koppar är en mycket bra ledare.",
-   "Metaller är också formbara. Yuki river av en bit aluminiumfolie och viker den runt en potatis. Folien går inte sönder. Glas och saltkristaller är i stället spröda och går sönder om man slår på dem.",
-   "När Yuki har putsat kastrullen glänser den igen. – Det är metallglans, säger hon till Haruto. Stål är en legering av järn och kol, och den rostfria sorten har också en annan metall i sig. Haruto ser på sin sked med nya ögon."
+   "Metaller har flera egenskaper som många andra ämnen saknar. De glänser, de går att böja och de leder ström och värme. Alla dessa egenskaper kan förklaras med metallbindning, den bindning som håller ihop atomerna i en metall.",
+   "I en metall lämnar atomerna ifrån sig sina valenselektroner. Kvar blir positiva metalljoner som sitter tätt i rader. Elektronerna rör sig fritt mellan jonerna, nästan som ett hav. De kallas fria elektroner, och de håller ihop jonerna som ett lim.",
+   "När man kopplar en metalltråd till ett batteri, rör sig de fria elektronerna åt samma håll. Därför leder metaller ström. I en sladd finns koppartrådar, och runt dem sitter plast, som inte leder ström. De fria elektronerna ger också metallerna deras metallglans, eftersom de kastar tillbaka ljuset.",
+   "Jonerna kan glida förbi varandra utan att bindningen går sönder. Därför kan man böja och forma metaller, till exempel vika aluminiumfolie runt en potatis. Ofta blandar man metaller för att få bättre egenskaper. Mässing är koppar blandat med en annan metall, och rostfritt stål är järn med andra metaller i, så att det inte rostar.",
+   "Många metaller kan reagera med syret i luften, till exempel när järn rostar. Men en reaktion börjar inte alltid av sig själv, även om den sedan ger mycket energi. Först behövs lite energi, som kallas aktiveringsenergi. Ett papper brinner till exempel inte förrän man håller det i en låga."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad är kastrullen gjord av?",
+    "promptSv": "Vad håller ihop metalljonerna i en metall?",
     "options": [
-     "Mässing",
-     "Koppar",
-     "Rostfritt stål",
-     "Plast"
+     "Plast",
+     "Fria elektroner",
+     "Syre",
+     "Vatten"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Kastrullen är av rostfritt stål …",
-    "explanationJa": "{鍋|なべ}はステンレス{鋼|こう}でできています。"
+    "correctIndex": 1,
+    "explanationSv": "De kallas fria elektroner, och de håller ihop jonerna som ett lim.",
+    "explanationJa": "{自由電子|じゆうでんし}が、のりのように{金属|きんぞく}イオンをつなぎとめています。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad rör sig mellan metalljonerna?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att en metall leder ström?",
     "options": [
-     "Negativa joner",
-     "Vattenmolekyler",
-     "Små kristaller",
-     "Fria elektroner"
+     "Ström kan gå igenom den",
+     "Den gör ström själv",
+     "Den stoppar ström",
+     "Den blir varm av ljus"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Mellan dem rör sig fria elektroner.",
-    "explanationJa": "{金属|きんぞく}イオンの{間|あいだ}を{自由電子|じゆうでんし}が{動|うご}いています。"
+    "correctIndex": 0,
+    "explanationSv": "När man kopplar en metalltråd till ett batteri, rör sig de fria elektronerna åt samma håll.",
+    "explanationJa": "{電池|でんち}につなぐと{自由電子|じゆうでんし}が{同|おな}じ{方向|ほうこう}に{動|うご}き、{電流|でんりゅう}が{流|なが}れます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför sitter det plast runt koppartrådarna?",
-    "options": [
-     "Plast leder ström bättre",
-     "Plast är en isolator",
-     "Plast glänser fint",
-     "Plast är en legering"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Runt kopparn sitter plast, som är en isolator.",
-    "explanationJa": "プラスチックは{絶縁体|ぜつえんたい}だからです。"
+    "focus": "detail",
+    "statementSv": "Plasten runt koppartrådarna leder ström.",
+    "correct": false,
+    "explanationSv": "I en sladd finns koppartrådar, och runt dem sitter plast, som inte leder ström.",
+    "explanationJa": "{銅線|どうせん}のまわりのプラスチックは{電気|でんき}を{通|とお}しません。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "usage",
-    "statementSv": "Aluminiumfolien går sönder när Yuki viker den.",
-    "correct": false,
-    "explanationSv": "Folien går inte sönder.",
-    "explanationJa": "{金属|きんぞく}は{加工|かこう}しやすいので、ホイルは{破|やぶ}れません。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q5",
     "focus": "inference",
-    "statementSv": "Kastrullen glänste inte lika mycket innan Yuki putsade den.",
+    "statementSv": "Utan fria elektroner skulle metaller inte glänsa på samma sätt.",
     "correct": true,
-    "explanationSv": "När Yuki har putsat kastrullen glänser den igen.",
-    "explanationJa": "「また{光|ひか}る」とあるので、{磨|みが}く{前|まえ}はあまり{光|ひか}っていなかったとわかります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "I en metall hålls positiva metalljoner i ett gitter ihop av fria (delokaliserade) valenselektroner. Det förklarar att metaller leder ström, har metallglans och är formbara.",
-    "source": "Nationalencyklopedin, uppslaget ”metallbindning”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "explanationSv": "De fria elektronerna ger också metallerna deras metallglans, eftersom de kastar tillbaka ljuset.",
+    "explanationJa": "{金属光沢|きんぞくこうたく}は、{自由電子|じゆうでんし}が{光|ひかり}をはね{返|かえ}すことで{生|う}まれます。"
    },
    {
-    "text": "Koppar är en av de metaller som leder el bäst; bara silver leder bättre.",
-    "source": "Nationalencyklopedin, uppslaget ”koppar”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Mässing är en legering av koppar och zink, och stål är järn med lite kol. Rostfritt stål innehåller dessutom minst cirka 10,5 procent krom.",
-    "source": "Jernkontoret; Nationalencyklopedin, uppslagen ”mässing” och ”stål”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Guld kan hamras till bladguld som är tunnare än en tusendels millimeter.",
-    "source": "Nationalencyklopedin, uppslaget ”bladguld”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "kind": "choice",
+    "id": "q5",
+    "focus": "detail",
+    "promptSv": "Vad är mässing?",
+    "options": [
+     "Rent järn",
+     "Rent aluminium",
+     "Koppar blandat med en annan metall",
+     "En sorts plast"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Mässing är koppar blandat med en annan metall, och rostfritt stål är järn med andra metaller i, så att det inte rostar.",
+    "explanationJa": "{真鍮|しんちゅう}は{銅|どう}にほかの{金属|きんぞく}を{混|ま}ぜたものです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om metaller och deras egenskaper.",
+  "scenarioSv": "Ni pratar om metaller som ni använder varje dag.",
   "discussionPoints": [
-   "Vilka saker av metall använder du varje dag?",
-   "Varför tror du att man gör kastruller av metall?",
-   "Vilka material leder inte ström?",
-   "Vad tycker du är vackrast: koppar, mässing eller stål?"
+   "Vilka saker av metall finns i ditt kök?",
+   "Varför tror du att man gör sladdar av koppar?",
+   "Använder du aluminiumfolie när du lagar mat? Till vad?",
+   "Vilka metaller är vanliga i japanska hem?"
   ]
  },
  "standard": 2

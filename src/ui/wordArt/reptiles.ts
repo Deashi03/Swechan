@@ -11,7 +11,7 @@
  * or arrow) marks the part or the process that the word names. Adjectives are scenes where the property
  * dominates, with a small grey reference panel that lacks it. No words, no letters, no brands, no pointing fingers.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, waIn, waPulse, waSway, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, waIn, waPulse, waSway, type Svg } from './kit';
 import { HL } from './people';
 
 // ── Palette ──────────────────────────────────────────────────────────
@@ -356,7 +356,7 @@ export const REPTILE_MOTIFS: Record<string, Svg> = {
   'krald.padda': all(bg('#e9e1cf'), field(70, '#c9b48a'), ...[[18, 94], [100, 100]].map(([x, y]) => ellipse(x!, y!, 4, 2, '#a99a7a', null)), at(54, 98, 1.9, frog(PADDA))),
   'krald.groddjur': all(bg('#eef1e6'), at(24, 54, 0.95, frog(GRODA)), at(74, 54, 0.95, frog(PADDA)), at(62, 92, 0.8, newt(SALAMANDER)), bracket(8, 112, 104)),
   'krald.bakben': all(bg(), pondEdge(84), at(70, 54, 1.4, frogJump({ ...GRODA, legHL: true }))),
-  'krald.kväka': all(bg(NIGHT), moon(98, 18), pondEdge(68), lily(40, 92, 24), at(44, 92, 1.5, frog({ ...GRODA, sac: true })), line('M78 70 q4 3 0 6 q-4 3 0 6 M84 66 q6 5 0 10 q-6 5 0 10 M90 62 q7 7 0 14 q-7 7 0 14', '#e9e3c4', 1.4)),
+  'krald.kväka': all(bg(NIGHT), moon(98, 18), pondEdge(68), lily(40, 92, 24), at(44, 92, 1.5, frog({ ...GRODA, sac: true })), moving('krald-kvaka', '0%{transform:translate(-5px,0);opacity:.1}60%,100%{transform:translate(0,0);opacity:1}', { dur: 1.4 }, line('M78 70 q4 3 0 6 q-4 3 0 6 M84 66 q6 5 0 10 q-6 5 0 10 M90 62 q7 7 0 14 q-7 7 0 14', '#e9e3c4', 1.4))),
   'krald.vårtig': all(bg('#efe9df'), rect(10, 6, 100, 46, '#a07a52', 10, C.ink, 1.4), ...range(22).map((i) => { const x = 18 + (i % 8) * 12 + (Math.floor(i / 8) % 2) * 6, y = 15 + Math.floor(i / 8) * 14; return all(circle(x, y, 3.6, '#7a5638', C.ink, 0.8), circle(x - 1.1, y - 1.2, 1, '#c9a27a', null)); }), circle(80, 29, 16, 'rgba(220,240,250,0.35)', C.ink, 2), line('M92 41 L104 52', C.ink, 4), circle(76, 26, 5.5, '#7a5638', C.ink, 1), circle(74, 24, 1.7, '#c9a27a', null), circle(87, 33, 4.6, '#7a5638', C.ink, 1), circle(85.5, 31.5, 1.4, '#c9a27a', null), ring(80, 29, 19), greyPane(28, 52, 0.5, bg(), rect(10, 20, 100, 70, '#a07a52', 10, C.ink, 1.4))),
   'krald.lövgroda': all(bg('#d6ecc8'), line('M30 112 C34 80 40 50 36 4', '#6f8f3a', 3), leafAt(36, 50, -30, 1.4), leafAt(36, 80, 200, 1.1), at(58, 60, 1.6, frog(LOVGRODA))),
   'krald.pilgiftsgroda': all(bg('#2f5a3a'), leafAt(10, 86, -10, 3.1, '#3f8a4a'), leafAt(70, 30, 160, 1.4, '#4f9a4a'), at(54, 82, 1.6, frog(PILGIFT))),

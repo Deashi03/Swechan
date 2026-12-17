@@ -9,7 +9,7 @@
  * symbolic scenes where the coloured idea dominates and a grey copy stands beside it as contrast. No words, no brands
  * and no pointing fingers.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, waGrow, waIn, waPulse, waShake, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, waGrow, waIn, waPulse, waShake, type Svg } from './kit';
 import { HL, arm } from './people';
 import { P, drop, greyed } from './blindFix';
 
@@ -116,8 +116,8 @@ export const PLANT_LIFE_MOTIFS: Record<string, Svg> = {
   'vliv.groningstid': all(bg(), soil(88), bean(18, 84, 1.1), seedling(102, 88, 1.3, false), arrow(30, 76, 90, 76, HL, 2.6), ...range(6).map((i) => line(`M${36 + i * 9} 70 L${36 + i * 9} 82`, C.ink, 1.4)),
     rect(42, 22, 36, 34, WHITE, 3, C.ink, 1.6), rect(42, 22, 36, 9, RED, 3, C.ink, 1.6), ...range(3).map((r) => all(...range(4).map((c) => rect(46 + c * 8, 35 + r * 6.4, 5, 4, r * 4 + c < 6 ? '#f4b25a' : PALE, 0.8, null))))),
   /** frövila: a seed lies quietly in the soil under a layer of snow at night; a moon above and small "z z" signs rise from the seed – it is resting, not growing. */
-  'vliv.frövila': all(bg(NIGHT), at(92, 24, 1.4, path('M2 -8 C-8 -8 -8 8 2 8 C-3 4 -3 -4 2 -8 Z', '#f6e7a0', C.ink, 1)), soil(70), path('M4 70 C20 62 40 66 60 62 C80 60 100 66 116 62 L116 72 L4 72 Z', WHITE, C.grey, 1), ...range(6).map((i) => flake(12 + i * 18, 22 + (i % 3) * 12, 1)),
-    bean(50, 94, 1.6), path('M64 84 l6 0 l-6 6 l6 0', 'none', WHITE, 1.8), path('M74 72 l8 0 l-8 8 l8 0', 'none', WHITE, 2), ring(50, 94, 18, 12)),
+  'vliv.frövila': all(bg(NIGHT), at(92, 24, 1.4, path('M2 -8 C-8 -8 -8 8 2 8 C-3 4 -3 -4 2 -8 Z', '#f6e7a0', C.ink, 1)), soil(70), path('M4 70 C20 62 40 66 60 62 C80 60 100 66 116 62 L116 72 L4 72 Z', WHITE, C.grey, 1), moving('vliv-frovila', '0%{transform:translate(0,-8px);opacity:0}30%{opacity:1}100%{transform:translate(0,0);opacity:1}', { dur: 3 }, ...range(6).map((i) => flake(12 + i * 18, 22 + (i % 3) * 12, 1))),
+    bean(50, 94, 1.6), waPulse('vliv-frovila-z', path('M64 84 l6 0 l-6 6 l6 0', 'none', WHITE, 1.8), path('M74 72 l8 0 l-8 8 l8 0', 'none', WHITE, 2)), ring(50, 94, 18, 12)),
   /** näringsförråd: a bean cut open – inside, two big yellow halves full of food (coloured and ringed) and a tiny plant germ between them; small orange arrows carry the food to the germ. */
   'vliv.näringsförråd': all(bg(), ground, at(60, 62, 4, path('M-9 -2 C-9 -8 -1 -9 3 -7 C6 -6 9 -5 9 0 C9 6 3 8 -2 7 C-7 6 -9 3 -9 -2 Z', SEED, C.ink, 0.5)), at(60, 62, 3.6, path('M-9 -2 C-9 -8 -1 -9 3 -7 C6 -6 9 -5 9 0 C9 6 3 8 -2 7 C-7 6 -9 3 -9 -2 Z', '#f2d77a', C.ink, 0.4)),
     dots(34, 52, 50, 22, 26, '#e6b030', 7, 1.2), path('M80 54 C84 50 88 52 88 58 C88 62 84 64 80 62 Z', '#9ccc5a', C.ink, 1.2), line('M80 58 L74 58', '#7aa840', 1.6), arrow(46, 76, 72, 66, HL, 2), arrow(48, 44, 74, 54, HL, 2), ring(56, 62, 30, 22)),

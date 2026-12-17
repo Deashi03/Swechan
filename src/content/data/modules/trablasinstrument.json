@@ -1,11 +1,11 @@
 {
  "id": "m.trablasinstrument",
- "contentVersion": 3,
- "updatedAt": "2026-12-02",
+ "contentVersion": 4,
+ "updatedAt": "2026-12-17",
  "titleSv": "Träblåsinstrument",
  "titleJa": "{木管楽器|もっかんがっき}",
- "descriptionSv": "Du lär dig att prata om flöjter och andra träblåsinstrument: vad de heter, hur ljudet bildas med ett rörblad eller över ett hål och hur man håller och spelar på dem.",
- "descriptionJa": "フルートなどの{木管楽器|もっかんがっき}について{話|はな}せるようになります。{楽器|がっき}の{名前|なまえ}、リードや{穴|あな}の{上|うえ}で{音|おと}が{生|う}まれるしくみ、{構|かま}え{方|かた}や{吹|ふ}き{方|かた}を{学|まな}びます。",
+ "descriptionSv": "Lär dig prata om flöjter och andra träblåsinstrument: vad de heter, hur ljudet bildas och vad man behöver för att börja spela igen.",
+ "descriptionJa": "フルートなどの{木管楽器|もっかんがっき}について、{楽器|がっき}の{名前|なまえ}、{音|おと}が{出|で}るしくみ、また{吹|ふ}き{始|はじ}めるときに{必要|ひつよう}なものを{話|はな}せるようになります。",
  "categoryId": "R08-A02-T02",
  "tags": [
   "musik",
@@ -14,10 +14,10 @@
  ],
  "level": "B1",
  "prerequisites": [
-  "m.strakinstrument"
+  "m.scen-och-scenografi"
  ],
  "related": [],
- "recommendedOrder": 4422,
+ "recommendedOrder": 4410.626,
  "words": [
   {
    "senseId": "s.blåsinstrument.1",
@@ -33,7 +33,7 @@
   },
   {
    "senseId": "s.klaff.4",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.munstycke.2",
@@ -58,35 +58,15 @@
   {
    "senseId": "s.träblåsinstrument.1",
    "active": true
-  },
-  {
-   "senseId": "s.saxofon.1",
-   "active": true
-  },
-  {
-   "senseId": "s.grepp.3",
-   "active": true
-  },
-  {
-   "senseId": "s.blåsa.2",
-   "active": true
-  },
-  {
-   "senseId": "s.säckpipa.1",
-   "active": false
-  },
-  {
-   "senseId": "s.panflöjt.1",
-   "active": false
   }
  ],
  "reading": {
   "titleSv": "Klarinetten i lådan",
   "paragraphs": [
    "Hiroshi spelade klarinett i skolans orkester i Japan. Nu bor han i Uppsala och har hittat sin gamla klarinett i en låda. Han vill börja spela igen, men först måste han köpa nya rörblad.",
-   "I musikaffären finns alla slags blåsinstrument. Expediten visar flöjter, oboer, en fagott och en blank saxofon. – Saxofonen räknas till träblåsinstrumenten, fast den är av metall, förklarar hon. Det beror på rörbladet.",
-   "Hemma sätter Hiroshi ihop klarinetten. Han fäster det nya rörbladet på munstycket och blåser försiktigt. Det låter mest som ett pip. Han har glömt flera grepp, och en klaff fastnar.",
-   "På lördagen går han på en konsert med en liten orkester. Den som spelar oboe spelar en ton, och alla stämmer efter den. Efter pausen kommer en gäst med en säckpipa, och sist spelar en man en sång från Peru på panflöjt.",
+   "I musikaffären finns alla slags blåsinstrument. Expediten visar flöjter, oboer och en fagott. – Flöjten räknas till träblåsinstrumenten, fast den oftast är av metall, förklarar hon. Förr var flöjter oftast gjorda av trä.",
+   "Hemma sätter Hiroshi ihop klarinetten. Han sätter fast det nya rörbladet på munstycket och blåser försiktigt. Det låter mest som ett pip. Han har glömt flera grepp, och en klaff fastnar.",
+   "På lördagen går han på en konsert med en liten orkester. Den som spelar oboe spelar en ton, och alla stämmer efter den. Efter pausen kommer en gäst med en säckpipa, och sist spelar en man en sång från Peru på en liten flöjt av trä.",
    "Hiroshis dotter övar blockflöjt till skolavslutningen. – Pappa, kan vi spela tillsammans? frågar hon. Nu övar de varje söndag."
   ],
   "questions": [
@@ -108,17 +88,17 @@
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför räknas saxofonen till träblåsinstrumenten?",
+    "focus": "usage",
+    "promptSv": "Varför kallas flöjten ett träblåsinstrument, fast den oftast är av metall?",
     "options": [
-     "Den är gjord av trä",
+     "Förr var flöjter oftast gjorda av trä",
+     "Den har ett rörblad",
      "Den är mycket gammal",
-     "Den spelas i jazz",
-     "På grund av rörbladet"
+     "Den spelas i jazz"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Det beror på rörbladet.",
-    "explanationJa": "リードを{使|つか}うかどうかで{決|き}まります。"
+    "correctIndex": 0,
+    "explanationSv": "Förr var flöjter oftast gjorda av trä.",
+    "explanationJa": "{昔|むかし}はフルートがたいてい{木|き}でできていたので、{今|いま}も{木管楽器|もっかんがっき}と{呼|よ}ばれます。"
    },
    {
     "kind": "choice",
@@ -147,25 +127,11 @@
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "detail",
-    "statementSv": "Hiroshi och dottern övar tillsammans en gång i månaden.",
+    "focus": "inference",
+    "statementSv": "Hiroshi och dottern övar tillsammans bara en gång i månaden.",
     "correct": false,
     "explanationSv": "Nu övar de varje söndag.",
-    "explanationJa": "{毎週|まいしゅう}{日曜日|にちようび}に{練習|れんしゅう}しています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Saxofonen räknas till träblåsinstrumenten eftersom tonen bildas med ett rörblad.",
-    "source": "Nationalencyklopedin, saxofon",
-    "checked": "2026-11-26",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "I en orkester stämmer musikerna ofta efter oboens ton.",
-    "source": "Nationalencyklopedin, oboe",
-    "checked": "2026-11-26",
-    "recheck": "aldrig"
+    "explanationJa": "{二人|ふたり}は{毎週日曜日|まいしゅうにちようび}に{練習|れんしゅう}しています。"
    }
   ]
  },
@@ -173,9 +139,9 @@
   "scenarioSv": "Ni pratar om träblåsinstrument och om musik i skolan.",
   "discussionPoints": [
    "Spelade du blockflöjt i skolan?",
-   "Fanns det en blåsorkester på din skola?",
+   "Fanns det en orkester på din skola?",
    "Vilket träblåsinstrument tycker du låter vackrast?",
-   "Skulle du vilja lära dig spela saxofon eller klarinett?"
+   "Skulle du vilja lära dig spela flöjt eller klarinett?"
   ]
  },
  "standard": 2

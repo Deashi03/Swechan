@@ -1,7 +1,7 @@
 {
  "id": "m.forarstodssystem",
- "contentVersion": 8,
- "updatedAt": "2026-12-13",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-17",
  "titleSv": "Förarstödssystem",
  "titleJa": "{運転支援|うんてんしえん}システム",
  "descriptionSv": "Du lär dig förstå och beskriva hur tekniken i en modern bil hjälper föraren: vad som händer när bilen varnar, piper eller bromsar, och hur du talar om att köra säkert på motorvägen och i garaget.",
@@ -17,14 +17,10 @@
   "m.sjalvkorande-fordon"
  ],
  "related": [],
- "recommendedOrder": 4262,
+ "recommendedOrder": 4210.6408,
  "words": [
   {
    "senseId": "s.förarstödssystem.1",
-   "active": true
-  },
-  {
-   "senseId": "s.farthållare.1",
    "active": true
   },
   {
@@ -32,15 +28,7 @@
    "active": true
   },
   {
-   "senseId": "s.körfält.1",
-   "active": true
-  },
-  {
    "senseId": "s.filhållningsassistent.1",
-   "active": true
-  },
-  {
-   "senseId": "s.vibrera.1",
    "active": true
   },
   {
@@ -49,14 +37,6 @@
   },
   {
    "senseId": "s.kollisionsvarning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.tvärbromsa.1",
-   "active": false
-  },
-  {
-   "senseId": "s.nödbromsa.1",
    "active": true
   },
   {
@@ -77,14 +57,6 @@
   },
   {
    "senseId": "s.alkolås.1",
-   "active": false
-  },
-  {
-   "senseId": "s.uppmärksam.1",
-   "active": true
-  },
-  {
-   "senseId": "s.lita-på.1",
    "active": true
   }
  ],
@@ -116,22 +88,22 @@
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad gör den adaptiva farthållaren?",
+    "focus": "usage",
+    "promptSv": "Vad gör en adaptiv farthållare som en vanlig farthållare inte gör?",
     "options": [
-     "Den håller avståndet till bilen framför",
-     "Den parkerar bilen",
-     "Den visar en kaffekopp",
-     "Den låser dörrarna"
+     "Håller avståndet till bilen framför",
+     "Parkerar bilen",
+     "Visar en kaffekopp",
+     "Låser dörrarna"
     ],
     "correctIndex": 0,
-    "explanationSv": "den håller avståndet till bilen framför och saktar ner själv.",
-    "explanationJa": "{前|まえ}の{車|くるま}との{距離|きょり}を{保|たも}ちます。"
+    "explanationSv": "Den är smartare än en vanlig farthållare: den håller avståndet till bilen framför och saktar ner själv.",
+    "explanationJa": "アダプティブクルーズコントロールは、{前|まえ}の{車|くるま}との{距離|きょり}を{保|たも}ちます。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför lyser lampan i spegeln?",
     "options": [
      "Bensinen håller på att ta slut",

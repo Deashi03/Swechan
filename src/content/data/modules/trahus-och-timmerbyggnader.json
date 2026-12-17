@@ -1,34 +1,29 @@
 {
  "id": "m.trahus-och-timmerbyggnader",
- "contentVersion": 5,
- "updatedAt": "2026-12-09",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-17",
  "titleSv": "Trähus och timmerbyggnader",
  "titleJa": "{木造|もくぞう}の{家|いえ}と{丸太|まるた}の{建物|たてもの}",
- "descriptionSv": "Lär dig hur man byggde trähus i Sverige förr: från timret i väggarna till taket, och vilka hus som fanns på en gammal bondgård.",
- "descriptionJa": "{昔|むかし}のスウェーデンで{木造|もくぞう}の{家|いえ}がどのように{建|た}てられたか、{壁|かべ}の{丸太|まるた}から{屋根|やね}まで、そして{古|ふる}い{農家|のうか}にどんな{建物|たてもの}があったかを{学|まな}びます。",
+ "descriptionSv": "Lär dig hur man byggde trähus i Sverige förr, från väggarna till taket, och hur man kan visa gamla hus för besökare.",
+ "descriptionJa": "{昔|むかし}のスウェーデンで、{壁|かべ}から{屋根|やね}まで{木造|もくぞう}の{家|いえ}をどのように{建|た}てたか、そして{古|ふる}い{家|いえ}を{来場者|らいじょうしゃ}にどう{見|み}せるかを{学|まな}びます。",
  "categoryId": "R04-A05-T05",
  "tags": [
   "historia",
-  "byggnadshistoria",
-  "trähus"
+  "byggnader"
  ],
  "level": "B2",
  "prerequisites": [
-  "m.formedla-historia-till-besokare"
+  "m.konservering-och-restaurering"
  ],
  "related": [],
- "recommendedOrder": 2341,
+ "recommendedOrder": 2300.6407,
  "words": [
   {
-   "senseId": "s.timmer.1",
+   "senseId": "s.dräkt.2",
    "active": true
   },
   {
-   "senseId": "s.virke.1",
-   "active": true
-  },
-  {
-   "senseId": "s.timmerhus.1",
+   "senseId": "s.engagera.1",
    "active": true
   },
   {
@@ -44,23 +39,11 @@
    "active": true
   },
   {
-   "senseId": "s.bjälke.1",
-   "active": false
-  },
-  {
    "senseId": "s.syll.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.gavel.1",
-   "active": true
-  },
-  {
-   "senseId": "s.panel.1",
-   "active": true
-  },
-  {
-   "senseId": "s.rödfärg.1",
    "active": true
   },
   {
@@ -69,139 +52,95 @@
   },
   {
    "senseId": "s.spåntak.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.korsvirke.1",
-   "active": false
-  },
-  {
-   "senseId": "s.lada.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ladugård.1",
-   "active": true
-  },
-  {
-   "senseId": "s.härbre.1",
    "active": true
   }
  ],
  "reading": {
   "titleSv": "En dag på hembygdsgården",
   "paragraphs": [
-   "Kenta bor i Dalarna och arbetar som guide på en hembygdsgård. Där finns gamla trähus som har flyttats dit från gårdar i byarna runt omkring. Det äldsta är ett timmerhus från 1600-talet.",
-   "– Förr timrade man nästan alla hus här, berättar Kenta för en grupp skolbarn. Timret kom från skogen, och man behövde inte köpa mycket virke. Han visar en knut där stockarna från två väggar går in i varandra. – En skicklig timmerman kunde göra det utan en enda spik.",
-   "Längst ner i väggen ligger syllen på stora stenar. – Syllen fick inte ligga i den blöta jorden, säger Kenta. Annars ruttnade den. Bjälkarna i taket är också av hela stockar.",
-   "Huset har en röd panel och vita knutar. På den ena gaveln sitter ett litet fönster. Rödfärgen kommer från en gruva i Dalarna. På härbret, som står på stolpar, finns ett torvtak med gräs. Ett annat litet hus har ett spåntak.",
-   "Till sist går gruppen till ladugården, där korna stod förr, och till ladan där man hade höet. Ett av barnen frågar varför husen i Skåne ser annorlunda ut. – Där var trä dyrt, svarar Kenta, så man byggde i korsvirke med lera och tegel mellan bjälkarna."
+   "I många svenska byar finns en hembygdsgård. Där står gamla trähus som har flyttats dit från gårdar runt omkring, och där kan man se hur människor byggde och bodde förr. Guiderna har ofta en dräkt från 1800-talet, och de försöker engagera besökarna genom att ställa frågor och låta dem prova själva.",
+   "Förr timrade man nästan alla hus på landsbygden i Sverige. Stockarna kom från skogen, och man behövde inte köpa mycket virke. I knuten går stockarna från två väggar in i varandra. En skicklig timmerman kunde göra det utan en enda spik.",
+   "Längst ner i väggen ligger syllen på stora stenar. Den fick inte ligga i den blöta jorden, eftersom den då ruttnade. Därför är det vanligt att man måste byta syllen på gamla hus.",
+   "Många hus har en röd panel och vita knutar. På gaveln, husets kortsida, sitter ofta ett litet fönster. Taken kunde se olika ut. På ett torvtak låg jord med gräs, som höll huset varmt. Gamla kyrkor av trä har ofta ett spåntak av tunna bitar av trä.",
+   "I södra Sverige ser husen annorlunda ut. Där var trä dyrt, så man byggde ofta i korsvirke. Man gjorde först en ram av bjälkar och fyllde sedan mellan dem med lera eller tegel."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur gammalt är det äldsta huset på hembygdsgården?",
+    "promptSv": "Hur försöker guiderna engagera besökarna?",
     "options": [
-     "Det är från 1900-talet",
-     "Det är från 1600-talet",
-     "Det är från medeltiden",
-     "Det är nytt"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Det äldsta är ett timmerhus från 1600-talet.",
-    "explanationJa": "{一番|いちばん}{古|ふる}いのは1600{年代|ねんだい}の{丸太小屋|まるたごや}です。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad visar Kenta i hörnet på huset?",
-    "options": [
-     "Hur stockarna går in i varandra i knuten",
-     "Hur man målar med rödfärg",
-     "Var korna stod",
-     "Hur man lägger ett torvtak"
+     "Genom att ställa frågor och låta dem prova själva",
+     "Genom att visa film",
+     "Genom att sälja böcker",
+     "Genom att tala länge"
     ],
     "correctIndex": 0,
-    "explanationSv": "Han visar en knut där stockarna från två väggar går in i varandra.",
-    "explanationJa": "{二|ふた}つの{壁|かべ}の{丸太|まるた}が{組|く}み{合|あ}う{角|かど}を{見|み}せています。"
+    "explanationSv": "Guiderna har ofta en dräkt från 1800-talet, och de försöker engagera besökarna genom att ställa frågor och låta dem prova själva.",
+    "explanationJa": "ガイドはよく1800{年代|ねんだい}の{衣装|いしょう}を{着|き}ていて、{質問|しつもん}をしたり{自分|じぶん}で{試|ため}させたりして、{来場者|らいじょうしゃ}の{関心|かんしん}を{引|ひ}きつけようとします。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "inference",
+    "statementSv": "Att timra var dyrt, eftersom man måste köpa mycket virke.",
+    "correct": false,
+    "explanationSv": "Stockarna kom från skogen, och man behövde inte köpa mycket virke.",
+    "explanationJa": "{丸太|まるた}は{森|もり}から{取|と}れたので、{材木|ざいもく}をたくさん{買|か}う{必要|ひつよう}はありませんでした。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför ligger syllen på stora stenar?",
+    "focus": "inference",
+    "promptSv": "Varför låg syllen på stora stenar?",
     "options": [
-     "Så att huset blir högre",
-     "Så att man kan se den bättre",
-     "Så att den inte ska ruttna i den blöta jorden",
-     "Så att barnen kan sitta där"
+     "Så att huset skulle bli högre",
+     "Så att man kunde se den",
+     "Så att huset kunde flyttas",
+     "Så att den inte skulle ruttna i blöt jord"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Syllen fick inte ligga i den blöta jorden … Annars ruttnade den.",
-    "explanationJa": "{湿|しめ}った{土|つち}の{上|うえ}だと{腐|くさ}ってしまうからです。"
+    "correctIndex": 3,
+    "explanationSv": "Den fick inte ligga i den blöta jorden, eftersom den då ruttnade.",
+    "explanationJa": "{土台木|どだいぎ}は、{湿|しめ}った{土|つち}の{上|うえ}に{置|お}くと{腐|くさ}ってしまうので、{直接|ちょくせつ}{置|お}いてはいけませんでした。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Härbret har ett tak med gräs på.",
-    "correct": true,
-    "explanationSv": "På härbret, som står på stolpar, finns ett torvtak med gräs.",
-    "explanationJa": "{倉|くら}には{草|くさ}の{生|は}えた{芝屋根|しばやね}があります。"
+    "focus": "usage",
+    "promptSv": "Vad är en gavel?",
+    "options": [
+     "Husets kortsida",
+     "Ett tak av gräs",
+     "Den nedersta stocken",
+     "Ett hörn där stockar möts"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "På gaveln, husets kortsida, sitter ofta ett litet fönster.",
+    "explanationJa": "{家|いえ}の{短|みじか}い{側|がわ}である{妻壁|つまかべ}には、よく{小|ちい}さな{窓|まど}がついています。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "I Skåne byggde man oftare i korsvirke eftersom det fanns mycket skog där.",
-    "correct": false,
-    "explanationSv": "Där var trä dyrt, svarar Kenta, så man byggde i korsvirke …",
-    "explanationJa": "スコーネでは{木|き}が{高|たか}かったので、{木骨造|もっこつづく}りにしました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Falu rödfärg tillverkas av slam från gruvan i Falun och har använts på svenska trähus sedan 1600-talet; den blev vanlig på landsbygden under 1800-talet.",
-    "source": "Nationalencyklopedin, uppslagsord falu rödfärg; Falu Rödfärg (falurodfarg.com)",
-    "checked": "2026-12-09",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Torvtak med näver under torven var vanliga på timmerhus i Norge och delar av Sverige; härbren på stolpar eller stenar förekommer särskilt i norra Sverige.",
-    "source": "Skansen (skansen.se); Nationalencyklopedin, uppslagsord torvtak och härbre",
-    "checked": "2026-12-09",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Spåntak på gamla träkyrkor stryks traditionellt med tjära.",
-    "source": "Riksantikvarieämbetet, Spåntak (raa.se); Nationalencyklopedin, uppslagsord spån",
-    "checked": "2026-12-09",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Korsvirke var vanligt i södra Sverige och Danmark, där det var ont om skog.",
-    "source": "Nationalencyklopedin, uppslagsord korsvirke",
-    "checked": "2026-12-09",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Personen Kenta och hembygdsgården i texten är påhittade.",
-    "source": "Påhittad scen i lästexten",
-    "checked": "2026-12-09",
-    "recheck": "aldrig"
+    "focus": "detail",
+    "statementSv": "I södra Sverige byggde man ofta i korsvirke, eftersom trä var dyrt.",
+    "correct": true,
+    "explanationSv": "Där var trä dyrt, så man byggde ofta i korsvirke.",
+    "explanationJa": "そこでは{木|き}が{高|たか}かったので、よく{木骨造|もっこつづく}りで{建|た}てました。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om gamla trähus och hur man byggde dem förr.",
+  "scenarioSv": "Ni pratar om gamla hus och hur man byggde förr.",
   "discussionPoints": [
-   "Har du bott i eller besökt ett gammalt trähus?",
-   "Varför tror du att så många hus i Sverige är målade med rödfärg?",
-   "Vilka likheter finns det mellan gamla trähus i Sverige och i Japan?",
-   "Skulle du vilja lära dig att timra? Varför eller varför inte?"
+   "Har du varit på en hembygdsgård eller ett friluftsmuseum? Vad såg du?",
+   "Hur byggde man traditionella hus i Japan?",
+   "Vilket tak tycker du är finast: torvtak eller spåntak? Varför?",
+   "Hur kan en guide engagera barn på ett museum?"
   ]
  },
  "standard": 2

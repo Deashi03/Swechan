@@ -1,11 +1,11 @@
 {
  "id": "m.magmatiska-bergarter",
- "contentVersion": 7,
- "updatedAt": "2026-12-13",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-17",
  "titleSv": "Magmatiska bergarter",
  "titleJa": "{火成岩|かせいがん}",
- "descriptionSv": "Lär dig hur magmatiska bergarter som granit och basalt bildas, vilka mineral de består av och hur man ser skillnad på grovkorniga och finkorniga stenar.",
- "descriptionJa": "{花崗岩|かこうがん}や{玄武岩|げんぶがん}などの{火成岩|かせいがん}がどのようにできるか、どんな{鉱物|こうぶつ}でできているか、{粒|つぶ}の{粗|あら}い{石|いし}と{細|こま}かい{石|いし}の{見分|みわ}け{方|かた}を{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur magmatiska bergarter bildas, vilka korn de består av och hur man ser skillnad på grovkorniga och finkorniga stenar.",
+ "descriptionJa": "{火成岩|かせいがん}がどのようにできるか、どんな{粒|つぶ}でできているか、そして{粒|つぶ}の{粗|あら}い{石|いし}と{細|こま}かい{石|いし}の{見分|みわ}け{方|かた}を{説明|せつめい}できるようになります。",
  "categoryId": "R05-A01-T02",
  "tags": [
   "natur",
@@ -13,19 +13,12 @@
   "bergarter"
  ],
  "level": "B2",
- "prerequisites": [
-  "m.beskriva-ett-landskap",
-  "m.1600-talets-faltslag"
- ],
+ "prerequisites": [],
  "related": [],
- "recommendedOrder": 2511,
+ "recommendedOrder": 2500.6063,
  "words": [
   {
    "senseId": "s.bergart.1",
-   "active": true
-  },
-  {
-   "senseId": "s.berggrund.1",
    "active": true
   },
   {
@@ -33,20 +26,12 @@
    "active": true
   },
   {
-   "senseId": "s.smälta.1",
-   "active": true
-  },
-  {
-   "senseId": "s.svalna.1",
-   "active": true
-  },
-  {
    "senseId": "s.magmatisk.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.djupbergart.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.granit.1",
@@ -71,126 +56,96 @@
   {
    "senseId": "s.finkornig.1",
    "active": true
-  },
-  {
-   "senseId": "s.basalt.1",
-   "active": true
-  },
-  {
-   "senseId": "s.diabas.1",
-   "active": false
-  },
-  {
-   "senseId": "s.porfyr.1",
-   "active": false
-  },
-  {
-   "senseId": "s.gatsten.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Stenarna vid havet",
+  "titleSv": "Stenarna under våra fötter",
   "paragraphs": [
-   "Lina och hennes morfar Anders går längs klipporna i Bohuslän. – Hela Sverige vilar på berggrund, säger morfar. Under jorden och gruset finns fast berg nästan överallt. Det mesta är urberg, och det är mer än en miljard år gammalt.",
-   "Klipporna här är röda och grå. – Det här är granit, säger morfar. Det är en magmatisk bergart. För mycket länge sedan var stenen så het att den smälte. Sedan svalnade den mycket långsamt, långt nere i jorden. Granit är alltså en djupbergart.",
-   "Lina tittar noga på klippan. Stenen är grovkornig, och hon ser tre sorters korn. – De grå kornen är kvarts, säger morfar. De rosa är fältspat, och de små svarta och blanka är glimmer.",
-   "Vid vattnet hittar Lina en svart och tung sten. Den är finkornig, och hon kan inte se några korn alls. – Den kan vara av basalt eller diabas, säger morfar. De har svalnat snabbare än graniten, och därför blev kornen så små.",
-   "– Vilken bergart är finast? frågar Lina. Morfar skrattar. – En svensk kung på 1800-talet fick en grav av röd porfyr från Älvdalen. Men jag tycker mest om gatstenen i stan. Den är av granit, och den håller i hundratals år."
+   "Nästan hela Sverige vilar på fast berg. Under jorden och gruset finns berggrund nästan överallt, och det mesta är urberg. Det är mer än en miljard år gammalt. Berggrunden består av olika bergarter, alltså olika sorters sten.",
+   "En magmatisk bergart har bildats av het, smält sten som har svalnat och blivit hård. Om stenen svalnar långsamt, långt nere i jorden, kallas den en djupbergart. Det tar ofta miljoner år, och kornen hinner bli stora. Därför är djupbergarter grovkorniga.",
+   "Den vanligaste djupbergarten i Sverige är granit. Klipporna i Bohuslän är till stor del av röd och grå granit. Om man tittar noga ser man tre sorters korn. De grå, nästan genomskinliga kornen är kvarts. De rosa eller röda är fältspat, och de små svarta och blanka är glimmer.",
+   "Om den smälta stenen i stället svalnar snabbt, till exempel vid ytan efter ett vulkanutbrott, hinner kornen inte växa. Då blir bergarten finkornig. Basalt är en sådan bergart. Den är mörk och tung, och man kan inte se några korn utan lupp.",
+   "Granit är mycket hård och håller länge. Därför har man länge använt den till gatsten, trappor och byggnader. Gatstenen i många svenska städer är av granit och har legat där i hundratals år."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur gammalt är det mesta av berget under Sverige, enligt morfar?",
+    "promptSv": "Hur gammalt är det mesta av berggrunden i Sverige?",
     "options": [
      "Ungefär tusen år",
-     "Några miljoner år",
-     "Hundra år",
-     "Mer än en miljard år"
+     "Mer än en miljard år",
+     "Ungefär en miljon år",
+     "Mindre än hundra år"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Det mesta är urberg, och det är mer än en miljard år gammalt.",
-    "explanationJa": "{十億年|じゅうおくねん}{以上|いじょう}です。"
+    "correctIndex": 1,
+    "explanationSv": "Det är mer än en miljard år gammalt.",
+    "explanationJa": "スウェーデンの{岩盤|がんばん}のほとんどは、{十億年|じゅうおくねん}{以上|いじょう}{前|まえ}にできたものです。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför kallar morfar graniten en djupbergart?",
-    "options": [
-     "Den ligger på havets botten",
-     "Den är mycket mörk",
-     "Den finns bara i djupa hål",
-     "Den svalnade långsamt långt nere i jorden"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Sedan svalnade den mycket långsamt, långt nere i jorden.",
-    "explanationJa": "{地下深|ちかふか}くでゆっくり{冷|さ}えたからです。"
+    "focus": "inference",
+    "statementSv": "En djupbergart har svalnat snabbt.",
+    "correct": false,
+    "explanationSv": "Om stenen svalnar långsamt, långt nere i jorden, kallas den en djupbergart.",
+    "explanationJa": "{深成岩|しんせいがん}は{地下|ちか}{深|ふか}くでゆっくり{冷|さ}えてできます。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "detail",
-    "promptSv": "Vilken färg har fältspaten i klippan?",
+    "promptSv": "Vilken färg har fältspaten i graniten i Bohuslän?",
     "options": [
      "Svart",
      "Grå",
-     "Rosa",
-     "Grön"
+     "Rosa eller röd",
+     "Blå"
     ],
     "correctIndex": 2,
-    "explanationSv": "De rosa är fältspat …",
-    "explanationJa": "ピンクです。"
+    "explanationSv": "De rosa eller röda är fältspat, och de små svarta och blanka är glimmer.",
+    "explanationJa": "ピンクや{赤|あか}の{粒|つぶ}が{長石|ちょうせき}です。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "inference",
-    "statementSv": "Den svarta stenen har svalnat långsammare än graniten.",
-    "correct": false,
-    "explanationSv": "De har svalnat snabbare än graniten, och därför blev kornen så små.",
-    "explanationJa": "{花崗岩|かこうがん}より{速|はや}く{冷|さ}えたので、{粒|つぶ}が{小|ちい}さいのです。"
+    "focus": "usage",
+    "promptSv": "Vilket ord beskriver en sten där man inte ser några korn utan lupp?",
+    "options": [
+     "Grovkornig",
+     "Magmatisk",
+     "Blank",
+     "Finkornig"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Då blir bergarten finkornig.",
+    "explanationJa": "{粒|つぶ}が{小|ちい}さくて{見|み}えない{石|いし}は「finkornig（{細粒|さいりゅう}の）」と{言|い}います。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "detail",
-    "statementSv": "Morfar tycker om gatstenen i stan eftersom den håller länge.",
-    "correct": true,
-    "explanationSv": "Den är av granit, och den håller i hundratals år.",
-    "explanationJa": "{何百年|なんびゃくねん}ももつからです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Sveriges berggrund består till största delen av urberg, ungefär 1–3 miljarder år gammalt, främst granit och gnejs. Bohusgraniten är röd och omkring 920 miljoner år gammal.",
-    "source": "SGU, ”Sveriges berggrund”, ”Bohusgranit”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Granit är en grovkornig djupbergart av kvarts, fältspat och glimmer; basalt är en finkornig magmatisk bergart som stelnar snabbt vid ytan; diabas stelnar i sprickor i berggrunden.",
-    "source": "Nationalencyklopedin, ”granit”, ”basalt”, ”diabas”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Karl XIV Johans sarkofag i Riddarholmskyrkan i Stockholm är gjord av porfyr från Älvdalen och blev klar 1856.",
-    "source": "Kungliga slotten, ”Riddarholmskyrkan”; Nationalencyklopedin, ”porfyr”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "focus": "inference",
+    "promptSv": "Varför används granit till gatsten?",
+    "options": [
+     "Den är lätt att bära",
+     "Den smälter lätt",
+     "Den är hård och håller länge",
+     "Den är genomskinlig"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Granit är mycket hård och håller länge.",
+    "explanationJa": "{花崗岩|かこうがん}はとても{固|かた}く、{長|なが}もちするからです。"
    }
   ]
  },
  "conversation": {
   "scenarioSv": "Ni pratar om stenar och berg där ni bor.",
   "discussionPoints": [
-   "Vilka stenar och klippor finns där du bor?",
-   "Har du sett granit eller basalt någon gång? Var?",
-   "Varför tror du att man bygger gator och hus av granit?",
-   "Skulle du vilja ha en sten från naturen hemma? Vilken?"
+   "Vilka sorters sten finns där du kommer ifrån?",
+   "Har du sett granit någonstans i staden? Var?",
+   "Finns det vulkaner nära där du har bott? Hur märks de?",
+   "Vilken sten tycker du är vackrast, och varför?"
   ]
  },
  "standard": 2

@@ -1,11 +1,11 @@
 {
  "id": "m.handelser-och-sannolikheter",
- "contentVersion": 12,
- "updatedAt": "2026-12-13",
+ "contentVersion": 13,
+ "updatedAt": "2026-12-17",
  "titleSv": "Händelser och sannolikheter",
  "titleJa": "{事象|じしょう}と{確率|かくりつ}",
- "descriptionSv": "Lär dig vad en händelse och dess komplementhändelse är, hur man skriver sannolikheter i bråkform, decimalform och procent, och hur de stora talens lag förklarar relativ frekvens.",
- "descriptionJa": "{事象|じしょう}と{余事象|よじしょう}とは{何|なに}か、{確率|かくりつ}を{分数|ぶんすう}・{小数|しょうすう}・パーセントでどう{書|か}くかを{学|まな}び、{大数|たいすう}の{法則|ほうそく}で{相対度数|そうたいどすう}のしくみを{理解|りかい}します。",
+ "descriptionSv": "Lär dig räkna ut sannolikheten för en händelse och för motsatsen till den, och förklara hur ny information och många försök påverkar det man kan säga om chansen.",
+ "descriptionJa": "ある{事象|じしょう}とその{余事象|よじしょう}の{確率|かくりつ}を{計算|けいさん}し、{新|あたら}しい{情報|じょうほう}や{多|おお}くの{試行|しこう}が{確率|かくりつ}についての{判断|はんだん}にどう{影響|えいきょう}するかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A02-T04",
  "tags": [
   "matematik",
@@ -13,41 +13,25 @@
  ],
  "level": "B2",
  "prerequisites": [
-  "m.slumpforsok-och-utfall"
+  "m.linjara-transformationer"
  ],
  "related": [],
- "recommendedOrder": 3242,
+ "recommendedOrder": 3210.5099,
  "words": [
+  {
+   "senseId": "s.slumpgenerator.1",
+   "active": true
+  },
+  {
+   "senseId": "s.lika-sannolik.1",
+   "active": true
+  },
   {
    "senseId": "s.händelse.2",
    "active": true
   },
   {
-   "senseId": "s.sannolikhet.1",
-   "active": true
-  },
-  {
    "senseId": "s.komplementhändelse.1",
-   "active": false
-  },
-  {
-   "senseId": "s.inträffa.1",
-   "active": true
-  },
-  {
-   "senseId": "s.bråkform.1",
-   "active": true
-  },
-  {
-   "senseId": "s.decimalform.1",
-   "active": false
-  },
-  {
-   "senseId": "s.procent.1",
-   "active": true
-  },
-  {
-   "senseId": "s.andel.2",
    "active": true
   },
   {
@@ -63,128 +47,100 @@
    "active": true
   },
   {
-   "senseId": "s.risk.1",
-   "active": true
-  },
-  {
-   "senseId": "s.väderprognos.1",
-   "active": true
-  },
-  {
-   "senseId": "s.mynt.1",
-   "active": true
-  },
-  {
-   "senseId": "s.relativ-frekvens.1",
-   "active": false
-  },
-  {
    "senseId": "s.de-stora-talens-lag.1",
-   "active": false
+   "active": true
+  },
+  {
+   "senseId": "s.betingad-sannolikhet.1",
+   "active": true
+  },
+  {
+   "senseId": "s.träddiagram.1",
+   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Sjuttio procent risk för regn",
+  "titleSv": "Hur stor är chansen?",
   "paragraphs": [
-   "Väderprognosen i Kenjis mobil säger: ”70 % risk för regn”. Vad betyder det egentligen? Sannolikheten är ett tal mellan 0 och 1. Man kan skriva den i bråkform, i decimalform eller i procent. Här är sannolikheten 0,7.",
-   "Händelsen ”det regnar” är alltså ganska trolig. Komplementhändelsen är ”det regnar inte”. Den har sannolikheten 1 minus 0,7, alltså 0,3 eller 30 procent. Det är inte omöjligt att det blir sol, men det är mindre troligt.",
-   "Kenjis kollega Lina tar fram ett mynt. – När man singlar slant är chansen femtio-femtio, säger hon. Händelsen ”krona” har sannolikheten en halv. Att få tio krona i rad är däremot mycket osannolikt, men det kan inträffa.",
-   "Lina berättar att hon en gång singlade slant hundra gånger på en lektion. Andelen krona blev 46 procent. Det är den relativa frekvensen. Ju fler gånger man kastar, desto närmare 50 procent hamnar andelen oftast. Det kallas de stora talens lag.",
-   "Kenji tittar ut. Himlen är grå. Han tar med sig ett paraply. – Sjuttio procent är ganska mycket, säger han. På eftermiddagen skiner solen. Ibland händer det som är mindre troligt."
+   "Sannolikhetslära handlar om hur stor chansen är att något händer. När man kastar en vanlig tärning finns det sex utfall, och alla är lika sannolika. En händelse är ett eller flera av utfallen, till exempel ”jämnt tal”, som består av 2, 4 och 6. Sannolikheten för den händelsen är alltså 3/6, en halv.",
+   "Komplementhändelsen till ”sexa” är ”inte sexa”. Tillsammans har en händelse och dess komplementhändelse sannolikheten 1. Om sannolikheten för en sexa är 1/6, är sannolikheten att inte få en sexa 5/6.",
+   "I vardagen säger vi att något är troligt eller osannolikt. Att få tio sexor i rad är mycket osannolikt, men det kan hända. När två saker har samma chans säger man att det är femtio-femtio, som vid krona eller klave.",
+   "Om man kastar ett mynt tio gånger kan man få krona sju gånger. Men enligt de stora talens lag kommer andelen krona närmare och närmare 50 procent ju fler gånger man kastar. En slumpgenerator på en dator kan göra tusentals sådana försök på en sekund.",
+   "Ibland vet man redan något. Om man vet att tärningen visar ett jämnt tal, är den betingade sannolikheten för en sexa en tredjedel, inte en sjättedel. Försök med flera steg kan man rita i ett träddiagram, där varje gren visar ett utfall och dess sannolikhet."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur stor är risken för regn enligt prognosen?",
+    "promptSv": "Vilka utfall består händelsen ”jämnt tal” av?",
     "options": [
-     "70 procent",
-     "30 procent",
-     "50 procent",
-     "100 procent"
+     "2, 4 och 6",
+     "1, 3 och 5",
+     "5 och 6",
+     "Bara 6"
     ],
     "correctIndex": 0,
-    "explanationSv": "Väderprognosen i Kenjis mobil säger: ”70 % risk för regn”.",
-    "explanationJa": "70パーセントです。"
+    "explanationSv": "En händelse är ett eller flera av utfallen, till exempel ”jämnt tal”, som består av 2, 4 och 6.",
+    "explanationJa": "「{偶数|ぐうすう}が{出|で}る」という{事象|じしょう}は、2、4、6からなります。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "usage",
-    "promptSv": "Vad är komplementhändelsen till ”det regnar”?",
+    "focus": "detail",
+    "promptSv": "Hur stor är sannolikheten att inte få en sexa?",
     "options": [
-     "Det regnar mycket",
-     "Det snöar",
-     "Det regnar i morgon",
-     "Det regnar inte"
+     "5/6",
+     "1/6",
+     "1/2",
+     "1"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Komplementhändelsen är ”det regnar inte”.",
-    "explanationJa": "「{雨|あめ}が{降|ふ}らない」です。"
+    "correctIndex": 0,
+    "explanationSv": "Om sannolikheten för en sexa är 1/6, är sannolikheten att inte få en sexa 5/6.",
+    "explanationJa": "{余事象|よじしょう}の{確率|かくりつ}は 1 − 1/6 ＝ 5/6 です。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Hur stor blev andelen krona när Lina singlade slant hundra gånger?",
-    "options": [
-     "50 procent",
-     "70 procent",
-     "10 procent",
-     "46 procent"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Andelen krona blev 46 procent.",
-    "explanationJa": "46パーセントでした。"
+    "focus": "inference",
+    "statementSv": "Tio sexor i rad kan aldrig hända.",
+    "correct": false,
+    "explanationSv": "Att få tio sexor i rad är mycket osannolikt, men det kan hända.",
+    "explanationJa": "とても{起|お}こりにくいですが、{起|お}こる{可能性|かのうせい}はあります。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "usage",
-    "statementSv": "Enligt Lina är det omöjligt att få tio krona i rad.",
-    "correct": false,
-    "explanationSv": "Att få tio krona i rad är däremot mycket osannolikt, men det kan inträffa.",
-    "explanationJa": "{不可能|ふかのう}ではなく、ありそうもないだけです。"
+    "statementSv": "De stora talens lag säger att andelen krona kommer nära 50 procent efter många kast.",
+    "correct": true,
+    "explanationSv": "Men enligt de stora talens lag kommer andelen krona närmare och närmare 50 procent ju fler gånger man kastar.",
+    "explanationJa": "{投|な}げる{回数|かいすう}が{多|おお}いほど、{表|おもて}の{割合|わりあい}は50パーセントに{近|ちか}づきます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Det regnade på eftermiddagen.",
-    "correct": false,
-    "explanationSv": "På eftermiddagen skiner solen.",
-    "explanationJa": "{午後|ごご}は{晴|は}れました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Sannolikheten för komplementhändelsen är 1 minus sannolikheten för händelsen, så 70 % risk för regn ger 30 % chans för uppehåll.",
-    "source": "Kontrollräkning (ren matematik)",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "De stora talens lag gäller den relativa frekvensen i många försök, inte utfallet i ett enskilt försök.",
-    "source": "Nationalencyklopedin, uppslaget ”de stora talens lag”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Sannolikheten att få krona tio gånger i rad med ett vanligt mynt är 1/1 024.",
-    "source": "Kontrollräkning (ren matematik)",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "focus": "detail",
+    "promptSv": "Hur stor är sannolikheten för en sexa om man vet att tärningen visar ett jämnt tal?",
+    "options": [
+     "En sjättedel",
+     "En halv",
+     "En tredjedel",
+     "Noll"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Om man vet att tärningen visar ett jämnt tal, är den betingade sannolikheten för en sexa en tredjedel, inte en sjättedel.",
+    "explanationJa": "{偶数|ぐうすう}だとわかっていれば、6が{出|で}る{条件付|じょうけんつ}き{確率|かくりつ}は3{分|ぶん}の1です。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om väderprognoser, risker och chanser i vardagen.",
+  "scenarioSv": "Ni pratar om chans och sannolikhet i vardagen.",
   "discussionPoints": [
-   "Hur många procents risk för regn behövs för att du tar med paraply?",
-   "Nämn något som är troligt och något som är osannolikt i morgon.",
-   "När säger du att något är femtio-femtio?",
-   "Hur skriver man sannolikheter på japanska väderprognoser?"
+   "Vad är troligt och vad är osannolikt att du gör i helgen?",
+   "Har du någon gång varit med om något mycket osannolikt?",
+   "När har du sagt att chansen var femtio-femtio?",
+   "Varför tror du att många spelar på lotter, fast chansen att vinna är liten?"
   ]
  },
  "standard": 2

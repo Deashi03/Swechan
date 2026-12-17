@@ -1,7 +1,7 @@
 {
  "id": "m.bankkort-och-kontanter",
- "contentVersion": 6,
- "updatedAt": "2026-12-02",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-17",
  "titleSv": "Bankkort och kontanter",
  "titleJa": "カードと{現金|げんきん}",
  "descriptionSv": "Lär dig betala med kort och kontanter i Sverige, ta ut pengar och förstå vad som händer när kortet inte fungerar eller kontanter inte tas emot.",
@@ -11,12 +11,12 @@
   "handel",
   "pengar"
  ],
- "level": "A2",
+ "level": "B1",
  "prerequisites": [
-  "m.sedlar-och-mynt"
+  "m.paketombud-och-utlamning"
  ],
  "related": [],
- "recommendedOrder": 509,
+ "recommendedOrder": 500.6089,
  "words": [
   {
    "senseId": "s.bankkort.1",
@@ -52,30 +52,10 @@
   },
   {
    "senseId": "s.täckning.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.ta-ut-pengar.1",
-   "active": true
-  },
-  {
-   "senseId": "s.uttagsautomat.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kontantfri.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kontant.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ta-emot.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ta-betalt.1",
    "active": true
   }
  ],
@@ -83,11 +63,11 @@
   "titleSv": "Mamma i Sverige",
   "paragraphs": [
    "Aikos mamma hälsar på från Japan. Hon har med sig många kontanter, men i Sverige betalar de flesta med bankkort eller mobilen.",
-   "På ett kafé står det: ”Vi är kontantfria.” Man kan inte betala kontant, eftersom kaféet bara vill ta emot kort. ”Tar ni betalkort?” frågar mamma. Hon har ett japanskt kreditkort.",
-   "Hon håller kortet mot kortterminalen. Hennes kort är kontaktlöst. Men sedan nekar maskinen kortet. ”Knappa in din pinkod”, säger personalen.",
-   "Mamma har glömt sin pinkod. Aiko betalar i stället. ”Det kanske inte finns täckning på kortet”, säger Erik på skämt.",
-   "Nästa dag vill mamma ta ut pengar. Det tar lång tid att hitta en uttagsautomat. ”Förr fanns det en på varje gata”, säger Erik. Banken vill också ta betalt för uttaget.",
-   "”Och ge aldrig ditt kortnummer till någon i telefon”, säger Aiko. ”Inte här och inte i Japan.”"
+   "På ett kafé står det: ”Vi är kontantfria.” Man kan inte betala kontant, eftersom kaféet bara vill ta emot kort. – Tar ni betalkort? frågar mamma. Hon har ett japanskt kreditkort.",
+   "Hon håller kortet mot kortterminalen. Hennes kort är kontaktlöst. Men sedan nekar maskinen kortet. – Knappa in din pinkod, säger personalen.",
+   "Mamma har glömt sin pinkod. Aiko betalar i stället. – Det kanske inte finns täckning på kortet, säger Erik på skämt.",
+   "Nästa dag vill mamma ta ut pengar. Det tar lång tid att hitta en uttagsautomat. – Förr fanns det en på nästan varje gata, säger Erik.",
+   "– Och ge aldrig ditt kortnummer till någon i telefon, säger Aiko. Inte här och inte i Japan."
   ],
   "questions": [
    {
@@ -102,8 +82,8 @@
      "Bara mobilen"
     ],
     "correctIndex": 1,
-    "explanationSv": "Hon har med sig många kontanter.",
-    "explanationJa": "{現金|げんきん}をたくさん{持|も}っています。"
+    "explanationSv": "Hon har med sig många kontanter, men i Sverige betalar de flesta med bankkort eller mobilen.",
+    "explanationJa": "お{母|かあ}さんは{現金|げんきん}をたくさん{持|も}ってきました。"
    },
    {
     "kind": "truefalse",
@@ -112,22 +92,22 @@
     "statementSv": "Kaféet tar emot kontanter.",
     "correct": false,
     "explanationSv": "Man kan inte betala kontant, eftersom kaféet bara vill ta emot kort.",
-    "explanationJa": "{現金|げんきん}は{使|つか}えません。"
+    "explanationJa": "そのカフェはカードしか{受|う}け{付|つ}けないので、{現金|げんきん}は{使|つか}えません。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför kan mamma inte betala till slut?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att maskinen nekar kortet?",
     "options": [
-     "Hon har glömt sin pinkod",
-     "Kortet är trasigt",
-     "Hon har inga pengar",
-     "Kaféet är stängt"
+     "Den tar emot kortet utan kod.",
+     "Den ger mamma pengar.",
+     "Den skriver ut ett kvitto.",
+     "Den säger nej, och betalningen går inte igenom."
     ],
-    "correctIndex": 0,
-    "explanationSv": "Mamma har glömt sin pinkod.",
-    "explanationJa": "{暗証番号|あんしょうばんごう}を{忘|わす}れたからです。"
+    "correctIndex": 3,
+    "explanationSv": "Men sedan nekar maskinen kortet.",
+    "explanationJa": "「neka」は「{断|ことわ}る」という{意味|いみ}で、{機械|きかい}がカードを{受|う}け{付|つ}けず、{支払|しはら}いができません。"
    },
    {
     "kind": "choice",
@@ -142,7 +122,7 @@
     ],
     "correctIndex": 3,
     "explanationSv": "Det tar lång tid att hitta en uttagsautomat.",
-    "explanationJa": "ATMを{見|み}つけることです。"
+    "explanationJa": "{次|つぎ}の{日|ひ}、ATMを{見|み}つけるのに{時間|じかん}がかかります。"
    },
    {
     "kind": "truefalse",
@@ -150,8 +130,8 @@
     "focus": "inference",
     "statementSv": "Erik menar på allvar att det inte finns täckning på kortet.",
     "correct": false,
-    "explanationSv": "”Det kanske inte finns täckning på kortet”, säger Erik på skämt.",
-    "explanationJa": "{冗談|じょうだん}です。"
+    "explanationSv": "– Det kanske inte finns täckning på kortet, säger Erik på skämt.",
+    "explanationJa": "エリックは{冗談|じょうだん}を{言|い}っているだけで、{本気|ほんき}ではありません。"
    }
   ],
   "factSources": [

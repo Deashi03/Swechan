@@ -2,7 +2,7 @@
  * Hair, skin and grooming (0.19, backfill of Kläder & stil 336–342): hairstyles, hair products,
  * skincare, make-up, perfume, nails and shaving, visiting the hairdresser.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, waBob, waIn, waPulse, waShake, waSway, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, sparkle, waBob, waIn, waPulse, waShake, waSway, type Svg } from './kit';
 import { figure } from './figures';
 import { HL, T, bubble } from './people';
 import { ground } from './homeKit';
@@ -121,7 +121,7 @@ export const BEAUTY_MOTIFS: Record<string, Svg> = {
   'skön.träig': all(g('translate(44 80)', rect(-32, -14, 60, 28, '#a0673d', 4, C.ink, 2), ellipse(28, 0, 8, 14, '#d8a870', C.ink, 1.8), ellipse(28, 0, 4, 8, 'none', '#a0673d', 1), line('M-24 -6 L16 -6 M-20 4 L12 4', '#7a4a2a', 1)), scent(88, 60, 1, '#a0673d'), perfume(96, 96, 0.4, '#c8925a')),
   'skön.intensiv': all(perfume(30, 76, 0.9), scent(30, 44, 1.2, '#c87ab0'), path('M48 40 C60 30 70 40 82 30 M48 54 C60 44 70 54 84 44', 'none', '#c87ab0', 2.6), bust(96, 58, 14, '', capHair(96, 58, 14), { top: '#7ab0e8', face: face0(96, 58, 14, 'wow') }), path('M110 40 l4 -4 M110 50 l6 0', 'none', HL, 1.6)),
   'skön.hålla-i-sig': all(line('M10 96 L110 96', C.ink, 1.6), circle(20, 30, 8, C.yellow, C.ink, 1.2), path('M100 22 C92 24 92 36 100 38 C96 34 96 26 100 22 Z', C.yellow, C.ink, 1.2), arrow(30, 30, 88, 30, HL, 2), ...[22, 44, 66, 88].map((x) => scent(x, 88, 0.55, '#c87ab0'))),
-  'skön.överdriva': all(figure({ x: 34, top: '#c84a8a', hairStyle: 'long' }), perfume(60, 40, 0.5), ...[[70, 30, 10], [84, 26, 12], [92, 40, 11], [76, 44, 9], [100, 28, 8]].map(([x, y, r]) => circle(x!, y!, r!, 'rgba(232,168,200,0.45)', null)), bust(98, 86, 12, '', capHair(98, 86, 12), { top: '#7ad0a0', face: face0(98, 86, 12, 'sad') }), path('M84 80 l-4 -2 M84 86 l-5 0', 'none', HL, 1.4)),
+  'skön.överdriva': all(figure({ x: 34, top: '#c84a8a', hairStyle: 'long' }), perfume(60, 40, 0.5), moving('skon-overdriva', '0%{transform:translate(62px,38px) scale(.3) translate(-62px,-38px);opacity:.2}60%,100%{transform:translate(62px,38px) scale(1) translate(-62px,-38px);opacity:1}', { dur: 2.6 }, ...[[70, 30, 10], [84, 26, 12], [92, 40, 11], [76, 44, 9], [100, 28, 8]].map(([x, y, r]) => circle(x!, y!, r!, 'rgba(232,168,200,0.45)', null))), bust(98, 86, 12, '', capHair(98, 86, 12), { top: '#7ad0a0', face: face0(98, 86, 12, 'sad') }), path('M84 80 l-4 -2 M84 86 l-5 0', 'none', HL, 1.4)),
   'skön.parfymerad': all(soap(48, 76, 1.4, '#f6c0d8'), scent(48, 52, 0.7, '#e87ab0'), g('translate(96 40)', ...[0, 72, 144, 216, 288].map((a) => circle(Math.round(Math.cos(a * Math.PI / 180) * 6), Math.round(Math.sin(a * Math.PI / 180) * 6), 5, '#e85a8a', C.ink, 0.8)), circle(0, 0, 3, C.yellow, null))),
   'skön.doftfri': all(soap(52, 78, 1.4, C.white), g('translate(52 46)', scent(0, 4, 0.6, C.grey2), line('M-14 -24 L14 4', C.red, 2.4)), checkIcon(98, 30, 1.4)),
   'skön.doftljus': all(candle(56, 82, 1.8, '#e8d0f0'), scent(56, 38, 0.7, '#c8a8e8')),

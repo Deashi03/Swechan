@@ -1,56 +1,27 @@
 {
  "id": "m.digitala-konflikter",
- "contentVersion": 8,
- "updatedAt": "2026-12-13",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-17",
  "titleSv": "Digitala konflikter",
  "titleJa": "ネット{上|じょう}のトラブル",
  "descriptionSv": "Lär dig prata om bråk och elakheter på nätet: vad som händer när en konflikt växer, och vad du kan göra för att stoppa den eller skydda dig.",
  "descriptionJa": "ネット{上|じょう}のけんかや{嫌|いや}がらせについて{話|はな}せるようになります。{争|あらそ}いが{大|おお}きくなると{何|なに}が{起|お}こるか、そしてそれを{止|と}めたり{自分|じぶん}を{守|まも}ったりするために{何|なに}ができるかを{学|まな}びます。",
  "categoryId": "R03-A06-T03",
  "tags": [
+  "vardag",
   "sociala medier",
-  "medier",
-  "internet",
   "konflikter"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
-  "m.hashtaggar-och-trender"
+  "m.influencers-och-publik"
  ],
  "related": [],
- "recommendedOrder": 1826,
+ "recommendedOrder": 1800.6062,
  "words": [
-  {
-   "senseId": "s.näthat.1",
-   "active": true
-  },
-  {
-   "senseId": "s.nätmobbning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.nättroll.1",
-   "active": true
-  },
-  {
-   "senseId": "s.provocera.1",
-   "active": true
-  },
   {
    "senseId": "s.påhopp.1",
    "active": true
-  },
-  {
-   "senseId": "s.ta-illa-upp.1",
-   "active": true
-  },
-  {
-   "senseId": "s.i-affekt.1",
-   "active": true
-  },
-  {
-   "senseId": "s.eskalera.1",
-   "active": false
   },
   {
    "senseId": "s.drev.1",
@@ -61,35 +32,39 @@
    "active": true
   },
   {
-   "senseId": "s.skärmdump.1",
-   "active": true
-  },
-  {
-   "senseId": "s.anonym.1",
-   "active": true
-  },
-  {
-   "senseId": "s.blockera.1",
-   "active": true
-  },
-  {
    "senseId": "s.rapportera.3",
    "active": true
   },
   {
    "senseId": "s.moderator.1",
-   "active": false
+   "active": true
   },
   {
-   "senseId": "s.tänka-sig-för.1",
+   "senseId": "s.gilla.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kommentar.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kommentera.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kommentarsfält.1",
+   "active": true
+  },
+  {
+   "senseId": "s.flöde.1",
    "active": true
   }
  ],
  "reading": {
   "titleSv": "När bråket flyttade till nätet",
   "paragraphs": [
-   "Emma är femton år och lade ut ett videoklipp där hon sjunger. De flesta kommentarerna var snälla. Men ett nättroll med ett anonymt konto skrev att hon sjöng ”som en katt”. Nättrollet ville bara provocera.",
-   "Emma tog illa upp. Hennes bästa vän Sofia blev arg och svarade i affekt med ett personligt påhopp mot nättrollet. Då eskalerade bråket. Fler och fler skrev elaka kommentarer, och efter två dagar hade det blivit ett drev.",
+   "Emma är femton år och lade ut ett videoklipp där hon sjunger. Klippet syntes i många flöden, och hundratals personer gillade det. De flesta som kommenterade var snälla. Men ett nättroll med ett anonymt konto skrev att hon sjöng ”som en katt”. Nättrollet ville bara provocera.",
+   "Emma tog illa upp. Hennes bästa vän Sofia blev arg och svarade utan att tänka, med ett personligt påhopp mot nättrollet. Då eskalerade bråket. Fler och fler skrev elaka kommentarer, och snart var kommentarsfältet fullt. Efter två dagar hade det blivit ett drev.",
    "Det värsta var att en kille i klassen tog en skärmdump av ett privat meddelande från Emma och lade ut den. Han hängde ut henne inför hela skolan.",
    "Emma blockerade killen och nättrollet. Hon rapporterade också kommentarerna, och en moderator tog bort dem. Hennes föräldrar pratade med skolan, och rektorn sa att det var nätmobbning.",
    "Nu pratar klassen om näthat på lektionerna. – Man måste tänka sig för innan man skriver något, säger Sofia. Jag gjorde det värre när jag svarade."
@@ -108,22 +83,22 @@
     ],
     "correctIndex": 0,
     "explanationSv": "Men ett nättroll med ett anonymt konto skrev att hon sjöng ”som en katt”.",
-    "explanationJa": "「{猫|ねこ}みたいに{歌|うた}う」と{書|か}きました。"
+    "explanationJa": "{匿名|とくめい}のアカウントの{荒|あ}らしが、「{猫|ねこ}みたいに{歌|うた}う」と{書|か}きました。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför eskalerade bråket?",
     "options": [
-     "Emma raderade sin film",
-     "Rektorn skrev en kommentar",
-     "Nättrollet bad om ursäkt",
-     "Sofia svarade med ett påhopp"
+     "Emma tog bort sin film.",
+     "Rektorn skrev en kommentar.",
+     "Nättrollet bad om ursäkt.",
+     "Sofia svarade med ett påhopp."
     ],
     "correctIndex": 3,
-    "explanationSv": "… svarade i affekt med ett personligt påhopp mot nättrollet. Då eskalerade bråket.",
-    "explanationJa": "ソフィアが{個人攻撃|こじんこうげき}で{言|い}い{返|かえ}したからです。"
+    "explanationSv": "Då eskalerade bråket.",
+    "explanationJa": "ソフィアが{考|かんが}えずに{個人攻撃|こじんこうげき}で{言|い}い{返|かえ}したので、けんかが{大|おお}きくなりました。"
    },
    {
     "kind": "choice",
@@ -131,14 +106,14 @@
     "focus": "usage",
     "promptSv": "Vad betyder det att killen hängde ut Emma?",
     "options": [
-     "Han hjälpte henne",
-     "Han bjöd in henne till en fest",
-     "Han ringde till hennes föräldrar",
-     "Han visade hennes privata meddelande för många"
+     "Han hjälpte henne.",
+     "Han bjöd in henne till en fest.",
+     "Han ringde till hennes föräldrar.",
+     "Han visade hennes privata meddelande för många."
     ],
     "correctIndex": 3,
-    "explanationSv": "… tog en skärmdump av ett privat meddelande från Emma och lade ut den. Han hängde ut henne inför hela skolan.",
-    "explanationJa": "{彼女|かのじょ}のプライベートなメッセージを{大勢|おおぜい}にさらしたという{意味|いみ}です。"
+    "explanationSv": "Han hängde ut henne inför hela skolan.",
+    "explanationJa": "{彼女|かのじょ}のプライベートなメッセージを、{学校|がっこう}{中|じゅう}にさらしたという{意味|いみ}です。"
    },
    {
     "kind": "truefalse",
@@ -147,7 +122,7 @@
     "statementSv": "En moderator tog bort de elaka kommentarerna.",
     "correct": true,
     "explanationSv": "Hon rapporterade också kommentarerna, och en moderator tog bort dem.",
-    "explanationJa": "モデレーターがコメントを{削除|さくじょ}しました。"
+    "explanationJa": "エマが{通報|つうほう}し、モデレーターがコメントを{削除|さくじょ}しました。"
    },
    {
     "kind": "truefalse",
@@ -156,7 +131,7 @@
     "statementSv": "Sofia tycker att hon gjorde rätt när hon svarade nättrollet.",
     "correct": false,
     "explanationSv": "Jag gjorde det värre när jag svarade.",
-    "explanationJa": "{返事|へんじ}をしたことで{事態|じたい}を{悪|わる}くしたと{思|おも}っています。"
+    "explanationJa": "ソフィアは、{返事|へんじ}をしたことで{事態|じたい}を{悪|わる}くしたと{思|おも}っています。"
    }
   ]
  },
@@ -166,7 +141,7 @@
    "Har du sett ett drev eller ett nättroll på nätet? Vad hände?",
    "Varför tror du att människor skriver elaka saker när de är anonyma?",
    "Vad ska man göra om någon blir uthängd på nätet?",
-   "Är det bättre att svara eller att blockera?"
+   "Läser du kommentarsfälten under nyheter? Varför eller varför inte?"
   ]
  },
  "standard": 2

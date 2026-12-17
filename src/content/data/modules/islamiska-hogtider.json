@@ -1,11 +1,11 @@
 {
  "id": "m.islamiska-hogtider",
- "contentVersion": 7,
- "updatedAt": "2026-12-09",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-17",
  "titleSv": "Islamiska högtider",
- "titleJa": "イスラム{教|きょう}の{祭日|さいじつ}",
- "descriptionSv": "Lär dig hur den muslimska månkalendern fungerar och hur muslimer firar ramadan, eid al-fitr och offerfesten, med en familj i Sverige som exempel.",
- "descriptionJa": "イスラム{教|きょう}の{太陰暦|たいいんれき}がどのような{仕組|しく}みか、そしてムスリムがラマダン、イード・アル＝フィトル、{犠牲祭|ぎせいさい}をどのように{過|す}ごすかを、スウェーデンのある{家族|かぞく}を{例|れい}に{学|まな}びます。",
+ "titleJa": "イスラム{教|きょう}の{祝祭日|しゅくさいじつ}",
+ "descriptionSv": "Lär dig berätta om ramadan, eid al-fitr, hajj och offerfesten.",
+ "descriptionJa": "ラマダン、イード・アル＝フィトル、ハッジ、{犠牲祭|ぎせいさい}について{話|はな}せるようになります。",
  "categoryId": "R04-A03-T03",
  "tags": [
   "historia",
@@ -17,30 +17,10 @@
   "m.moskeer-och-religiosa-praktiker"
  ],
  "related": [],
- "recommendedOrder": 2125,
+ "recommendedOrder": 2100.5269,
  "words": [
   {
-   "senseId": "s.månkalender.1",
-   "active": false
-  },
-  {
-   "senseId": "s.nymåne.1",
-   "active": false
-  },
-  {
-   "senseId": "s.fasta-verb.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ramadan.1",
-   "active": true
-  },
-  {
    "senseId": "s.soluppgång.1",
-   "active": true
-  },
-  {
-   "senseId": "s.solnedgång.1",
    "active": true
   },
   {
@@ -53,14 +33,10 @@
   },
   {
    "senseId": "s.lykta.1",
-   "active": false
-  },
-  {
-   "senseId": "s.välgörenhet.1",
    "active": true
   },
   {
-   "senseId": "s.gratulera.1",
+   "senseId": "s.välgörenhet.1",
    "active": true
   },
   {
@@ -72,32 +48,32 @@
    "active": true
   },
   {
-   "senseId": "s.pilgrim.1",
+   "senseId": "s.offerfest.1",
    "active": true
   },
   {
-   "senseId": "s.vallfärd.1",
-   "active": false
+   "senseId": "s.vetenskapsman.1",
+   "active": true
   },
   {
-   "senseId": "s.offerfest.1",
+   "senseId": "s.astronomi.1",
    "active": true
   }
  ],
  "reading": {
   "titleSv": "Högtider under året",
   "paragraphs": [
-   "Den muslimska kalendern är en månkalender. En ny månad börjar när man ser nymånen. Därför kommer högtiderna ungefär elva dagar tidigare varje år.",
+   "Den muslimska kalendern är en månkalender. En ny månad börjar när man ser nymånen. Därför kommer högtiderna ungefär elva dagar tidigare varje år. För att veta när månaderna börjar behövdes kunskap i astronomi, och redan på medeltiden studerade många muslimska vetenskapsmän himlen.",
    "Den viktigaste månaden är ramadan. Då fastar vuxna muslimer från en stund före soluppgången till solnedgången. Man äter och dricker ingenting på dagen. Barn, gamla och sjuka behöver inte fasta. När ramadan kommer på sommaren blir dagarna mycket långa i Sverige.",
    "När solen har gått ner är det dags för iftar. Leila och hennes familj börjar med en dadel och ett glas vatten, och sedan äter de tillsammans. I fönstret hänger de upp lyktor. Under ramadan är det också vanligt att ge pengar till välgörenhet.",
    "När ramadan är slut firar man eid al-fitr. Leila tar på sig sina finaste kläder, och familjen går till moskén. Sedan besöker de släkt och vänner. Barnen får presenter och pengar, och alla gratulerar varandra.",
-   "Ungefär två månader senare är det dags för hajj. Leilas morfar Omar gör en vallfärd till Mecka tillsammans med nästan två miljoner andra pilgrimer. Samtidigt firar muslimer i hela världen offerfesten. Många slaktar ett djur och delar köttet med släkt, vänner och fattiga."
+   "Ungefär två månader senare är det dags för hajj. Leilas morfar Omar reser till Mecka tillsammans med mer än en och en halv miljon andra pilgrimer. Samtidigt firar muslimer i hela världen offerfesten. Många slaktar ett djur och delar köttet med släkt, vänner och fattiga."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför kommer de muslimska högtiderna tidigare varje år?",
     "options": [
      "Kalendern följer solen",
@@ -106,8 +82,8 @@
      "Kalendern följer månen"
     ],
     "correctIndex": 3,
-    "explanationSv": "Den muslimska kalendern är en månkalender. … Därför kommer högtiderna ungefär elva dagar tidigare varje år.",
-    "explanationJa": "{太陰暦|たいいんれき}だからです。"
+    "explanationSv": "Den muslimska kalendern är en månkalender.",
+    "explanationJa": "イスラム{暦|れき}は{月|つき}の{満|み}ち{欠|か}けに{従|したが}う{暦|こよみ}なので、{祝日|しゅくじつ}は{毎年|まいとし}{約|やく}11{日|にち}{早|はや}くなります。"
    },
    {
     "kind": "choice",
@@ -122,22 +98,22 @@
     ],
     "correctIndex": 3,
     "explanationSv": "Barn, gamla och sjuka behöver inte fasta.",
-    "explanationJa": "{子|こ}ども、お{年寄|としよ}り、{病気|びょうき}の{人|ひと}です。"
+    "explanationJa": "{子|こ}ども、お{年寄|としよ}り、{病気|びょうき}の{人|ひと}は{断食|だんじき}しなくてもかまいません。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad äter Leilas familj först vid iftar?",
+    "focus": "usage",
+    "promptSv": "Vad behövdes kunskap i astronomi till?",
     "options": [
-     "En dadel",
-     "En stor tårta",
-     "Kött",
-     "Ingenting"
+     "Att laga mat",
+     "Att bygga moskéer",
+     "Att räkna pengar",
+     "Att veta när månaderna börjar"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Leila och hennes familj börjar med en dadel och ett glas vatten …",
-    "explanationJa": "デーツです。"
+    "correctIndex": 3,
+    "explanationSv": "För att veta när månaderna börjar behövdes kunskap i astronomi, och redan på medeltiden studerade många muslimska vetenskapsmän himlen.",
+    "explanationJa": "{月|つき}がいつ{始|はじ}まるかを{知|し}るために、{天文学|てんもんがく}の{知識|ちしき}が{必要|ひつよう}でした。"
    },
    {
     "kind": "truefalse",
@@ -146,7 +122,7 @@
     "statementSv": "Eid al-fitr firas när ramadan är slut.",
     "correct": true,
     "explanationSv": "När ramadan är slut firar man eid al-fitr.",
-    "explanationJa": "ラマダンが{終|お}わると、イード・アル＝フィトルを{祝|いわ}います。"
+    "explanationJa": "イード・アル＝フィトルは、ラマダンが{終|お}わったときに{祝|いわ}います。"
    },
    {
     "kind": "truefalse",
@@ -155,50 +131,44 @@
     "statementSv": "Bara de som gör hajj firar offerfesten.",
     "correct": false,
     "explanationSv": "Samtidigt firar muslimer i hela världen offerfesten.",
-    "explanationJa": "{世界中|せかいじゅう}のムスリムが{犠牲祭|ぎせいさい}を{祝|いわ}います。"
+    "explanationJa": "{犠牲祭|ぎせいさい}は、{世界中|せかいじゅう}のムスリムが{祝|いわ}います。"
    }
   ],
   "factSources": [
    {
     "text": "Den islamiska kalendern är en månkalender med omkring 354 dagar. Månaderna börjar när nymånen syns, och högtiderna förskjuts därför cirka elva dagar per år.",
     "source": "Nationalencyklopedin, uppslagsordet islamisk tideräkning",
-    "checked": "2026-12-03",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    },
    {
-    "text": "Under ramadan, den nionde månaden, fastar vuxna friska muslimer från gryning till solnedgång. Barn, sjuka, gamla och resande är undantagna.",
+    "text": "Under ramadan, den nionde månaden, fastar vuxna friska muslimer från gryning till solnedgång. Barn, sjuka och gamla är undantagna. Enligt traditionen bröt Muhammed fastan med dadlar och vatten.",
     "source": "Nationalencyklopedin, uppslagsordet ramadan",
-    "checked": "2026-12-03",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    },
    {
-    "text": "Enligt traditionen bröt Muhammed fastan med dadlar och vatten.",
-    "source": "Nationalencyklopedin, uppslagsordet ramadan",
-    "checked": "2026-12-03",
+    "text": "Astronomin blomstrade i den islamiska världen under medeltiden, bland annat för att bestämma böneriktning, bönetider och månadernas början.",
+    "source": "Nationalencyklopedin, uppslagsordet astronomi (historik)",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    },
    {
     "text": "Hajj äger rum i den tolfte månaden. Offerfesten (id al-adha) firas från den tionde dagen i samma månad till minne av Abrahams offer.",
     "source": "Nationalencyklopedin, uppslagsorden hajj och id al-adha",
-    "checked": "2026-12-03",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    },
    {
-    "text": "Omkring 1,7–2 miljoner pilgrimer deltar varje år i hajj.",
-    "source": "Saudiarabiens statistikmyndighet (GASTAT), hajjstatistik 2019–2025",
-    "checked": "2026-12-03",
+    "text": "Omkring 1,7–1,8 miljoner pilgrimer har deltagit i hajj de senaste åren.",
+    "source": "Saudiarabiens statistikmyndighet (GASTAT), hajjstatistik",
+    "checked": "2026-12-16",
     "recheck": "årligen"
    },
    {
-    "text": "Japan använde en lunisolär kalender fram till kalenderreformen 1872 (Meiji 5).",
-    "source": "Nationalencyklopedin, uppslagsordet kalender",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
     "text": "Leila och hennes familj är påhittade personer.",
-    "source": "Påhittad scen i lästexten",
-    "checked": "2026-12-03",
+    "source": "påhittad scen",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    }
   ]

@@ -1,62 +1,34 @@
 {
  "id": "m.bildredigering",
- "contentVersion": 9,
- "updatedAt": "2026-12-13",
+ "contentVersion": 10,
+ "updatedAt": "2026-12-17",
  "titleSv": "Bildredigering",
  "titleJa": "{画像|がぞう}{編集|へんしゅう}",
- "descriptionSv": "Hur man gör en bild bättre i datorn eller mobilen, från att räta upp och beskära till att ändra ljus och färger, och hur man gjorde förr, när bilderna framkallades i ett mörkrum.",
- "descriptionJa": "パソコンやスマートフォンで{写真|しゃしん}をよりよくする{方法|ほうほう}を{学|まな}びます。{傾|かたむ}きを{直|なお}したりトリミングしたりすることから、{明|あか}るさや{色|いろ}を{変|か}えることまで、そして{暗室|あんしつ}で{写真|しゃしん}を{現像|げんしょう}していた{昔|むかし}のやり{方|かた}についても{学|まな}びます。",
+ "descriptionSv": "Lär dig berätta hur du tar och redigerar en bild, och hur man gjorde förr, när bilderna framkallades i ett mörkrum.",
+ "descriptionJa": "{写真|しゃしん}の{撮|と}り{方|かた}と{編集|へんしゅう}のしかた、そして{暗室|あんしつ}で{写真|しゃしん}を{現像|げんしょう}していた{昔|むかし}のやり{方|かた}について{話|はな}せるようになります。",
  "categoryId": "R08-A03-T04",
  "tags": [
+  "fritid",
   "fotografi",
-  "bildredigering",
   "dator"
  ],
  "level": "B1",
  "prerequisites": [
-  "m.ljussattning"
+  "m.kamerans-delar"
  ],
  "related": [],
- "recommendedOrder": 4546,
+ "recommendedOrder": 4510.5242,
  "words": [
   {
-   "senseId": "s.redigera.1",
+   "senseId": "s.på-bredden.1",
    "active": true
   },
   {
-   "senseId": "s.beskära.1",
+   "senseId": "s.underifrån.1",
    "active": true
   },
   {
-   "senseId": "s.ljusstyrka.1",
-   "active": true
-  },
-  {
-   "senseId": "s.filter.2",
-   "active": true
-  },
-  {
-   "senseId": "s.retuschera.1",
-   "active": false
-  },
-  {
-   "senseId": "s.ångra.2",
-   "active": true
-  },
-  {
-   "senseId": "s.reglage.1",
-   "active": false
-  },
-  {
-   "senseId": "s.justera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.radera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.skriva-ut.2",
+   "senseId": "s.zooma-ut.1",
    "active": true
   },
   {
@@ -82,16 +54,20 @@
   {
    "senseId": "s.mörkrum.1",
    "active": true
+  },
+  {
+   "senseId": "s.naturfotografi.1",
+   "active": true
   }
  ],
  "reading": {
   "titleSv": "Gamla och nya bilder",
   "paragraphs": [
-   "Yuki har varit i Abisko och tagit hundratals bilder. Nu sitter hon vid datorn med ett program för bildredigering. Hennes granne Per, som är 78 år, tittar nyfiket på.",
-   "Först ska Yuki räta upp horisonten, som lutar lite. Sedan beskär hon bilden så att en turist i kanten försvinner. Med olika reglage justerar hon ljusstyrkan och mättnaden. – Inte för mycket, säger hon. Annars ser färgerna konstiga ut.",
-   "Per berättar att han fotograferade mycket på sextiotalet. – Då fanns det inga program. Jag framkallade filmen själv i ett mörkrum i källaren. Allt var svartvitt, och det tog en hel kväll att göra några bilder.",
-   "Yuki visar hur man kan lägga ett filter på en bild eller retuschera bort en fläck. Om något blir fel kan hon bara ångra det. – Det kunde jag aldrig, skrattar Per. I mörkrummet fanns ingen knapp för det.",
-   "Till sist raderar Yuki alla bilder som är suddiga. När hon har redigerat färdigt vill hon skriva ut de bästa och sätta upp dem på väggen. Per vill gärna ha en, men i svartvitt, förstås."
+   "Yuki har varit i Abisko och tagit hundratals bilder. Hon tycker mest om naturfotografi: fjäll, sjöar och djur. Nu sitter hon vid datorn med ett program för bildredigering. Hennes granne Per, som är 78 år, tittar nyfiket på.",
+   "Bilderna av fjällen har hon tagit på bredden, så att hela landskapet kommer med. En bild av en stor björk har hon tagit underifrån, och då ser trädet mycket högt ut. På en annan bild glömde hon att zooma ut, så toppen av berget saknas.",
+   "Först ska Yuki räta upp horisonten, som lutar lite. Sedan höjer hon mättnaden lite. – Inte för mycket, säger hon. Annars ser färgerna konstiga ut.",
+   "Per berättar att han tog många bilder på sextiotalet. – Då fanns det inga program. Jag framkallade filmen själv i ett mörkrum i källaren. Allt var svartvitt, och det tog en hel kväll att göra några bilder.",
+   "Till sist vill Yuki skriva ut de bästa bilderna och sätta upp dem på väggen. Per vill gärna ha en, men i svartvitt, förstås."
   ],
   "questions": [
    {
@@ -112,17 +88,17 @@
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför beskär Yuki bilden?",
+    "focus": "usage",
+    "promptSv": "Varför har Yuki tagit bilderna av fjällen på bredden?",
     "options": [
-     "För att en turist i kanten ska försvinna",
-     "För att den är för mörk",
-     "För att horisonten lutar",
-     "För att Per vill det"
+     "Så att trädet ser högt ut",
+     "Så att färgerna blir starkare",
+     "Så att bilden blir svartvit",
+     "Så att hela landskapet kommer med"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Sedan beskär hon bilden så att en turist i kanten försvinner.",
-    "explanationJa": "{端|はし}に{写|うつ}っている{観光客|かんこうきゃく}を{消|け}すためです。"
+    "correctIndex": 3,
+    "explanationSv": "Bilderna av fjällen har hon tagit på bredden, så att hela landskapet kommer med.",
+    "explanationJa": "{風景|ふうけい}{全体|ぜんたい}が{入|はい}るように、{横|よこ}{向|む}きで{撮|と}りました。"
    },
    {
     "kind": "choice",
@@ -130,10 +106,10 @@
     "focus": "detail",
     "promptSv": "Vad gjorde Per i mörkrummet?",
     "options": [
-     "Han redigerade på datorn",
-     "Han framkallade filmen",
-     "Han skrev ut bilder från mobilen",
-     "Han raderade bilder"
+     "Han redigerade på datorn.",
+     "Han framkallade filmen.",
+     "Han skrev ut bilder från mobilen.",
+     "Han tog bilder av fjällen."
     ],
     "correctIndex": 1,
     "explanationSv": "Jag framkallade filmen själv i ett mörkrum i källaren.",
@@ -142,11 +118,11 @@
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Per kunde ångra sina fel i mörkrummet.",
+    "focus": "inference",
+    "statementSv": "Hela berget syns på en av bilderna där Yuki inte zoomade ut.",
     "correct": false,
-    "explanationSv": "– Det kunde jag aldrig, skrattar Per. I mörkrummet fanns ingen knapp för det.",
-    "explanationJa": "{暗室|あんしつ}では{取|と}り{消|け}すことはできませんでした。"
+    "explanationSv": "På en annan bild glömde hon att zooma ut, så toppen av berget saknas.",
+    "explanationJa": "ズームアウトし{忘|わす}れたので、{山|やま}の{頂上|ちょうじょう}が{写|うつ}っていません。"
    },
    {
     "kind": "truefalse",
@@ -160,10 +136,10 @@
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att redigera bilder.",
+  "scenarioSv": "Ni pratar om att ta och redigera bilder.",
   "discussionPoints": [
    "Brukar du redigera dina bilder innan du visar dem för andra?",
-   "Vad tycker du om filter i sociala medier?",
+   "Tar du oftast bilder på bredden eller på höjden?",
    "Har du sett någon framkalla bilder i ett mörkrum?",
    "Tycker du om svartvita bilder? Varför eller varför inte?"
   ]

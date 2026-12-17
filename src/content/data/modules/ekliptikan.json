@@ -1,25 +1,29 @@
 {
  "id": "m.ekliptikan",
- "contentVersion": 8,
- "updatedAt": "2026-12-13",
- "titleSv": "Ekliptikan",
- "titleJa": "{黄道|こうどう}",
- "descriptionSv": "Lär dig beskriva solens skenbara väg över himlen och de viktigaste punkterna på himmelssfären, och förklara skillnaden mellan astronomi och astrologi.",
- "descriptionJa": "{空|そら}を{通|とお}る{太陽|たいよう}の{見|み}かけの{道|みち}と、{天球|てんきゅう}の{大切|たいせつ}な{点|てん}について{説明|せつめい}できるようになります。{天文学|てんもんがく}と{占星術|せんせいじゅつ}の{違|ちが}いも{説明|せつめい}できます。",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Ekliptikan och himmelssfären",
+ "titleJa": "{黄道|こうどう}と{天球|てんきゅう}",
+ "descriptionSv": "Lär dig beskriva var saker finns på himlen och förklara skillnaden mellan olika världsbilder och mellan astronomi och astrologi.",
+ "descriptionJa": "{空|そら}のどこに{何|なに}があるかを{言|い}い{表|あらわ}し、いろいろな{世界観|せかいかん}の{違|ちが}いや、{天文学|てんもんがく}と{占星術|せんせいじゅつ}の{違|ちが}いを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A06-T02",
  "tags": [
   "astronomi",
-  "himlens rörelser"
+  "himlen"
  ],
- "level": "B2",
+ "level": "C1",
  "prerequisites": [
   "m.planeternas-banor"
  ],
  "related": [],
- "recommendedOrder": 3626,
+ "recommendedOrder": 3610.6455,
  "words": [
   {
-   "senseId": "s.astronomi.1",
+   "senseId": "s.geocentrisk.1",
+   "active": true
+  },
+  {
+   "senseId": "s.heliocentrisk.1",
    "active": true
   },
   {
@@ -31,12 +35,8 @@
    "active": true
   },
   {
-   "senseId": "s.stjärnbild.1",
-   "active": true
-  },
-  {
    "senseId": "s.himmelssfär.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.zenit.1",
@@ -44,7 +44,7 @@
   },
   {
    "senseId": "s.himmelspol.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.vårdagjämning.1",
@@ -57,144 +57,98 @@
   {
    "senseId": "s.ekliptika.1",
    "active": true
-  },
-  {
-   "senseId": "s.skenbar.1",
-   "active": false
-  },
-  {
-   "senseId": "s.lutning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.grad.2",
-   "active": false
-  },
-  {
-   "senseId": "s.vårpunkt.1",
-   "active": false
-  },
-  {
-   "senseId": "s.djurkrets.1",
-   "active": true
-  },
-  {
-   "senseId": "s.stjärntecken.1",
-   "active": true
-  },
-  {
-   "senseId": "s.passera.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Solens väg bland stjärnorna",
+  "titleSv": "Kartan över himlen",
   "paragraphs": [
-   "Förr trodde man att stjärnorna satt på insidan av en stor kula runt jorden. Astronomer använder fortfarande den bilden, himmelssfären, för att beskriva var saker finns på himlen. Punkten rakt ovanför oss heter zenit. Över jordens nordpol ligger norra himmelspolen, nära Polstjärnan, och över ekvatorn går himmelsekvatorn.",
-   "Under ett år ser solen ut att vandra ett varv runt himmelssfären. Den vägen kallas ekliptikan. Rörelsen är skenbar: det är egentligen jorden som går runt solen, och därför ser vi solen mot olika stjärnor under året.",
-   "Eftersom jordaxeln lutar ligger ekliptikan snett mot himmelsekvatorn. Lutningen är drygt 23 grader. De två linjerna korsar varandra på två ställen. Den ena punkten kallas vårpunkten, och där står solen vid vårdagjämningen.",
-   "Längs ekliptikan ligger djurkretsen, ett band av stjärnbilder som solen, månen och planeterna passerar. En skolklass är på ett planetarium, och Hiro frågar om sitt stjärntecken. – Jag är född i början av december. Vilket tecken är jag enligt mitt horoskop? Guiden svarar och visar sedan att solen den tiden på året egentligen står i en helt annan stjärnbild.",
-   "Det beror på att jordaxeln mycket långsamt ändrar riktning. Stjärntecknen bestämdes för ungefär 2 000 år sedan, och sedan dess har vårpunkten flyttat sig nästan en hel stjärnbild. – Astrologi och astronomi är alltså inte samma sak, säger guiden. Astronomi är en vetenskap, men astrologi är det inte."
+   "Förr trodde man att stjärnorna satt på insidan av en stor kula runt jorden. I dag vet vi att det inte är så, men astronomer använder fortfarande den bilden, himmelssfären, för att beskriva var saker finns på himlen. Punkten rakt ovanför den som tittar kallas zenit.",
+   "Om man förlänger jordaxeln ut i rymden träffar den himmelssfären i två punkter, himmelspolerna. Eftersom jorden snurrar ser alla stjärnor ut att gå i cirklar runt himmelspolen under natten. Mitt emellan himmelspolerna ligger himmelsekvatorn, rakt ovanför jordens ekvator.",
+   "Under ett år ser solen ut att gå längs en bestämd väg bland stjärnorna. Den vägen kallas ekliptikan. Den lutar drygt 23 grader mot himmelsekvatorn, eftersom jordaxeln lutar. Två gånger om året korsar solen himmelsekvatorn. Den ena gången är vid vårdagjämningen i mars, när dag och natt är ungefär lika långa över hela jorden. Planeterna och månen syns också alltid nära ekliptikan.",
+   "Länge trodde de flesta på en geocentrisk världsbild, där jorden låg i mitten och solen och planeterna gick runt den. Det stämde med det man såg varje dag. År 1543 beskrev Kopernikus en heliocentrisk världsbild med solen i mitten, och senare hittade Galileo stöd för den i sitt teleskop.",
+   "Förr hörde astronomin ihop med astrologi, tron att stjärnorna och planeterna påverkar människors liv. I dag är de helt skilda: astronomi är en vetenskap, och astrologi är en tro. Ändå läser många sitt horoskop i tidningen eller i mobilen."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "detail",
-    "promptSv": "Vad heter punkten rakt ovanför oss på himlen?",
+    "focus": "usage",
+    "promptSv": "Vad kallas punkten rakt ovanför den som tittar?",
     "options": [
-     "Zenit",
-     "Vårpunkten",
      "Himmelspolen",
-     "Ekliptikan"
+     "Ekliptikan",
+     "Zenit",
+     "Himmelsekvatorn"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Punkten rakt ovanför oss heter zenit.",
-    "explanationJa": "{私|わたし}たちの{真上|まうえ}の{点|てん}は{天頂|てんちょう}です。"
+    "correctIndex": 2,
+    "explanationSv": "Punkten rakt ovanför den som tittar kallas zenit.",
+    "explanationJa": "{見|み}ている{人|ひと}の{真上|まうえ}の{点|てん}は「zenit（{天頂|てんちょう}）」です。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad är ekliptikan?",
-    "options": [
-     "Den väg som solen ser ut att gå över himlen under ett år",
-     "En cirkel rakt ovanför jordens ekvator",
-     "Ett band av tolv planeter",
-     "Punkten där solen står vid vårdagjämningen"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Under ett år ser solen ut att vandra ett varv runt himmelssfären. Den vägen kallas ekliptikan.",
-    "explanationJa": "{黄道|こうどう}は、{一年|いちねん}の{間|あいだ}に{太陽|たいよう}が{空|そら}を{通|とお}るように{見|み}える{道|みち}です。"
+    "statementSv": "Stjärnorna ser ut att gå i cirklar runt himmelspolen.",
+    "correct": true,
+    "explanationSv": "Eftersom jorden snurrar ser alla stjärnor ut att gå i cirklar runt himmelspolen under natten.",
+    "explanationJa": "{地球|ちきゅう}が{回|まわ}っているので、{星|ほし}は{天|てん}の{極|きょく}の{周|まわ}りを{回|まわ}るように{見|み}えます。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Var står solen vid vårdagjämningen?",
+    "focus": "inference",
+    "promptSv": "Varför lutar ekliptikan mot himmelsekvatorn?",
     "options": [
-     "I vårpunkten",
-     "I zenit",
-     "Vid norra himmelspolen",
-     "Mitt i djurkretsen"
+     "Solen är så stor",
+     "Jordaxeln lutar",
+     "Månen drar i jorden",
+     "Planeterna står i vägen"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Den ena punkten kallas vårpunkten, och där står solen vid vårdagjämningen.",
-    "explanationJa": "{春分|しゅんぶん}のとき、{太陽|たいよう}は{春分点|しゅんぶんてん}にあります。"
+    "correctIndex": 1,
+    "explanationSv": "Den lutar drygt 23 grader mot himmelsekvatorn, eftersom jordaxeln lutar.",
+    "explanationJa": "{地軸|ちじく}が{傾|かたむ}いているので、{黄道|こうどう}は{天|てん}の{赤道|せきどう}に{対|たい}して{傾|かたむ}いています。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Solen står alltid i den stjärnbild som ens horoskop säger.",
-    "correct": false,
-    "explanationSv": "Guiden svarar och visar sedan att solen den tiden på året egentligen står i en helt annan stjärnbild.",
-    "explanationJa": "{星占|ほしうらな}いの{星座|せいざ}と、{実際|じっさい}に{太陽|たいよう}がある{星座|せいざ}は{一致|いっち}しません。"
+    "promptSv": "Vem beskrev en heliocentrisk världsbild år 1543?",
+    "options": [
+     "Kopernikus",
+     "Galileo",
+     "Kepler",
+     "Ptolemaios"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "År 1543 beskrev Kopernikus en heliocentrisk världsbild med solen i mitten, och senare hittade Galileo stöd för den i sitt teleskop.",
+    "explanationJa": "1543{年|ねん}に、コペルニクスが{太陽|たいよう}を{中心|ちゅうしん}とする{世界観|せかいかん}を{示|しめ}しました。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Om jordaxeln inte lutade skulle ekliptikan och himmelsekvatorn ligga på samma linje.",
-    "correct": true,
-    "explanationSv": "Eftersom jordaxeln lutar ligger ekliptikan snett mot himmelsekvatorn.",
-    "explanationJa": "{黄道|こうどう}が{天|てん}の{赤道|せきどう}に{対|たい}して{傾|かたむ}いているのは、{地軸|ちじく}が{傾|かたむ}いているからです。"
+    "focus": "detail",
+    "statementSv": "Astrologi är en vetenskap om himlen.",
+    "correct": false,
+    "explanationSv": "I dag är de helt skilda: astronomi är en vetenskap, och astrologi är en tro.",
+    "explanationJa": "{天文学|てんもんがく}は{科学|かがく}ですが、{占星術|せんせいじゅつ}は{信仰|しんこう}の{一種|いっしゅ}です。"
    }
   ],
   "factSources": [
    {
-    "text": "Ekliptikan lutar ungefär 23,4 grader mot himmelsekvatorn. Skärningspunkterna är vårpunkten och höstpunkten, och solen står i vårpunkten vid vårdagjämningen.",
-    "source": "Nationalencyklopedin, uppslaget ”ekliptika”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "På grund av precessionen flyttar sig vårpunkten ungefär en grad på 72 år, alltså ungefär 30 grader (en stjärnbild i djurkretsen) på drygt 2 000 år. De astrologiska stjärntecknen stämmer därför inte med de stjärnbilder som solen står i.",
-    "source": "Nationalencyklopedin, uppslaget ”precession”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Under större delen av december (ungefär 29 november–17 december) står solen i stjärnbilden Ormbäraren, inte i Skytten som horoskopet anger för den tiden.",
-    "source": "IAU, stjärnbildsgränserna (1930)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Ordet ekliptika kommer av grekiskans ekleipsis, förmörkelse. I Sverige står solen aldrig i zenit; det sker bara mellan vändkretsarna.",
-    "source": "Nationalencyklopedin, uppslagen ”ekliptika” och ”zenit”",
-    "checked": "2026-12-03",
+    "text": "Ekliptikan lutar cirka 23,4 grader mot himmelsekvatorn. Kopernikus gav ut sin heliocentriska modell 1543.",
+    "source": "Encyclopaedia Britannica, ”ecliptic”, ”Nicolaus Copernicus”",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om stjärntecken, horoskop och vetenskap.",
+  "scenarioSv": "Ni pratar om himlen, världsbilder och horoskop.",
   "discussionPoints": [
-   "Vet du vilket stjärntecken du är? Läser du ditt horoskop ibland?",
-   "Varför tror du att astrologi är populär, fast den inte är en vetenskap?",
-   "Finns det andra sätt att se på födelsedagar och år där du kommer ifrån, till exempel djur?",
-   "Vad skulle du vilja fråga en astronom om?"
+   "Läser du ditt horoskop ibland? Tror du på det?",
+   "Varför tror du att människor trodde på en geocentrisk världsbild så länge?",
+   "Firar man vårdagjämningen i Japan? Hur?",
+   "Har du sett ett fotografi där stjärnorna blir ringar runt himmelspolen?"
   ]
  },
  "standard": 2

@@ -1,23 +1,22 @@
 {
  "id": "m.modeller-och-parametrar",
- "contentVersion": 11,
- "updatedAt": "2026-12-13",
+ "contentVersion": 12,
+ "updatedAt": "2026-12-17",
  "titleSv": "Modeller och parametrar",
  "titleJa": "モデルとパラメーター",
- "descriptionSv": "Vad en AI-modell är: hur den tar emot indata och ger utdata, hur den hittar samband och hur dess parametrar justeras, så att du kan förstå och förklara hur en modell gör förutsägelser.",
- "descriptionJa": "AIモデルとは{何|なに}か：{入力|にゅうりょく}データを{受|う}け{取|と}って{出力|しゅつりょく}データを{出|だ}すしくみ、{関係|かんけい}を{見|み}つけるしくみ、パラメーターが{調整|ちょうせい}されるしくみを{学|まな}び、モデルがどのように{予測|よそく}するのかを{理解|りかい}して{説明|せつめい}できるようになります。",
+ "descriptionSv": "Lär dig förklara vad en AI-modell är, hur den tränas och vilka sorters uppgifter den kan lösa.",
+ "descriptionJa": "AIモデルとは{何|なに}か、どう{訓練|くんれん}されるのか、そしてどんな{種類|しゅるい}の{課題|かだい}を{解|と}けるのかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A02-T05",
  "tags": [
-  "programmering",
-  "AI",
-  "maskininlärning"
+  "teknik",
+  "ai"
  ],
  "level": "B2",
  "prerequisites": [
   "m.traningsdata"
  ],
  "related": [],
- "recommendedOrder": 3852,
+ "recommendedOrder": 3810.5198,
  "words": [
   {
    "senseId": "s.modell.5",
@@ -25,30 +24,6 @@
   },
   {
    "senseId": "s.förenkling.1",
-   "active": false
-  },
-  {
-   "senseId": "s.verklighet.1",
-   "active": false
-  },
-  {
-   "senseId": "s.förutsäga.1",
-   "active": true
-  },
-  {
-   "senseId": "s.indata.1",
-   "active": true
-  },
-  {
-   "senseId": "s.egenskap.1",
-   "active": true
-  },
-  {
-   "senseId": "s.utdata.1",
-   "active": true
-  },
-  {
-   "senseId": "s.samband.1",
    "active": true
   },
   {
@@ -56,130 +31,116 @@
    "active": true
   },
   {
-   "senseId": "s.programmera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.justera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.förutsägelse.1",
-   "active": true
-  },
-  {
    "senseId": "s.statistisk.1",
    "active": true
   },
   {
-   "senseId": "s.beräkna.1",
+   "senseId": "s.klassificering.1",
    "active": true
   },
   {
-   "senseId": "s.miljard.1",
-   "active": false
+   "senseId": "s.regression.2",
+   "active": true
   },
   {
-   "senseId": "s.inställning.2",
+   "senseId": "s.bildigenkänning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.diagnos.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kontinuerlig.1",
+   "active": true
+  },
+  {
+   "senseId": "s.chatthistorik.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Vad finns inne i en modell?",
+  "titleSv": "Vad är en modell inom AI?",
   "paragraphs": [
-   "Kenji går en kvällskurs om AI. Den första kvällen frågar läraren Ingrid: – Vad är en modell? Sedan svarar hon själv: En modell är en förenkling av verkligheten. En sådan modell är ett program som har lärt sig av data och som kan förutsäga saker.",
-   "Ingrid visar ett exempel. En modell ska förutsäga priset på en lägenhet. Indata är lägenhetens egenskaper: hur stor den är, hur många rum den har och var den ligger. Utdata är ett pris. – Modellen hittar samband, säger Ingrid. Till exempel kostar större lägenheter i centrum mer.",
-   "Inne i modellen finns parametrar. Det är tal som bestämmer hur mycket varje egenskap betyder för priset. Ingen har programmerat dem för hand. När modellen lär sig, justerar den parametrarna lite i taget, tills förutsägelserna blir bra.",
-   "– Är modellen säker på svaret? frågar Kenji. – Nej, det är en statistisk modell, svarar Ingrid. Den beräknar vilket pris som är mest troligt, men den kan ha fel.",
-   "Till sist berättar Ingrid att de stora modellerna som skriver text har flera hundra miljarder parametrar. På vägen hem öppnar Kenji en app i telefonen och tittar på inställningarna. Där kan han välja mellan en snabb och en stor modell."
+   "Inom AI är en modell det som en dator har lärt sig av många exempel. Modellen kan sedan ge svar på nya frågor. Som alla modeller bygger den på en förenkling av verkligheten: den tar bara med det som behövs för att lösa uppgiften.",
+   "En modell består till stor del av tal, som kallas parametrar. När modellen tränas ändras parametrarna lite i taget, tills svaren blir bra. Stora modeller har miljarder parametrar, och ingen människa skriver in dem för hand.",
+   "Modellen är statistisk. Den säger vad som är mest troligt, inte vad som säkert stämmer. Därför kan den ha fel, även när den låter säker.",
+   "Två vanliga uppgifter är klassificering och regression. Vid klassificering ska modellen välja en grupp, till exempel om ett mejl är skräppost eller inte. Bildigenkänning är ofta en sorts klassificering: modellen säger vad som finns på bilden. I sjukvården kan bildigenkänning hjälpa läkare att ställa en diagnos, men det är läkaren som tar beslutet. Vid regression ska modellen i stället svara med ett tal på en kontinuerlig skala, till exempel priset på en lägenhet.",
+   "En språkmodell i en chatt läser ofta chatthistoriken, alltså de tidigare meddelandena i samtalet, innan den svarar. Det betyder inte att modellen ändrar sina parametrar. Den tar bara hänsyn till det som redan har sagts."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad är indata i Ingrids exempel?",
+    "promptSv": "Vad händer med parametrarna när en modell tränas?",
     "options": [
-     "Priset på lägenheten",
-     "Kenjis telefon",
-     "Parametrarna",
-     "Lägenhetens egenskaper"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Indata är lägenhetens egenskaper: hur stor den är, hur många rum den har och var den ligger.",
-    "explanationJa": "{入力|にゅうりょく}データはマンションの{特徴|とくちょう}です。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "usage",
-    "promptSv": "Vad gör modellen med parametrarna när den lär sig?",
-    "options": [
-     "Den justerar dem lite i taget",
-     "Den tar bort dem",
-     "Den skriver ut dem",
-     "Den frågar läraren"
+     "De ändras lite i taget",
+     "De skrivs in för hand",
+     "De tas bort",
+     "De blir färre"
     ],
     "correctIndex": 0,
-    "explanationSv": "När modellen lär sig, justerar den parametrarna lite i taget, tills förutsägelserna blir bra.",
-    "explanationJa": "パラメーターを{少|すこ}しずつ{調整|ちょうせい}します。"
+    "explanationSv": "När modellen tränas ändras parametrarna lite i taget, tills svaren blir bra.",
+    "explanationJa": "{訓練|くんれん}の{間|あいだ}、パラメーターは{少|すこ}しずつ{変|か}わります。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "En statistisk modell säger vad som säkert stämmer.",
+    "correct": false,
+    "explanationSv": "Den säger vad som är mest troligt, inte vad som säkert stämmer.",
+    "explanationJa": "{統計的|とうけいてき}なモデルは、{最|もっと}もありそうなことを{示|しめ}すだけです。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "inference",
-    "promptSv": "Varför kan modellen ha fel?",
+    "focus": "usage",
+    "promptSv": "Vilken uppgift är det när modellen ska säga vad en lägenhet kostar?",
     "options": [
-     "Den beräknar bara vad som är mest troligt",
-     "Den har för få parametrar",
-     "Ingrid har programmerat den fel",
-     "Den vet inte var Uppsala ligger"
+     "Regression",
+     "Klassificering",
+     "Bildigenkänning",
+     "Diagnos"
     ],
     "correctIndex": 0,
-    "explanationSv": "Den beräknar vilket pris som är mest troligt, men den kan ha fel.",
-    "explanationJa": "{最|もっと}もありそうな{値段|ねだん}を{計算|けいさん}するだけだからです。"
+    "explanationSv": "Vid regression ska modellen i stället svara med ett tal på en kontinuerlig skala, till exempel priset på en lägenhet.",
+    "explanationJa": "{数|かず}で{答|こた}えるのは{回帰|かいき}です。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Någon har programmerat parametrarna för hand.",
+    "focus": "inference",
+    "statementSv": "Enligt texten ska en modell för bildigenkänning ensam bestämma vilken sjukdom en patient har.",
     "correct": false,
-    "explanationSv": "Ingen har programmerat dem för hand.",
-    "explanationJa": "{誰|だれ}も{手|て}でプログラムしていません。"
+    "explanationSv": "I sjukvården kan bildigenkänning hjälpa läkare att ställa en diagnos, men det är läkaren som tar beslutet.",
+    "explanationJa": "{画像認識|がぞうにんしき}は{医者|いしゃ}を{助|たす}けますが、{判断|はんだん}するのは{医者|いしゃ}です。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "detail",
-    "statementSv": "De stora modellerna som skriver text har flera hundra miljarder parametrar.",
-    "correct": true,
-    "explanationSv": "… de stora modellerna som skriver text har flera hundra miljarder parametrar.",
-    "explanationJa": "{文章|ぶんしょう}を{書|か}く{大|おお}きなモデルには{数千億|すうせんおく}のパラメーターがあります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "I en maskininlärningsmodell justeras parametrarna automatiskt under träningen, så att modellens förutsägelser blir bättre.",
-    "source": "Nationalencyklopedin, uppslagsordet maskininlärning",
-    "checked": "2026-11-21",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Stora språkmodeller har flera hundra miljarder parametrar; GPT-3 från 2020 hade till exempel 175 miljarder.",
-    "source": "Brown m.fl. (2020), Language Models are Few-Shot Learners, OpenAI",
-    "checked": "2026-11-21",
-    "recheck": "aldrig"
+    "focus": "inference",
+    "promptSv": "Varför kan en språkmodell svara på något som sades tidigare i samma samtal?",
+    "options": [
+     "Den ändrar sina parametrar",
+     "Den gör en regression",
+     "Den läser chatthistoriken",
+     "Den har en diagnos"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "En språkmodell i en chatt läser ofta chatthistoriken, alltså de tidigare meddelandena i samtalet, innan den svarar.",
+    "explanationJa": "チャット{履歴|りれき}を{読|よ}むので、{前|まえ}に{言|い}われたことに{答|こた}えられます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om vad en modell är och vad den kan förutsäga.",
+  "scenarioSv": "Ni pratar om vad AI-modeller kan och inte kan.",
   "discussionPoints": [
-   "Vad skulle du vilja att en modell kunde förutsäga åt dig?",
-   "Vilka egenskaper skulle du använda för att förutsäga priset på en lägenhet?",
-   "Litar du på en förutsägelse som en statistisk modell har gjort?",
-   "Brukar du ändra inställningarna i de appar du använder?"
+   "Vilka uppgifter skulle du vilja att en AI-modell gjorde åt dig?",
+   "Skulle du lita på en diagnos som en dator har ställt? Varför eller varför inte?",
+   "Brukar du radera din chatthistorik? Varför?",
+   "Vilka förenklingar gör vi själva när vi förstår världen?"
   ]
  },
  "standard": 2

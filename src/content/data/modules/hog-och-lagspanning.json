@@ -1,43 +1,30 @@
 {
  "id": "m.hog-och-lagspanning",
- "contentVersion": 10,
- "updatedAt": "2026-12-13",
- "titleSv": "Hög- och lågspänning",
- "titleJa": "{高電圧|こうでんあつ}と{低電圧|ていでんあつ}",
- "descriptionSv": "Du lär dig att skilja på högspänning ute i elnätet och lågspänning inne i huset, att förstå varningsskyltar och vad en elektriker säger om elsäkerheten hemma, och vilka elarbeten du inte får göra själv.",
- "descriptionJa": "{送電網|そうでんもう}の{高電圧|こうでんあつ}と{家|いえ}の{中|なか}の{低電圧|ていでんあつ}の{違|ちが}いがわかるようになります。{警告|けいこく}の{看板|かんばん}や、{電気工事士|でんきこうじし}が{家|いえ}の{電気|でんき}の{安全|あんぜん}について{言|い}うことを{理解|りかい}し、{自分|じぶん}でしてはいけない{電気工事|でんきこうじ}が{何|なに}かを{学|まな}びます。",
+ "contentVersion": 11,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Elnätet och elsäkerheten",
+ "titleJa": "{電力網|でんりょくもう}と{電気|でんき}の{安全|あんぜん}",
+ "descriptionSv": "Lär dig förklara hur elnätet är uppbyggt, vem man kontaktar vid strömavbrott och hur man undviker och hanterar elolyckor.",
+ "descriptionJa": "{電力網|でんりょくもう}のしくみや、{停電|ていでん}のときの{連絡先|れんらくさき}を{説明|せつめい}し、{感電事故|かんでんじこ}を{防|ふせ}ぐ{方法|ほうほう}と{起|お}きたときの{対応|たいおう}を{説明|せつめい}できるようになります。",
  "categoryId": "R07-A03-T04",
  "tags": [
-  "el",
-  "säkerhet",
-  "elnät"
+  "energi",
+  "säkerhet"
  ],
  "level": "B2",
  "prerequisites": [
   "m.transformatorer"
  ],
  "related": [],
- "recommendedOrder": 3942,
+ "recommendedOrder": 3910.6162,
  "words": [
-  {
-   "senseId": "s.högspänning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.lågspänning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kilovolt.1",
-   "active": true
-  },
   {
    "senseId": "s.livsfara.1",
    "active": true
   },
   {
    "senseId": "s.varningsskylt.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.säkerhetsavstånd.1",
@@ -48,148 +35,112 @@
    "active": true
   },
   {
-   "senseId": "s.behörig.1",
-   "active": true
-  },
-  {
-   "senseId": "s.elcentral.1",
-   "active": true
-  },
-  {
-   "senseId": "s.säkring.1",
-   "active": true
-  },
-  {
-   "senseId": "s.jordfelsbrytare.1",
-   "active": true
-  },
-  {
-   "senseId": "s.få-en-stöt.1",
-   "active": true
-  },
-  {
    "senseId": "s.dödlig.2",
    "active": true
   },
   {
-   "senseId": "s.uttag.1",
-   "active": true
-  },
-  {
-   "senseId": "s.jorda.1",
-   "active": false
-  },
-  {
-   "senseId": "s.elinstallation.1",
-   "active": true
-  },
-  {
    "senseId": "s.elolycka.1",
-   "active": false
+   "active": true
+  },
+  {
+   "senseId": "s.stamnät.1",
+   "active": true
+  },
+  {
+   "senseId": "s.lokalnät.1",
+   "active": true
+  },
+  {
+   "senseId": "s.nätägare.1",
+   "active": true
+  },
+  {
+   "senseId": "s.elstolpe.1",
+   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Livsfara! Högspänning",
+  "titleSv": "El kan vara livsfarlig",
   "paragraphs": [
-   "Sara och Omar har köpt ett gammalt hus utanför Örebro. På en promenad ser de en gul varningsskylt på en stolpe: ”Livsfara! Högspänning”. – Håll säkerhetsavstånd, säger Omar. – Men hur hög är spänningen där? undrar Sara.",
-   "Omar läser på nätet. Ledningen har en spänning på 130 kilovolt, alltså 130 000 volt. Allt över 1 000 volt räknas som högspänning. I huset har de lågspänning, 230 volt i de vanliga uttagen.",
-   "Men även lågspänning kan vara dödlig. Därför ringer de en behörig elektriker som ska kontrollera elsäkerheten i huset. Elektrikern öppnar elcentralen och skakar på huvudet. – Här finns gamla säkringar, men ingen jordfelsbrytare.",
-   "En jordfelsbrytare stänger av strömmen direkt om något är fel, till exempel om någon får en stöt. – Den kan rädda liv, säger elektrikern. Han säger också att uttaget i badrummet inte är jordat. Det ska det vara.",
-   "Elektrikern gör en ny elinstallation i köket. Omar vill hjälpa till, men det får han inte. De flesta elinstallationer får bara göras av ett företag som är registrerat hos Elsäkerhetsverket. – Varje år händer det elolyckor när folk gör sådant själva, säger elektrikern."
+   "Elnätet i Sverige har flera nivåer. Stamnätet är de största ledningarna. De för el långa vägar, från kraftverken i norr till städerna i söder. Längst ut finns lokalnätet, med mindre ledningar och kablar som för fram elen till varje hus. Lokalnätet ägs av en nätägare, som man inte kan välja själv. Det bestäms av var man bor.",
+   "På landet hänger många ledningar fortfarande på elstolpar av trä. När det blåser hårt kan träd falla över ledningarna, och då blir det strömavbrott. Det är nätägaren som ska laga ledningarna, och det är dit man ringer när strömmen är borta.",
+   "En ledning som har fallit ner kan fortfarande ha ström. Det är livsfara att gå fram till den. Man ska hålla ett stort säkerhetsavstånd, eftersom strömmen kan gå genom marken en bit runt ledningen. Vid stora ledningar och transformatorer sitter det ofta en varningsskylt med en blixt.",
+   "Även hemma kan el vara dödlig. Varje år sker elolyckor, till exempel när någon lagar en lampa utan att bryta strömmen eller använder en trasig sladd. Om någon har fått ström genom kroppen ska man aldrig röra personen innan man har brutit strömmen. Sedan ringer man 112.",
+   "Elsäkerhet handlar om att använda el så att ingen blir skadad och ingen brand börjar. I Sverige får man byta en lampa eller en säkring själv, men arbete med elen i väggarna ska göras av en behörig elektriker."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad står det på skylten?",
+    "promptSv": "Vem ska man ringa när strömmen är borta?",
     "options": [
-     "Parkering förbjuden",
-     "Privat väg",
-     "Se upp för barn",
-     "Livsfara! Högspänning"
+     "Elbolaget som säljer elen",
+     "Kommunen",
+     "En elektriker",
+     "Nätägaren"
     ],
     "correctIndex": 3,
-    "explanationSv": "På en promenad ser de en gul varningsskylt på en stolpe: ”Livsfara! Högspänning”.",
-    "explanationJa": "{看板|かんばん}には「{命|いのち}の{危険|きけん}！{高電圧|こうでんあつ}」と{書|か}いてあります。"
+    "explanationSv": "Det är nätägaren som ska laga ledningarna, och det är dit man ringer när strömmen är borta.",
+    "explanationJa": "{停電|ていでん}のときに{電話|でんわ}するのは、{電線|でんせん}を{直|なお}す{責任|せきにん}がある{送配電事業者|そうはいでんじぎょうしゃ}です。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vilken spänning räknas som högspänning?",
-    "options": [
-     "Allt över 230 volt",
-     "Allt över 1 000 volt",
-     "Allt under 1 000 volt",
-     "Bara 130 000 volt"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Allt över 1 000 volt räknas som högspänning.",
-    "explanationJa": "1000ボルトを{超|こ}える{電圧|でんあつ}が{高電圧|こうでんあつ}です。"
+    "statementSv": "Man kan själv välja vem som äger lokalnätet där man bor.",
+    "correct": false,
+    "explanationSv": "Lokalnätet ägs av en nätägare, som man inte kan välja själv.",
+    "explanationJa": "{配電網|はいでんもう}の{事業者|じぎょうしゃ}は{自分|じぶん}で{選|えら}べません。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad saknas i elcentralen?",
+    "focus": "usage",
+    "promptSv": "Vad visar en varningsskylt med en blixt?",
     "options": [
-     "Säkringar",
-     "En lampa",
-     "En jordfelsbrytare",
-     "Ett uttag"
+     "Att man får klättra upp i stolpen",
+     "Att det finns farlig el i närheten",
+     "Att strömmen är borta",
+     "Att elen kommer från stamnätet"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Här finns gamla säkringar, men ingen jordfelsbrytare.",
-    "explanationJa": "{古|ふる}いヒューズはありますが、{漏電遮断器|ろうでんしゃだんき}がありません。"
+    "correctIndex": 1,
+    "explanationSv": "Vid stora ledningar och transformatorer sitter det ofta en varningsskylt med en blixt.",
+    "explanationJa": "{大|おお}きな{送電線|そうでんせん}や{変圧器|へんあつき}のそばには、よく{稲妻|いなずま}のマークの{警戒|けいかい}{標識|ひょうしき}があります。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Omar får hjälpa elektrikern med elinstallationen.",
+    "focus": "inference",
+    "statementSv": "Det är säkert att gå nära en ledning som ligger på marken om den inte rör sig.",
     "correct": false,
-    "explanationSv": "Omar vill hjälpa till, men det får han inte.",
-    "explanationJa": "オマルは{手伝|てつだ}いたいと{思|おも}いましたが、{許|ゆる}されませんでした。"
+    "explanationSv": "En ledning som har fallit ner kan fortfarande ha ström.",
+    "explanationJa": "{落|お}ちた{電線|でんせん}にもまだ{電気|でんき}が{流|なが}れていることがあります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Lågspänning är aldrig farlig.",
-    "correct": false,
-    "explanationSv": "Men även lågspänning kan vara dödlig.",
-    "explanationJa": "{低電圧|ていでんあつ}でも{命|いのち}にかかわることがあります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Växelspänning över 1 000 volt räknas som högspänning och spänning upp till 1 000 volt som lågspänning.",
-    "source": "Elsäkerhetsverket, begreppen hög- och lågspänning",
-    "checked": "2026-11-21",
-    "recheck": "årligen"
-   },
-   {
-    "text": "De flesta elinstallationer får bara göras av ett elinstallationsföretag som är registrerat hos Elsäkerhetsverket.",
-    "source": "Elsäkerhetslagen (2016:732), Elsäkerhetsverket",
-    "checked": "2026-11-21",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Elsäkerhetsverket rekommenderar jordfelsbrytare i alla bostäder.",
-    "source": "Elsäkerhetsverket",
-    "checked": "2026-11-21",
-    "recheck": "årligen"
+    "promptSv": "Varför ska man inte röra en person som har fått ström genom kroppen?",
+    "options": [
+     "För att personen måste vila",
+     "För att elektrikern måste komma först",
+     "För att det är förbjudet att ringa 112",
+     "För att man själv kan få ström om man inte har brutit strömmen"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Om någon har fått ström genom kroppen ska man aldrig röra personen innan man har brutit strömmen.",
+    "explanationJa": "{電源|でんげん}を{切|き}る{前|まえ}に{感電|かんでん}した{人|ひと}に{触|さわ}ると、{自分|じぶん}も{感電|かんでん}するおそれがあります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om el och säkerhet hemma.",
+  "scenarioSv": "Ni pratar om el, strömavbrott och säkerhet.",
   "discussionPoints": [
-   "Har du sett varningsskyltar för högspänning? Var?",
-   "Vet du var elcentralen sitter där du bor?",
-   "Vad får man göra själv med elen hemma, och vad ska en elektriker göra?",
-   "Hur ser uttagen och stickkontakterna ut i Japan jämfört med i Sverige?"
+   "Har du varit med om ett långt strömavbrott? Vad gjorde du?",
+   "Vad får man laga själv när det gäller el där du kommer ifrån?",
+   "Hänger elledningarna i luften eller går de under marken där du bor?",
+   "Vad skulle du göra om du såg en ledning som hade fallit ner?"
   ]
  },
  "standard": 2

@@ -1,37 +1,26 @@
 {
  "id": "m.underrattelse-och-spaning",
- "contentVersion": 5,
- "updatedAt": "2026-12-13",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-17",
  "titleSv": "Underrättelse och spaning",
- "titleJa": "{諜報|ちょうほう}と{偵察|ていさつ}",
- "descriptionSv": "Lär dig hur arméer och länder samlar in information om fienden, med spaning, drönare, signalspaning och agenter, och hur man försöker gömma sig med kamouflage.",
- "descriptionJa": "{軍隊|ぐんたい}や{国|くに}が、{偵察|ていさつ}、ドローン、{信号情報収集|しんごうじょうほうしゅうしゅう}、{工作員|こうさくいん}を{使|つか}って{敵|てき}の{情報|じょうほう}をどのように{集|あつ}めるか、そしてカモフラージュでどのように{身|み}を{隠|かく}そうとするかを{学|まな}びます。",
+ "titleJa": "{情報|じょうほう}と{偵察|ていさつ}",
+ "descriptionSv": "Lär dig förklara hur arméer har samlat kunskap om fienden, från spaning på marken till hemliga meddelanden och agenter. Du kan också beskriva hur en svag sida kan slåss mot en mycket starkare.",
+ "descriptionJa": "{地上|ちじょう}の{偵察|ていさつ}から{秘密|ひみつ}の{通信|つうしん}や{工作員|こうさくいん}まで、{軍隊|ぐんたい}が{敵|てき}についての{情報|じょうほう}をどのように{集|あつ}めてきたかを{説明|せつめい}できるようになります。また、{弱|よわ}い{側|がわ}がはるかに{強|つよ}い{相手|あいて}とどう{戦|たたか}うかも{説明|せつめい}できます。",
  "categoryId": "R04-A02-T06",
  "tags": [
   "historia",
-  "krig"
+  "krig",
+  "underrättelse"
  ],
  "level": "B2",
  "prerequisites": [
   "m.kombinerade-vapensystem"
  ],
  "related": [],
- "recommendedOrder": 2052,
+ "recommendedOrder": 2000.6478,
  "words": [
   {
-   "senseId": "s.underrättelse.1",
-   "active": true
-  },
-  {
-   "senseId": "s.underrättelsetjänst.1",
-   "active": false
-  },
-  {
    "senseId": "s.spaning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.spana.1",
    "active": true
   },
   {
@@ -39,31 +28,11 @@
    "active": true
   },
   {
-   "senseId": "s.drönare.1",
-   "active": true
-  },
-  {
    "senseId": "s.spionera.1",
    "active": true
   },
   {
-   "senseId": "s.spion.1",
-   "active": true
-  },
-  {
-   "senseId": "s.satellit.1",
-   "active": false
-  },
-  {
    "senseId": "s.signalspaning.1",
-   "active": false
-  },
-  {
-   "senseId": "s.avlyssna.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kamouflage.1",
    "active": true
   },
   {
@@ -76,115 +45,103 @@
   },
   {
    "senseId": "s.lägesbild.1",
-   "active": false
+   "active": true
   },
   {
-   "senseId": "s.kikare.1",
+   "senseId": "s.gerillakrig.1",
+   "active": true
+  },
+  {
+   "senseId": "s.asymmetrisk.1",
+   "active": true
+  },
+  {
+   "senseId": "s.partisan.1",
    "active": true
   }
  ],
  "reading": {
   "titleSv": "Att veta mer än fienden",
   "paragraphs": [
-   "I ett krig vill båda sidor veta så mycket som möjligt om den andra: var fienden finns, hur stark den är och vad den planerar. Den som vet mer än sin motståndare har ett stort övertag. Därför arbetar varje armé hårt med underrättelser.",
-   "Förr skickade man ut små grupper på spaning. De red fram för att spana och rekognosera marken, och en officer med kikare tittade på fienden från en höjd. En spion som i hemlighet spionerade åt fienden var mycket farlig.",
-   "I dag används också teknik. En drönare kan flyga över fienden och filma, och en satellit kan ta bilder uppifrån. Med signalspaning kan man avlyssna radio och telefon och på så sätt höra var fienden finns, utan att se den.",
-   "Fienden försöker förstås gömma sig. Soldaterna bär kläder med kamouflage, och man kan kamouflera kanoner och bilar med grenar och nät. En skicklig agent kan också lämna falsk information för att lura den andra sidan.",
-   "All information samlas sedan hos underrättelsetjänsten. Där sätter officerarna ihop de många små bitarna till en lägesbild, som visar hela läget. Utifrån den kan befälhavaren fatta sina beslut."
+   "Den som vet var fienden är och vad den tänker göra har ett stort övertag. Därför har arméer i alla tider lagt mycket arbete på att samla in kunskap. Ett enkelt sätt är spaning: soldater, ryttare eller flygplan tittar noga och söker efter fienden.",
+   "Innan ett slag brukade officerarna rekognosera, alltså i förväg undersöka området. Var finns floder, skogar och höjder? Var kan man gömma sig? Samtidigt försökte båda sidor kamouflera sina soldater och vapen, så att de såg ut som marken runt omkring och blev svåra att upptäcka från luften.",
+   "Under 1900-talet blev signalspaning allt viktigare. Arméerna skickade sina order med radio, och den som kunde lyssna på och läsa fiendens meddelanden fick veta mycket. Under andra världskriget lyckades en svensk forskare på bara några veckor förstå hur Tyskland skickade hemliga meddelanden genom Sverige. På det sättet kunde Sverige läsa många av dem.",
+   "Andra uppgifter kom från agenter, personer som i hemlighet arbetade för en underrättelsetjänst. De spionerade på andra länder och skickade hem det de fick veta. All denna kunskap samlades till slut till en lägesbild, en bild av hur allt såg ut just då, för den som skulle fatta beslut.",
+   "Den som är mycket svagare än fienden måste ofta slåss på ett annat sätt. Ett sådant krig kallas asymmetriskt. I ett gerillakrig undviker den svaga sidan stora slag och anfaller i stället snabbt och överraskande. Under andra världskriget kämpade partisaner i hemlighet mot de arméer som hade tagit över deras länder. De var ofta beroende av hjälp från befolkningen, som gav dem mat och berättade var fienden fanns."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "inference",
-    "promptSv": "Varför arbetar varje armé hårt med underrättelser?",
+    "focus": "usage",
+    "promptSv": "Vad gjorde officerarna när de rekognoserade?",
     "options": [
-     "Underrättelser är billiga",
-     "Den som vet mer än fienden har ett övertag",
-     "Soldaterna tycker om att spana",
-     "Det är ett sätt att träna"
+     "De gömde sina vapen",
+     "De lyssnade på radio",
+     "De anföll fienden",
+     "De undersökte området i förväg"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Den som vet mer än sin motståndare har ett stort övertag.",
-    "explanationJa": "{敵|てき}より{多|おお}く{知|し}っている{側|がわ}が{有利|ゆうり}になるからです。"
+    "correctIndex": 3,
+    "explanationSv": "Innan ett slag brukade officerarna rekognosera, alltså i förväg undersöka området.",
+    "explanationJa": "{戦|たたか}いの{前|まえ}に、{士官|しかん}たちは{前|まえ}もってその{地域|ちいき}を{調|しら}べる、つまり{偵察|ていさつ}するのが{普通|ふつう}でした。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad gjorde en officer med kikare förr?",
-    "options": [
-     "Tittade på fienden från en höjd",
-     "Flög en drönare",
-     "Avlyssnade telefoner",
-     "Byggde en lägesbild"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "En officer med kikare tittade på fienden från en höjd.",
-    "explanationJa": "{高|たか}い{場所|ばしょ}から{敵|てき}を{見|み}ていました。"
+    "statementSv": "Man kamouflerade soldater och vapen så att de blev lättare att se.",
+    "correct": false,
+    "explanationSv": "Samtidigt försökte båda sidor kamouflera sina soldater och vapen, så att de såg ut som marken runt omkring och blev svåra att upptäcka från luften.",
+    "explanationJa": "{両方|りょうほう}の{側|がわ}が{兵士|へいし}や{武器|ぶき}を{周|まわ}りの{地面|じめん}のように{見|み}せて、{空|そら}から{見|み}つけにくくしました。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "detail",
-    "promptSv": "Vad kan man göra med signalspaning?",
+    "promptSv": "Vad lyckades en svensk forskare göra under andra världskriget?",
     "options": [
-     "Avlyssna radio och telefon",
-     "Ta bilder från en satellit",
-     "Kamouflera en kanon",
-     "Rekognosera marken"
+     "Bygga ett nytt flygplan",
+     "Bli agent i Tyskland",
+     "Leda en grupp partisaner",
+     "Förstå hur Tyskland skickade hemliga meddelanden"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Med signalspaning kan man avlyssna radio och telefon …",
-    "explanationJa": "{無線|むせん}や{電話|でんわ}を{盗聴|とうちょう}できます。"
+    "correctIndex": 3,
+    "explanationSv": "Under andra världskriget lyckades en svensk forskare på bara några veckor förstå hur Tyskland skickade hemliga meddelanden genom Sverige.",
+    "explanationJa": "{第二次世界大戦中|だいにじせかいたいせんちゅう}、あるスウェーデンの{研究者|けんきゅうしゃ}が、ドイツがスウェーデン{経由|けいゆ}で{送|おく}っていた{秘密|ひみつ}の{通信|つうしん}の{仕組|しく}みを、わずか{数週間|すうしゅうかん}で{解|と}き{明|あ}かしました。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Soldater använder kamouflage för att synas bättre.",
-    "correct": false,
-    "explanationSv": "Soldaterna bär kläder med kamouflage … för att gömma sig.",
-    "explanationJa": "{迷彩|めいさい}は{隠|かく}れるために{使|つか}います。"
+    "focus": "usage",
+    "promptSv": "Vad är en lägesbild?",
+    "options": [
+     "En samlad bild av hur allt ser ut just nu",
+     "Ett fotografi från ett flygplan",
+     "En karta över floder och skogar",
+     "Ett hemligt meddelande"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "All denna kunskap samlades till slut till en lägesbild, en bild av hur allt såg ut just då, för den som skulle fatta beslut.",
+    "explanationJa": "すべての{情報|じょうほう}は{最後|さいご}に、{決定|けってい}を{下|くだ}す{人|ひと}のための{状況|じょうきょう}の{全体像|ぜんたいぞう}にまとめられました。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "detail",
-    "statementSv": "Underrättelsetjänsten sätter ihop många små bitar till en lägesbild.",
-    "correct": true,
-    "explanationSv": "Där sätter officerarna ihop de många små bitarna till en lägesbild …",
-    "explanationJa": "{多|おお}くの{小|ちい}さな{情報|じょうほう}を{状況図|じょうきょうず}にまとめます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Underrättelseinhämtning delas ofta in i bland annat signalspaning (SIGINT) och spaning med människor (HUMINT).",
-    "source": "Nationalencyklopedin, uppslagsordet underrättelseväsen",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "I Sverige svarar Försvarets radioanstalt (FRA) för signalspaning, Must för militär underrättelsetjänst och Säkerhetspolisen för civil.",
-    "source": "Nationalencyklopedin; Försvarsmakten, Must",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Obemannade luftfarkoster (drönare, UAV) används för spaning och övervakning och har fått allt större militär betydelse på 2000-talet.",
-    "source": "Nationalencyklopedin, uppslagsordet UAV",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "focus": "inference",
+    "statementSv": "Partisanerna klarade sig ofta utan hjälp från befolkningen.",
+    "correct": false,
+    "explanationSv": "De var ofta beroende av hjälp från befolkningen, som gav dem mat och berättade var fienden fanns.",
+    "explanationJa": "パルチザンは、{食料|しょくりょう}をくれたり{敵|てき}の{居場所|いばしょ}を{教|おし}えてくれたりする{住民|じゅうみん}の{助|たす}けに{頼|たよ}ることが{多|おお}くありました。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur man tar reda på saker i hemlighet, och om information i krig och i vardagen.",
+  "scenarioSv": "Ni pratar om spaning, spioner och hemliga meddelanden.",
   "discussionPoints": [
-   "Hur tror du att det känns att arbeta som spion eller agent?",
-   "Är det alltid fel att spionera och avlyssna, eller finns det tillfällen då det är rätt?",
-   "Vilken ny teknik tror du är viktigast för spaning i dag?",
-   "Var i vardagen behöver man en lägesbild innan man fattar ett beslut?"
+   "Varför tror du att kunskap om fienden är så viktig i krig?",
+   "Har du sett en film eller läst en bok om spioner? Vad handlade den om?",
+   "Är det rätt att länder spionerar på varandra i fredstid? Varför eller varför inte?",
+   "Varför tror du att en svag sida kan vinna ett asymmetriskt krig?"
   ]
  },
  "standard": 2

@@ -1,30 +1,30 @@
 {
  "id": "m.fjarrvarmenat",
- "contentVersion": 7,
- "updatedAt": "2026-12-03",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-17",
  "titleSv": "Fjärrvärmenät",
  "titleJa": "{地域暖房|ちいきだんぼう}{網|もう}",
- "descriptionSv": "Du lär dig hur fjärrvärmen kommer från värmeverket till elementen hemma: hur vattnet går ut och tillbaka i rören under gatan, vad som finns i källaren och vad som händer när en ledning läcker.",
- "descriptionJa": "{地域暖房|ちいきだんぼう}の{熱|ねつ}が、{熱供給|ねつきょうきゅう}プラントから{家|いえ}のラジエーターまでどのように{届|とど}くのかを{学|まな}びます。{道路|どうろ}の{下|した}の{管|くだ}をお{湯|ゆ}がどう{行|い}き{来|き}するのか、{地下室|ちかしつ}に{何|なに}があるのか、{管|くだ}が{漏|も}れたときに{何|なに}が{起|お}こるのかがわかるようになります。",
+ "descriptionSv": "Lär dig förklara hur fjärrvärme kommer från värmeverket till lägenheten och hur den hänger ihop med sopsorteringen.",
+ "descriptionJa": "{地域暖房|ちいきだんぼう}の{熱|ねつ}が{熱供給|ねつきょうきゅう}プラントからどう{住|す}まいまで{届|とど}くのか、そしてそれがごみの{分別|ぶんべつ}とどうつながっているのかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A05-T06",
  "tags": [
-  "teknik",
   "energi",
-  "stad"
+  "värme",
+  "infrastruktur"
  ],
  "level": "B2",
  "prerequisites": [
   "m.fibernat"
  ],
  "related": [],
- "recommendedOrder": 4163,
+ "recommendedOrder": 4110.639,
  "words": [
   {
-   "senseId": "s.fjärrvärmenät.1",
+   "senseId": "s.anslutning.2",
    "active": true
   },
   {
-   "senseId": "s.fjärrvärme.1",
+   "senseId": "s.fjärrvärmenät.1",
    "active": true
   },
   {
@@ -32,19 +32,7 @@
    "active": true
   },
   {
-   "senseId": "s.kraftvärmeverk.1",
-   "active": false
-  },
-  {
-   "senseId": "s.flis.1",
-   "active": false
-  },
-  {
    "senseId": "s.hetvatten.1",
-   "active": true
-  },
-  {
-   "senseId": "s.pumpa-verb.1",
    "active": true
   },
   {
@@ -56,31 +44,7 @@
    "active": true
   },
   {
-   "senseId": "s.svalna.1",
-   "active": true
-  },
-  {
-   "senseId": "s.cirkulera.1",
-   "active": true
-  },
-  {
    "senseId": "s.kulvert.1",
-   "active": true
-  },
-  {
-   "senseId": "s.värmeförlust.1",
-   "active": false
-  },
-  {
-   "senseId": "s.läcka.1",
-   "active": true
-  },
-  {
-   "senseId": "s.driftstörning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.element.1",
    "active": true
   },
   {
@@ -88,106 +52,96 @@
    "active": true
   },
   {
-   "senseId": "s.värmeväxlare.1",
+   "senseId": "s.avfallshantering.1",
+   "active": true
+  },
+  {
+   "senseId": "s.fyrfackskärl.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Hetvatten på Storgatan",
+  "titleSv": "Värme genom rör under gatan",
   "paragraphs": [
-   "Takeshi läser till ingenjör och gör praktik på ett energibolag i Umeå. Bolaget äger stadens fjärrvärmenät. Ungefär hälften av alla bostäder och lokaler i Sverige värms med fjärrvärme. Första dagen får Takeshi se värmeverket, där pannorna eldar med flis och sopor.",
-   "– Härifrån pumpar vi ut hetvatten till hela staden, berättar hans handledare Karin. Vattnet går i framledningen under gatorna. Det kan vara över hundra grader, men det kokar inte eftersom trycket är högt. I husen svalnar vattnet, och sedan kommer det tillbaka till oss i returledningen. Så cirkulerar det hela tiden.",
-   "Rören ligger i en kulvert under trottoaren. De är väl isolerade, men lite värmeförlust blir det alltid. Det stora kraftvärmeverket på andra sidan staden gör både el och värme.",
-   "En morgon i januari ringer larmet. En gammal ledning läcker på Storgatan, och det kommer ånga ur marken. Det blir en driftstörning, och hundra hus får kalla element i några timmar. Takeshi följer med Karin ut och ser hur arbetarna spärrar av gatan.",
-   "På eftermiddagen besöker de ett hyreshus. I källaren visar Karin fjärrvärmecentralen. – Här möter nätets heta vatten husets eget vatten i värmeväxlaren, säger hon. De blandas aldrig. På kvällen är ledningen lagad, och värmen är tillbaka."
+   "I Sverige får de flesta lägenheter sin värme från fjärrvärme. Det betyder att man inte värmer huset med en egen panna, utan köper värme som görs någon annanstans i staden. Värmen görs i ett värmeverk, eller i ett kraftvärmeverk som gör både el och värme.",
+   "Från värmeverket går värmen ut i fjärrvärmenätet, ett nät av isolerade rör under gatorna. Nätet har alltid två rör bredvid varandra. I framledningen går hetvatten ut till husen. Vattnet kan vara över 100 grader, men det kokar inte, eftersom trycket i rören är högt. När vattnet har gett ifrån sig sin värme går det tillbaka i returledningen för att värmas igen.",
+   "Rören ligger ofta i en kulvert, en kanal under marken som skyddar dem. På vissa platser, till exempel på stora sjukhus, kan kulvertarna vara så stora att man kan gå i dem.",
+   "Ett hus som ska få fjärrvärme behöver en anslutning till nätet. I källaren eller tvättstugan sitter en fjärrvärmecentral. Där går värmen över från nätets heta vatten till husets eget vatten i elementen och kranarna. Vattnet i nätet kommer alltså aldrig ut i huset. I fjärrvärmecentralen sitter också mätaren som visar hur mycket värme man har använt.",
+   "Fjärrvärme hänger ihop med stadens avfallshantering. Många värmeverk eldar med sopor som inte kan återvinnas. Därför är det viktigt att sortera rätt. I många villor finns fyrfackskärl, stora soptunnor med fyra fack, där man sorterar matavfall, papper, plast och annat. Det som inte kan återvinnas kan sedan bli värme i någons lägenhet."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad eldar pannorna i värmeverket med?",
+    "promptSv": "Hur många rör har ett fjärrvärmenät bredvid varandra?",
     "options": [
-     "Flis och sopor",
-     "Olja och kol",
-     "Bara el",
-     "Gas från Norge"
+     "Två",
+     "Ett",
+     "Tre",
+     "Fyra"
     ],
     "correctIndex": 0,
-    "explanationSv": "Första dagen får Takeshi se värmeverket, där pannorna eldar med flis och sopor.",
-    "explanationJa": "{木|き}くずとごみを{燃|も}やしています。"
+    "explanationSv": "Nätet har alltid två rör bredvid varandra.",
+    "explanationJa": "{地域暖房|ちいきだんぼう}{網|もう}には、いつも{二本|にほん}の{管|くだ}が{並|なら}んでいます。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför kokar inte vattnet i framledningen?",
+    "focus": "usage",
+    "promptSv": "I vilket rör går det svalare vattnet tillbaka?",
     "options": [
-     "Trycket är högt",
-     "Vattnet är kallt",
-     "Rören är av plast",
-     "Det är vinter"
+     "Returledningen",
+     "Framledningen",
+     "Kulverten",
+     "Anslutningen"
     ],
     "correctIndex": 0,
-    "explanationSv": "Det kan vara över hundra grader, men det kokar inte eftersom trycket är högt.",
-    "explanationJa": "{圧力|あつりょく}が{高|たか}いので{沸騰|ふっとう}しません。"
+    "explanationSv": "När vattnet har gett ifrån sig sin värme går det tillbaka i returledningen för att värmas igen.",
+    "explanationJa": "{冷|さ}めた{水|みず}は{戻|もど}りの{配管|はいかん}を{通|とお}って{戻|もど}ります。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad händer med vattnet i husen?",
-    "options": [
-     "Det svalnar",
-     "Det kokar",
-     "Det blir smutsigt",
-     "Det försvinner"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "I husen svalnar vattnet, och sedan kommer det tillbaka till oss i returledningen.",
-    "explanationJa": "{建物|たてもの}の{中|なか}で{水|みず}は{冷|さ}めます。"
+    "focus": "inference",
+    "statementSv": "Hetvattnet i rören kokar inte, trots att det är över 100 grader.",
+    "correct": true,
+    "explanationSv": "Vattnet kan vara över 100 grader, men det kokar inte, eftersom trycket i rören är högt.",
+    "explanationJa": "{管|くだ}の{中|なか}の{圧力|あつりょく}が{高|たか}いので、100{度|ど}を{超|こ}えても{沸騰|ふっとう}しません。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Vattnet från fjärrvärmenätet blandas med husets eget vatten.",
+    "statementSv": "Vattnet från fjärrvärmenätet går direkt ut i husets element.",
     "correct": false,
-    "explanationSv": "De blandas aldrig.",
-    "explanationJa": "{網|もう}の{水|みず}と{家|いえ}の{水|みず}は{決|けっ}して{混|ま}ざりません。"
+    "explanationSv": "Vattnet i nätet kommer alltså aldrig ut i huset.",
+    "explanationJa": "{地域暖房|ちいきだんぼう}{網|もう}の{水|みず}が{家|いえ}の{中|なか}に{入|はい}ることはありません。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Felet på Storgatan påverkade många hushåll.",
-    "correct": true,
-    "explanationSv": "Det blir en driftstörning, och hundra hus får kalla element i några timmar.",
-    "explanationJa": "100{軒|けん}の{家|いえ}のラジエーターが{冷|つめ}たくなりました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Ungefär hälften av alla bostäder och lokaler i Sverige värms med fjärrvärme.",
-    "source": "Energiföretagen Sverige",
-    "checked": "2026-11-22",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Vattnet i fjärrvärmenätets framledning kan vara över 100 grader och kokar inte eftersom det står under tryck.",
-    "source": "Energiföretagen Sverige",
-    "checked": "2026-11-22",
-    "recheck": "aldrig"
+    "promptSv": "Varför är det viktigt att sortera soporna rätt, enligt texten?",
+    "options": [
+     "Värmeverket vill ha mer plast",
+     "Bara det som inte kan återvinnas ska eldas",
+     "Fyrfackskärlen blir annars för tunga",
+     "Kulverten kan annars gå sönder"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Många värmeverk eldar med sopor som inte kan återvinnas.",
+    "explanationJa": "{熱供給|ねつきょうきゅう}プラントでは、リサイクルできないごみを{燃|も}やすからです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur husen värms upp där ni bor, i Sverige och i Japan.",
+  "scenarioSv": "Ni pratar om hur man värmer bostäder och om sopsortering.",
   "discussionPoints": [
-   "Hur värms ditt hem upp: med fjärrvärme, värmepump eller något annat?",
-   "Har du varit med om att värmen eller vattnet försvann en dag? Vad gjorde du?",
-   "Vad tycker du om att bränna sopor för att värma upp hus?",
-   "Finns det fjärrvärme där du kommer ifrån i Japan?"
+   "Hur värms bostaden där du bor?",
+   "Hur sorterar du dina sopor hemma?",
+   "Tycker du att det är bra att elda sopor för att göra värme? Varför eller varför inte?",
+   "Hur värmer man hus i Japan jämfört med i Sverige?"
   ]
  },
  "standard": 2

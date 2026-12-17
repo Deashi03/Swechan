@@ -1,30 +1,33 @@
 {
  "id": "m.propellerflygplan",
- "contentVersion": 4,
- "updatedAt": "2026-12-13",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-17",
  "titleSv": "Propellerflygplan",
  "titleJa": "プロペラ{機|き}",
- "descriptionSv": "Du lär dig tala om små flygplan, helikoptrar och flyg som hobby, och kan förstå en flyglärare som förklarar hur man startar, taxar och tar flygcertifikat.",
- "descriptionJa": "{小型機|こがたき}やヘリコプター、{趣味|しゅみ}としての{飛行|ひこう}について{話|はな}せるようになります。{飛行教官|ひこうきょうかん}がエンジンのかけ{方|かた}、{地上|ちじょう}での{走行|そうこう}、{操縦士免許|そうじゅうしめんきょ}の{取|と}り{方|かた}を{説明|せつめい}するのを{理解|りかい}できるようになります。",
+ "descriptionSv": "Lär dig förklara hur ett propellerflygplan drivs framåt, jämföra olika flygmotorer och berätta hur man lär sig att flyga i en klubb.",
+ "descriptionJa": "プロペラ{機|き}がどのように{前|まえ}へ{進|すす}むかを{説明|せつめい}し、いろいろな{航空|こうくう}エンジンを{比|くら}べ、クラブで{操縦|そうじゅう}を{習|なら}う{方法|ほうほう}について{話|はな}せるようになります。",
  "categoryId": "R07-A06-T04",
  "tags": [
   "flyg",
-  "teknik",
-  "fritid"
+  "teknik"
  ],
  "level": "B1",
  "prerequisites": [
   "m.jetmotorer"
  ],
  "related": [],
- "recommendedOrder": 4244,
+ "recommendedOrder": 4210.6309,
  "words": [
   {
-   "senseId": "s.propeller.1",
+   "senseId": "s.flygbränsle.1",
    "active": true
   },
   {
-   "senseId": "s.snurra.1",
+   "senseId": "s.överljudsfart.1",
+   "active": true
+  },
+  {
+   "senseId": "s.propeller.1",
    "active": true
   },
   {
@@ -33,11 +36,11 @@
   },
   {
    "senseId": "s.kolvmotor.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.turbopropmotor.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.småflygplan.1",
@@ -52,138 +55,92 @@
    "active": true
   },
   {
-   "senseId": "s.pilot.1",
-   "active": true
-  },
-  {
    "senseId": "s.flygcertifikat.1",
-   "active": true
-  },
-  {
-   "senseId": "s.landningsbana.1",
-   "active": true
-  },
-  {
-   "senseId": "s.flygfält.1",
-   "active": true
-  },
-  {
-   "senseId": "s.taxa.1",
-   "active": true
-  },
-  {
-   "senseId": "s.sjöflygplan.1",
-   "active": true
-  },
-  {
-   "senseId": "s.helikopter.1",
-   "active": true
-  },
-  {
-   "senseId": "s.konstflygning.1",
-   "active": false
-  },
-  {
-   "senseId": "s.fallskärm.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Lektion på flygfältet",
+  "titleSv": "Propeller eller jetmotor?",
   "paragraphs": [
-   "Hiroshi är 35 år och arbetar som ingenjör i Västerås. Som barn i Japan drömde han om att flyga. Nu har han gått med i en flygklubb och håller på att ta flygcertifikat.",
-   "Klubben har tre småflygplan med kolvmotor och en propeller. Före varje tur går Hiroshi runt planet och kontrollerar allt. Sedan startar han motorn, och propellern börjar snurra. Han taxar ut till landningsbanan, som är av gräs.",
-   "Hans lärare heter Karin. Hon har varit pilot i trettio år, först på ett flygbolag och nu på klubben. – Ett litet propellerflygplan är bra att lära sig på, säger hon. Det flyger långsamt och förlåter små fel.",
-   "Från luften ser de ett större propellerflygplan med två turbopropmotorer och en gul helikopter på väg till sjukhuset. Vid en brygga i Mälaren ligger ett sjöflygplan.",
-   "På söndagen har klubben flygdag på flygfältet. Ett rött plan visar konstflygning med loopar, och några medlemmar hoppar fallskärm. Hiroshi behöver minst 45 timmar i luften för sitt certifikat. – Snart får du flyga ensam, säger Karin."
+   "Ett flygplan behöver en kraft som drar eller trycker det framåt. I de första flygplanen kom kraften från en propeller, alltså två eller flera blad som snurrar fort på en axel. Bladen fungerar ungefär som små vingar: de trycker luften bakåt, och då rör sig planet framåt. Ett propellerflygplan är därför ett plan som drivs av en eller flera propellrar.",
+   "Små propellerflygplan har oftast en kolvmotor. Den fungerar ungefär som motorn i en bil: kolvar rör sig upp och ner i cylindrar, och kraften får propellern att snurra. Större propellerflygplan har i stället en turbopropmotor. Den liknar en jetmotor, men det mesta av kraften går till propellern och inte till strålen bakåt.",
+   "Ett jetplan flyger fortare och högre än ett propellerflygplan. Vissa stridsflygplan kan till och med flyga i överljudsfart, alltså fortare än ljudet. På korta sträckor är propellerflygplan ändå ofta bättre, eftersom de drar mindre flygbränsle. Därför används de mycket på linjer mellan mindre städer.",
+   "Många som vill lära sig att flyga börjar i en flygklubb. Medlemmarna delar på klubbens småflygplan, och erfarna piloter lär ut hur man gör. För att få flyga ett plan själv måste man ta flygcertifikat, på samma sätt som man tar körkort för att köra bil. Man läser teori och flyger med en lärare, och till slut gör man ett prov i luften.",
+   "Ett småflygplan med en kolvmotor är bra att lära sig på. Det flyger långsamt och tål små fel. Den som har certifikat kan sedan flyga på fritiden, och den som vill göra det till sitt yrke kan läsa vidare."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad håller Hiroshi på med i flygklubben?",
+    "promptSv": "Vilken motor har små propellerflygplan oftast?",
     "options": [
-     "Han lagar flygplan",
-     "Han säljer biljetter",
-     "Han lär ut konstflygning",
-     "Han tar flygcertifikat"
+     "En turbopropmotor",
+     "En kolvmotor",
+     "En jetmotor",
+     "En elmotor"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Nu har han gått med i en flygklubb och håller på att ta flygcertifikat.",
-    "explanationJa": "{操縦士免許|そうじゅうしめんきょ}を{取|と}ろうとしています。"
+    "correctIndex": 1,
+    "explanationSv": "Små propellerflygplan har oftast en kolvmotor.",
+    "explanationJa": "{小|ちい}さなプロペラ{機|き}には、たいていピストンエンジンがついています。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad är landningsbanan på klubbens flygfält gjord av?",
-    "options": [
-     "Asfalt",
-     "Sten",
-     "Gräs",
-     "Sand"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Han taxar ut till landningsbanan, som är av gräs.",
-    "explanationJa": "{滑走路|かっそうろ}は{草地|くさち}です。"
+    "statementSv": "I en turbopropmotor går det mesta av kraften till strålen bakåt.",
+    "correct": false,
+    "explanationSv": "Den liknar en jetmotor, men det mesta av kraften går till propellern och inte till strålen bakåt.",
+    "explanationJa": "ターボプロップエンジンでは、{力|ちから}のほとんどは{後|うし}ろへの{噴流|ふんりゅう}ではなく、プロペラに{使|つか}われます。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför är ett litet propellerflygplan bra att lära sig på, enligt Karin?",
+    "focus": "inference",
+    "promptSv": "Varför flyger man ofta propellerflygplan mellan mindre städer?",
     "options": [
-     "Det är billigast att köpa",
-     "Det flyger långsamt och förlåter små fel",
-     "Det har ingen motor",
-     "Det kan landa på vatten"
+     "De flyger i överljudsfart",
+     "De flyger högre än jetplan",
+     "De behöver ingen pilot",
+     "De drar mindre bränsle på korta sträckor"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Det flyger långsamt och förlåter små fel.",
-    "explanationJa": "ゆっくり{飛|と}び、{小|ちい}さなミスを{許|ゆる}してくれるからです。"
+    "correctIndex": 3,
+    "explanationSv": "På korta sträckor är propellerflygplan ändå ofta bättre, eftersom de drar mindre flygbränsle.",
+    "explanationJa": "{短|みじか}い{距離|きょり}では、プロペラ{機|き}のほうが{航空燃料|こうくうねんりょう}が{少|すく}なくてすむからです。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Hiroshi och Karin såg en helikopter från luften.",
-    "correct": true,
-    "explanationSv": "Från luften ser de … en gul helikopter på väg till sjukhuset.",
-    "explanationJa": "{空|そら}から{黄色|きいろ}いヘリコプターが{見|み}えました。"
+    "focus": "usage",
+    "promptSv": "Vilket uttryck är rätt?",
+    "options": [
+     "Göra flygcertifikat",
+     "Köra flygcertifikat",
+     "Läsa flygcertifikat",
+     "Ta flygcertifikat"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "För att få flyga ett plan själv måste man ta flygcertifikat, på samma sätt som man tar körkort för att köra bil.",
+    "explanationJa": "「körkort（{運転免許|うんてんめんきょ}）」と{同|おな}じように、「ta flygcertifikat」と{言|い}います。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Hiroshi har redan alla timmar i luften som han behöver.",
+    "statementSv": "I en flygklubb har varje medlem ett eget plan.",
     "correct": false,
-    "explanationSv": "Hiroshi behöver minst 45 timmar i luften för sitt certifikat. – Snart får du flyga ensam, säger Karin.",
-    "explanationJa": "まだ{必要|ひつよう}な{飛行時間|ひこうじかん}に{達|たっ}していません。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "För ett privatflygcertifikat för flygplan (PPL) krävs minst 45 flygtimmar.",
-    "source": "Transportstyrelsen, ”Privatflygcertifikat för flygplan (PPL(A))”",
-    "checked": "2026-11-23",
-    "recheck": "årligen"
-   },
-   {
-    "text": "I en turbopropmotor driver en gasturbin en propeller.",
-    "source": "Nationalencyklopedin, uppslaget ”turbopropmotor”",
-    "checked": "2026-11-23",
-    "recheck": "aldrig"
+    "explanationSv": "Medlemmarna delar på klubbens småflygplan, och erfarna piloter lär ut hur man gör.",
+    "explanationJa": "メンバーはクラブの{小型機|こがたき}を{共同|きょうどう}で{使|つか}うので、{一人|ひとり}ひとりが{自分|じぶん}の{飛行機|ひこうき}を{持|も}っているわけではありません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om små flygplan och om att flyga som hobby.",
+  "scenarioSv": "Ni pratar om olika sorters flygplan och om att flyga som hobby.",
   "discussionPoints": [
-   "Har du flugit med ett propellerflygplan eller en helikopter? Hur var det?",
+   "Har du flugit med ett propellerflygplan? Hur kändes det jämfört med ett jetplan?",
    "Skulle du vilja ta flygcertifikat? Varför eller varför inte?",
-   "Vad tycker du om flygdagar med konstflygning?",
-   "Vilka hobbyer i Sverige tycker du är dyra, och vilka är billiga?"
+   "Varför tror du att det inte finns några passagerarplan som flyger i överljudsfart i dag?",
+   "Vilka hobbyer kräver ett certifikat eller ett prov i ditt land?"
   ]
  },
  "standard": 2

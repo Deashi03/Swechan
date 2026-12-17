@@ -1,11 +1,11 @@
 {
  "id": "m.beskara-och-gallra",
- "contentVersion": 12,
- "updatedAt": "2026-12-13",
- "titleSv": "Beskära och gallra",
- "titleJa": "{剪定|せんてい}と{間引|まび}き",
- "descriptionSv": "Du lär dig prata om hur man sköter en trädgård: hur man klipper, beskär och gallrar, och vilka verktyg man använder.",
- "descriptionJa": "{庭|にわ}の{手入|てい}れ、つまり{刈|か}り{込|こ}み、{剪定|せんてい}、{間引|まび}きのしかたと、そのときに{使|つか}う{道具|どうぐ}について{話|はな}せるようになります。",
+ "contentVersion": 13,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Beskära och ansa",
+ "titleJa": "{剪定|せんてい}と{庭|にわ}の{手入|てい}れ",
+ "descriptionSv": "Du lär dig prata om hur man sköter en trädgård, vilka verktyg man använder och vad man gör med det man plockar på hösten.",
+ "descriptionJa": "{庭|にわ}の{手入|てい}れのしかたと、そのときに{使|つか}う{道具|どうぐ}、そして{秋|あき}に{収穫|しゅうかく}したものをどうするかについて{話|はな}せるようになります。",
  "categoryId": "R05-A04-T06",
  "tags": [
   "växter",
@@ -14,30 +14,13 @@
  ],
  "level": "B2",
  "prerequisites": [
-  "m.jord-och-kompost",
-  "m.prydnadsbuskar"
+  "m.giftiga-vaxter"
  ],
  "related": [],
- "recommendedOrder": 2854,
+ "recommendedOrder": 2800.72,
  "words": [
   {
    "senseId": "s.vildvuxen.1",
-   "active": true
-  },
-  {
-   "senseId": "s.häck.1",
-   "active": true
-  },
-  {
-   "senseId": "s.häcksax.1",
-   "active": true
-  },
-  {
-   "senseId": "s.gren.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kvist.1",
    "active": true
   },
   {
@@ -53,39 +36,27 @@
    "active": true
   },
   {
-   "senseId": "s.knopp.1",
-   "active": false
-  },
-  {
-   "senseId": "s.skott.2",
-   "active": true
-  },
-  {
    "senseId": "s.tjuvskott.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.toppa.2",
    "active": true
   },
   {
-   "senseId": "s.gallra.2",
-   "active": true
-  },
-  {
-   "senseId": "s.gles.1",
-   "active": false
-  },
-  {
    "senseId": "s.rensa-ogräs.1",
    "active": true
   },
   {
-   "senseId": "s.vissen.1",
+   "senseId": "s.ansa.1",
    "active": true
   },
   {
-   "senseId": "s.ansa.1",
+   "senseId": "s.blåna.1",
+   "active": true
+  },
+  {
+   "senseId": "s.sylta.1",
    "active": true
   }
  ],
@@ -95,7 +66,7 @@
    "När Elsa och Kenji köpte sitt hus var trädgården helt vildvuxen. Häcken var två meter hög, och gamla grenar hängde ner överallt. – Var ska vi börja? frågade Kenji.",
    "Elsas morfar Gunnar kom och hjälpte dem. Först klippte han häcken med häcksaxen. Sedan beskar han det gamla äppelträdet. Tunna kvistar klippte han med sekatören, och de tjocka grenarna tog han med grensaxen. – Titta här, sa han och visade en knopp. Här kommer det blommor i vår.",
    "Gunnar tog också bort alla tjuvskott som växte rakt upp. – De tar bara kraft från trädet, förklarade han. På våren visade han Elsa hur man toppar basilikan så att den får nya skott på sidorna.",
-   "I maj sådde Kenji morötter. Snart stod de små plantorna mycket tätt. – Du måste gallra dem, sa Gunnar. När han var klar stod morötterna glest, med lagom avstånd mellan varje planta.",
+   "I augusti plockade de plommon, och Elsa syltade dem i stora glasburkar. I september gick de till skogen för att plocka svamp. Kenji skar i en sopp, och den började blåna. – Vissa soppar blånar när man skär i dem, sa Gunnar. Det betyder inte att de är farliga, men plocka bara svamp som du känner igen.",
    "Hela sommaren var de ute och rensade ogräs och klippte bort vissna blommor. Nu tycker Gunnar att det är roligt att ansa trädgården tillsammans med dem. – Det tar tid, men det är värt det, säger han."
   ],
   "questions": [
@@ -132,7 +103,7 @@
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför tog Gunnar bort tjuvskotten?",
     "options": [
      "De tar kraft från trädet",
@@ -148,10 +119,10 @@
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Efter gallringen stod morötterna fortfarande mycket tätt.",
-    "correct": false,
-    "explanationSv": "När han var klar stod morötterna glest, med lagom avstånd mellan varje planta.",
-    "explanationJa": "{間引|まび}いたあとは、ちょうどよい{間隔|かんかく}になりました。"
+    "statementSv": "Soppen som Kenji skar i blev blå.",
+    "correct": true,
+    "explanationSv": "Kenji skar i en sopp, och den började blåna.",
+    "explanationJa": "ケンジがイグチを{切|き}ると、{切|き}り{口|くち}が{青|あお}くなり{始|はじ}めました。"
    },
    {
     "kind": "truefalse",

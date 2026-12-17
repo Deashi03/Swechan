@@ -1,7 +1,7 @@
 {
  "id": "m.tvattsymboler-och-tvattrad",
- "contentVersion": 8,
- "updatedAt": "2026-12-13",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-17",
  "titleSv": "Tvättsymboler och tvättråd",
  "titleJa": "{洗濯表示|せんたくひょうじ}とお{手入|てい}れ{方法|ほうほう}",
  "descriptionSv": "Lär dig läsa tvättsymbolerna på lappen i kläderna och förstå vad de säger om tvätt, torkning, strykning och kemtvätt.",
@@ -13,34 +13,17 @@
  ],
  "level": "B1",
  "prerequisites": [
-  "m.stil-och-tillfalle",
-  "m.avlopp-och-vattenkranar"
+  "m.vaskor-och-ryggsackar"
  ],
  "related": [],
- "recommendedOrder": 329,
+ "recommendedOrder": 300.6021,
  "words": [
-  {
-   "senseId": "s.symbol.1",
-   "active": true
-  },
   {
    "senseId": "s.skötselråd.1",
    "active": true
   },
   {
    "senseId": "s.balja.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kryss.1",
-   "active": true
-  },
-  {
-   "senseId": "s.punkt.1",
-   "active": true
-  },
-  {
-   "senseId": "s.cirkel.1",
    "active": true
   },
   {
@@ -73,30 +56,18 @@
   },
   {
    "senseId": "s.torktumling.1",
-   "active": false
-  },
-  {
-   "senseId": "s.plantorka.1",
-   "active": false
-  },
-  {
-   "senseId": "s.hängtorka.1",
-   "active": false
-  },
-  {
-   "senseId": "s.tål-ej.1",
-   "active": false
+   "active": true
   }
  ],
  "reading": {
   "titleSv": "Vad betyder symbolerna?",
   "paragraphs": [
-   "Leo ska tvätta sina kläder själv för första gången. Han tittar på lappen i tröjan och ser fem små symboler. ”Vad betyder de?” frågar han.",
-   "”Det är skötselråd”, säger Erik. ”Baljan betyder att tröjan tål maskintvätt. Siffran i baljan är den högsta tvättemperaturen, här 40 grader.”",
-   "”Om det finns en hand i baljan betyder det handtvätt. Ett streck under baljan betyder fintvätt, alltså ett försiktigt program.”",
-   "”Och krysset?” ”Ett kryss över en symbol betyder att man inte får göra det. Här står det ’tål ej’ torktumling, så du får inte torktumla tröjan. Du ska hängtorka den.”",
+   "Leo ska tvätta sina kläder själv för första gången. Han tittar på lappen i tröjan och ser fem små symboler. – Vad betyder de? frågar han.",
+   "– Det är skötselråd, säger Erik. Baljan betyder att tröjan tål maskintvätt. Siffran i baljan är den högsta tvättemperaturen, här 40 grader.",
+   "– Om det finns en hand i baljan betyder det handtvätt. Ett streck under baljan betyder fintvätt, alltså ett försiktigt program.",
+   "– Och krysset? – Ett kryss över en symbol betyder att man inte får göra det. Här står det att tröjan inte tål torktumling, så du får inte torktumla den. Du ska hänga den på tork i stället.",
    "Punkterna i strykjärnet visar hur varmt man får stryka. En cirkel betyder att man kan kemtvätta plagget.",
-   "Mias ylletröja ska man plantorka, och Eriks kostym måste man kemtvätta. ”Det är som ett eget språk”, säger Leo."
+   "Mias ylletröja ska torka liggande på en handduk, och Eriks kostym måste man kemtvätta. – Det är som ett eget språk, säger Leo."
   ],
   "questions": [
    {
@@ -111,8 +82,8 @@
      "Att man inte får tvätta"
     ],
     "correctIndex": 2,
-    "explanationSv": "”Baljan betyder att tröjan tål maskintvätt.”",
-    "explanationJa": "{洗濯機|せんたくき}で{洗|あら}えるという{意味|いみ}です。"
+    "explanationSv": "Baljan betyder att tröjan tål maskintvätt.",
+    "explanationJa": "たらいのマークは、{洗濯機|せんたくき}で{洗|あら}えるという{意味|いみ}です。"
    },
    {
     "kind": "choice",
@@ -127,7 +98,7 @@
     ],
     "correctIndex": 3,
     "explanationSv": "Siffran i baljan är den högsta tvättemperaturen, här 40 grader.",
-    "explanationJa": "40{度|ど}です。"
+    "explanationJa": "たらいの{中|なか}の{数字|すうじ}が{最高洗濯温度|さいこうせんたくおんど}で、ここでは40{度|ど}です。"
    },
    {
     "kind": "truefalse",
@@ -135,23 +106,23 @@
     "focus": "detail",
     "statementSv": "Leo får torktumla tröjan.",
     "correct": false,
-    "explanationSv": "Här står det ’tål ej’ torktumling, så du får inte torktumla tröjan.",
-    "explanationJa": "{乾燥機|かんそうき}はだめです。"
+    "explanationSv": "Här står det att tröjan inte tål torktumling, så du får inte torktumla den.",
+    "explanationJa": "このセーターは{乾燥機|かんそうき}にかけられないので、{干|ほ}して{乾|かわ}かします。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vad visar punkterna i strykjärnet?",
+    "focus": "usage",
+    "promptSv": "Vilket program väljer man för en ömtålig blus?",
     "options": [
-     "Hur länge man ska tvätta",
-     "Vilket program man ska välja",
-     "Hur varmt man får stryka",
-     "Hur mycket tvättmedel man behöver"
+     "Torktumling",
+     "Handtvätt i varmt vatten",
+     "Fintvätt",
+     "Ett varmt program på 90 grader"
     ],
     "correctIndex": 2,
-    "explanationSv": "Punkterna i strykjärnet visar hur varmt man får stryka.",
-    "explanationJa": "アイロンの{温度|おんど}です。"
+    "explanationSv": "Ett streck under baljan betyder fintvätt, alltså ett försiktigt program.",
+    "explanationJa": "デリケートな{服|ふく}には、やさしい{洗濯|せんたく}コース（fintvätt）を{選|えら}びます。"
    },
    {
     "kind": "truefalse",
@@ -159,8 +130,8 @@
     "focus": "inference",
     "statementSv": "Leo tycker att symbolerna är lätta att förstå.",
     "correct": false,
-    "explanationSv": "”Det är som ett eget språk”, säger Leo.",
-    "explanationJa": "{独自|どくじ}の{言語|げんご}のようだと{言|い}っています。"
+    "explanationSv": "– Det är som ett eget språk, säger Leo.",
+    "explanationJa": "レオは、マークが{独自|どくじ}の{言葉|ことば}のようでわかりにくいと{思|おも}っています。"
    }
   ],
   "factSources": [

@@ -1,28 +1,24 @@
 {
  "id": "m.apotek-och-hygienbutiker",
- "contentVersion": 3,
- "updatedAt": "2026-12-02",
+ "contentVersion": 4,
+ "updatedAt": "2026-12-17",
  "titleSv": "Apotek och hygienbutiker",
  "titleJa": "{薬局|やっきょく}とドラッグストア",
- "descriptionSv": "Lär dig handla medicin utan recept, plåster och vardagliga hygienartiklar på apoteket och i hygienbutiken.",
- "descriptionJa": "{薬局|やっきょく}やドラッグストアで、{市販|しはん}の{薬|くすり}やばんそうこう、{日用|にちよう}の{衛生|えいせい}{用品|ようひん}を{買|か}えるようになります。",
+ "descriptionSv": "Lär dig handla hygienartiklar och enkel medicin, fråga efter det du behöver och be om ett kvitto som visar vad varje sak kostar.",
+ "descriptionJa": "{衛生|えいせい}{用品|ようひん}や{簡単|かんたん}な{薬|くすり}を{買|か}い、{必要|ひつよう}なものを{尋|たず}ねて、{一|ひと}つ{一|ひと}つの{値段|ねだん}が{分|わ}かるレシートを{頼|たの}めるようになります。",
  "categoryId": "R01-A05-T03",
  "tags": [
-  "handel",
-  "butik",
+  "vardag",
+  "handla",
   "hygien"
  ],
- "level": "A2",
+ "level": "B1",
  "prerequisites": [
-  "m.elektronikbutiker"
+  "m.bankkort-och-kontanter"
  ],
  "related": [],
- "recommendedOrder": 517,
+ "recommendedOrder": 500.6125,
  "words": [
-  {
-   "senseId": "s.apotek.1",
-   "active": true
-  },
   {
    "senseId": "s.receptfri.1",
    "active": true
@@ -32,15 +28,7 @@
    "active": true
   },
   {
-   "senseId": "s.kosttillskott.1",
-   "active": false
-  },
-  {
    "senseId": "s.plåster.1",
-   "active": true
-  },
-  {
-   "senseId": "s.handsprit.1",
    "active": true
   },
   {
@@ -56,10 +44,6 @@
    "active": true
   },
   {
-   "senseId": "s.solkräm.1",
-   "active": true
-  },
-  {
    "senseId": "s.våtservett.1",
    "active": true
   },
@@ -68,101 +52,96 @@
    "active": true
   },
   {
-   "senseId": "s.blöja.1",
-   "active": true
-  },
-  {
    "senseId": "s.mensskydd.1",
    "active": true
   },
   {
-   "senseId": "s.tampong.1",
+   "senseId": "s.specificerad.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Inköpslista",
+  "titleSv": "Karin handlar inför resan",
   "paragraphs": [
-   "Aiko har en lista med saker som hon ska köpa. Först går hon till apoteket. Hon har ont i halsen och köper halstabletter. Det är receptfritt.",
-   "Hon frågar också om vitaminer. ”Många tar dem som kosttillskott på vintern”, säger personalen. Hon köper också plåster och en liten flaska handsprit.",
-   "Sedan går hon till en hygienbutik. Där är hygienartiklar billigare än på apoteket. Hon köper schampo, tandkräm och oparfymerad tvål, eftersom Mia har känslig hud.",
-   "Till semestern behöver familjen solkräm och våtservetter. Bomullspinnar har de slut på också.",
-   "Aikos kollega har fått en bebis, och Aiko köper ett paket blöjor som present.",
-   "Mensskydd finns bredvid tvålen. Hon tar ett paket tamponger. Nu är listan klar."
+   "Karin ska åka på en kurs med jobbet i tre dagar. Kvällen innan går hon till en hygienbutik nära stationen för att köpa det hon behöver.",
+   "Hon tar en korg och går till gången med hygienartiklar. Där väljer hon tandkräm, ett litet schampo och en oparfymerad tvål. – Starka dofter får jag ont i huvudet av, säger hon till sin kollega Anna, som är med.",
+   "Sedan lägger hon ett paket bomullspinnar, våtservetter och några plåster i korgen. Hon tar också mensskydd från hyllan bredvid tvålen.",
+   "Karin har lite ont i halsen. Vid kassan står det halstabletter och receptfri medicin mot huvudvärk. – Det är bra att man kan köpa det här utan recept, säger Anna. Karin tar ett paket av varje.",
+   "När hon ska betala frågar hon: – Kan jag få ett specificerat kvitto? Jobbet betalar för en del av sakerna, så hon måste visa vad varje sak kostar. Kassören skriver ut kvittot, och Karin lägger det i plånboken."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför köper Aiko halstabletter?",
+    "focus": "detail",
+    "promptSv": "Varför köper Karin oparfymerad tvål?",
     "options": [
-     "Mia är sjuk",
-     "De är på extrapris",
-     "Hon är trött",
-     "Hon har ont i halsen"
+     "Den är billigast.",
+     "Anna tycker om den.",
+     "Den finns i liten flaska.",
+     "Hon får ont i huvudet av starka dofter."
     ],
     "correctIndex": 3,
-    "explanationSv": "Hon har ont i halsen och köper halstabletter.",
-    "explanationJa": "のどが{痛|いた}いからです。"
+    "explanationSv": "– Starka dofter får jag ont i huvudet av, säger hon till sin kollega Anna, som är med.",
+    "explanationJa": "{強|つよ}い{香|かお}りで{頭|あたま}が{痛|いた}くなるので、{無香料|むこうりょう}のせっけんを{選|えら}びます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad tar många som kosttillskott på vintern?",
-    "options": [
-     "Halstabletter",
-     "Vitaminer",
-     "Handsprit",
-     "Solkräm"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "”Många tar dem som kosttillskott på vintern.”",
-    "explanationJa": "ビタミンです。"
+    "statementSv": "Karin har ont i halsen.",
+    "correct": true,
+    "explanationSv": "Karin har lite ont i halsen.",
+    "explanationJa": "カーリンは{少|すこ}しのどが{痛|いた}いです。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför köper hon oparfymerad tvål?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att medicinen är receptfri?",
     "options": [
-     "Den är billigast",
-     "Den luktar gott",
-     "Erik vill det",
-     "Mia har känslig hud"
+     "Man kan köpa den utan att gå till en läkare.",
+     "Den kostar ingenting.",
+     "Bara läkare får köpa den.",
+     "Den är för barn."
     ],
-    "correctIndex": 3,
-    "explanationSv": "Hon köper oparfymerad tvål, eftersom Mia har känslig hud.",
-    "explanationJa": "ミアの{肌|はだ}が{敏感|びんかん}だからです。"
+    "correctIndex": 0,
+    "explanationSv": "– Det är bra att man kan köpa det här utan recept, säger Anna.",
+    "explanationJa": "「receptfri」は、{医者|いしゃ}の{処方箋|しょほうせん}がなくても{買|か}えるという{意味|いみ}です。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Hygienartiklar är dyrare i hygienbutiken än på apoteket.",
-    "correct": false,
-    "explanationSv": "Där är hygienartiklar billigare än på apoteket.",
-    "explanationJa": "ドラッグストアのほうが{安|やす}いです。"
+    "focus": "inference",
+    "promptSv": "Varför behöver Karin ett specificerat kvitto?",
+    "options": [
+     "Hon vill byta tvålen.",
+     "Hon måste visa jobbet vad varje sak kostar.",
+     "Kassören säger att hon måste ta det.",
+     "Hon samlar på kvitton."
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Jobbet betalar för en del av sakerna, så hon måste visa vad varje sak kostar.",
+    "explanationJa": "{会社|かいしゃ}が{一部|いちぶ}を{払|はら}うので、{一|ひと}つ{一|ひと}つの{値段|ねだん}を{見|み}せる{必要|ひつよう}があります。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Blöjorna är till Aikos egen familj.",
+    "focus": "detail",
+    "statementSv": "Karin handlar tillsammans med sin syster.",
     "correct": false,
-    "explanationSv": "Aikos kollega har fått en bebis, och Aiko köper ett paket blöjor som present.",
-    "explanationJa": "{同僚|どうりょう}へのプレゼントです。"
+    "explanationSv": "– Starka dofter får jag ont i huvudet av, säger hon till sin kollega Anna, som är med.",
+    "explanationJa": "カーリンと{一緒|いっしょ}にいるのは{同僚|どうりょう}のアンナです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om apotek och hygienbutiker: vad ni köper där, vad som är receptfritt och hur det är i Japan.",
+  "scenarioSv": "Ni pratar om att handla hygienartiklar och enkel medicin.",
   "discussionPoints": [
-   "Vad köper du oftast på apoteket?",
-   "Köper du hygienartiklar på apoteket, i mataffären eller i en hygienbutik?",
-   "Använder du solkräm på sommaren?",
-   "Hur skiljer sig japanska apotek och drugstores från svenska?"
+   "Var köper du tvål, schampo och tandkräm?",
+   "Vad har du alltid med dig när du reser?",
+   "Vilken receptfri medicin brukar man ha hemma i Japan?",
+   "Brukar du spara kvitton? Varför eller varför inte?"
   ]
  },
  "standard": 2

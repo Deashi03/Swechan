@@ -1,25 +1,48 @@
 {
  "id": "m.dna-och-rna",
- "contentVersion": 11,
- "updatedAt": "2026-12-13",
- "titleSv": "DNA och RNA",
- "titleJa": "DNAとRNA",
- "descriptionSv": "Lär dig hur DNA och RNA är byggda, hur baserna passar ihop och hur man kan få fram DNA ur jordgubbar i köket.",
- "descriptionJa": "DNAとRNAのつくり、{塩基|えんき}どうしの{組|く}み{合|あ}わせ{方|かた}、そして{台所|だいどころ}でいちごからDNAを{取|と}り{出|だ}す{方法|ほうほう}を{学|まな}びます。",
- "categoryId": "R06-A05-T02",
+ "contentVersion": 12,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Molekyler som styr kroppen",
+ "titleJa": "{体|からだ}をコントロールする{分子|ぶんし}",
+ "descriptionSv": "Lär dig förklara vad som händer i kroppen vid en allergi, hur läkemedel och koffein kan blockera signaler och hur DNA och RNA är byggda.",
+ "descriptionJa": "アレルギーのとき{体|からだ}の{中|なか}で{何|なに}が{起|お}こるか、{薬|くすり}やカフェインがどのようにシグナルをふさぐか、そしてDNAとRNAがどのような{構造|こうぞう}をしているかを{説明|せつめい}できるようになります。",
+ "categoryId": "R06-A05-T01",
  "tags": [
+  "natur",
   "biologi",
-  "genetik"
+  "molekyler"
  ],
- "level": "B2",
+ "level": "C1",
  "prerequisites": [
-  "m.cellsignalering",
-  "m.alkoholer",
-  "m.syskon-och-kusiner"
+  "m.cellsignalering"
  ],
  "related": [],
- "recommendedOrder": 3521,
+ "recommendedOrder": 3510.5054,
  "words": [
+  {
+   "senseId": "s.pollen.1",
+   "active": true
+  },
+  {
+   "senseId": "s.allergi.1",
+   "active": true
+  },
+  {
+   "senseId": "s.blockera.2",
+   "active": true
+  },
+  {
+   "senseId": "s.histamin.1",
+   "active": true
+  },
+  {
+   "senseId": "s.läkemedel.1",
+   "active": true
+  },
+  {
+   "senseId": "s.koffein.1",
+   "active": true
+  },
   {
    "senseId": "s.DNA.1",
    "active": true
@@ -29,170 +52,96 @@
    "active": true
   },
   {
-   "senseId": "s.arvsmassa.1",
-   "active": true
-  },
-  {
-   "senseId": "s.molekyl.1",
-   "active": true
-  },
-  {
    "senseId": "s.dubbelspiral.1",
    "active": true
   },
   {
    "senseId": "s.nukleotid.1",
-   "active": false
-  },
-  {
-   "senseId": "s.kvävebas.1",
    "active": true
-  },
-  {
-   "senseId": "s.baspar.1",
-   "active": true
-  },
-  {
-   "senseId": "s.vätebindning.1",
-   "active": false
-  },
-  {
-   "senseId": "s.passa-ihop.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kopiera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.utvinna.1",
-   "active": false
-  },
-  {
-   "senseId": "s.provrör.1",
-   "active": true
-  },
-  {
-   "senseId": "s.saliv.1",
-   "active": true
-  },
-  {
-   "senseId": "s.jordgubbe.1",
-   "active": false
-  },
-  {
-   "senseId": "s.diskmedel.1",
-   "active": false
   }
  ],
  "reading": {
-  "titleSv": "DNA ur jordgubbar",
+  "titleSv": "Molekyler som bär meddelanden och gener",
   "paragraphs": [
-   "Elsa är femton år och har fått en uppgift i biologi: hon ska utvinna DNA ur jordgubbar hemma i köket. DNA är den molekyl som bär arvsmassan, alltså alla gener som en växt, ett djur eller en människa har. Det finns i nästan varje cell i en jordgubbe, i en katt och i Elsa själv.",
-   "Först mosar hon några jordgubbar i en plastpåse. Sedan blandar hon i lite vatten, salt och en sked diskmedel. Diskmedlet löser upp cellerna, så att DNA:t kommer ut. Hon häller vätskan genom ett kaffefilter ner i ett provrör. Till sist häller hon försiktigt lite kall alkohol ovanpå. Efter några minuter ser hon vita trådar i alkoholen. – Det där är DNA! säger pappa.",
-   "I biologiboken läser Elsa mer. DNA ser ut som en lång, vriden stege: en dubbelspiral. Varje sida av stegen är en kedja av små byggstenar som kallas nukleotider. Varje nukleotid har en kvävebas, och det finns fyra olika: A, T, C och G.",
-   "Stegens pinnar är baspar. Baserna passar ihop två och två: A med T och C med G. De hålls ihop av svaga vätebindningar. Därför kan DNA öppnas som en dragkedja. När en cell ska dela sig kopierar den båda sidorna, och då blir det två likadana molekyler.",
-   "RNA är en nära släkting till DNA. Det är oftast bara en enda kedja, och i stället för T har det basen U. Cellen gör kopior av sina gener i form av RNA och använder dem i sitt arbete. – Kan man ta DNA från människor också? frågar Elsa. – Ja, till exempel från saliv, svarar pappa. Men jordgubbar är roligare."
+   "I kroppen finns det många viktiga molekyler. Några bär meddelanden mellan celler, och en enda sorts molekyl bär hela arvsmassan.",
+   "På våren är det mycket pollen i luften. Den som har allergi mot pollen reagerar starkt på det. Vissa celler i näsan och ögonen tror att pollenet är farligt och släpper ut histamin. Histaminet binder till receptorer, och då kliar det och rinner ur näsan.",
+   "Många läkemedel mot allergi blockerar receptorerna för histamin. Då kan histaminet inte binda till dem, och signalen når inte fram. Koffein verkar på ett liknande sätt. Det blockerar receptorer i hjärnan för ett ämne som gör oss trötta. Därför känner man sig piggare efter en kopp kaffe.",
+   "Den molekyl som bär arvsmassan heter DNA. Den består av två långa kedjor av nukleotider, som sitter efter varandra som pärlor på ett band. De två kedjorna är vridna runt varandra i en dubbelspiral, ungefär som en vriden stege.",
+   "RNA liknar DNA, men det har oftast bara en kedja. Cellen gör kopior av sina gener i form av RNA och använder dem när den bygger proteiner."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad använde Elsa för att lösa upp cellerna?",
+    "promptSv": "Vad släpper cellerna ut när de tror att pollenet är farligt?",
     "options": [
-     "Kall alkohol",
-     "Socker",
-     "Diskmedel",
-     "Mjölk"
+     "Koffein",
+     "RNA",
+     "Nukleotider",
+     "Histamin"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Diskmedlet löser upp cellerna, så att DNA:t kommer ut.",
-    "explanationJa": "{食器用洗剤|しょっきようせんざい}が{細胞|さいぼう}を{溶|と}かしました。"
+    "correctIndex": 3,
+    "explanationSv": "Vissa celler i näsan och ögonen tror att pollenet är farligt och släpper ut histamin.",
+    "explanationJa": "{花粉|かふん}を{危険|きけん}だと{判断|はんだん}した{細胞|さいぼう}は、ヒスタミンを{出|だ}します。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vilken bas passar ihop med A?",
+    "focus": "usage",
+    "promptSv": "Hur verkar många läkemedel mot allergi?",
     "options": [
-     "C",
-     "G",
-     "U",
-     "T"
+     "De tar bort pollenet",
+     "De blockerar receptorerna för histamin",
+     "De gör mer histamin",
+     "De ändrar DNA:t"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Baserna passar ihop två och två: A med T och C med G.",
-    "explanationJa": "AはTと{組|く}みます。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför kan DNA öppnas som en dragkedja?",
-    "options": [
-     "Baserna hålls ihop av svaga vätebindningar",
-     "DNA är bara en enda kedja",
-     "Diskmedlet gör DNA mjukt",
-     "Sockret smälter i värmen"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "De hålls ihop av svaga vätebindningar. Därför kan DNA öppnas som en dragkedja.",
-    "explanationJa": "{塩基|えんき}どうしが{弱|よわ}い{水素結合|すいそけつごう}でつながっているからです。"
+    "correctIndex": 1,
+    "explanationSv": "Många läkemedel mot allergi blockerar receptorerna för histamin.",
+    "explanationJa": "アレルギーの{薬|くすり}の{多|おお}くは、ヒスタミンの{受容体|じゅようたい}をふさぎます。"
    },
    {
     "kind": "truefalse",
+    "id": "q3",
+    "focus": "inference",
+    "statementSv": "Koffein gör att signalen om trötthet inte når fram.",
+    "correct": true,
+    "explanationSv": "Det blockerar receptorer i hjärnan för ett ämne som gör oss trötta.",
+    "explanationJa": "カフェインは{眠|ねむ}くさせる{物質|ぶっしつ}の{受容体|じゅようたい}をふさぐので、{眠|ねむ}けのシグナルが{届|とど}きません。"
+   },
+   {
+    "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "RNA är oftast en dubbelspiral med två kedjor.",
-    "correct": false,
-    "explanationSv": "Det är oftast bara en enda kedja …",
-    "explanationJa": "RNAはふつう1{本|ぽん}の{鎖|くさり}です。"
+    "promptSv": "Vilken form har DNA?",
+    "options": [
+     "En dubbelspiral",
+     "En enda rak kedja",
+     "En boll",
+     "Ett lås"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "De två kedjorna är vridna runt varandra i en dubbelspiral, ungefär som en vriden stege.",
+    "explanationJa": "DNAは、2{本|ほん}の{鎖|くさり}がねじれ{合|あ}った{二重|にじゅう}らせんの{形|かたち}をしています。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Elsa kunde se DNA:t utan mikroskop.",
-    "correct": true,
-    "explanationSv": "Efter några minuter ser hon vita trådar i alkoholen.",
-    "explanationJa": "{白|しろ}い{糸|いと}のようなものが{目|め}で{見|み}えました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "DNA består av två kedjor av nukleotider i form av en dubbelspiral. Baserna parar sig A–T och C–G med vätebindningar.",
-    "source": "Nationalencyklopedin, uppslaget ”DNA”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "RNA består oftast av en enda kedja och innehåller uracil (U) i stället för tymin (T).",
-    "source": "Nationalencyklopedin, uppslaget ”RNA”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Människans arvsmassa består av ungefär 3 miljarder baspar i en kromosomuppsättning.",
-    "source": "Nationalencyklopedin, uppslaget ”genom”; National Human Genome Research Institute (NHGRI)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "DNA kan fällas ut ur mosade jordgubbar med diskmedel, salt och kall sprit.",
-    "source": "Vanlig skollaboration i biologi",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "focus": "detail",
+    "statementSv": "RNA har oftast två kedjor, precis som DNA.",
+    "correct": false,
+    "explanationSv": "RNA liknar DNA, men det har oftast bara en kedja.",
+    "explanationJa": "RNAはふつう1{本|ぽん}の{鎖|くさり}しかありません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om DNA och om experiment som man kan göra hemma.",
+  "scenarioSv": "Ni pratar om allergier, kaffe och arvsmassa.",
   "discussionPoints": [
-   "Har du gjort ett experiment med mat i köket?",
-   "Varför tror du att DNA ser ut som en vriden stege?",
-   "Vad skulle du vilja veta om ditt eget DNA?",
-   "Vad lärde du dig om DNA i skolan i Japan?"
+   "Har du eller någon du känner allergi? Mot vad?",
+   "Hur mycket kaffe eller te dricker du varje dag?",
+   "Är pollenallergi vanligt i Japan? När på året är det värst?",
+   "Vad skulle du vilja veta om ditt eget DNA?"
   ]
  },
  "standard": 2

@@ -1,67 +1,30 @@
 {
  "id": "m.luftfuktighet",
- "contentVersion": 11,
- "updatedAt": "2026-12-13",
- "titleSv": "Luftfuktighet",
- "titleJa": "{湿度|しつど}",
- "descriptionSv": "Lär dig hur temperaturen avgör hur mycket vatten luften kan hålla, hur man mäter och beskriver fukten i luften och varför glasögon och fönster ibland blir vita.",
- "descriptionJa": "{気温|きおん}によって{空気|くうき}がふくめる{水|みず}の{量|りょう}がどう{変|か}わるか、{空気|くうき}の{湿|しめ}り{気|け}をどうはかって{表|あらわ}すか、そしてめがねや{窓|まど}がなぜときどき{白|しろ}くくもるのかを{学|まな}びます。",
+ "contentVersion": 12,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Daggpunkt och värmeöverföring",
+ "titleJa": "{露点|ろてん}と{熱|ねつ}の{移動|いどう}",
+ "descriptionSv": "Lär dig förklara varför det blir droppar på kalla ytor och hur värme flyttar sig mellan varma och kalla saker.",
+ "descriptionJa": "なぜ{冷|つめ}たい{表面|ひょうめん}に{水滴|すいてき}がつくのか、そして{熱|ねつ}が{温|あたた}かいものと{冷|つめ}たいものの{間|あいだ}をどう{移動|いどう}するかを{説明|せつめい}できるようになります。",
  "categoryId": "R05-A02-T02",
  "tags": [
   "natur",
-  "väder",
-  "atmosfären"
+  "meteorologi",
+  "värme"
  ],
  "level": "B2",
  "prerequisites": [
-  "m.lufttryck",
-  "m.vattnets-kretslopp"
+  "m.lufttryck"
  ],
  "related": [],
- "recommendedOrder": 2613,
+ "recommendedOrder": 2600.5213,
  "words": [
   {
-   "senseId": "s.luftfuktighet.1",
-   "active": true
-  },
-  {
-   "senseId": "s.fukt.1",
-   "active": true
-  },
-  {
-   "senseId": "s.avdunsta.1",
-   "active": true
-  },
-  {
-   "senseId": "s.avdunstning.1",
-   "active": false
-  },
-  {
-   "senseId": "s.kondensera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kondensation.1",
-   "active": false
-  },
-  {
-   "senseId": "s.mättad.1",
-   "active": true
-  },
-  {
-   "senseId": "s.relativ-luftfuktighet.1",
-   "active": true
-  },
-  {
    "senseId": "s.daggpunkt.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.dagg.1",
-   "active": true
-  },
-  {
-   "senseId": "s.imma.1",
    "active": true
   },
   {
@@ -70,119 +33,115 @@
   },
   {
    "senseId": "s.hygrometer.1",
-   "active": false
-  },
-  {
-   "senseId": "s.svettas.1",
    "active": true
   },
   {
    "senseId": "s.avfuktare.1",
    "active": true
+  },
+  {
+   "senseId": "s.värmekälla.1",
+   "active": true
+  },
+  {
+   "senseId": "s.värmeöverföring.1",
+   "active": true
+  },
+  {
+   "senseId": "s.ledning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.konvektion.1",
+   "active": true
+  },
+  {
+   "senseId": "s.isolera.1",
+   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Glasögon med imma",
+  "titleSv": "Varm och kall luft",
   "paragraphs": [
-   "Det är januari i Umeå. Yuki har varit ute i kylan i en timme. När hon kommer in i den varma lägenheten, blir hennes glasögon helt vita av imma. Hon kan inte se någonting! Vad är det som händer?",
-   "Luften inne i lägenheten innehåller vattenånga, alltså vatten som har blivit gas. Den kommer till exempel från avdunstning när man duschar eller lagar mat. Hur mycket vattenånga luften kan hålla beror på temperaturen. Tusen liter luft som är 30 grader varm kan hålla ungefär 30 gram vattenånga, men vid 10 grader kan den bara hålla ungefär 9 gram. Varm luft kan alltså hålla mycket mer vattenånga än kall luft.",
-   "Luftfuktighet är ett mått på hur mycket vattenånga det finns i luften, och man kan mäta den med en hygrometer. Oftast talar man om den relativa luftfuktigheten. Den visar i procent hur mycket vattenånga luften har, jämfört med hur mycket den kan hålla. Vid 100 procent är luften mättad.",
-   "Yukis glasögon är iskalla. När den varma luften närmast glasögonen svalnar, blir den mättad. Temperaturen har kommit under daggpunkten. Då kondenserar en del av vattenångan till små droppar på glaset. Den här kondensationen är samma sak som när det bildas dagg på gräset en kall morgon. Efter en stund blir glasögonen varma igen, vattnet avdunstar och hon kan se igen.",
-   "Luftfuktigheten påverkar också hur vi mår. När det är varmt och fuktigt svettas vi, men svetten avdunstar dåligt och vi känner oss klibbiga. Inomhus på vintern är luften ofta mycket torr. I en fuktig källare kan man ställa en avfuktare för att få bort fukten."
+   "Luften inomhus innehåller vattenånga, till exempel från duschen och från matlagningen. Hur mycket vattenånga luften kan hålla beror på temperaturen: varm luft kan hålla mer än kall luft. Man mäter luftfuktigheten med en hygrometer.",
+   "Om fuktig luft svalnar, blir den till slut mättad. Den temperaturen kallas daggpunkten. Under daggpunkten kondenserar vattenångan till små droppar. Det är därför det ligger dagg på gräset efter en kall natt, och därför blir glasögonen vita av imma när man kommer in från kylan.",
+   "I en källare är luften ofta kall och fuktig. Där kan man ställa en avfuktare, en maskin som tar bort vatten från luften. Annars kan väggar och saker bli skadade.",
+   "Värme flyttar sig alltid från det varma till det kalla. Det kallas värmeöverföring, och det finns tre sätt. Vid ledning går värmen genom ett ämne, till exempel när en sked av metall blir varm i en kopp te. Vid konvektion flyttas värmen av luft eller vatten som rör sig: varm luft stiger, och kall luft sjunker. Det tredje sättet är när värmen kommer som ljus, till exempel från solen.",
+   "Solen är jordens viktigaste värmekälla. I ett hus vill man inte att värmen ska försvinna ut på vintern. Därför isolerar man väggar och tak, så att värmen stannar inne. Ett varmt plagg av ull eller dun isolerar på samma sätt mot kylan."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Varför blir Yukis glasögon vita?",
+    "promptSv": "Vad mäter man luftfuktigheten med?",
     "options": [
-     "De blir smutsiga",
-     "Det snöar inne",
-     "Hon tappar dem i snön",
-     "Det bildas imma på dem"
+     "En barometer",
+     "En hygrometer",
+     "En avfuktare",
+     "En värmekälla"
     ],
-    "correctIndex": 3,
-    "explanationSv": "… blir hennes glasögon helt vita av imma.",
-    "explanationJa": "{眼鏡|めがね}がくもったからです。"
+    "correctIndex": 1,
+    "explanationSv": "Man mäter luftfuktigheten med en hygrometer.",
+    "explanationJa": "{湿度|しつど}は{湿度計|しつどけい}で{測|はか}ります。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vilken luft kan hålla mest vattenånga?",
-    "options": [
-     "Varm luft",
-     "Kall luft",
-     "Torr luft",
-     "Luft på ett berg"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Varm luft kan alltså hålla mycket mer vattenånga än kall luft.",
-    "explanationJa": "{暖|あたた}かい{空気|くうき}です。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad betyder det att luften är mättad?",
+    "promptSv": "Vad är daggpunkten?",
     "options": [
-     "Den har ingen vattenånga",
-     "Den är mycket varm",
-     "Den kan inte hålla mer vattenånga",
-     "Den är smutsig"
+     "Den varmaste temperaturen på en dag",
+     "Den temperatur där luften blir mättad",
+     "Den temperatur där vatten kokar",
+     "Den temperatur där is smälter"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Vid 100 procent är luften mättad.",
-    "explanationJa": "これ{以上|いじょう}{水蒸気|すいじょうき}をふくめないという{意味|いみ}です。"
+    "correctIndex": 1,
+    "explanationSv": "Om fuktig luft svalnar, blir den till slut mättad.",
+    "explanationJa": "{湿|しめ}った{空気|くうき}が{冷|ひ}えて{飽和|ほうわ}する{温度|おんど}を{露点|ろてん}と{言|い}います。"
    },
    {
     "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Värme flyttar sig av sig själv från det kalla till det varma.",
+    "correct": false,
+    "explanationSv": "Värme flyttar sig alltid från det varma till det kalla.",
+    "explanationJa": "{熱|ねつ}はいつも{温|あたた}かいほうから{冷|つめ}たいほうへ{移|うつ}ります。"
+   },
+   {
+    "kind": "choice",
     "id": "q4",
-    "focus": "cause",
-    "statementSv": "Det bildas imma när luften svalnar under daggpunkten.",
-    "correct": true,
-    "explanationSv": "Temperaturen har kommit under daggpunkten. Då kondenserar en del av vattenångan …",
-    "explanationJa": "{露点|ろてん}より{冷|ひ}えると、{水蒸気|すいじょうき}が{凝結|ぎょうけつ}します。"
+    "focus": "inference",
+    "promptSv": "Varför är det ofta varmast uppe vid taket i ett rum?",
+    "options": [
+     "Varm luft stiger genom konvektion",
+     "Taket är en värmekälla",
+     "Väggarna är isolerade",
+     "Det finns dagg på golvet"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Vid konvektion flyttas värmen av luft eller vatten som rör sig: varm luft stiger, och kall luft sjunker.",
+    "explanationJa": "{対流|たいりゅう}で{暖|あたた}かい{空気|くうき}が{上|うえ}に{上|あ}がるからです。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "På vintern är luften inomhus i Sverige ofta mycket fuktig.",
-    "correct": false,
-    "explanationSv": "Inomhus på vintern är luften ofta mycket torr.",
-    "explanationJa": "{冬|ふゆ}の{室内|しつない}の{空気|くうき}はとても{乾燥|かんそう}しています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "En kubikmeter luft kan som mest hålla ungefär 9,4 g vattenånga vid 10 °C, 17,3 g vid 20 °C och 30,4 g vid 30 °C.",
-    "source": "Encyclopaedia Britannica, ”humidity”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Relativ luftfuktighet anger hur mycket vattenånga luften har i procent av det den som mest kan hålla. Vid 100 % är luften mättad, och om den kyls under daggpunkten kondenserar vattenångan.",
-    "source": "SMHI Kunskapsbanken, ”Olika mått på luftfuktighet”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "När kall uteluft värms upp inomhus sjunker den relativa luftfuktigheten. Därför är inomhusluften ofta torr på vintern.",
-    "source": "SMHI Kunskapsbanken, ”Olika mått på luftfuktighet”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "focus": "detail",
+    "statementSv": "Man isolerar väggar så att värmen stannar inne.",
+    "correct": true,
+    "explanationSv": "Därför isolerar man väggar och tak, så att värmen stannar inne.",
+    "explanationJa": "{熱|ねつ}が{外|そと}に{逃|に}げないように、{壁|かべ}や{屋根|やね}を{断熱|だんねつ}します。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om luftfuktighet och om hur den känns i vardagen.",
+  "scenarioSv": "Ni pratar om värme och fukt hemma under olika årstider.",
   "discussionPoints": [
-   "Har dina glasögon eller ditt fönster fått imma? När då?",
-   "Tycker du bättre om torr eller fuktig luft?",
-   "Hur är luftfuktigheten där du kommer ifrån, jämfört med Sverige?",
-   "Vad gör du när luften inomhus är för torr?"
+   "Hur håller ni värmen i huset eller lägenheten på vintern?",
+   "Har dina glasögon eller fönster fått imma? När?",
+   "Är luften fuktigare i Japan eller i Sverige, tycker du?",
+   "Vilka kläder isolerar bäst mot kylan, enligt dig?"
   ]
  },
  "standard": 2

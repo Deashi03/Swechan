@@ -1,15 +1,14 @@
 {
  "id": "m.propellrar-och-roder",
- "contentVersion": 3,
- "updatedAt": "2026-12-03",
+ "contentVersion": 4,
+ "updatedAt": "2026-12-17",
  "titleSv": "Propellrar och roder",
  "titleJa": "プロペラと{舵|かじ}",
- "descriptionSv": "Du lär dig hur ett fartyg drivs framåt och styrs, vad som händer på bryggan när det ska svänga eller undvika en annan båt och hur stora fartyg tar sig in i en trång hamn med extra hjälp.",
- "descriptionJa": "{船|ふね}がどのように{前|まえ}に{進|すす}み、どのように{操縦|そうじゅう}されるのか、{向|む}きを{変|か}えたりほかの{船|ふね}をよけたりするときにブリッジで{何|なに}が{起|お}きるのか、そして{大|おお}きな{船|ふね}が{助|たす}けを{借|か}りて{狭|せま}い{港|みなと}に{入|はい}る{方法|ほうほう}を{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur ett stort fartyg drivs och styrs, vem som gör vad på bryggan och hur fartyget får hjälp i hamnen.",
+ "descriptionJa": "{大|おお}きな{船|ふね}がどのように{進|すす}み、{操縦|そうじゅう}されるか、ブリッジで{誰|だれ}が{何|なに}をするか、そして{港|みなと}で{船|ふね}がどんな{助|たす}けを{受|う}けるかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A06-T05",
  "tags": [
   "sjöfart",
-  "fordon",
   "teknik"
  ],
  "level": "B2",
@@ -17,18 +16,18 @@
   "m.fartygsmotorer"
  ],
  "related": [],
- "recommendedOrder": 4253,
+ "recommendedOrder": 4210.639300000001,
  "words": [
   {
-   "senseId": "s.propeller.1",
+   "senseId": "s.landström.1",
+   "active": true
+  },
+  {
+   "senseId": "s.bunkra.1",
    "active": true
   },
   {
    "senseId": "s.propelleraxel.1",
-   "active": false
-  },
-  {
-   "senseId": "s.roder.1",
    "active": true
   },
   {
@@ -36,15 +35,7 @@
    "active": true
   },
   {
-   "senseId": "s.styra.1",
-   "active": true
-  },
-  {
    "senseId": "s.gira.1",
-   "active": true
-  },
-  {
-   "senseId": "s.manövrera.1",
    "active": true
   },
   {
@@ -52,24 +43,8 @@
    "active": true
   },
   {
-   "senseId": "s.backa.1",
-   "active": true
-  },
-  {
    "senseId": "s.kölvatten.1",
    "active": true
-  },
-  {
-   "senseId": "s.väja.1",
-   "active": true
-  },
-  {
-   "senseId": "s.driva.2",
-   "active": true
-  },
-  {
-   "senseId": "s.ström.1",
-   "active": false
   },
   {
    "senseId": "s.bogserbåt.1",
@@ -78,98 +53,94 @@
   {
    "senseId": "s.bogsera.1",
    "active": true
+  },
+  {
+   "senseId": "s.styrman.1",
+   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Vid ratten på färjan",
+  "titleSv": "Att styra ett stort fartyg",
   "paragraphs": [
-   "Sara har fått jobb som rorsman på en färja. Hon står vid ratten på bryggan och styr efter kaptenens order.",
-   "Under aktern sitter två stora propellrar. De drivs av motorerna via långa propelleraxlar. Bakom varje propeller sitter ett roder. När Sara vrider ratten vrids rodren, och fartyget girar.",
-   "Ute till havs är det lätt. Bakom färjan syns ett långt, vitt kölvatten. Men Sara måste hela tiden hålla utkik. Om två fartyg möts rakt mot varandra ska båda gira åt styrbord, och i trånga farleder måste små båtar väja för den stora färjan.",
-   "Svårast är det i hamnen. Där går färjan långsamt, och då hjälper rodren inte så mycket. I stället använder kaptenen bogpropellern, som kan skjuta fören åt sidan. Det krävs stor skicklighet för att manövrera ett så stort fartyg. Ibland måste färjan backa in mot kajen.",
-   "En blåsig dag stannade motorerna. Färjan började driva mot land med vinden och strömmen. Som tur var kom en bogserbåt snabbt och kunde bogsera färjan in i hamnen."
+   "Ett fartyg drivs av en propeller längst bak. Motorn får propellern att snurra genom en propelleraxel, en lång axel som går genom skrovet. På stora fartyg kan den vara flera tiotals meter lång. Bakom propellern sitter rodret, som styr fartyget.",
+   "På bryggan är det styrmannen som navigerar och leder arbetet, närmast under kaptenen. Vid ratten står rorsmannen. Rorsmannen bestämmer inte själv vart fartyget ska, utan följer order. När styrmannen säger ”tio grader styrbord” upprepar rorsmannen ordern och vrider ratten, och fartyget girar.",
+   "Ett roder fungerar bara när fartyget har fart framåt. Bakom fartyget syns då ett långt, vitt kölvatten, spåret av vågor och skum som det lämnar efter sig. I hamnen går fartyget mycket långsamt, och då hjälper rodret inte mycket. Därför har många färjor en bogpropeller, en liten propeller i ett rör genom fören. Den kan skjuta fören åt sidan, så att fartyget kan lägga till vid kajen.",
+   "Stora fartyg utan bogpropeller får hjälp av bogserbåtar. De är små men mycket starka och kan knuffa eller bogsera ett fartyg som är hundra gånger större än de själva. Bogserbåtar hjälper också fartyg vars motor har gått sönder.",
+   "När fartyget ligger vid kajen ska det bunkra, alltså fylla på bränsle, inför nästa resa. Förr fick hjälpmotorerna gå hela tiden i hamnen för att ge el. I dag kan allt fler fartyg i stället koppla in landström, el från land, och stänga av motorerna. Då blir det tystare i hamnen, och luften i staden blir renare."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad gör Sara på bryggan?",
+    "promptSv": "Vad gör propelleraxeln?",
     "options": [
-     "Hon lagar motorerna",
-     "Hon säljer biljetter",
-     "Hon lagar mat åt passagerarna",
-     "Hon styr fartyget vid ratten"
+     "Styr fartyget åt sidan",
+     "Ger el i hamnen",
+     "Får propellern att snurra",
+     "Drar andra fartyg"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Hon står vid ratten på bryggan och styr efter kaptenens order.",
-    "explanationJa": "サラはブリッジで{舵輪|だりん}のところに{立|た}ち、{船長|せんちょう}の{指示|しじ}どおりに{操縦|そうじゅう}します。"
+    "correctIndex": 2,
+    "explanationSv": "Motorn får propellern att snurra genom en propelleraxel, en lång axel som går genom skrovet.",
+    "explanationJa": "エンジンはプロペラ{軸|じく}を{通|とお}してプロペラを{回|まわ}します。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad sitter bakom varje propeller?",
+    "focus": "usage",
+    "promptSv": "Vem står vid ratten och följer order?",
     "options": [
-     "En bogpropeller",
-     "En mast",
-     "En landgång",
-     "Ett roder"
+     "Styrmannen",
+     "Kaptenen",
+     "Bogserbåten",
+     "Rorsmannen"
     ],
     "correctIndex": 3,
-    "explanationSv": "Bakom varje propeller sitter ett roder.",
-    "explanationJa": "それぞれのプロペラの{後|うし}ろには{舵|かじ}があります。"
+    "explanationSv": "Vid ratten står rorsmannen.",
+    "explanationJa": "{舵輪|だりん}のところには{操舵手|そうだしゅ}が{立|た}っています。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför använder kaptenen bogpropellern i hamnen?",
-    "options": [
-     "Propellrarna är trasiga",
-     "Rodren hjälper inte så mycket när färjan går långsamt",
-     "Det är förbjudet att använda rodren",
-     "Bogpropellern gör färjan snabbare"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Där går färjan långsamt, och då hjälper rodren inte så mycket.",
-    "explanationJa": "ゆっくり{進|すす}んでいるときは、{舵|かじ}があまり{効|き}かないからです。"
+    "focus": "inference",
+    "statementSv": "Rodret hjälper mycket när fartyget nästan står still.",
+    "correct": false,
+    "explanationSv": "Ett roder fungerar bara när fartyget har fart framåt.",
+    "explanationJa": "{舵|かじ}は、{船|ふね}が{前|まえ}に{進|すす}んでいるときにしか{効|き}きません。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Färjan drev mot land när motorerna hade stannat.",
+    "statementSv": "En bogpropeller kan skjuta fören åt sidan.",
     "correct": true,
-    "explanationSv": "Färjan började driva mot land med vinden och strömmen.",
-    "explanationJa": "エンジンが{止|と}まったあと、フェリーは{風|かぜ}と{潮|しお}の{流|なが}れで{陸|りく}のほうへ{流|なが}され{始|はじ}めました。"
+    "explanationSv": "Den kan skjuta fören åt sidan, så att fartyget kan lägga till vid kajen.",
+    "explanationJa": "バウスラスターは{船首|せんしゅ}を{横|よこ}に{動|うご}かすことができます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Den blåsiga dagen kom färjan in i hamnen med egna motorer.",
-    "correct": false,
-    "explanationSv": "Som tur var kom en bogserbåt snabbt och kunde bogsera färjan in i hamnen.",
-    "explanationJa": "タグボートがフェリーを{港|みなと}まで{曳航|えいこう}しました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Om två maskindrivna fartyg möts rakt mot varandra ska båda gira åt styrbord. Små båtar får inte hindra stora fartyg som bara kan gå i en trång farled.",
-    "source": "Internationella sjövägsreglerna (COLREG), regel 9 och 14; Transportstyrelsen",
-    "checked": "2026-11-23",
-    "recheck": "årligen"
+    "promptSv": "Varför blir luften renare när fartyg använder landström?",
+    "options": [
+     "Fartyget får mer bränsle",
+     "Fartyget går fortare",
+     "Bogserbåtarna behövs inte",
+     "Fartyget kan stänga av motorerna"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "I dag kan allt fler fartyg i stället koppla in landström, el från land, och stänga av motorerna.",
+    "explanationJa": "{陸上電力|りくじょうでんりょく}を{使|つか}えば、エンジンを{止|と}められるからです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att styra fordon och båtar.",
+  "scenarioSv": "Ni pratar om att resa med båt och om arbetet ombord.",
   "discussionPoints": [
-   "Har du styrt en båt, eller vill du prova någon gång?",
-   "Vad tror du är svårast med att manövrera ett stort fartyg?",
-   "Har du sett en bogserbåt arbeta i en hamn? Vad gjorde den?",
-   "I vilka situationer måste man väja i trafiken på land?"
+   "Har du sett en bogserbåt arbeta i en hamn? Hur såg det ut?",
+   "Skulle du vilja arbeta som styrman eller rorsman? Varför?",
+   "Vad tycker du om att stora fartyg ligger mitt i staden?",
+   "Hur reser man med båt i Japan?"
   ]
  },
  "standard": 2

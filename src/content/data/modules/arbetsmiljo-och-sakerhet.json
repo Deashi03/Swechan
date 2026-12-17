@@ -1,29 +1,26 @@
 {
  "id": "m.arbetsmiljo-och-sakerhet",
- "contentVersion": 7,
- "updatedAt": "2026-12-03",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-17",
  "titleSv": "Arbetsmiljö och säkerhet",
  "titleJa": "{職場環境|しょくばかんきょう}と{安全|あんぜん}",
  "descriptionSv": "Här lär du dig att tala om säkerhet och hälsa på jobbet. Du förstår vad ett skyddsombud gör, kan berätta om risker, olyckor och tillbud och vet vilken skyddsutrustning som behövs.",
  "descriptionJa": "{職場|しょくば}の{安全|あんぜん}と{健康|けんこう}について{話|はな}せるようになります。{安全衛生委員|あんぜんえいせいいいん}の{役割|やくわり}がわかり、リスクや{事故|じこ}、ヒヤリハットについて{話|はな}し、どんな{保護具|ほごぐ}が{必要|ひつよう}かがわかるようになります。",
  "categoryId": "R03-A03-T02",
  "tags": [
+  "vardag",
   "arbete",
   "arbetsmiljö"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
-  "m.moten-och-arbetslag"
+  "m.olika-sorters-anstallningar"
  ],
  "related": [],
- "recommendedOrder": 1514,
+ "recommendedOrder": 1500.6242,
  "words": [
   {
    "senseId": "s.arbetsmiljö.1",
-   "active": true
-  },
-  {
-   "senseId": "s.säkerhet.1",
    "active": true
   },
   {
@@ -32,42 +29,18 @@
   },
   {
    "senseId": "s.skyddsrond.1",
-   "active": false
-  },
-  {
-   "senseId": "s.riskbedömning.1",
-   "active": false
-  },
-  {
-   "senseId": "s.förebygga.1",
    "active": true
   },
   {
-   "senseId": "s.olycka.1",
+   "senseId": "s.riskbedömning.1",
    "active": true
   },
   {
    "senseId": "s.tillbud.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.arbetsskada.1",
-   "active": true
-  },
-  {
-   "senseId": "s.skyddsutrustning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.hjälm.1",
-   "active": true
-  },
-  {
-   "senseId": "s.skyddsglasögon.1",
-   "active": true
-  },
-  {
-   "senseId": "s.hörselskydd.1",
    "active": true
   },
   {
@@ -79,11 +52,11 @@
    "active": true
   },
   {
-   "senseId": "s.ergonomisk.1",
+   "senseId": "s.utbränd.1",
    "active": true
   },
   {
-   "senseId": "s.utbränd.1",
+   "senseId": "s.låntagare.1",
    "active": true
   }
  ],
@@ -94,7 +67,7 @@
    "Varje månad går Lars och chefen en skyddsrond. Förra gången hittade de en trasig stege. De gjorde en riskbedömning och bestämde att stegen skulle bort direkt. – Det är bättre att förebygga än att vänta på en olycka, säger Lars.",
    "För några veckor sedan föll en tung låda ner från en hylla, precis bredvid en ny kollega. Ingen skadades, men det var ett allvarligt tillbud. Lars rapporterade det, och arbetsgivaren anmälde det till myndigheten.",
    "På bygget måste alla ha skyddsutrustning: hjälm, skyddsglasögon och hörselskydd när det är högt ljud. Många arbetsskador beror också på tunga lyft och dåliga arbetsställningar. Därför har firman köpt nya hjälpmedel, så att man inte behöver lyfta allt själv. Nu är arbetet mer ergonomiskt.",
-   "Men en bra arbetsmiljö handlar inte bara om kroppen. Lars kompis Olle arbetade för mycket i flera år och blev till slut utbränd. – Stress är också en risk, säger Lars. Den måste man prata om på jobbet."
+   "Men en bra arbetsmiljö handlar inte bara om kroppen. Lars kompis Olle arbetade för mycket i flera år och blev till slut utbränd. Han hade också stora lån på huset, och som låntagare kände han ännu mer stress när räntan gick upp. – Stress är också en risk, säger Lars. Den måste man prata om på jobbet."
   ],
   "questions": [
    {
@@ -103,9 +76,9 @@
     "focus": "detail",
     "promptSv": "Vad hittade Lars och chefen på den senaste skyddsronden?",
     "options": [
-     "Lådor framför en nödutgång",
      "En farlig maskin",
      "En låda på golvet",
+     "Ett trasigt fönster",
      "En trasig stege"
     ],
     "correctIndex": 3,
@@ -118,10 +91,10 @@
     "focus": "usage",
     "promptSv": "Varför kallas det som hände med lådan ett tillbud?",
     "options": [
-     "Det nästan blev en olycka, men ingen skadades",
-     "Någon skadades allvarligt",
-     "Lådan var för tung att lyfta",
-     "Lådan var trasig"
+     "Det blev nästan en olycka, men ingen skadades.",
+     "Någon skadades allvarligt.",
+     "Lådan var för tung att lyfta.",
+     "Lådan var trasig."
     ],
     "correctIndex": 0,
     "explanationSv": "Ingen skadades, men det var ett allvarligt tillbud.",
@@ -130,13 +103,13 @@
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför har firman köpt nya hjälpmedel?",
     "options": [
-     "Kollegorna ville ha nya hjälmar",
-     "Det var för mycket ljud",
-     "En myndighet kom på besök",
-     "Många arbetsskador beror på tunga lyft"
+     "Kollegorna ville ha nya hjälmar.",
+     "Det var för mycket ljud.",
+     "En myndighet kom på besök.",
+     "Många arbetsskador beror på tunga lyft."
     ],
     "correctIndex": 3,
     "explanationSv": "Många arbetsskador beror också på tunga lyft och dåliga arbetsställningar.",
@@ -157,8 +130,8 @@
     "focus": "inference",
     "statementSv": "Lars tycker att stress hör till arbetsmiljön.",
     "correct": true,
-    "explanationSv": "Stress är också en risk … Den måste man prata om på jobbet.",
-    "explanationJa": "ストレスも{職場環境|しょくばかんきょう}のリスクだと{考|かんが}えています。"
+    "explanationSv": "Den måste man prata om på jobbet.",
+    "explanationJa": "ラーシュは、ストレスも{職場環境|しょくばかんきょう}のリスクで、{職場|しょくば}で{話|はな}し{合|あ}うべきだと{考|かんが}えています。"
    }
   ],
   "factSources": [

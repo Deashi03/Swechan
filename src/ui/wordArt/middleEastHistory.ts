@@ -8,7 +8,7 @@
  * The thing the word names is in full colour and often marked with an orange ring; a grey copy is the
  * contrast. Digits only (years, prices), no words or letters, no brands, no pointing fingers (palms only).
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, arm } from './people';
 import { P as F, type Mood, greyed } from './blindFix';
@@ -225,7 +225,7 @@ export const MIDDLE_EAST_HISTORY_MOTIFS: Record<string, Svg> = {
     rect(48, 50, 22, 40, '#c8372d', 1, C.ink, 1.2), rect(52, 54, 14, 32, '#e0b23c', 1, null), ...[[24, 54], [60, 46], [96, 54]].map(([x, y]) => all(line(`M${x} 44 L${x} ${y! - 6}`, C.ink, 1), path(`M${x! - 4} ${y! - 6} L${x! + 4} ${y! - 6} L${x! + 2} ${y} L${x! - 2} ${y} Z`, '#e0b23c', C.ink, 0.9))),
     bust(34, 104, '#3f6fb5', '', 1), bust(84, 104, '#c8372d', bScarf, 1), ground),
   'mell.upplösning': all(skyBg('#eef0f2'), greyed(path('M8 22 L42 14 L50 30 L40 52 L14 50 Z', '#bbb', C.ink, 1.2)),
-    ...[[0, 'M58 34 L80 28 L84 46 L66 56 Z', '#e8c88c'], [1, 'M84 22 L110 30 L104 52 L88 46 Z', '#c8dca8'], [2, 'M64 62 L86 56 L90 80 L70 86 Z', '#c8d8e8'], [3, 'M92 60 L112 66 L108 92 L94 84 Z', '#e8c0c0']].map(([, d, col]) => path(d as string, col as string, C.ink, 1.4)),
+    ...[[0, 'M58 34 L80 28 L84 46 L66 56 Z', '#e8c88c'], [1, 'M84 22 L110 30 L104 52 L88 46 Z', '#c8dca8'], [2, 'M64 62 L86 56 L90 80 L70 86 Z', '#c8d8e8'], [3, 'M92 60 L112 66 L108 92 L94 84 Z', '#e8c0c0']].map(([i, d, col]) => { const [ox, oy] = [[6, 5], [-5, 5], [5, -6], [-5, -5]][i as number]!; return moving(`mell-upplosning-${i}`, `0%{transform:translate(${ox}px,${oy}px)}55%,100%{transform:translate(0,0)}`, { dur: 3 }, path(d as string, col as string, C.ink, 1.4)); }),
     arrow(46, 36, 56, 40, HL, 2.6), ...[[74, 42, -10, -8], [98, 40, 8, -8], [78, 72, -8, 10], [102, 76, 8, 8]].map(([x, y, dx, dy]) => arrow(x!, y!, x! + dx!, y! + dy!, C.grey, 1.6)), crown(30, 92)),
 
   // ── 2437 Mellanöstern under 1900-talet ──

@@ -1,21 +1,23 @@
 {
  "id": "m.styckningsdelar-och-kottsorter",
- "contentVersion": 4,
- "updatedAt": "2026-12-13",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-17",
  "titleSv": "Styckningsdelar och köttsorter",
  "titleJa": "{肉|にく}の{部位|ぶい}と{種類|しゅるい}",
- "descriptionSv": "Du lär dig tala om olika sorters kött och delar av djuret, så att du kan fråga efter rätt bit hos slaktaren eller i affären.",
- "descriptionJa": "いろいろな{肉|にく}の{種類|しゅるい}と{部位|ぶい}について{話|はな}し、{肉屋|にくや}や{店|みせ}でほしい{部位|ぶい}を{注文|ちゅうもん}できるようになります。",
+ "descriptionSv": "Lär dig handla kött hos en slaktare, säga vilken sorts kött du vill ha och prata om vad du ska laga av det.",
+ "descriptionJa": "{肉屋|にくや}で{肉|にく}を{買|か}い、どんな{種類|しゅるい}の{肉|にく}がほしいかを{言|い}って、それで{何|なに}を{作|つく}るかを{話|はな}せるようになります。",
  "categoryId": "R01-A02-T02",
  "tags": [
-  "mat"
+  "mat",
+  "kött",
+  "handla"
  ],
- "level": "A2",
+ "level": "B1",
  "prerequisites": [
-  "m.koka-och-sjuda"
+  "m.mat-fran-olika-varldsdelar"
  ],
  "related": [],
- "recommendedOrder": 107,
+ "recommendedOrder": 5.5093,
  "words": [
   {
    "senseId": "s.nötkött.1",
@@ -26,16 +28,12 @@
    "active": true
   },
   {
-   "senseId": "s.lamm.1",
+   "senseId": "s.kalv.2",
    "active": true
   },
   {
-   "senseId": "s.kalv.2",
-   "active": false
-  },
-  {
    "senseId": "s.slakta.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.slaktare.1",
@@ -55,116 +53,96 @@
   },
   {
    "senseId": "s.kotlett.1",
-   "active": false
-  },
-  {
-   "senseId": "s.filé.1",
    "active": true
   },
   {
-   "senseId": "s.stek.1",
-   "active": false
-  },
-  {
-   "senseId": "s.mager.1",
-   "active": true
-  },
-  {
-   "senseId": "s.korv.1",
-   "active": true
-  },
-  {
-   "senseId": "s.skinka.1",
-   "active": true
-  },
-  {
-   "senseId": "s.bacon.1",
+   "senseId": "s.form.1",
    "active": true
   }
  ],
  "reading": {
   "titleSv": "Hos slaktaren",
   "paragraphs": [
-   "Erik vill laga en fin middag till Aikos föräldrar, som är på besök från Japan. Han och Aiko går till en slaktare i stan.",
-   "I disken finns många sorters kött: nötkött, fläsk, lamm och kalv. Det finns biffar, kotletter och en stor stek. ”Vad är skillnaden mellan en biff och en filé?” frågar Aiko. ”Filé är den finaste delen, utan ben”, säger slaktaren.",
-   "”Min pappa äter inte så mycket fett”, säger Aiko. Slaktaren visar ett magert kött. ”Det här är fläskfilé. Den är mager och mör.”",
-   "Erik köper också köttfärs. ”Vi gör köttbullar”, säger han. ”Det är typisk svensk mat.” Aiko tar korv och skinka till frukost, och ett paket bacon.",
-   "Slaktaren berättar att han köper djuren från gårdar i närheten. ”Vi slaktar dem här i stan, så köttet är alltid färskt.”",
-   "På kvällen äter alla fläskfilé och köttbullar med potatis. Aikos pappa äter tre köttbullar. ”Mycket gott!” säger han på svenska."
+   "Varje fredag går Lars till saluhallen. Där finns en slaktare som han tycker mycket om. Han kan alltid berätta var köttet kommer ifrån.",
+   "– Allt vårt nötkött och fläsk kommer från gårdar i närheten, säger slaktaren. Djuren går ute på sommaren, och vi slaktar dem här i landet. Det är bättre för djuren när de inte behöver åka långt.",
+   "Lars ska laga middag till sina barnbarn på söndag. De vill ha köttbullar, så han köper ett kilo köttfärs. Till efterrätt ska han baka en kaka i en form i ugnen.",
+   "Sedan tittar han på biffarna. De är tjocka och fina, men ganska dyra. – Ta en bit kalv i stället, säger slaktaren. Den är mör och ljus, och i dag är den billigare än vanligt.",
+   "Till sist köper Lars två kotletter till sig själv. Dem steker han i kväll, med potatis och sås.",
+   "När han går hem är väskan tung. – Nu blir det kött hela helgen, tänker han. På måndag får det bli fisk."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad är en filé, enligt slaktaren?",
+    "promptSv": "Var kommer slaktarens kött ifrån?",
     "options": [
-     "Den finaste delen, utan ben",
-     "En stor bit kött med ben",
-     "Malet kött",
-     "En sorts korv"
+     "Från gårdar i närheten",
+     "Från andra länder",
+     "Från affären",
+     "Från havet"
     ],
     "correctIndex": 0,
-    "explanationSv": "Slaktaren säger att filé är den finaste delen, utan ben.",
-    "explanationJa": "いちばん{上等|じょうとう}な{骨|ほね}のない{部分|ぶぶん}だと{言|い}っています。"
+    "explanationSv": "– Allt vårt nötkött och fläsk kommer från gårdar i närheten, säger slaktaren.",
+    "explanationJa": "{牛肉|ぎゅうにく}も{豚肉|ぶたにく}も{近|ちか}くの{農場|のうじょう}のものです。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför vill Aiko ha magert kött?",
+    "focus": "detail",
+    "promptSv": "Vad vill barnbarnen äta?",
     "options": [
-     "Det är billigare.",
-     "Hon tycker inte om fläsk.",
-     "Hennes pappa äter inte så mycket fett.",
-     "Erik vill ha det."
+     "Kotletter",
+     "Biff",
+     "Köttbullar",
+     "Fisk"
     ],
     "correctIndex": 2,
-    "explanationSv": "Aiko säger att hennes pappa inte äter så mycket fett.",
-    "explanationJa": "お{父|とう}さんがあまり{脂肪|しぼう}を{食|た}べないからです。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q3",
-    "focus": "detail",
-    "statementSv": "Erik köper köttfärs för att göra köttbullar.",
-    "correct": true,
-    "explanationSv": "Han säger: ”Vi gör köttbullar.”",
-    "explanationJa": "ミートボールを{作|つく}るためにひき{肉|にく}を{買|か}います。"
+    "explanationSv": "De vill ha köttbullar, så han köper ett kilo köttfärs.",
+    "explanationJa": "{孫|まご}たちはミートボールを{食|た}べたがっています。"
    },
    {
     "kind": "choice",
-    "id": "q4",
-    "focus": "cause",
-    "promptSv": "Varför är köttet alltid färskt hos slaktaren?",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Vad gör Lars med formen?",
     "options": [
-     "Han säljer bara korv.",
-     "Djuren kommer från gårdar i närheten och slaktas i stan.",
-     "Han har en stor frys.",
-     "Köttet kommer från Japan."
+     "Han gör köttbullar i den.",
+     "Han bakar en kaka i den.",
+     "Han steker biffar i den.",
+     "Han bär hem köttet i den."
     ],
     "correctIndex": 1,
-    "explanationSv": "Djuren kommer från gårdar i närheten och slaktas i stan.",
-    "explanationJa": "{近|ちか}くの{農場|のうじょう}の{動物|どうぶつ}を{町|まち}で{処理|しょり}するからです。"
+    "explanationSv": "Till efterrätt ska han baka en kaka i en form i ugnen.",
+    "explanationJa": "ラーシュはデザートに、{型|かた}を{使|つか}ってオーブンでケーキを{焼|や}くつもりです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
+    "focus": "detail",
+    "statementSv": "I dag är kalven dyrare än vanligt.",
+    "correct": false,
+    "explanationSv": "Den är mör och ljus, och i dag är den billigare än vanligt.",
+    "explanationJa": "{今日|きょう}の{子牛肉|こうしにく}はいつもより{安|やす}いです。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Aikos pappa tyckte om köttbullarna.",
+    "statementSv": "Lars äter kotletterna själv.",
     "correct": true,
-    "explanationSv": "Han äter tre köttbullar och säger ”Mycket gott!”.",
-    "explanationJa": "ミートボールを3つ{食|た}べて「とてもおいしい」と{言|い}っています。"
+    "explanationSv": "Till sist köper Lars två kotletter till sig själv.",
+    "explanationJa": "ラーシュは{自分|じぶん}のためにポークチョップを2{枚|まい}{買|か}います。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om kött: vilka sorter du äter, vad som är dyrt eller billigt i Sverige och i Japan, och svenska kötträtter som köttbullar.",
+  "scenarioSv": "Ni pratar om kött och om att handla mat hos en slaktare eller i affären.",
   "discussionPoints": [
    "Vilket kött äter du oftast?",
-   "Är något kött mycket dyrt i Japan, till exempel nötkött?",
+   "Har du handlat hos en slaktare? Hur var det?",
    "Har du ätit svenska köttbullar? Vad tyckte du?",
-   "Brukar du köpa kött i affären eller hos en slaktare?"
+   "Är det viktigt för dig var köttet kommer ifrån?"
   ]
  },
  "standard": 2

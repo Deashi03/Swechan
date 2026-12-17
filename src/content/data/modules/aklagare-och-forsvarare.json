@@ -1,11 +1,11 @@
 {
  "id": "m.aklagare-och-forsvarare",
- "contentVersion": 11,
- "updatedAt": "2026-12-13",
+ "contentVersion": 12,
+ "updatedAt": "2026-12-17",
  "titleSv": "Åklagare och försvarare",
  "titleJa": "{検察官|けんさつかん}と{弁護人|べんごにん}",
- "descriptionSv": "Här lär du dig vad en åklagare och en försvarsadvokat gör och hur de arbetar på var sin sida i ett brottmål. Du får också veta när man har rätt till en offentlig försvarare och vem som betalar.",
- "descriptionJa": "ここでは、{検察官|けんさつかん}と{弁護人|べんごにん}が{何|なに}をするのか、{刑事事件|けいじじけん}でそれぞれの{立場|たちば}からどのように{働|はたら}くのかを{学|まな}びます。また、どんなときに{国選弁護人|こくせんべんごにん}をつけてもらえるのか、{費用|ひよう}は{誰|だれ}が{払|はら}うのかもわかります。",
+ "descriptionSv": "Lär dig förklara vilka roller åklagaren, försvarsadvokaten och nämndemännen har i en rättegång och varför ingen som dömer får vara jävig.",
+ "descriptionJa": "{裁判|さいばん}で{検察官|けんさつかん}、{弁護人|べんごにん}、{参審員|さんしんいん}がそれぞれどんな{役割|やくわり}を{持|も}つか、そしてなぜ{裁|さば}く{人|ひと}に{利害関係|りがいかんけい}があってはいけないのかを{説明|せつめい}できるようになります。",
  "categoryId": "R03-A02-T04",
  "tags": [
   "juridik",
@@ -13,17 +13,25 @@
  ],
  "level": "B2",
  "prerequisites": [
-  "m.tingsratt-och-hovratt"
+  "m.domstolarnas-tre-nivaer"
  ],
  "related": [],
- "recommendedOrder": 1432,
+ "recommendedOrder": 1400.6091,
  "words": [
   {
-   "senseId": "s.åklagare.1",
+   "senseId": "s.nämndeman.1",
    "active": true
   },
   {
-   "senseId": "s.objektiv.1",
+   "senseId": "s.lekman.1",
+   "active": true
+  },
+  {
+   "senseId": "s.jävig.1",
+   "active": true
+  },
+  {
+   "senseId": "s.åklagare.1",
    "active": true
   },
   {
@@ -36,14 +44,10 @@
   },
   {
    "senseId": "s.advokatbyrå.1",
-   "active": false
-  },
-  {
-   "senseId": "s.klient.1",
    "active": true
   },
   {
-   "senseId": "s.förtroende.1",
+   "senseId": "s.klient.1",
    "active": true
   },
   {
@@ -52,151 +56,91 @@
   },
   {
    "senseId": "s.förordna.1",
-   "active": false
-  },
-  {
-   "senseId": "s.företräda.2",
-   "active": true
-  },
-  {
-   "senseId": "s.uppdrag.1",
-   "active": true
-  },
-  {
-   "senseId": "s.arvode.1",
-   "active": false
-  },
-  {
-   "senseId": "s.yrka.1",
-   "active": true
-  },
-  {
-   "senseId": "s.yrkande.2",
-   "active": true
-  },
-  {
-   "senseId": "s.argumentera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ståndpunkt.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Två sidor i samma mål",
+  "titleSv": "Rollerna i rättssalen",
   "paragraphs": [
-   "Sara är åklagare och Johan är försvarsadvokat på en liten advokatbyrå. De har känt varandra sedan de läste juridik, men i rättssalen står de på var sin sida. Just nu arbetar de med samma brottmål.",
-   "En ung man är misstänkt för att ha slagit en annan man på en fest. Han sitter häktad och har fått en offentlig försvarare. Tingsrätten förordnade Johan, eftersom den misstänkte själv ville ha honom som advokat.",
-   "– Mitt uppdrag är att hjälpa min klient, säger Johan. Han måste kunna lita på mig och berätta allt i förtroende. Jag får inte föra det vidare. Arvodet betalar staten, inte klienten, i alla fall till att börja med.",
-   "Sara har en annan roll. – Jag företräder inte brottsoffret, utan staten, förklarar hon. Jag ska vara objektiv och också ta upp sådant som talar för den misstänkte. Om bevisen räcker, yrkar jag att han ska dömas.",
-   "I rättegången argumenterar de för sina ståndpunkter. Saras yrkande är att mannen ska dömas för misshandel. Johan yrkar att hans klient ska frias. Efteråt dricker de kaffe tillsammans. – Det är inte personligt, säger Sara."
+   "I en rättegång i ett brottmål har flera personer olika roller. Åklagaren är en jurist som arbetar för staten. Hen berättar vad den tilltalade ska ha gjort och visar bevisen. Åklagaren ska vara objektiv, vilket betyder att hen också ska ta upp sådant som talar för den som är misstänkt.",
+   "På andra sidan sitter den misstänkta personen och hens försvarsadvokat. Försvarsadvokaten arbetar för sin klient och ska lyfta fram allt som talar för hen. Den som är misstänkt för ett allvarligt brott eller sitter häktad har rätt till en offentlig försvarare. Det är domstolen som förordnar advokaten, men den misstänkta personen får ofta själv välja vem hen vill ha.",
+   "Många försvarsadvokater arbetar på en advokatbyrå. Bara den som är medlem i en särskild förening för advokater får kalla sig advokat. Andra jurister kan också ge råd, men de får inte använda det ordet om sig själva.",
+   "De som dömer sitter framme vid ett bord. I tingsrätten är det oftast en domare och tre nämndemän. Nämndemännen är lekmän, alltså inte jurister, men de röstar på samma sätt som domaren. Tanken är att vanliga människors syn på rätt och fel ska finnas med när domstolen dömer.",
+   "Ingen som dömer får vara jävig. Om en domare eller en nämndeman till exempel är släkt med någon i målet får hen inte vara med, eftersom man då inte kan lita på att hen dömer rättvist."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Varför fick den misstänkte just Johan som offentlig försvarare?",
+    "promptSv": "Vem förordnar en offentlig försvarare?",
     "options": [
-     "Johan var den enda advokaten i stan",
-     "Sara bad om det",
-     "Den misstänkte ville själv ha honom",
-     "Johan arbetar gratis"
+     "Åklagaren",
+     "Domstolen",
+     "Polisen",
+     "Advokatbyrån"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Tingsrätten förordnade Johan, eftersom den misstänkte själv ville ha honom som advokat.",
-    "explanationJa": "{容疑者|ようぎしゃ}{本人|ほんにん}がヨハンを{希望|きぼう}したからです。"
+    "correctIndex": 1,
+    "explanationSv": "Det är domstolen som förordnar advokaten, men den misstänkta personen får ofta själv välja vem hen vill ha.",
+    "explanationJa": "{国選弁護人|こくせんべんごにん}を{選任|せんにん}するのは{裁判所|さいばんしょ}です。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "usage",
-    "promptSv": "Vem betalar Johans arvode till att börja med?",
-    "options": [
-     "Klienten",
-     "Sara",
-     "Brottsoffret",
-     "Staten"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Arvodet betalar staten, inte klienten, i alla fall till att börja med.",
-    "explanationJa": "まず{国|くに}が{払|はら}います。"
+    "focus": "inference",
+    "statementSv": "Åklagaren ska bara ta upp sådant som talar emot den misstänkta personen.",
+    "correct": false,
+    "explanationSv": "Åklagaren ska vara objektiv, vilket betyder att hen också ska ta upp sådant som talar för den som är misstänkt.",
+    "explanationJa": "{検察官|けんさつかん}は{客観的|きゃっかんてき}でなければならず、{容疑者|ようぎしゃ}に{有利|ゆうり}なことも{取|と}り{上|あ}げます。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Vem företräder Sara?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? En person som inte är jurist men ändå dömer i tingsrätten är en …",
     "options": [
-     "Brottsoffret",
-     "Staten",
-     "Den misstänkte",
-     "Tingsrätten"
+     "klient",
+     "lekman",
+     "åklagare",
+     "advokat"
     ],
     "correctIndex": 1,
-    "explanationSv": "Jag företräder inte brottsoffret, utan staten …",
-    "explanationJa": "サラは{国|くに}を{代表|だいひょう}しています。"
+    "explanationSv": "Nämndemännen är lekmän, alltså inte jurister, men de röstar på samma sätt som domaren.",
+    "explanationJa": "{参審員|さんしんいん}は{法律家|ほうりつか}ではない「lekman（{素人|しろうと}）」です。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Sara ska bara ta upp sådant som talar emot den misstänkte.",
-    "correct": false,
-    "explanationSv": "Jag ska vara objektiv och också ta upp sådant som talar för den misstänkte.",
-    "explanationJa": "{容疑者|ようぎしゃ}に{有利|ゆうり}なことも{取|と}り{上|あ}げます。"
+    "promptSv": "Hur många nämndemän dömer oftast i tingsrätten?",
+    "options": [
+     "En",
+     "Fem",
+     "Tio",
+     "Tre"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "I tingsrätten är det oftast en domare och tre nämndemän.",
+    "explanationJa": "{地方裁判所|ちほうさいばんしょ}では、ふつう{裁判官|さいばんかん}{一人|ひとり}と{参審員|さんしんいん}{三人|さんにん}が{裁判|さいばん}をします。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Sara och Johan är inte ovänner, fast de står på olika sidor i rättegången.",
+    "statementSv": "En domare som är släkt med den tilltalade får inte döma i målet.",
     "correct": true,
-    "explanationSv": "Efteråt dricker de kaffe tillsammans. – Det är inte personligt, säger Sara.",
-    "explanationJa": "{裁判|さいばん}のあと、{一緒|いっしょ}にコーヒーを{飲|の}んでいます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Allmän åklagare beslutar om åtal och för talan i brottmål. Under förundersökningen ska även omständigheter som är till fördel för den misstänkte beaktas.",
-    "source": "Rättegångsbalken 20 kap. 2 och 6 §§, 23 kap. 4 §; aklagare.se",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Offentlig försvarare förordnas av rätten, bland annat om den misstänkte är anhållen eller häktad. Den misstänkte kan föreslå en viss advokat.",
-    "source": "Rättegångsbalken 21 kap. 3 a och 5 §§",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Den offentliga försvararens ersättning betalas av staten. Den som döms kan få betala tillbaka hela eller en del av kostnaden, beroende på sin ekonomi.",
-    "source": "Rättegångsbalken 21 kap. 10 § och 31 kap. 1 §",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Titeln advokat är skyddad och får bara användas av ledamöter av Sveriges advokatsamfund. Advokater har tystnadsplikt.",
-    "source": "Rättegångsbalken 8 kap. 1–4 §§; advokatsamfundet.se",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Rätten får inte döma över någon annan gärning än den som åtalet gäller.",
-    "source": "Rättegångsbalken 30 kap. 3 §",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "explanationSv": "Om en domare eller en nämndeman till exempel är släkt med någon i målet får hen inte vara med, eftersom man då inte kan lita på att hen dömer rättvist.",
+    "explanationJa": "{関係者|かんけいしゃ}と{親戚|しんせき}である{裁判官|さいばんかん}は、{公正|こうせい}に{判断|はんだん}できるか{疑|うたが}われるので、その{裁判|さいばん}に{加|くわ}われません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om åklagarens och försvararens roller.",
+  "scenarioSv": "Ni pratar om de olika rollerna i en rättegång.",
   "discussionPoints": [
-   "Skulle du hellre vara åklagare eller försvarare? Varför?",
-   "Varför är det viktigt att alla misstänkta har rätt till en försvarare?",
-   "Är det rätt att staten betalar för försvaret?",
-   "Hur fungerar det med försvarare i Japan?"
+   "Vilken roll i rättssalen skulle du helst vilja ha, och varför?",
+   "Varför tror du att lekmän är med och dömer?",
+   "Japan har också vanliga medborgare som dömer i vissa mål. Vad vet du om det?",
+   "Varför är det viktigt att alla misstänkta får en försvarsadvokat?"
   ]
  },
  "standard": 2

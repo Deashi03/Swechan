@@ -1,21 +1,23 @@
 {
  "id": "m.vegetariska-proteinkallor",
- "contentVersion": 5,
- "updatedAt": "2026-12-13",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-17",
  "titleSv": "Vegetariska proteinkällor",
- "titleJa": "{植物性|しょくぶつせい}たんぱく{質|しつ}",
- "descriptionSv": "Du lär dig tala om mat utan kött: vad som skiljer vegetarisk mat från vegansk, vad man kan äta i stället och varför en del människor avstår från kött.",
- "descriptionJa": "{肉|にく}を{使|つか}わない{食事|しょくじ}について{話|はな}せるようになります。ベジタリアン{料理|りょうり}とヴィーガン{料理|りょうり}の{違|ちが}い、{代|か}わりに{何|なに}を{食|た}べるか、なぜ{肉|にく}を{控|ひか}える{人|ひと}がいるのかを{学|まな}びます。",
+ "titleJa": "ベジタリアンのたんぱく{源|げん}",
+ "descriptionSv": "Lär dig fråga vad gästerna äter, förklara skillnaden mellan vegetarisk och vegansk mat och välja mat utan kött.",
+ "descriptionJa": "お{客|きゃく}さんが{何|なに}を{食|た}べるかを{尋|たず}ね、ベジタリアンとヴィーガンの{違|ちが}いを{説明|せつめい}し、{肉|にく}を{使|つか}わない{料理|りょうり}を{選|えら}べるようになります。",
  "categoryId": "R01-A02-T02",
  "tags": [
-  "mat"
+  "mat",
+  "vegetariskt",
+  "fest"
  ],
- "level": "A2",
+ "level": "B1",
  "prerequisites": [
-  "m.fagel-och-agg"
+  "m.baka-mixa-och-smaka"
  ],
  "related": [],
- "recommendedOrder": 110,
+ "recommendedOrder": 5.5227,
  "words": [
   {
    "senseId": "s.vegetarisk.1",
@@ -31,15 +33,15 @@
   },
   {
    "senseId": "s.vegansk.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.köttfri.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.växtbaserad.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.tofu.1",
@@ -47,128 +49,100 @@
   },
   {
    "senseId": "s.falafel.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.halloumi.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.burgare.1",
    "active": true
-  },
-  {
-   "senseId": "s.marinera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.marinad.1",
-   "active": false
-  },
-  {
-   "senseId": "s.avstå.1",
-   "active": true
-  },
-  {
-   "senseId": "s.skäl.1",
-   "active": true
-  },
-  {
-   "senseId": "s.lida.1",
-   "active": false
   }
  ],
  "reading": {
-  "titleSv": "En köttfri vecka",
+  "titleSv": "Grillfest för alla",
   "paragraphs": [
-   "Aikos kusin Mika är vegetarian. Hon äter inte kött eller fisk. Hennes vän Jonas är vegan. Han avstår från allt som kommer från djur, till och med ägg och mjölk. Han äter bara vegansk mat.",
-   "Mika och Jonas hälsar på Aiko och Erik i en vecka. ”Vi provar att äta köttfritt hela veckan”, säger Erik.",
-   "Första dagen gör Aiko tofu. Hon gör en marinad av soja, ingefära och vitlök och marinerar tofun i en timme. Sedan steker hon den.",
-   "Andra dagen grillar de halloumi, men Jonas äter falafel i stället, för halloumi är en ost. Tredje dagen gör Erik vegetariska burgare av bönor.",
-   "”Varför är ni vegetarianer?” frågar Erik. ”Det finns många skäl”, säger Mika. ”Det är bättre för miljön.” Jonas säger: ”Jag vill inte att djur ska lida.”",
-   "Efter veckan säger Erik: ”Jag trodde att jag skulle vara hungrig, men jag har varit mätt hela tiden.” Nu äter de växtbaserad mat två dagar i veckan."
+   "Markus ska ha grillfest på lördag och har bjudit tio vänner. Han skickar ett meddelande: ”Säg till om det finns något ni inte äter!”",
+   "Svaren kommer snabbt. Saki är vegetarian, så hon äter inte kött eller fisk. Omar är vegan. Han äter ingenting som kommer från djur, inte heller ost eller ägg. Lisa äter allt.",
+   "– Då gör jag en stor köttfri meny, tänker Markus. Det blir enklare om alla kan äta samma mat.",
+   "I affären köper han halloumi att grilla och färdig falafel. Han köper också växtbaserade burgare av bönor, och tofu som han ska steka i bitar med grönsaker. På förpackningen till burgarna står det att de är veganska.",
+   "På lördagen står Markus vid grillen. – Är halloumin vegansk? frågar Omar. – Nej, det är ost, säger Markus. Men den är vegetarisk. Du kan ta falafel och en burgare i stället.",
+   "Alla äter mycket, och ingen saknar kött. – Det här var godare än jag trodde, säger Lisa. Nästa gång vill hon också laga en vegetarisk middag hemma."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad äter inte Jonas?",
+    "promptSv": "Vad äter Saki inte?",
     "options": [
-     "Bara kött",
-     "Bara fisk",
+     "Ost",
      "Grönsaker",
-     "Allt som kommer från djur"
+     "Kött och fisk",
+     "Bröd"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Jonas är vegan och avstår från allt som kommer från djur.",
-    "explanationJa": "ヨナスはヴィーガンで、{動物|どうぶつ}からとれるものを{何|なに}も{食|た}べません。"
+    "correctIndex": 2,
+    "explanationSv": "Saki är vegetarian, så hon äter inte kött eller fisk.",
+    "explanationJa": "サキはベジタリアンなので、{肉|にく}や{魚|さかな}を{食|た}べません。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Hur länge marinerar Aiko tofun?",
-    "options": [
-     "En dag",
-     "En timme",
-     "Fem minuter",
-     "En vecka"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Hon marinerar tofun i en timme.",
-    "explanationJa": "1{時間|じかん}{漬|つ}けこみます。"
+    "focus": "usage",
+    "statementSv": "Omar äter ost.",
+    "correct": false,
+    "explanationSv": "Han äter ingenting som kommer från djur, inte heller ost eller ägg.",
+    "explanationJa": "オマルはヴィーガンなので、チーズや{卵|たまご}も{食|た}べません。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför äter Jonas inte halloumi?",
+    "focus": "inference",
+    "promptSv": "Varför gör Markus en köttfri meny?",
     "options": [
-     "Han tycker inte om att grilla.",
-     "Halloumi är en ost, och ost kommer från djur.",
-     "Den är för salt.",
-     "Den är för dyr."
+     "För att kött är dyrt",
+     "För att han inte kan grilla kött",
+     "För att affären inte har kött",
+     "Så att alla kan äta samma mat"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Halloumi är en ost, och Jonas äter inget från djur.",
-    "explanationJa": "ハルーミはチーズなので、ヴィーガンのヨナスは{食|た}べません。"
+    "correctIndex": 3,
+    "explanationSv": "Det blir enklare om alla kan äta samma mat.",
+    "explanationJa": "みんなが{同|おな}じ{料理|りょうり}を{食|た}べられると{簡単|かんたん}だからです。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Mika säger att ett skäl att vara vegetarian är miljön.",
-    "correct": true,
-    "explanationSv": "Mika säger: ”Det är bättre för miljön.”",
-    "explanationJa": "ミカは「{環境|かんきょう}にいい」と{言|い}っています。"
+    "focus": "usage",
+    "promptSv": "Varför kan Omar inte äta halloumi?",
+    "options": [
+     "Den är för salt.",
+     "Den är bränd.",
+     "Det är ost.",
+     "Den är slut."
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Nej, det är ost, säger Markus.",
+    "explanationJa": "ハルーミはチーズなので、ヴィーガンのオマルは{食|た}べられません。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Erik slutar helt att äta kött efter veckan.",
-    "correct": false,
-    "explanationSv": "De äter växtbaserad mat två dagar i veckan, inte hela tiden.",
-    "explanationJa": "{週|しゅう}に2{日|にち}だけ{植物性|しょくぶつせい}の{食事|しょくじ}にしています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Mer vegetarisk mat och mindre kött minskar matens påverkan på klimat och miljö.",
-    "source": "Livsmedelsverket: kostråden (mer vegetariskt, mindre rött kött och chark)",
-    "checked": "2026-11-28",
-    "recheck": "årligen"
+    "focus": "detail",
+    "statementSv": "Lisa vill laga vegetarisk mat hemma.",
+    "correct": true,
+    "explanationSv": "Nästa gång vill hon också laga en vegetarisk middag hemma.",
+    "explanationJa": "リサは{今度|こんど}、{家|いえ}でもベジタリアンの{夕食|ゆうしょく}を{作|つく}りたいと{思|おも}っています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om vegetarisk mat: varför människor väljer att inte äta kött, vilka rätter utan kött du tycker om, och hur vanligt det är i Japan och i Sverige.",
+  "scenarioSv": "Du ska bjuda vänner på mat, och några äter inte kött.",
   "discussionPoints": [
-   "Känner du någon som är vegetarian eller vegan?",
-   "Vilka skäl finns det att äta mindre kött?",
-   "Vilka japanska rätter är vegetariska?",
-   "Skulle du kunna äta köttfritt en vecka?"
+   "Äter du kött, eller är du vegetarian?",
+   "Vilken vegetarisk mat tycker du bäst om?",
+   "Hur frågar du gästerna vad de inte äter?",
+   "Är det vanligt med vegetarisk mat i Japan?"
   ]
  },
  "standard": 2

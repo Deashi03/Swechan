@@ -1,11 +1,11 @@
 {
  "id": "m.kommunfullmaktige",
- "contentVersion": 4,
- "updatedAt": "2026-12-13",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-17",
  "titleSv": "Kommunfullmäktige",
  "titleJa": "{市町村議会|しちょうそんぎかい}",
- "descriptionSv": "Du lär dig hur kommunens högsta beslutande församling arbetar, vem som sitter där och hur ett sammanträde går till, från dagordningen till yrkanden och omröstningar.",
- "descriptionJa": "{市町村|しちょうそん}で{最|もっと}も{重要|じゅうよう}な{決定|けってい}をする{議会|ぎかい}がどのように{働|はたら}くか、そこに{誰|だれ}がいるか、そして{議事日程|ぎじにってい}から{動議|どうぎ}や{採決|さいけつ}まで、{会議|かいぎ}がどう{進|すす}むかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur en svensk kommun styrs och följa vad som händer på ett möte i kommunfullmäktige.",
+ "descriptionJa": "スウェーデンの{自治体|じちたい}がどう{運営|うんえい}されているかを{説明|せつめい}し、{市町村議会|しちょうそんぎかい}の{会議|かいぎ}の{流|なが}れを{理解|りかい}できるようになります。",
  "categoryId": "R03-A01-T04",
  "tags": [
   "politik",
@@ -16,8 +16,12 @@
   "m.valresultat-och-regeringsskifte"
  ],
  "related": [],
- "recommendedOrder": 1331,
+ "recommendedOrder": 1300.5082,
  "words": [
+  {
+   "senseId": "s.efterträda.1",
+   "active": true
+  },
   {
    "senseId": "s.kommun.1",
    "active": true
@@ -31,22 +35,6 @@
    "active": true
   },
   {
-   "senseId": "s.kommunval.1",
-   "active": true
-  },
-  {
-   "senseId": "s.mandatperiod.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ledamot.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ersättare.1",
-   "active": true
-  },
-  {
    "senseId": "s.förtroendevald.1",
    "active": true
   },
@@ -56,14 +44,6 @@
   },
   {
    "senseId": "s.arvode.1",
-   "active": false
-  },
-  {
-   "senseId": "s.sammanträde.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ordförande.1",
    "active": true
   },
   {
@@ -72,139 +52,95 @@
   },
   {
    "senseId": "s.yrkande.1",
-   "active": false
-  },
-  {
-   "senseId": "s.votering.1",
-   "active": false
-  },
-  {
-   "senseId": "s.allmänhet.1",
    "active": true
   },
   {
-   "senseId": "s.åhörare.1",
+   "senseId": "s.kommunstyrelse.1",
    "active": true
-  },
-  {
-   "senseId": "s.direktsända.1",
-   "active": false
   }
  ],
  "reading": {
-  "titleSv": "En kväll i kommunhuset",
+  "titleSv": "Ett möte i kommunfullmäktige",
   "paragraphs": [
-   "Varje kommun i Sverige har ett kommunfullmäktige. Det är kommunens högsta beslutande organ. Ledamöterna väljs i kommunvalet, som hålls samma dag som riksdagsvalet, och en mandatperiod är fyra år. Hur många ledamöter kommunfullmäktige har beror på hur många röstberättigade kommunen har, men det är alltid minst 21.",
-   "Sara är en av ledamöterna. Hon är förtroendevald, men politiken är inte hennes arbete. Som de flesta ledamöter är hon fritidspolitiker: på dagen arbetar hon som lärare, och för varje sammanträde får hon ett arvode. Om hon inte kan komma går en ersättare in i stället.",
-   "I kväll är det sammanträde i kommunhuset. Ordföranden öppnar mötet och följer dagordningen punkt för punkt. Den viktigaste frågan i kväll är om kommunen ska bygga en ny förskola.",
-   "Flera ledamöter går upp i talarstolen. Sara lägger fram ett yrkande om att förskolan ska byggas nära parken. Eftersom alla inte är eniga blir det votering, och till slut får Saras yrkande stöd av en majoritet.",
-   "Sammanträdena i kommunfullmäktige är offentliga. Allmänheten får sitta som åhörare på mötet, och i många kommuner direktsänder man också mötena på kommunens webbplats. I kväll sitter några föräldrar och lyssnar."
+   "Varje kommun i Sverige styrs av politiker som invånarna väljer vart fjärde år. Det högsta organet i kommunen är kommunfullmäktige. Där fattas de stora besluten, till exempel om skatten och om hur kommunens pengar ska användas.",
+   "Kommunfullmäktige väljer i sin tur en kommunstyrelse. Den leder kommunens arbete, håller koll på ekonomin och förbereder de frågor som kommunfullmäktige ska besluta om. Man kan säga att kommunstyrelsen är kommunens regering.",
+   "De flesta förtroendevalda i kommunerna är fritidspolitiker. De arbetar som till exempel lärare eller sjuksköterskor på dagen och går på möten på kvällen. För varje möte får de ett arvode, men det är inte en vanlig lön.",
+   "Mötena hålls ofta i kommunhuset och är öppna för alla. Före mötet skickas en dagordning ut, så att alla vet vilka frågor som ska tas upp. Ordföranden går sedan igenom dagordningen punkt för punkt.",
+   "När en fråga diskuteras kan ledamöterna lägga fram yrkanden. En ledamot kan till exempel yrka att förslaget ska antas, medan en annan vill att det ska ändras. Finns det flera yrkanden får ledamöterna rösta. Om en ledamot slutar under mandatperioden får en ny person från samma parti efterträda henne eller honom."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "När väljs ledamöterna i kommunfullmäktige?",
+    "promptSv": "Vad gör kommunstyrelsen?",
     "options": [
-     "Varje år i maj",
-     "Samma dag som riksdagsvalet",
-     "När kommunen själv vill",
-     "Två år efter riksdagsvalet"
+     "Väljer kommunfullmäktige",
+     "Betalar ut lön till alla invånare",
+     "Bestämmer över riksdagen",
+     "Leder arbetet i kommunen"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Ledamöterna väljs i kommunvalet, som hålls samma dag som riksdagsvalet …",
-    "explanationJa": "{国政|こくせい}{選挙|せんきょ}と{同|おな}じ{日|ひ}の{地方|ちほう}{選挙|せんきょ}で{選|えら}ばれます。"
+    "correctIndex": 3,
+    "explanationSv": "Den leder kommunens arbete, håller koll på ekonomin och förbereder de frågor som kommunfullmäktige ska besluta om.",
+    "explanationJa": "{執行|しっこう}{委員会|いいんかい}は{自治体|じちたい}の{仕事|しごと}を{指揮|しき}し、{議会|ぎかい}が{決|き}める{問題|もんだい}を{準備|じゅんび}します。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad gör Sara på dagen?",
-    "options": [
-     "Hon arbetar som lärare",
-     "Hon arbetar på kommunhuset",
-     "Hon arbetar bara med politik",
-     "Hon studerar"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "… på dagen arbetar hon som lärare …",
-    "explanationJa": "{昼間|ひるま}は{教師|きょうし}として{働|はたら}いています。"
+    "statementSv": "Fritidspolitiker får en vanlig lön för sitt politiska arbete.",
+    "correct": false,
+    "explanationSv": "För varje möte får de ett arvode, men det är inte en vanlig lön.",
+    "explanationJa": "{会議|かいぎ}ごとに{報酬|ほうしゅう}をもらいますが、{普通|ふつう}の{給料|きゅうりょう}ではありません。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad är ett yrkande?",
+    "promptSv": "Vad kallas listan över de frågor som ett möte ska ta upp?",
     "options": [
-     "Ett formellt förslag på ett möte",
-     "En lista över mötets frågor",
-     "Betalning för ett uppdrag",
-     "En person som ersätter en ledamot"
+     "Yrkande",
+     "Arvode",
+     "Dagordning",
+     "Kommunhus"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Sara lägger fram ett yrkande om att förskolan ska byggas nära parken.",
-    "explanationJa": "{会議|かいぎ}で{正式|せいしき}に{出|だ}す{提案|ていあん}のことです。"
+    "correctIndex": 2,
+    "explanationSv": "Före mötet skickas en dagordning ut, så att alla vet vilka frågor som ska tas upp.",
+    "explanationJa": "{会議|かいぎ}で{扱|あつか}う{問題|もんだい}の{一覧|いちらん}は「dagordning」と{言|い}います。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Vanliga invånare får inte vara med när kommunfullmäktige har sammanträde.",
-    "correct": false,
-    "explanationSv": "Allmänheten får sitta som åhörare på mötet …",
-    "explanationJa": "{一般|いっぱん}の{人|ひと}も{傍聴者|ぼうちょうしゃ}として{会議|かいぎ}に{参加|さんか}できます。"
+    "focus": "inference",
+    "statementSv": "Vem som helst kan gå och lyssna på ett möte i kommunfullmäktige.",
+    "correct": true,
+    "explanationSv": "Mötena hålls ofta i kommunhuset och är öppna för alla.",
+    "explanationJa": "{会議|かいぎ}は{公開|こうかい}されているので、だれでも{傍聴|ぼうちょう}できます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Det blev votering eftersom ledamöterna inte tyckte likadant.",
-    "correct": true,
-    "explanationSv": "Eftersom alla inte är eniga blir det votering …",
-    "explanationJa": "{全員|ぜんいん}の{意見|いけん}が{一致|いっち}しなかったので、{採決|さいけつ}になりました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Varje kommun har ett kommunfullmäktige, som är kommunens högsta beslutande organ. Fullmäktiges sammanträden är offentliga.",
-    "source": "Kommunallag (2017:725) 5 kap.; skr.se (Sveriges Kommuner och Regioner)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Valen till kommunfullmäktige hålls samma dag som riksdagsvalet, vart fjärde år.",
-    "source": "val.se (Valmyndigheten)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Antalet ledamöter i fullmäktige beror på hur många röstberättigade kommunen har, men är minst 21.",
-    "source": "Kommunallag (2017:725) 5 kap.",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "De flesta förtroendevalda i kommunerna är fritidspolitiker och får arvode för sina uppdrag.",
-    "source": "skr.se (Sveriges Kommuner och Regioner)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Sverige har 290 kommuner.",
-    "source": "skr.se (Sveriges Kommuner och Regioner)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "promptSv": "Varför får ledamöterna ibland rösta i en fråga?",
+    "options": [
+     "Dagordningen saknas",
+     "Ordföranden har slutat",
+     "Det finns flera yrkanden",
+     "Mötet hålls i kommunhuset"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Finns det flera yrkanden får ledamöterna rösta.",
+    "explanationJa": "{動議|どうぎ}がいくつもあるときは、{採決|さいけつ}で{決|き}めます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om kommunfullmäktige och om lokal politik där ni bor.",
+  "scenarioSv": "Du och en vän läser dagordningen inför ett möte i kommunfullmäktige i er kommun.",
   "discussionPoints": [
-   "Vet du hur många ledamöter fullmäktige har i din kommun?",
-   "Skulle du vilja vara fritidspolitiker? Varför eller varför inte?",
-   "Har du varit åhörare på ett politiskt möte?",
-   "Hur fungerar lokal politik i Japan?"
+   "Vilken fråga i din kommun skulle du vilja att politikerna tog upp?",
+   "Skulle du kunna tänka dig att bli fritidspolitiker? Varför eller varför inte?",
+   "Är det bra att de flesta politiker i kommunerna har ett annat arbete?",
+   "Hur styrs en kommun i ditt land jämfört med i Sverige?"
   ]
  },
  "standard": 2

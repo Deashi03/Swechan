@@ -1,0 +1,153 @@
+{
+ "id": "m.koppla-skala-och-loda",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-16",
+ "titleSv": "Koppla, skala och löda",
+ "titleJa": "つなぐ、むく、はんだ{付|づ}けする",
+ "descriptionSv": "Lär dig förklara hur man kopplar ihop en enkel krets, vilka verktyg man använder och varför elen i ett hus kräver en elektriker.",
+ "descriptionJa": "{簡単|かんたん}な{回路|かいろ}をどうつなぐか、どんな{道具|どうぐ}を{使|つか}うか、そしてなぜ{家|いえ}の{電気|でんき}には{電気工事士|でんきこうじし}が{必要|ひつよう}なのかを{説明|せつめい}できるようになります。",
+ "categoryId": "R07-A03-T01",
+ "tags": [
+  "teknik",
+  "el"
+ ],
+ "level": "B2",
+ "prerequisites": [],
+ "related": [],
+ "recommendedOrder": 3910.5214,
+ "words": [
+  {
+   "senseId": "s.parallellkoppling.1",
+   "active": true
+  },
+  {
+   "senseId": "s.ansluta.1",
+   "active": true
+  },
+  {
+   "senseId": "s.fas.2",
+   "active": true
+  },
+  {
+   "senseId": "s.pluspol.1",
+   "active": true
+  },
+  {
+   "senseId": "s.krokodilklämma.1",
+   "active": true
+  },
+  {
+   "senseId": "s.skala-av.1",
+   "active": true
+  },
+  {
+   "senseId": "s.eltejp.1",
+   "active": true
+  },
+  {
+   "senseId": "s.lödkolv.1",
+   "active": true
+  },
+  {
+   "senseId": "s.löda.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kopplingsdosa.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Att koppla ihop batterier och lampor",
+  "paragraphs": [
+   "När man kopplar ihop något enkelt med el, till exempel ett batteri och två små lampor, måste man ansluta delarna så att strömmen kan gå runt. Strömmen räknas gå ut från batteriets pluspol, genom lamporna och tillbaka in i batteriet.",
+   "Lamporna kan sitta efter varandra eller bredvid varandra. Om de sitter bredvid varandra kallas det parallellkoppling. Då har varje lampa sin egen väg, och om en lampa går sönder lyser den andra ändå. Alla lampor och uttag i ett hus sitter i parallellkoppling.",
+   "Under ett försök använder man ofta krokodilklämmor. Man sätter klämman på batteriet eller lampan, och sedan är det lätt att ändra kopplingen. När delarna ska sitta fast på riktigt behöver man i stället skala av plasten på ledningen och löda fast den. Man använder då en lödkolv, som har en mycket varm spets. Till sist kan man linda eltejp runt delar där metallen syns.",
+   "I ett hus är spänningen mycket högre än i ett batteri, och då gäller andra regler. Ledningarna i väggen kopplas ihop i en kopplingsdosa, en liten låda med lock. I ledningen är det fasen som har spänning, och i nya hus är den brun.",
+   "Det är farligt att arbeta med elen i ett hus, och i Sverige får bara en behörig elektriker göra det mesta av det arbetet."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Vad händer med den andra lampan i en parallellkoppling om en lampa går sönder?",
+    "options": [
+     "Den slocknar också",
+     "Den lyser ändå",
+     "Den lyser starkare",
+     "Den går också sönder"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Då har varje lampa sin egen väg, och om en lampa går sönder lyser den andra ändå.",
+    "explanationJa": "{並列接続|へいれつせつぞく}では、それぞれのランプに{別|べつ}の{道|みち}があるので、もう{一|ひと}つは{光|ひか}り{続|つづ}けます。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "I nya hus är fasen blå.",
+    "correct": false,
+    "explanationSv": "I ledningen är det fasen som har spänning, och i nya hus är den brun.",
+    "explanationJa": "{新|あたら}しい{家|いえ}では、{相|そう}の{線|せん}は{茶色|ちゃいろ}です。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Vad använder man när delarna ska sitta fast på riktigt?",
+    "options": [
+     "En lödkolv",
+     "En krokodilklämma",
+     "En kopplingsdosa",
+     "En pluspol"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Man använder då en lödkolv, som har en mycket varm spets.",
+    "explanationJa": "しっかり{固定|こてい}するには、はんだごてを{使|つか}ってはんだ{付|づ}けします。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
+    "focus": "inference",
+    "statementSv": "Krokodilklämmor passar bra när man vill prova olika sätt att koppla.",
+    "correct": true,
+    "explanationSv": "Man sätter klämman på batteriet eller lampan, och sedan är det lätt att ändra kopplingen.",
+    "explanationJa": "ワニ{口|ぐち}クリップなら{回路|かいろ}を{簡単|かんたん}に{変|か}えられるので、{実験|じっけん}に{向|む}いています。"
+   },
+   {
+    "kind": "choice",
+    "id": "q5",
+    "focus": "inference",
+    "promptSv": "Varför ska man inte själv ändra i kopplingsdosan hemma?",
+    "options": [
+     "Den har ingen spänning",
+     "Den sitter i batteriet",
+     "Det är farligt, och oftast får bara en elektriker göra det",
+     "Den går inte att öppna"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Det är farligt att arbeta med elen i ett hus, och i Sverige får bara en behörig elektriker göra det mesta av det arbetet.",
+    "explanationJa": "{家|いえ}の{電気工事|でんきこうじ}は{危険|きけん}で、スウェーデンではほとんどの{作業|さぎょう}を{資格|しかく}のある{電気工事士|でんきこうじし}しかしてはいけません。"
+   }
+  ],
+  "factSources": [
+   {
+    "text": "I Sverige får bara en behörig elektriker göra det mesta av elarbetet i ett hus.",
+    "source": "Elsäkerhetsverket",
+    "checked": "2026-12-16",
+    "recheck": "aldrig"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om el och elarbete hemma.",
+  "discussionPoints": [
+   "Har du byggt en enkel krets i skolan? Vad minns du av det?",
+   "Vad får man göra själv med elen hemma i ditt land?",
+   "Har du någon gång lött något? Vad var det?",
+   "Vad gör du om en sladd hemma går sönder?"
+  ]
+ },
+ "standard": 2
+}

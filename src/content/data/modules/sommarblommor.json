@@ -1,7 +1,7 @@
 {
  "id": "m.sommarblommor",
- "contentVersion": 3,
- "updatedAt": "2026-12-03",
+ "contentVersion": 4,
+ "updatedAt": "2026-12-17",
  "titleSv": "Sommarblommor",
  "titleJa": "{夏|なつ}の{花|はな}",
  "descriptionSv": "Lär dig namnen på vanliga svenska sommarblommor och hur blommor hör ihop med midsommar och andra traditioner.",
@@ -14,10 +14,10 @@
  ],
  "level": "B1",
  "prerequisites": [
-  "m.vilda-varblommor"
+  "m.blommans-delar"
  ],
  "related": [],
- "recommendedOrder": 2812,
+ "recommendedOrder": 2800.7137,
  "words": [
   {
    "senseId": "s.vildblomma.1",
@@ -41,15 +41,11 @@
   },
   {
    "senseId": "s.kornblåla.1",
-   "active": false
-  },
-  {
-   "senseId": "s.lupin.1",
    "active": true
   },
   {
    "senseId": "s.rallarros.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.midsommarblomster.1",
@@ -57,45 +53,21 @@
   },
   {
    "senseId": "s.linnea.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.kaprifol.1",
-   "active": false
-  },
-  {
-   "senseId": "s.näckros.1",
    "active": true
-  },
-  {
-   "senseId": "s.vissna.1",
-   "active": true
-  },
-  {
-   "senseId": "s.vas.1",
-   "active": true
-  },
-  {
-   "senseId": "s.blomsterkrans.1",
-   "active": true
-  },
-  {
-   "senseId": "s.sju-sorters-blommor.1",
-   "active": true
-  },
-  {
-   "senseId": "s.landskapsblomma.1",
-   "active": false
   }
  ],
  "reading": {
   "titleSv": "Midsommar på landet",
   "paragraphs": [
-   "Kenta firade midsommar hos sin kollega Anna och hennes familj på landet. På förmiddagen gick de ut på ängen för att plocka blommor. Där växte vita prästkragar, blå blåklockor och små gula smörblommor.",
-   "Vid åkern lyste röda vallmor, och mitt bland dem stod några klarblå kornblålor. – Förr fanns det många fler, sa Annas mamma. Längs järnvägen växte höga lupiner och rosa rallarros. Lupinerna är vackra, men de tar plats från andra vildblommor.",
+   "Kenji firade midsommar hos sin kollega Anna och hennes familj på landet. På förmiddagen gick de ut på ängen för att plocka blommor. Där växte vita prästkragar, blå blåklockor och små gula smörblommor.",
+   "Vid åkern lyste röda vallmor, och mitt bland dem stod några klarblå kornblålor. – Förr fanns det många fler, sa Annas mamma. Längs järnvägen växte rosa rallarros. – Ingen har satt de här blommorna. De är vildblommor och växer av sig själva, sa hon.",
    "I skogen visade Anna en liten rosa blomma på marken. – Det här är linnea. Det är Smålands landskapsblomma, sa hon. Vid sjön låg vita näckrosor på vattnet, och vid huset doftade kaprifolen.",
-   "Efter lunch satte sig alla och band blomsterkransar av midsommarblomster, prästkragar och blåklockor. Resten av blommorna satte de i en stor vas på bordet. Kenta fick en blomsterkrans på huvudet.",
-   "På natten berättade Anna om en gammal tradition: man plockar sju sorters blommor och lägger dem under kudden. Då drömmer man om den man ska gifta sig med. Kenta försökte, men han drömde bara om sill. Nästa dag hade blommorna i vasen redan börjat vissna."
+   "Efter lunch satte sig alla och band blomsterkransar av midsommarblomster, prästkragar och blåklockor. Resten av blommorna satte de i en stor vas på bordet. Kenji fick en blomsterkrans på huvudet.",
+   "På natten berättade Anna om en gammal tradition: man plockar sju sorters blommor och lägger dem under kudden. Då drömmer man om den man ska gifta sig med. Kenji försökte, men han drömde bara om sill. Nästa dag hade blommorna i vasen redan börjat vissna."
   ],
   "questions": [
    {
@@ -106,7 +78,7 @@
     "options": [
      "Prästkragar, blåklockor och smörblommor",
      "Näckrosor och kaprifol",
-     "Bara lupiner",
+     "Bara vallmor",
      "Linnea och rallarros"
     ],
     "correctIndex": 0,
@@ -116,17 +88,17 @@
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför är lupinerna ett problem, enligt texten?",
+    "focus": "usage",
+    "promptSv": "Vad menar Annas mamma med att blommorna är vildblommor?",
     "options": [
-     "De är giftiga för kor",
-     "De tar plats från andra vildblommor",
-     "De blommar bara en dag",
-     "De luktar illa"
+     "Någon har köpt dem i en affär",
+     "De växer i naturen utan att någon har satt dem där",
+     "De växer bara i vatten",
+     "De är mycket stora"
     ],
     "correctIndex": 1,
-    "explanationSv": "Lupinerna är vackra, men de tar plats från andra vildblommor.",
-    "explanationJa": "ほかの{野|の}の{花|はな}の{場所|ばしょ}を{奪|うば}ってしまうからです。"
+    "explanationSv": "– Ingen har satt de här blommorna.",
+    "explanationJa": "{誰|だれ}も{植|う}えていない、{自然|しぜん}にひとりでに{生|は}えた{花|はな}のことです。"
    },
    {
     "kind": "choice",
@@ -147,10 +119,10 @@
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Kenta drömde om den han ska gifta sig med.",
+    "statementSv": "Kenji drömde om den han ska gifta sig med.",
     "correct": false,
-    "explanationSv": "Kenta försökte, men han drömde bara om sill.",
-    "explanationJa": "ケンタはニシンの{夢|ゆめ}しか{見|み}ませんでした。"
+    "explanationSv": "Kenji försökte, men han drömde bara om sill.",
+    "explanationJa": "ケンジはニシンの{夢|ゆめ}しか{見|み}ませんでした。"
    },
    {
     "kind": "truefalse",
@@ -166,31 +138,25 @@
    {
     "text": "Linnea (Linnaea borealis) är Smålands landskapsblomma och är uppkallad efter Carl von Linné.",
     "source": "Uppsala universitet, Linnémuseet; Nationalencyklopedin, ”linnea”",
-    "checked": "2026-12-02",
+    "checked": "2026-12-17",
     "recheck": "aldrig"
-   },
-   {
-    "text": "Blomsterlupinen (Lupinus polyphyllus) är en invasiv främmande art i Sverige som tränger undan andra växter.",
-    "source": "Naturvårdsverket, ”Invasiva främmande arter”; SLU Artdatabanken",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
    },
    {
     "text": "Kornblålan minskade kraftigt när jordbruket började bekämpa ogräs.",
     "source": "Nationalencyklopedin, ”blåklint”",
-    "checked": "2026-12-02",
+    "checked": "2026-12-17",
     "recheck": "aldrig"
    },
    {
     "text": "Rallarrosen växer gärna på öppna platser, till exempel längs järnvägar och där skog har huggits ned.",
     "source": "Nationalencyklopedin, ”mjölkört”",
-    "checked": "2026-12-02",
+    "checked": "2026-12-17",
     "recheck": "aldrig"
    },
    {
     "text": "Sju sorters blommor under kudden på midsommarnatten är en svensk folktradition.",
     "source": "Institutet för språk och folkminnen, ”Midsommar”",
-    "checked": "2026-12-02",
+    "checked": "2026-12-17",
     "recheck": "aldrig"
    }
   ]

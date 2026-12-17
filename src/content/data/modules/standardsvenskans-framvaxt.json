@@ -1,11 +1,11 @@
 {
  "id": "m.standardsvenskans-framvaxt",
- "contentVersion": 7,
- "updatedAt": "2026-12-13",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-17",
  "titleSv": "Standardsvenskans framväxt",
  "titleJa": "{標準|ひょうじゅん}スウェーデン{語|ご}の{成立|せいりつ}",
- "descriptionSv": "Hur ett gemensamt svenskt skriftspråk växte fram genom bibeln, boktrycket, ordböckerna och folkskolan, och hur man talar om språknormer, prestige och språkvård.",
- "descriptionJa": "{聖書|せいしょ}、{印刷|いんさつ}、{辞書|じしょ}、{国民学校|こくみんがっこう}を{通|とお}して、スウェーデン{語|ご}の{共通|きょうつう}の{書|か}き{言葉|ことば}がどのように{生|う}まれたか、そして{言語規範|げんごきはん}、{威信|いしん}、{言語|げんご}の{整備|せいび}について{話|はな}す{方法|ほうほう}を{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur ett gemensamt svenskt skriftspråk växte fram och hur man talar om språknormer, prestige och språkvård.",
+ "descriptionJa": "スウェーデン{語|ご}の{共通|きょうつう}の{書|か}き{言葉|ことば}がどのように{生|う}まれたかを{説明|せつめい}し、{言語規範|げんごきはん}、{威信|いしん}、{言語|げんご}の{整備|せいび}について{話|はな}せるようになります。",
  "categoryId": "R08-A01-T06",
  "tags": [
   "språk",
@@ -16,7 +16,7 @@
   "m.franska-och-engelska-lanord"
  ],
  "related": [],
- "recommendedOrder": 4364,
+ "recommendedOrder": 4310.605600000001,
  "words": [
   {
    "senseId": "s.standardsvenska.1",
@@ -27,22 +27,6 @@
    "active": true
   },
   {
-   "senseId": "s.enhetlig.1",
-   "active": true
-  },
-  {
-   "senseId": "s.bibelöversättning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.förebild.1",
-   "active": true
-  },
-  {
-   "senseId": "s.tryckpress.1",
-   "active": false
-  },
-  {
    "senseId": "s.boktryckare.1",
    "active": true
   },
@@ -51,35 +35,27 @@
    "active": true
   },
   {
-   "senseId": "s.ordbok.1",
-   "active": true
-  },
-  {
    "senseId": "s.språknorm.1",
    "active": true
   },
   {
    "senseId": "s.bildad.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.prestige.1",
    "active": true
   },
   {
-   "senseId": "s.folkskola.1",
-   "active": false
-  },
-  {
-   "senseId": "s.skolplikt.1",
-   "active": false
-  },
-  {
-   "senseId": "s.läskunnig.1",
+   "senseId": "s.språkvård.1",
    "active": true
   },
   {
-   "senseId": "s.språkvård.1",
+   "senseId": "s.stavningsreform.1",
+   "active": true
+  },
+  {
+   "senseId": "s.ljudenlig.1",
    "active": true
   }
  ],
@@ -90,7 +66,8 @@
    "Under medeltiden skrev man på olika sätt i olika delar av landet, och det fanns ingen enhetlig stavning. När Gustav Vasa blev kung ville han ha en bibel på svenska. Hela bibelöversättningen kom 1541, och den blev en förebild för hur man skulle skriva i flera hundra år.",
    "Tryckpressen var också viktig. Den första boken i Sverige trycktes 1483. Boktryckarna använde samma stavning i alla böcker, så att samma former spreds över hela landet.",
    "År 1786 grundade Gustav III Svenska Akademien. Akademien skulle arbeta för det svenska språket, och sedan 1874 ger den ut Svenska Akademiens ordlista. Ordlistor och en stor ordbok gav en tydligare språknorm. Att tala och skriva som de bildade i städerna gav hög prestige.",
-   "År 1842 beslutade riksdagen att det skulle finnas en folkskola i varje socken, och med tiden fick alla barn skolplikt. Allt fler blev läskunniga, och standardsvenskan växte fram. I dag arbetar Språkrådet med språkvård. – I Japan fick vi vårt standardspråk på ett liknande sätt, tänker Hiroshi, genom skolan, tidningarna och radion."
+   "År 1842 beslutade riksdagen att det skulle finnas en folkskola i varje socken, och med tiden fick alla barn skolplikt. Allt fler blev läskunniga, och standardsvenskan växte fram.",
+   "Stavningen ändrades också. Vid stavningsreformen 1906 slutade man till exempel att skriva h före v i ord som vad, och stavningen blev mer ljudenlig. I dag arbetar Språkrådet med språkvård. – I Japan fick vi vårt gemensamma språk på ett liknande sätt, tänker Hiroshi, genom skolan, tidningarna och radion."
   ],
   "questions": [
    {
@@ -126,7 +103,7 @@
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Hur hjälpte boktryckarna till att göra språket mer enhetligt?",
     "options": [
      "De skrev nya lagar",
@@ -139,54 +116,28 @@
     "explanationJa": "すべての{本|ほん}で{同|おな}じつづりを{使|つか}ったからです。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Svenska Akademien ger ut en ordlista.",
-    "correct": true,
-    "explanationSv": "Akademien skulle arbeta för det svenska språket, och sedan 1874 ger den ut Svenska Akademiens ordlista.",
-    "explanationJa": "アカデミーは1874{年|ねん}から{単語|たんご}リストを{出版|しゅっぱん}しています。"
+    "focus": "usage",
+    "promptSv": "Vad betyder det att stavningen blev mer ljudenlig?",
+    "options": [
+     "Orden blev längre",
+     "Man slutade använda vissa ord",
+     "Man skrev orden mer som man säger dem",
+     "Stavningen blev svårare"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Vid stavningsreformen 1906 slutade man till exempel att skriva h före v i ord som vad, och stavningen blev mer ljudenlig.",
+    "explanationJa": "{言葉|ことば}を、{発音|はつおん}にもっと{近|ちか}い{形|かたち}で{書|か}くようになったという{意味|いみ}です。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Hiroshi tycker att Japan fick sitt standardspråk på ett helt annat sätt än Sverige.",
+    "statementSv": "Hiroshi tycker att Japan fick sitt gemensamma språk på ett helt annat sätt än Sverige.",
     "correct": false,
-    "explanationSv": "– I Japan fick vi vårt standardspråk på ett liknande sätt, tänker Hiroshi, genom skolan, tidningarna och radion.",
+    "explanationSv": "– I Japan fick vi vårt gemensamma språk på ett liknande sätt, tänker Hiroshi, genom skolan, tidningarna och radion.",
     "explanationJa": "ヒロシは「{日本|にほん}も{似|に}た{方法|ほうほう}で{標準語|ひょうじゅんご}ができた」と{考|かんが}えています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Gustav Vasas bibel, den första hela bibeln på svenska, trycktes 1541.",
-    "source": "Nationalencyklopedin, uppslagsordet Gustav Vasas bibel",
-    "checked": "2026-11-26",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Den första boken som trycktes i Sverige kom 1483 i Stockholm.",
-    "source": "Kungliga biblioteket, Sveriges första tryckta bok",
-    "checked": "2026-11-26",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Svenska Akademien grundades 1786 av Gustav III och gav ut den första upplagan av SAOL 1874.",
-    "source": "Svenska Akademien, Akademiens historia",
-    "checked": "2026-11-26",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Folkskolestadgan 1842 sade att det skulle finnas en folkskola i varje socken.",
-    "source": "Nationalencyklopedin, uppslagsordet folkskola",
-    "checked": "2026-11-26",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Språkrådet är en del av Institutet för språk och folkminnen och arbetar med språkvård.",
-    "source": "Institutet för språk och folkminnen (Isof)",
-    "checked": "2026-11-26",
-    "recheck": "årligen"
    }
   ]
  },

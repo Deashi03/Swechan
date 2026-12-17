@@ -1,26 +1,29 @@
 {
  "id": "m.avloppsledningar",
- "contentVersion": 5,
- "updatedAt": "2026-12-13",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-17",
  "titleSv": "Avloppsledningar",
  "titleJa": "{下水管|げすいかん}",
- "descriptionSv": "Du lär dig hur avloppsvattnet tar sig från huset till gatan, vad som kan gå fel i gamla avloppsrör och hur man lagar dem, och hur ett hus på landet med eget avlopp fungerar.",
- "descriptionJa": "{下水|げすい}が{家|いえ}から{道路|どうろ}までどのように{流|なが}れるか、{古|ふる}い{排水管|はいすいかん}にどんな{問題|もんだい}が{起|お}こり、どう{直|なお}すのか、そして{自分|じぶん}の{排水設備|はいすいせつび}がある{田舎|いなか}の{家|いえ}のしくみを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur avloppsvatten leds bort från huset och vad man kan göra när gamla rör börjar krångla.",
+ "descriptionJa": "{下水|げすい}が{家|いえ}からどう{運|はこ}ばれるか、そして{古|ふる}い{管|かん}に{問題|もんだい}が{出|で}てきたときにどうすればよいかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A05-T03",
  "tags": [
-  "avlopp",
-  "infrastruktur",
-  "boende"
+  "teknik",
+  "vatten"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
   "m.vattenledningar"
  ],
  "related": [],
- "recommendedOrder": 4133,
+ "recommendedOrder": 4110.6214,
  "words": [
   {
-   "senseId": "s.avlopp.1",
+   "senseId": "s.gjutjärn.1",
+   "active": true
+  },
+  {
+   "senseId": "s.frysa-sönder.1",
    "active": true
   },
   {
@@ -36,15 +39,7 @@
    "active": true
   },
   {
-   "senseId": "s.lutning.1",
-   "active": false
-  },
-  {
    "senseId": "s.brunnslock.1",
-   "active": true
-  },
-  {
-   "senseId": "s.vattenlås.1",
    "active": true
   },
   {
@@ -57,127 +52,95 @@
   },
   {
    "senseId": "s.rotinträngning.1",
-   "active": false
-  },
-  {
-   "senseId": "s.tät.1",
-   "active": false
-  },
-  {
-   "senseId": "s.rost.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.relining.1",
    "active": true
-  },
-  {
-   "senseId": "s.stambyte.1",
-   "active": true
-  },
-  {
-   "senseId": "s.enskilt-avlopp.1",
-   "active": true
-  },
-  {
-   "senseId": "s.slamavskiljare.1",
-   "active": true
-  },
-  {
-   "senseId": "s.slamtömning.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Lukt i källaren",
+  "titleSv": "Vattnet som försvinner ner i golvet",
   "paragraphs": [
-   "Anders och Lisa bor i en villa från 1960-talet. En dag känner de avloppslukt i källaren. Först tror Anders att vattenlåset i golvbrunnen har torkat ut, men lukten är kvar fast han häller vatten i brunnen.",
-   "De ringer en rörmokare. Hon gör en rörinspektion med en liten kamera. På skärmen ser de att avloppsledningen under gräsmattan har en spricka. Där finns också rotinträngning från en stor björk.",
-   "– Allt spillvatten från huset går med självfall ut till ledningen i gatan, förklarar rörmokaren. Därför måste ledningen ha rätt lutning. Hon visar ett brunnslock på gatan. Där under ligger kommunens ledning. Husets rör är inte längre täta, och det finns rost på de gamla rören i källaren.",
-   "Rörmokaren föreslår relining. Då behöver de inte gräva upp trädgården. – I stora hyreshus gör man ofta ett stambyte, men här räcker det med relining, säger hon.",
-   "Lisas föräldrar har en sommarstuga med enskilt avlopp. Där rinner spillvattnet först till en slamavskiljare på tomten. En gång om året kommer en stor bil för slamtömning. – Den bilen luktar mer än vår källare, skrattar Lisa."
+   "Allt vatten som vi använder i hemmet måste också bort. Det smutsiga vattnet från toaletter, kök, duschar och tvättmaskiner kallas spillvatten. Det går genom husets avloppsledning ut till en större ledning under gatan och vidare till reningsverket.",
+   "Avloppsledningar lutar alltid lite nedåt. Då kan vattnet rinna med självfall, alltså av sig självt, utan pump och utan el. Där marken är för platt måste man i stället pumpa. Med jämna mellanrum finns brunnar ner till ledningarna, och de täcks av ett tungt brunnslock av järn som man ser på gatan.",
+   "I äldre hus är rören ofta av gjutjärn. Gjutjärn håller länge, men efter femtio år eller mer kan det rosta och spricka. Om det luktar avloppslukt i badrummet kan det betyda att ett rör läcker, men det kan också bara bero på att vattnet i golvbrunnen har torkat bort.",
+   "Ett vanligt problem i villaområden är rotinträngning. Trädens rötter söker sig till vatten och växer in i rören genom små sprickor. Till slut kan de fylla hela röret. För att se hur det ser ut inne i en ledning gör man en rörinspektion. En liten kamera på en lång kabel skickas in i röret, och man kan se sprickor och rötter på en skärm utan att gräva.",
+   "Gamla rör kan lagas med relining. Då sätter man in ett nytt lager plast på insidan av det gamla röret, och man behöver inte riva väggar och golv. Även vattenledningar kan gå sönder. I ett sommarhus som inte värms på vintern stänger man av vattnet och tömmer rören, annars kan de frysa sönder."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad tror Anders först att lukten beror på?",
+    "promptSv": "Vad betyder det att vattnet rinner med självfall?",
     "options": [
-     "Att en råtta har kommit in",
-     "Att vattenlåset har torkat ut",
-     "Att tvättmaskinen är trasig",
-     "Att slamavskiljaren är full"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Först tror Anders att vattenlåset i golvbrunnen har torkat ut.",
-    "explanationJa": "{最初|さいしょ}は{排水|はいすい}トラップの{水|みず}がなくなったと{思|おも}いました。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad visar rörinspektionen?",
-    "options": [
-     "En spricka och rötter i ledningen",
-     "Att ledningen är helt ny",
-     "Att det inte finns någon lutning",
-     "Ett stopp i köket"
+     "Det rinner av sig självt utan pump",
+     "Det pumpas med el",
+     "Det fryser i röret",
+     "Det rinner uppåt"
     ],
     "correctIndex": 0,
-    "explanationSv": "På skärmen ser de att avloppsledningen under gräsmattan har en spricka. Där finns också rotinträngning från en stor björk.",
-    "explanationJa": "{下水管|げすいかん}のひびと{木|き}の{根|ね}の{侵入|しんにゅう}が{見|み}つかりました。"
+    "explanationSv": "Då kan vattnet rinna med självfall, alltså av sig självt, utan pump och utan el.",
+    "explanationJa": "そうすれば、{水|みず}はポンプも{電気|でんき}も{使|つか}わずに、{自然流下|しぜんりゅうか}でひとりでに{流|なが}れます。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Avloppslukt i badrummet betyder alltid att ett rör läcker.",
+    "correct": false,
+    "explanationSv": "Om det luktar avloppslukt i badrummet kan det betyda att ett rör läcker, men det kan också bara bero på att vattnet i golvbrunnen har torkat bort.",
+    "explanationJa": "{浴室|よくしつ}で{下水|げすい}の{臭|にお}いがするのは、{管|かん}がもれているからかもしれませんが、{床|ゆか}の{排水口|はいすいこう}の{水|みず}が{乾|かわ}いてなくなっただけのこともあります。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför föreslår rörmokaren relining?",
+    "focus": "usage",
+    "promptSv": "Hur kan man se rotinträngning utan att gräva?",
     "options": [
-     "Det är det enda som fungerar i en villa",
-     "De behöver inte gräva upp trädgården",
-     "Kommunen bestämmer det",
-     "Det tar längre tid men är billigare"
+     "Med relining",
+     "Genom ett brunnslock",
+     "Med en rörinspektion",
+     "Med självfall"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Rörmokaren föreslår relining. Då behöver de inte gräva upp trädgården.",
-    "explanationJa": "{庭|にわ}を{掘|ほ}り{返|かえ}す{必要|ひつよう}がないからです。"
+    "correctIndex": 2,
+    "explanationSv": "För att se hur det ser ut inne i en ledning gör man en rörinspektion.",
+    "explanationJa": "{管|かん}の{中|なか}がどうなっているかを{見|み}るために、{管内|かんない}カメラ{調査|ちょうさ}をします。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Spillvattnet från villan pumpas ut till gatan.",
-    "correct": false,
-    "explanationSv": "Allt spillvatten från huset går med självfall ut till ledningen i gatan.",
-    "explanationJa": "ポンプではなく、{自然流下|しぜんりゅうか}で{流|なが}れます。"
+    "focus": "inference",
+    "promptSv": "Varför väljer många relining?",
+    "options": [
+     "Det kräver en pump",
+     "Man slipper riva väggar och golv",
+     "Rören blir av gjutjärn",
+     "Det tar bort alla träd"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Då sätter man in ett nytt lager plast på insidan av det gamla röret, och man behöver inte riva väggar och golv.",
+    "explanationJa": "その{方法|ほうほう}では、{古|ふる}い{管|かん}の{内側|うちがわ}に{新|あたら}しいプラスチックの{層|そう}を{作|つく}るので、{壁|かべ}や{床|ゆか}を{壊|こわ}す{必要|ひつよう}がありません。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Lisas föräldrar är inte kopplade till kommunens avlopp i sommarstugan.",
+    "statementSv": "Det är klokt att tömma vattenrören i ett sommarhus som inte värms på vintern.",
     "correct": true,
-    "explanationSv": "Lisas föräldrar har en sommarstuga med enskilt avlopp.",
-    "explanationJa": "{個別|こべつ}の{排水設備|はいすいせつび}があるので、{市|し}の{下水道|げすいどう}にはつながっていません。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Den som vill bygga ett enskilt avlopp med vattentoalett behöver tillstånd från kommunen.",
-    "source": "Förordning (1998:899) om miljöfarlig verksamhet och hälsoskydd, 13 §",
-    "checked": "2026-11-22",
-    "recheck": "årligen"
+    "explanationSv": "I ett sommarhus som inte värms på vintern stänger man av vattnet och tömmer rören, annars kan de frysa sönder.",
+    "explanationJa": "{冬|ふゆ}に{暖房|だんぼう}しない{別荘|べっそう}では、{水|みず}を{止|と}めて{管|かん}を{空|から}にします。そうしないと{凍|こお}って{壊|こわ}れることがあります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om avloppet i olika slags hus.",
+  "scenarioSv": "Ni pratar om avloppet och vad som kan gå fel med rören i ett hus.",
   "discussionPoints": [
-   "Har du någon gång känt avloppslukt hemma? Vad gjorde du?",
-   "Skulle du låta göra en rörinspektion innan du köper ett hus?",
-   "Vad tycker du är bäst: relining eller stambyte?",
-   "Hur fungerar avloppet i ett hus på landet i Japan?"
+   "Har du varit med om stopp i avloppet? Vad gjorde ni?",
+   "Vad borde man inte spola ner i toaletten, tycker du?",
+   "Skulle du låta göra en rörinspektion innan du köpte ett hus? Varför?",
+   "Hur skyddar man rören mot kyla där du kommer ifrån?"
   ]
  },
  "standard": 2

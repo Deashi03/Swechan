@@ -1,0 +1,146 @@
+{
+ "id": "m.provsvar-och-aterbesok",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-16",
+ "titleSv": "Provsvar och återbesök",
+ "titleJa": "{検査結果|けんさけっか}と{再診|さいしん}",
+ "descriptionSv": "Lär dig förstå vad läkaren säger om dina provsvar och vad som händer sedan, med plan och nytt besök.",
+ "descriptionJa": "{検査結果|けんさけっか}について{医者|いしゃ}が{言|い}うことと、そのあとの{計画|けいかく}や{再診|さいしん}について{理解|りかい}できるようになります。",
+ "categoryId": "R02-A02-T02",
+ "tags": [
+  "vardag",
+  "hälsa",
+  "vård"
+ ],
+ "level": "B2",
+ "prerequisites": [],
+ "related": [],
+ "recommendedOrder": 800.5012,
+ "words": [
+  {
+   "senseId": "s.provsvar.1",
+   "active": true
+  },
+  {
+   "senseId": "s.normalvärde.1",
+   "active": true
+  },
+  {
+   "senseId": "s.förhöjd.1",
+   "active": true
+  },
+  {
+   "senseId": "s.allt-ser-bra-ut.1",
+   "active": true
+  },
+  {
+   "senseId": "s.lugnande.1",
+   "active": true
+  },
+  {
+   "senseId": "s.oroande.1",
+   "active": true
+  },
+  {
+   "senseId": "s.förbättring.1",
+   "active": true
+  },
+  {
+   "senseId": "s.uppföljning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.återbesök.1",
+   "active": true
+  },
+  {
+   "senseId": "s.vårdplan.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Svar från vårdcentralen",
+  "paragraphs": [
+   "Kenji har varit trött i flera veckor. Förra veckan lämnade han prov på vårdcentralen. I dag ringer läkaren med provsvaren.",
+   "– De flesta värden ligger inom normalvärdena, säger hon. Men ditt blodsocker är lite förhöjt. Det är inte oroande än, men vi vill hålla koll på det.",
+   "Läkaren föreslår att de gör en vårdplan tillsammans. Kenji ska röra på sig varje dag och äta mindre socker. Om tre månader blir det en uppföljning med nya prover. – Du får en tid för återbesök med posten, säger hon.",
+   "Kenji berättar för sin fru Yuki. – Det var lugnande att höra att det inte är något allvarligt, säger han. Yuki föreslår att de går på promenad varje kväll.",
+   "Efter tre månader sitter Kenji hos läkaren igen. Hon tittar på de nya provsvaren och ler. – Jag ser en tydlig förbättring, säger hon. Allt ser bra ut."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Vilket värde är lite för högt?",
+    "options": [
+     "Blodtrycket",
+     "Blodsockret",
+     "Vikten",
+     "Temperaturen"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Men ditt blodsocker är lite förhöjt.",
+    "explanationJa": "{血糖値|けっとうち}が{少|すこ}し{高|たか}めです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "usage",
+    "statementSv": "Läkaren tycker att Kenji ska vara mycket orolig.",
+    "correct": false,
+    "explanationSv": "Det är inte oroande än, men vi vill hålla koll på det.",
+    "explanationJa": "{医者|いしゃ}は、まだ{心配|しんぱい}することはないけれど、{様子|ようす}を{見|み}たいと{言|い}っています。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "detail",
+    "promptSv": "Vad står det i Kenjis vårdplan?",
+    "options": [
+     "Att röra på sig och äta mindre socker",
+     "Att ta ny medicin varje dag",
+     "Att sluta arbeta en tid",
+     "Att sova mer på dagen"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Kenji ska röra på sig varje dag och äta mindre socker.",
+    "explanationJa": "ケンジは{毎日|まいにち}{体|からだ}を{動|うご}かし、{砂糖|さとう}を{減|へ}らします。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "inference",
+    "promptSv": "Varför vill Yuki gå på promenad varje kväll?",
+    "options": [
+     "Hon vill hjälpa Kenji att röra på sig.",
+     "Hon vill träffa grannarna.",
+     "Hunden behöver gå ut.",
+     "Hon har ont i benen."
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Yuki föreslår att de går på promenad varje kväll.",
+    "explanationJa": "ユキは、ケンジが{体|からだ}を{動|うご}かせるように、{毎晩|まいばん}{散歩|さんぽ}しようと{言|い}います。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "detail",
+    "statementSv": "Vid återbesöket har Kenjis värden blivit bättre.",
+    "correct": true,
+    "explanationSv": "– Jag ser en tydlig förbättring, säger hon.",
+    "explanationJa": "{医者|いしゃ}は「はっきり{改善|かいぜん}しています」と{言|い}っています。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om att gå till läkaren och få svar på prover.",
+  "discussionPoints": [
+   "Hur får man svar på prover i Sverige och i Japan?",
+   "Hur känns det att vänta på provsvar?",
+   "Vad gör du för att må bra och hålla dig frisk?",
+   "Har du varit på ett återbesök? Hur gick det?"
+  ]
+ },
+ "standard": 2
+}

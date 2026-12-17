@@ -1,7 +1,7 @@
 {
  "id": "m.andra-varldskrigets-samhallen",
- "contentVersion": 8,
- "updatedAt": "2026-12-13",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-17",
  "titleSv": "Andra världskrigets samhällen",
  "titleJa": "{第二次世界大戦期|だいにじせかいたいせんき}の{社会|しゃかい}",
  "descriptionSv": "Lär dig berätta om hur människor i Sverige och grannländerna levde under andra världskriget, om nazismens förföljelse av judar under Förintelsen och om hur kriget tog slut 1945.",
@@ -17,14 +17,30 @@
   "m.mellankrigstiden"
  ],
  "related": [],
- "recommendedOrder": 1953,
+ "recommendedOrder": 1900.6088,
  "words": [
   {
-   "senseId": "s.världskrig.1",
+   "senseId": "s.soppkök.1",
    "active": true
   },
   {
-   "senseId": "s.ockupera.1",
+   "senseId": "s.jude.1",
+   "active": true
+  },
+  {
+   "senseId": "s.fascism.1",
+   "active": true
+  },
+  {
+   "senseId": "s.nazism.1",
+   "active": true
+  },
+  {
+   "senseId": "s.antisemitism.1",
+   "active": true
+  },
+  {
+   "senseId": "s.komma-till-makten.1",
    "active": true
   },
   {
@@ -36,66 +52,23 @@
    "active": true
   },
   {
-   "senseId": "s.ransonering.1",
-   "active": true
-  },
-  {
    "senseId": "s.gengas.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.mörkläggning.1",
-   "active": false
-  },
-  {
-   "senseId": "s.skyddsrum.1",
-   "active": true
-  },
-  {
-   "senseId": "s.flyglarm.1",
-   "active": true
-  },
-  {
-   "senseId": "s.förföljelse.1",
-   "active": true
-  },
-  {
-   "senseId": "s.koncentrationslager.1",
-   "active": false
-  },
-  {
-   "senseId": "s.folkmord.1",
-   "active": true
-  },
-  {
-   "senseId": "s.Förintelsen.1",
-   "active": true
-  },
-  {
-   "senseId": "s.flykting.1",
-   "active": true
-  },
-  {
-   "senseId": "s.befrielse.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kapitulera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.atombomb.1",
    "active": true
   }
  ],
  "reading": {
   "titleSv": "Sverige och kriget",
   "paragraphs": [
+   "Under 1930-talets kris stod många arbetslösa i kö vid soppkök. I flera länder växte fascismen. I Italien hade Mussolini kommit till makten redan 1922, och i Tyskland kom Hitler till makten 1933. Hans nazism byggde på antisemitism, alltså fördomar mot och hat mot judar.",
    "Den 1 september 1939 gick Tyskland in i Polen, och andra världskriget började. Den 9 april 1940 ockuperade Tyskland Danmark och Norge. I båda länderna bildades motståndsrörelser som i hemlighet arbetade mot Tyskland.",
    "Sverige höll fast vid sin neutralitet, men landet levde i beredskap. Många män fick lämna sina familjer och bli soldater, och det var ransonering på bland annat kaffe, socker och bensin. Många bilar körde på gengas i stället.",
    "På kvällarna var det mörkläggning i städerna, och man övade på flyglarm. Människor lärde sig att springa ner i skyddsrummet när larmet gick.",
-   "Under nazismen blev förföljelsen av judar och andra grupper allt värre. Många skickades till koncentrationsläger. Under Förintelsen dödades omkring sex miljoner judar. Det var ett folkmord. År 1943 flydde de flesta judar i Danmark över Öresund till Sverige, där de fick stanna som flyktingar.",
-   "I maj 1945 kom befrielsen för Danmark och Norge, och den 8 maj kapitulerade Tyskland. Men i Asien fortsatte kriget. I augusti fällde USA två atombomber över Hiroshima och Nagasaki. Kort därefter kapitulerade Japan, och kriget var slut."
+   "Under kriget blev förföljelsen av judar och andra grupper allt värre. Många skickades till koncentrationsläger, och omkring sex miljoner judar dödades. Det var ett folkmord. År 1943 flydde de flesta judar i Danmark över Öresund till Sverige, där de fick stanna som flyktingar.",
+   "I maj 1945 blev Danmark och Norge fria igen, och den 8 maj gav Tyskland upp. Men i Asien fortsatte kriget. I augusti använde USA ett nytt och fruktansvärt vapen mot Hiroshima och Nagasaki, och över hundratusen människor dog. Kort därefter gav Japan upp, och kriget var slut."
   ],
   "questions": [
    {
@@ -107,7 +80,7 @@
      "Kriget tog slut",
      "Sverige gick in i kriget",
      "Tyskland ockuperade Danmark och Norge",
-     "Japan kapitulerade"
+     "Japan gav upp"
     ],
     "correctIndex": 2,
     "explanationSv": "Den 9 april 1940 ockuperade Tyskland Danmark och Norge.",
@@ -116,7 +89,7 @@
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför körde många bilar på gengas?",
     "options": [
      "Gengas var billigare än el",
@@ -125,7 +98,7 @@
      "Bilarna var nya"
     ],
     "correctIndex": 1,
-    "explanationSv": "… det var ransonering på bland annat kaffe, socker och bensin. Många bilar körde på gengas i stället.",
+    "explanationSv": "Många bilar körde på gengas i stället.",
     "explanationJa": "ガソリンが{配給制|はいきゅうせい}だったからです。"
    },
    {
@@ -149,7 +122,7 @@
     "focus": "detail",
     "statementSv": "De flesta judar i Danmark flydde till Sverige år 1943.",
     "correct": true,
-    "explanationSv": "År 1943 flydde de flesta judar i Danmark över Öresund till Sverige …",
+    "explanationSv": "År 1943 flydde de flesta judar i Danmark över Öresund till Sverige, där de fick stanna som flyktingar.",
     "explanationJa": "デンマークのユダヤ{人|じん}の{大部分|だいぶぶん}がスウェーデンへ{逃|に}げました。"
    },
    {
@@ -158,52 +131,8 @@
     "focus": "detail",
     "statementSv": "Kriget i Asien tog slut samtidigt som kriget i Europa.",
     "correct": false,
-    "explanationSv": "Men i Asien fortsatte kriget. … Kort därefter kapitulerade Japan …",
+    "explanationSv": "Men i Asien fortsatte kriget.",
     "explanationJa": "アジアでは{戦争|せんそう}が{続|つづ}き、{日本|にほん}の{降伏|こうふく}は8{月|がつ}でした。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Tyskland anföll Polen den 1 september 1939. Danmark och Norge ockuperades den 9 april 1940.",
-    "source": "Nationalencyklopedin, uppslagsordet andra världskriget",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Sverige var neutralt. Under beredskapsåren 1939–1945 var det ransonering på bland annat kaffe, socker och bensin, och man hade gengasbilar, mörkläggning och övningar med flyglarm.",
-    "source": "Nationalencyklopedin, uppslagsordet beredskapsåren; Forum för levande historia, Sverige under andra världskriget",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Under Förintelsen mördades omkring sex miljoner judar. Auschwitz befriades den 27 januari 1945, som i dag är internationell minnesdag. FN:s folkmordskonvention antogs 1948.",
-    "source": "Forum för levande historia, Förintelsen; Förenta nationerna, Konventionen om förebyggande och bestraffning av brottet folkmord (1948)",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "I oktober 1943 flydde de flesta danska judar, omkring 7 000 personer, över Öresund till Sverige.",
-    "source": "Forum för levande historia, Räddningen av de danska judarna; Nationalencyklopedin, uppslagsordet Danmark (historia)",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Danmark befriades den 5 maj och Norge den 8 maj 1945, då Tyskland kapitulerade. Atombomberna fälldes över Hiroshima den 6 augusti och Nagasaki den 9 augusti 1945, och Japan kapitulerade i augusti.",
-    "source": "Nationalencyklopedin, uppslagsordet andra världskriget",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Signalen Viktigt meddelande (Hesa Fredrik) testas klockan 15 den första helgfria måndagen i mars, juni, september och december.",
-    "source": "Myndigheten för civilt försvar (tidigare MSB), Viktigt meddelande till allmänheten (VMA)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Det finns omkring 64 000 skyddsrum i Sverige.",
-    "source": "Myndigheten för civilt försvar (tidigare MSB), Skyddsrum",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
    }
   ]
  },
@@ -212,7 +141,7 @@
   "discussionPoints": [
    "Hur tror du att det kändes att leva med mörkläggning och flyglarm?",
    "Vet du var det närmaste skyddsrummet finns där du bor?",
-   "Varför är det viktigt att minnas Förintelsen?",
+   "Varför är det viktigt att minnas folkmordet på judarna?",
    "Vad tycker du om att Sverige var neutralt under kriget?"
   ]
  },

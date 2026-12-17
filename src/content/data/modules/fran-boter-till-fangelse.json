@@ -1,0 +1,147 @@
+{
+ "id": "m.fran-boter-till-fangelse",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-16",
+ "titleSv": "Från böter till fängelse",
+ "titleJa": "{罰金|ばっきん}から{拘禁刑|こうきんけい}まで",
+ "descriptionSv": "Lär dig beskriva de vanligaste straffen i Sverige och förklara hur böter räknas ut.",
+ "descriptionJa": "スウェーデンの{主|おも}な{刑罰|けいばつ}を{説明|せつめい}し、{罰金|ばっきん}がどう{計算|けいさん}されるかを{説明|せつめい}できるようになります。",
+ "categoryId": "R03-A02-T02",
+ "tags": [
+  "juridik",
+  "brott"
+ ],
+ "level": "B2",
+ "prerequisites": [
+  "m.boter-och-fangelse"
+ ],
+ "related": [],
+ "recommendedOrder": 1400.5125,
+ "words": [
+  {
+   "senseId": "s.straffa.1",
+   "active": true
+  },
+  {
+   "senseId": "s.bot.1",
+   "active": true
+  },
+  {
+   "senseId": "s.dagsböter.1",
+   "active": true
+  },
+  {
+   "senseId": "s.ordningsbot.1",
+   "active": true
+  },
+  {
+   "senseId": "s.bötfälla.1",
+   "active": true
+  },
+  {
+   "senseId": "s.fängelse.1",
+   "active": true
+  },
+  {
+   "senseId": "s.sitta-i-fängelse.1",
+   "active": true
+  },
+  {
+   "senseId": "s.livstids-fängelse.1",
+   "active": true
+  },
+  {
+   "senseId": "s.avtjäna.1",
+   "active": true
+  },
+  {
+   "senseId": "s.fånge.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Från böter till fängelse",
+  "paragraphs": [
+   "När en domstol har kommit fram till att någon har begått ett brott ska den bestämma hur den ska straffa personen. De två vanligaste straffen i Sverige är böter och fängelse. Böter är det mildaste straffet, och det är också det vanligaste.",
+   "För mindre brott i trafiken kan polisen ge en ordningsbot direkt på plats. Det är ett bestämt belopp. Om man godkänner ordningsboten behöver saken inte gå till domstol.",
+   "För andra brott dömer domstolen ofta till dagsböter. Domstolen bestämmer först antalet dagsböter, mellan 30 och 150. Sedan räknas varje dagsbot ut efter personens lön. Om domstolen bötfäller två personer för samma brott kan de alltså få betala olika mycket. Tanken är att straffet ska kännas lika hårt för alla.",
+   "För allvarligare brott kan domstolen döma till fängelse. Den som sitter i fängelse avtjänar sitt straff på en anstalt. Fångarna arbetar eller studerar ofta under dagen. De flesta får komma ut när två tredjedelar av tiden har gått, men de måste då följa vissa regler under en tid.",
+   "Det hårdaste straffet i Sverige är livstids fängelse. Det döms bara ut för mycket allvarliga brott. Efter minst tio år kan den dömde be att straffet får ett bestämt slut. Sverige har inte haft dödsstraff på länge."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Vilket straff är vanligast i Sverige?",
+    "options": [
+     "Böter",
+     "Fängelse",
+     "Livstids fängelse",
+     "Ordningsbot i domstol"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Böter är det mildaste straffet, och det är också det vanligaste.",
+    "explanationJa": "{罰金|ばっきん}はもっとも{軽|かる}い{刑罰|けいばつ}で、もっとも{多|おお}い{刑罰|けいばつ}でもあります。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "inference",
+    "statementSv": "En person med hög lön betalar mer i dagsböter än en person med låg lön för samma brott.",
+    "correct": true,
+    "explanationSv": "Sedan räknas varje dagsbot ut efter personens lön.",
+    "explanationJa": "{一日分|いちにちぶん}の{金額|きんがく}は{収入|しゅうにゅう}によって{決|き}まるので、{給料|きゅうりょう}が{高|たか}い{人|ひと}は{多|おお}く{払|はら}います。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Vilket ord betyder att man tar emot ett straff under den tid som domstolen har bestämt?",
+    "options": [
+     "Avtjäna",
+     "Bötfälla",
+     "Godkänna",
+     "Straffa"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Den som sitter i fängelse avtjänar sitt straff på en anstalt.",
+    "explanationJa": "「avtjäna ett straff」は、{決|き}められた{期間|きかん}、{刑|けい}に{服|ふく}することです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
+    "focus": "detail",
+    "statementSv": "En ordningsbot måste alltid gå till domstol.",
+    "correct": false,
+    "explanationSv": "Om man godkänner ordningsboten behöver saken inte gå till domstol.",
+    "explanationJa": "{反則金|はんそくきん}を{受|う}け{入|い}れれば、{裁判所|さいばんしょ}に{行|い}く{必要|ひつよう}はありません。"
+   },
+   {
+    "kind": "choice",
+    "id": "q5",
+    "focus": "inference",
+    "promptSv": "Vad kan en person med livstids fängelse göra efter minst tio år?",
+    "options": [
+     "Gå ut utan regler",
+     "Byta straffet mot böter",
+     "Få en ordningsbot i stället",
+     "Be att straffet får ett bestämt slut"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Efter minst tio år kan den dömde be att straffet får ett bestämt slut.",
+    "explanationJa": "{少|すく}なくとも10{年|ねん}たつと、{刑期|けいき}を{決|き}めてもらうよう{求|もと}めることができます。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni jämför hur brott straffas i Sverige och i Japan.",
+  "discussionPoints": [
+   "Är det rättvist att böter räknas ut efter lönen? Varför?",
+   "Vad tycker du att fångar ska göra under dagen i fängelset?",
+   "Ska man kunna komma ut innan hela straffet är avtjänat?",
+   "Vilka straff finns i ditt land som inte finns i Sverige?"
+  ]
+ },
+ "standard": 2
+}

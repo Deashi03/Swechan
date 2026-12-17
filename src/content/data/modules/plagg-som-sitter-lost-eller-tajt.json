@@ -1,10 +1,10 @@
 {
  "id": "m.plagg-som-sitter-lost-eller-tajt",
- "contentVersion": 3,
- "updatedAt": "2026-11-28",
+ "contentVersion": 4,
+ "updatedAt": "2026-12-17",
  "titleSv": "Plagg som sitter löst eller tajt",
  "titleJa": "ゆったりした{服|ふく}とぴったりした{服|ふく}",
- "descriptionSv": "Att beskriva hur ett plagg sitter på kroppen, om det är för trångt eller för stort, och att säga vad man tycker om passformen.",
+ "descriptionSv": "Lär dig beskriva hur ett plagg sitter på kroppen, om det är för trångt eller för stort, och säga vad du tycker om passformen.",
  "descriptionJa": "{服|ふく}が{体|からだ}にどう{合|あ}っているか、きつすぎるか{大|おお}きすぎるかを{説明|せつめい}し、フィット{感|かん}について{意見|いけん}を{言|い}えるようになります。",
  "categoryId": "R01-A03-T04",
  "tags": [
@@ -12,10 +12,10 @@
  ],
  "level": "B1",
  "prerequisites": [
-  "m.kladstorlekar-och-matt"
+  "m.bomull-och-linne"
  ],
  "related": [],
- "recommendedOrder": 323,
+ "recommendedOrder": 300.7154,
  "words": [
   {
    "senseId": "s.passform.1",
@@ -31,7 +31,7 @@
   },
   {
    "senseId": "s.åtsittande.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.säckig.1",
@@ -43,11 +43,11 @@
   },
   {
    "senseId": "s.slimmad.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.figurnära.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.sitta-åt.1",
@@ -55,26 +55,6 @@
   },
   {
    "senseId": "s.strama.1",
-   "active": false
-  },
-  {
-   "senseId": "s.glappa.1",
-   "active": false
-  },
-  {
-   "senseId": "s.pösa.1",
-   "active": false
-  },
-  {
-   "senseId": "s.stretchig.1",
-   "active": true
-  },
-  {
-   "senseId": "s.sitta-som-gjuten.1",
-   "active": true
-  },
-  {
-   "senseId": "s.rörelsefrihet.1",
    "active": true
   }
  ],
@@ -82,8 +62,8 @@
   "titleSv": "Sitter den bra?",
   "paragraphs": [
    "Erik ska köpa en ny kavaj till jobbet. Han vill ha en bra passform, men det är svårt att hitta.",
-   "Den första kavajen är slimmad. Den sitter åt när han knäpper den, och den stramar över ryggen när han lyfter armarna. ”Jag har ingen rörelsefrihet”, säger han. ”Ta en stretchig modell”, säger försäljaren.",
-   "Den andra är för stor. Den glappar vid halsen och pöser vid magen. ”Den ser säckig ut”, säger Aiko.",
+   "Den första kavajen är slimmad. Den sitter åt när han knäpper den, och den stramar över ryggen när han lyfter armarna. ”Jag har ingen rörelsefrihet”, säger han. ”Ta en storlek större”, säger försäljaren.",
+   "Den andra är för stor. Den glappar vid halsen och hänger löst vid magen. ”Den ser säckig ut”, säger Aiko.",
    "Mia provar också. Hon gillar oversize tröjor som sitter löst, men Aiko tycker om figurnära och åtsittande kläder.",
    "”Tajt eller löst, det är en fråga om stil”, säger försäljaren.",
    "Till sist hittar Erik en kavaj i rätt storlek. ”Den sitter som gjuten!” säger Aiko."
@@ -101,23 +81,23 @@
      "Den sitter åt och stramar."
     ],
     "correctIndex": 3,
-    "explanationSv": "Den sitter åt när han knäpper den, och den stramar över ryggen.",
-    "explanationJa": "きつくてつっぱります。"
+    "explanationSv": "Den sitter åt när han knäpper den, och den stramar över ryggen när han lyfter armarna.",
+    "explanationJa": "{最初|さいしょ}のジャケットはボタンを{留|と}めるときつく、{腕|うで}を{上|あ}げると{背中|せなか}がつっぱります。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Hur är den andra kavajen?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att den andra kavajen ser säckig ut?",
     "options": [
-     "För liten",
-     "Perfekt",
-     "För kort",
-     "För stor"
+     "Den är för tajt.",
+     "Den är slimmad.",
+     "Den är för stor och har ingen form.",
+     "Den följer kroppens form."
     ],
-    "correctIndex": 3,
-    "explanationSv": "Den andra är för stor.",
-    "explanationJa": "{大|おお}きすぎます。"
+    "correctIndex": 2,
+    "explanationSv": "”Den ser säckig ut”, säger Aiko.",
+    "explanationJa": "「säckig」は、{大|おお}きすぎて{形|かたち}がなく、だぶだぶに{見|み}えるという{意味|いみ}です。"
    },
    {
     "kind": "truefalse",
@@ -125,8 +105,8 @@
     "focus": "detail",
     "statementSv": "Mia gillar kläder som sitter löst.",
     "correct": true,
-    "explanationSv": "Hon gillar oversize tröjor som sitter löst.",
-    "explanationJa": "ゆったりした{服|ふく}が{好|す}きです。"
+    "explanationSv": "Hon gillar oversize tröjor som sitter löst, men Aiko tycker om figurnära och åtsittande kläder.",
+    "explanationJa": "ミアはゆったりしたオーバーサイズのセーターが{好|す}きです。"
    },
    {
     "kind": "choice",
@@ -140,8 +120,8 @@
      "Figurnära och åtsittande kläder"
     ],
     "correctIndex": 3,
-    "explanationSv": "Aiko tycker om figurnära och åtsittande kläder.",
-    "explanationJa": "{体|からだ}にぴったりした{服|ふく}です。"
+    "explanationSv": "Hon gillar oversize tröjor som sitter löst, men Aiko tycker om figurnära och åtsittande kläder.",
+    "explanationJa": "アイコは{体|からだ}の{線|せん}に{沿|そ}った、ぴったりした{服|ふく}が{好|す}きです。"
    },
    {
     "kind": "truefalse",
@@ -149,8 +129,8 @@
     "focus": "inference",
     "statementSv": "Erik hittar en kavaj som passar perfekt.",
     "correct": true,
-    "explanationSv": "”Den sitter som gjuten!”",
-    "explanationJa": "ぴったりです。"
+    "explanationSv": "”Den sitter som gjuten!” säger Aiko.",
+    "explanationJa": "「sitta som gjuten」は、{服|ふく}が{完璧|かんぺき}に{合|あ}っているという{意味|いみ}です。"
    }
   ]
  },

@@ -1,26 +1,33 @@
 {
  "id": "m.reningsverk",
- "contentVersion": 8,
- "updatedAt": "2026-12-13",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-17",
  "titleSv": "Reningsverk",
  "titleJa": "{下水処理場|げすいしょりじょう}",
- "descriptionSv": "Du lär dig vad som händer med avloppsvattnet i ett reningsverk, steg för steg, varför det är viktigt för sjöar och hav och vad som är svårt att rena bort.",
- "descriptionJa": "{下水処理場|げすいしょりじょう}で{下水|げすい}が{段階|だんかい}を{追|お}ってどう{処理|しょり}されるのか、それが{湖|みずうみ}や{海|うみ}にとってなぜ{大切|たいせつ}なのか、そして{何|なに}を{取|と}り{除|のぞ}くのが{難|むずか}しいのかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur avloppsvatten renas steg för steg och hur hus på landet tar hand om sitt avlopp.",
+ "descriptionJa": "{下水|げすい}がどのように{段階|だんかい}を{追|お}って{浄化|じょうか}されるか、そして{田舎|いなか}の{家|いえ}が{排水|はいすい}をどう{処理|しょり}するかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A05-T03",
  "tags": [
-  "avlopp",
-  "miljö",
-  "infrastruktur"
+  "teknik",
+  "vatten"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
   "m.avloppsledningar"
  ],
  "related": [],
- "recommendedOrder": 4134,
+ "recommendedOrder": 4110.6279,
  "words": [
   {
-   "senseId": "s.reningsverk.1",
+   "senseId": "s.enskilt-avlopp.1",
+   "active": true
+  },
+  {
+   "senseId": "s.slamavskiljare.1",
+   "active": true
+  },
+  {
+   "senseId": "s.slamtömning.1",
    "active": true
   },
   {
@@ -33,19 +40,11 @@
   },
   {
    "senseId": "s.sandfång.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.biologisk-rening.1",
    "active": true
-  },
-  {
-   "senseId": "s.bakterie.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kväve.1",
-   "active": false
   },
   {
    "senseId": "s.kemisk-rening.1",
@@ -53,137 +52,95 @@
   },
   {
    "senseId": "s.fosfor.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.sedimentera.1",
    "active": true
-  },
-  {
-   "senseId": "s.slam.2",
-   "active": true
-  },
-  {
-   "senseId": "s.övergödning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.rötkammare.1",
-   "active": false
-  },
-  {
-   "senseId": "s.biogas.1",
-   "active": true
-  },
-  {
-   "senseId": "s.läkemedelsrest.1",
-   "active": true
-  },
-  {
-   "senseId": "s.mikroplast.1",
-   "active": true
-  },
-  {
-   "senseId": "s.utsläpp.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Ett besök på reningsverket",
+  "titleSv": "Från smutsigt till rent vatten",
   "paragraphs": [
-   "Erik är lärare och tar med sin klass på ett besök på reningsverket. Guiden heter Karin. – Hit kommer avloppsvattnet från hela staden, säger hon. Vattnet går genom flera reningssteg, och det tar många timmar innan det är renat.",
-   "Det första steget är ett galler. Där fastnar våtservetter, bomullspinnar och plast. Efter gallret kommer sandfånget, där sand och grus sjunker till botten. – Det mesta av det här borde aldrig hamna i toaletten, säger Karin.",
-   "Sedan kommer den biologiska reningen. I stora bassänger med luftbubblor äter bakterier upp smutsen, och mycket kväve försvinner. Efter det kommer kemisk rening, som tar bort fosfor. I en lugn bassäng får slammet sedimentera.",
-   "Kväve och fosfor är mat för alger. Om de kommer ut i havet blir det övergödning. Slammet pumpar man till en rötkammare, där det bildas biogas. Gasen används som bränsle till stadens bussar.",
-   "En elev frågar om vattnet är helt rent när det släpps ut i sjön. – Nästan, säger Karin. Men det finns fortfarande läkemedelsrester och mikroplast kvar. Nu bygger vi ett nytt steg för att minska utsläppen ännu mer."
+   "Allt vatten som rinner ut ur toaletter, duschar och kök i en stad går till ett reningsverk. Där går vattnet genom flera reningssteg, och varje steg tar bort olika slags smuts.",
+   "Först rinner vattnet genom ett galler, en rad med järnstänger som stoppar större saker som plast och våtservetter. Sedan kommer vattnet till ett sandfång. Där rinner det långsamt, så att sand och grus från gatorna hinner sjunka till botten. Därefter får vattnet stå stilla i stora bassänger, så att mindre partiklar hinner sedimentera.",
+   "Nästa steg är biologisk rening. Där gör miljarder bakterier jobbet. Man blåser in luft i bassängerna, eftersom bakterierna behöver syre, och de äter det som är löst i vattnet. Efter det kommer kemisk rening. Man blandar ett ämne i vattnet som gör att fosfor fastnar i små bitar och sjunker till botten.",
+   "Fosfor är viktigt för växter, men i sjöar och hav gör för mycket fosfor att alger växer för mycket. Det är ett stort problem i Östersjön. Därför är det viktigt att reningsverken tar bort så mycket fosfor som möjligt.",
+   "Hus på landet är ofta inte kopplade till kommunens ledningar. De har i stället enskilt avlopp. Då rinner vattnet först till en slamavskiljare i marken, där det tunga sjunker till botten, och sedan ut i jorden, som gör det ännu renare. Slamavskiljaren måste tömmas regelbundet. Vid en slamtömning kommer en stor bil och suger upp det som har samlats på botten."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad fastnar i gallret?",
+    "promptSv": "Vad stoppar gallret?",
     "options": [
      "Sand och grus",
-     "Våtservetter och plast",
-     "Kväve och fosfor",
-     "Läkemedelsrester"
+     "Fosfor",
+     "Bakterier",
+     "Större saker som plast och våtservetter"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Där fastnar våtservetter, bomullspinnar och plast.",
-    "explanationJa": "ウェットティッシュ、{綿棒|めんぼう}、プラスチックがひっかかります。"
+    "correctIndex": 3,
+    "explanationSv": "Först rinner vattnet genom ett galler, en rad med järnstänger som stoppar större saker som plast och våtservetter.",
+    "explanationJa": "まず、{水|みず}はスクリーンを{通|とお}ります。スクリーンは{鉄|てつ}の{棒|ぼう}を{並|なら}べたもので、プラスチックやウェットティッシュなどの{大|おお}きなものを{止|と}めます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad gör bakterierna i den biologiska reningen?",
-    "options": [
-     "De äter upp smutsen",
-     "De gör vattnet varmare",
-     "De sjunker till botten",
-     "De tar bort plasten"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "I stora bassänger med luftbubblor äter bakterier upp smutsen.",
-    "explanationJa": "{細菌|さいきん}が{汚|よご}れを{食|た}べます。"
+    "statementSv": "Vid biologisk rening blåser man in luft eftersom bakterierna behöver syre.",
+    "correct": true,
+    "explanationSv": "Man blåser in luft i bassängerna, eftersom bakterierna behöver syre, och de äter det som är löst i vattnet.",
+    "explanationJa": "{細菌|さいきん}には{酸素|さんそ}が{必要|ひつよう}なので、{水槽|すいそう}に{空気|くうき}を{吹|ふ}きこみます。{細菌|さいきん}は{水|みず}に{溶|と}けているものを{食|た}べます。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför är det viktigt att ta bort kväve och fosfor?",
+    "focus": "usage",
+    "promptSv": "Var hinner sand och grus sjunka till botten?",
     "options": [
-     "Annars blir det övergödning i havet",
-     "Annars luktar vattnet",
-     "Annars fungerar inte rötkammaren",
-     "Annars kan man inte göra biogas"
+     "I gallret",
+     "I sandfånget",
+     "I den kemiska reningen",
+     "I slamavskiljaren i staden"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Kväve och fosfor är mat för alger. Om de kommer ut i havet blir det övergödning.",
-    "explanationJa": "{海|うみ}に{出|で}ると{富栄養化|ふえいようか}が{起|お}こるからです。"
+    "correctIndex": 1,
+    "explanationSv": "Där rinner det långsamt, så att sand och grus från gatorna hinner sjunka till botten.",
+    "explanationJa": "そこでは{水|みず}がゆっくり{流|なが}れるので、{道路|どうろ}からの{砂|すな}や{砂利|じゃり}が{底|そこ}に{沈|しず}みます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Biogasen från slammet används till bussar.",
-    "correct": true,
-    "explanationSv": "Gasen används som bränsle till stadens bussar.",
-    "explanationJa": "ガスは{町|まち}のバスの{燃料|ねんりょう}になります。"
+    "focus": "inference",
+    "promptSv": "Varför är det viktigt att ta bort fosfor?",
+    "options": [
+     "Fosfor skadar gallret",
+     "För mycket fosfor gör att alger växer i sjöar och hav",
+     "Bakterierna behöver fosfor",
+     "Fosfor gör vattnet varmt"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Fosfor är viktigt för växter, men i sjöar och hav gör för mycket fosfor att alger växer för mycket.",
+    "explanationJa": "リンは{植物|しょくぶつ}にとって{大切|たいせつ}ですが、{湖|みずうみ}や{海|うみ}にリンが{多|おお}すぎると{藻|も}が{増|ふ}えすぎます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Vattnet som släpps ut är helt rent.",
+    "statementSv": "Ett hus med enskilt avlopp behöver aldrig någon slamtömning.",
     "correct": false,
-    "explanationSv": "Men det finns fortfarande läkemedelsrester och mikroplast kvar.",
-    "explanationJa": "{残留医薬品|ざんりゅういやくひん}やマイクロプラスチックがまだ{残|のこ}っています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "De flesta större svenska reningsverk har mekanisk, biologisk och kemisk rening, där den kemiska reningen främst tar bort fosfor.",
-    "source": "Naturvårdsverket, ”Avloppsreningsverk” och Svenskt Vatten",
-    "checked": "2026-11-22",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Vanliga reningsverk tar inte bort alla läkemedelsrester; flera kommuner bygger därför ett extra reningssteg.",
-    "source": "Naturvårdsverket, uppdrag om avancerad rening av avloppsvatten",
-    "checked": "2026-11-22",
-    "recheck": "årligen"
+    "explanationSv": "Slamavskiljaren måste tömmas regelbundet.",
+    "explanationJa": "{浄化槽|じょうかそう}は{定期的|ていきてき}にくみ{取|と}らなければなりません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om vad som händer med vattnet efter att det har försvunnit i avloppet.",
+  "scenarioSv": "Ni pratar om avloppsvatten och hur det renas.",
   "discussionPoints": [
-   "Har du besökt ett reningsverk eller ett liknande ställe?",
-   "Vad tycker du att man inte ska spola ner i toaletten?",
-   "Vad gör du med gamla mediciner?",
-   "Skulle du vilja åka buss som går på biogas från avloppet?"
+   "Vet du vart vattnet från din toalett tar vägen?",
+   "Vad borde man aldrig spola ner i toaletten?",
+   "Skulle du vilja bo i ett hus med enskilt avlopp? Varför?",
+   "Hur kan vi minska problemen i Östersjön?"
   ]
  },
  "standard": 2

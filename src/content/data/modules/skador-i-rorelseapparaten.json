@@ -1,22 +1,23 @@
 {
  "id": "m.skador-i-rorelseapparaten",
- "contentVersion": 4,
- "updatedAt": "2026-12-03",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-17",
  "titleSv": "Skador i rörelseapparaten",
  "titleJa": "{運動器|うんどうき}のけが",
- "descriptionSv": "Lär dig berätta om en skada i ben, armar eller muskler och om vården efteråt, från röntgen till träning med sjukgymnast.",
- "descriptionJa": "{脚|あし}や{腕|うで}や{筋肉|きんにく}のけがと、その{後|あと}の{治療|ちりょう}について{話|はな}すことを{学|まな}びます。レントゲンから{理学療法士|りがくりょうほうし}とのリハビリまで{扱|あつか}います。",
+ "descriptionSv": "Lär dig beskriva vanliga skador på ben, leder och muskler, förstå vad läkaren säger och berätta hur man tränar för att bli bra igen.",
+ "descriptionJa": "{骨|ほね}・{関節|かんせつ}・{筋肉|きんにく}のよくあるけがを{説明|せつめい}し、{医師|いし}の{話|はなし}を{理解|りかい}し、{回復|かいふく}するためのトレーニングについて{話|はな}せるようになります。",
  "categoryId": "R02-A01-T02",
  "tags": [
-  "kropp",
-  "skada"
+  "hälsa",
+  "skador",
+  "kroppen"
  ],
- "level": "A2",
+ "level": "B1",
  "prerequisites": [
-  "m.rorelser-och-rorelseomfang"
+  "m.kroppens-immunforsvar"
  ],
  "related": [],
- "recommendedOrder": 717,
+ "recommendedOrder": 700.6271,
  "words": [
   {
    "senseId": "s.sjukgymnast.1",
@@ -57,111 +58,90 @@
   {
    "senseId": "s.gips.1",
    "active": true
-  },
-  {
-   "senseId": "s.gipsa.1",
-   "active": true
-  },
-  {
-   "senseId": "s.krycka.1",
-   "active": true
-  },
-  {
-   "senseId": "s.mitella.1",
-   "active": true
-  },
-  {
-   "senseId": "s.stödbandage.1",
-   "active": true
-  },
-  {
-   "senseId": "s.rehabilitering.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "En vinter på sjukhuset",
+  "titleSv": "En vinter med skador",
   "paragraphs": [
-   "Leos familj har haft en dålig vinter. Först vrickade pappa foten på isen. Läkaren röntgade den. – Det är ingen fraktur, bara en stukning, sa hon. Han fick ett stödbandage.",
-   "Sedan var det Erik som bröt benet när han åkte i backen. Det var ett riktigt benbrott. De gipsade benet, och han gick med kryckor i sex veckor.",
-   "Mamma halkade och föll på armen. Hon fick en spricka i handleden och gick med armen i mitella.",
-   "Till sist fick Eriks syster en sträckning i låret på träningen. Först trodde de att det var en muskelbristning, men det var inte så farligt.",
-   "Efter gipset behövde Erik rehabilitering. Han tränade två gånger i veckan med en sjukgymnast.",
-   "– Nästa vinter stannar vi inne, skrattar pappa."
+   "Markus familj har haft en dålig vinter. I december vrickade Markus foten på isen utanför huset. Det gjorde mycket ont, och han åkte till akutmottagningen. Läkaren ville röntga foten. – Det är ingen fraktur, bara en stukning, sa hon efteråt. Han fick vila foten i två veckor.",
+   "I februari var familjen i fjällen. Markus fru Lena bröt benet när hon åkte skidor. Det var ett riktigt benbrott, och hon fick gips på benet i sex veckor. Hon kunde inte jobba och satt hemma och läste böcker.",
+   "Sonen Simon spelar fotboll. I mars fick han en sträckning i låret på en match. Två veckor senare var han tillbaka. Men hans kompis Albin fick en muskelbristning, och han får inte spela på flera månader.",
+   "När gipset var borta behövde Lena träna benet. Hon gick till en sjukgymnast två gånger i veckan. Sjukgymnasten gav henne övningar som hon skulle göra hemma varje dag.",
+   "– Nästa vinter köper vi broddar till hela familjen, säger Markus och skrattar. Och vi stannar hemma från fjällen!"
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad hände med pappas fot?",
+    "promptSv": "Vad sa läkaren om Markus fot?",
     "options": [
-     "En stukning",
-     "En fraktur",
-     "En muskelbristning",
-     "Ingenting"
+     "Det var en stukning, inte en fraktur.",
+     "Foten hade gått av på två ställen.",
+     "Han behövde gips.",
+     "Han måste opereras."
     ],
     "correctIndex": 0,
-    "explanationSv": "Det är ingen fraktur, bara en stukning.",
-    "explanationJa": "ねんざです。"
+    "explanationSv": "– Det är ingen fraktur, bara en stukning, sa hon efteråt.",
+    "explanationJa": "{骨折|こっせつ}ではなく、ねんざでした。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Hur länge gick Erik med kryckor?",
+    "promptSv": "Hur länge hade Lena gips på benet?",
     "options": [
-     "Två veckor",
-     "Ett år",
      "Sex veckor",
-     "En dag"
+     "Två veckor",
+     "Tre månader",
+     "Ett år"
     ],
-    "correctIndex": 2,
-    "explanationSv": "… han gick med kryckor i sex veckor.",
-    "explanationJa": "6{週間|しゅうかん}です。"
+    "correctIndex": 0,
+    "explanationSv": "Det var ett riktigt benbrott, och hon fick gips på benet i sex veckor.",
+    "explanationJa": "6{週間|しゅうかん}ギプスをしていました。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
-    "focus": "detail",
-    "statementSv": "Mamma bröt benet.",
+    "focus": "usage",
+    "statementSv": "En muskelbristning läker snabbare än en sträckning.",
     "correct": false,
-    "explanationSv": "Hon fick en spricka i handleden.",
-    "explanationJa": "{手首|てくび}にひびが{入|はい}りました。"
-   },
-   {
-    "kind": "choice",
-    "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vem tränade Erik med?",
-    "options": [
-     "En läkare",
-     "En sjukgymnast",
-     "Pappa",
-     "En tränare"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Han tränade … med en sjukgymnast.",
-    "explanationJa": "{理学療法士|りがくりょうほうし}です。"
+    "explanationSv": "Men hans kompis Albin fick en muskelbristning, och han får inte spela på flera månader.",
+    "explanationJa": "{肉離|にくばな}れは、{軽|かる}い{筋|すじ}のけがより{治|なお}るのに{時間|じかん}がかかります。"
    },
    {
     "kind": "truefalse",
+    "id": "q4",
+    "focus": "detail",
+    "statementSv": "Lena tränade med en sjukgymnast efter gipset.",
+    "correct": true,
+    "explanationSv": "Hon gick till en sjukgymnast två gånger i veckan.",
+    "explanationJa": "{週|しゅう}に2{回|かい}、{理学療法士|りがくりょうほうし}のところへ{通|かよ}いました。"
+   },
+   {
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Systerns skada var mindre allvarlig än de trodde.",
-    "correct": true,
-    "explanationSv": "Först trodde de att det var en muskelbristning, men det var inte så farligt.",
-    "explanationJa": "{思|おも}ったほど{重|おも}くありませんでした。"
+    "promptSv": "Varför vill Markus köpa broddar?",
+    "options": [
+     "För att åka skidor",
+     "För att spela fotboll",
+     "För att gå till sjukgymnasten",
+     "För att inte halka på isen"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "I december vrickade Markus foten på isen utanför huset.",
+    "explanationJa": "{氷|こおり}の{上|うえ}で{足|あし}をくじいたので、{滑|すべ}らないようにしたいのです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om skador: vad som har hänt och hur man blir bra igen.",
+  "scenarioSv": "Ni pratar om skador och om att bli bra igen.",
   "discussionPoints": [
-   "Har du brutit något ben?",
-   "Har du gått med kryckor?",
-   "Hur kan man undvika skador när man tränar?",
-   "Vad gör du om du vrickar foten?"
+   "Har du någon gång brutit armen eller benet? Vad hände?",
+   "Vad gör man när man har vrickat foten?",
+   "Hur kan man undvika en sträckning när man tränar?",
+   "Är det vanligt att halka på isen i Japan?"
   ]
  },
  "standard": 2

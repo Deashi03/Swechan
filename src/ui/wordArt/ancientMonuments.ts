@@ -6,7 +6,7 @@
  * word names. Rune marks are loose strokes that spell nothing. Digits only; no words, no brands, no pointing fingers.
  * Abstract words are small symbolic scenes with a grey reference beside them as contrast.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, waIn, waShake, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, waBob, waIn, waShake, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, T, arm } from './people';
 import { P as F, type Mood, greyed } from './blindFix';
@@ -162,7 +162,7 @@ export const ANCIENT_MONUMENT_MOTIFS: Record<string, Svg> = {
     path('M-10 -4 C-14 -20 10 -24 6 -36 C2 -46 -12 -40 -8 -30 C-4 -20 14 -18 10 -6', 'none', RED, 3.2), path('M10 -4 C14 -20 -10 -24 -6 -36 C-2 -46 12 -40 8 -30 C4 -20 -14 -18 -10 -6', 'none', C.denim, 3.2), circle(6, -36, 2, RED, C.ink, 0.6), circle(-6, -36, 2, C.denim, C.ink, 0.6),
     path('M-12 -44 C-6 -50 6 -50 12 -44', 'none', C.gold, 2.4)), sparkle(24, 40, 4), sparkle(96, 52, 4)),
   'forn.färglägga': all(bg(), field(100, GRASS), at(76, 110, 1.6, path('M-16 0 L-18 -40 C-18 -58 18 -58 18 -40 L16 0 Z', STONE, C.ink, 1.6), path('M-11 -2 L-13 -38 C-13 -50 13 -50 13 -38', 'none', RED, 4), path('M13 -38 L11 -6 C10 -4 6 -2 4 -4', 'none', '#cfcac0', 4, ), dash('M13 -38 L11 -6', C.ink, 0.6, '2 2')),
-    now(30, C.green, 'smile', { hairStyle: 'long' }), reach(30, 1, 1, 94, 50), rect(92, 44, 3, 12, WOOD, 1, C.ink, 0.8), path('M92 56 L95 56 L94.5 60 L92.5 60 Z', RED, C.ink, 0.6), at(48, 108, 1, path('M-7 -12 L7 -12 L6 0 L-6 0 Z', C.white, C.ink, 1.2), ellipse(0, -12, 7, 2, RED, C.ink, 1))),
+    now(30, C.green, 'smile', { hairStyle: 'long' }), reach(30, 1, 1, 94, 50), waBob('forn-farglagga', 3, rect(92, 44, 3, 12, WOOD, 1, C.ink, 0.8), path('M92 56 L95 56 L94.5 60 L92.5 60 Z', RED, C.ink, 0.6)), at(48, 108, 1, path('M-7 -12 L7 -12 L6 0 L-6 0 Z', C.white, C.ink, 1.2), ellipse(0, -12, 7, 2, RED, C.ink, 1))),
   'forn.till-minne-av': all(bg(), field(100, GRASS), runestone(40, 108, 1.4), now(88, C.navy, 'frown', { h: 0.8 }), reach(88, 0.8, -1, 62, 76),
     path('M64 18 C64 8 104 8 104 18 C112 18 112 36 104 36 C104 46 64 46 64 36 C56 36 56 18 64 18 Z', C.white, C.ink, 1.3), circle(70, 50, 2.2, C.white, C.ink, 1), circle(66, 56, 1.6, C.white, C.ink, 1), greyed(move(84, 9, 0.28, F({ x: 0, top: FUR, mood: 'smile', h: 1 }))), sparkle(102, 16, 3), sparkle(68, 16, 2.6)),
   'forn.runolog': all(bg('#f3ece2'), field(100, '#c9d8b0'), runestone(84, 108, 1.4), now(34, C.purple, 'calm', { hairStyle: 'short' }), glasses(34), reach(34, 1, 1, 64, 58), lens(70, 58, 0.9), reach(34, 1, -1, 22, 80), notebook(14, 74, runeMarks(8, 70, 2, 6, 6, C.ink, 1)), okC(14, 90, 5)),

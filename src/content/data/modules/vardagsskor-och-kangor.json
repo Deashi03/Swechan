@@ -1,21 +1,23 @@
 {
  "id": "m.vardagsskor-och-kangor",
- "contentVersion": 4,
- "updatedAt": "2026-12-13",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-17",
  "titleSv": "Vardagsskor och kängor",
- "titleJa": "{普段|ふだん}{履|ば}きの{靴|くつ}とブーツ",
- "descriptionSv": "Lär dig vad vanliga skor heter, hur du sköter dem och vad du gör när nya skor ger skavsår.",
- "descriptionJa": "ふだん{履|は}く{靴|くつ}の{名前|なまえ}、{靴|くつ}の{手入|てい}れの{仕方|しかた}、{新|あたら}しい{靴|くつ}で{靴|くつ}ずれができたときのことを{話|はな}せるようになります。",
+ "titleJa": "{普段|ふだん}の{靴|くつ}とブーツ",
+ "descriptionSv": "Lär dig berätta vilka skor du har och använder, och prata om ordning med skorna hemma.",
+ "descriptionJa": "{持|も}っている{靴|くつ}やよくはく{靴|くつ}について{話|はな}し、{家|いえ}での{靴|くつ}の{整理|せいり}について{話|はな}せるようになります。",
  "categoryId": "R01-A03-T02",
  "tags": [
-  "kläder"
+  "vardag",
+  "kläder",
+  "skor"
  ],
- "level": "A2",
+ "level": "B1",
  "prerequisites": [
-  "m.att-beskriva-en-outfit"
+  "m.hudvardsrutiner"
  ],
  "related": [],
- "recommendedOrder": 308,
+ "recommendedOrder": 300.6254,
  "words": [
   {
    "senseId": "s.känga.1",
@@ -23,14 +25,10 @@
   },
   {
    "senseId": "s.vandringskänga.1",
-   "active": false
-  },
-  {
-   "senseId": "s.stövel.1",
    "active": true
   },
   {
-   "senseId": "s.gummistövel.1",
+   "senseId": "s.stövel.1",
    "active": true
   },
   {
@@ -39,7 +37,7 @@
   },
   {
    "senseId": "s.promenadsko.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.sandal.1",
@@ -55,120 +53,95 @@
   },
   {
    "senseId": "s.skohorn.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.sula.1",
    "active": true
-  },
-  {
-   "senseId": "s.skosnöre.1",
-   "active": true
-  },
-  {
-   "senseId": "s.skavsår.1",
-   "active": true
-  },
-  {
-   "senseId": "s.gå-in.1",
-   "active": false
-  },
-  {
-   "senseId": "s.skokräm.1",
-   "active": false
   }
  ],
  "reading": {
-  "titleSv": "Skor i hallen",
+  "titleSv": "Skorna i hallen",
   "paragraphs": [
-   "I hallen hos familjen står det många skor. Skostället är fullt. ”Vi har för många skor!” säger Aiko.",
-   "Det finns gympaskor, sandaler, gummistövlar och kängor. Mia har ett par höga stövlar och Erik har promenadskor som han går till jobbet i.",
-   "I Japan tar man av sig skorna inne, och det gör man i Sverige också. Hemma har Aiko tofflor. Farfar Lars använder skohorn när han tar på sig skorna.",
-   "Till helgen ska familjen gå i bergen. Erik köper nya vandringskängor. ”De måste gå in först”, säger försäljaren, ”annars får du skavsår.”",
-   "Leos gamla gympaskor har ett hål i sulan, och ett skosnöre har gått sönder. ”Nu behöver du nya”, säger Aiko.",
-   "På kvällen sitter Erik och putsar kängorna med skokräm. ”Med bra skor kan man gå hur långt som helst”, säger han."
+   "Hiroshi och Sara har bott ihop i ett år. En kväll i oktober kan Hiroshi inte öppna ytterdörren ordentligt. Det står skor överallt på golvet i hallen.",
+   "– Vi måste göra något, säger Sara. De tar fram alla skor och lägger dem på golvet. Där finns gympaskor, promenadskor, två par stövlar, flera par kängor och Saras sandaler från sommaren.",
+   "Sandalerna får åka in i garderoben tills det blir sommar igen. Hiroshis gamla vandringskängor har ett stort hål i sulan. – Dem kan du slänga, säger Sara. Du köper nya innan vi ska till fjällen.",
+   "Sedan bygger de ett nytt skoställ med tre hyllor. Kängorna och stövlarna ställs längst ner, och de lätta skorna högre upp. På en krok bredvid hänger de ett långt skohorn, så att man inte behöver sätta sig ner för att ta på skorna.",
+   "Till sist ställer Sara fram två par tofflor vid dörren. – Ett par till dig och ett par till gäster, säger hon. – I Japan har man alltid tofflor hemma, säger Hiroshi och ler. – Nu känns det som hemma."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför säger Aiko att de har för många skor?",
+    "focus": "detail",
+    "promptSv": "Varför kan Hiroshi inte öppna dörren ordentligt?",
     "options": [
-     "Skorna är trasiga.",
-     "Hon vill köpa nya.",
-     "Hallen är stor.",
-     "Skostället är fullt."
+     "Dörren är trasig.",
+     "Han har tappat nyckeln.",
+     "Skostället står framför dörren.",
+     "Det står skor på golvet i hallen."
     ],
     "correctIndex": 3,
-    "explanationSv": "Skostället är fullt. ”Vi har för många skor!”",
-    "explanationJa": "{靴|くつ}{置|お}きがいっぱいだからです。"
+    "explanationSv": "Det står skor överallt på golvet i hallen.",
+    "explanationJa": "{玄関|げんかん}の{床|ゆか}のあちこちに{靴|くつ}が{置|お}いてあるからです。"
    },
    {
     "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "statementSv": "I Sverige har man ofta skor inne.",
+    "statementSv": "Saras sandaler får stå kvar i hallen.",
     "correct": false,
-    "explanationSv": "I Japan tar man av sig skorna inne, och det gör man i Sverige också.",
-    "explanationJa": "スウェーデンでも{家|いえ}の{中|なか}では{靴|くつ}を{脱|ぬ}ぎます。"
+    "explanationSv": "Sandalerna får åka in i garderoben tills det blir sommar igen.",
+    "explanationJa": "サンダルは{夏|なつ}になるまでクローゼットにしまいます。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad säger försäljaren om de nya kängorna?",
+    "focus": "inference",
+    "promptSv": "Varför ska Hiroshi slänga sina vandringskängor?",
     "options": [
-     "De är för stora.",
-     "De är billiga.",
-     "De måste gå in först.",
-     "De passar inte i bergen."
+     "Det är ett hål i sulan.",
+     "De är för små.",
+     "De är för gamla för fjällen.",
+     "Sara tycker inte om färgen."
     ],
-    "correctIndex": 2,
-    "explanationSv": "”De måste gå in först”, säger försäljaren.",
-    "explanationJa": "まずなじませる{必要|ひつよう}があると{言|い}っています。"
+    "correctIndex": 0,
+    "explanationSv": "Hiroshis gamla vandringskängor har ett stort hål i sulan.",
+    "explanationJa": "{登山靴|とざんぐつ}の{底|そこ}に{大|おお}きな{穴|あな}があいているからです。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vad är fel på Leos gympaskor?",
+    "focus": "usage",
+    "promptSv": "Vad är skohornet till för?",
     "options": [
-     "De är för små.",
-     "Det är hål i sulan.",
-     "De är blöta.",
-     "De är smutsiga."
+     "Att göra rent skorna",
+     "Att hänga upp skorna",
+     "Att ta på skorna utan att sätta sig ner",
+     "Att laga sulan"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Leos gamla gympaskor har ett hål i sulan.",
-    "explanationJa": "{底|そこ}に{穴|あな}があいています。"
+    "correctIndex": 2,
+    "explanationSv": "På en krok bredvid hänger de ett långt skohorn, så att man inte behöver sätta sig ner för att ta på skorna.",
+    "explanationJa": "{長|なが}い{靴|くつ}べらがあれば、{座|すわ}らずに{靴|くつ}をはけます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Erik tar hand om sina skor.",
+    "focus": "detail",
+    "statementSv": "Sara ställer fram tofflor även för gäster.",
     "correct": true,
-    "explanationSv": "Han putsar kängorna med skokräm.",
-    "explanationJa": "{靴|くつ}クリームでブーツを{磨|みが}いています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "I Sverige tar man av sig skorna när man kommer in i ett hem, precis som i Japan.",
-    "source": "Örebro universitet, ”Unwritten rules in Sweden” och ”Social guide to the Swedish way” (råd till utländska studenter)",
-    "checked": "2026-11-28",
-    "recheck": "aldrig"
+    "explanationSv": "– Ett par till dig och ett par till gäster, säger hon.",
+    "explanationJa": "サラはヒロシ{用|よう}とお{客|きゃく}さん{用|よう}のスリッパを{置|お}きます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om skor: vilka skor ni har för olika väder och tillfällen, och om skor inne i Sverige och Japan.",
+  "scenarioSv": "Ni pratar om skor och om ordning i hallen.",
   "discussionPoints": [
-   "Hur många par skor har du?",
-   "Vilka skor har du på dig oftast?",
-   "Har du någon gång fått skavsår?",
-   "Varför tar man av sig skorna inne i Japan?"
+   "Hur många par skor har du? Vilka använder du mest?",
+   "Vilka skor behöver man en vinter i Sverige?",
+   "Har du tofflor hemma? Har du tofflor till gäster?",
+   "Hur ser en hall ut i Japan, jämfört med i Sverige?"
   ]
  },
  "standard": 2

@@ -1,39 +1,42 @@
 {
  "id": "m.neurala-natverk",
- "contentVersion": 10,
- "updatedAt": "2026-12-13",
+ "contentVersion": 11,
+ "updatedAt": "2026-12-17",
  "titleSv": "Neurala nätverk",
  "titleJa": "ニューラルネットワーク",
- "descriptionSv": "Hur ett neuralt nätverk är uppbyggt och hur det skiljer sig från hjärnan: hur neuroner i lager skickar tal till varandra, vad vikterna gör och varför stora nätverk kan vara svåra att förstå.",
- "descriptionJa": "ニューラルネットワークのしくみと{脳|のう}との{違|ちが}い：{層|そう}になったニューロンがどのように{数|かず}を{送|おく}り{合|あ}うか、{重|おも}みは{何|なに}をするのか、そしてなぜ{大|おお}きなネットワークは{理解|りかい}しにくいのかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur ett neuralt nätverk är byggt, hur signaler går genom det och varför det kan lära sig fel saker.",
+ "descriptionJa": "ニューラルネットワークのしくみ、{信号|しんごう}がどう{伝|つた}わるか、そしてなぜ{間違|まちが}ったことを{学|まな}んでしまうことがあるのかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A02-T05",
  "tags": [
-  "programmering",
-  "AI",
-  "maskininlärning"
+  "teknik",
+  "ai"
  ],
  "level": "B2",
  "prerequisites": [
-  "m.overanpassning"
+  "m.traning-och-validering"
  ],
  "related": [],
- "recommendedOrder": 3856,
+ "recommendedOrder": 3810.5208,
  "words": [
+  {
+   "senseId": "s.brus.2",
+   "active": true
+  },
+  {
+   "senseId": "s.slump.1",
+   "active": true
+  },
+  {
+   "senseId": "s.otillräcklig.1",
+   "active": true
+  },
   {
    "senseId": "s.hjärna.1",
    "active": true
   },
   {
-   "senseId": "s.nervcell.1",
-   "active": true
-  },
-  {
-   "senseId": "s.inspirera.1",
-   "active": false
-  },
-  {
    "senseId": "s.efterlikna.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.neuralt-nätverk.1",
@@ -48,134 +51,96 @@
    "active": true
   },
   {
-   "senseId": "s.dold.1",
-   "active": true
-  },
-  {
    "senseId": "s.vikt.4",
-   "active": true
-  },
-  {
-   "senseId": "s.förstärka.1",
    "active": true
   },
   {
    "senseId": "s.försvaga.1",
    "active": true
-  },
-  {
-   "senseId": "s.skicka-vidare.1",
-   "active": true
-  },
-  {
-   "senseId": "s.beräkning.1",
-   "active": false
-  },
-  {
-   "senseId": "s.djupinlärning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.svart-låda.2",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "En kväll om neurala nätverk",
+  "titleSv": "Ett nätverk som liknar hjärnan",
   "paragraphs": [
-   "På stadsbiblioteket i Malmö pratar forskaren Lena om neurala nätverk en kväll. Hon börjar med en bild av en hjärna. – Hjärnan består av ungefär 86 miljarder nervceller, säger hon. De första neurala nätverken var inspirerade av dem, men de efterliknar bara hjärnan på ett mycket enkelt sätt.",
-   "Ett neuralt nätverk består av många neuroner i lager. Det första lagret tar emot indata, till exempel alla punkter i en bild. Det sista lagret ger utdata, till exempel ordet ”hund”. Mellan dem finns dolda lager, som man inte ser utifrån.",
-   "Varje neuron tar emot tal från neuronerna i lagret före. Talen räknas ihop med olika vikter. En stor vikt förstärker signalen, och en liten vikt försvagar den. Sedan ska neuronen skicka vidare ett nytt tal till nästa lager. Varje beräkning är enkel, men det blir väldigt många.",
-   "– Djupinlärning betyder att nätverket har många lager, säger Lena. Med djupinlärning har datorer blivit bra på att känna igen bilder, tal och språk.",
-   "Takeshi i publiken räcker upp handen: – Vet ni varför nätverket svarar som det gör? Lena skakar på huvudet. – Inte alltid. Med miljarder vikter är ett stort nätverk ofta en svart låda. Vi ser vad som går in och vad som kommer ut, men inte varför."
+   "Ett neuralt nätverk är en sorts modell i datorn som har fått sin idé från hjärnan. I hjärnan skickar miljarder nervceller signaler till varandra. Ett neuralt nätverk försöker efterlikna det, men på ett mycket enklare sätt.",
+   "Nätverket består av många små delar som kallas neuroner. En neuron tar emot tal från andra neuroner, räknar ihop dem och skickar ett nytt tal vidare. Neuronerna sitter i lager. Det första lagret tar emot indata, till exempel en bild, och det sista lagret ger svaret.",
+   "Mellan två neuroner finns en vikt. Vikten är ett tal som bestämmer hur starkt signalen ska gå vidare. En stor vikt gör signalen starkare, medan en liten vikt kan försvaga den så mycket att den nästan inte betyder något. När nätverket tränas ändras vikterna lite i taget.",
+   "Ett stort nätverk har miljarder vikter och kan lära sig mycket. Men om datan är otillräcklig, kan nätverket lära sig fel saker. Det kan till exempel lära sig brus, alltså små fel i datan, eller mönster som bara finns där av en slump. Då klarar det inte nya exempel.",
+   "Ingen människa kan läsa alla vikter i ett stort nätverk. Därför är det ofta svårt att veta varför nätverket ger ett visst svar."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad var de första neurala nätverken inspirerade av?",
+    "promptSv": "Var i nätverket kommer svaret ut?",
     "options": [
-     "Datorer på internet",
-     "Fåglar som sjunger",
-     "Nervcellerna i hjärnan",
-     "Bilder av hundar"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "De första neurala nätverken var inspirerade av dem …",
-    "explanationJa": "{脳|のう}の{神経細胞|しんけいさいぼう}です。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "detail",
-    "promptSv": "Var finns de dolda lagren?",
-    "options": [
-     "Mellan det första och det sista lagret",
-     "Före det första lagret",
-     "I hjärnan",
-     "I publiken"
+     "I det sista lagret",
+     "I det första lagret",
+     "I vikterna",
+     "I hjärnan"
     ],
     "correctIndex": 0,
-    "explanationSv": "Mellan dem finns dolda lager, som man inte ser utifrån.",
-    "explanationJa": "{最初|さいしょ}の{層|そう}と{最後|さいご}の{層|そう}の{間|あいだ}です。"
+    "explanationSv": "Det första lagret tar emot indata, till exempel en bild, och det sista lagret ger svaret.",
+    "explanationJa": "{答|こた}えを{出|だ}すのは{最後|さいご}の{層|そう}です。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Ett neuralt nätverk fungerar precis som hjärnan.",
+    "correct": false,
+    "explanationSv": "Ett neuralt nätverk försöker efterlikna det, men på ett mycket enklare sätt.",
+    "explanationJa": "ニューラルネットワークは{脳|のう}をまねていますが、ずっと{単純|たんじゅん}です。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad gör en stor vikt med signalen?",
+    "promptSv": "Vad gör en liten vikt med en signal?",
     "options": [
-     "Den försvagar den",
-     "Den tar bort den",
-     "Den skickar den tillbaka",
-     "Den förstärker den"
+     "Den gör signalen starkare",
+     "Den försvagar signalen",
+     "Den skickar signalen till hjärnan",
+     "Den tar bort neuronen"
     ],
-    "correctIndex": 3,
-    "explanationSv": "En stor vikt förstärker signalen …",
-    "explanationJa": "{信号|しんごう}を{強|つよ}めます。"
+    "correctIndex": 1,
+    "explanationSv": "En stor vikt gör signalen starkare, medan en liten vikt kan försvaga den så mycket att den nästan inte betyder något.",
+    "explanationJa": "{小|ちい}さな{重|おも}みは{信号|しんごう}を{弱|よわ}めます。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Djupinlärning betyder att nätverket har få lager.",
-    "correct": false,
-    "explanationSv": "– Djupinlärning betyder att nätverket har många lager …",
-    "explanationJa": "{層|そう}が{多|おお}いという{意味|いみ}です。"
+    "focus": "inference",
+    "statementSv": "Med för lite data kan ett nätverk hitta mönster som inte finns på riktigt.",
+    "correct": true,
+    "explanationSv": "Det kan till exempel lära sig brus, alltså små fel i datan, eller mönster som bara finns där av en slump.",
+    "explanationJa": "データが{足|た}りないと、{偶然|ぐうぜん}のパターンやノイズを{学|まな}んでしまうことがあります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Lena menar att man alltid kan förklara varför ett stort nätverk svarar som det gör.",
-    "correct": false,
-    "explanationSv": "– Inte alltid. Med miljarder vikter är ett stort nätverk ofta en svart låda.",
-    "explanationJa": "いつも{説明|せつめい}できるわけではありません。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Den mänskliga hjärnan har ungefär 86 miljarder nervceller.",
-    "source": "Azevedo m.fl. (2009), Journal of Comparative Neurology; Nationalencyklopedin, uppslagsordet hjärna",
-    "checked": "2026-11-21",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Artificiella neurala nätverk består av enkla enheter i lager som är kopplade med vikter, och djupinlärning betyder nätverk med många lager.",
-    "source": "Nationalencyklopedin, uppslagsorden neuronnät och djupinlärning",
-    "checked": "2026-11-21",
-    "recheck": "aldrig"
+    "promptSv": "Varför är det svårt att veta varför ett stort nätverk svarar som det gör?",
+    "options": [
+     "Det har för många vikter för att en människa ska kunna läsa dem",
+     "Det har bara ett lager",
+     "Det har inga neuroner",
+     "Det tränas aldrig"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Ingen människa kan läsa alla vikter i ett stort nätverk.",
+    "explanationJa": "{重|おも}みが{多|おお}すぎて、{人間|にんげん}にはすべてを{読|よ}むことができません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hjärnan, neurala nätverk och om att förstå hur AI fungerar.",
+  "scenarioSv": "Ni pratar om skillnaden mellan människor och datorer.",
   "discussionPoints": [
-   "På vilka sätt är ett neuralt nätverk likt hjärnan, och på vilka sätt är det olikt?",
-   "Vilka saker kan datorer göra i dag tack vare djupinlärning?",
-   "Är det ett problem att stora modeller är svarta lådor? Varför?",
-   "Skulle du vilja lyssna på en forskare som pratar om AI? Vad skulle du fråga?"
+   "På vilket sätt liknar ett neuralt nätverk hjärnan, och på vilket sätt är det annorlunda?",
+   "Skulle du lita på ett svar om ingen kan förklara varför det blev så?",
+   "Vad kan en människa lära sig av ett enda exempel, som en dator inte kan?",
+   "Tror du att datorer någon gång kommer att tänka som människor?"
   ]
  },
  "standard": 2

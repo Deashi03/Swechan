@@ -1,14 +1,13 @@
 {
  "id": "m.taligenkanning",
- "contentVersion": 9,
- "updatedAt": "2026-12-13",
- "titleSv": "Taligenkänning",
- "titleJa": "{音声認識|おんせいにんしき}",
- "descriptionSv": "Hur man talar om teknik som förstår och skapar tal: att styra med rösten, att göra om tal till text och text till tal, och varför uttal och omgivning påverkar hur bra det fungerar.",
- "descriptionJa": "{話|はな}し{言葉|ことば}を{理解|りかい}したり{作|つく}ったりする{技術|ぎじゅつ}についてどう{話|はな}すか：{声|こえ}での{操作|そうさ}、{話|はな}し{言葉|ことば}を{文字|もじ}に、{文字|もじ}を{声|こえ}にすること、そして{発音|はつおん}や{周|まわ}りの{環境|かんきょう}がうまく{働|はたら}くかどうかにどう{影響|えいきょう}するかを{学|まな}びます。",
+ "contentVersion": 10,
+ "updatedAt": "2026-12-17",
+ "titleSv": "AI, tal och pålitliga källor",
+ "titleJa": "AI、{音声|おんせい}、{信頼|しんらい}できる{情報源|じょうほうげん}",
+ "descriptionSv": "Lär dig förklara hur taligenkänning används, varför svar från AI kan vara fel och hur man kontrollerar uppgifter.",
+ "descriptionJa": "{音声認識|おんせいにんしき}がどう{使|つか}われているか、AIの{答|こた}えがなぜ{間違|まちが}うことがあるか、そして{情報|じょうほう}をどう{確|たし}かめるかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A02-T06",
  "tags": [
-  "programmering",
   "teknik",
   "AI"
  ],
@@ -17,14 +16,18 @@
   "m.bildgenerering"
  ],
  "related": [],
- "recommendedOrder": 3865,
+ "recommendedOrder": 3810.6218,
  "words": [
   {
-   "senseId": "s.taligenkänning.1",
+   "senseId": "s.upphovsrätt.1",
    "active": true
   },
   {
-   "senseId": "s.röstassistent.1",
+   "senseId": "s.vattenmärke.1",
+   "active": true
+  },
+  {
+   "senseId": "s.taligenkänning.1",
    "active": true
   },
   {
@@ -32,19 +35,7 @@
    "active": true
   },
   {
-   "senseId": "s.mikrofon.1",
-   "active": true
-  },
-  {
-   "senseId": "s.spela-in.1",
-   "active": true
-  },
-  {
    "senseId": "s.ljudfil.1",
-   "active": true
-  },
-  {
-   "senseId": "s.transkribera.1",
    "active": true
   },
   {
@@ -52,128 +43,104 @@
    "active": true
   },
   {
-   "senseId": "s.textning.1",
+   "senseId": "s.hallucination.2",
    "active": true
   },
   {
-   "senseId": "s.talsyntes.1",
-   "active": false
-  },
-  {
-   "senseId": "s.läsa-upp.1",
+   "senseId": "s.hitta-på.2",
    "active": true
   },
   {
-   "senseId": "s.uttal.1",
+   "senseId": "s.faktakontroll.1",
    "active": true
   },
   {
-   "senseId": "s.dialekt.1",
-   "active": true
-  },
-  {
-   "senseId": "s.brytning.2",
-   "active": true
-  },
-  {
-   "senseId": "s.bakgrundsljud.1",
-   "active": true
-  },
-  {
-   "senseId": "s.mumla.1",
-   "active": false
-  },
-  {
-   "senseId": "s.känna-igen.1",
-   "active": false
-  },
-  {
-   "senseId": "s.missförstå.1",
+   "senseId": "s.originalkälla.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Appen som lärde sig dialekter",
+  "titleSv": "När datorn lyssnar och skriver",
   "paragraphs": [
-   "Takeshi har bott i Lund i fem år. Han talar bra svenska, men med lätt brytning. På morgonen använder han röstkommandon: ”Sätt på radion” och ”Vad blir vädret i dag?”. Röstassistenten i köket förstår honom nästan alltid.",
-   "På jobbet är det svårare. Takeshi arbetar på ett företag som gör appar för vården, och han testar deras nya funktion för taligenkänning. Sjuksköterskor ska kunna diktera anteckningar i telefonen i stället för att skriva. Appen gör om talet till text på några sekunder.",
-   "Testerna visar flera problem. Om det finns mycket bakgrundsljud, eller om någon mumlar, missförstår appen ofta. Den har också svårt med vissa dialekter. När en sjuksköterska från Skåne sa ”sjukhuset”, skrev appen ett helt annat ord. Uttalet av vissa ljud är helt olika i olika delar av landet.",
-   "Därför har gruppen spelat in hundratals personer från hela Sverige. De har bett dem tala långsamt och snabbt, nära och långt från mikrofonen. En människa transkriberar och kontrollerar varje ljudfil. Sedan används materialet för att förbättra appen, så att den känner igen fler sätt att tala.",
-   "Takeshis kollega Ida har dyslexi. Hon använder talsyntes, så att datorn läser upp långa texter för henne. På möten slår hon på automatisk textning. – För mig är det här inte bara en rolig funktion, säger hon. Det är skillnaden mellan att hänga med och att inte göra det."
+   "För bara några år sedan var det svårt för en dator att förstå vad människor sa. I dag finns taligenkänning i nästan varje telefon. Man kan diktera ett sms i stället för att skriva det, och man kan styra bilen eller lamporna hemma med ett röstkommando som ”Ring mamma” eller ”Tänd i köket”.",
+   "Tekniken används också i arbetslivet. En journalist kan ladda upp en ljudfil från en intervju och få en text tillbaka på några minuter. Taligenkänning fungerar ändå sämre när det finns mycket bakgrundsljud eller när någon talar en ovanlig dialekt. Därför måste man alltid läsa igenom texten efteråt.",
+   "Ett större problem finns i de språkmodeller som skriver svar på frågor. De kan göra en hallucination, alltså skriva något som låter säkert men som är fel. En modell kan hitta på ett citat, en siffra eller en artikel som inte finns. Den gör det inte för att ljuga, utan för att den skapar text som låter rimlig.",
+   "Därför behövs en faktakontroll. Det bästa är att gå till originalkällan, till exempel forskarnas egen rapport eller lagtexten, och inte nöja sig med en text som berättar om den. Varje gång en uppgift berättas vidare kan något bli fel.",
+   "AI kan också skapa bilder. Allt fler verktyg sätter ett vattenmärke på sina bilder, ibland ett som bara en dator kan hitta, så att man kan se att bilden är gjord av AI. Samtidigt finns det frågor om upphovsrätt. Modellerna har lärt sig av texter och bilder som människor har skapat, och många av dem vill själva bestämma hur deras verk används."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad använder Takeshi röstkommandon till på morgonen?",
+    "promptSv": "Vad kan en journalist göra med en ljudfil från en intervju?",
     "options": [
-     "Att diktera mejl till chefen",
-     "Att boka tid hos läkaren",
-     "Att läsa nyheter på japanska",
-     "Att sätta på radion och fråga om vädret"
+     "Sätta ett vattenmärke på den",
+     "Göra en hallucination",
+     "Få den omgjord till text",
+     "Styra bilen med den"
     ],
-    "correctIndex": 3,
-    "explanationSv": "På morgonen använder han röstkommandon: ”Sätt på radion” och ”Vad blir vädret i dag?”.",
-    "explanationJa": "ラジオをつけたり、{天気|てんき}を{聞|き}いたりするのに{使|つか}っています。"
+    "correctIndex": 2,
+    "explanationSv": "En journalist kan ladda upp en ljudfil från en intervju och få en text tillbaka på några minuter.",
+    "explanationJa": "{記者|きしゃ}はインタビューの{音声|おんせい}ファイルをアップロードして、{数分|すうふん}で{文字|もじ}にしてもらえます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "När missförstår appen ofta?",
-    "options": [
-     "När man talar japanska",
-     "När det finns mycket bakgrundsljud",
-     "När telefonen är ny",
-     "När man skriver för hand"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Om det finns mycket bakgrundsljud, eller om någon mumlar, missförstår appen ofta.",
-    "explanationJa": "{周|まわ}りの{音|おと}が{多|おお}いとき、よく{誤解|ごかい}します。"
+    "focus": "detail",
+    "statementSv": "Taligenkänning fungerar lika bra med alla dialekter.",
+    "correct": false,
+    "explanationSv": "Taligenkänning fungerar ändå sämre när det finns mycket bakgrundsljud eller när någon talar en ovanlig dialekt.",
+    "explanationJa": "それでも、{周|まわ}りの{音|おと}が{多|おお}いときや、めずらしい{方言|ほうげん}で{話|はな}すときは、{音声認識|おんせいにんしき}はうまく{働|はたら}きません。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad gör en människa med varje ljudfil?",
+    "focus": "usage",
+    "promptSv": "Vad gör man när man dikterar ett sms?",
     "options": [
-     "Tar bort den direkt",
-     "Säljer den till ett annat företag",
-     "Spelar den på radio",
-     "Transkriberar och kontrollerar den"
+     "Man skriver texten med fingrarna",
+     "Man kontrollerar fakta i texten",
+     "Man säger texten högt till telefonen",
+     "Man laddar ner en ljudfil"
     ],
-    "correctIndex": 3,
-    "explanationSv": "En människa transkriberar och kontrollerar varje ljudfil.",
-    "explanationJa": "{人|ひと}が{文字|もじ}に{起|お}こして{確認|かくにん}します。"
+    "correctIndex": 2,
+    "explanationSv": "Man kan diktera ett sms i stället för att skriva det, och man kan styra bilen eller lamporna hemma med ett röstkommando som ”Ring mamma” eller ”Tänd i köket”.",
+    "explanationJa": "SMSを{書|か}く{代|か}わりに{音声入力|おんせいにゅうりょく}したり、「ママに{電話|でんわ}」「{台所|だいどころ}の{電気|でんき}をつけて」のような{音声|おんせい}コマンドで{車|くるま}や{家|いえ}の{明|あ}かりを{操作|そうさ}したりできます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Takeshi talar svenska utan någon brytning alls.",
-    "correct": false,
-    "explanationSv": "Han talar bra svenska, men med lätt brytning.",
-    "explanationJa": "{少|すこ}しなまりがあります。"
+    "focus": "inference",
+    "promptSv": "Varför är det bäst att gå till originalkällan?",
+    "options": [
+     "Originalkällan är alltid kortast",
+     "Språkmodeller skriver originalkällor",
+     "Uppgifter kan bli fel när de berättas vidare",
+     "Det krävs enligt upphovsrätten"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Varje gång en uppgift berättas vidare kan något bli fel.",
+    "explanationJa": "{情報|じょうほう}が{伝|つた}えられるたびに、どこかが{間違|まちが}ってしまうことがあります。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "För Ida är talsyntes och textning viktiga hjälpmedel.",
-    "correct": true,
-    "explanationSv": "För mig är det här inte bara en rolig funktion … Det är skillnaden mellan att hänga med och att inte göra det.",
-    "explanationJa": "イーダにとっては、ついていけるかどうかを{分|わ}ける{大切|たいせつ}な{道具|どうぐ}です。"
+    "statementSv": "En språkmodell som hittar på en källa gör det för att lura läsaren.",
+    "correct": false,
+    "explanationSv": "Den gör det inte för att ljuga, utan för att den skapar text som låter rimlig.",
+    "explanationJa": "それは{嘘|うそ}をつくためではなく、もっともらしく{聞|き}こえる{文章|ぶんしょう}を{作|つく}るからです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att styra apparater med rösten och om när datorn förstår eller missförstår.",
+  "scenarioSv": "Ni pratar om hur ni använder röst och AI i vardagen och hur man vet vad som är sant.",
   "discussionPoints": [
-   "Använder du röstkommandon eller dikterar du meddelanden? På vilket språk?",
-   "Förstår taligenkänningen din svenska? Vad är svårt för den?",
-   "När är det bra att få en text uppläst?",
-   "Vilka dialekter i Sverige tycker du är svårast att förstå?"
+   "Brukar du diktera meddelanden? Fungerar det bra på ditt språk?",
+   "Har du fått ett svar från en AI som var fel? Vad hände?",
+   "Hur gör du en faktakontroll när du läser något på nätet?",
+   "Vem tycker du ska äga en bild som en AI har gjort?"
   ]
  },
  "standard": 2

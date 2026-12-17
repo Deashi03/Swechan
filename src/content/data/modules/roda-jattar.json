@@ -1,38 +1,33 @@
 {
  "id": "m.roda-jattar",
- "contentVersion": 14,
- "updatedAt": "2026-12-09",
- "titleSv": "Röda jättar",
- "titleJa": "{赤色巨星|せきしょくきょせい}",
- "descriptionSv": "Lär dig berätta om solens framtid: hur en stjärna åldras, sväller till en röd jätte och till slut blir en vit dvärg.",
- "descriptionJa": "{太陽|たいよう}の{未来|みらい}について{話|はな}せるようになります。{星|ほし}が{年|とし}をとって{赤色巨星|せきしょくきょせい}にふくらみ、{最後|さいご}に{白色矮星|はくしょくわいせい}になるまでを{学|まな}びます。",
+ "contentVersion": 15,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Dvärgar, jättar och supernovor",
+ "titleJa": "{矮星|わいせい}、{巨星|きょせい}、{超新星|ちょうしんせい}",
+ "descriptionSv": "Lär dig förklara hur man delar in stjärnor efter färg och temperatur, och hur olika stora stjärnor slutar sina liv.",
+ "descriptionJa": "{星|ほし}を{色|いろ}と{温度|おんど}でどう{分類|ぶんるい}するか、そして{大|おお}きさの{違|ちが}う{星|ほし}がどのように{一生|いっしょう}を{終|お}えるかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A06-T03",
  "tags": [
   "astronomi",
-  "rymden",
   "stjärnor"
  ],
- "level": "B2",
+ "level": "C1",
  "prerequisites": [
-  "m.stjarnors-spektralklasser"
+  "m.stjarnors-fodelse"
  ],
  "related": [],
- "recommendedOrder": 3634,
+ "recommendedOrder": 3610.6488999999997,
  "words": [
   {
-   "senseId": "s.förutsäga.1",
+   "senseId": "s.spektralklass.1",
    "active": true
   },
   {
-   "senseId": "s.miljard.1",
+   "senseId": "s.gul-dvärg.1",
    "active": true
   },
   {
-   "senseId": "s.åldras.1",
-   "active": true
-  },
-  {
-   "senseId": "s.svälla.1",
+   "senseId": "s.röd-dvärg.1",
    "active": true
   },
   {
@@ -40,23 +35,11 @@
    "active": true
   },
   {
-   "senseId": "s.solsystem.1",
-   "active": true
-  },
-  {
    "senseId": "s.superjätte.1",
-   "active": false
-  },
-  {
-   "senseId": "s.skikt.1",
    "active": true
   },
   {
    "senseId": "s.slunga-verb.1",
-   "active": true
-  },
-  {
-   "senseId": "s.krympa.1",
    "active": true
   },
   {
@@ -65,145 +48,99 @@
   },
   {
    "senseId": "s.planetarisk-nebulosa.1",
-   "active": false
-  },
-  {
-   "senseId": "s.svalna.1",
    "active": true
   },
   {
-   "senseId": "s.kol.1",
+   "senseId": "s.supernova.1",
    "active": true
   },
   {
-   "senseId": "s.syre.1",
+   "senseId": "s.chockvåg.1",
    "active": true
-  },
-  {
-   "senseId": "s.solvind.1",
-   "active": false
   }
  ],
  "reading": {
-  "titleSv": "Solens framtid",
+  "titleSv": "Stjärnornas olika liv",
   "paragraphs": [
-   "Emil är sju år och har fått en bok om rymden. – Mamma, kommer solen att lysa för alltid? frågar han. Hans mamma Naoko är lärare i fysik. – Nej, men den kommer att lysa länge till, säger hon. Forskarna förutsäger att solen har bränsle för ungefär fem miljarder år till.",
-   "Stjärnor åldras också. När vätet i kärnan börjar ta slut, börjar solen svälla. Den blir en röd jätte, kanske 200 gånger större än i dag. Då kan den nå de planeter som ligger närmast, och hela solsystemet förändras.",
-   "En röd jätte är stor men inte så het på ytan. Därför ser den röd ut. Betelgeuse i Orion är ännu större. Den är en superjätte. Om den stod där solen står, skulle jorden vara inne i den.",
-   "Till slut slungar solen ut sina yttre skikt i rymden. Gasen bildar en planetarisk nebulosa som lyser i vackra färger. Det som är kvar i mitten krymper och blir en vit dvärg. Den är bara ungefär lika stor som jorden, men mycket tät och het.",
-   "Sedan svalnar den vita dvärgen långsamt under många miljarder år. Kol och syre som har bildats i solen blir kvar i den. Redan i dag blåser solvinden ut lite av solens gas i rymden. – Men det händer väl inte förrän jag är gammal? frågar Emil. Naoko skrattar. – Långt efter det, säger hon."
+   "Astronomer delar in stjärnorna i spektralklasser efter deras spektrum och temperatur. De hetaste stjärnorna, i klass O och B, lyser blåvitt. Sedan kommer klasserna A, F, G och K, och de svalaste stjärnorna, i klass M, lyser rött.",
+   "Solen är en gul dvärg i spektralklass G. Trots namnet är den inte liten, men den är mycket mindre än jättarna. De vanligaste stjärnorna i Vintergatan är röda dvärgar. De är små och svala och lyser så svagt att man inte kan se en enda av dem utan teleskop. Eftersom de använder sin energi långsamt, kan de lysa i tusentals miljarder år.",
+   "Hur en stjärna slutar sitt liv beror på hur stor massa den har. Om ungefär fem miljarder år har solen använt det mesta av vätet i sin kärna. Då sväller den och blir en röd jätte, som kanske blir så stor att den når fram till jordens bana. Till slut slungar den ut sina yttre skikt i rymden. Gasen bildar ett lysande skal, en planetarisk nebulosa. Kvar i mitten blir en vit dvärg, en liten och mycket tät stjärna som långsamt svalnar.",
+   "De största stjärnorna, superjättarna, har ett kortare liv och ett mycket häftigare slut. När bränslet tar slut, faller kärnan ihop på mindre än en sekund. Då blir det en supernova, en enorm explosion som kan lysa starkare än en hel galax i flera veckor.",
+   "Från explosionen går en kraftig chockvåg ut i rymden. Den sprider de grundämnen som har bildats i stjärnan, till exempel järn, och den kan trycka ihop gasmoln så att nya stjärnor föds."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur länge till har solen bränsle, enligt forskarna?",
+    "promptSv": "Vilken spektralklass har solen?",
     "options": [
-     "Ungefär hundra år",
-     "Ungefär en miljon år",
-     "Ungefär fem miljarder år",
-     "För alltid"
+     "M",
+     "O",
+     "G",
+     "B"
     ],
     "correctIndex": 2,
-    "explanationSv": "Forskarna förutsäger att solen har bränsle för ungefär fem miljarder år till.",
-    "explanationJa": "あと{約|やく}50{億年|おくねん}{分|ぶん}の{燃料|ねんりょう}があります。"
+    "explanationSv": "Solen är en gul dvärg i spektralklass G.",
+    "explanationJa": "{太陽|たいよう}はスペクトル{型|がた}Gの{黄色矮星|おうしょくわいせい}です。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför ser en röd jätte röd ut?",
-    "options": [
-     "Den är mycket het på ytan",
-     "Den är inte så het på ytan",
-     "Den är full av stoft",
-     "Den är mycket liten"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "En röd jätte är stor men inte så het på ytan. Därför ser den röd ut.",
-    "explanationJa": "{表面|ひょうめん}の{温度|おんど}がそれほど{高|たか}くないからです。"
+    "focus": "detail",
+    "statementSv": "Röda dvärgar är de vanligaste stjärnorna i Vintergatan.",
+    "correct": true,
+    "explanationSv": "De vanligaste stjärnorna i Vintergatan är röda dvärgar.",
+    "explanationJa": "{天|あま}の{川|がわ}{銀河|ぎんが}でもっとも{多|おお}い{星|ほし}は{赤色矮星|せきしょくわいせい}です。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
+    "focus": "usage",
     "promptSv": "Vad blir kvar i mitten när solen har slungat ut sina yttre skikt?",
     "options": [
-     "En röd dvärg",
-     "Ett gasmoln",
+     "En röd jätte",
+     "En superjätte",
      "En vit dvärg",
-     "En ny planet"
+     "En supernova"
     ],
     "correctIndex": 2,
-    "explanationSv": "Det som är kvar i mitten krymper och blir en vit dvärg.",
-    "explanationJa": "{白色矮星|はくしょくわいせい}が{残|のこ}ります。"
+    "explanationSv": "Kvar i mitten blir en vit dvärg, en liten och mycket tät stjärna som långsamt svalnar.",
+    "explanationJa": "{中心|ちゅうしん}には、ゆっくり{冷|ひ}えていく{小|ちい}さくてとても{密度|みつど}の{高|たか}い{白色矮星|はくしょくわいせい}が{残|のこ}ります。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "En vit dvärg är ungefär lika stor som jorden.",
-    "correct": true,
-    "explanationSv": "Den är bara ungefär lika stor som jorden, men mycket tät och het.",
-    "explanationJa": "{地球|ちきゅう}と{同|おな}じくらいの{大|おお}きさです。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q5",
     "focus": "inference",
-    "statementSv": "Emil kommer att se solen bli en röd jätte.",
+    "statementSv": "Solen kommer att sluta sitt liv som en supernova.",
     "correct": false,
-    "explanationSv": "– Långt efter det, säger hon.",
-    "explanationJa": "ずっと{先|さき}のことなので、エミルは{見|み}られません。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Solen har väte i kärnan för ungefär fem miljarder år till. Sedan blir den en röd jätte, och till slut en planetarisk nebulosa och en vit dvärg.",
-    "source": "NASA, ”Sun: Facts”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "explanationSv": "De största stjärnorna, superjättarna, har ett kortare liv och ett mycket häftigare slut.",
+    "explanationJa": "スーパーノヴァになるのは{超巨星|ちょうきょせい}のような{最大|さいだい}の{星|ほし}です。{太陽|たいよう}は{白色矮星|はくしょくわいせい}になります。"
    },
    {
-    "text": "Hur stor solen blir som röd jätte är osäkert. ”Kanske 200 gånger större” är en avrundad uppskattning av diametern.",
-    "source": "ESA; forskningsläget varierar",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Betelgeuse är en röd superjätte i Orion. Om den stod där solen står, skulle den nå längre ut än jordens bana.",
-    "source": "ESO",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "En superjätte lever bara några miljoner år.",
-    "source": "ESA",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "En vit dvärg är ungefär lika stor som jorden och består till stor del av kol och syre.",
-    "source": "NASA",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Namnet planetarisk nebulosa kommer från William Herschel på 1780-talet, då de runda molnen liknade planeter i små teleskop.",
-    "source": "Nationalencyklopedin, uppslaget ”planetarisk nebulosa”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "kind": "choice",
+    "id": "q5",
+    "focus": "detail",
+    "promptSv": "Vad kan chockvågen från en supernova göra?",
+    "options": [
+     "Göra solen till en röd jätte",
+     "Trycka ihop gasmoln så att nya stjärnor föds",
+     "Skapa en röd dvärg",
+     "Få kärnan att växa"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Den sprider de grundämnen som har bildats i stjärnan, till exempel järn, och den kan trycka ihop gasmoln så att nya stjärnor föds.",
+    "explanationJa": "{衝撃波|しょうげきは}はガス{雲|うん}を{押|お}し{縮|ちぢ}めて、{新|あたら}しい{星|ほし}を{生|う}み{出|だ}すことがあります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om solens framtid och om hur stjärnor åldras.",
+  "scenarioSv": "Ni pratar om stjärnornas liv och död.",
   "discussionPoints": [
-   "Har du någon gång tänkt på att solen inte lyser för alltid?",
-   "Hur skulle du förklara en röd jätte för ett barn?",
-   "Vilka frågor om rymden ställde du som barn?",
-   "Tycker du att det är skönt eller läskigt att tänka på så långa tider?"
+   "Vad tycker du om att solen en dag blir en röd jätte?",
+   "Har du sett en planetarisk nebulosa på en bild? Hur såg den ut?",
+   "Varför tror du att människor i alla tider har varit intresserade av stjärnorna?",
+   "Vilka stjärnor har namn på japanska?"
   ]
  },
  "standard": 2

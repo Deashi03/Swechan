@@ -1,39 +1,25 @@
 {
  "id": "m.felsoka-bilens-funktioner",
- "contentVersion": 8,
- "updatedAt": "2026-12-13",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-17",
  "titleSv": "Felsöka bilens funktioner",
- "titleJa": "{車|くるま}の{故障|こしょう}の{原因|げんいん}を{調|しら}べる",
- "descriptionSv": "Du lär dig beskriva ljud, lampor och lukter som visar att något är fel på bilen, förstå hur verkstaden felsöker och vad som händer vid besiktningen, och du kan hantera ett underkänt besiktningsprotokoll.",
- "descriptionJa": "{車|くるま}の{不具合|ふぐあい}を{示|しめ}す{音|おと}、ランプ、においを{説明|せつめい}し、{整備工場|せいびこうじょう}がどのように{原因|げんいん}を{調|しら}べるか、{車検|しゃけん}で{何|なに}が{行|おこな}われるかを{学|まな}びます。{不合格|ふごうかく}になった{検査記録|けんさきろく}に{対応|たいおう}できるようになります。",
+ "titleJa": "{車|くるま}の{故障|こしょう}を{探|さが}す",
+ "descriptionSv": "Lär dig beskriva ljud och tecken på fel i en bil, berätta hur man hittar orsaken och förklara hur besiktning och körförbud fungerar i Sverige.",
+ "descriptionJa": "{車|くるま}の{音|おと}や{故障|こしょう}のしるしを{説明|せつめい}し、{原因|げんいん}の{見|み}つけ{方|かた}を{話|はな}し、スウェーデンの{車検|しゃけん}と{運行禁止|うんこうきんし}のしくみを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A06-T01",
  "tags": [
-  "bilar",
-  "teknik",
   "fordon"
  ],
  "level": "B2",
  "prerequisites": [
-  "m.avgassystem"
+  "m.bilens-avgaser-och-miljon"
  ],
  "related": [],
- "recommendedOrder": 4217,
+ "recommendedOrder": 4210.613,
  "words": [
   {
-   "senseId": "s.varningslampa.1",
-   "active": true
-  },
-  {
-   "senseId": "s.felsöka.1",
-   "active": true
-  },
-  {
-   "senseId": "s.felkod.1",
-   "active": true
-  },
-  {
    "senseId": "s.felkodsläsare.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.missljud.1",
@@ -56,32 +42,12 @@
    "active": true
   },
   {
-   "senseId": "s.lukta-bränt.1",
-   "active": false
-  },
-  {
    "senseId": "s.provköra.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kostnadsförslag.1",
-   "active": true
-  },
-  {
-   "senseId": "s.åtgärda.1",
-   "active": true
-  },
-  {
-   "senseId": "s.besiktning.1",
    "active": true
   },
   {
    "senseId": "s.besikta.1",
    "active": true
-  },
-  {
-   "senseId": "s.anmärkning.1",
-   "active": false
   },
   {
    "senseId": "s.ombesiktning.1",
@@ -93,101 +59,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Underkänd på besiktningen",
+  "titleSv": "När bilen säger ifrån",
   "paragraphs": [
-   "Kenji ska besikta sin bil i Linköping. På väg till besiktningen tänds en gul varningslampa på instrumentbrädan. Motorn hackar lite när han kör uppför en backe, men han hinner fram.",
-   "Besiktningsteknikern kontrollerar bilen i en halvtimme. Sedan får Kenji ett protokoll. Bilen är underkänd. Det finns tre anmärkningar: ett trasigt bromsljus, ett hål i avgassystemet och varningslampan. – Du måste laga felen och komma tillbaka på ombesiktning inom en månad, säger teknikern. Annars kan bilen få körförbud.",
-   "Kenji kör direkt till sin verkstad. Mekanikern Sofia kopplar in en felkodsläsare under ratten. – Felkoden visar att ett tändstift inte fungerar, säger hon. Det är därför motorn hackar. Hon frågar om bilen har haft några andra missljud.",
-   "– Ja, säger Kenji. Det skramlar under bilen, och ibland tjuter det när jag startar. Förra veckan tyckte jag också att det knackade lite från motorn. – Vi ska felsöka ordentligt, säger Sofia. Om det luktar bränt eller knackar mycket ska du stanna direkt.",
-   "Sofia provkör bilen och ger Kenji ett kostnadsförslag. Han tycker att det är dyrt, men han säger ja. Två dagar senare har verkstaden åtgärdat alla fel. På ombesiktningen blir bilen godkänd, och Kenji kör hem nöjd."
+   "En bil som går sönder visar det ofta innan den stannar. Ett missljud, en lampa som lyser eller en motor som går ojämnt är tecken på att något är fel. Att felsöka betyder att man försöker hitta orsaken steg för steg, i stället för att gissa och byta delar.",
+   "Ljuden säger mycket. Om det skramlar under bilen sitter oftast något löst, till exempel avgasröret eller en plåt. Om det tjuter när man startar bilen eller svänger kan en rem vara sliten. Om det knackar inifrån motorn är det allvarligare: det kan bero på för lite olja eller slitna delar, och då ska man inte köra långt.",
+   "Om motorn hackar tappar bilen fart en kort stund och går sedan igen. Det händer ofta när det är kallt ute. I moderna bilar sparar datorn en felkod när något sådant händer. Med en felkodsläsare, som man kopplar in under ratten, kan verkstaden eller man själv läsa koden och få veta ungefär var felet finns.",
+   "När felet är lagat ska man provköra bilen. Man kör en sträcka på olika vägar och lyssnar efter samma ljud. Först när bilen går som den ska vet man att felet verkligen är borta.",
+   "I Sverige måste man besikta personbilar regelbundet. Om teknikern hittar fel som måste lagas blir bilen underkänd, och då behövs en ombesiktning inom en viss tid. Om felen är farliga, eller om man har glömt att besikta bilen i tid, kan bilen få körförbud. Då får man bara köra kortaste vägen till en verkstad eller till besiktningen."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad tänds på instrumentbrädan?",
+    "promptSv": "Vad kan det betyda om det skramlar under bilen?",
     "options": [
-     "Helljuset",
-     "En gul varningslampa",
-     "Sätesvärmen",
-     "Ett grönt ljus"
+     "Att motorn har för lite olja",
+     "Att bilen har körförbud",
+     "Att något sitter löst",
+     "Att remmen är ny"
     ],
-    "correctIndex": 1,
-    "explanationSv": "På väg till besiktningen tänds en gul varningslampa på instrumentbrädan.",
-    "explanationJa": "{計器盤|けいきばん}に{黄色|きいろ}い{警告灯|けいこくとう}がつきます。"
+    "correctIndex": 2,
+    "explanationSv": "Om det skramlar under bilen sitter oftast något löst, till exempel avgasröret eller en plåt.",
+    "explanationJa": "{車|くるま}の{下|した}でガタガタ{音|おと}がするときは、たいてい{何|なに}かが{緩|ゆる}んでいます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Hur många anmärkningar får bilen?",
-    "options": [
-     "En",
-     "Fem",
-     "Ingen",
-     "Tre"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Det finns tre anmärkningar …",
-    "explanationJa": "{指摘|してき}は{三|みっ}つありました。"
+    "statementSv": "Man kopplar in en felkodsläsare under ratten.",
+    "correct": true,
+    "explanationSv": "Med en felkodsläsare, som man kopplar in under ratten, kan verkstaden eller man själv läsa koden och få veta ungefär var felet finns.",
+    "explanationJa": "{故障診断機|こしょうしんだんき}はハンドルの{下|した}につなぎます。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför hackar motorn?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar i meningen ”Bilen blev underkänd och måste på … inom en månad”?",
     "options": [
-     "Det finns för mycket bensin",
-     "Däcken är för hårda",
-     "Ett tändstift fungerar inte",
-     "Bromsarna är slitna"
+     "körförbud",
+     "felkodsläsare",
+     "ombesiktning",
+     "missljud"
     ],
     "correctIndex": 2,
-    "explanationSv": "– Felkoden visar att ett tändstift inte fungerar, säger hon. Det är därför motorn hackar.",
-    "explanationJa": "{点火|てんか}プラグの{一|ひと}つが{働|はたら}いていないからです。"
+    "explanationSv": "Om teknikern hittar fel som måste lagas blir bilen underkänd, och då behövs en ombesiktning inom en viss tid.",
+    "explanationJa": "{不合格|ふごうかく}になった{車|くるま}は、{決|き}められた{期間|きかん}の{中|なか}で{再検査|さいけんさ}を{受|う}けます。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Sofia läser felkoden med en felkodsläsare.",
-    "correct": true,
-    "explanationSv": "Mekanikern Sofia kopplar in en felkodsläsare under ratten.",
-    "explanationJa": "ソフィアは{故障診断機|こしょうしんだんき}でエラーコードを{読|よ}みます。"
+    "focus": "inference",
+    "statementSv": "Det är lika allvarligt när det knackar i motorn som när det skramlar under bilen.",
+    "correct": false,
+    "explanationSv": "Om det knackar inifrån motorn är det allvarligare: det kan bero på för lite olja eller slitna delar, och då ska man inte köra långt.",
+    "explanationJa": "エンジンの{中|なか}からカンカン{音|おと}がするほうが{深刻|しんこく}です。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Kenji tyckte att reparationen var billig.",
-    "correct": false,
-    "explanationSv": "Han tycker att det är dyrt, men han säger ja.",
-    "explanationJa": "ケンジは{高|たか}いと{思|おも}いましたが、{修理|しゅうり}を{頼|たの}みました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "En personbil ska besiktas första gången senast tre år efter att den togs i trafik, sedan efter två år och därefter ungefär varje år (3-2-1-regeln).",
-    "source": "Transportstyrelsen, regler för kontrollbesiktning av personbil",
-    "checked": "2026-11-23",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Om en bil blir underkänd ska felen åtgärdas och bilen ombesiktas inom en månad; annars, eller om felen är farliga, kan bilen få körförbud.",
-    "source": "Transportstyrelsen, information om underkänd besiktning och körförbud",
-    "checked": "2026-11-23",
-    "recheck": "årligen"
+    "promptSv": "Varför ska man provköra bilen efter en reparation?",
+    "options": [
+     "För att få en ny felkod",
+     "För att se att felet verkligen är borta",
+     "För att slippa besiktningen",
+     "För att motorn ska hacka"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Först när bilen går som den ska vet man att felet verkligen är borta.",
+    "explanationJa": "{車|くるま}がちゃんと{走|はし}って{初|はじ}めて、{故障|こしょう}が{本当|ほんとう}に{直|なお}ったとわかります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om bilbesiktning och om att hitta fel på saker.",
+  "scenarioSv": "Ni pratar om bilar som går sönder och om besiktning.",
   "discussionPoints": [
-   "Finns det något som liknar bilbesiktningen i Japan? Hur fungerar det?",
-   "Vad gör du om en varningslampa tänds när du kör?",
-   "Har du hört ett konstigt missljud från en bil, en cykel eller en maskin? Vad var det?",
-   "Lagar du helst saker själv, eller lämnar du dem till en verkstad?"
+   "Har du hört ett konstigt ljud från en bil eller en maskin? Vad gjorde du?",
+   "Skulle du försöka laga en bil själv? Varför eller varför inte?",
+   "Hur fungerar besiktning av bilar i Japan?",
+   "Tycker du att bilar ska kontrolleras ofta? Varför?"
   ]
  },
  "standard": 2

@@ -1,7 +1,7 @@
 {
  "id": "m.packningslista",
- "contentVersion": 6,
- "updatedAt": "2026-12-13",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-17",
  "titleSv": "Packningslista",
  "titleJa": "{持|も}ち{物|もの}リスト",
  "descriptionSv": "Hur man planerar vad som ska med på en resa och packar smart. Du lär dig skriva och följa en packningslista, tala om bagage och regler på flyget, och berätta vad du har glömt.",
@@ -14,37 +14,13 @@
  ],
  "level": "B1",
  "prerequisites": [
-  "m.jamfora-boenden"
+  "m.kajakpaddling"
  ],
  "related": [],
- "recommendedOrder": 4844,
+ "recommendedOrder": 4810.618,
  "words": [
   {
-   "senseId": "s.packningslista.1",
-   "active": true
-  },
-  {
-   "senseId": "s.packa.1",
-   "active": true
-  },
-  {
-   "senseId": "s.resa-lätt.1",
-   "active": true
-  },
-  {
-   "senseId": "s.resväska.1",
-   "active": true
-  },
-  {
-   "senseId": "s.handbagage.1",
-   "active": true
-  },
-  {
    "senseId": "s.incheckat-bagage.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ombyte.1",
    "active": true
   },
   {
@@ -56,23 +32,7 @@
    "active": true
   },
   {
-   "senseId": "s.öronpropp.1",
-   "active": true
-  },
-  {
    "senseId": "s.toalettartikel.1",
-   "active": true
-  },
-  {
-   "senseId": "s.necessär.1",
-   "active": true
-  },
-  {
-   "senseId": "s.laddare.1",
-   "active": true
-  },
-  {
-   "senseId": "s.adapter.1",
    "active": true
   },
   {
@@ -80,11 +40,23 @@
    "active": true
   },
   {
-   "senseId": "s.bocka-av.1",
+   "senseId": "s.resrutt.1",
    "active": true
   },
   {
-   "senseId": "s.glömma-kvar.1",
+   "senseId": "s.stopp.2",
+   "active": true
+  },
+  {
+   "senseId": "s.tidsmarginal.1",
+   "active": true
+  },
+  {
+   "senseId": "s.mellanlandning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.rundresa.1",
    "active": true
   }
  ],
@@ -92,9 +64,10 @@
   "titleSv": "Vad ska med?",
   "paragraphs": [
    "Kvällen före resan skriver Sara en packningslista. Hon och Kenji vill resa lätt, så de tar bara med var sin liten resväska som handbagage. Då slipper de betala för incheckat bagage på flyget hem.",
-   "På listan står kläder för två veckor och ett ombyte i ryggsäcken. Sara packar en baddräkt, eftersom de vill bada i en sjö utanför Wien. Kenji packar en resekudde och öronproppar till tåget och vandrarhemmet.",
+   "Det blir en rundresa i Europa. Resrutten går med tåg från Stockholm till Berlin och Wien, och sedan flyger de hem med en mellanlandning i Helsingfors. Kenji har planerat en tidsmarginal på två timmar vid varje byte, ifall det blir stopp någonstans.",
+   "På listan står kläder för två veckor och extra kläder i ryggsäcken. Sara packar en baddräkt, eftersom de vill bada i en sjö utanför Wien. Kenji packar en resekudde och öronproppar till tåget och till rummen där de ska sova.",
    "Sara lägger toalettartiklarna i en necessär. – Kom ihåg att det finns regler för vätskor i handbagaget, säger Kenji. Reglerna kan skilja sig mellan flygplatser och länder, så det är bäst att kolla innan.",
-   "Kenji lägger ner laddaren och en adapter, om uttagen skulle se annorlunda ut någonstans. Sedan väger de väskorna. Flygbolaget bestämmer hur stort och tungt handbagaget får vara, och de vill inte gå över viktgränsen.",
+   "Kenji lägger ner laddaren. Sedan väger de väskorna. Flygbolaget bestämmer hur stort och tungt handbagaget får vara, och de vill inte gå över viktgränsen.",
    "Till sist går Sara igenom listan och bockar av sak för sak. – Nu kan vi inte glömma något, säger hon glatt. Men nästa morgon, när de redan står i tunnelbanan, ser Kenji att han har glömt kvar resekudden i sängen."
   ],
   "questions": [
@@ -119,7 +92,7 @@
     "focus": "cause",
     "promptSv": "Varför packar Sara en baddräkt?",
     "options": [
-     "Vandrarhemmet har en bastu",
+     "Hotellet har en bastu",
      "De vill bada i en sjö utanför Wien",
      "Hon ska simma på en kurs",
      "Hon ska bada i havet"
@@ -131,17 +104,17 @@
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Var lägger Sara toalettartiklarna?",
+    "focus": "usage",
+    "promptSv": "Varför har Kenji planerat en tidsmarginal vid varje byte?",
     "options": [
-     "I Kenjis ryggsäck",
-     "I resekudden",
-     "I en stor resväska",
-     "I en necessär"
+     "Så att de kan äta lunch i lugn och ro",
+     "Så att biljetterna blir billigare",
+     "Så att de hinner med nästa resa även om något blir försenat",
+     "Så att de kan sova längre på morgonen"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Sara lägger toalettartiklarna i en necessär.",
-    "explanationJa": "{洗面用具|せんめんようぐ}はポーチに{入|い}れます。"
+    "correctIndex": 2,
+    "explanationSv": "Kenji har planerat en tidsmarginal på två timmar vid varje byte, ifall det blir stopp någonstans.",
+    "explanationJa": "{何|なに}かで{遅|おく}れても{次|つぎ}に{間|ま}に{合|あ}うように、{乗|の}り{換|か}えのたびに2{時間|じかん}の{余裕|よゆう}をとっています。"
    },
    {
     "kind": "truefalse",
@@ -160,20 +133,6 @@
     "correct": true,
     "explanationSv": "ser Kenji att han har glömt kvar resekudden i sängen.",
     "explanationJa": "ケンジはネックピローをベッドに{置|お}き{忘|わす}れました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Hur mycket bagage man får ha med sig ombord bestäms av det flygbolag man reser med.",
-    "source": "Transportstyrelsen, Mått och vikt för bagage",
-    "checked": "2026-11-29",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Reglerna för vätskor i handbagaget kan skilja sig mellan flygplatser och länder; kontrollera med flygplatsen före resan.",
-    "source": "Transportstyrelsen, Vätskor i handbagaget",
-    "checked": "2026-11-29",
-    "recheck": "årligen"
    }
   ]
  },

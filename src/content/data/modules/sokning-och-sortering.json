@@ -1,31 +1,31 @@
 {
  "id": "m.sokning-och-sortering",
- "contentVersion": 8,
- "updatedAt": "2026-12-13",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-17",
  "titleSv": "Sökning och sortering",
  "titleJa": "{検索|けんさく}と{並|なら}べ{替|か}え",
- "descriptionSv": "Hur man söker och sorterar i appar och program: hur man får fram rätt träffar, hur resultat ordnas efter relevans, pris eller datum, och hur man berättar var något hamnar i en lista.",
- "descriptionJa": "アプリやプログラムで{検索|けんさく}したり{並|なら}べ{替|か}えたりする{方法|ほうほう}を{学|まな}びます。{正|ただ}しい{検索結果|けんさくけっか}の{出|だ}し{方|かた}、{結果|けっか}を{関連度|かんれんど}、{値段|ねだん}、{日付|ひづけ}で{並|なら}べる{方法|ほうほう}、そしてリストのどこに{何|なに}が{来|く}るかの{言|い}い{方|かた}を{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur en sökning fungerar: hur uppgifter blir sökbara, hur träffar sorteras och vad en sökhistorik är.",
+ "descriptionJa": "{検索|けんさく}のしくみを{説明|せつめい}できるようになります。{情報|じょうほう}がどう{検索|けんさく}できるようになるか、{検索結果|けんさくけっか}がどう{並|なら}べられるか、{検索履歴|けんさくりれき}とは{何|なに}かを{学|まな}びます。",
  "categoryId": "R07-A02-T04",
  "tags": [
-  "programmering",
   "teknik",
-  "datorer"
+  "it",
+  "programmering"
  ],
  "level": "B1",
  "prerequisites": [
   "m.datastrukturer"
  ],
  "related": [],
- "recommendedOrder": 3842,
+ "recommendedOrder": 3810.5137,
  "words": [
   {
-   "senseId": "s.sökord.1",
+   "senseId": "s.länka.2",
    "active": true
   },
   {
-   "senseId": "s.sökfält.1",
-   "active": false
+   "senseId": "s.strukturera.1",
+   "active": true
   },
   {
    "senseId": "s.söka-igenom.1",
@@ -36,19 +36,11 @@
    "active": true
   },
   {
-   "senseId": "s.sökresultat.1",
-   "active": true
-  },
-  {
    "senseId": "s.sökbar.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.relevans.1",
-   "active": true
-  },
-  {
-   "senseId": "s.filtrera.1",
    "active": true
   },
   {
@@ -56,20 +48,8 @@
    "active": true
   },
   {
-   "senseId": "s.i-stigande-ordning.1",
-   "active": false
-  },
-  {
-   "senseId": "s.i-fallande-ordning.1",
-   "active": false
-  },
-  {
    "senseId": "s.i-omvänd-ordning.1",
    "active": true
-  },
-  {
-   "senseId": "s.kronologisk.1",
-   "active": false
   },
   {
    "senseId": "s.hamna.2",
@@ -78,84 +58,80 @@
   {
    "senseId": "s.sökhistorik.1",
    "active": true
-  },
-  {
-   "senseId": "s.byta-plats.1",
-   "active": false
   }
  ],
  "reading": {
-  "titleSv": "En begagnad cykel",
+  "titleSv": "Hur en sökning fungerar",
   "paragraphs": [
-   "Omar letar efter en begagnad cykel i en app där man köper och säljer saker. Han skriver sökordet ”cykel” i sökfältet. Appen söker igenom flera tusen annonser och visar att det finns 2 300 träffar.",
-   "– Det är för många sökresultat, säger han till sin kollega Emma. Hon arbetar som programmerare och vet hur appen fungerar. – Först visas annonserna efter relevans. Appen gissar vad som passar dig bäst. Men du kan filtrera och bara visa cyklar i din stad.",
-   "Omar väljer att sortera efter pris, i stigande ordning. Då hamnar den billigaste cykeln först. Sedan provar han i fallande ordning, och de dyraste cyklarna hamnar först. – Kan man se de nyaste annonserna först? frågar han. – Ja, välj datum. Annars visas de i kronologisk ordning, med den äldsta först. Nu visas de i omvänd ordning, säger Emma.",
-   "Emma berättar att appen sorterar med en algoritm. Den jämför två annonser i taget och låter dem byta plats om de står i fel ordning. – Det går fort, eftersom alla annonser är sökbara i en stor databas.",
-   "På kvällen öppnar Omar appen igen. Hans sökhistorik visar alla sökningar från dagen. Han klickar på den sista sökningen och hittar en röd cykel för 900 kronor. Nästa dag köper han den."
+   "När du skriver ett sökord i en app eller på nätet vill du få svar på en gång. För att det ska gå snabbt måste uppgifterna vara sökbara. Det betyder att någon har strukturerat dem i förväg, till exempel i en databas där varje uppgift har sin bestämda plats.",
+   "Appen söker igenom databasen och letar efter allt som stämmer med ditt sökord. Varje sak som stämmer kallas en träff. Ibland får man bara några få träffar, ibland flera tusen.",
+   "Därför måste träffarna sorteras. Oftast sorterar appen efter relevans, alltså hur väl varje träff passar det du söker efter. Det som passar bäst hamnar först. Du kan också välja att sortera efter pris eller datum. Om du vill se de nyaste sakerna först kan du visa listan i omvänd ordning.",
+   "I många databaser är uppgifterna länkade till varandra. En kund i en butik på nätet kan vara länkad till alla sina beställningar. Då räcker det att hitta kunden för att se allt som kunden har köpt.",
+   "De flesta appar sparar också en sökhistorik, en lista över det du har sökt efter tidigare. Den gör det lätt att hitta tillbaka till något, men den visar också mycket om dig. Därför kan det vara klokt att rensa sökhistoriken ibland, särskilt på en dator som flera personer använder."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur många träffar får Omar först?",
+    "promptSv": "Vad kallas varje sak som stämmer med sökordet?",
     "options": [
-     "2 300",
-     "900",
-     "23",
-     "230"
+     "En relevans",
+     "En träff",
+     "En sökhistorik",
+     "En beställning"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Appen söker igenom flera tusen annonser och visar att det finns 2 300 träffar.",
-    "explanationJa": "2 300{件|けん}の{検索結果|けんさくけっか}が{表示|ひょうじ}されます。"
+    "correctIndex": 1,
+    "explanationSv": "Varje sak som stämmer kallas en träff.",
+    "explanationJa": "{検索語|けんさくご}に{合|あ}うものを「träff（ヒット）」と{呼|よ}びます。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "usage",
-    "promptSv": "Vad händer när Omar sorterar efter pris i stigande ordning?",
+    "promptSv": "Vilket ord passar? ”Jag vill se de dyraste först. Kan du sortera listan ___?”",
     "options": [
-     "Den dyraste cykeln hamnar först",
-     "Den billigaste cykeln hamnar först",
-     "De nyaste annonserna hamnar först",
-     "Bara cyklar i hans stad visas"
+     "i sökhistoriken",
+     "efter en träff",
+     "med en länk",
+     "i omvänd ordning"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Omar väljer att sortera efter pris, i stigande ordning. Då hamnar den billigaste cykeln först.",
-    "explanationJa": "{一番|いちばん}{安|やす}い{自転車|じてんしゃ}が{最初|さいしょ}に{来|き}ます。"
+    "correctIndex": 3,
+    "explanationSv": "Om du vill se de nyaste sakerna först kan du visa listan i omvänd ordning.",
+    "explanationJa": "{順番|じゅんばん}を{反対|はんたい}にしたいときは「i omvänd ordning」と{言|い}います。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför visar appen annonserna efter relevans först?",
-    "options": [
-     "Den gissar vad som passar Omar bäst",
-     "De billigaste annonserna kommer först",
-     "Emma har bestämt det",
-     "Omar har filtrerat"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "– Först visas annonserna efter relevans. Appen gissar vad som passar dig bäst.",
-    "explanationJa": "アプリがオマルに{一番|いちばん}{合|あ}うものを{推測|すいそく}するからです。"
+    "focus": "detail",
+    "statementSv": "När appen sorterar efter relevans hamnar det billigaste först.",
+    "correct": false,
+    "explanationSv": "Det som passar bäst hamnar först.",
+    "explanationJa": "{関連度順|かんれんどじゅん}では、{一番|いちばん}{合|あ}うものが{最初|さいしょ}に{来|き}ます。{安|やす}いものとは{限|かぎ}りません。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Algoritmen låter två annonser byta plats om de står i fel ordning.",
+    "focus": "inference",
+    "statementSv": "Om kunden är länkad till sina beställningar behöver man inte söka efter varje beställning för sig.",
     "correct": true,
-    "explanationSv": "Den jämför två annonser i taget och låter dem byta plats om de står i fel ordning.",
-    "explanationJa": "{二|ふた}つの{広告|こうこく}を{比|くら}べて、{順番|じゅんばん}が{違|ちが}えば{入|い}れ{替|か}えます。"
+    "explanationSv": "Då räcker det att hitta kunden för att se allt som kunden har köpt.",
+    "explanationJa": "{客|きゃく}を{見|み}つければ、その{人|ひと}が{買|か}ったものが{全部|ぜんぶ}わかります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Omar måste skriva sökordet en gång till på kvällen.",
-    "correct": false,
-    "explanationSv": "Hans sökhistorik visar alla sökningar från dagen. Han klickar på den sista sökningen …",
-    "explanationJa": "{検索履歴|けんさくりれき}から{最後|さいご}の{検索|けんさく}をクリックするだけです。"
+    "promptSv": "Varför kan det vara bra att rensa sökhistoriken?",
+    "options": [
+     "Appen blir sökbar",
+     "Träffarna sorteras efter pris",
+     "Databasen blir större",
+     "Den visar mycket om den som har sökt"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Den gör det lätt att hitta tillbaka till något, men den visar också mycket om dig.",
+    "explanationJa": "{検索履歴|けんさくりれき}からは、その{人|ひと}について{多|おお}くのことがわかってしまうからです。"
    }
   ]
  },
@@ -165,7 +141,7 @@
    "Vad söker du oftast efter på nätet eller i appar?",
    "Sorterar du hellre efter pris, relevans eller datum när du handlar på nätet? Varför?",
    "Brukar du titta i din sökhistorik eller rensa den?",
-   "Har du någon gång hamnat på en helt annan sida än du tänkt dig när du sökt?"
+   "Hur strukturerar du dina egna dokument och bilder?"
   ]
  },
  "standard": 2

@@ -1,28 +1,24 @@
 {
- "standard": 2,
  "id": "m.misslyckanden-och-larande",
- "contentVersion": 5,
- "updatedAt": "2026-12-03",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-17",
  "titleSv": "Misslyckanden och lärande",
  "titleJa": "{失敗|しっぱい}と{学|まな}び",
- "descriptionSv": "Lär dig prata om misslyckanden och motgångar, och om hur man lär sig av sina misstag och växer av dem.",
- "descriptionJa": "{失敗|しっぱい}や{逆境|ぎゃっきょう}について、また{間違|まちが}いから{学|まな}び、それによって{成長|せいちょう}する{方法|ほうほう}について{話|はな}せるようになります。",
+ "descriptionSv": "Lär dig prata om när något går dåligt, hur det känns och vad man kan lära sig av det.",
+ "descriptionJa": "うまくいかなかったときのことや、そのときの{気持|きも}ち、そこから{何|なに}を{学|まな}べるかについて{話|はな}せるようになります。",
  "categoryId": "R02-A03-T06",
  "tags": [
-  "motivation",
-  "lärande"
+  "lärande",
+  "känslor",
+  "studier"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
-  "m.inre-och-yttre-motivation"
+  "m.lara-sig-av-misstag-och-halla-ut"
  ],
  "related": [],
- "recommendedOrder": 956,
+ "recommendedOrder": 900.5222,
  "words": [
-  {
-   "senseId": "s.misslyckas.1",
-   "active": true
-  },
   {
    "senseId": "s.misslyckande.1",
    "active": true
@@ -48,10 +44,6 @@
    "active": true
   },
   {
-   "senseId": "s.erfarenhet.1",
-   "active": true
-  },
-  {
    "senseId": "s.lärorik.1",
    "active": true
   },
@@ -64,30 +56,18 @@
    "active": true
   },
   {
-   "senseId": "s.dra-lärdom-av.1",
-   "active": true
-  },
-  {
-   "senseId": "s.lärdom.1",
-   "active": true
-  },
-  {
-   "senseId": "s.färdighet.1",
-   "active": true
-  },
-  {
-   "senseId": "s.växa-som-människa.1",
+   "senseId": "s.sjunka-genom-jorden.1",
    "active": true
   }
  ],
  "reading": {
   "titleSv": "Ett misslyckat prov",
   "paragraphs": [
-   "Kenji har skrivit sitt första stora prov på universitetet. Han har pluggat mycket, men han misslyckas. Det är ett stort nederlag för honom.",
+   "Kenji har skrivit sitt första stora prov på universitetet. Han har pluggat mycket, men det går inte bra. Det är ett stort nederlag för honom. När han ser resultatet vill han sjunka genom jorden.",
    "Han ringer Aiko och är mycket ledsen. – Det är mitt första misslyckande, säger han. Jag har aldrig klarat mig så dåligt förut.",
-   "Aiko säger att ett felsteg inte betyder att han är dålig. – Man måste våga misslyckas. Varje försök gör dig bättre. Du får göra om provet i juni.",
+   "Aiko säger att ett felsteg inte betyder att han är dålig. – Man måste våga misslyckas. Varje försök gör dig bättre. Och du får göra om provet i juni.",
    "Hon berättar om sin egen erfarenhet. När hon kom till Sverige gjorde hon många fel. – Det var lärorikt, säger hon. Jag fick betala läropengar. Hon säger att man ibland måste lära sig den hårda vägen.",
-   "Kenji tänker efter. Han vill dra lärdom av provet. Hans viktigaste lärdom är att han behöver öva mer på att skriva, inte bara läsa. Han förstår att nya färdigheter tar tid och att man kan växa som människa av motgångar."
+   "Kenji tänker efter. Han vill dra lärdom av provet. Hans viktigaste lärdom är att han behöver öva mer på att skriva, inte bara läsa. Han förstår att nya färdigheter tar tid."
   ],
   "questions": [
    {
@@ -99,20 +79,20 @@
      "Han klarar det",
      "Han kommer för sent",
      "Han är sjuk",
-     "Han misslyckas"
+     "Det går inte bra"
     ],
     "correctIndex": 3,
-    "explanationSv": "Han har pluggat mycket, men han misslyckas.",
-    "explanationJa": "{失敗|しっぱい}します。"
+    "explanationSv": "Han har pluggat mycket, men det går inte bra.",
+    "explanationJa": "たくさん{勉強|べんきょう}しましたが、うまくいきませんでした。"
    },
    {
     "kind": "truefalse",
     "id": "q2",
-    "focus": "detail",
+    "focus": "inference",
     "statementSv": "Kenji har misslyckats många gånger förut.",
     "correct": false,
-    "explanationSv": "– Det är mitt första misslyckande …",
-    "explanationJa": "{初|はじ}めての{失敗|しっぱい}です。"
+    "explanationSv": "– Det är mitt första misslyckande, säger han.",
+    "explanationJa": "ケンジにとって、これが{初|はじ}めての{失敗|しっぱい}です。"
    },
    {
     "kind": "choice",
@@ -126,42 +106,49 @@
      "Aldrig"
     ],
     "correctIndex": 2,
-    "explanationSv": "Du får göra om provet i juni.",
-    "explanationJa": "6{月|がつ}です。"
+    "explanationSv": "Och du får göra om provet i juni.",
+    "explanationJa": "6{月|がつ}に{試験|しけん}をやり{直|なお}せます。"
    },
    {
     "kind": "choice",
     "id": "q4",
+    "focus": "usage",
+    "promptSv": "Vad menar Aiko med att hon fick betala läropengar?",
+    "options": [
+     "Hon betalade för en kurs i svenska",
+     "Hon fick pengar av skolan",
+     "Hon förlorade något när hon lärde sig genom att göra fel",
+     "Hon lånade pengar av en vän"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Jag fick betala läropengar.",
+    "explanationJa": "「betala läropengar」は、{失敗|しっぱい}して{何|なに}かを{失|うしな}い、そこから{学|まな}ぶという{意味|いみ}です。"
+   },
+   {
+    "kind": "choice",
+    "id": "q5",
     "focus": "detail",
     "promptSv": "Vad är Kenjis viktigaste lärdom?",
     "options": [
-     "Att han behöver öva mer på att skriva",
      "Att han ska sluta plugga",
      "Att provet var orättvist",
-     "Att han ska byta utbildning"
+     "Att han ska byta utbildning",
+     "Att han behöver öva mer på att skriva"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Hans viktigaste lärdom är att han behöver öva mer på att skriva …",
-    "explanationJa": "もっと{書|か}く{練習|れんしゅう}をすることです。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q5",
-    "focus": "inference",
-    "statementSv": "Aiko tycker att man kan lära sig mycket av sina fel.",
-    "correct": true,
-    "explanationSv": "– Det var lärorikt, säger hon.",
-    "explanationJa": "{失敗|しっぱい}は{勉強|べんきょう}になると{思|おも}っています。"
+    "correctIndex": 3,
+    "explanationSv": "Hans viktigaste lärdom är att han behöver öva mer på att skriva, inte bara läsa.",
+    "explanationJa": "{読|よ}むだけでなく、{書|か}く{練習|れんしゅう}をもっとする{必要|ひつよう}があるということです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om misslyckanden och lärande.",
+  "scenarioSv": "Ni pratar om misslyckanden och om vad man kan lära sig av dem.",
   "discussionPoints": [
-   "Vilket misslyckande har du lärt dig mest av?",
+   "Berätta om ett misslyckande som blev lärorikt.",
    "Är det lätt för dig att våga misslyckas?",
-   "Har du fått betala läropengar någon gång?",
-   "Vilken färdighet vill du bli bättre på?"
+   "Har du någon gång fått betala läropengar?",
+   "När ville du sjunka genom jorden?"
   ]
- }
+ },
+ "standard": 2
 }

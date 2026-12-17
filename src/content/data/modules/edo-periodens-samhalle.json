@@ -1,7 +1,7 @@
 {
  "id": "m.edo-periodens-samhalle",
- "contentVersion": 15,
- "updatedAt": "2026-12-13",
+ "contentVersion": 16,
+ "updatedAt": "2026-12-17",
  "titleSv": "Edo-periodens samhälle",
  "titleJa": "{江戸時代|えどじだい}の{社会|しゃかい}",
  "descriptionSv": "Lär dig hur samhället fungerade i Japan under den långa fredstiden i Edoperioden. Du får veta hur ståndssamhället var ordnat, varför länsfurstarna reste till Edo, hur Japan stängde sina gränser och vilken kultur som växte fram i städerna.",
@@ -17,42 +17,22 @@
   "m.japans-samurajtid"
  ],
  "related": [],
- "recommendedOrder": 2414,
+ "recommendedOrder": 2400.6223999999997,
  "words": [
+  {
+   "senseId": "s.länsfurste.1",
+   "active": true
+  },
+  {
+   "senseId": "s.eldvapen.1",
+   "active": true
+  },
   {
    "senseId": "s.ståndssamhälle.1",
    "active": true
   },
   {
-   "senseId": "s.stånd.1",
-   "active": true
-  },
-  {
-   "senseId": "s.krigarklass.1",
-   "active": true
-  },
-  {
-   "senseId": "s.bonde.1",
-   "active": true
-  },
-  {
-   "senseId": "s.hantverkare.1",
-   "active": true
-  },
-  {
-   "senseId": "s.köpman.1",
-   "active": true
-  },
-  {
-   "senseId": "s.skatt.1",
-   "active": true
-  },
-  {
    "senseId": "s.fredstid.1",
-   "active": true
-  },
-  {
-   "senseId": "s.landsväg.1",
    "active": true
   },
   {
@@ -61,23 +41,15 @@
   },
   {
    "senseId": "s.borgstad.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.gisslan.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.förbud.1",
    "active": true
-  },
-  {
-   "senseId": "s.isolering.1",
-   "active": true
-  },
-  {
-   "senseId": "s.handelsstation.1",
-   "active": false
   },
   {
    "senseId": "s.träsnitt.1",
@@ -86,19 +58,15 @@
   {
    "senseId": "s.tempelskola.1",
    "active": true
-  },
-  {
-   "senseId": "s.läskunnig.1",
-   "active": true
   }
  ],
  "reading": {
   "titleSv": "Lång fred i Edo",
   "paragraphs": [
-   "År 1603 blev Tokugawa Ieyasu shogun, och shogunatet i Edo styrde Japan i mer än 250 år. Det var en lång fredstid utan stora krig. Edo, som i dag heter Tokyo, växte snabbt och hade på 1700-talet mer än en miljon invånare.",
+   "Under 1500-talet krigade länsfurstarna i Japan mot varandra. År 1543 kom de första eldvapnen till Japan med sjömän från Portugal, och snart användes de i stora slag. År 1603 blev Tokugawa Ieyasu shogun, och shogunatet i Edo styrde Japan i mer än 250 år. Det var en lång fredstid utan stora krig. Edo, som i dag heter Tokyo, växte snabbt och hade på 1700-talet mer än en miljon invånare.",
    "Japan var ett ståndssamhälle. Överst stod samurajerna, som var krigarklassen. Sedan kom bönderna, hantverkarna och köpmännen. Det var svårt att byta stånd. Bönderna betalade skatt i ris, och samurajerna fick sin lön i ris. I verkligheten blev många köpmän rika, medan många samurajer hade ont om pengar.",
    "Länsfurstarna måste bo vartannat år i Edo, och deras fruar och barn måste alltid bo kvar där, nästan som gisslan. När länsfurstarna reste mellan Edo och sina områden följde hundratals samurajer med. Därför fanns det många värdshus längs landsvägarna. Runt länsfurstarnas borgar växte borgstäder fram.",
-   "På 1600-talet stängde Japan nästan helt sina gränser. Kristendomen blev förbjuden, och förbudet var mycket strängt. Japaner fick inte resa utomlands. Av alla människor från Europa fick bara holländarna handla med Japan, och de fick bo på en liten handelsstation på ön Dejima i Nagasaki. Handeln med Kina och Korea fortsatte i mindre skala. Senare kallades den här politiken isolering, på japanska sakoku.",
+   "På 1600-talet stängde Japan nästan helt sina gränser. Kristendomen blev förbjuden, och förbudet var mycket strängt. Japaner fick inte resa utomlands. Av alla människor från Europa fick bara holländarna handla med Japan, och de fick bo på en liten handelsstation på ön Dejima i Nagasaki. Handeln med Kina och Korea fortsatte i mindre skala.",
    "I städerna växte en ny kultur fram bland köpmän och hantverkare. Man gick på teater, och färgglada träsnitt blev populära. Hokusais bild av en stor våg är ett känt träsnitt från den här tiden. Många barn gick i en tempelskola, och en stor del av befolkningen var läskunnig."
   ],
   "questions": [
@@ -115,7 +83,7 @@
     ],
     "correctIndex": 1,
     "explanationSv": "År 1603 blev Tokugawa Ieyasu shogun, och shogunatet i Edo styrde Japan i mer än 250 år.",
-    "explanationJa": "250{年|ねん}{以上|いじょう}です。"
+    "explanationJa": "{江戸幕府|えどばくふ}は250{年|ねん}{以上|いじょう}{日本|にほん}を{治|おさ}めました。"
    },
    {
     "kind": "choice",
@@ -135,7 +103,7 @@
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför fanns det många värdshus längs landsvägarna?",
     "options": [
      "Länsfurstarna reste ofta med många samurajer",
@@ -144,17 +112,17 @@
      "Japaner reste ofta utomlands"
     ],
     "correctIndex": 0,
-    "explanationSv": "När länsfurstarna reste mellan Edo och sina områden följde hundratals samurajer med. Därför fanns det många värdshus längs landsvägarna.",
+    "explanationSv": "När länsfurstarna reste mellan Edo och sina områden följde hundratals samurajer med.",
     "explanationJa": "{大名|だいみょう}が{大勢|おおぜい}の{武士|ぶし}を{連|つ}れて{旅|たび}をしたからです（{参勤交代|さんきんこうたい}）。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Holländare fick handla med Japan under Edoperioden.",
+    "focus": "usage",
+    "statementSv": "Förbudet mot kristendomen var mycket strängt.",
     "correct": true,
-    "explanationSv": "Av alla människor från Europa fick bara holländarna handla med Japan …",
-    "explanationJa": "オランダ{人|じん}は{出島|でじま}で{貿易|ぼうえき}ができました。"
+    "explanationSv": "Kristendomen blev förbjuden, och förbudet var mycket strängt.",
+    "explanationJa": "キリスト{教|きょう}は{禁止|きんし}され、その{禁止|きんし}はとても{厳|きび}しいものでした。"
    },
    {
     "kind": "truefalse",
@@ -163,45 +131,7 @@
     "statementSv": "Under Edoperioden kunde nästan ingen i Japan läsa.",
     "correct": false,
     "explanationSv": "Många barn gick i en tempelskola, och en stor del av befolkningen var läskunnig.",
-    "explanationJa": "{読|よ}み{書|か}きのできる{人|ひと}がたくさんいました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Edoperioden varade 1603–1868, när Tokugawashogunatet styrde från Edo (Tokyo). Edo hade på 1700-talet över en miljon invånare.",
-    "source": "Nationalencyklopedin, ”Edoperioden”; Nationalencyklopedin, ”Tokyo”",
-    "checked": "2026-12-09",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Den officiella ordningen hade fyra stånd (士農工商): samurajer, bönder, hantverkare och köpmän. Bönderna betalade skatt i ris och samurajerna fick lön i ris. I praktiken var gränserna mindre fasta.",
-    "source": "Nationalencyklopedin, ”Japan (historia)”",
-    "checked": "2026-12-09",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Sankin kotai (参勤交代) blev ett fast system 1635: daimyo bodde vartannat år i Edo, och deras hustrur och arvingar bodde kvar där hela tiden. Resorna gav upphov till värdshus och poststationer längs huvudvägarna, till exempel Tokaido.",
-    "source": "Nationalencyklopedin, ”sankin kotai”",
-    "checked": "2026-12-09",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Kristendomen förbjöds i hela Japan 1614. Portugiserna utvisades 1639 och holländarna flyttades till Dejima i Nagasaki 1641. Handeln med Kina, Korea, Ryukyu och ainu fortsatte. Ordet sakoku började användas först omkring 1801.",
-    "source": "Nationalencyklopedin, ”sakoku”",
-    "checked": "2026-12-09",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Träsnitt (浮世絵) blev populära i städerna, och Hokusais ”Den stora vågen vid Kanagawa” är från omkring 1831. Tempelskolor (寺子屋) gav många vanliga barn läs- och skrivkunskap.",
-    "source": "Nationalencyklopedin, ”ukiyo-e”; Nationalencyklopedin, ”Hokusai”",
-    "checked": "2026-12-09",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Kanazawa och Himeji är exempel på borgstäder (城下町).",
-    "source": "Nationalencyklopedin, ”Kanazawa”; UNESCO World Heritage Centre, ”Himeji-jo”",
-    "checked": "2026-12-09",
-    "recheck": "aldrig"
+    "explanationJa": "{寺子屋|てらこや}に{通|かよ}う{子|こ}どもが{多|おお}く、{読|よ}み{書|か}きのできる{人|ひと}がたくさんいました。"
    }
   ]
  },

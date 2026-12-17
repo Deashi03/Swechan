@@ -1,30 +1,29 @@
 {
  "id": "m.hogtalare-och-mikrofoner",
- "contentVersion": 7,
- "updatedAt": "2026-12-13",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-17",
  "titleSv": "Högtalare och mikrofoner",
  "titleJa": "スピーカーとマイク",
- "descriptionSv": "Hur man pratar om ljudutrustning: högtalare, mikrofoner och hörlurar, vanliga ljudproblem och hur man löser dem, och vad en ljudtekniker gör på en konferens eller en konsert.",
- "descriptionJa": "{音響機器|おんきょうきき}についての{話|はな}し{方|かた}：スピーカー、マイク、イヤホン・ヘッドホン、よくある{音|おと}のトラブルとその{直|なお}し{方|かた}、そして{会議|かいぎ}やコンサートで{音響|おんきょう}エンジニアが{何|なに}をするかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur ljud går från en mikrofon till en högtalare, vad som kan gå fel och hur man löser det.",
+ "descriptionJa": "{音|おと}がマイクからスピーカーまでどう{伝|つた}わるか、どんな{問題|もんだい}が{起|お}こりうるか、そしてそれをどう{解決|かいけつ}するかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A03-T02",
  "tags": [
-  "elektronik",
-  "ljud",
-  "teknik"
+  "teknik",
+  "ljud"
  ],
  "level": "B1",
  "prerequisites": [
   "m.skarmar-och-indikatorer"
  ],
  "related": [],
- "recommendedOrder": 3925,
+ "recommendedOrder": 3910.524,
  "words": [
   {
-   "senseId": "s.högtalare.1",
+   "senseId": "s.visare.2",
    "active": true
   },
   {
-   "senseId": "s.mikrofon.1",
+   "senseId": "s.läsa-av.2",
    "active": true
   },
   {
@@ -49,10 +48,6 @@
   },
   {
    "senseId": "s.rundgång.1",
-   "active": false
-  },
-  {
-   "senseId": "s.volym.1",
    "active": true
   },
   {
@@ -60,112 +55,92 @@
    "active": true
   },
   {
-   "senseId": "s.headset.1",
-   "active": true
-  },
-  {
-   "senseId": "s.brus.1",
-   "active": false
-  },
-  {
-   "senseId": "s.spela-in.1",
-   "active": true
-  },
-  {
-   "senseId": "s.hörlur.1",
-   "active": true
-  },
-  {
    "senseId": "s.brusreducerande.1",
-   "active": false
-  },
-  {
-   "senseId": "s.parkoppla.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Ljudet på mötet",
+  "titleSv": "Från mikrofon till högtalare",
   "paragraphs": [
-   "Sara jobbar som ljudtekniker. I dag ska hon ta hand om ljudet på ett stort möte i en stor sal. Tidigt på morgonen bär hon in ljudanläggningen: två stora högtalare, en förstärkare och flera mikrofoner.",
-   "Den första talaren vill stå still när hon pratar, så Sara sätter en mikrofon på ett mikrofonstativ. Den andra talaren vill gå runt på scenen. Hon får en mygga som Sara fäster på hennes kavaj.",
-   "När Sara testar mikrofonerna hörs ett högt, gällt ljud. Det är rundgång, för mikrofonen står för nära en högtalare. Hon flyttar stativet och sänker volymen lite. Sedan börjar en högtalare spraka. Hon hittar en sladd som sitter löst och trycker in den ordentligt.",
-   "Under mötet sitter Sara längst bak med ett headset, så att hon kan prata med sin kollega vid scenen. I en av mikrofonerna hörs ett svagt brus, men det försvinner när hon byter batteri. Sara spelar in allt som sägs, så att det kan läggas ut på nätet senare.",
-   "I pausen kommer en deltagare fram till Sara. Han har köpt nya hörlurar som är brusreducerande, men han får dem inte att fungera. Sara visar hur han parkopplar dem med mobilen. – Det var ju lätt! säger han."
+   "När någon talar på ett möte eller sjunger på en konsert, går ljudet en lång väg. Det börjar i en mikrofon, går till en förstärkare som gör det starkare och kommer ut ur högtalarna. Allt detta kallas tillsammans en ljudanläggning.",
+   "Den som har som yrke att ta hand om ljudet kallas ljudtekniker. Före ett möte väljer ljudteknikern rätt mikrofon till varje person. Den som vill stå still kan tala i en mikrofon på ett mikrofonstativ. Den som vill gå runt får en mygga, en mycket liten mikrofon som sitter på kläderna, så att händerna är fria.",
+   "Ett vanligt problem är rundgång. Det händer när ljudet från högtalaren kommer in i mikrofonen igen, förstärks och kommer ut ännu starkare. Man hör ett plötsligt, högt och gällt ljud. Man undviker det genom att sänka volymen eller flytta mikrofonen bort från högtalaren.",
+   "Om det sprakar i en högtalare beror det ofta på en dålig sladd eller ett kontaktdon som sitter löst. Under en konsert måste ljudteknikern hela tiden läsa av mätare som visar hur starkt ljudet är. På äldre mätare visar en visare värdet, på nyare syns det på en skärm.",
+   "Ljudteknik används också i vardagen. Brusreducerande hörlurar fångar upp ljudet runt omkring med små mikrofoner och skickar ut ett motsatt ljud, så att man nästan inte hör trafiken eller flygplanet."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad bär Sara in på morgonen?",
+    "promptSv": "Vad gör en förstärkare?",
     "options": [
-     "Stolar till publiken",
-     "Mat till pausen",
-     "En ny dator",
-     "Ljudanläggningen"
+     "Tar bort ljudet runt omkring",
+     "Håller mikrofonen på rätt höjd",
+     "Gör ljudet starkare",
+     "Visar hur starkt ljudet är"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Tidigt på morgonen bär hon in ljudanläggningen: två stora högtalare, en förstärkare och flera mikrofoner.",
-    "explanationJa": "{朝早|あさはや}く、{音響設備|おんきょうせつび}を{運|はこ}び{込|こ}みます。"
+    "correctIndex": 2,
+    "explanationSv": "Det börjar i en mikrofon, går till en förstärkare som gör det starkare och kommer ut ur högtalarna.",
+    "explanationJa": "アンプは{音|おと}を{大|おお}きくします。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför blir det rundgång?",
-    "options": [
-     "Batteriet är slut",
-     "Publiken pratar för högt",
-     "Sladden är för lång",
-     "Mikrofonen står för nära en högtalare"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Det är rundgång, för mikrofonen står för nära en högtalare.",
-    "explanationJa": "マイクがスピーカーに{近|ちか}すぎるからです。"
+    "focus": "detail",
+    "statementSv": "En mygga är en stor mikrofon på ett mikrofonstativ.",
+    "correct": false,
+    "explanationSv": "Den som vill gå runt får en mygga, en mycket liten mikrofon som sitter på kläderna, så att händerna är fria.",
+    "explanationJa": "「mygga」は{服|ふく}につけるとても{小|ちい}さなマイクです。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad är en mygga i texten?",
+    "promptSv": "Vad kallas det höga, gälla ljudet när ljudet från högtalaren kommer in i mikrofonen igen?",
     "options": [
-     "En insekt i salen",
-     "En sorts högtalare",
-     "En liten mikrofon på kläderna",
-     "En sladd till förstärkaren"
+     "Brus",
+     "Förstärkare",
+     "Rundgång",
+     "Visare"
     ],
     "correctIndex": 2,
-    "explanationSv": "Hon får en mygga som Sara fäster på hennes kavaj.",
-    "explanationJa": "ジャケットにつける{小|ちい}さなマイクのことです。"
+    "explanationSv": "Det händer när ljudet från högtalaren kommer in i mikrofonen igen, förstärks och kommer ut ännu starkare.",
+    "explanationJa": "スピーカーの{音|おと}がまたマイクに{入|はい}って{起|お}こる{音|おと}は「rundgång（ハウリング）」です。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Högtalaren sprakar för att en sladd sitter löst.",
+    "focus": "inference",
+    "statementSv": "Det kan hjälpa att kontrollera sladdarna om det sprakar i en högtalare.",
     "correct": true,
-    "explanationSv": "Hon hittar en sladd som sitter löst och trycker in den ordentligt.",
-    "explanationJa": "コードがゆるんでいたからです。"
+    "explanationSv": "Om det sprakar i en högtalare beror det ofta på en dålig sladd eller ett kontaktdon som sitter löst.",
+    "explanationJa": "ガリガリ{音|おと}は、コードやコネクターの{問題|もんだい}であることが{多|おお}いです。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Deltagaren parkopplar hörlurarna utan hjälp.",
-    "correct": false,
-    "explanationSv": "Sara visar hur han parkopplar dem med mobilen.",
-    "explanationJa": "サラがペアリングのしかたを{教|おし}えました。"
+    "promptSv": "Hur fungerar brusreducerande hörlurar, enligt texten?",
+    "options": [
+     "De skickar ut ett motsatt ljud",
+     "De gör musiken starkare",
+     "De stänger av mobilen",
+     "De har en visare"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Brusreducerande hörlurar fångar upp ljudet runt omkring med små mikrofoner och skickar ut ett motsatt ljud, så att man nästan inte hör trafiken eller flygplanet.",
+    "explanationJa": "まわりの{音|おと}をマイクで{拾|ひろ}い、{反対|はんたい}の{音|おと}を{出|だ}して{消|け}します。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om ljud, högtalare och mikrofoner.",
+  "scenarioSv": "Ni pratar om ljud på möten, konserter och i vardagen.",
   "discussionPoints": [
-   "Vilka hörlurar eller högtalare använder du mest?",
-   "Har du hört rundgång någon gång? Var var du då?",
-   "Skulle du vilja jobba som ljudtekniker?",
-   "Har du haft problem med att parkoppla något? Vad hände?"
+   "Har du hört rundgång på ett möte eller en konsert? Vad hände?",
+   "Har du talat i en mikrofon inför många människor? Hur kändes det?",
+   "Använder du brusreducerande hörlurar? När?",
+   "Skulle du vilja arbeta som ljudtekniker? Varför eller varför inte?"
   ]
  },
  "standard": 2

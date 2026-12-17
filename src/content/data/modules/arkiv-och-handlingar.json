@@ -1,26 +1,42 @@
 {
  "id": "m.arkiv-och-handlingar",
- "contentVersion": 13,
- "updatedAt": "2026-12-13",
- "titleSv": "Arkiv och handlingar",
- "titleJa": "{記録保管所|きろくほかんじょ}と{文書|ぶんしょ}",
- "descriptionSv": "Lär dig hur ett arkiv fungerar, vilka gamla handlingar man kan hitta där och hur en forskare beställer fram och läser dem.",
- "descriptionJa": "{記録保管所|きろくほかんじょ}の{仕組|しく}み、そこで{見|み}つかる{古|ふる}い{文書|ぶんしょ}の{種類|しゅるい}、そして{研究者|けんきゅうしゃ}が{文書|ぶんしょ}を{取|と}り{寄|よ}せて{読|よ}む{方法|ほうほう}を{学|まな}びます。",
- "categoryId": "R04-A05-T06",
+ "contentVersion": 14,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Stilepoker och arkivens handlingar",
+ "titleJa": "{様式|ようしき}の{時代|じだい}と{記録保管所|きろくほかんじょ}の{文書|ぶんしょ}",
+ "descriptionSv": "Lär dig förklara hur man kan se ungefär när ett hus byggdes genom att titta på stilen. Du kan också beskriva hur man letar efter gamla papper i ett arkiv för att följa ett hus och en familj bakåt i tiden.",
+ "descriptionJa": "{様式|ようしき}を{見|み}て、{家|いえ}がだいたいいつ{建|た}てられたかを{知|し}る{方法|ほうほう}を{説明|せつめい}できるようになります。また、{家|いえ}や{家族|かぞく}の{歴史|れきし}をさかのぼるために、{記録保管所|きろくほかんじょ}で{古|ふる}い{書類|しょるい}をどう{探|さが}すかも{説明|せつめい}できます。",
+ "categoryId": "R04-A05-T05",
  "tags": [
   "historia",
-  "forskning",
+  "arkitektur",
   "källor"
  ],
- "level": "B2",
+ "level": "C1",
  "prerequisites": [
   "m.arkitektoniska-epoker"
  ],
  "related": [],
- "recommendedOrder": 2351,
+ "recommendedOrder": 2300.6459999999997,
  "words": [
   {
-   "senseId": "s.arkiv.1",
+   "senseId": "s.rokoko.1",
+   "active": true
+  },
+  {
+   "senseId": "s.nyklassicism.1",
+   "active": true
+  },
+  {
+   "senseId": "s.gustaviansk.1",
+   "active": true
+  },
+  {
+   "senseId": "s.funktionalism.1",
+   "active": true
+  },
+  {
+   "senseId": "s.stilepok.1",
    "active": true
   },
   {
@@ -28,15 +44,7 @@
    "active": true
   },
   {
-   "senseId": "s.förteckning.1",
-   "active": true
-  },
-  {
    "senseId": "s.arkivarie.1",
-   "active": true
-  },
-  {
-   "senseId": "s.arkivera.1",
    "active": true
   },
   {
@@ -44,168 +52,96 @@
    "active": true
   },
   {
-   "senseId": "s.register.1",
-   "active": false
-  },
-  {
-   "senseId": "s.diarium.1",
-   "active": false
-  },
-  {
-   "senseId": "s.allmän-handling.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kyrkbok.1",
-   "active": true
-  },
-  {
    "senseId": "s.husförhörslängd.1",
-   "active": false
-  },
-  {
-   "senseId": "s.bouppteckning.1",
-   "active": false
-  },
-  {
-   "senseId": "s.protokoll.1",
-   "active": true
-  },
-  {
-   "senseId": "s.läsesal.1",
    "active": true
   },
   {
    "senseId": "s.beställa-fram.1",
    "active": true
-  },
-  {
-   "senseId": "s.mikrofilm.1",
-   "active": true
-  },
-  {
-   "senseId": "s.digitalisera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.gallra.1",
-   "active": false
   }
  ],
  "reading": {
-  "titleSv": "En dag i arkivet",
+  "titleSv": "Att ta reda på ett hus historia",
   "paragraphs": [
-   "Leila är forskare och skriver en bok om sin hembygd på 1800-talet. En morgon går hon till arkivet i staden. Där sparar man gamla handlingar från kommunen, kyrkan och domstolen.",
-   "I läsesalen får man inte ha med sig väska eller mat. En arkivarie hjälper Leila att söka i ett register och i en förteckning över allt som finns i arkivet. Hon beställer fram tre akter och två kyrkböcker. Efter en halvtimme ligger de på hennes bord.",
-   "Kyrkböckerna är viktiga för den som vill veta hur människor levde förr. I husförhörslängderna skrev prästen upp alla som bodde i varje hus, och om de kunde läsa. Många kyrkböcker är digitaliserade, så man kan läsa dem på nätet. Äldre tidningar kan man läsa på mikrofilm.",
-   "I en av akterna hittar Leila en bouppteckning från 1852. Där står allt som en bonde ägde när han dog: en ko, två stolar och en bibel. I ett protokoll från ett möte i kommunen läser hon om en ny skola.",
-   "Arkivarien berättar att man inte kan spara allt. Varje år gallrar man bort papper som inte behövs. Men viktiga allmänna handlingar måste man arkivera, och myndigheterna skriver upp nya handlingar i ett diarium. I Sverige får alla läsa allmänna handlingar, om de inte är hemliga."
+   "Hur vet man när ett gammalt hus byggdes och vilka som bodde där? Forskare använder ofta två sorters källor: själva huset och de papper som finns sparade i arkiven.",
+   "Huset kan man läsa med hjälp av stilen. Varje stilepok har sina typiska former. I mitten av 1700-talet var rokokon modern, med lätta och böjda former som liknar snäckor och blommor. Senare kom nyklassicismen, som tog förebilder från antikens tempel, med kolonner och raka linjer. I Sverige kallas en form av den stilen gustaviansk, efter kung Gustav III. Ett hus med platta tak, vita väggar och stora fönster är däremot troligen från 1930-talet eller senare, då funktionalismen slog igenom.",
+   "Men stilen säger inte allt. Ett hus kan ha byggts om många gånger, och då behöver man skriftliga källor. Varje papper som en myndighet har fått eller skrivit kallas en handling. I Sverige har man rätt att läsa de flesta allmänna handlingar, också gamla.",
+   "I arkivet får man inte själv gå in bland hyllorna. Den som vill se något beställer fram det, och en arkivarie hämtar det. Allt om ett visst ärende ligger ofta samlat i en akt, till exempel alla papper om när huset såldes eller byggdes om.",
+   "För den som vill veta vilka som bodde i huset är kyrkans böcker viktiga. Från slutet av 1600-talet och ungefär tvåhundra år framåt skrev prästen upp alla som bodde i varje hus i husförhörslängden, och hur bra de kunde läsa. Där kan man följa familjer år för år."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad hjälper arkivarien Leila med?",
+    "promptSv": "Vilka två sorters källor använder forskare, enligt texten?",
     "options": [
-     "Att söka i ett register och en förteckning",
-     "Att skriva sin bok",
-     "Att köpa en bibel",
-     "Att flytta till staden"
+     "Böcker och filmer",
+     "Själva huset och papperen i arkiven",
+     "Bilder och musik",
+     "Kartor och tidningar"
     ],
-    "correctIndex": 0,
-    "explanationSv": "En arkivarie hjälper Leila att söka i ett register och i en förteckning över allt som finns i arkivet.",
-    "explanationJa": "{登録簿|とうろくぼ}と{目録|もくろく}で{探|さが}すのを{手伝|てつだ}います。"
+    "correctIndex": 1,
+    "explanationSv": "Forskare använder ofta två sorters källor: själva huset och de papper som finns sparade i arkiven.",
+    "explanationJa": "{研究者|けんきゅうしゃ}は、{家|いえ}そのものと、{記録保管所|きろくほかんじょ}に{残|のこ}る{書類|しょるい}という{二|ふた}つの{資料|しりょう}をよく{使|つか}います。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad skrev prästen upp i husförhörslängderna?",
+    "focus": "inference",
+    "promptSv": "Ett hus har platta tak, vita väggar och stora fönster. När byggdes det troligen?",
     "options": [
-     "Vad varje bonde ägde när han dog",
-     "Vad man bestämde på kommunens möten",
-     "Alla som bodde i varje hus och om de kunde läsa",
-     "Priset på kor och stolar"
+     "I mitten av 1700-talet",
+     "Under Gustav III:s tid",
+     "På 1930-talet eller senare",
+     "Under medeltiden"
     ],
     "correctIndex": 2,
-    "explanationSv": "I husförhörslängderna skrev prästen upp alla som bodde i varje hus, och om de kunde läsa.",
-    "explanationJa": "{家|いえ}ごとの{住人|じゅうにん}と、{字|じ}が{読|よ}めるかどうかです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad står det i bouppteckningen från 1852?",
-    "options": [
-     "Att det ska byggas en ny skola",
-     "Vem som fick läsa i läsesalen",
-     "Allt som en bonde ägde när han dog",
-     "Hur man läser mikrofilm"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Där står allt som en bonde ägde när han dog: en ko, två stolar och en bibel.",
-    "explanationJa": "{亡|な}くなった{農民|のうみん}が{持|も}っていたものすべてです。"
+    "explanationSv": "Ett hus med platta tak, vita väggar och stora fönster är däremot troligen från 1930-talet eller senare, då funktionalismen slog igenom.",
+    "explanationJa": "{平|たい}らな{屋根|やね}、{白|しろ}い{壁|かべ}、{大|おお}きな{窓|まど}の{家|いえ}は、{機能主義|きのうしゅぎ}が{広|ひろ}まった1930{年代|ねんだい}{以降|いこう}のものでしょう。"
    },
    {
     "kind": "truefalse",
+    "id": "q3",
+    "focus": "usage",
+    "statementSv": "Gustaviansk stil har fått sitt namn efter en kung.",
+    "correct": true,
+    "explanationSv": "I Sverige kallas en form av den stilen gustaviansk, efter kung Gustav III.",
+    "explanationJa": "スウェーデンでは、この{様式|ようしき}の{一|ひと}つの{形|かたち}を、グスタフ3{世|せい}にちなんで「gustaviansk」と{呼|よ}びます。"
+   },
+   {
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Arkivet sparar alla papper för alltid.",
-    "correct": false,
-    "explanationSv": "Varje år gallrar man bort papper som inte behövs.",
-    "explanationJa": "{必要|ひつよう}のない{書類|しょるい}は{毎年|まいとし}{処分|しょぶん}されます。"
+    "focus": "usage",
+    "promptSv": "Vad gör man när man beställer fram något i ett arkiv?",
+    "options": [
+     "Man köper det",
+     "Man ber att någon hämtar det åt en",
+     "Man går själv in bland hyllorna",
+     "Man skickar det till en myndighet"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Den som vill se något beställer fram det, och en arkivarie hämtar det.",
+    "explanationJa": "{見|み}たいものを{取|と}り{寄|よ}せるように{頼|たの}むと、アーキビストが{持|も}ってきてくれます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Man kan läsa många kyrkböcker utan att resa till arkivet.",
-    "correct": true,
-    "explanationSv": "Många kyrkböcker är digitaliserade, så man kan läsa dem på nätet.",
-    "explanationJa": "デジタル{化|か}されているので、インターネットで{読|よ}めます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Husförhörslängder fördes i Sveriges församlingar från slutet av 1600-talet (efter 1686 års kyrkolag) till 1895, då de ersattes av församlingsböcker.",
-    "source": "Riksarkivet, Husförhörslängder (riksarkivet.se)",
-    "checked": "2026-12-09",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Bouppteckningar blev obligatoriska genom 1734 års lag; Riksarkivets digitaliserade kyrkböcker är fritt tillgängliga på nätet sedan 2018.",
-    "source": "Riksarkivet (riksarkivet.se); Nationalencyklopedin, uppslagsord bouppteckning",
-    "checked": "2026-12-09",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Gallring innebär att handlingar förstörs enligt beslut; myndigheter får gallra enligt arkivlagen (1990:782) och föreskrifter från arkivmyndigheten.",
-    "source": "Arkivlag (1990:782); Riksarkivet",
-    "checked": "2026-12-09",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Allmänna handlingar är offentliga om de inte omfattas av sekretess (tryckfrihetsförordningen 2 kap.); myndigheter registrerar inkomna och upprättade handlingar i diarier (offentlighets- och sekretesslagen 5 kap.).",
-    "source": "Tryckfrihetsförordningen (1949:105) 2 kap.; Offentlighets- och sekretesslag (2009:400) 5 kap.",
-    "checked": "2026-12-09",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Leila och arkivet i texten är påhittade.",
-    "source": "Påhittad scen i lästexten",
-    "checked": "2026-12-09",
-    "recheck": "aldrig"
+    "focus": "detail",
+    "statementSv": "I husförhörslängden skrev prästen bara upp vem som ägde huset.",
+    "correct": false,
+    "explanationSv": "Från slutet av 1600-talet och ungefär tvåhundra år framåt skrev prästen upp alla som bodde i varje hus i husförhörslängden, och hur bra de kunde läsa.",
+    "explanationJa": "{牧師|ぼくし}は{住民記録簿|じゅうみんきろくぼ}に、{家|いえ}の{持|も}ち{主|ぬし}だけでなく、それぞれの{家|いえ}に{住|す}むすべての{人|ひと}と、その{読|よ}む{力|ちから}を{書|か}き{込|こ}みました。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om arkiv och om att leta efter gamla handlingar.",
+  "scenarioSv": "Ni pratar om hur man kan ta reda på historien om ett hus eller en familj.",
   "discussionPoints": [
-   "Har du någon gång varit i ett arkiv eller en läsesal?",
-   "Vilka handlingar om din familj skulle du vilja hitta?",
-   "Är det bra att man gallrar bort gamla papper?",
-   "Vad är bättre: att läsa originalet eller en digitaliserad sida?"
+   "Vilken stilepok tycker du bäst om? Varför?",
+   "Har du letat efter din familjs historia någon gång? Hur gjorde du?",
+   "Vad tycker du om att alla får läsa gamla allmänna handlingar?",
+   "Finns det liknande kyrkböcker eller register i Japan?"
   ]
  },
  "standard": 2

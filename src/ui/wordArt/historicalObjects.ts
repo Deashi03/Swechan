@@ -7,7 +7,7 @@
  * robe. The thing the word names is in full colour and often marked with an orange ring; a grey copy is the
  * contrast. No words or letters (only digits), no brands, no pointing fingers, no religious symbols.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, waIn, waPulse, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, waIn, waPulse, moving, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, arm } from './people';
 import { P as F, type Mood, drop, greyed } from './blindFix';
@@ -249,8 +249,8 @@ export const HISTORICAL_OBJECT_MOTIFS: Record<string, Svg> = {
   'fyn.syl': all(room(), table(90), path('M18 90 L22 72 L92 70 L100 90 Z', '#8a5a34', C.ink, 1.6), ...[34, 44, 54, 64].map((x) => circle(x, 80, 1.6, '#3a2414', null)), rot(76, 58, 20, 1, rect(-4, -30, 8, 18, WOOD, 3, C.ink, 1.3), line('M0 -12 L0 20', IRON, 1.8)), ringMark(81, 78, 8), ground),
   'fyn.bennål': all(room('#f6efe4'), rot(60, 56, 35, 1, path('M-4 -42 C-4 -48 4 -48 4 -42 L2.6 38 L0 46 L-2.6 38 Z', '#efe6d2', C.ink, 1.6), ellipse(0, -38, 1.4, 3.4, C.ink, null)), path('M38 26 C30 18 20 24 14 18', 'none', '#c94a3a', 1.6),
     at(92, 98, 1, path('M-14 -4 C-18 -10 -12 -14 -8 -10 L8 -10 C12 -14 18 -10 14 -4 C18 2 12 6 8 2 L-8 2 C-12 6 -18 2 -14 -4 Z', '#f6f0e2', C.ink, 1.2)), ground),
-  'fyn.förmultna': all(rect(4, 4, 112, 108, '#e6f2f8', 3, null), soil(40), rect(10, 66, 24, 18, '#6f8fb5', 2, C.ink, 1.4), line('M12 72 L32 72 M12 78 L32 78', '#4f6f95', 1), arrow(37, 76, 45, 76, HL, 2),
-    path('M48 66 L72 66 L70 74 L72 84 L60 82 L48 84 L50 74 Z', '#8fa6c2', C.ink, 1.2), circle(56, 72, 2.4, SOIL, null), circle(65, 78, 2, SOIL, null), arrow(76, 76, 84, 76, HL, 2), dashed('M88 66 L110 66 L110 84 L88 84 Z', '#c9a888', 1.4),
+  'fyn.förmultna': all(rect(4, 4, 112, 108, '#e6f2f8', 3, null), soil(40), rect(10, 66, 24, 18, '#6f8fb5', 2, C.ink, 1.4), line('M12 72 L32 72 M12 78 L32 78', '#4f6f95', 1), waIn('fyn-formultna', -6, 0, arrow(37, 76, 45, 76, HL, 2)),
+    path('M48 66 L72 66 L70 74 L72 84 L60 82 L48 84 L50 74 Z', '#8fa6c2', C.ink, 1.2), circle(56, 72, 2.4, SOIL, null), circle(65, 78, 2, SOIL, null), moving('fyn-formultna-2', '0%{transform:translate(-6px,0);opacity:.15}55%,100%{transform:translate(0,0);opacity:1}', { dur: 2.6, delay: 0.8 }, arrow(76, 76, 84, 76, HL, 2)), waPulse('fyn-formultna-3', dashed('M88 66 L110 66 L110 84 L88 84 Z', '#c9a888', 1.4)),
     path('M24 100 c4 -4 8 4 12 0 c4 -4 8 4 12 0', 'none', '#d07a8a', 2.4)),
 
   // ── 2326 Skriftliga källor ──

@@ -1,43 +1,23 @@
 {
  "id": "m.titrering",
- "contentVersion": 8,
- "updatedAt": "2026-12-13",
- "titleSv": "Titrering",
- "titleJa": "{滴定|てきてい}",
- "descriptionSv": "Lär dig hur man titrerar för att ta reda på hur sur en lösning är: droppa från en byrett, se färgomslaget, läsa av volymen och upprepa försöket för att få ett säkert medelvärde.",
- "descriptionJa": "{溶液|ようえき}がどれくらい{酸性|さんせい}かを{調|しら}べる{滴定|てきてい}の{方法|ほうほう}を{学|まな}びます。ビュレットから{滴下|てきか}し、{変色|へんしょく}を{見|み}て{体積|たいせき}を{読|よ}み、{確|たし}かな{平均値|へいきんち}を{得|え}るために{実験|じっけん}をくり{返|かえ}します。",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Titrering och labbrapporten",
+ "titleJa": "{滴定|てきてい}と{実験|じっけん}レポート",
+ "descriptionSv": "Lär dig beskriva hur en titrering går till och hur man skriver en tydlig labbrapport om ett försök.",
+ "descriptionJa": "{滴定|てきてい}がどのように{行|おこな}われるかを{説明|せつめい}し、{実験|じっけん}についてわかりやすい{実験|じっけん}レポートを{書|か}けるようになります。",
  "categoryId": "R06-A04-T06",
  "tags": [
   "kemi",
-  "laboratoriekemi"
+  "laboratorium"
  ],
  "level": "B2",
  "prerequisites": [
   "m.filtrering-och-destillation"
  ],
  "related": [],
- "recommendedOrder": 3466,
+ "recommendedOrder": 3410.6346,
  "words": [
-  {
-   "senseId": "s.titrera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ättika.1",
-   "active": true
-  },
-  {
-   "senseId": "s.erlenmeyerkolv.1",
-   "active": true
-  },
-  {
-   "senseId": "s.pipett.1",
-   "active": true
-  },
-  {
-   "senseId": "s.stativ.2",
-   "active": false
-  },
   {
    "senseId": "s.byrett.1",
    "active": true
@@ -48,14 +28,6 @@
   },
   {
    "senseId": "s.magnetomrörare.1",
-   "active": false
-  },
-  {
-   "senseId": "s.droppa.1",
-   "active": true
-  },
-  {
-   "senseId": "s.droppvis.1",
    "active": true
   },
   {
@@ -63,116 +35,112 @@
    "active": true
   },
   {
-   "senseId": "s.läsa-av.2",
+   "senseId": "s.labbrapport.1",
    "active": true
   },
   {
-   "senseId": "s.förbruka.1",
-   "active": false
+   "senseId": "s.utförande.1",
+   "active": true
   },
   {
-   "senseId": "s.mätvärde.1",
+   "senseId": "s.arom.1",
+   "active": true
+  },
+  {
+   "senseId": "s.skör.1",
+   "active": true
+  },
+  {
+   "senseId": "s.sil.1",
    "active": true
   },
   {
    "senseId": "s.upprepa.1",
    "active": true
-  },
-  {
-   "senseId": "s.medelvärde.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Hur sur är ättikan?",
+  "titleSv": "Hur sur är en citron?",
   "paragraphs": [
-   "På flaskan med ättika står det 12 %. Klassen ska kontrollera om det stämmer. – Vi ska titrera, säger läraren Lars. Det betyder att vi droppar en bas med känd styrka i ättikan, tills den inte är sur längre.",
-   "Jonas blandar lite ättika med vatten. Med en pipett tar han 10 milliliter och släpper ut det i en erlenmeyerkolv. Han tillsätter några droppar av ett ämne som byter färg. Sedan ställer han kolven på en magnetomrörare, så att vätskan hela tiden blandas.",
-   "Byretten sitter fast i ett stativ. Jonas fyller på basen upp till noll. Han öppnar kranen och låter basen droppa ner i kolven. När han ser att det blir rosa en kort stund, tillsätter han basen droppvis.",
-   "Plötsligt kommer färgomslaget: hela lösningen blir svagt rosa och färgen stannar kvar. Jonas stänger kranen och läser av byretten. Han har förbrukat 16,4 milliliter.",
-   "Ett mätvärde räcker inte. Jonas upprepar titreringen två gånger till och räknar ut medelvärdet. Med hjälp av Lars får han fram att ättikan är 12 % – precis som det står på flaskan."
+   "En citron har en frisk arom och en sur smak. Men hur mycket syra innehåller saften egentligen? Det kan man ta reda på genom att titrera. I en laboration får studenterna pröva metoden och sedan skriva en labbrapport.",
+   "Först pressar de saften ur en citron och silar den genom en sil, så att kärnor och fruktkött försvinner. Sedan mäter de upp tio milliliter saft i en kolv, häller i lite vatten och några droppar av ett ämne som blir rosa när lösningen inte längre är sur. Kolven ställs på en magnetomrörare, som rör om vätskan hela tiden.",
+   "Ovanför kolven sitter en byrett i ett stativ. Det är ett långt och smalt glasrör med en skala och en kran nedtill. Byretten är skör, så man måste vara försiktig när man fyller på den med en bas av känd styrka. Studenterna fyller byretten till noll och öppnar sedan kranen lite, så att basen droppar ner i kolven.",
+   "Till en början händer ingenting. Men plötsligt blir hela lösningen rosa. Det är färgomslaget, och då stänger de kranen genast. Sedan läser de av hur mycket bas som har gått åt. Av det kan de räkna ut hur mycket syra det fanns i saften. Ett enda försök räcker inte. Studenterna upprepar titreringen tre gånger för att se att de får ungefär samma resultat varje gång.",
+   "Till sist skriver de labbrapporten. Den har flera delar: syfte, utförande, resultat och slutsats. Under utförande beskriver de steg för steg hur de gjorde, så tydligt att någon annan kan göra exakt samma försök."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad står det på flaskan med ättika?",
+    "promptSv": "Varför silar studenterna citronsaften?",
     "options": [
-     "24 %",
-     "5 %",
-     "12 %",
-     "100 %"
+     "För att göra saften sötare",
+     "För att få bort kärnor och fruktkött",
+     "För att få fram aromen",
+     "För att saften ska bli rosa"
     ],
-    "correctIndex": 2,
-    "explanationSv": "På flaskan med ättika står det 12 %.",
-    "explanationJa": "12%と{書|か}いてあります。"
+    "correctIndex": 1,
+    "explanationSv": "Först pressar de saften ur en citron och silar den genom en sil, så att kärnor och fruktkött försvinner.",
+    "explanationJa": "レモン{汁|じる}をこし{器|き}でこして、{種|たね}や{果肉|かにく}を{取|と}り{除|のぞ}きます。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför ställer Jonas kolven på en magnetomrörare?",
-    "options": [
-     "Så att vätskan blir varm",
-     "Så att kolven inte går sönder",
-     "Så att färgen försvinner",
-     "Så att vätskan hela tiden blandas"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "… så att vätskan hela tiden blandas.",
-    "explanationJa": "{液体|えきたい}をずっと{混|ま}ぜるためです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
     "focus": "usage",
-    "promptSv": "När slutar Jonas att droppa?",
+    "promptSv": "Vad gör magnetomröraren?",
     "options": [
-     "När byretten är tom",
-     "När färgen stannar kvar",
-     "När kolven är full",
-     "När läraren säger det"
+     "Den mäter volymen",
+     "Den värmer saften",
+     "Den rör om vätskan hela tiden",
+     "Den gör lösningen rosa"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Plötsligt kommer färgomslaget … färgen stannar kvar. Jonas stänger kranen …",
-    "explanationJa": "{色|いろ}が{変|か}わって{戻|もど}らなくなったときです。"
+    "correctIndex": 2,
+    "explanationSv": "Kolven ställs på en magnetomrörare, som rör om vätskan hela tiden.",
+    "explanationJa": "マグネチックスターラーは、{液体|えきたい}をずっとかき{混|ま}ぜます。"
    },
    {
     "kind": "truefalse",
-    "id": "q4",
+    "id": "q3",
     "focus": "detail",
-    "statementSv": "Jonas förbrukade 16,4 milliliter av basen.",
-    "correct": true,
-    "explanationSv": "Han har förbrukat 16,4 milliliter.",
-    "explanationJa": "16.4ミリリットル{使|つか}いました。"
+    "statementSv": "Studenterna fyller byretten till den högsta siffran på skalan.",
+    "correct": false,
+    "explanationSv": "Studenterna fyller byretten till noll och öppnar sedan kranen lite, så att basen droppar ner i kolven.",
+    "explanationJa": "ビュレットはゼロまで{満|み}たします。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "inference",
+    "promptSv": "Vad visar färgomslaget?",
+    "options": [
+     "Att byretten är tom",
+     "Att saften har blivit för varm",
+     "Att man måste fylla på byretten",
+     "Att man ska sluta droppa"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Det är färgomslaget, och då stänger de kranen genast.",
+    "explanationJa": "{色|いろ}が{変|か}わったら、すぐにコックを{閉|し}めます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Jonas nöjer sig med ett enda mätvärde.",
-    "correct": false,
-    "explanationSv": "Ett mätvärde räcker inte. Jonas upprepar titreringen två gånger till …",
-    "explanationJa": "{二回|にかい}くり{返|かえ}して{平均値|へいきんち}を{出|だ}しています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Ättika i svenska butiker innehåller vanligen 12 procent ättiksyra (det finns också 24 procent). Vid skoltitrering späds ättikan och titreras med natriumhydroxidlösning och fenolftalein, som är färglös i sur lösning och blir rosa i basisk. Talen i texten är exempel (16,4 ml är ett påhittat mätvärde), och personerna är påhittade.",
-    "source": "Livsmedelsverket; Nationalencyklopedin, uppslagen ”titrering” och ”fenolftalein”",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "focus": "detail",
+    "statementSv": "Utförandet ska vara så tydligt att någon annan kan göra samma försök.",
+    "correct": true,
+    "explanationSv": "Under utförande beskriver de steg för steg hur de gjorde, så tydligt att någon annan kan göra exakt samma försök.",
+    "explanationJa": "「{手順|てじゅん}」は、ほかの{人|ひと}が{同|おな}じ{実験|じっけん}をできるくらいはっきり{書|か}きます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om ättika, mat och om att mäta mycket noggrant.",
+  "scenarioSv": "Ni pratar om laborationer och om att skriva labbrapporter.",
   "discussionPoints": [
-   "Vad använder du ättika eller vinäger till?",
-   "Hur sur tycker du att inlagd sill eller gurka är?",
-   "Varför ska man upprepa ett försök flera gånger?",
-   "Har du någon gång tillsatt något droppvis när du lagar mat?"
+   "Har du titrerat något i skolan eller på universitetet?",
+   "Vad tycker du är svårast att skriva i en labbrapport?",
+   "Varför är det viktigt att upprepa ett försök flera gånger?",
+   "Vilken frukt tycker du har den bästa aromen?"
   ]
  },
  "standard": 2

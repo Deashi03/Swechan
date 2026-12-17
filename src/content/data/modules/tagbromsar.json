@@ -1,30 +1,41 @@
 {
  "id": "m.tagbromsar",
- "contentVersion": 5,
- "updatedAt": "2026-12-13",
- "titleSv": "Tågbromsar",
- "titleJa": "{列車|れっしゃ}のブレーキ",
- "descriptionSv": "Du lär dig att förklara hur ett tåg bromsar och varför det är svårt att stanna när rälsen är hal, och att förstå vad personalen säger om bromsar och säkerhet ombord.",
- "descriptionJa": "{列車|れっしゃ}がどのようにブレーキをかけるか、レールが{滑|すべ}りやすいとなぜ{止|と}まりにくいかを{説明|せつめい}できるようになります。ブレーキや{車内|しゃない}の{安全|あんぜん}についての{乗務員|じょうむいん}の{説明|せつめい}もわかるようになります。",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Bromsar och vinter på järnvägen",
+ "titleJa": "{鉄道|てつどう}のブレーキと{冬|ふゆ}",
+ "descriptionSv": "Lär dig förklara hur ett tåg bromsar och varför löv, snö och is kan göra tåg försenade.",
+ "descriptionJa": "{列車|れっしゃ}のブレーキのしくみと、{落|お}ち{葉|ば}や{雪|ゆき}、{氷|こおり}で{列車|れっしゃ}が{遅|おく}れる{理由|りゆう}を{説明|せつめい}できるようになります。",
  "categoryId": "R07-A06-T03",
  "tags": [
-  "järnväg",
-  "fordon",
-  "säkerhet"
+  "teknik",
+  "järnväg"
  ],
  "level": "B2",
  "prerequisites": [
   "m.sparvaxlar"
  ],
  "related": [],
- "recommendedOrder": 4233,
+ "recommendedOrder": 4210.626,
  "words": [
   {
-   "senseId": "s.broms.1",
+   "senseId": "s.vända.2",
    "active": true
   },
   {
-   "senseId": "s.bromsa.1",
+   "senseId": "s.växelvärme.1",
+   "active": true
+  },
+  {
+   "senseId": "s.frysa-fast.1",
+   "active": true
+  },
+  {
+   "senseId": "s.krängning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.hastighetsbegränsning.1",
    "active": true
   },
   {
@@ -32,51 +43,11 @@
    "active": true
   },
   {
-   "senseId": "s.luftbroms.1",
-   "active": true
-  },
-  {
-   "senseId": "s.tryckluft.2",
-   "active": false
-  },
-  {
-   "senseId": "s.bromskloss.1",
-   "active": true
-  },
-  {
-   "senseId": "s.lossa.1",
-   "active": true
-  },
-  {
    "senseId": "s.bromsprov.1",
    "active": true
   },
   {
-   "senseId": "s.bromssträcka.1",
-   "active": false
-  },
-  {
-   "senseId": "s.tvärbromsa.1",
-   "active": true
-  },
-  {
-   "senseId": "s.gnista.3",
-   "active": false
-  },
-  {
    "senseId": "s.nödbroms.1",
-   "active": true
-  },
-  {
-   "senseId": "s.lövhalka.1",
-   "active": true
-  },
-  {
-   "senseId": "s.slira.1",
-   "active": true
-  },
-  {
-   "senseId": "s.sanda.1",
    "active": true
   },
   {
@@ -89,101 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Höst på spåret",
+  "titleSv": "När vädret bestämmer över tågen",
   "paragraphs": [
-   "Per är lokförare i Värmland. Varje morgon, innan han kör ut från depån, gör han ett bromsprov. Han bromsar, och en kollega kontrollerar att bromsklossarna trycks mot hjulen. Sedan lossar han bromsarna igen.",
-   "Tåget har luftbromsar som fungerar med tryckluft. När Per drar bromsspaken bakåt, går luft ut ur en ledning, och bromsklossarna trycks mot hjulen. Ju längre han drar, desto hårdare bromsar tåget.",
-   "På hösten är det svårt att bromsa. Löven faller på spåret och blir en hal massa på rälsen. Det kallas lövhalka. Hjulen kan slira när tåget startar, och bromssträckan blir mycket längre. Därför kan tåget sanda: lite sand sprutas ut framför hjulen.",
-   "Tåget har också glidskydd. Det släpper bromsen lite när ett hjul börjar glida. Annars kan hjulet få en hjulplatta, och då dunkar det för varje varv.",
-   "En morgon står en älg på spåret. Per tvärbromsar, och gnistor sprutar från hjulen. Tåget stannar precis framför älgen. I tåget finns det också en nödbroms. Den får resenärerna bara använda när det är fara, till exempel om någon har fastnat i dörren."
+   "Ett tåg är tungt och har hjul av stål som rullar på spår av stål. Det gör att tåget kan köra långt med lite energi, men också att det behöver lång sträcka för att stanna. Därför är bromsarna en av de viktigaste delarna på ett tåg.",
+   "Varje morgon gör föraren ett bromsprov innan tåget kör ut. Föraren bromsar och lossar bromsarna, och man kontrollerar att alla vagnar bromsar som de ska. Under resan bromsar föraren med bromsspaken. Om det uppstår fara finns också en nödbroms, som resenärerna får använda om till exempel någon fastnar i en dörr.",
+   "Hösten är svår för järnvägen. Löv faller på spåret och blir en hal massa. Då kan hjulen sluta rulla och i stället glida när föraren bromsar. Moderna tåg har glidskydd, som släpper bromsen lite när ett hjul börjar glida. Om hjulet ändå glider länge kan det bli en hjulplatta, en platt del på hjulet. Tåget dunkar då för varje varv och måste in på verkstaden.",
+   "På vintern är det i stället snö och is som ställer till det. Om snö fastnar i en växel kan den frysa fast, och då kan inga tåg köra förbi. Därför har växlarna växelvärme. Men när det snöar mycket och blåser räcker inte alltid värmen.",
+   "Genom en växel gäller ofta en hastighetsbegränsning, eftersom tåget byter riktning lite och man kan känna en krängning åt sidan. Om en växel inte går att använda kan ett tåg ibland vända och ta en annan väg, men ofta får resenärerna vänta tills personal har kommit och tagit bort isen."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad gör Per varje morgon innan han kör ut?",
+    "promptSv": "När gör föraren ett bromsprov?",
     "options": [
-     "En reparation av hjulen",
-     "Ett bromsprov",
-     "En tvätt av tåget",
-     "En kontroll av biljetterna"
+     "Bara när det snöar",
+     "Varje morgon innan tåget kör ut",
+     "När någon drar i nödbromsen",
+     "När tåget har fått en hjulplatta"
     ],
     "correctIndex": 1,
-    "explanationSv": "Varje morgon gör han ett bromsprov innan han kör ut från depån.",
-    "explanationJa": "{毎朝|まいあさ}、{出発前|しゅっぱつまえ}にブレーキ{試験|しけん}をします。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad händer när Per drar bromsspaken bakåt?",
-    "options": [
-     "Luft går ut ur en ledning och bromsklossarna trycks mot hjulen",
-     "Tåget tar mer ström från kontaktledningen",
-     "Sand sprutas ut på spåret",
-     "Nödbromsen löser ut"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Texten säger att luft går ut ur en ledning och att bromsklossarna trycks mot hjulen.",
-    "explanationJa": "{管|くだ}から{空気|くうき}が{抜|ぬ}け、ブレーキシューが{車輪|しゃりん}に{押|お}し{付|つ}けられます。"
+    "explanationSv": "Varje morgon gör föraren ett bromsprov innan tåget kör ut.",
+    "explanationJa": "{毎朝|まいあさ}、{運転士|うんてんし}は{列車|れっしゃ}が{出発|しゅっぱつ}する{前|まえ}にブレーキ{試験|しけん}をします。"
    },
    {
     "kind": "truefalse",
-    "id": "q3",
-    "focus": "cause",
-    "statementSv": "Lövhalka gör att bromssträckan blir längre.",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Resenärerna får använda nödbromsen om någon fastnar i en dörr.",
     "correct": true,
-    "explanationSv": "Texten säger att bromssträckan blir mycket längre när det är lövhalka.",
-    "explanationJa": "{落|お}ち{葉|ば}で{滑|すべ}りやすいと、{制動距離|せいどうきょり}が{長|なが}くなります。"
+    "explanationSv": "Om det uppstår fara finns också en nödbroms, som resenärerna får använda om till exempel någon fastnar i en dörr.",
+    "explanationJa": "{危険|きけん}なときのために{非常|ひじょう}ブレーキもあり、たとえばだれかがドアに{挟|はさ}まったときには{乗客|じょうきゃく}が{使|つか}うことができます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Vad gör glidskyddet?",
+    "options": [
+     "Värmer växlarna",
+     "Släpper bromsen lite när ett hjul börjar glida",
+     "Gör hjulen platta",
+     "Stoppar tåget vid fara"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Moderna tåg har glidskydd, som släpper bromsen lite när ett hjul börjar glida.",
+    "explanationJa": "{最近|さいきん}の{列車|れっしゃ}には{滑走防止装置|かっそうぼうしそうち}があり、{車輪|しゃりん}が{滑|すべ}り{始|はじ}めるとブレーキを{少|すこ}し{緩|ゆる}めます。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "usage",
-    "promptSv": "Varför sprutar tåget ut sand?",
+    "focus": "inference",
+    "promptSv": "Varför kan tåg bli försenade på hösten?",
     "options": [
-     "För att rengöra rälsen",
-     "För att hjulen inte ska slira",
-     "För att kyla bromsarna",
-     "För att varna djur"
+     "Växlarna fryser fast",
+     "Det är för mycket snö",
+     "Bromsspaken går sönder",
+     "Löven gör spåret halt"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Tåget sandar när det är halt, så att hjulen inte slirar och kan bromsa bättre.",
-    "explanationJa": "{車輪|しゃりん}がスリップしないように{砂|すな}をまきます。"
+    "correctIndex": 3,
+    "explanationSv": "Löv faller på spåret och blir en hal massa.",
+    "explanationJa": "{落|お}ち{葉|ば}が{線路|せんろ}に{落|お}ちて、{滑|すべ}りやすいかたまりになります。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Resenärerna får använda nödbromsen om tåget är försenat.",
+    "statementSv": "Med växelvärme kan växlarna aldrig frysa fast.",
     "correct": false,
-    "explanationSv": "Nödbromsen får bara användas när det är fara.",
-    "explanationJa": "{非常|ひじょう}ブレーキは{危険|きけん}なときだけ{使|つか}えます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Tågets luftbroms fungerar med tryckluft: när trycket i bromsledningen sjunker, trycks bromsklossarna mot hjulen.",
-    "source": "Nationalencyklopedin, uppslaget ”tryckluftsbroms”",
-    "checked": "2026-11-23",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Löv på spåret gör rälsen hal på hösten, och tåg sandar för att få bättre grepp.",
-    "source": "Trafikverket, ”Lövhalka”",
-    "checked": "2026-11-23",
-    "recheck": "aldrig"
+    "explanationSv": "Men när det snöar mycket och blåser räcker inte alltid värmen.",
+    "explanationJa": "しかし、{雪|ゆき}がたくさん{降|ふ}って{風|かぜ}が{強|つよ}いときは、ヒーターだけでは{足|た}りないこともあります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur tåg och andra fordon bromsar, och om säkerhet ombord.",
+  "scenarioSv": "Ni pratar om tåg, väder och förseningar.",
   "discussionPoints": [
-   "Har du varit med om att ett tåg eller en buss har tvärbromsat? Vad hände?",
-   "Varför tror du att det är svårare att bromsa ett tåg än en bil?",
-   "När tycker du att det är rätt att dra i nödbromsen?",
-   "Har du märkt att tågen blir sena på hösten där du bor?"
+   "Har du suttit på ett tåg som blev försenat? Vad var orsaken?",
+   "Vad tycker du att man borde göra när tåget är mycket försenat?",
+   "Har du sett någon dra i en nödbroms? Vad hände?",
+   "Vilket väder ställer till mest problem för trafiken där du kommer ifrån?"
   ]
  },
  "standard": 2

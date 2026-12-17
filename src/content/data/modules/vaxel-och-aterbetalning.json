@@ -1,29 +1,26 @@
 {
  "id": "m.vaxel-och-aterbetalning",
- "contentVersion": 7,
- "updatedAt": "2026-12-13",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-17",
  "titleSv": "Växel och återbetalning",
  "titleJa": "おつりと{返金|へんきん}",
- "descriptionSv": "Lär dig hantera växel i kassan och lämna tillbaka eller byta varor, och förstå skillnaden mellan öppet köp, bytesrätt och tillgodokvitto.",
- "descriptionJa": "レジでのおつりのやり{取|と}りや、{商品|しょうひん}の{返品|へんぴん}・{交換|こうかん}ができるようになり、{返品保証|へんぴんほしょう}、{交換保証|こうかんほしょう}、{預|あず}かり{証|しょう}の{違|ちが}いがわかるようになります。",
+ "descriptionSv": "Lär dig betala med kontanter, få växel och lämna tillbaka eller byta en vara i en svensk butik.",
+ "descriptionJa": "{現金|げんきん}で{払|はら}っておつりをもらったり、スウェーデンの{店|みせ}で{商品|しょうひん}を{返品|へんぴん}・{交換|こうかん}したりできるようになります。",
  "categoryId": "R01-A05-T02",
  "tags": [
-  "handel",
+  "vardag",
+  "handla",
   "pengar"
  ],
- "level": "A2",
+ "level": "B1",
  "prerequisites": [
-  "m.swish-och-digital-betalning"
+  "m.varukorg-och-kassa"
  ],
  "related": [],
- "recommendedOrder": 512,
+ "recommendedOrder": 500.62510000000003,
  "words": [
   {
    "senseId": "s.växel.1",
-   "active": true
-  },
-  {
-   "senseId": "s.jämna-pengar.1",
    "active": true
   },
   {
@@ -36,14 +33,10 @@
   },
   {
    "senseId": "s.växla-in.1",
-   "active": false
-  },
-  {
-   "senseId": "s.slå-fel.1",
    "active": true
   },
   {
-   "senseId": "s.räkna-fel.1",
+   "senseId": "s.slå-fel.1",
    "active": true
   },
   {
@@ -65,103 +58,90 @@
   {
    "senseId": "s.återbetalning.1",
    "active": true
-  },
-  {
-   "senseId": "s.återbetala.1",
-   "active": false
-  },
-  {
-   "senseId": "s.tillgodokvitto.1",
-   "active": false
-  },
-  {
-   "senseId": "s.presentkort.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Byta en tröja",
+  "titleSv": "En lördag med kvitton",
   "paragraphs": [
-   "Mia köper glass för 23 kronor. Hon betalar med en femtiolapp och får 27 kronor i växel. ”Det är bra om du har jämnt nästa gång”, säger kassören. ”Vi har ont om mynt.”",
-   "Leo vill köpa en tidning, men han har bara en hundralapp. ”Kan du växla?” frågar han. ”Tyvärr, betala gärna med jämna pengar.”",
-   "Aiko köpte en tröja förra veckan, men den är för liten. Hon vill byta till en större storlek. Hon tar med originalkvittot.",
-   "”Vi har 30 dagars öppet köp”, säger personalen. ”Du kan få en återbetalning eller byta.” I en annan butik har de bara bytesrätt. Där får man ett tillgodokvitto i stället för pengar.",
-   "Aiko ser på kvittot att kassören slog fel – hon betalade för två tröjor! Personalen har räknat fel. ”Vi återbetalar den andra tröjan direkt till ditt kort.”",
-   "Hon har också ett presentkort från jobbet. Och hemma har hon några yen kvar, som hon ska växla in på banken."
+   "Yuki har just kommit tillbaka från Japan och har några yen kvar. På lördagen går hon till ett ställe i centrum där man kan växla pengar, och växlar in dem till kronor.",
+   "Sedan går hon till torget, där det är marknad. Hon köper äpplen för fyrtiotvå kronor. – Det är bra om du har jämnt, säger mannen. Men Yuki har bara en hundralapp. – Kan du växla den? frågar hon. Han ger henne växel, och hon räknar pengarna.",
+   "Efter torget går hon till en klädbutik. Förra veckan köpte hon en tröja där, men den var för liten. Hon har med sig originalkvittot. – Kan jag byta till en större storlek? frågar hon.",
+   "Den större storleken finns inte kvar. – Vi har öppet köp i trettio dagar, så du kan få pengarna tillbaka, säger Ida i kassan. Det är bättre än bytesrätt, tänker Yuki, för då hade hon bara kunnat ta en annan vara.",
+   "Ida tittar på kvittot. – Oj, vi slog fel förra veckan. Du har betalat för två tröjor. Hon gör en återbetalning för båda till Yukis kort. – Det kan ta några dagar innan pengarna syns, säger hon."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur mycket växel får Mia?",
+    "promptSv": "Vad gör Yuki med sina yen?",
     "options": [
-     "27 kronor",
-     "23 kronor",
-     "50 kronor",
-     "Ingen"
+     "Hon sparar dem.",
+     "Hon växlar in dem till kronor.",
+     "Hon betalar äpplena med dem.",
+     "Hon ger bort dem."
     ],
-    "correctIndex": 0,
-    "explanationSv": "Hon betalar med en femtiolapp och får 27 kronor i växel.",
-    "explanationJa": "27クローナです。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q2",
-    "focus": "detail",
-    "statementSv": "Kassören kan växla Leos hundralapp.",
-    "correct": false,
-    "explanationSv": "”Tyvärr, betala gärna med jämna pengar.”",
-    "explanationJa": "くずせません。"
+    "correctIndex": 1,
+    "explanationSv": "På lördagen går hon till ett ställe i centrum där man kan växla pengar, och växlar in dem till kronor.",
+    "explanationJa": "ユキは{両替|りょうがえ}できる{店|みせ}で{円|えん}をクローナに{換|か}えます。"
    },
    {
     "kind": "choice",
-    "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför vill Aiko byta tröjan?",
+    "id": "q2",
+    "focus": "usage",
+    "promptSv": "Vad vill mannen när han säger att det är bra om Yuki har jämnt?",
     "options": [
-     "Den är trasig",
-     "Hon gillar inte färgen",
-     "Den är för liten",
-     "Den var för dyr"
+     "Att hon betalar med kort",
+     "Att hon betalar precis så mycket som det kostar",
+     "Att hon köper fler äpplen",
+     "Att hon visar kvittot"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Den är för liten.",
-    "explanationJa": "{小|ちい}さすぎるからです。"
+    "correctIndex": 1,
+    "explanationSv": "– Det är bra om du har jämnt, säger mannen.",
+    "explanationJa": "「ha jämnt」は、ちょうどの{金額|きんがく}を{持|も}っているという{意味|いみ}です。{男|おとこ}の{人|ひと}は、おつりのいらない{払|はら}い{方|かた}をしてほしいのです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Yuki har inget kvitto med sig till klädbutiken.",
+    "correct": false,
+    "explanationSv": "Hon har med sig originalkvittot.",
+    "explanationJa": "ユキはレシートの{原本|げんぽん}を{持|も}ってきています。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vad får man i butiken med bytesrätt?",
+    "focus": "inference",
+    "promptSv": "Varför tycker Yuki att öppet köp är bättre än bytesrätt?",
     "options": [
-     "Ett tillgodokvitto",
-     "Pengarna tillbaka",
-     "Ett presentkort",
-     "En ny tröja gratis"
+     "Hon får pengarna tillbaka.",
+     "Hon får en större tröja.",
+     "Det går snabbare.",
+     "Hon behöver inget kvitto."
     ],
     "correctIndex": 0,
-    "explanationSv": "Där får man ett tillgodokvitto i stället för pengar.",
-    "explanationJa": "{店|みせ}で{使|つか}える{伝票|でんぴょう}です。"
+    "explanationSv": "Det är bättre än bytesrätt, tänker Yuki, för då hade hon bara kunnat ta en annan vara.",
+    "explanationJa": "{交換|こうかん}{保証|ほしょう}だと{別|べつ}の{商品|しょうひん}しかもらえませんが、{返品|へんぴん}{保証|ほしょう}ならお{金|かね}が{戻|もど}ってきます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Aiko får tillbaka pengar för en tröja.",
+    "focus": "detail",
+    "statementSv": "Yuki får tillbaka pengarna för två tröjor.",
     "correct": true,
-    "explanationSv": "”Vi återbetalar den andra tröjan direkt till ditt kort.”",
-    "explanationJa": "1{枚|まい}{分|ぶん}が{返金|へんきん}されます。"
+    "explanationSv": "Hon gör en återbetalning för båda till Yukis kort.",
+    "explanationJa": "イーダは2{枚|まい}{分|ぶん}の{代金|だいきん}をユキのカードに{返金|へんきん}します。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om växel och att byta varor: om ni har jämna pengar, hur öppet köp fungerar och vad ni gör om kassören slår fel.",
+  "scenarioSv": "Ni pratar om att betala, byta och lämna tillbaka saker.",
   "discussionPoints": [
-   "Brukar du ha jämnt när du betalar kontant?",
-   "Har du någon gång bytt en vara? Vad hände?",
-   "Vad är skillnaden mellan öppet köp och bytesrätt?",
-   "Kan man byta varor lika lätt i Japan?"
+   "Betalar du oftast med kort eller kontanter?",
+   "Har du lämnat tillbaka något i en butik? Hur gick det?",
+   "Sparar du kvitton? Hur länge?",
+   "Hur fungerar det att lämna tillbaka varor i Japan?"
   ]
  },
  "standard": 2

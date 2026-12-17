@@ -1,30 +1,27 @@
 {
  "id": "m.slipning-och-polering",
- "contentVersion": 3,
- "updatedAt": "2026-12-02",
- "titleSv": "Slipning och polering",
- "titleJa": "{研磨|けんま}とつや{出|だ}し",
- "descriptionSv": "Hur man beskriver ytor och arbetet med att göra dem fina: att slipa trä och metall för hand och med maskin, att polera och lackera och att tala om hur en yta ser ut och känns.",
- "descriptionJa": "{表面|ひょうめん}と、それをきれいに{仕上|しあ}げる{作業|さぎょう}について{説明|せつめい}する{方法|ほうほう}を{学|まな}びます。{木|き}や{金属|きんぞく}を{手|て}や{機械|きかい}で{磨|みが}くこと、つやを{出|だ}したりニスを{塗|ぬ}ったりすること、そして{表面|ひょうめん}の{見|み}た{目|め}や{手触|てざわ}りについて{話|はな}す{方法|ほうほう}を{学|まな}びます。",
+ "contentVersion": 4,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Såga, slipa och lackera",
+ "titleJa": "のこぎりで{切|き}る・{磨|みが}く・ニスを{塗|ぬ}る",
+ "descriptionSv": "Lär dig förklara hur man gör en sågad yta slät och blank, vilka verktyg man använder för trä och för metall och varför man slipar i flera steg.",
+ "descriptionJa": "のこぎりで{切|き}った{面|めん}をなめらかでつやのある{表面|ひょうめん}にする{方法|ほうほう}、{木|き}と{金属|きんぞく}に{使|つか}う{道具|どうぐ}、そして{何段階|なんだんかい}かに{分|わ}けて{磨|みが}く{理由|りゆう}を{説明|せつめい}できるようになります。",
  "categoryId": "R07-A04-T02",
  "tags": [
   "verktyg",
-  "verkstad",
-  "material"
+  "trä"
  ],
  "level": "B1",
- "prerequisites": [
-  "m.borrning-och-sagning"
- ],
+ "prerequisites": [],
  "related": [],
- "recommendedOrder": 4025,
+ "recommendedOrder": 4010.6018,
  "words": [
   {
-   "senseId": "s.slipa.1",
+   "senseId": "s.såg.1",
    "active": true
   },
   {
-   "senseId": "s.yta.1",
+   "senseId": "s.sågblad.1",
    "active": true
   },
   {
@@ -44,16 +41,8 @@
    "active": true
   },
   {
-   "senseId": "s.grov.1",
-   "active": false
-  },
-  {
-   "senseId": "s.damm.1",
-   "active": true
-  },
-  {
    "senseId": "s.slipkloss.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.slät.1",
@@ -66,110 +55,90 @@
   {
    "senseId": "s.vinkelslip.1",
    "active": true
-  },
-  {
-   "senseId": "s.gnista.3",
-   "active": true
-  },
-  {
-   "senseId": "s.stålull.1",
-   "active": true
-  },
-  {
-   "senseId": "s.polera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.polermedel.1",
-   "active": false
-  },
-  {
-   "senseId": "s.blank.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Ett loppisbord blir som nytt",
+  "titleSv": "Från sågat trä till blank yta",
   "paragraphs": [
-   "Sofia har köpt ett gammalt bord på en loppis. Ytan är ojämn och full av repor. – Det ska bli som nytt, säger hon till sin vän Hiroshi. De bär ut bordet på gården för att slipa det.",
-   "Först slipar Sofia med en slipmaskin och grovt sandpapper. Det blir mycket damm, så båda har andningsskydd. Kanterna slipar hon för hand med en slipkloss, så att de inte blir runda.",
-   "Efter en timme är ytan helt slät. Sofia drar handen över träet och ler. Sedan lackerar hon bordet i tre tunna lager, och mellan varje lager slipar hon lätt med fint sandpapper.",
-   "Hiroshi har tagit med en gammal stol av järn. Han slipar bort rosten med en vinkelslip, och gnistorna sprutar över gården. De sista fläckarna tar han bort med stålull.",
-   "Till sist polerar Sofia de gamla handtagen av mässing med polermedel. Snart är de blanka igen. – Vilket fint bord, säger en granne som går förbi. Sofia är stolt. Ingen tror att det bara kostade 200 kronor."
+   "När man bygger något av trä börjar man ofta med att såga. En såg har ett tunt sågblad med vassa tänder. Tänderna tar bort små bitar av träet när man drar sågen fram och tillbaka. Ett sågblad för trä har större tänder än ett sågblad för metall, eftersom trä är mjukare.",
+   "När man har sågat är kanten ofta ojämn. Den kan ha små gropar och vassa kanter som man kan skada händerna på. Därför slipar man den. Att slipa betyder att man tar bort ett tunt lager av ytan, så att den blir slät. På samma sätt kan man slipa bort en repa i ett gammalt bord.",
+   "För hand slipar man med sandpapper. Det har små hårda korn på ena sidan och ett nummer som visar hur grovt det är: ju högre nummer, desto finare. Man börjar med grovt sandpapper och tar sedan finare och finare. Om man lindar papperet runt en slipkloss blir ytan jämnare än om man bara håller det i handen.",
+   "Stora ytor, som ett golv eller en dörr, slipar man hellre med en slipmaskin. Den har sandpapper som rör sig mycket snabbt. För metall och sten använder man i stället en vinkelslip. Den har en rund skiva som snurrar snabbt och kan både slipa och kapa. Det sprutar gnistor, så man måste skydda ögonen.",
+   "När ytan är slät kan man lackera den. Då får träet ett tunt och blankt lager som skyddar det mot vatten och smuts. Ofta lackerar man två gånger och slipar lätt mellan gångerna, eftersom det första lagret kan göra ytan lite ojämn igen."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur ser bordet ut när Sofia köper det?",
+    "promptSv": "Varför har ett sågblad för trä större tänder än ett sågblad för metall?",
     "options": [
-     "Det är blankt och fint",
-     "Ytan är ojämn och full av repor",
-     "Det saknar ett ben",
-     "Det är målat i rött"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Ytan är ojämn och full av repor.",
-    "explanationJa": "{表面|ひょうめん}がでこぼこで、{傷|きず}だらけです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför har de andningsskydd?",
-    "options": [
-     "Det luktar färg",
-     "Det är kallt ute",
-     "Det blir mycket damm",
-     "Grannen säger det"
+     "Trä är hårdare",
+     "Trä är billigare",
+     "Trä är mjukare",
+     "Trä är blötare"
     ],
     "correctIndex": 2,
-    "explanationSv": "Det blir mycket damm, så båda har andningsskydd.",
-    "explanationJa": "ほこりがたくさん{出|で}るからです。"
+    "explanationSv": "Ett sågblad för trä har större tänder än ett sågblad för metall, eftersom trä är mjukare.",
+    "explanationJa": "{木|き}は{金属|きんぞく}より{柔|やわ}らかいので、{木|き}{用|よう}ののこぎりの{刃|は}は{歯|は}が{大|おお}きくなっています。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Ju högre nummer sandpappret har, desto grövre är det.",
+    "correct": false,
+    "explanationSv": "Det har små hårda korn på ena sidan och ett nummer som visar hur grovt det är: ju högre nummer, desto finare.",
+    "explanationJa": "{紙|かみ}やすりは{番号|ばんごう}が{大|おお}きいほど{細|こま}かくなります。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad gör Sofia mellan varje lager?",
+    "focus": "usage",
+    "promptSv": "Vilket verktyg passar? Han slipade bort rost från en bit metall med en …",
     "options": [
-     "Hon polerar med stålull",
-     "Hon tvättar bordet",
-     "Hon slipar lätt med fint sandpapper",
-     "Hon använder vinkelslipen"
+     "slipkloss",
+     "vinkelslip",
+     "såg",
+     "hammare"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Mellan varje lager slipar hon lätt med fint sandpapper.",
-    "explanationJa": "{細|こま}かい{紙|かみ}やすりで{軽|かる}く{磨|みが}きます。"
+    "correctIndex": 1,
+    "explanationSv": "För metall och sten använder man i stället en vinkelslip.",
+    "explanationJa": "{金属|きんぞく}や{石|いし}には、ディスクグラインダー（vinkelslip）を{使|つか}います。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Det sprutar gnistor när Hiroshi använder vinkelslipen.",
+    "focus": "inference",
+    "statementSv": "Man slipar en kant som man har sågat bland annat för att inte skada händerna.",
     "correct": true,
-    "explanationSv": "Han slipar bort rosten med en vinkelslip, och gnistorna sprutar över gården.",
-    "explanationJa": "ディスクグラインダーを{使|つか}うと、{火花|ひばな}が{飛|と}び{散|ち}ります。"
+    "explanationSv": "Den kan ha små gropar och vassa kanter som man kan skada händerna på.",
+    "explanationJa": "{切|き}ったばかりの{端|はし}には{手|て}を{傷|きず}つける{鋭|するど}い{角|かど}があるので、{磨|みが}いて{平|たい}らにします。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Bordet var mycket dyrt.",
-    "correct": false,
-    "explanationSv": "Ingen tror att det bara kostade 200 kronor.",
-    "explanationJa": "テーブルはたった200クローナでした。"
+    "promptSv": "Varför slipar man ofta lätt innan man lackerar en andra gång?",
+    "options": [
+     "Det första lagret kan göra ytan lite ojämn igen",
+     "Det andra lagret torkar snabbare då",
+     "Annars blir ytan mörkare",
+     "Annars går sågbladet sönder"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Ofta lackerar man två gånger och slipar lätt mellan gångerna, eftersom det första lagret kan göra ytan lite ojämn igen.",
+    "explanationJa": "{最初|さいしょ}のニスの{層|そう}で{表面|ひょうめん}が{少|すこ}しでこぼこになることがあるので、{二|に}{回目|かいめ}を{塗|ぬ}る{前|まえ}に{軽|かる}く{磨|みが}きます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att renovera saker och göra gamla saker fina igen.",
+  "scenarioSv": "Ni pratar om att bygga och laga saker av trä.",
   "discussionPoints": [
-   "Har du någon gång renoverat en möbel eller en cykel?",
-   "Köper du gärna begagnade saker på loppis?",
-   "Vad är bäst: att laga och renovera eller att köpa nytt?",
-   "Vilka material tycker du är vackrast: trä, metall eller något annat?"
+   "Har du byggt något av trä? Vad?",
+   "Vilka verktyg har du hemma?",
+   "Skulle du hellre slipa för hand eller med en maskin? Varför?",
+   "Vad kan man göra för att skydda sig när man använder en vinkelslip?"
   ]
  },
  "standard": 2

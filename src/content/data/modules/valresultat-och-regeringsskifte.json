@@ -1,11 +1,11 @@
 {
  "id": "m.valresultat-och-regeringsskifte",
- "contentVersion": 6,
- "updatedAt": "2026-12-09",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-17",
  "titleSv": "Valresultat och regeringsskifte",
  "titleJa": "{選挙結果|せんきょけっか}と{政権交代|せいけんこうたい}",
- "descriptionSv": "Du lär dig att tala om ett valresultat, om vinnare och förlorare på valnatten, och om vad som händer när makten byter händer och en ny regering tar över.",
- "descriptionJa": "{選挙結果|せんきょけっか}について、{選挙|せんきょ}の{夜|よる}の{勝者|しょうしゃ}と{敗者|はいしゃ}について、そして{権力|けんりょく}が{移|うつ}り{新|あたら}しい{政府|せいふ}が{引|ひ}き{継|つ}ぐときに{何|なに}が{起|お}こるかについて{話|はな}せるようになります。",
+ "descriptionSv": "Lär dig läsa och diskutera ett valresultat och förklara vad som händer när makten byter händer.",
+ "descriptionJa": "{選挙結果|せんきょけっか}を{読|よ}んで{話|はな}し{合|あ}い、{権力|けんりょく}が{交代|こうたい}するときに{何|なに}が{起|お}きるかを{説明|せつめい}できるようになります。",
  "categoryId": "R03-A01-T03",
  "tags": [
   "politik",
@@ -13,11 +13,15 @@
  ],
  "level": "B2",
  "prerequisites": [
-  "m.folkomrostningar"
+  "m.for-och-emot-i-en-folkomrostning"
  ],
  "related": [],
- "recommendedOrder": 1327,
+ "recommendedOrder": 1300.5076,
  "words": [
+  {
+   "senseId": "s.högertrafik.1",
+   "active": true
+  },
   {
    "senseId": "s.valresultat.1",
    "active": true
@@ -36,7 +40,7 @@
   },
   {
    "senseId": "s.valvaka.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.jubla.1",
@@ -47,138 +51,104 @@
    "active": true
   },
   {
-   "senseId": "s.block.1",
-   "active": true
-  },
-  {
-   "senseId": "s.vågmästare.1",
-   "active": true
-  },
-  {
-   "senseId": "s.makt.1",
-   "active": true
-  },
-  {
-   "senseId": "s.sittande.1",
-   "active": false
-  },
-  {
    "senseId": "s.regeringsskifte.1",
    "active": true
   },
   {
    "senseId": "s.maktskifte.1",
-   "active": false
-  },
-  {
-   "senseId": "s.avgå.2",
    "active": true
-  },
-  {
-   "senseId": "s.tillträda.1",
-   "active": true
-  },
-  {
-   "senseId": "s.efterträda.1",
-   "active": false
   }
  ],
  "reading": {
-  "titleSv": "Efter valet",
+  "titleSv": "Att läsa ett valresultat",
   "paragraphs": [
-   "På valnatten samlas varje parti på sin egen valvaka. När valresultatet börjar komma in jublar en del, medan andra blir tysta. Ett parti har ökat sin röstandel med flera procentenheter och firar en stor valseger. Ett annat gör sin största valförlust på länge.",
-   "Sent på natten står det klart. Ledaren för det parti som har förlorat går fram, erkänner sig besegrad och tackar sina väljare.",
-   "I Sverige har partierna ofta arbetat tillsammans i två block. Ibland är inget block tillräckligt stort. Då kan ett litet parti bli vågmästare, eftersom det kan bestämma vilken sida som får makten.",
-   "Om de sittande ledarna förlorar makten blir det ett regeringsskifte. Den gamla ledaren avgår, och en ny ledare tillträder och efterträder honom eller henne.",
-   "Att makten kan byta händer efter ett val är något som många tar för givet. Men ett lugnt maktskifte är inte självklart i alla länder."
+   "Ett valresultat visar hur väljarna har röstat. Det viktigaste måttet är röstandelen, alltså hur stor del av alla röster ett parti har fått. Röstandelen bestämmer sedan hur många mandat partiet får i riksdagen.",
+   "Ett parti som ökar sin röstandel mycket talar gärna om en valseger, även om det inte blir störst. På samma sätt kan ett stort parti göra en valförlust om det tappar många röster. Orden valseger och valförlust handlar alltså ofta om jämförelsen med förra valet.",
+   "På valnatten följer partierna rösträkningen på sina valvakor. När siffrorna kommer in jublar en del, medan andra blir tysta. Sent på natten brukar ledaren för den sida som har förlorat erkänna sig besegrad och tacka sina väljare.",
+   "Om den sittande regeringen inte längre har stöd i riksdagen blir det ett regeringsskifte. Ordet maktskifte är bredare och kan gälla makt i en kommun, ett företag eller en förening. Att ett maktskifte sker lugnt efter ett val är inte självklart i alla länder.",
+   "Ett resultat är inte alltid det sista ordet. År 1955 röstade Sverige i en folkomröstning om högertrafik. Över 80 procent röstade nej. Ändå beslutade riksdagen några år senare att landet skulle byta, och 1967 gick Sverige över till högertrafik. Folkomröstningen var nämligen bara rådgivande."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Var är partierna på valnatten?",
+    "promptSv": "Vad bestämmer hur många mandat ett parti får?",
     "options": [
-     "I vallokalerna",
-     "På sina valvakor",
-     "I valstugorna",
-     "Hemma hos väljarna"
+     "Röstandelen",
+     "Valvakan",
+     "Partiledaren",
+     "Förra valet"
     ],
-    "correctIndex": 1,
-    "explanationSv": "På valnatten samlas varje parti på sin egen valvaka.",
-    "explanationJa": "{各党|かくとう}は{開票|かいひょう}の{夜|よる}、それぞれの{集|つど}いに{集|あつ}まります。"
+    "correctIndex": 0,
+    "explanationSv": "Röstandelen bestämmer sedan hur många mandat partiet får i riksdagen.",
+    "explanationJa": "{得票率|とくひょうりつ}によって、{国会|こっかい}での{議席数|ぎせきすう}が{決|き}まります。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "När kan ett litet parti bli vågmästare?",
-    "options": [
-     "När det får flest röster",
-     "När inget block är tillräckligt stort",
-     "När det klarar spärren med god marginal",
-     "När det har många kandidater"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Ibland är inget block tillräckligt stort. Då kan ett litet parti bli vågmästare …",
-    "explanationJa": "どちらの{陣営|じんえい}も{十分|じゅうぶん}な{大|おお}きさでないときです。"
+    "focus": "inference",
+    "statementSv": "Ett parti kan tala om valseger utan att bli störst.",
+    "correct": true,
+    "explanationSv": "Ett parti som ökar sin röstandel mycket talar gärna om en valseger, även om det inte blir störst.",
+    "explanationJa": "{大|おお}きく{票|ひょう}を{伸|の}ばせば、{第一党|だいいっとう}でなくても「{勝利|しょうり}」と{言|い}います。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad gör ledaren för det parti som har förlorat?",
+    "focus": "usage",
+    "promptSv": "Vad gör ledaren för den sida som har förlorat?",
     "options": [
-     "Erkänner sig besegrad och tackar väljarna",
      "Jublar högt",
-     "Överklagar valet",
-     "Kandiderar igen samma natt"
+     "Firar en valseger",
+     "Räknar rösterna igen",
+     "Erkänner sig besegrad"
     ],
-    "correctIndex": 0,
-    "explanationSv": "… erkänner sig besegrad och tackar sina väljare.",
-    "explanationJa": "{敗北|はいぼく}を{認|みと}めて、{有権者|ゆうけんしゃ}に{感謝|かんしゃ}します。"
+    "correctIndex": 3,
+    "explanationSv": "Sent på natten brukar ledaren för den sida som har förlorat erkänna sig besegrad och tacka sina väljare.",
+    "explanationJa": "{負|ま}けた{側|がわ}のリーダーは{敗北|はいぼく}を{認|みと}め、{有権者|ゆうけんしゃ}に{感謝|かんしゃ}します。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Vid ett regeringsskifte tillträder en ny ledare.",
-    "correct": true,
-    "explanationSv": "Den gamla ledaren avgår, och en ny ledare tillträder …",
-    "explanationJa": "{新|あたら}しいリーダーが{就任|しゅうにん}します。"
+    "focus": "usage",
+    "statementSv": "Ordet maktskifte kan bara användas om regeringen.",
+    "correct": false,
+    "explanationSv": "Ordet maktskifte är bredare och kan gälla makt i en kommun, ett företag eller en förening.",
+    "explanationJa": "「maktskifte」は{市町村|しちょうそん}や{会社|かいしゃ}、{協会|きょうかい}の{権力|けんりょく}にも{使|つか}えます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Ett parti som har ökat sin röstandel har gjort en valförlust.",
-    "correct": false,
-    "explanationSv": "Ett parti har ökat sin röstandel med flera procentenheter och firar en stor valseger.",
-    "explanationJa": "{得票率|とくひょうりつ}を{伸|の}ばした{党|とう}は{勝利|しょうり}を{祝|いわ}っています。"
+    "promptSv": "Varför kunde Sverige byta till högertrafik trots att de flesta röstade nej?",
+    "options": [
+     "Rösterna räknades fel",
+     "Ingen röstade i folkomröstningen",
+     "Folkomröstningen var bara rådgivande",
+     "Regeringen hade gjort en valförlust"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Folkomröstningen var nämligen bara rådgivande.",
+    "explanationJa": "{国民投票|こくみんとうひょう}は{助言|じょげん}としての{意味|いみ}しかなかったので、{国会|こっかい}は{別|べつ}の{決定|けってい}ができました。"
    }
   ],
   "factSources": [
    {
-    "text": "I svensk politik har partierna under långa perioder samarbetat i två block, och ett mindre parti kan bli vågmästare när inget block har egen majoritet.",
-    "source": "riksdagen.se; regeringen.se",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Hur en ny regering bildas och när den gamla avgår regleras i Regeringsformen 6 kap.",
-    "source": "Regeringsformen 6 kap.",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "text": "Folkomröstningen om högertrafik 1955 gav över 80 procent nej; Sverige bytte till högertrafik 1967.",
+    "source": "Nationalencyklopedin, högertrafikomläggningen",
+    "checked": "2026-12-16",
+    "recheck": "aldrig"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om valresultat och om vad som händer när makten byter händer.",
+  "scenarioSv": "Ni tittar tillsammans på valresultatet i ett val och pratar om vad det betyder.",
   "discussionPoints": [
-   "Har du följt en valnatt i Sverige eller i Japan?",
-   "Varför är det viktigt att den som förlorar erkänner sig besegrad?",
-   "Vad tycker du om att ett litet parti kan bli vågmästare?",
-   "Hur ofta byter makten händer i Japan?"
+   "Hur brukar valnatten se ut i ditt land?",
+   "Vad tycker du att en ledare ska säga när hon eller han erkänner sig besegrad?",
+   "Är det rätt att riksdagen beslutar mot en folkomröstning? Varför eller varför inte?",
+   "Vad behövs för att ett maktskifte ska ske lugnt?"
   ]
  },
  "standard": 2

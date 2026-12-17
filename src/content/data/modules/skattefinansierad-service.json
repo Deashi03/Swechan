@@ -1,11 +1,11 @@
 {
  "id": "m.skattefinansierad-service",
- "contentVersion": 11,
- "updatedAt": "2026-12-13",
+ "contentVersion": 12,
+ "updatedAt": "2026-12-17",
  "titleSv": "Skattefinansierad service",
  "titleJa": "{税金|ぜいきん}で{賄|まかな}われるサービス",
- "descriptionSv": "Du lär dig hur kommuner och regioner får in pengar genom skatt och statsbidrag och vilken service som betalas med skattepengar, från skolan till socialtjänsten.",
- "descriptionJa": "{市町村|しちょうそん}やレギオンが{税金|ぜいきん}や{国|くに}の{補助金|ほじょきん}でどのようにお{金|かね}を{得|え}ているか、そして{学校|がっこう}から{社会福祉|しゃかいふくし}サービスまで、どんなサービスが{税金|ぜいきん}で{賄|まかな}われているかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur kommunerna och regionerna får sina pengar och vad skatten går till.",
+ "descriptionJa": "{市町村|しちょうそん}と{広域|こういき}{自治体|じちたい}がどのようにお{金|かね}を{得|え}て、{税金|ぜいきん}が{何|なに}に{使|つか}われるかを{説明|せつめい}できるようになります。",
  "categoryId": "R03-A01-T04",
  "tags": [
   "politik",
@@ -17,19 +17,15 @@
   "m.regioners-ansvar"
  ],
  "related": [],
- "recommendedOrder": 1334,
+ "recommendedOrder": 1300.523,
  "words": [
   {
-   "senseId": "s.skatt.1",
+   "senseId": "s.regional-utveckling.1",
    "active": true
   },
   {
    "senseId": "s.kommunalskatt.1",
    "active": true
-  },
-  {
-   "senseId": "s.skattesats.1",
-   "active": false
   },
   {
    "senseId": "s.skattebetalare.1",
@@ -45,18 +41,14 @@
   },
   {
    "senseId": "s.statsbidrag.1",
-   "active": false
-  },
-  {
-   "senseId": "s.offentlig-sektor.1",
-   "active": false
-  },
-  {
-   "senseId": "s.välfärd.1",
    "active": true
   },
   {
-   "senseId": "s.grundskola.1",
+   "senseId": "s.offentlig-sektor.1",
+   "active": true
+  },
+  {
+   "senseId": "s.välfärd.1",
    "active": true
   },
   {
@@ -66,142 +58,98 @@
   {
    "senseId": "s.hemtjänst.1",
    "active": true
-  },
-  {
-   "senseId": "s.socialtjänst.1",
-   "active": true
-  },
-  {
-   "senseId": "s.räddningstjänst.1",
-   "active": true
-  },
-  {
-   "senseId": "s.bibliotek.1",
-   "active": true
-  },
-  {
-   "senseId": "s.snöröjning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.avgift.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Vart går skatten?",
+  "titleSv": "Vad går skatten till?",
   "paragraphs": [
-   "Yuki har just fått sin första lön i Sverige. Hon blir förvånad när hon ser hur mycket skatt hon betalar. Det mesta är kommunalskatt, som går till kommunen och regionen där hon bor. Skattesatsen är olika i olika kommuner, men den brukar vara drygt 30 procent.",
-   "– Vad får jag för pengarna? frågar Yuki sin kollega Lars. – Ganska mycket, svarar han. Vi skattebetalare finansierar en stor del av välfärden. Skolan, vården och omsorgen är skattefinansierade.",
-   "Lars räknar upp exempel. Hans son går i grundskolan, och den är gratis. Hans pappa får hemtjänst, och om han blir för gammal för att bo hemma finns äldreomsorgen. Socialtjänsten hjälper människor som har det svårt.",
-   "Kommunen betalar också för räddningstjänsten, biblioteket och snöröjningen på gatorna. Skatten är kommunernas största inkomst, men de får även statsbidrag från staten. För en del service betalar man en avgift, till exempel för förskolan, men avgiften täcker bara en liten del av vad den kostar.",
-   "– Så skatten är inte bara pengar som försvinner, säger Yuki. – Nej, säger Lars. Men många vill förstås att offentlig sektor använder pengarna på ett klokt sätt."
+   "Varje månad dras kommunalskatt från lönen. En del går till kommunen och en del till regionen. Tillsammans är det oftast drygt 30 procent av inkomsten, men det skiljer mellan kommunerna. De flesta svenskar betalar bara kommunalskatt och ingen statlig inkomstskatt.",
+   "Vad får skattebetalarna för pengarna? En stor del av välfärden i Sverige är skattefinansierad. Det betyder att den som använder skolan eller sjukvården betalar ingenting eller bara en liten avgift. Resten finansierar vi alla med skatten.",
+   "Kommunerna ansvarar för äldreomsorgen. Den vanligaste formen är hemtjänst, där personal kommer hem till den som behöver hjälp, till exempel med mat, städning och dusch. Tanken är att människor ska kunna bo kvar hemma så länge som möjligt.",
+   "Kommunernas största inkomst är skatten, men de får även statsbidrag från staten. Vissa statsbidrag får kommunen använda som den vill, andra bara till en viss sak, till exempel skolan. Regionerna använder sina pengar framför allt till sjukvården, men också till regional utveckling, till exempel bättre vägar och fler jobb.",
+   "Den offentliga sektorn är alltså stor i Sverige, och den är en stor arbetsgivare. Hur stor den ska vara är en av de viktigaste frågorna i politiken."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vart går det mesta av Yukis skatt?",
+    "promptSv": "Vart går kommunalskatten?",
     "options": [
-     "Till staten",
      "Till kommunen och regionen",
-     "Till hennes arbetsgivare",
-     "Till Lars"
+     "Bara till staten",
+     "Till företagen",
+     "Till skattebetalarna"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Det mesta är kommunalskatt, som går till kommunen och regionen där hon bor.",
-    "explanationJa": "{大部分|だいぶぶん}は{住|す}んでいる{市町村|しちょうそん}と{広域|こういき}{自治体|じちたい}に{入|はい}ります。"
+    "correctIndex": 0,
+    "explanationSv": "En del går till kommunen och en del till regionen.",
+    "explanationJa": "{地方|ちほう}{所得税|しょとくぜい}の{一部|いちぶ}は{市町村|しちょうそん}に、{一部|いちぶ}は{広域|こういき}{自治体|じちたい}に{入|はい}ります。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "usage",
-    "promptSv": "Vad betyder det att skolan är skattefinansierad?",
-    "options": [
-     "Eleverna betalar själva",
-     "Den ägs av ett företag",
-     "Den betalas med skatt",
-     "Den är mycket dyr"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Skolan, vården och omsorgen är skattefinansierade.",
-    "explanationJa": "{税金|ぜいきん}で{費用|ひよう}が{払|はら}われているということです。"
+    "statementSv": "Att något är skattefinansierat betyder att den som använder det betalar allt själv.",
+    "correct": false,
+    "explanationSv": "Det betyder att den som använder skolan eller sjukvården betalar ingenting eller bara en liten avgift.",
+    "explanationJa": "{税金|ぜいきん}で{賄|まかな}われるので、{利用者|りようしゃ}は{何|なに}も{払|はら}わないか、{少|すこ}しだけ{払|はら}います。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "detail",
-    "promptSv": "Vilken service får Lars pappa?",
+    "promptSv": "Vad är den vanligaste formen av äldreomsorg?",
     "options": [
-     "Grundskola",
-     "Snöröjning",
-     "Förskola",
-     "Hemtjänst"
+     "Statsbidrag",
+     "Hemtjänst",
+     "Regional utveckling",
+     "Sjukhus"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Hans pappa får hemtjänst …",
-    "explanationJa": "{訪問介護|ほうもんかいご}を{受|う}けています。"
+    "correctIndex": 1,
+    "explanationSv": "Den vanligaste formen är hemtjänst, där personal kommer hem till den som behöver hjälp, till exempel med mat, städning och dusch.",
+    "explanationJa": "もっとも{一般的|いっぱんてき}なのは{訪問介護|ほうもんかいご}です。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Kommunerna får bara pengar från kommunalskatten.",
-    "correct": false,
-    "explanationSv": "Skatten är kommunernas största inkomst, men de får även statsbidrag från staten.",
-    "explanationJa": "{国|くに}からの{補助金|ほじょきん}も{受|う}け{取|と}ります。"
+    "statementSv": "Kommunerna får pengar både från skatten och från staten.",
+    "correct": true,
+    "explanationSv": "Kommunernas största inkomst är skatten, men de får även statsbidrag från staten.",
+    "explanationJa": "{自治体|じちたい}は{税金|ぜいきん}のほかに、{国|くに}からの{補助金|ほじょきん}も{受|う}け{取|と}ります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Avgiften för förskolan betalar inte hela kostnaden.",
-    "correct": true,
-    "explanationSv": "… avgiften täcker bara en liten del av vad den kostar.",
-    "explanationJa": "{料金|りょうきん}は{費用|ひよう}のほんの{一部|いちぶ}にしかなりません。"
+    "promptSv": "Varför är hemtjänsten viktig för många äldre?",
+    "options": [
+     "De kan bo kvar hemma längre",
+     "De slipper betala skatt",
+     "De får arbeta i den offentliga sektorn",
+     "De får statsbidrag"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Tanken är att människor ska kunna bo kvar hemma så länge som möjligt.",
+    "explanationJa": "{訪問介護|ほうもんかいご}のおかげで、できるだけ{長|なが}く{自宅|じたく}で{暮|く}らせるからです。"
    }
   ],
   "factSources": [
    {
-    "text": "Kommunalskatten går till kommunen och regionen. Den sammanlagda skattesatsen är olika i olika kommuner och har länge legat på drygt 30 procent.",
-    "source": "skatteverket.se; scb.se",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "De flesta betalar bara kommunal inkomstskatt. Statlig inkomstskatt betalas först över en viss inkomstnivå.",
-    "source": "skatteverket.se",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Skatten är kommunernas största inkomstkälla, och kommunerna får också statsbidrag.",
-    "source": "skr.se (Sveriges Kommuner och Regioner)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Kommunerna ansvarar bland annat för förskola, grundskola, äldreomsorg, socialtjänst, räddningstjänst, bibliotek och gator.",
-    "source": "skr.se (Sveriges Kommuner och Regioner)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Grundskolan är avgiftsfri, medan kommunerna får ta ut en avgift för förskolan.",
-    "source": "Skollag (2010:800)",
-    "checked": "2026-12-02",
+    "text": "Den sammanlagda kommunalskatten är i genomsnitt drygt 30 procent, och de flesta betalar ingen statlig inkomstskatt.",
+    "source": "SCB, Kommunalskatter; Skatteverket, skiktgräns för statlig inkomstskatt",
+    "checked": "2026-12-16",
     "recheck": "årligen"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om skatt och om den service som kommunen och regionen ger.",
+  "scenarioSv": "Du har fått ditt första lönebesked i Sverige och undrar vad skatten går till.",
   "discussionPoints": [
-   "Vilken skattefinansierad service använder du mest?",
-   "Tycker du att skatten i Sverige är hög eller rimlig?",
-   "Vad ska man betala med avgifter, och vad ska skatten betala?",
-   "Hur fungerar skatten till kommunen i Japan?"
+   "Vad tycker du är viktigast att skatten betalar för?",
+   "Är det rätt att skatten är olika hög i olika kommuner?",
+   "Hur tas de äldre om hand i ditt land?",
+   "Ska den offentliga sektorn vara stor eller liten? Varför?"
   ]
  },
  "standard": 2

@@ -1,0 +1,147 @@
+{
+ "id": "m.bilens-avgaser-och-miljon",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-16",
+ "titleSv": "Bilens avgaser och miljön",
+ "titleJa": "{車|くるま}の{排気|はいき}ガスと{環境|かんきょう}",
+ "descriptionSv": "Lär dig förklara hur avgaserna från en bil görs tystare och renare, vilka gaser som är farliga och vilka regler som finns för att minska utsläppen.",
+ "descriptionJa": "{車|くるま}の{排気|はいき}ガスをどのように{静|しず}かできれいにするか、どんなガスが{危険|きけん}か、そして{排出|はいしゅつ}を{減|へ}らすためにどんな{規則|きそく}があるかを{説明|せつめい}できるようになります。",
+ "categoryId": "R07-A06-T01",
+ "tags": [
+  "fordon",
+  "miljö"
+ ],
+ "level": "B2",
+ "prerequisites": [
+  "m.avgassystem"
+ ],
+ "related": [],
+ "recommendedOrder": 4210.6126,
+ "words": [
+  {
+   "senseId": "s.ljuddämpare.1",
+   "active": true
+  },
+  {
+   "senseId": "s.katalysator.2",
+   "active": true
+  },
+  {
+   "senseId": "s.partikelfilter.1",
+   "active": true
+  },
+  {
+   "senseId": "s.avgasrening.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kväveoxid.1",
+   "active": true
+  },
+  {
+   "senseId": "s.släppa-ut.2",
+   "active": true
+  },
+  {
+   "senseId": "s.miljöklass.1",
+   "active": true
+  },
+  {
+   "senseId": "s.miljözon.1",
+   "active": true
+  },
+  {
+   "senseId": "s.tomgångskörning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.ryka.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Renare avgaser",
+  "paragraphs": [
+   "När bensin eller diesel brinner i en bilmotor bildas avgaser. De leds genom avgassystemet under bilen och kommer ut genom avgasröret. På vägen passerar de flera delar som gör dem tystare och renare. Ljuddämparen gör att motorn låter mindre. Om den rostar sönder hör man det direkt.",
+   "Avgasrening betyder att man tar bort eller minskar farliga ämnen i avgaserna. Den viktigaste delen är katalysatorn, som gör de farligaste gaserna mindre giftiga. Katalysatorn fungerar först när den har blivit varm, så de första minuterna efter att man har startat en kall bil släpper bilen ut mer. Dieselbilar har också ett partikelfilter som fångar sot. Om partikelfiltret är fullt kan det ryka svart ur avgasröret.",
+   "En av de farligaste gaserna är kväveoxid, som bildas när bränsle brinner vid hög temperatur. Kväveoxider gör att det blir svårare att andas, och de är ett problem i stora städer med mycket trafik. Dieselbilar släpper ut mer kväveoxider än bensinbilar. Avgasreningen kan däremot inte ta bort koldioxiden, som påverkar klimatet.",
+   "Varje bil har en miljöklass, som visar hur mycket farliga ämnen den släpper ut. Den står i bilens papper. Miljöklassen kan avgöra om bilen får köra i en miljözon, ett område i en stad där bilar som släpper ut mycket inte får köra. I Sverige gäller miljözonerna främst tunga lastbilar och bussar, men en kommun kan också ha strängare regler för personbilar.",
+   "Man kan också minska utsläppen själv. Tomgångskörning, alltså att låta motorn gå fast bilen står still, ger onödiga avgaser och buller. Därför finns det regler mot det i många kommuner, och vid skolor ser man ofta skyltar om att man ska stänga av motorn."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Vad gör ljuddämparen?",
+    "options": [
+     "Den gör att motorn låter mindre",
+     "Den fångar sot",
+     "Den gör gaserna mindre giftiga",
+     "Den visar bilens miljöklass"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Ljuddämparen gör att motorn låter mindre.",
+    "explanationJa": "マフラーはエンジンの{音|おと}を{小|ちい}さくします。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Katalysatorn fungerar bäst när den är kall.",
+    "correct": false,
+    "explanationSv": "Katalysatorn fungerar först när den har blivit varm, så de första minuterna efter att man har startat en kall bil släpper bilen ut mer.",
+    "explanationJa": "{触媒|しょくばい}は{温|あたた}まってから{働|はたら}くので、{冷|つめ}たい{車|くるま}をかけた{直後|ちょくご}は{排出|はいしゅつ}が{多|おお}くなります。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Vad kallas det att låta motorn gå fast bilen står still?",
+    "options": [
+     "Avgasrening",
+     "Tomgångskörning",
+     "Miljöklass",
+     "Ljuddämpare"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Tomgångskörning, alltså att låta motorn gå fast bilen står still, ger onödiga avgaser och buller.",
+    "explanationJa": "{車|くるま}が{止|と}まっているのにエンジンをかけたままにすることを「tomgångskörning（アイドリング）」と{言|い}います。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
+    "focus": "inference",
+    "statementSv": "En bil med bra avgasrening släpper inte ut någon koldioxid.",
+    "correct": false,
+    "explanationSv": "Avgasreningen kan däremot inte ta bort koldioxiden, som påverkar klimatet.",
+    "explanationJa": "{排気|はいき}ガス{浄化|じょうか}では{二酸化炭素|にさんかたんそ}は{取|と}り{除|のぞ}けません。"
+   },
+   {
+    "kind": "choice",
+    "id": "q5",
+    "focus": "inference",
+    "promptSv": "Vad kan det betyda om det ryker svart ur avgasröret på en dieselbil?",
+    "options": [
+     "Att ljuddämparen är ny",
+     "Att katalysatorn är varm",
+     "Att bilen har bra miljöklass",
+     "Att partikelfiltret är fullt"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Om partikelfiltret är fullt kan det ryka svart ur avgasröret.",
+    "explanationJa": "{粒子|りゅうし}フィルターがいっぱいになると、{排気管|はいきかん}から{黒|くろ}い{煙|けむり}が{出|で}ることがあります。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om bilar, luft och regler i staden.",
+  "discussionPoints": [
+   "Är luften ren där du bor? Hur märks det?",
+   "Tycker du att det ska finnas miljözoner för personbilar? Varför?",
+   "Brukar du se bilar som står på tomgång? Var?",
+   "Vilka regler för bilar finns i städer i Japan?"
+  ]
+ },
+ "standard": 2
+}

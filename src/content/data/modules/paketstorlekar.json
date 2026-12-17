@@ -1,7 +1,7 @@
 {
  "id": "m.paketstorlekar",
- "contentVersion": 7,
- "updatedAt": "2026-12-13",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-17",
  "titleSv": "Paketstorlekar",
  "titleJa": "{荷物|にもつ}のサイズ",
  "descriptionSv": "Lär dig vad som bestämmer priset på ett paket och hur du packar så att sakerna inte går sönder på vägen.",
@@ -10,12 +10,12 @@
  "tags": [
   "post"
  ],
- "level": "A2",
+ "level": "B1",
  "prerequisites": [
-  "m.kuvert-och-frimarken"
+  "m.bibliotekstjanster"
  ],
  "related": [],
- "recommendedOrder": 531,
+ "recommendedOrder": 500.7145,
  "words": [
   {
    "senseId": "s.paketstorlek.1",
@@ -26,16 +26,8 @@
    "active": true
   },
   {
-   "senseId": "s.maxvikt.1",
-   "active": true
-  },
-  {
-   "senseId": "s.omkrets.1",
-   "active": false
-  },
-  {
    "senseId": "s.skrymmande.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.storbrev.1",
@@ -43,27 +35,15 @@
   },
   {
    "senseId": "s.varubrev.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.packa-in.1",
    "active": true
   },
   {
-   "senseId": "s.bubbelplast.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kartong.1",
-   "active": true
-  },
-  {
    "senseId": "s.fylla-ut.1",
    "active": true
-  },
-  {
-   "senseId": "s.tomrum.1",
-   "active": false
   },
   {
    "senseId": "s.packtejp.1",
@@ -75,13 +55,13 @@
   },
   {
    "senseId": "s.varsamt.1",
-   "active": false
+   "active": true
   }
  ],
  "reading": {
   "titleSv": "Ett paket till Japan",
   "paragraphs": [
-   "Aiko ska skicka saker till sin mamma i Japan. Priset beror på paketstorleken och vikten. På PostNords sida står maxmått och maxvikt för varje storlek.",
+   "Aiko ska skicka saker till sin mamma i Japan. Priset beror på paketstorleken och vikten. På PostNords sida står maxmåttet för varje storlek och hur mycket paketet högst får väga.",
    "Hon har en kudde och tre koppar. Kudden är lätt men skrymmande. Ett mellanstort paket räcker. Längd plus omkrets får inte vara för mycket.",
    "Hon packar in kopparna i bubbelplast. Sedan måste hon fylla ut med tidningspapper, så att det inte finns något tomrum i kartongen.",
    "Hon tejpar igen kartongen med packtejp. På paketet skriver hon: ”Hanteras varsamt”.",
@@ -102,22 +82,22 @@
     ],
     "correctIndex": 3,
     "explanationSv": "Priset beror på paketstorleken och vikten.",
-    "explanationJa": "サイズと{重|おも}さです。"
+    "explanationJa": "{料金|りょうきん}は{荷物|にもつ}のサイズと{重|おも}さによって{変|か}わります。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Hur är kudden?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att kudden är skrymmande?",
     "options": [
-     "Lätt men skrymmande",
-     "Tung och liten",
-     "Ömtålig",
-     "Stor och tung"
+     "Den är tung och liten.",
+     "Den går lätt sönder.",
+     "Den är mycket dyr.",
+     "Den tar mycket plats men är lätt."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "explanationSv": "Kudden är lätt men skrymmande.",
-    "explanationJa": "{軽|かる}いけれどかさばります。"
+    "explanationJa": "「skrymmande」は、{重|おも}くないのに{場所|ばしょ}をとる、つまりかさばるという{意味|いみ}です。"
    },
    {
     "kind": "choice",
@@ -132,7 +112,7 @@
     ],
     "correctIndex": 3,
     "explanationSv": "Hon packar in kopparna i bubbelplast.",
-    "explanationJa": "プチプチです。"
+    "explanationJa": "アイコはカップをプチプチ（{気泡緩衝材|きほうかんしょうざい}）で{包|つつ}みます。"
    },
    {
     "kind": "truefalse",
@@ -141,7 +121,7 @@
     "statementSv": "Mia skickar boken som storbrev.",
     "correct": false,
     "explanationSv": "En liten bok till en kompis i Sverige skickar Mia som varubrev.",
-    "explanationJa": "{小型|こがた}{物品|ぶっぴん}{郵便|ゆうびん}で{送|おく}ります。"
+    "explanationJa": "ミアは{本|ほん}を{定形外|ていけいがい}{郵便|ゆうびん}ではなく、{小型|こがた}{物品|ぶっぴん}{郵便|ゆうびん}で{送|おく}ります。"
    },
    {
     "kind": "truefalse",
@@ -150,7 +130,7 @@
     "statementSv": "Det är dyrt att skicka paketet.",
     "correct": true,
     "explanationSv": "”Det kostar mer än sakerna”, skrattar Aiko.",
-    "explanationJa": "{中身|なかみ}より{高|たか}いです。"
+    "explanationJa": "アイコは、{送料|そうりょう}のほうが{中身|なかみ}より{高|たか}いと{笑|わら}っています。"
    }
   ],
   "factSources": [

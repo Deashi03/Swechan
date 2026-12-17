@@ -1,47 +1,26 @@
 {
- "standard": 2,
  "id": "m.infektionssjukdomar",
- "contentVersion": 3,
- "updatedAt": "2026-12-03",
+ "contentVersion": 4,
+ "updatedAt": "2026-12-17",
  "titleSv": "Infektionssjukdomar",
  "titleJa": "{感染症|かんせんしょう}",
- "descriptionSv": "Lär dig förstå hur sjukdomar smittar och sprids, från vanliga barnsjukdomar till epidemier, och hur man skyddar sig mot smitta.",
- "descriptionJa": "{子|こ}どもによくある{病気|びょうき}から{流行病|りゅうこうびょう}まで、{病気|びょうき}がどのようにうつり{広|ひろ}がるのか、そしてどう{身|み}を{守|まも}るかがわかるようになります。",
+ "descriptionSv": "Lär dig prata om vanliga infektionssjukdomar hos barn och vuxna, berätta om din sjukdomshistoria för en läkare och förstå regler för bokade tider.",
+ "descriptionJa": "{子|こ}どもや{大人|おとな}によくある{感染症|かんせんしょう}について{話|はな}し、{医師|いし}に{自分|じぶん}の{病歴|びょうれき}を{伝|つた}え、{予約|よやく}のルールを{理解|りかい}できるようになります。",
  "categoryId": "R02-A02-T03",
  "tags": [
   "hälsa",
   "sjukdom",
-  "infektion"
+  "vård"
  ],
  "level": "B1",
  "prerequisites": [
-  "m.forkylning-och-influensa"
+  "m.vaccination-och-injektion"
  ],
  "related": [],
- "recommendedOrder": 822,
+ "recommendedOrder": 800.6268,
  "words": [
   {
    "senseId": "s.infektionssjukdom.1",
-   "active": true
-  },
-  {
-   "senseId": "s.bakterieinfektion.1",
-   "active": true
-  },
-  {
-   "senseId": "s.virusinfektion.1",
-   "active": true
-  },
-  {
-   "senseId": "s.smittväg.1",
-   "active": true
-  },
-  {
-   "senseId": "s.droppsmitta.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kontaktsmitta.1",
    "active": true
   },
   {
@@ -49,15 +28,7 @@
    "active": true
   },
   {
-   "senseId": "s.mässling.1",
-   "active": true
-  },
-  {
    "senseId": "s.kikhosta.1",
-   "active": true
-  },
-  {
-   "senseId": "s.fästing.1",
    "active": true
   },
   {
@@ -65,131 +36,113 @@
    "active": true
   },
   {
-   "senseId": "s.utbrott.1",
-   "active": true
-  },
-  {
-   "senseId": "s.epidemi.1",
-   "active": true
-  },
-  {
    "senseId": "s.pandemi.1",
    "active": true
   },
   {
-   "senseId": "s.karantän.1",
+   "senseId": "s.sjukhusvistelse.1",
+   "active": true
+  },
+  {
+   "senseId": "s.ligga-i-släkten.1",
+   "active": true
+  },
+  {
+   "senseId": "s.frisk-och-kry.1",
+   "active": true
+  },
+  {
+   "senseId": "s.sms-påminnelse.1",
+   "active": true
+  },
+  {
+   "senseId": "s.uteblivet-besök.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Om smitta",
+  "titleSv": "En sommar med sjukdomar",
   "paragraphs": [
-   "I biologin pratar Meis klass om infektionssjukdomar. Läraren förklarar skillnaden mellan en bakterieinfektion och en virusinfektion. Bara den första kan behandlas med antibiotika.",
-   "– Varje sjukdom har sin smittväg, säger läraren. Influensa sprids med droppsmitta när man hostar. Magsjuka sprids ofta genom kontaktsmitta, via händer och handtag.",
-   "Leos lillebror har vattkoppor och har blåsor överallt. Mässling är en barnsjukdom som är mycket farligare, men nästan alla barn i Sverige är vaccinerade mot den, och mot kikhosta.",
-   "På sommaren ska man se upp för fästingar i gräset. En fästing kan bära på borrelia. Om man får en röd ring runt bettet ska man gå till vårdcentralen.",
-   "Läraren berättar om utbrottet av magsjuka på skolan förra året. Om en sjukdom sprids i ett helt land kallas det en epidemi, och om den sprids över hela världen kallas det en pandemi.",
-   "Under covid satt många människor i karantän. Mei minns att hon inte fick träffa sina kompisar på flera veckor."
+   "I juli fick Alis son Omar vattkoppor. Han hade kliande blåsor över hela kroppen och fick vara hemma från förskolan i en vecka. Ali ringde 1177. – Vattkoppor är en vanlig infektionssjukdom hos barn, sa sjuksköterskan. Den går oftast över av sig själv.",
+   "Några veckor senare såg Ali en röd ring på sitt ben. Han hade blivit biten av en fästing i skogen. Han bokade en tid på vårdcentralen och fick en sms-påminnelse dagen innan. Läkaren sa att det var borrelia och gav honom medicin.",
+   "Läkaren frågade också om hans sjukdomshistoria. – Har du haft någon lång sjukhusvistelse? Ali berättade att han låg på sjukhus i två veckor under pandemin. – Och finns det sjukdomar som brukar ligga i släkten? – Min pappa har högt blodtryck, men min mormor är 92 och frisk och kry.",
+   "Ali skulle egentligen komma tillbaka efter två veckor, men han glömde tiden. Det blev ett uteblivet besök, och han fick en räkning. – Nästa gång ringer jag om jag inte kan komma, säger han.",
+   "Nu ska Alis lilla dotter få sina första vaccin på BVC. Ett av dem skyddar mot kikhosta, som kan vara farlig för bebisar. Ali har satt en påminnelse i mobilen."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vilken infektion kan behandlas med antibiotika?",
+    "promptSv": "Vad fick Omar i juli?",
     "options": [
-     "En virusinfektion",
-     "Båda",
-     "En bakterieinfektion",
-     "Ingen"
+     "Vattkoppor",
+     "Borrelia",
+     "Kikhosta",
+     "Influensa"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Bara den första kan behandlas med antibiotika.",
-    "explanationJa": "{細菌感染|さいきんかんせん}です。"
+    "correctIndex": 0,
+    "explanationSv": "I juli fick Alis son Omar vattkoppor.",
+    "explanationJa": "オマルは{水|みず}ぼうそうにかかりました。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Hur sprids influensa?",
+    "focus": "usage",
+    "promptSv": "Hur fick Ali borrelia?",
     "options": [
-     "Med fästingar",
-     "Med mat",
-     "Med blod",
-     "Med droppsmitta"
+     "Han blev biten av en fästing.",
+     "Han fick det av Omar.",
+     "Han åt dålig mat.",
+     "Han badade i en sjö."
     ],
-    "correctIndex": 3,
-    "explanationSv": "Influensa sprids med droppsmitta när man hostar.",
-    "explanationJa": "{飛沫感染|ひまつかんせん}です。"
+    "correctIndex": 0,
+    "explanationSv": "Han hade blivit biten av en fästing i skogen.",
+    "explanationJa": "{森|もり}でダニに{刺|さ}されたからです。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "Få barn i Sverige är vaccinerade mot mässling.",
+    "statementSv": "Alis mormor är sjuk.",
     "correct": false,
-    "explanationSv": "… nästan alla barn i Sverige är vaccinerade mot den …",
-    "explanationJa": "ほとんどの{子|こ}どもが{接種|せっしゅ}しています。"
-   },
-   {
-    "kind": "choice",
-    "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vad är en pandemi?",
-    "options": [
-     "En sjukdom på en skola",
-     "En sjukdom hos djur",
-     "En sjukdom som sprids över hela världen",
-     "En sjukdom som inte smittar"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "… om den sprids över hela världen kallas det en pandemi.",
-    "explanationJa": "{世界中|せかいじゅう}に{広|ひろ}がる{病気|びょうき}です。"
+    "explanationSv": "– Min pappa har högt blodtryck, men min mormor är 92 och frisk och kry.",
+    "explanationJa": "おばあさんは92{歳|さい}でとても{元気|げんき}です。"
    },
    {
     "kind": "truefalse",
-    "id": "q5",
+    "id": "q4",
     "focus": "inference",
-    "statementSv": "Karantänen var svår för Mei.",
+    "statementSv": "Ali betalade för ett besök som han inte kom till.",
     "correct": true,
-    "explanationSv": "Mei minns att hon inte fick träffa sina kompisar på flera veckor.",
-    "explanationJa": "{友|とも}だちに{会|あ}えませんでした。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Antibiotika verkar mot bakterier men inte mot virus.",
-    "source": "1177: Antibiotika",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "explanationSv": "Det blev ett uteblivet besök, och han fick en räkning.",
+    "explanationJa": "{無断|むだん}キャンセルになり、{請求書|せいきゅうしょ}が{届|とど}きました。"
    },
    {
-    "text": "Influensa sprids främst som droppsmitta, och magsjuka sprids ofta som kontaktsmitta via händer och föremål.",
-    "source": "1177: Influensa; 1177: Magsjuka och diarré",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Vaccin mot mässling och kikhosta ingår i det allmänna vaccinationsprogrammet för barn i Sverige.",
-    "source": "Folkhälsomyndigheten: vaccinationsprogram för barn",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Borrelia sprids av fästingar, kan ge en röd ring på huden runt bettet och behandlas med antibiotika.",
-    "source": "1177: Borrelia",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "kind": "choice",
+    "id": "q5",
+    "focus": "detail",
+    "promptSv": "Vad skyddar ett av dotterns vaccin mot?",
+    "options": [
+     "Vattkoppor",
+     "Borrelia",
+     "Kikhosta",
+     "Högt blodtryck"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Ett av dem skyddar mot kikhosta, som kan vara farlig för bebisar.",
+    "explanationJa": "{百日咳|ひゃくにちぜき}を{予防|よぼう}するワクチンがあります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om smittsamma sjukdomar.",
+  "scenarioSv": "Ni pratar om infektionssjukdomar och om att gå till läkaren.",
   "discussionPoints": [
-   "Har du haft vattkoppor?",
-   "Finns det fästingar där du bor?",
-   "Hur skyddar du dig mot smitta?",
-   "Vad minns du från pandemin?"
+   "Vilka barnsjukdomar hade du när du var liten?",
+   "Vad gör du efter en dag i skogen, för att inte få borrelia?",
+   "Ligger någon sjukdom i släkten hos dig?",
+   "Får man betala för ett uteblivet besök i Japan?"
   ]
- }
+ },
+ "standard": 2
 }

@@ -1,30 +1,26 @@
 {
  "id": "m.tidtabeller-och-byten",
- "contentVersion": 8,
- "updatedAt": "2026-12-13",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-17",
  "titleSv": "Tidtabeller och byten",
  "titleJa": "{時刻表|じこくひょう}と{乗|の}り{換|か}え",
- "descriptionSv": "Lär dig läsa tidtabeller och avgångstavlor, planera en resa med byten och förstå hur ofta bussarna går i stan och på landet.",
- "descriptionJa": "{時刻表|じこくひょう}や{発車案内板|はっしゃあんないばん}を{読|よ}み、{乗|の}り{換|か}えのある{旅程|りょてい}を{立|た}て、{町|まち}と{田舎|いなか}でバスがどのくらいの{頻度|ひんど}で{走|はし}るかを{理解|りかい}できるようになります。",
+ "descriptionSv": "Lär dig läsa en tidtabell, planera en resa med byte och förstå skyltar på vägen.",
+ "descriptionJa": "{時刻表|じこくひょう}を{読|よ}み、{乗|の}り{換|か}えのある{移動|いどう}を{計画|けいかく}し、{道|みち}の{標識|ひょうしき}を{理解|りかい}できるようになります。",
  "categoryId": "R01-A06-T01",
  "tags": [
-  "resor",
+  "vardag",
   "kollektivtrafik",
-  "tid"
+  "trafik"
  ],
- "level": "A2",
+ "level": "B1",
  "prerequisites": [
-  "m.biljetter-och-periodkort"
+  "m.forsening-och-ombokning"
  ],
  "related": [],
- "recommendedOrder": 605,
+ "recommendedOrder": 600.6261000000001,
  "words": [
   {
    "senseId": "s.tidtabell.1",
-   "active": true
-  },
-  {
-   "senseId": "s.avgångstavla.1",
    "active": true
   },
   {
@@ -44,15 +40,7 @@
    "active": true
   },
   {
-   "senseId": "s.hinna-med.1",
-   "active": true
-  },
-  {
    "senseId": "s.direktbuss.1",
-   "active": true
-  },
-  {
-   "senseId": "s.realtid.1",
    "active": true
   },
   {
@@ -64,105 +52,96 @@
    "active": true
   },
   {
-   "senseId": "s.gles.1",
+   "senseId": "s.förbudsskylt.1",
    "active": true
   },
   {
-   "senseId": "s.nattbuss.1",
-   "active": true
-  },
-  {
-   "senseId": "s.helgtrafik.1",
-   "active": true
-  },
-  {
-   "senseId": "s.sista-bussen.1",
+   "senseId": "s.påbudsskylt.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Hinner vi bytet?",
+  "titleSv": "Ny väg till jobbet",
   "paragraphs": [
-   "Aiko och Leo ska till farmor i en annan stad. Enligt tidtabellen går bussen 8.10. Ankomst till farmors by är 10.25.",
-   "Resan har ett byte. Bytestiden är bara fyra minuter, så de måste skynda sig för att hinna med den andra bussen. Det finns ingen direktbuss.",
-   "På avgångstavlan står det att bussen är fem minuter sen. Aiko kollar i appen, som visar bussarna i realtid. Där ser hon att bussen snart ankommer.",
-   "I stan går bussarna var tionde minut. Turtätheten är hög. Men på landet är avgångarna glesa, och på söndagar är det helgtrafik med ännu färre bussar.",
-   "De hinner bytet, men bara precis. Hos farmor äter de och pratar länge.",
-   "På kvällen missar de sista bussen. ”Det finns en nattbuss”, säger farmor. ”Men den går klockan ett.”"
+   "Oskar har flyttat från Linköping till en liten ort på landet. Han har inte bil, så första kvällen sitter han med tidtabellen i appen och planerar hur han ska ta sig till jobbet.",
+   "I stan gick bussen var tionde minut, och han behövde aldrig titta i någon tidtabell. Här är turtätheten mycket lägre. Bussen går bara en gång i timmen, och på söndagar ännu mer sällan.",
+   "Resan har ett byte. Först tar han bussen till stationen i nästa ort. Enligt tidtabellen ankommer bussen tolv minuter i åtta, och tåget går fem i. Bytestiden är alltså sju minuter. Ankomst till jobbet blir strax efter halv nio.",
+   "Det finns också en direktbuss till stan, men den går bara två gånger om dagen. – Den tar jag om jag missar tåget, tänker Oskar.",
+   "På morgonen cyklar han till hållplatsen. Vid en korsning ser han en förbudsskylt: man får inte köra in på gatan. Lite längre fram står en blå påbudsskylt med en vit cykel. Där måste han cykla på cykelbanan."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "När går bussen enligt tidtabellen?",
+    "promptSv": "Hur ofta går bussen från orten där Oskar bor nu?",
     "options": [
-     "10.25",
-     "8.10",
-     "8.25",
-     "9.10"
+     "Var tionde minut",
+     "Två gånger om dagen",
+     "Var femte minut",
+     "En gång i timmen"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Enligt tidtabellen går bussen 8.10.",
-    "explanationJa": "8{時|じ}10{分|ぷん}です。"
+    "correctIndex": 3,
+    "explanationSv": "Bussen går bara en gång i timmen, och på söndagar ännu mer sällan.",
+    "explanationJa": "バスは1{時間|じかん}に1{本|ぽん}しかありません。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Hur lång är bytestiden?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att turtätheten är låg?",
     "options": [
-     "Tio minuter",
-     "Fyra minuter",
-     "Fem minuter",
-     "En timme"
+     "Bussarna är sena.",
+     "Bussarna går sällan.",
+     "Bussarna är fulla.",
+     "Bussarna är billiga."
     ],
     "correctIndex": 1,
-    "explanationSv": "Bytestiden är bara fyra minuter.",
-    "explanationJa": "4{分|ぷん}です。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q3",
-    "focus": "detail",
-    "statementSv": "Det finns en direktbuss till farmor.",
-    "correct": false,
-    "explanationSv": "Det finns ingen direktbuss.",
-    "explanationJa": "{直行|ちょっこう}バスはありません。"
+    "explanationSv": "Här är turtätheten mycket lägre.",
+    "explanationJa": "「turtäthet」が{低|ひく}いとは、バスがあまり{来|こ}ないという{意味|いみ}です。"
    },
    {
     "kind": "choice",
-    "id": "q4",
+    "id": "q3",
     "focus": "detail",
-    "promptSv": "Hur ofta går bussarna i stan?",
+    "promptSv": "Hur lång är bytestiden vid stationen?",
     "options": [
-     "En gång i timmen",
-     "Var tionde minut",
-     "Var femte minut",
-     "Bara på helgen"
+     "Tolv minuter",
+     "Fem minuter",
+     "Sju minuter",
+     "En timme"
     ],
-    "correctIndex": 1,
-    "explanationSv": "I stan går bussarna var tionde minut.",
-    "explanationJa": "10{分|ぷん}おきです。"
+    "correctIndex": 2,
+    "explanationSv": "Bytestiden är alltså sju minuter.",
+    "explanationJa": "{乗|の}り{換|か}え{時間|じかん}は7{分|ふん}です。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
+    "focus": "inference",
+    "statementSv": "Direktbussen är Oskars vanliga sätt att åka till jobbet.",
+    "correct": false,
+    "explanationSv": "– Den tar jag om jag missar tåget, tänker Oskar.",
+    "explanationJa": "{直行|ちょっこう}バスは、{電車|でんしゃ}に{乗|の}り{遅|おく}れたときだけ{使|つか}うつもりです。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Aiko och Leo måste vänta länge om de vill åka hem samma kväll.",
+    "focus": "detail",
+    "statementSv": "Påbudsskylten visar att Oskar måste cykla på cykelbanan.",
     "correct": true,
-    "explanationSv": "De missar sista bussen. Nattbussen går klockan ett.",
-    "explanationJa": "{深夜|しんや}バスは1{時|じ}です。"
+    "explanationSv": "Där måste han cykla på cykelbanan.",
+    "explanationJa": "{青|あお}い{指示|しじ}{標識|ひょうしき}は、{自転車|じてんしゃ}{道|どう}を{走|はし}らなければならないことを{示|しめ}しています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om tidtabeller och byten: hur ofta bussarna går där ni bor, om ni hinner byten och hur ni planerar resor.",
+  "scenarioSv": "Ni pratar om bussar, tåg och tidtabeller.",
   "discussionPoints": [
    "Hur ofta går bussen eller tåget där du bor?",
-   "Använder du en app med realtid?",
-   "Har du missat ett byte eller sista bussen någon gång?",
-   "Finns det nattbussar i din stad?"
+   "Hur mycket bytestid vill du ha när du byter?",
+   "Tittar du i tidtabellen, eller går du bara till hållplatsen?",
+   "Är turtätheten bättre i Japan än i Sverige på landet?"
   ]
  },
  "standard": 2

@@ -1,11 +1,11 @@
 {
  "id": "m.fermentering",
- "contentVersion": 5,
- "updatedAt": "2026-12-13",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-17",
  "titleSv": "Fermentering",
  "titleJa": "{発酵|はっこう}",
- "descriptionSv": "Hur man talar om att fermentera mat och dryck hemma: råvarorna, burken, saltet och väntan. Du lär dig förklara skillnaden mellan mjölksyrad och inlagd mat och jämföra svensk, koreansk och japansk fermenterad mat.",
- "descriptionJa": "{家|いえ}で{食|た}べ{物|もの}や{飲|の}み{物|もの}を{発酵|はっこう}させることについて{話|はな}すしかたを{学|まな}びます。{材料|ざいりょう}、びん、{塩|しお}、そして{待|ま}つ{時間|じかん}。{乳酸発酵|にゅうさんはっこう}と{酢漬|すづ}けの{違|ちが}いを{説明|せつめい}したり、スウェーデン、{韓国|かんこく}、{日本|にほん}の{発酵|はっこう}{食品|しょくひん}を{比|くら}べたりできるようになります。",
+ "descriptionSv": "Lär dig berätta hur man fermenterar mat hemma, förklara skillnaden mellan mjölksyrad och inlagd mat och jämföra svensk, koreansk och japansk fermenterad mat.",
+ "descriptionJa": "{家|いえ}で{食|た}べ{物|もの}を{発酵|はっこう}させる{方法|ほうほう}を{話|はな}し、{乳酸発酵|にゅうさんはっこう}と{酢漬|すづ}けの{違|ちが}いを{説明|せつめい}し、スウェーデン、{韓国|かんこく}、{日本|にほん}の{発酵|はっこう}{食品|しょくひん}を{比|くら}べられるようになります。",
  "categoryId": "R08-A05-T05",
  "tags": [
   "mat",
@@ -14,10 +14,10 @@
  ],
  "level": "B1",
  "prerequisites": [
-  "m.matfotografering"
+  "m.hobbyklubbar"
  ],
  "related": [],
- "recommendedOrder": 4755,
+ "recommendedOrder": 4710.6206,
  "words": [
   {
    "senseId": "s.fermentera.1",
@@ -28,15 +28,7 @@
    "active": true
   },
   {
-   "senseId": "s.mjölksyrabakterie.1",
-   "active": false
-  },
-  {
    "senseId": "s.mjölksyrad.1",
-   "active": true
-  },
-  {
-   "senseId": "s.surkål.1",
    "active": true
   },
   {
@@ -52,18 +44,6 @@
    "active": true
   },
   {
-   "senseId": "s.glasburk.1",
-   "active": true
-  },
-  {
-   "senseId": "s.tyngd.1",
-   "active": false
-  },
-  {
-   "senseId": "s.bubbla.1",
-   "active": true
-  },
-  {
    "senseId": "s.kimchi.1",
    "active": true
   },
@@ -72,19 +52,11 @@
    "active": true
   },
   {
-   "senseId": "s.miso.1",
-   "active": true
-  },
-  {
    "senseId": "s.lägga-in.2",
    "active": true
   },
   {
-   "senseId": "s.mögel.1",
-   "active": true
-  },
-  {
-   "senseId": "s.rumstemperatur.1",
+   "senseId": "s.glasyr.2",
    "active": true
   }
  ],
@@ -93,9 +65,9 @@
   "paragraphs": [
    "Naoko har alltid ätit fermenterad mat. Miso, sojasås och nattō är vardagsmat i Japan. I Sverige har hon upptäckt surkål, och nu vill hon lära sig att fermentera själv. Hennes granne Lars visar hur man gör.",
    "– Fermentering är en gammal metod, säger Lars. Det finns mjölksyrabakterier på grönsakerna. De gör maten sur, och då håller den länge. Först strimlar vi vitkålen fint. Sedan saltar vi den och knådar tills det kommer vätska.",
-   "De trycker ner kålen i en ren glasburk. Kålen ska ligga helt under saltlaken, så Lars lägger en tyngd överst. Burken får stå i rumstemperatur. Efter ett par dagar syns små bubblor. Då har fermenteringen kommit i gång.",
+   "De trycker ner kålen i en ren glasburk. Kålen ska ligga helt under saltlaken, så Lars lägger en tyngd överst. Efter ett par dagar syns små bubblor. Då har fermenteringen kommit i gång.",
    "– Det är inte samma sak som att lägga in gurka, förklarar Lars. Då häller man ättika och socker över grönsakerna. Mjölksyrade grönsaker blir sura av sig själva. Men man måste vara noga. Följ ett recept som du litar på, och ät inte maten om det växer mögel på den.",
-   "Efter två veckor smakar de på surkålen. Den är syrlig och lite salt. – Nästa gång gör vi kimchi, säger Naoko. Det är koreansk fermenterad kål med chili och vitlök. – Och jag har börjat med kombucha, säger Lars. Det är fermenterat te med bubblor. Vill du smaka?"
+   "Efter två veckor smakar de på surkålen. Den är syrlig och lite salt. – Nästa gång gör vi kimchi, säger Naoko. Det är koreansk fermenterad kål med chili och vitlök. – Och jag har börjat med kombucha, säger Lars. Det är fermenterat te med bubblor. På bordet står också en kaka med rosa glasyr. – Den är inte fermenterad, skrattar Lars."
   ],
   "questions": [
    {
@@ -116,7 +88,7 @@
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför lägger Lars en tyngd överst i burken?",
     "options": [
      "Burken ska inte ramla",
@@ -140,17 +112,17 @@
      "Saltlaken försvinner"
     ],
     "correctIndex": 0,
-    "explanationSv": "Efter ett par dagar syns små bubblor. Då har fermenteringen kommit i gång.",
-    "explanationJa": "{小|ちい}さな{泡|あわ}が{見|み}えたら、{発酵|はっこう}が{始|はじ}まっています。"
+    "explanationSv": "Efter ett par dagar syns små bubblor.",
+    "explanationJa": "{数日|すうじつ}たって{小|ちい}さな{泡|あわ}が{見|み}えたら、{発酵|はっこう}が{始|はじ}まっています。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
+    "focus": "usage",
     "statementSv": "När man lägger in gurka använder man ättika.",
     "correct": true,
     "explanationSv": "Då häller man ättika och socker över grönsakerna.",
-    "explanationJa": "きゅうりを{漬|つ}けるときは、{酢|す}と{砂糖|さとう}を{使|つか}います。"
+    "explanationJa": "きゅうりを{漬|つ}けるときは、{酢|す}と{砂糖|さとう}を{使|つか}います。{乳酸発酵|にゅうさんはっこう}とは{違|ちが}います。"
    },
    {
     "kind": "truefalse",
@@ -160,26 +132,6 @@
     "correct": false,
     "explanationSv": "Följ ett recept som du litar på, och ät inte maten om det växer mögel på den.",
     "explanationJa": "カビが{生|は}えていたら{食|た}べてはいけません。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Vid mjölksyrning gör mjölksyrabakterier grönsakerna sura; salt och syra hindrar att skadliga bakterier växer. Livsmedelsverket har bedömt riskerna med hemfermentering av grönsaker och kombucha och hänvisar till beprövade recept.",
-    "source": "Livsmedelsverket, PM 2024 ”Hemfermentering av vegetabilier” och rapport 8/2017 om inläggning, gravning, syrning och konservering (webbsökning 2026-11-28)",
-    "checked": "2026-11-28",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Kimchi är en koreansk rätt av fermenterade grönsaker, oftast kål; kombucha är en fermenterad dryck av te.",
-    "source": "Cleveland Clinic och Cedars-Sinai, översikter om fermenterad mat (webbsökning 2026-11-28)",
-    "checked": "2026-11-28",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Miso och nattō är japanska livsmedel som görs av fermenterade sojabönor.",
-    "source": "Cleveland Clinic och Cedars-Sinai, översikter om fermenterad mat (webbsökning 2026-11-28)",
-    "checked": "2026-11-28",
-    "recheck": "aldrig"
    }
   ]
  },

@@ -1,26 +1,30 @@
 {
  "id": "m.interferens-och-diffraktion",
- "contentVersion": 9,
- "updatedAt": "2026-12-13",
- "titleSv": "Interferens och diffraktion",
- "titleJa": "{干渉|かんしょう}と{回折|かいせつ}",
- "descriptionSv": "Lär dig vad som händer när vågor möts och förstärker eller tar ut varandra, och varför vågor sprider sig efter en smal öppning. Du får förklaringen till brusreducerande hörlurar, färgerna i en såpbubbla och att man hör folk prata runt hörnet.",
- "descriptionJa": "{波|なみ}どうしが{出会|であ}って{強|つよ}め{合|あ}ったり{打|う}ち{消|け}し{合|あ}ったりするしくみと、{狭|せま}い{開|あ}き{口|ぐち}を{通|とお}った{波|なみ}が{広|ひろ}がる{理由|りゆう}を{学|まな}びます。ノイズキャンセリングのヘッドホン、シャボン{玉|だま}の{色|いろ}、{角|かど}の{向|む}こうの{話|はな}し{声|ごえ}が{聞|き}こえる{理由|りゆう}もわかります。",
+ "contentVersion": 10,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Vågor som möts",
+ "titleJa": "{出会|であ}う{波|なみ}",
+ "descriptionSv": "Lär dig förklara vad som händer när vågor möts, hur hörlurar kan ta bort brus och varför ett flygplan som flyger fortare än ljudet ger en knall.",
+ "descriptionJa": "{波|なみ}どうしが{出会|であ}うと{何|なに}が{起|お}こるか、ヘッドホンがどのように{雑音|ざつおん}を{消|け}すか、そして{音|おと}より{速|はや}く{飛|と}ぶ{飛行機|ひこうき}がなぜ{大|おお}きな{音|おと}を{出|だ}すのかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A03-T02",
  "tags": [
+  "natur",
   "fysik",
-  "vågor",
-  "ljud"
+  "vågor"
  ],
  "level": "C1",
  "prerequisites": [
-  "m.dopplereffekten"
+  "m.dopplereffekten-i-vardagen"
  ],
  "related": [],
- "recommendedOrder": 3327,
+ "recommendedOrder": 3310.5098,
  "words": [
   {
-   "senseId": "s.krusning.1",
+   "senseId": "s.ljudvall.1",
+   "active": true
+  },
+  {
+   "senseId": "s.överljudsknall.1",
    "active": true
   },
   {
@@ -29,15 +33,11 @@
   },
   {
    "senseId": "s.konstruktiv-interferens.1",
-   "active": false
-  },
-  {
-   "senseId": "s.förstärka.1",
    "active": true
   },
   {
    "senseId": "s.destruktiv-interferens.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.brus.1",
@@ -52,134 +52,96 @@
    "active": true
   },
   {
-   "senseId": "s.stämgaffel.1",
-   "active": true
-  },
-  {
    "senseId": "s.svävning.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.skimra.1",
-   "active": true
-  },
-  {
-   "senseId": "s.vågfront.1",
-   "active": false
-  },
-  {
-   "senseId": "s.vågbrytare.1",
-   "active": true
-  },
-  {
-   "senseId": "s.hamninlopp.1",
-   "active": true
-  },
-  {
-   "senseId": "s.diffraktion.1",
-   "active": true
-  },
-  {
-   "senseId": "s.spalt.2",
    "active": true
   }
  ],
  "reading": {
   "titleSv": "När vågor möts",
   "paragraphs": [
-   "Mei sitter på pendeltåget med sina nya hörlurar. Hon slår på brusreducering, och bruset från tåget försvinner nästan helt. Hörlurarna skickar ut en ljudvåg med vågdal där bruset har vågtopp. Det kallas destruktiv interferens: vågorna tar ut varandra.",
-   "På lektionen visar läraren interferens i en stor låda med vatten. Två pinnar slår i vattnet i samma takt, och krusningarna från dem möts. Där två vågtoppar möts får man konstruktiv interferens, och vågorna förstärker varandra. På andra ställen är vattnet nästan stilla.",
-   "Sedan slår läraren på två stämgafflar med nästan samma frekvens. Ljudet blir starkare och svagare, om och om igen. – Det är svävning, säger han. Efter lektionen blåser några elever såpbubblor, som skimrar i olika färger. Också det beror på interferens.",
-   "Därefter visar läraren raka vågfronter som går mot en vägg med en smal spalt. Efter spalten sprider sig vågorna i halvcirklar. Det kallas diffraktion. Samma sak händer vid hamninloppet i Meis stad: innanför vågbrytaren sprider sig vågorna åt sidorna.",
-   "– Diffraktion är också anledningen till att man hör folk prata runt hörnet, säger läraren. Ljudvågor är långa och kan gå runt hörn, men ljus har mycket kort våglängd och går nästan rakt fram. Därför hör man sin kompis innan man ser henne."
+   "När två vågor möts läggs de ihop. Det kallas interferens. Om en vågtopp möter en annan vågtopp blir vågen större. Det kallas konstruktiv interferens. Om en vågtopp möter en vågdal tar vågorna ut varandra. Det kallas destruktiv interferens.",
+   "Destruktiv interferens används i hörlurar med brusreducering. Små mikrofoner lyssnar på brus från till exempel motorer eller tåg. Sedan skickar hörlurarna ut en motsatt ljudvåg, och bruset blir mycket svagare.",
+   "Om två toner har nästan samma frekvens, möts topparna ibland och ibland inte. Då blir ljudet starkare och svagare om och om igen. Det kallas svävning. Den som stämmer ett piano lyssnar efter svävningar. När de försvinner har strängarna exakt samma tonhöjd.",
+   "Interferens finns också för ljus. Bubblor och olja på vatten skimrar i olika färger. Ljuset studsar mot både ovansidan och undersidan av den tunna hinnan, och de två ljusvågorna möts. För vissa färger blir det konstruktiv interferens.",
+   "När ett flygplan flyger nästan lika fort som ljudet, trycks ljudvågorna ihop framför planet. Det blir som en vägg av luft. När planet flyger fortare än ljudet har det brutit ljudvallen, och på marken hör man en överljudsknall."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad gör Meis hörlurar när hon slår på brusreducering?",
+    "promptSv": "Vad händer när en vågtopp möter en vågdal?",
     "options": [
-     "De skickar ut en ljudvåg som tar ut bruset",
-     "De spelar musiken högre",
-     "De stänger av tåget",
-     "De gör bruset starkare"
+     "Vågen blir större",
+     "Vågorna tar ut varandra",
+     "Det blir en överljudsknall",
+     "Det blir svävning"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Hörlurarna skickar ut en ljudvåg med vågdal där bruset har vågtopp.",
-    "explanationJa": "{雑音|ざつおん}を{打|う}ち{消|け}す{音波|おんぱ}を{出|だ}します。"
+    "correctIndex": 1,
+    "explanationSv": "Om en vågtopp möter en vågdal tar vågorna ut varandra.",
+    "explanationJa": "{波|なみ}の{山|やま}と{谷|たに}が{出会|であ}うと、{打|う}ち{消|け}し{合|あ}います。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "usage",
-    "promptSv": "Vad händer vid konstruktiv interferens?",
+    "promptSv": "Hur fungerar hörlurar med brusreducering?",
     "options": [
-     "Vågorna tar ut varandra",
-     "Vågorna förstärker varandra",
-     "Vågorna stannar",
-     "Vågorna byter riktning"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Där två vågtoppar möts får man konstruktiv interferens, och vågorna förstärker varandra.",
-    "explanationJa": "{波|なみ}が{強|つよ}め{合|あ}います。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför hör man folk prata runt hörnet?",
-    "options": [
-     "Ljud går fortare än ljus",
-     "Väggarna förstärker ljudet",
-     "Ljus har lång våglängd",
-     "Ljudvågor är långa och kan gå runt hörn"
+     "De gör musiken starkare",
+     "De stänger örat helt",
+     "De skapar svävningar",
+     "De skickar ut en motsatt ljudvåg"
     ],
     "correctIndex": 3,
-    "explanationSv": "Ljudvågor är långa och kan gå runt hörn …",
-    "explanationJa": "{音波|おんぱ}は{長|なが}くて、{角|かど}を{回|まわ}り{込|こ}めるからです。"
+    "explanationSv": "Sedan skickar hörlurarna ut en motsatt ljudvåg, och bruset blir mycket svagare.",
+    "explanationJa": "{逆|ぎゃく}の{音波|おんぱ}を{出|だ}して、{雑音|ざつおん}を{弱|よわ}くします。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "inference",
+    "statementSv": "Svävningar hörs när två strängar har exakt samma tonhöjd.",
+    "correct": false,
+    "explanationSv": "När de försvinner har strängarna exakt samma tonhöjd.",
+    "explanationJa": "{音|おと}の{高|たか}さがぴったり{同|おな}じになると、うなりは{消|き}えます。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Såpbubblornas färger beror på interferens.",
+    "statementSv": "Färgerna i bubblor beror på interferens.",
     "correct": true,
-    "explanationSv": "Efter lektionen blåser några elever såpbubblor, som skimrar i olika färger. Också det beror på interferens.",
-    "explanationJa": "シャボン{玉|だま}の{色|いろ}も{干渉|かんしょう}によるものです。"
+    "explanationSv": "Ljuset studsar mot både ovansidan och undersidan av den tunna hinnan, och de två ljusvågorna möts.",
+    "explanationJa": "{薄|うす}い{膜|まく}の{表|おもて}と{裏|うら}で{反射|はんしゃ}した{光|ひかり}が{干渉|かんしょう}するので、{色|いろ}が{見|み}えます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Efter spalten fortsätter vågorna helt rakt fram.",
-    "correct": false,
-    "explanationSv": "Efter spalten sprider sig vågorna i halvcirklar.",
-    "explanationJa": "スリットのあと、{波|なみ}は{半円|はんえん}の{形|かたち}に{広|ひろ}がります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Interferens, svävning och diffraktion förekommer hos alla slags vågor: vattenvågor, ljud och ljus. Färgerna i en såpbubbla beror på interferens.",
-    "source": "Nationalencyklopedin, uppslagen ”interferens”, ”svävning” och ”diffraktion”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Aktiv brusreducering fungerar bäst mot jämna ljud med låg frekvens, som motorljud, och sämre mot röster.",
-    "source": "Nationalencyklopedin, uppslaget ”interferens”; Arbetsmiljöverket, om hörselskydd",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "focus": "detail",
+    "promptSv": "När hör man en överljudsknall?",
+    "options": [
+     "När ett plan landar",
+     "När ett plan flyger fortare än ljudet",
+     "När två toner möts",
+     "När man stämmer ett piano"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "När planet flyger fortare än ljudet har det brutit ljudvallen, och på marken hör man en överljudsknall.",
+    "explanationJa": "{飛行機|ひこうき}が{音|おと}より{速|はや}く{飛|と}ぶと、{地上|ちじょう}でソニックブームが{聞|き}こえます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om vad som händer när vågor möts eller går genom öppningar.",
+  "scenarioSv": "Ni pratar om ljud, brus och vågor i vardagen.",
   "discussionPoints": [
-   "Har du hörlurar med brusreducering? När använder du dem?",
-   "Var har du sett skimrande färger i vardagen?",
-   "Varför hör man ljud runt ett hörn men ser inte ljus där?",
-   "Kan du komma på fler exempel där vågor förstärker eller tar ut varandra?"
+   "Använder du hörlurar med brusreducering? När?",
+   "Vilket brus tycker du är lugnande, och vilket är störande?",
+   "Har du sett något som skimrar i olika färger? Var?",
+   "Har du hört en överljudsknall eller ett mycket högt ljud från ett flygplan?"
   ]
  },
  "standard": 2

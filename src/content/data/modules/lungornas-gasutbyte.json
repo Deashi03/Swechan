@@ -1,25 +1,45 @@
 {
  "id": "m.lungornas-gasutbyte",
- "contentVersion": 5,
- "updatedAt": "2026-12-13",
- "titleSv": "Lungornas gasutbyte",
- "titleJa": "{肺|はい}のガス{交換|こうかん}",
- "descriptionSv": "Lär dig vad som händer när du andas. Du får veta hur luften når lungblåsorna, hur syre går in i blodet och koldioxid ut, och varför man kan bli andfådd på hög höjd.",
- "descriptionJa": "{息|いき}をするときに{体|からだ}の{中|なか}で{何|なに}が{起|お}こるかを{学|まな}びます。{空気|くうき}がどのように{肺胞|はいほう}まで{届|とど}くか、{酸素|さんそ}がどのように{血液|けつえき}に{入|はい}って{二酸化炭素|にさんかたんそ}が{出|で}ていくか、そして{高|たか}い{所|ところ}でなぜ{息|いき}が{切|き}れやすいのかがわかるようになります。",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Blodets kretslopp och andningen",
+ "titleJa": "{血液|けつえき}の{循環|じゅんかん}と{呼吸|こきゅう}",
+ "descriptionSv": "Lär dig förklara hur luften går ner i lungorna, hur syret kommer över till blodet och hur blodet för syret runt i kroppen.",
+ "descriptionJa": "{空気|くうき}がどのように{肺|はい}に{入|はい}り、{酸素|さんそ}がどう{血液|けつえき}に{移|うつ}り、{血液|けつえき}が{酸素|さんそ}を{体中|からだじゅう}にどう{運|はこ}ぶかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A05-T05",
  "tags": [
   "biologi",
-  "fysiologi"
+  "kroppen"
  ],
  "level": "B2",
  "prerequisites": [
   "m.hjartats-funktion"
  ],
  "related": [],
- "recommendedOrder": 3552,
+ "recommendedOrder": 3510.6376,
  "words": [
   {
-   "senseId": "s.lunga.1",
+   "senseId": "s.syrefattig.1",
+   "active": true
+  },
+  {
+   "senseId": "s.stora-kretsloppet.1",
+   "active": true
+  },
+  {
+   "senseId": "s.lilla-kretsloppet.1",
+   "active": true
+  },
+  {
+   "senseId": "s.puls.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kranskärl.1",
+   "active": true
+  },
+  {
+   "senseId": "s.stetoskop.1",
    "active": true
   },
   {
@@ -32,73 +52,21 @@
   },
   {
    "senseId": "s.flimmerhår.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.lungblåsa.1",
    "active": true
-  },
-  {
-   "senseId": "s.gasutbyte.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kapillär.1",
-   "active": true
-  },
-  {
-   "senseId": "s.syre.1",
-   "active": true
-  },
-  {
-   "senseId": "s.koldioxid.1",
-   "active": true
-  },
-  {
-   "senseId": "s.röd-blodkropp.1",
-   "active": true
-  },
-  {
-   "senseId": "s.hemoglobin.1",
-   "active": false
-  },
-  {
-   "senseId": "s.syresätta.1",
-   "active": false
-  },
-  {
-   "senseId": "s.syremättnad.1",
-   "active": false
-  },
-  {
-   "senseId": "s.syrebrist.1",
-   "active": true
-  },
-  {
-   "senseId": "s.mellangärde.1",
-   "active": true
-  },
-  {
-   "senseId": "s.bröstkorg.1",
-   "active": true
-  },
-  {
-   "senseId": "s.inandning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.utandning.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Andas på hög höjd",
+  "titleSv": "Från luften till cellerna",
   "paragraphs": [
-   "Kenji och Sara ska vandra i fjällen. Innan de åker läser Kenji om hur lungorna fungerar. Luften går in genom luftstrupen och vidare ner i luftrören. Där sitter flimmerhår som för bort damm och slem.",
-   "Längst in i lungorna finns hundratals miljoner små lungblåsor. Runt varje lungblåsa ligger tunna kapillärer. Där sker gasutbytet: syre går från luften in i blodet, och koldioxid går från blodet ut i luften. Koldioxiden andas vi ut.",
-   "I blodet är det de röda blodkropparna som bär syret. De innehåller hemoglobin, som binder syre. På så sätt syresätter lungorna blodet innan det går tillbaka till hjärtat.",
-   "När vi andas in drar mellangärdet ihop sig och bröstkorgen blir större. Då strömmar luft in i lungorna. Vid utandningen vilar mellangärdet, bröstkorgen blir mindre och luften går ut igen.",
-   "Högt upp i fjällen är luften tunnare. Varje inandning ger mindre syre, och Sara blir andfådd. – Det är lätt syrebrist, säger Kenji. Han visar en liten klämma som han har på fingret. Den mäter syremättnaden: 93 procent. De går långsammare och tar fler pauser."
+   "Varje cell i kroppen behöver syre. Syret kommer från luften som vi andas in, och det är blodet som för det vidare. Därför arbetar lungorna och hjärtat tätt tillsammans.",
+   "När vi andas in, går luften genom näsan eller munnen och ner i luftstrupen, ett rör av brosk i halsen. Längre ner delar sig luftstrupen i två luftrör, ett till varje lunga. Inne i lungorna delar sig luftrören många gånger och blir allt smalare. I luftvägarna sitter flimmerhår, mycket små hår som rör sig hela tiden och för upp slem med damm och bakterier mot halsen. Rök från cigaretter skadar flimmerhåren.",
+   "Längst in slutar luftrören i lungblåsor, mycket små blåsor som ser ut ungefär som druvor. Det finns flera hundra miljoner av dem. Runt varje lungblåsa finns ett nät av kapillärer. Här går syret från luften över till blodet, och koldioxid går från blodet ut i luften som vi andas ut.",
+   "Blodet går i två kretslopp. I lilla kretsloppet pumpar höger kammare syrefattigt blod till lungorna, där det tar upp syre. Det syrerika blodet går tillbaka till hjärtat. Sedan pumpar vänster kammare ut det i stora kretsloppet, till alla organ i kroppen. Där lämnar blodet syret, och det syrefattiga blodet går tillbaka till hjärtat. Även hjärtat självt får blod genom egna små blodkärl, kranskärlen.",
+   "Hur fort hjärtat slår kallas puls. När man springer, behöver musklerna mer syre. Då andas man snabbare och pulsen blir högre. Läkaren kan lyssna på både hjärtat och lungorna med ett stetoskop och höra om något är fel."
   ],
   "questions": [
    {
@@ -107,104 +75,72 @@
     "focus": "detail",
     "promptSv": "Vad gör flimmerhåren?",
     "options": [
-     "De för bort damm och slem",
-     "De binder syre",
-     "De gör bröstkorgen större",
-     "De mäter syremättnaden"
+     "De för upp slem med damm och bakterier mot halsen",
+     "De tar upp syre ur luften",
+     "De pumpar blodet till lungorna",
+     "De ger hjärtat blod"
     ],
     "correctIndex": 0,
-    "explanationSv": "Där sitter flimmerhår som för bort damm och slem.",
-    "explanationJa": "ほこりや{痰|たん}を{運|はこ}び{出|だ}します。"
+    "explanationSv": "I luftvägarna sitter flimmerhår, mycket små hår som rör sig hela tiden och för upp slem med damm och bakterier mot halsen.",
+    "explanationJa": "{繊毛|せんもう}は、ほこりや{細菌|さいきん}を{含|ふく}む{痰|たん}をのどのほうへ{運|はこ}び{上|あ}げます。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Var sker gasutbytet i lungorna?",
+    "promptSv": "Var går syret över till blodet?",
     "options": [
      "I luftstrupen",
      "I lungblåsorna",
-     "I mellangärdet",
-     "I hjärtat"
+     "I hjärtat",
+     "I kranskärlen"
     ],
     "correctIndex": 1,
-    "explanationSv": "Längst in i lungorna finns hundratals miljoner små lungblåsor. ... Där sker gasutbytet.",
-    "explanationJa": "{肺胞|はいほう}で{行|おこな}われます。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "usage",
-    "promptSv": "Vad är hemoglobin?",
-    "options": [
-     "En gas som vi andas ut",
-     "En muskel under lungorna",
-     "Ett tunt blodkärl",
-     "Ett ämne i de röda blodkropparna som binder syre"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "De innehåller hemoglobin, som binder syre.",
-    "explanationJa": "{赤血球|せっけっきゅう}の{中|なか}にあって{酸素|さんそ}と{結|むす}びつく{物質|ぶっしつ}です。"
+    "explanationSv": "Här går syret från luften över till blodet, och koldioxid går från blodet ut i luften som vi andas ut.",
+    "explanationJa": "{肺胞|はいほう}で、{酸素|さんそ}が{空気|くうき}から{血液|けつえき}に{移|うつ}ります。"
    },
    {
     "kind": "truefalse",
-    "id": "q4",
+    "id": "q3",
     "focus": "detail",
-    "statementSv": "När vi andas in blir bröstkorgen mindre.",
+    "statementSv": "I lilla kretsloppet går blodet ut till alla organ i kroppen.",
     "correct": false,
-    "explanationSv": "När vi andas in drar mellangärdet ihop sig och bröstkorgen blir större.",
-    "explanationJa": "{息|いき}を{吸|す}うと{胸郭|きょうかく}は{大|おお}きくなります。"
+    "explanationSv": "I lilla kretsloppet pumpar höger kammare syrefattigt blod till lungorna, där det tar upp syre.",
+    "explanationJa": "{肺循環|はいじゅんかん}では、{血液|けつえき}は{肺|はい}へ{送|おく}られます。{全身|ぜんしん}へ{行|い}くのは{体循環|たいじゅんかん}です。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "usage",
+    "promptSv": "Vad är kranskärlen?",
+    "options": [
+     "Rör som för luft till lungorna",
+     "Små blåsor i lungorna",
+     "Hår i luftvägarna",
+     "Blodkärl som ger hjärtat självt blod"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Även hjärtat självt får blod genom egna små blodkärl, kranskärlen.",
+    "explanationJa": "{冠動脈|かんどうみゃく}は、{心臓|しんぞう}そのものに{血|ち}を{送|おく}る{血管|けっかん}です。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Sara blir andfådd för att luften högt upp ger mindre syre.",
+    "statementSv": "Pulsen blir högre när musklerna behöver mer syre.",
     "correct": true,
-    "explanationSv": "Högt upp i fjällen är luften tunnare. Varje inandning ger mindre syre, och Sara blir andfådd.",
-    "explanationJa": "{高|たか}い{所|ところ}では{空気|くうき}が{薄|うす}く、{酸素|さんそ}が{少|すく}ないからです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Lungorna har flera hundra miljoner lungblåsor (alveoler) med kapillärer runt sig. Där går syre in i blodet och koldioxid ut.",
-    "source": "Nationalencyklopedin, uppslaget ”lunga”; 1177 Vårdguiden, ”Lungorna och andningen”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Hemoglobinet i de röda blodkropparna innehåller järn och binder syre.",
-    "source": "Nationalencyklopedin, uppslaget ”hemoglobin”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "När man andas in drar mellangärdet ihop sig och bröstkorgen vidgas. Vid en vanlig utandning slappnar mellangärdet av.",
-    "source": "Nationalencyklopedin, uppslaget ”andning”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Hos friska personer är syremättnaden oftast 95–100 procent. På hög höjd sjunker den, eftersom lufttrycket och därmed trycket av syre är lägre.",
-    "source": "1177 Vårdguiden; Nationalencyklopedin, uppslaget ”höjdsjuka”",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Flimmerhåren i luftvägarna för upp slem mot svalget. Tobaksrök skadar dem.",
-    "source": "1177 Vårdguiden, ”Rökning och hälsa”; Nationalencyklopedin, uppslaget ”flimmerhår”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "explanationSv": "När man springer, behöver musklerna mer syre. Då andas man snabbare och pulsen blir högre.",
+    "explanationJa": "{走|はし}ると{筋肉|きんにく}がもっと{酸素|さんそ}を{必要|ひつよう}とするので、{脈|みゃく}が{速|はや}くなります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om andning och lungor.",
+  "scenarioSv": "Ni pratar om andning, puls och hälsa.",
   "discussionPoints": [
-   "Har du varit på hög höjd? Hur kändes det att andas där?",
-   "Hur skulle du förklara gasutbytet för ett barn?",
-   "Varför tror du att rökning är dåligt för lungorna?",
-   "Vad gör du när du blir andfådd?"
+   "Vad är din puls när du vilar, tror du? Och efter träning?",
+   "Varför tror du att så många fortfarande röker, fast det är farligt?",
+   "Har du varit högt uppe i bergen och känt att det var svårt att andas?",
+   "När lyssnade en läkare senast på dina lungor med ett stetoskop?"
   ]
  },
  "standard": 2

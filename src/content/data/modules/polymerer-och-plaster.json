@@ -1,33 +1,37 @@
 {
  "id": "m.polymerer-och-plaster",
- "contentVersion": 7,
- "updatedAt": "2026-12-09",
- "titleSv": "Polymerer och plaster",
- "titleJa": "ポリマーとプラスチック",
- "descriptionSv": "Lär dig hur små monomerer bildar långa polymerer, vad som skiljer termoplast från härdplast och varför plast både är praktisk och ett problem för miljön.",
- "descriptionJa": "{小|ちい}さなモノマーがどのように{長|なが}いポリマーになるのか、{熱可塑性|ねつかそせい}プラスチックと{熱硬化性|ねつこうかせい}プラスチックのちがい、そしてプラスチックが{便利|べんり}であると{同時|どうじ}に{環境|かんきょう}の{問題|もんだい}でもある{理由|りゆう}を{学|まな}びます。",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Fett, tvål och polymerer",
+ "titleJa": "{脂肪|しぼう}、{石|せっ}けん、ポリマー",
+ "descriptionSv": "Lär dig beskriva hur fett är byggt och vad man kan göra av det, och förklara vad polymerer är och hur plast och gummi används.",
+ "descriptionJa": "{脂肪|しぼう}がどのようにできていて、そこから{何|なに}が{作|つく}れるかを{説明|せつめい}し、ポリマーとは{何|なに}か、プラスチックやゴムがどう{使|つか}われるかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A04-T05",
  "tags": [
   "kemi",
-  "organisk kemi"
+  "polymerer"
  ],
  "level": "B2",
  "prerequisites": [
-  "m.fett-och-fettsyror"
+  "m.kolhydraters-kemi"
  ],
  "related": [],
- "recommendedOrder": 3457,
+ "recommendedOrder": 3410.6265,
  "words": [
   {
-   "senseId": "s.plast.1",
+   "senseId": "s.triglycerid.1",
    "active": true
   },
   {
-   "senseId": "s.syntetisk.1",
+   "senseId": "s.fet-fisk.1",
    "active": true
   },
   {
-   "senseId": "s.elastisk.1",
+   "senseId": "s.emulsion.1",
+   "active": true
+  },
+  {
+   "senseId": "s.förtvålning.1",
    "active": true
   },
   {
@@ -40,7 +44,7 @@
   },
   {
    "senseId": "s.monomer.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.polymer.1",
@@ -53,148 +57,90 @@
   {
    "senseId": "s.naturgummi.1",
    "active": true
-  },
-  {
-   "senseId": "s.termoplast.1",
-   "active": true
-  },
-  {
-   "senseId": "s.härdplast.1",
-   "active": false
-  },
-  {
-   "senseId": "s.cellplast.1",
-   "active": true
-  },
-  {
-   "senseId": "s.silikon.1",
-   "active": true
-  },
-  {
-   "senseId": "s.återvinna.1",
-   "active": true
-  },
-  {
-   "senseId": "s.mikroplast.1",
-   "active": true
-  },
-  {
-   "senseId": "s.nedbrytbar.1",
-   "active": true
-  },
-  {
-   "senseId": "s.bioplast.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Ett hem fullt av polymerer",
+  "titleSv": "Från fettmolekyler till långa kedjor",
   "paragraphs": [
-   "Maria tittar runt i köket. Nästan allt är gjort av plast: påsar, flaskor, lådor och bakformar. Hennes tröja är av polyester och strumporna av nylon. Allt detta är syntetiska material, och de är alla polymerer.",
-   "En polymer är en mycket lång molekyl. Den består av små molekyler, monomerer, som sitter ihop i en kedja, som pärlor i ett halsband. Polyeten, den vanligaste plasten, är en lång kedja av kol och väte. Det finns också polymerer i naturen. Naturgummi kommer från träd och är elastiskt.",
-   "Det finns två stora grupper av plast. En termoplast blir mjuk när man värmer den, så man kan smälta den och göra nya saker. En härdplast smälter inte, och därför har stekpannan ett handtag av härdplast. Cellplast i lådor är mest luft, och silikon i bakformar tål hög värme.",
-   "Plasten är praktisk, men den är också ett problem. Det mesta görs av olja, och plast som hamnar i naturen blir till mikroplast. Den är inte nedbrytbar och kan finnas kvar i hundratals år.",
-   "Därför sorterar Maria sina förpackningar, så att man kan återvinna plasten. I affären köper hon påsar av bioplast, som är gjord av växter. – Men det bästa är att använda samma påse många gånger, säger hon."
+   "Nästan allt fett i maten består av triglycerider. En triglycerid är en molekyl där tre fettsyror sitter på en molekyl glycerol. Fet fisk, som lax, sill och makrill, innehåller mycket omättat fett med fettsyror som kroppen behöver.",
+   "Fett löser sig inte i vatten. Om man skakar olja och vatten i en flaska, delar de sig snart igen. Men med hjälp av ett ämne som tycker om både vatten och fett kan man få oljan att stanna kvar som mycket små droppar. En sådan blandning kallas emulsion. Mjölk och majonnäs är emulsioner. I majonnäs är det något i äggulan som håller ihop blandningen.",
+   "Fett kan också bli tvål. Om man blandar fett med en stark bas, delas triglyceriderna upp i glycerol och fettsyror, och fettsyrorna blir tvål. Reaktionen kallas förtvålning. Förr gjorde många människor sin egen tvål på det sättet, av fett från djur.",
+   "En annan viktig grupp av molekyler är polymerer. En polymer är en mycket stor molekyl som består av tusentals små molekyler, monomerer, som sitter ihop i en lång kedja. Man kan jämföra en monomer med en pärla och en polymer med ett långt halsband.",
+   "Det finns polymerer i naturen, till exempel stärkelse, cellulosa och naturgummi, som rinner ut ur gummiträd när man skär i barken. Men de flesta polymerer som vi använder i dag är plaster, som görs av olja. Polyeten är den vanligaste plasten. Av den gör man plastpåsar och flaskor. Polyester och nylon är plaster som man kan göra trådar av. De används ofta i kläder, eftersom de är starka och torkar snabbt."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad består en polymer av?",
+    "promptSv": "Vad består en triglycerid av?",
     "options": [
-     "Många monomerer i en kedja",
-     "En enda stor atom",
-     "Vatten och luft",
-     "Olika metaller"
+     "Glycerol och tre fettsyror",
+     "Tre molekyler glycerol",
+     "Monomerer i en lång kedja",
+     "Fett och en stark bas"
     ],
     "correctIndex": 0,
-    "explanationSv": "Den består av små molekyler, monomerer, som sitter ihop i en kedja.",
-    "explanationJa": "たくさんのモノマーが{鎖|くさり}のようにつながっています。"
+    "explanationSv": "En triglycerid är en molekyl där tre fettsyror sitter på en molekyl glycerol.",
+    "explanationJa": "トリグリセリドは、グリセロール1{分子|ぶんし}に3つの{脂肪酸|しぼうさん}がついた{分子|ぶんし}です。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför har stekpannan ett handtag av härdplast?",
+    "focus": "usage",
+    "promptSv": "Vilken av dessa är en emulsion?",
     "options": [
-     "Härdplast är billigast",
-     "Härdplast smälter inte när den blir varm",
-     "Härdplast är elastisk",
-     "Härdplast görs av växter"
+     "Polyeten",
+     "Majonnäs",
+     "Tvål",
+     "Nylon"
     ],
     "correctIndex": 1,
-    "explanationSv": "En härdplast smälter inte, och därför har stekpannan ett handtag av härdplast.",
-    "explanationJa": "{熱硬化性|ねつこうかせい}プラスチックは{熱|あつ}くなっても{溶|と}けないからです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "detail",
-    "promptSv": "Var kommer naturgummi ifrån?",
-    "options": [
-     "Från olja",
-     "Från träd",
-     "Från fisk",
-     "Från sand"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Naturgummi kommer från träd och är elastiskt.",
-    "explanationJa": "{木|き}からとれます。"
+    "explanationSv": "Mjölk och majonnäs är emulsioner.",
+    "explanationJa": "{牛乳|ぎゅうにゅう}とマヨネーズは{乳濁液|にゅうだくえき}です。"
    },
    {
     "kind": "truefalse",
-    "id": "q4",
+    "id": "q3",
     "focus": "detail",
-    "statementSv": "Man kan smälta en termoplast och göra nya saker av den.",
-    "correct": true,
-    "explanationSv": "En termoplast blir mjuk när man värmer den, så man kan smälta den och göra nya saker.",
-    "explanationJa": "{熱可塑性|ねつかそせい}プラスチックは{溶|と}かして{作|つく}り{直|なお}せます。"
+    "statementSv": "Vid förtvålning blandar man fett med en stark syra.",
+    "correct": false,
+    "explanationSv": "Om man blandar fett med en stark bas, delas triglyceriderna upp i glycerol och fettsyror, och fettsyrorna blir tvål.",
+    "explanationJa": "けん{化|か}では、{脂肪|しぼう}を{強|つよ}い{酸|さん}ではなく{強|つよ}い{塩基|えんき}と{混|ま}ぜます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "inference",
+    "promptSv": "Vad motsvarar pärlorna i jämförelsen med ett halsband?",
+    "options": [
+     "Polymerer",
+     "Fettsyror",
+     "Monomerer",
+     "Droppar av olja"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Man kan jämföra en monomer med en pärla och en polymer med ett långt halsband.",
+    "explanationJa": "モノマーは{真珠|しんじゅ}の{玉|たま}、ポリマーは{長|なが}いネックレスにたとえられます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Maria tycker att påsar av bioplast är den bästa lösningen.",
-    "correct": false,
-    "explanationSv": "– Men det bästa är att använda samma påse många gånger, säger hon.",
-    "explanationJa": "いちばんよいのは{同|おな}じ{袋|ふくろ}を{何度|なんど}も{使|つか}うことだと{言|い}っています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Polymerer är makromolekyler av många monomerer. Polyeten (av eten) är den plast som tillverkas mest och används i påsar, folie och flaskor.",
-    "source": "Nationalencyklopedin, uppslagen ”polymerer” och ”polyeten”; Plastics Europe, ”Plastics – the fast facts”",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Termoplaster mjuknar vid uppvärmning och kan omformas och återvinnas; härdplaster är tvärbundna och smälter inte. Naturgummi utvinns ur latex från gummiträd.",
-    "source": "Nationalencyklopedin, uppslagen ”termoplast”, ”härdplast” och ”naturgummi”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Silikoner har en kedja av kisel och syre och tål höga temperaturer. Cellplast av expanderad polystyren (frigolit) består till cirka 98 procent av luft.",
-    "source": "Nationalencyklopedin, uppslagen ”silikoner” och ”cellplast”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Bioplast tillverkas av förnybar råvara men är inte alltid biologiskt nedbrytbar. Plast i naturen bryts ner till mikroplast och kan finnas kvar i hundratals år. Personerna i texten är påhittade.",
-    "source": "Naturvårdsverket, om mikroplast och biobaserad plast",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "focus": "detail",
+    "statementSv": "Naturgummi är en polymer som finns i naturen.",
+    "correct": true,
+    "explanationSv": "Det finns polymerer i naturen, till exempel stärkelse, cellulosa och naturgummi, som rinner ut ur gummiträd när man skär i barken.",
+    "explanationJa": "{天然|てんねん}ゴムは、でんぷんやセルロースと{同|おな}じく、{自然|しぜん}の{中|なか}にあるポリマーです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om plast i vardagen.",
+  "scenarioSv": "Ni pratar om fett i maten och om plast i vardagen.",
   "discussionPoints": [
-   "Vilka saker av plast använder du varje dag?",
-   "Hur sorterar du plast hemma?",
-   "Finns det något av plast som du har slutat använda?",
-   "Är bioplast en bra lösning, tycker du?"
+   "Hur ofta äter du fet fisk? Vilken sort tycker du bäst om?",
+   "Vilka av dina kläder är gjorda av polyester eller nylon?",
+   "Hur försöker man använda mindre plast i Japan och i Sverige?",
+   "Har du gjort majonnäs eller tvål själv? Hur gick det?"
   ]
  },
  "standard": 2

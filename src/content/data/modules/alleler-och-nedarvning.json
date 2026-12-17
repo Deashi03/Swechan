@@ -1,23 +1,48 @@
 {
  "id": "m.alleler-och-nedarvning",
- "contentVersion": 8,
- "updatedAt": "2026-12-09",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-17",
  "titleSv": "Alleler och nedärvning",
  "titleJa": "{対立遺伝子|たいりついでんし}と{遺伝|いでん}",
- "descriptionSv": "Lär dig hur gener ärvs i par, vad dominanta och recessiva alleler är och hur man räknar ut sannolikheten för en egenskap med ett korsningsschema.",
- "descriptionJa": "{遺伝子|いでんし}がペアでどのように{受|う}け{継|つ}がれるか、{顕性|けんせい}と{潜性|せんせい}の{対立遺伝子|たいりついでんし}とは{何|なに}か、{交配表|こうはいひょう}を{使|つか}ってある{性質|せいしつ}が{現|あらわ}れる{確率|かくりつ}をどう{計算|けいさん}するかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur kromosomer och alleler förs vidare från föräldrar till barn och varför en egenskap kan hoppa över en generation.",
+ "descriptionJa": "{染色体|せんしょくたい}や{対立遺伝子|たいりついでんし}が{親|おや}から{子|こ}へどのように{受|う}け{継|つ}がれるか、そしてなぜある{性質|せいしつ}が{一世代|いちせだい}とばして{現|あらわ}れることがあるのかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A05-T02",
  "tags": [
+  "natur",
   "biologi",
   "genetik"
  ],
- "level": "B2",
+ "level": "C1",
  "prerequisites": [
   "m.gener-och-kromosomer"
  ],
  "related": [],
- "recommendedOrder": 3523,
+ "recommendedOrder": 3510.5067,
  "words": [
+  {
+   "senseId": "s.kromosom.1",
+   "active": true
+  },
+  {
+   "senseId": "s.könskromosom.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kön.1",
+   "active": true
+  },
+  {
+   "senseId": "s.ärva.2",
+   "active": true
+  },
+  {
+   "senseId": "s.ögonfärg.1",
+   "active": true
+  },
+  {
+   "senseId": "s.hårfärg.1",
+   "active": true
+  },
   {
    "senseId": "s.allel.1",
    "active": true
@@ -32,171 +57,91 @@
   },
   {
    "senseId": "s.homozygot.1",
-   "active": false
-  },
-  {
-   "senseId": "s.heterozygot.1",
-   "active": false
-  },
-  {
-   "senseId": "s.genotyp.1",
-   "active": false
-  },
-  {
-   "senseId": "s.fenotyp.1",
-   "active": false
-  },
-  {
-   "senseId": "s.korsningsschema.1",
-   "active": false
-  },
-  {
-   "senseId": "s.anlagsbärare.1",
-   "active": true
-  },
-  {
-   "senseId": "s.hoppa-över-en-generation.1",
-   "active": true
-  },
-  {
-   "senseId": "s.blodgrupp.1",
-   "active": true
-  },
-  {
-   "senseId": "s.sannolikhet.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ärta.1",
-   "active": true
-  },
-  {
-   "senseId": "s.avkomma.1",
-   "active": false
-  },
-  {
-   "senseId": "s.rödhårig.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ärftlig.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Ärtorna och det röda håret",
+  "titleSv": "Hur egenskaper går i arv",
   "paragraphs": [
-   "På 1800-talet gjorde munken Mendel ett berömt försök med ärtor. Han gjorde tusentals korsningar mellan ärtväxter med lila och vita blommor. I första generationen fick all avkomma lila blommor. Men när han korsade de nya växterna med varandra, kom de vita blommorna tillbaka hos ungefär en fjärdedel.",
-   "I dag vet vi varför. Varje gen finns i två exemplar, och de kan vara olika alleler. Allelen för lila är dominant och allelen för vita är recessiv. En växt med en lila och en vit allel är heterozygot. Dess genotyp är blandad, men dess fenotyp är lila. Bara en växt som är homozygot för vitt får vita blommor.",
-   "Sara går på gymnasiet och har rött hår, precis som sin morfar. Hennes mamma och pappa har båda brunt hår. – Rött hår kan hoppa över en generation, säger läraren. Allelen för rött hår är recessiv. Saras föräldrar är anlagsbärare: de har en dold allel för rött hår.",
-   "Klassen ritar ett korsningsschema. Varje förälder ger en av sina två alleler till barnet. Det finns fyra möjliga kombinationer, och i en av dem får barnet två alleler för rött hår. Sannolikheten för ett rödhårigt barn är alltså 25 procent.",
-   "Samma regler gäller för blodgrupp och för vissa ärftliga sjukdomar. – Men de flesta egenskaper, som längd, styrs av många gener och av miljön, säger läraren. Det är bara några få egenskaper som följer Mendels enkla regler."
+   "Människan har 46 kromosomer i nästan varje cell, och de finns i 23 par. I varje par kommer den ena kromosomen från mamma och den andra från pappa. På kromosomerna sitter generna.",
+   "Ett av paren är könskromosomerna, som kallas X och Y. De bestämmer barnets biologiska kön. De flesta kvinnor har två X, och de flesta män har ett X och ett Y.",
+   "Varje gen finns alltså två gånger, en gång på varje kromosom i paret. De två kan vara olika former av samma gen, och de kallas då alleler. En dominant allel syns även om barnet bara har ärvt den från en av föräldrarna. En recessiv allel syns bara om barnet har två likadana alleler. Då säger man att barnet är homozygot.",
+   "Ett exempel är rött hår, som beror på en recessiv allel. Två föräldrar med brunt hår kan få ett barn med rött hår. Det händer om båda har en dold allel för rött hår och båda ger den till barnet.",
+   "Men det är inte alltid så enkelt. Både ögonfärg och hårfärg styrs ofta av flera gener samtidigt. Därför kan man sällan säga säkert hur ett barn kommer att se ut."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vilken färg hade all avkomma i första generationen?",
+    "promptSv": "Hur många kromosomer har människan i nästan varje cell?",
     "options": [
-     "Vit",
-     "Röd",
-     "Lila",
-     "Hälften lila, hälften vit"
+     "23",
+     "2",
+     "46",
+     "92"
     ],
     "correctIndex": 2,
-    "explanationSv": "I första generationen fick all avkomma lila blommor.",
-    "explanationJa": "{最初|さいしょ}の{世代|せだい}はすべて{紫|むらさき}でした。"
+    "explanationSv": "Människan har 46 kromosomer i nästan varje cell, och de finns i 23 par.",
+    "explanationJa": "ヒトのほとんどの{細胞|さいぼう}には、46{本|ほん}の{染色体|せんしょくたい}があります。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "usage",
-    "promptSv": "Vad betyder det att en växt är heterozygot?",
-    "options": [
-     "Den har vita blommor",
-     "Den har två olika alleler",
-     "Den har två likadana alleler",
-     "Den saknar gener för färg"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "En växt med en lila och en vit allel är heterozygot.",
-    "explanationJa": "{違|ちが}う{対立遺伝子|たいりついでんし}を2つ{持|も}っているという{意味|いみ}です。"
+    "focus": "detail",
+    "statementSv": "Könskromosomerna bestämmer barnets biologiska kön.",
+    "correct": true,
+    "explanationSv": "De bestämmer barnets biologiska kön.",
+    "explanationJa": "{性染色体|せいせんしょくたい}が{子|こ}どもの{生物学的|せいぶつがくてき}な{性別|せいべつ}を{決|き}めます。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför kan Sara ha rött hår fast föräldrarna har brunt?",
+    "focus": "usage",
+    "promptSv": "När syns en recessiv allel?",
     "options": [
-     "Båda föräldrarna har en dold allel för rött hår",
-     "Hon har färgat håret",
-     "Hon har bara fått gener från sin morfar",
-     "Rött hår är dominant"
+     "När barnet har två likadana alleler",
+     "När barnet har en allel",
+     "Alltid",
+     "Bara hos män"
     ],
     "correctIndex": 0,
-    "explanationSv": "Saras föräldrar är anlagsbärare: de har en dold allel för rött hår.",
-    "explanationJa": "{両親|りょうしん}とも{赤毛|あかげ}の{隠|かく}れた{対立遺伝子|たいりついでんし}を{持|も}っているからです。"
+    "explanationSv": "En recessiv allel syns bara om barnet har två likadana alleler.",
+    "explanationJa": "{潜性|せんせい}の{対立遺伝子|たいりついでんし}は、2つとも{同|おな}じときだけ{現|あらわ}れます。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Sannolikheten för ett rödhårigt barn är 50 procent.",
+    "focus": "inference",
+    "statementSv": "Ett barn med rött hår måste ha minst en förälder med rött hår.",
     "correct": false,
-    "explanationSv": "Sannolikheten för ett rödhårigt barn är alltså 25 procent.",
-    "explanationJa": "{確率|かくりつ}は25パーセントです。"
+    "explanationSv": "Två föräldrar med brunt hår kan få ett barn med rött hår.",
+    "explanationJa": "{両親|りょうしん}が{赤毛|あかげ}の{隠|かく}れた{対立遺伝子|たいりついでんし}を{持|も}っていれば、{茶色|ちゃいろ}の{髪|かみ}の{両親|りょうしん}からも{赤毛|あかげ}の{子|こ}が{生|う}まれます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Längd är en egenskap som följer Mendels enkla regler.",
-    "correct": false,
-    "explanationSv": "… de flesta egenskaper, som längd, styrs av många gener och av miljön …",
-    "explanationJa": "{身長|しんちょう}は{多|おお}くの{遺伝子|いでんし}と{環境|かんきょう}で{決|き}まります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Gregor Mendel korsade ärtväxter i Brno på 1850- och 1860-talen och publicerade resultaten 1866. I andra generationen fick ungefär en fjärdedel av avkomman den recessiva egenskapen (3:1).",
-    "source": "Nationalencyklopedin, uppslaget ”Gregor Mendel”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Hos ärt är lila (violett) blomfärg dominant över vit.",
-    "source": "Nationalencyklopedin, uppslaget ”mendelism”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Rött hår beror främst på recessiva varianter av genen MC1R. Om båda föräldrarna är bärare är sannolikheten 25 procent för varje barn att bli rödhårigt.",
-    "source": "MedlinePlus Genetics (U.S. National Library of Medicine), ”MC1R gene”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Blodgrupperna A och B är dominanta över 0. Många egenskaper, till exempel längd, styrs av många gener och påverkas av miljön.",
-    "source": "Nationalencyklopedin, uppslagen ”blodgrupp” och ”ärftlighet”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "På japanska rekommenderar Japanska genetiska sällskapet sedan 2017 orden 顕性 och 潜性 i stället för 優性 och 劣性.",
-    "source": "The Genetics Society of Japan (日本遺伝学会), 2017",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "promptSv": "Varför kan man sällan säga säkert hur ett barn kommer att se ut?",
+    "options": [
+     "Barnet får inga gener från pappa",
+     "Alla alleler är dominanta",
+     "Kromosomerna ändras hela tiden",
+     "Många egenskaper styrs av flera gener"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Både ögonfärg och hårfärg styrs ofta av flera gener samtidigt.",
+    "explanationJa": "{目|め}や{髪|かみ}の{色|いろ}は、{複数|ふくすう}の{遺伝子|いでんし}によって{決|き}まることが{多|おお}いからです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om egenskaper som går i arv och om hur man kan räkna med gener.",
+  "scenarioSv": "Ni pratar om vad man ärver från sina föräldrar.",
   "discussionPoints": [
-   "Finns det en egenskap i din familj som har hoppat över en generation?",
-   "Vilken blodgrupp har du, och vet du vilken dina föräldrar har?",
-   "Varför tror du att Mendel valde att arbeta med ärtor?",
-   "Är det bra att veta om man är anlagsbärare för en sjukdom?"
+   "Vilken ögonfärg och hårfärg finns i din familj?",
+   "Vad har du ärvt från dina föräldrar, tror du?",
+   "Är rött hår vanligt i Japan? Vad tror du att det beror på?",
+   "Tycker du att det är bra att man kan testa sina gener? Varför?"
   ]
  },
  "standard": 2

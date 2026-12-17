@@ -1,54 +1,53 @@
 {
  "id": "m.byggsakerhet",
- "contentVersion": 5,
- "updatedAt": "2026-12-13",
- "titleSv": "Byggsäkerhet",
- "titleJa": "{建設現場|けんせつげんば}の{安全|あんぜん}",
- "descriptionSv": "Du lär dig hur man arbetar säkert på ett bygge: vad man måste ha på sig, vilka regler som gäller när man kommer till en ny arbetsplats, hur risker letas upp i förväg och vad man gör när något nästan går fel.",
- "descriptionJa": "{工事現場|こうじげんば}で{安全|あんぜん}に{働|はたら}く{方法|ほうほう}を{学|まな}びます。{身|み}につけなければならないもの、{新|あたら}しい{現場|げんば}に{来|き}たときのルール、{危険|きけん}を{前|まえ}もって{見|み}つけるしくみ、そして{事故|じこ}になりかけたときにすることがわかるようになります。",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Byggsäkerhet och tunga maskiner",
+ "titleJa": "{建設|けんせつ}{現場|げんば}の{安全|あんぜん}と{重機|じゅうき}",
+ "descriptionSv": "Lär dig förklara vilka regler som gäller för den som arbetar på ett bygge och vad de tunga maskinerna används till när man gjuter och förbereder marken.",
+ "descriptionJa": "{建設|けんせつ}{現場|げんば}で{働|はたら}く{人|ひと}が{守|まも}る{規則|きそく}と、コンクリートを{流|なが}し{込|こ}んだり{地面|じめん}を{準備|じゅんび}したりするときに{重機|じゅうき}が{何|なに}に{使|つか}われるかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A05-T02",
  "tags": [
-  "bygg",
-  "arbete",
+  "byggteknik",
   "säkerhet"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
   "m.maskiner-pa-bygget"
  ],
  "related": [],
- "recommendedOrder": 4124,
+ "recommendedOrder": 4110.6098,
  "words": [
   {
-   "senseId": "s.arbetsmiljö.1",
+   "senseId": "s.betongbil.1",
    "active": true
   },
   {
-   "senseId": "s.skyddsutrustning.1",
+   "senseId": "s.betongpump.1",
    "active": true
   },
   {
-   "senseId": "s.hjälm.1",
+   "senseId": "s.markvibrator.1",
    "active": true
   },
   {
-   "senseId": "s.varselväst.1",
+   "senseId": "s.vält.1",
    "active": true
   },
   {
-   "senseId": "s.skyddssko.1",
+   "senseId": "s.bilningshammare.1",
+   "active": true
+  },
+  {
+   "senseId": "s.elverk.1",
+   "active": true
+  },
+  {
+   "senseId": "s.manövrera.1",
    "active": true
   },
   {
    "senseId": "s.byggstängsel.1",
-   "active": true
-  },
-  {
-   "senseId": "s.obehörig.1",
-   "active": true
-  },
-  {
-   "senseId": "s.spärra-av.1",
    "active": true
   },
   {
@@ -58,132 +57,90 @@
   {
    "senseId": "s.säkerhetsintroduktion.1",
    "active": true
-  },
-  {
-   "senseId": "s.arbetsmiljöplan.1",
-   "active": false
-  },
-  {
-   "senseId": "s.riskbedömning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.skyddsrond.1",
-   "active": true
-  },
-  {
-   "senseId": "s.skyddsombud.1",
-   "active": false
-  },
-  {
-   "senseId": "s.fallande-föremål.1",
-   "active": true
-  },
-  {
-   "senseId": "s.fallolycka.1",
-   "active": true
-  },
-  {
-   "senseId": "s.tillbud.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Säkerheten först",
+  "titleSv": "Regler och maskiner på bygget",
   "paragraphs": [
-   "Omar ska börja som snickare på ett nytt bygge i Malmö. Runt bygget står ett högt byggstängsel med skyltar: ”Obehöriga får inte gå in”. Vid grinden skriver han in sig i personalliggaren med mobilen.",
-   "Den första timmen får Omar en säkerhetsintroduktion av platschefen. Hon visar arbetsmiljöplanen och förklarar var man får gå. – Hjälm, varselväst och skyddsskor har alla på sig hela tiden, säger hon. Annan skyddsutrustning beror på arbetet.",
-   "Varje fredag går platschefen och skyddsombudet en skyddsrond. De letar efter risker, till exempel ett räcke som saknas eller saker som ligger på marken. Före farliga moment gör arbetsledaren en riskbedömning.",
-   "En dag i maj faller en hammare från ställningen. Den landar en meter från en byggarbetare. Ingen skadas, men det var nära. Arbetsledaren spärrar av området, och Omar hjälper till att rapportera tillbudet.",
-   "– Fallande föremål och fallolyckor är det farligaste vi har, säger platschefen på mötet efteråt. Nu ska alla verktyg sitta fast när man arbetar högt upp. Omar tycker att arbetsmiljön på bygget är bra, eftersom alla tar säkerheten på allvar."
+   "Ett bygge är en farlig arbetsplats, och därför finns det många regler. Runt bygget står ett byggstängsel, så att människor som inte arbetar där inte kan komma in. Särskilt barn kan tycka att ett bygge är spännande, men det är farligt att leka där.",
+   "Den som ska arbeta på ett bygge får först en säkerhetsintroduktion. Där får man veta vilka risker det finns, var man får gå, vilken skyddsutrustning man ska ha och vad man ska göra vid en olycka. Varje dag skriver alla in sig i personalliggaren när de kommer och skriver ut sig när de går. Då vet man vilka som är på bygget om det blir en brand. Skatteverket kan också kontrollera listan.",
+   "På bygget arbetar många tunga maskiner. När grunden eller ett bjälklag ska gjutas kommer betongbilen. Den har en stor trumma som snurrar, så att betongen inte stelnar på vägen. Om bilen inte kan komma fram tar man hjälp av en betongpump, som har en lång arm med ett rör. Genom röret kan betongen pumpas högt upp eller långt in på bygget.",
+   "Innan man gjuter eller lägger plattor måste marken vara hård. På stora ytor kör man en vält, en tung maskin med stora rullar av stål. På små ytor använder man en markvibrator, som man går bakom och styr. När man i stället ska ta bort gammal betong eller kakel använder man en bilningshammare, som slår mycket snabbt och hårt.",
+   "Om det inte finns el på bygget kan man använda ett elverk, en maskin med en motor som gör el. Den ger avgaser och måste stå utomhus. Alla maskiner kräver att föraren kan manövrera dem säkert. Därför får bara den som har lärt sig en maskin köra den."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur skriver Omar in sig i personalliggaren?",
+    "promptSv": "Varför snurrar trumman på betongbilen?",
     "options": [
-     "På ett papper",
-     "Hos platschefen",
-     "Med mobilen",
-     "Han gör det inte"
+     "Så att betongen blir varm",
+     "Så att betongen inte stelnar",
+     "Så att bilen kan köra fortare",
+     "Så att marken blir hård"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Vid grinden skriver han in sig i personalliggaren med mobilen.",
-    "explanationJa": "{入|い}り{口|ぐち}でスマートフォンを{使|つか}って{作業員|さぎょういん}{名簿|めいぼ}に{記録|きろく}します。"
+    "correctIndex": 1,
+    "explanationSv": "Den har en stor trumma som snurrar, så att betongen inte stelnar på vägen.",
+    "explanationJa": "ミキサー{車|しゃ}のドラムは、{途中|とちゅう}でコンクリートが{固|かた}まらないように{回|まわ}り{続|つづ}けます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad har alla på sig hela tiden på bygget?",
-    "options": [
-     "Bara hjälm",
-     "Fallskyddssele",
-     "Hörselskydd och handskar",
-     "Hjälm, varselväst och skyddsskor"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "– Hjälm, varselväst och skyddsskor har alla på sig hela tiden, säger hon.",
-    "explanationJa": "ヘルメット、{反射|はんしゃ}ベスト、{安全靴|あんぜんぐつ}は{全員|ぜんいん}がいつも{身|み}につけます。"
+    "statementSv": "Alla skriver in sig i personalliggaren när de kommer till bygget.",
+    "correct": true,
+    "explanationSv": "Varje dag skriver alla in sig i personalliggaren när de kommer och skriver ut sig när de går.",
+    "explanationJa": "{毎日|まいにち}、{全員|ぜんいん}が{来|き}たときと{帰|かえ}るときに{作業員|さぎょういん}{名簿|めいぼ}に{記録|きろく}します。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Varför är det som hände i maj ett tillbud och inte en olycka?",
+    "promptSv": "Vilken maskin använder man för att ta bort gammalt kakel?",
     "options": [
-     "Det hände på en fredag",
-     "Hammaren var ny",
-     "Ingen skadades",
-     "Platschefen såg det"
+     "En vält",
+     "En betongpump",
+     "En bilningshammare",
+     "Ett elverk"
     ],
     "correctIndex": 2,
-    "explanationSv": "Ingen skadas, men det var nära.",
-    "explanationJa": "{誰|だれ}もけがをしなかったので、{事故|じこ}ではなくヒヤリハットです。"
+    "explanationSv": "När man i stället ska ta bort gammal betong eller kakel använder man en bilningshammare, som slår mycket snabbt och hårt.",
+    "explanationJa": "{古|ふる}いコンクリートやタイルを{取|と}り{除|のぞ}くときは、はつり{機|き}を{使|つか}います。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Platschefen går skyddsronden ensam.",
+    "focus": "inference",
+    "statementSv": "Man kan ställa ett elverk i ett rum utan fönster.",
     "correct": false,
-    "explanationSv": "Varje fredag går platschefen och skyddsombudet en skyddsrond.",
-    "explanationJa": "{安全巡視|あんぜんじゅんし}は{現場所長|げんばしょちょう}と{安全委員|あんぜんいいん}が{一緒|いっしょ}に{行|おこな}います。"
+    "explanationSv": "Den ger avgaser och måste stå utomhus.",
+    "explanationJa": "{発電機|はつでんき}は{排気|はいき}ガスを{出|だ}すので、{外|そと}に{置|お}かなければなりません。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Efter tillbudet ändrade man reglerna på bygget.",
-    "correct": true,
-    "explanationSv": "Nu ska alla verktyg sitta fast när man arbetar högt upp.",
-    "explanationJa": "{高所|こうしょ}では{工具|こうぐ}を{固定|こてい}するという{新|あたら}しいルールができました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "På de flesta byggarbetsplatser måste det finnas en elektronisk personalliggare, och Skatteverket kan kontrollera den.",
-    "source": "Skatteverket, personalliggare i byggbranschen",
-    "checked": "2026-11-22",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Byggherren ska se till att det finns en arbetsmiljöplan innan byggarbetsplatsen etableras, när bygget är stort eller har särskilt riskfyllda arbeten.",
-    "source": "Arbetsmiljöverket, föreskrifter om byggnads- och anläggningsarbete",
-    "checked": "2026-11-22",
-    "recheck": "årligen"
+    "promptSv": "Varför är personalliggaren viktig vid en brand?",
+    "options": [
+     "Den visar var elverket står",
+     "Den gör att branden slutar",
+     "Man vet vilka som är på bygget",
+     "Den visar var man får gå"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Då vet man vilka som är på bygget om det blir en brand.",
+    "explanationJa": "{名簿|めいぼ}があれば、{火事|かじ}のときに{誰|だれ}が{現場|げんば}にいるかがわかります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om säkerhet på arbetsplatser, på bygget och i andra jobb.",
+  "scenarioSv": "Ni pratar om säkerhet på arbetsplatser.",
   "discussionPoints": [
-   "Vilken skyddsutrustning har du använt på ett jobb?",
-   "Har du varit med om ett tillbud? Vad hände?",
-   "Varför tror du att personalliggare behövs på byggen?",
-   "Är reglerna för säkerhet på byggen annorlunda i Japan?"
+   "Har du fått en säkerhetsintroduktion på ett jobb? Vad handlade den om?",
+   "Vilka regler för säkerhet finns där du arbetar eller studerar?",
+   "Finns det något bygge nära där du bor? Hur märks det?",
+   "Vilken maskin på ett bygge tror du är svårast att manövrera?"
   ]
  },
  "standard": 2

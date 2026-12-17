@@ -1,40 +1,22 @@
 {
  "id": "m.webblasare-och-flikar",
- "contentVersion": 7,
- "updatedAt": "2026-12-13",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-17",
  "titleSv": "Webbläsare och flikar",
  "titleJa": "ブラウザとタブ",
- "descriptionSv": "Du lär dig att använda en webbläsare på jobbet och hemma. Du kan berätta hur du hittar tillbaka till en sida som du har besökt, hur du gör en text lättare att läsa på skärmen och vad som händer när du surfar utan att historiken sparas.",
- "descriptionJa": "ブラウザを{職場|しょくば}や{家|いえ}で{使|つか}うための{言葉|ことば}を{学|まな}びます。{一度|いちど}{見|み}たページにもう{一度|いちど}たどり{着|つ}く{方法|ほうほう}、{画面|がめん}の{文字|もじ}を{読|よ}みやすくする{方法|ほうほう}、{閲覧履歴|えつらんりれき}を{残|のこ}さずにネットを{見|み}るとどうなるかを{説明|せつめい}できるようになります。",
+ "descriptionSv": "Lär dig berätta hur du gör på internet, till exempel när en sida inte fungerar eller när du vill hitta tillbaka till något.",
+ "descriptionJa": "ページがうまく{表示|ひょうじ}されないときや、{見|み}たページにまた{戻|もど}りたいときなど、インターネットで{何|なに}をするかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A01-T03",
  "tags": [
-  "datorer",
+  "vardag",
   "internet",
   "webbläsare"
  ],
  "level": "B1",
- "prerequisites": [
-  "m.uppdateringar-och-drivrutiner"
- ],
+ "prerequisites": [],
  "related": [],
- "recommendedOrder": 3731,
+ "recommendedOrder": 3710.7001,
  "words": [
-  {
-   "senseId": "s.webbläsare.1",
-   "active": true
-  },
-  {
-   "senseId": "s.skärm.2",
-   "active": true
-  },
-  {
-   "senseId": "s.surfplatta.1",
-   "active": false
-  },
-  {
-   "senseId": "s.webbsida.1",
-   "active": true
-  },
   {
    "senseId": "s.surfa.2",
    "active": true
@@ -48,18 +30,6 @@
    "active": true
   },
   {
-   "senseId": "s.klicka.1",
-   "active": true
-  },
-  {
-   "senseId": "s.scrolla.1",
-   "active": true
-  },
-  {
-   "senseId": "s.zooma.1",
-   "active": true
-  },
-  {
    "senseId": "s.ladda-om.1",
    "active": true
   },
@@ -68,76 +38,74 @@
    "active": true
   },
   {
-   "senseId": "s.historik.1",
+   "senseId": "s.inkognitoläge.1",
    "active": true
   },
   {
-   "senseId": "s.inkognitoläge.1",
-   "active": false
-  },
-  {
-   "senseId": "s.inställning.2",
-   "active": false
-  },
-  {
    "senseId": "s.skriva-ut.2",
+   "active": true
+  },
+  {
+   "senseId": "s.webbplats.1",
+   "active": true
+  },
+  {
+   "senseId": "s.webbadress.1",
+   "active": true
+  },
+  {
+   "senseId": "s.startsida.1",
    "active": true
   }
  ],
  "reading": {
   "titleSv": "Tjugo flikar",
   "paragraphs": [
-   "Naoko har just börjat på ett nytt jobb i Göteborg. Den första dagen får hon en dator. Hennes kollega Johan visar henne hur hon ska göra.",
-   "– Först öppnar du webbläsaren, säger Johan. Den första sidan som du ser är företagets egen webbsida. Där hittar du allt om jobbet. Naoko skriver adressen till sin bank i adressfältet. Hon gör ett bokmärke, så att hon snabbt kan hitta sidan igen.",
-   "Efter en timme har Naoko tjugo flikar öppna. Skärmen är full. – Stäng några flikar, skrattar Johan. Annars blir datorn långsam. Naoko klickar på de flikar som hon inte behöver och stänger dem.",
-   "En webbsida har mycket liten text. Naoko zoomar in, så att det blir lättare att läsa. Hon scrollar ner och hittar ett schema. Hon skriver ut det. En annan sida visar bara en vit skärm. Naoko laddar om sidan, och då fungerar den.",
-   "Senare vill Naoko läsa sina privata mejl på jobbdatorn. Johan visar inkognitoläget. – Då sparas inte historiken när du stänger fönstret, säger han. Men surfa inte för mycket på jobbet! Hemma på kvällen surfar Naoko på sin surfplatta. Hon ändrar en inställning, så att texten blir större."
+   "Naoko har just börjat på ett nytt jobb i Göteborg. Den första dagen får hon en dator, och hennes kollega Johan visar henne hur hon ska göra.",
+   "– Skriv företagets webbadress i adressfältet, säger Johan. Då kommer du till startsidan på vår webbplats. Där hittar du allt om jobbet. Naoko gör ett bokmärke, så att hon snabbt kan hitta tillbaka till sidan.",
+   "Efter en timme har Naoko tjugo flikar öppna. – Stäng några flikar, skrattar Johan. Annars blir datorn långsam. Naoko stänger de flikar som hon inte behöver.",
+   "En sida visar bara en vit skärm. Naoko laddar om sidan, och då fungerar den. På en annan sida hittar hon ett schema för veckan. Hon skriver ut det och sätter upp det på väggen.",
+   "Senare vill Naoko läsa sina privata mejl på jobbdatorn. Johan visar henne inkognitoläget. – Då sparas inte historiken när du stänger fönstret, säger han. Men surfa inte för mycket på jobbet!"
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad gör Naoko för att snabbt kunna hitta bankens sida igen?",
+    "promptSv": "Vad gör Naoko för att snabbt hitta tillbaka till sidan?",
     "options": [
-     "Hon skriver ut sidan",
-     "Hon stänger fliken",
-     "Hon gör ett bokmärke",
-     "Hon ringer till banken"
+     "Hon skriver ut sidan.",
+     "Hon stänger fliken.",
+     "Hon gör ett bokmärke.",
+     "Hon ringer till Johan."
     ],
     "correctIndex": 2,
-    "explanationSv": "Hon gör ett bokmärke, så att hon snabbt kan hitta sidan igen.",
-    "explanationJa": "{銀行|ぎんこう}のページをブックマークしました。"
+    "explanationSv": "Naoko gör ett bokmärke, så att hon snabbt kan hitta tillbaka till sidan.",
+    "explanationJa": "すぐにページに{戻|もど}れるように、ナオコはブックマークをします。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför säger Johan att Naoko ska stänga några flikar?",
-    "options": [
-     "Annars blir skärmen svart",
-     "Chefen vill inte ha flikar",
-     "Banken stänger sidan",
-     "Annars blir datorn långsam"
-    ],
-    "correctIndex": 3,
+    "focus": "detail",
+    "statementSv": "Johan säger att datorn blir långsam med många öppna flikar.",
+    "correct": true,
     "explanationSv": "Annars blir datorn långsam.",
-    "explanationJa": "タブが{多|おお}すぎるとパソコンが{遅|おそ}くなるからです。"
+    "explanationJa": "ヨハンは、タブを{閉|と}じないとパソコンが{遅|おそ}くなると{言|い}っています。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad gör Naoko när en sida bara visar en vit skärm?",
+    "promptSv": "Vad gör man när en sida bara visar en vit skärm?",
     "options": [
-     "Hon zoomar in",
-     "Hon gör ett bokmärke",
-     "Hon skriver ut sidan",
-     "Hon laddar om sidan"
+     "Man gör ett bokmärke.",
+     "Man laddar om sidan.",
+     "Man skriver ut sidan.",
+     "Man öppnar inkognitoläget."
     ],
-    "correctIndex": 3,
+    "correctIndex": 1,
     "explanationSv": "Naoko laddar om sidan, och då fungerar den.",
-    "explanationJa": "ページを{再読|さいよ}み{込|こ}みすると、{表示|ひょうじ}されました。"
+    "explanationJa": "ナオコがページを{再読|さいよ}み{込|こ}みすると、ちゃんと{表示|ひょうじ}されます。"
    },
    {
     "kind": "truefalse",
@@ -145,27 +113,33 @@
     "focus": "detail",
     "statementSv": "I inkognitoläge sparar webbläsaren historiken.",
     "correct": false,
-    "explanationSv": "Då sparas inte historiken när du stänger fönstret.",
-    "explanationJa": "シークレットモードでは{閲覧履歴|えつらんりれき}が{保存|ほぞん}されません。"
+    "explanationSv": "Då sparas inte historiken när du stänger fönstret, säger han.",
+    "explanationJa": "シークレットモードでは、ウィンドウを{閉|と}じても{閲覧履歴|えつらんりれき}が{保存|ほぞん}されません。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Naoko tycker att det är svårt att läsa liten text.",
-    "correct": true,
-    "explanationSv": "Naoko zoomar in, så att det blir lättare att läsa.",
-    "explanationJa": "{読|よ}みやすくするためにズームしたので、{小|ちい}さい{文字|もじ}は{読|よ}みにくいと{感|かん}じていることがわかります。"
+    "promptSv": "Varför skriver Naoko ut schemat?",
+    "options": [
+     "Datorn är trasig.",
+     "Johan vill ha det.",
+     "Sidan fungerar inte.",
+     "Hon vill kunna se det utan datorn."
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Hon skriver ut det och sätter upp det på väggen.",
+    "explanationJa": "{印刷|いんさつ}して{壁|かべ}に{貼|は}るので、パソコンを{使|つか}わなくても{見|み}られるようにしたいのだとわかります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur ni använder webbläsaren på jobbet, i skolan och hemma.",
+  "scenarioSv": "Du pratar med en kollega om hur ni använder webbläsaren.",
   "discussionPoints": [
    "Hur många flikar brukar du ha öppna samtidigt?",
-   "Vilka webbsidor har du som bokmärken?",
-   "Surfar du mest på datorn, mobilen eller surfplattan?",
-   "När brukar du skriva ut något från nätet?"
+   "Vilka webbplatser har du bokmärken för?",
+   "När använder du inkognitoläge, och varför?",
+   "Skriver du fortfarande ut saker på papper? Vad i så fall?"
   ]
  },
  "standard": 2

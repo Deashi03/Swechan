@@ -1,29 +1,26 @@
 {
  "id": "m.felanmalan-och-service",
- "contentVersion": 8,
- "updatedAt": "2026-12-13",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-17",
  "titleSv": "Felanmälan och service",
- "titleJa": "{修理依頼|しゅうりいらい}とサービス",
- "descriptionSv": "Du lär dig att anmäla fel i bostaden, beskriva vad som är trasigt och förstå vem som kommer och lagar det.",
- "descriptionJa": "{住|す}まいの{故障|こしょう}を{届|とど}け{出|で}て、{何|なに}が{壊|こわ}れているかを{説明|せつめい}し、だれが{修理|しゅうり}に{来|く}るのかを{理解|りかい}できるようになります。",
+ "titleJa": "{故障|こしょう}の{届|とど}け{出|で}とサービス",
+ "descriptionSv": "Lär dig avgöra vad som är akut, ringa rätt person när något går sönder hemma och göra en felanmälan.",
+ "descriptionJa": "{何|なに}が{緊急|きんきゅう}かを{判断|はんだん}し、{家|いえ}で{何|なに}かが{壊|こわ}れたときに{正|ただ}しい{相手|あいて}に{電話|でんわ}し、{修理|しゅうり}を{依頼|いらい}できるようになります。",
  "categoryId": "R01-A01-T06",
  "tags": [
-  "hemmet"
+  "hem",
+  "boende",
+  "hyresrätt"
  ],
  "level": "B1",
  "prerequisites": [
-  "m.grannar-och-storningar",
-  "m.att-duka-ett-bord"
+  "m.mobler-i-vardagsrum-och-sovrum"
  ],
  "related": [],
- "recommendedOrder": 241,
+ "recommendedOrder": 200.5247,
  "words": [
   {
    "senseId": "s.felanmälan.1",
-   "active": true
-  },
-  {
-   "senseId": "s.felanmäla.1",
    "active": true
   },
   {
@@ -32,14 +29,6 @@
   },
   {
    "senseId": "s.fastighetsskötare.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ärende.1",
-   "active": true
-  },
-  {
-   "senseId": "s.åtgärda.1",
    "active": true
   },
   {
@@ -52,128 +41,108 @@
   },
   {
    "senseId": "s.dygn.1",
-   "active": false
-  },
-  {
-   "senseId": "s.element.1",
-   "active": true
-  },
-  {
-   "senseId": "s.säkring.1",
-   "active": true
-  },
-  {
-   "senseId": "s.elcentral.1",
-   "active": false
-  },
-  {
-   "senseId": "s.lås.1",
    "active": true
   },
   {
    "senseId": "s.låssmed.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.huvudnyckel.1",
-   "active": false
+   "active": true
   },
   {
-   "senseId": "s.släppa-in.1",
+   "senseId": "s.svamp.2",
+   "active": true
+  },
+  {
+   "senseId": "s.noppig.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Kallt i sovrummet",
+  "titleSv": "En helg med problem",
   "paragraphs": [
-   "En morgon i november är det kallt i sovrummet. Elementet under fönstret är kallt, fast de andra elementen är varma.",
-   "Eriks syster Lisa gör en felanmälan på hyresvärdens hemsida. Hon skriver vad som är fel och får ett nummer på sitt ärende. ”Vi åtgärdar felet inom tre dagar”, står det.",
-   "Samma kväll går en säkring och halva lägenheten blir mörk. Hennes sambo Emil går ut i hallen och öppnar elcentralen. Han byter säkringen och lampan lyser igen.",
-   "Nästa dag ringer vicevärden. ”Vår fastighetsskötare kommer på torsdag. Har han lov att gå in med huvudnyckeln om ni inte är hemma?” ”Ja, men jag kan också släppa in honom”, säger Lisa.",
-   "Vicevärden berättar också om jouren. ”Om något akut händer, till exempel en stor läcka, kan ni ringa jouren dygnet runt.”",
-   "På kvällen kan Emil inte låsa dörren. Låset är trasigt. Han felanmäler det, men på natten är det akut, så han ringer en låssmed."
+   "Det är lördag kväll, och Ali ska diska. Plötsligt börjar det rinna vatten under diskbänken. Han lägger handdukar på golvet och torkar upp med en svamp, men vattnet slutar inte.",
+   "Det här är akut, så han kan inte vänta till måndag. På hyresvärdens hemsida står det att jouren har öppet dygnet runt. Ali ringer, och en kvinna svarar.",
+   "– Vi skickar någon inom en timme, säger hon. Stäng av vattnet under diskbänken så länge. Efter fyrtio minuter kommer en fastighetsskötare och lagar röret.",
+   "På söndagen går Ali ut med soporna i sin gamla noppiga tröja. Men dörren går igen bakom honom, och nycklarna ligger kvar inne. Han tänker först ringa en låssmed, men det är dyrt på en söndag.",
+   "Han ringer jouren igen. – Vicevärden bor i huset bredvid, säger mannen som svarar. Han har en huvudnyckel. Tio minuter senare öppnar vicevärden dörren. – Det här händer oftare än man tror, säger han och ler.",
+   "På måndag gör Ali en felanmälan på hemsidan om något annat: en garderobsdörr som inte går att stänga. Det är inte akut, så det får vänta några dagar."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad är problemet i sovrummet?",
+    "promptSv": "Varför ringer Ali jouren på lördagen?",
     "options": [
-     "Elementet är kallt.",
-     "Lampan lyser inte.",
-     "Låset är trasigt.",
-     "Det finns en läcka."
+     "Det rinner vatten under diskbänken.",
+     "Lampan är trasig.",
+     "Han har tappat bort nycklarna.",
+     "Grannen stör."
     ],
     "correctIndex": 0,
-    "explanationSv": "Elementet under fönstret är kallt.",
-    "explanationJa": "ラジエーターが{冷|つめ}たいです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "detail",
-    "promptSv": "Hur gör Lisa felanmälan?",
-    "options": [
-     "Hon ringer jouren",
-     "Hon skriver en lapp",
-     "På hyresvärdens hemsida",
-     "Hon går till vicevärden"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Lisa gör en felanmälan på hyresvärdens hemsida.",
-    "explanationJa": "{大家|おおや}のウェブサイトで{届|とど}け{出|で}ます。"
+    "explanationSv": "Plötsligt börjar det rinna vatten under diskbänken.",
+    "explanationJa": "{突然|とつぜん}、{流|なが}し{台|だい}の{下|した}から{水|みず}が{流|なが}れ{出|だ}したからです。"
    },
    {
     "kind": "truefalse",
+    "id": "q2",
+    "focus": "usage",
+    "statementSv": "Jouren har bara öppet på dagtid.",
+    "correct": false,
+    "explanationSv": "På hyresvärdens hemsida står det att jouren har öppet dygnet runt.",
+    "explanationJa": "{緊急窓口|きんきゅうまどぐち}は24{時間対応|じかんたいおう}です。"
+   },
+   {
+    "kind": "choice",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "Emil byter en säkring i elcentralen.",
-    "correct": true,
-    "explanationSv": "Han byter säkringen och lampan lyser igen.",
-    "explanationJa": "ヒューズを{替|か}えました。"
+    "promptSv": "Vem lagar röret?",
+    "options": [
+     "Vicevärden",
+     "En fastighetsskötare",
+     "En låssmed",
+     "Ali själv"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Efter fyrtio minuter kommer en fastighetsskötare och lagar röret.",
+    "explanationJa": "40{分後|ぷんご}に{保守係|ほしゅがかり}が{来|き}て、{管|かん}を{直|なお}します。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "promptSv": "När kan man ringa jouren?",
+    "focus": "inference",
+    "promptSv": "Varför ringer Ali inte en låssmed?",
     "options": [
-     "Bara på dagen",
-     "Dygnet runt",
-     "Bara på torsdagar",
-     "Bara på helgen"
+     "Han känner ingen låssmed.",
+     "Telefonen är inne.",
+     "Det är dyrt på en söndag.",
+     "Dörren är öppen."
     ],
-    "correctIndex": 1,
-    "explanationSv": "Ni kan ringa jouren dygnet runt.",
-    "explanationJa": "24{時間電話|じかんでんわ}できます。"
+    "correctIndex": 2,
+    "explanationSv": "Han tänker först ringa en låssmed, men det är dyrt på en söndag.",
+    "explanationJa": "{日曜日|にちようび}に{鍵屋|かぎや}を{呼|よ}ぶと{高|たか}いからです。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Emil väntar på att fastighetsskötaren ska laga låset.",
+    "statementSv": "Garderobsdörren måste lagas samma dag.",
     "correct": false,
-    "explanationSv": "På natten är det akut, så han ringer en låssmed.",
-    "explanationJa": "{緊急|きんきゅう}なので{鍵屋|かぎや}に{電話|でんわ}します。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Hyresgäster gör felanmälan till hyresvärden, ofta via webben; akuta fel utanför kontorstid går till en fastighetsjour.",
-    "source": "Hyresgästföreningen, hyresgastforeningen.se",
-    "checked": "2026-11-26",
-    "recheck": "årligen"
+    "explanationSv": "Det är inte akut, så det får vänta några dagar.",
+    "explanationJa": "クローゼットのドアは{緊急|きんきゅう}ではないので、{数日|すうじつ}{待|ま}っても{大丈夫|だいじょうぶ}です。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om vad man gör när något är trasigt i bostaden: felanmälan, vicevärd, jour och låssmed.",
+  "scenarioSv": "Något har gått sönder i din lägenhet.",
   "discussionPoints": [
-   "Vad gör du om något går sönder i din bostad?",
-   "Har du någon gång gjort en felanmälan?",
-   "Vem ringer man i Japan om något akut händer i lägenheten?",
-   "Kan du byta en säkring själv?"
+   "Vem ringer du om något går sönder hemma?",
+   "Vad är akut, och vad kan vänta?",
+   "Har du låst dig ute någon gång? Vad gjorde du?",
+   "Hur gör man i Japan när något går sönder i en hyreslägenhet?"
   ]
  },
  "standard": 2

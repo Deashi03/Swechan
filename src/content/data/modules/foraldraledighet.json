@@ -1,8 +1,7 @@
 {
- "standard": 2,
  "id": "m.foraldraledighet",
- "contentVersion": 6,
- "updatedAt": "2026-12-13",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-17",
  "titleSv": "Föräldraledighet",
  "titleJa": "{育児休業|いくじきゅうぎょう}",
  "descriptionSv": "Lär dig hur föräldraledigheten fungerar i Sverige och hur du pratar om föräldradagar, föräldrapenning och att vara hemma med barn.",
@@ -15,15 +14,11 @@
  ],
  "level": "B1",
  "prerequisites": [
-  "m.forskola-och-familjeliv"
+  "m.en-van-som-en-syster"
  ],
  "related": [],
- "recommendedOrder": 1036,
+ "recommendedOrder": 1000.61,
  "words": [
-  {
-   "senseId": "s.föräldraledighet.1",
-   "active": true
-  },
   {
    "senseId": "s.föräldraledig.1",
    "active": true
@@ -49,10 +44,6 @@
    "active": true
   },
   {
-   "senseId": "s.ansöka.1",
-   "active": true
-  },
-  {
    "senseId": "s.pappamånad.1",
    "active": true
   },
@@ -61,31 +52,11 @@
    "active": true
   },
   {
-   "senseId": "s.överlåta.1",
-   "active": true
-  },
-  {
-   "senseId": "s.jämställd.1",
-   "active": true
-  },
-  {
    "senseId": "s.gå-ner-i-tid.1",
    "active": true
   },
   {
-   "senseId": "s.barnbidrag.1",
-   "active": true
-  },
-  {
-   "senseId": "s.föräldragrupp.1",
-   "active": true
-  },
-  {
-   "senseId": "s.babysim.1",
-   "active": true
-  },
-  {
-   "senseId": "s.lattepappa.1",
+   "senseId": "s.charma.1",
    "active": true
   }
  ],
@@ -93,9 +64,9 @@
   "titleSv": "Kenji är pappaledig",
   "paragraphs": [
    "I Sverige har föräldrar tillsammans 480 föräldradagar för varje barn. Karin var mammaledig det första året. Nu är det Kenjis tur att vara föräldraledig.",
-   "Under föräldraledigheten får man föräldrapenning, och den ansöker man om hos Försäkringskassan. Föräldrapenningen är ungefär 80 procent av lönen. Kenji tar ut fem dagar i veckan. Tre av hans månader är pappamånader, och de kan Karin inte få. Efter födseln tog de dubbeldagar i två veckor, och Karin har också överlåtit några av sina dagar till Kenji.",
-   "Kenjis kollegor i Tokyo blir förvånade. Där är det fortfarande ovanligt att vara pappaledig så länge. Men Karin och Kenji vill ha en jämställd familj, och Kenjis svenska chef tycker att det är självklart.",
-   "På dagarna går Kenji och Mika på babysim och träffar föräldragruppen från BVC. Efteråt sitter flera pappor med barnvagnar på kaféet. Karin skrattar och kallar dem lattepappor.",
+   "Under föräldraledigheten får man föräldrapenning, och den ansöker man om hos Försäkringskassan. Föräldrapenningen är knappt 80 procent av lönen, upp till en viss nivå. Kenji tar ut fem dagar i veckan. Tre av hans månader är pappamånader, och de kan Karin inte få. Efter födseln tog de dubbeldagar i två veckor, och Karin har också överlåtit några av sina dagar till Kenji.",
+   "Kenjis kollegor i Tokyo blir förvånade. Där är det fortfarande ovanligt att vara pappaledig så länge. Men Karin och Kenji vill dela lika på tiden med barnet, och Kenjis svenska chef tycker att det är självklart.",
+   "På dagarna går Kenji och Mika till BVC och träffar andra föräldrar. Efteråt sitter flera pappor med barnvagnar på kaféet och dricker kaffe. Mika charmar alla med sitt stora leende.",
    "När Kenji börjar jobba igen ska han gå ner i tid, så att han kan hämta Mika tidigt. Familjen får också barnbidrag varje månad, och det hjälper."
   ],
   "questions": [
@@ -112,7 +83,7 @@
     ],
     "correctIndex": 0,
     "explanationSv": "I Sverige har föräldrar tillsammans 480 föräldradagar för varje barn.",
-    "explanationJa": "480{日|にち}です。"
+    "explanationJa": "スウェーデンでは、{両親|りょうしん}で{子|こ}ども1{人|り}につき{合計|ごうけい}480{日|にち}の{育休|いくきゅう}があります。"
    },
    {
     "kind": "truefalse",
@@ -126,7 +97,7 @@
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför ska Kenji gå ner i tid?",
     "options": [
      "För att han är trött på jobbet",
@@ -135,23 +106,23 @@
      "Så att han kan hämta Mika tidigt"
     ],
     "correctIndex": 3,
-    "explanationSv": "… ska han gå ner i tid, så att han kan hämta Mika tidigt.",
-    "explanationJa": "ミカを{早|はや}くお{迎|むか}えに{行|い}けるようにするためです。"
+    "explanationSv": "När Kenji börjar jobba igen ska han gå ner i tid, så att han kan hämta Mika tidigt.",
+    "explanationJa": "ケンジは、ミカを{早|はや}くお{迎|むか}えに{行|い}けるようにするためです。"
    },
    {
     "kind": "choice",
     "id": "q4",
     "focus": "usage",
-    "promptSv": "Vem är en lattepappa?",
+    "promptSv": "Vad betyder det att Mika charmar alla?",
     "options": [
-     "En pappa som jobbar på ett kafé",
-     "En föräldraledig pappa på kafé",
-     "En pappa som inte dricker kaffe",
-     "En farfar som är barnvakt"
+     "Alla blir arga på henne",
+     "Hon sover hela tiden",
+     "Alla tycker att hon är söt och trevlig",
+     "Hon gråter mycket"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Efteråt sitter flera pappor med barnvagnar på kaféet. Karin skrattar och kallar dem lattepappor.",
-    "explanationJa": "カフェで{過|す}ごす{育休中|いくきゅうちゅう}のパパです。"
+    "correctIndex": 2,
+    "explanationSv": "Mika charmar alla med sitt stora leende.",
+    "explanationJa": "「charma」は「{魅了|みりょう}する」という{意味|いみ}です。ミカの{大|おお}きな{笑顔|えがお}に、みんながうっとりします。"
    },
    {
     "kind": "truefalse",
@@ -165,45 +136,9 @@
   ],
   "factSources": [
    {
-    "text": "Föräldrarna har tillsammans 480 dagar med föräldrapenning per barn. 90 dagar är reserverade för var och en av föräldrarna, och 390 dagar ger ersättning på sjukpenningnivå (ungefär 80 procent av lönen, upp till ett tak).",
-    "source": "Försäkringskassan, ”Föräldrapenning”",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Efter barnets fyraårsdag får högst 96 dagar med föräldrapenning sparas.",
-    "source": "Försäkringskassan, ”Föräldrapenning”",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Föräldrarna kan ta ut högst 60 dubbeldagar, och de ska användas innan barnet är 15 månader.",
-    "source": "Försäkringskassan, ”Föräldrapenning” (regler från 1 juli 2024)",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Sedan 1 juli 2024 kan föräldrar överlåta en del av sina dagar med föräldrapenning till en annan försäkrad person, till exempel en morförälder.",
-    "source": "Försäkringskassan, ”Föräldrapenning”",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Den första månaden som var reserverad för pappan infördes i föräldraförsäkringen 1995.",
-    "source": "Försäkringskassan, föräldraförsäkringens historia",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Barnbidraget är 1 250 kronor i månaden per barn till och med kvartalet då barnet fyller 16 år och betalas ut den 20:e varje månad.",
-    "source": "Försäkringskassan, ”Barnbidrag”",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Föräldrar har rätt att förkorta sin arbetstid med upp till en fjärdedel tills barnet har fyllt åtta år eller har gått ut första klass.",
-    "source": "Föräldraledighetslagen (1995:584) 7 §",
-    "checked": "2026-12-03",
+    "text": "Föräldrar har tillsammans 480 dagar med föräldrapenning per barn, 90 dagar är reserverade för varje förälder, och ersättningen är knappt 80 procent av lönen upp till ett tak",
+    "source": "Försäkringskassan, forsakringskassan.se",
+    "checked": "2026-12-17",
     "recheck": "årligen"
    }
   ]
@@ -216,5 +151,6 @@
    "Är det vanligt med pappalediga pappor i ditt land?",
    "Vad skulle du göra om du var föräldraledig?"
   ]
- }
+ },
+ "standard": 2
 }

@@ -1,8 +1,7 @@
 {
- "standard": 2,
  "id": "m.soka-stod",
- "contentVersion": 4,
- "updatedAt": "2026-12-03",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-17",
  "titleSv": "Söka stöd",
  "titleJa": "{支|ささ}えを{求|もと}める",
  "descriptionSv": "Lär dig be om hjälp och prata om dina känslor när du har det svårt, och om var man kan få stöd.",
@@ -12,12 +11,12 @@
   "stress",
   "stöd"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
-  "m.hantera-bakslag"
+  "m.reflektion-och-eftertanke"
  ],
  "related": [],
- "recommendedOrder": 946,
+ "recommendedOrder": 900.6108,
  "words": [
   {
    "senseId": "s.söka-stöd.1",
@@ -40,10 +39,6 @@
    "active": true
   },
   {
-   "senseId": "s.stötta.1",
-   "active": true
-  },
-  {
    "senseId": "s.stöttande.1",
    "active": true
   },
@@ -62,22 +57,6 @@
   {
    "senseId": "s.terapi.1",
    "active": true
-  },
-  {
-   "senseId": "s.stödgrupp.1",
-   "active": true
-  },
-  {
-   "senseId": "s.stödlinje.1",
-   "active": true
-  },
-  {
-   "senseId": "s.medmänniska.1",
-   "active": true
-  },
-  {
-   "senseId": "s.stödja.1",
-   "active": true
   }
  ],
  "reading": {
@@ -85,7 +64,7 @@
   "paragraphs": [
    "Emil har mått dåligt länge. Till slut bestämmer han sig för att söka stöd. Det är inte lätt för honom, eftersom han brukar klara allt själv.",
    "Först pratar han med Max. Max är bra på att lyssna och är en axel att gråta mot. – Det är bra att du vill öppna dig, säger Max. Emil kan prata av sig i flera timmar.",
-   "Han vill också anförtro sig åt sin syster Sara. Hon stöttar honom och är mycket stöttande. När Emil lättar sitt hjärta, känns det bättre.",
+   "Han vill också anförtro sig åt sin syster Sara. Sara är alltid stöttande och dömer honom aldrig. När Emil får lätta sitt hjärta, känns det bättre.",
    "Läkaren på vårdcentralen föreslår stödsamtal med en terapeut. Emil går i terapi en gång i veckan. Han hittar också en stödgrupp för människor med stress.",
    "En kväll när det är mycket jobbigt ringer han en stödlinje. Kvinnan som svarar är en vänlig medmänniska. – Vi finns här för att stödja dig, säger hon. Emil förstår att det är styrka, inte svaghet, att be om hjälp."
   ],
@@ -103,7 +82,7 @@
     ],
     "correctIndex": 2,
     "explanationSv": "Till slut bestämmer han sig för att söka stöd.",
-    "explanationJa": "{支|ささ}えを{求|もと}めることです。"
+    "explanationJa": "エミルは、{支|ささ}えを{求|もと}めることにしました。"
    },
    {
     "kind": "truefalse",
@@ -111,23 +90,23 @@
     "focus": "detail",
     "statementSv": "Det är lätt för Emil att be om hjälp.",
     "correct": false,
-    "explanationSv": "Det är inte lätt för honom …",
-    "explanationJa": "{簡単|かんたん}ではありません。"
+    "explanationSv": "Det är inte lätt för honom, eftersom han brukar klara allt själv.",
+    "explanationJa": "エミルはいつも{何|なん}でも{自分|じぶん}でこなすので、{助|たす}けを{求|もと}めるのは{簡単|かんたん}ではありません。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vem är en axel att gråta mot för Emil?",
+    "focus": "usage",
+    "promptSv": "Vad menar texten med att Max är en axel att gråta mot?",
     "options": [
-     "Hans chef",
-     "Hans granne",
-     "Johan",
-     "Max"
+     "Max har ont i axeln",
+     "Max gråter ofta",
+     "Max är Emils läkare",
+     "Emil kan få tröst och prata med honom när det är svårt"
     ],
     "correctIndex": 3,
     "explanationSv": "Max är bra på att lyssna och är en axel att gråta mot.",
-    "explanationJa": "マックスです。"
+    "explanationJa": "「axel att gråta mot（{泣|な}きつける{肩|かた}）」は、つらいときに{慰|なぐさ}めてくれて{頼|たよ}れる{人|ひと}のことです。"
    },
    {
     "kind": "choice",
@@ -142,7 +121,7 @@
     ],
     "correctIndex": 3,
     "explanationSv": "Emil går i terapi en gång i veckan.",
-    "explanationJa": "{週|しゅう}に1{回|かい}です。"
+    "explanationJa": "エミルは{週|しゅう}に1{回|かい}セラピーに{通|かよ}います。"
    },
    {
     "kind": "truefalse",
@@ -151,15 +130,7 @@
     "statementSv": "Emil tycker att det är svagt att be om hjälp.",
     "correct": false,
     "explanationSv": "Emil förstår att det är styrka, inte svaghet, att be om hjälp.",
-    "explanationJa": "{助|たす}けを{求|もと}めるのは{強|つよ}さだとわかります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Den som mår psykiskt dåligt kan söka hjälp på en vårdcentral.",
-    "source": "1177 Vårdguiden (1177.se): Psykisk ohälsa",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "explanationJa": "エミルは、{助|たす}けを{求|もと}めるのは{弱|よわ}さではなく{強|つよ}さだとわかります。"
    }
   ]
  },
@@ -171,5 +142,6 @@
    "Är det lätt för dig att öppna dig?",
    "Hur kan man stötta en vän som har det svårt?"
   ]
- }
+ },
+ "standard": 2
 }

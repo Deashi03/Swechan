@@ -1,30 +1,37 @@
 {
  "id": "m.sjosakerhet",
- "contentVersion": 7,
- "updatedAt": "2026-12-03",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-17",
  "titleSv": "Sjösäkerhet",
- "titleJa": "{海上|かいじょう}の{安全|あんぜん}",
- "descriptionSv": "Du lär dig vad som görs för att människor ska klara sig till sjöss: vilken räddningsutrustning som finns ombord, hur man larmar och övar och hur räddningen går till när en båt råkar illa ut, så att du kan förstå säkerhetsgenomgångar och nyheter om olyckor.",
- "descriptionJa": "{海|うみ}の{上|うえ}で{人|ひと}が{助|たす}かるために{何|なに}が{行|おこな}われているかを{学|まな}びます。{船|ふね}にある{救命|きゅうめい}{設備|せつび}、{通報|つうほう}や{訓練|くんれん}のしかた、ボートが{事故|じこ}にあったときの{救助|きゅうじょ}のようすを{知|し}り、{安全|あんぜん}の{説明|せつめい}や{事故|じこ}のニュースがわかるようになります。",
+ "titleJa": "{海上安全|かいじょうあんぜん}",
+ "descriptionSv": "Lär dig förklara vilka sorters lastfartyg som finns, varför lasten måste sitta fast och hur man räddar människor till sjöss.",
+ "descriptionJa": "どんな{種類|しゅるい}の{貨物船|かもつせん}があるか、なぜ{荷物|にもつ}を{固定|こてい}しなければならないか、そして{海|うみ}でどう{人|ひと}を{救助|きゅうじょ}するかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A06-T05",
  "tags": [
   "sjöfart",
-  "fordon",
   "säkerhet"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
-  "m.lastfartyg"
+  "m.hamnar-och-kajer"
  ],
  "related": [],
- "recommendedOrder": 4257,
+ "recommendedOrder": 4210.640200000001,
  "words": [
   {
-   "senseId": "s.flytväst.1",
+   "senseId": "s.surra.2",
    "active": true
   },
   {
-   "senseId": "s.livboj.1",
+   "senseId": "s.tankfartyg.1",
+   "active": true
+  },
+  {
+   "senseId": "s.bulkfartyg.1",
+   "active": true
+  },
+  {
+   "senseId": "s.frakta.1",
    "active": true
   },
   {
@@ -44,148 +51,96 @@
    "active": true
   },
   {
-   "senseId": "s.evakuera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.sjögång.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kollision.1",
-   "active": false
-  },
-  {
-   "senseId": "s.läcka.1",
-   "active": true
-  },
-  {
-   "senseId": "s.pumpa-verb.1",
-   "active": false
-  },
-  {
    "senseId": "s.kantra.1",
    "active": true
   },
   {
    "senseId": "s.slagsida.2",
    "active": true
-  },
-  {
-   "senseId": "s.sjunka.1",
-   "active": true
-  },
-  {
-   "senseId": "s.sjöräddning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kustbevakning.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Övning ombord och en riktig olycka",
+  "titleSv": "När något går fel till sjöss",
   "paragraphs": [
-   "Varje vecka har besättningen på en färja till Åland en säkerhetsövning. I dag övar de på vad som ska hända om fartyget skulle börja sjunka.",
-   "Först övar styrmannen på att skicka en nödsignal. Om det är på riktigt ropar man ett särskilt ord tre gånger i radion. Sedan ska besättningen evakuera passagerarna. Alla får en flytväst och visas till livbåtarna och räddningsflottarna.",
-   "Till sist övar de man överbord. En sjöman ropar ”Man överbord!” och kastar en livboj mot en docka i vattnet. En liten båt sänks ner och plockar upp dockan.",
-   "Samma kväll läser Maja en nyhet. En liten båt med tre personer ombord hade kört på en container som låg och guppade i havet. Efter kollisionen började båten läcka och fick slagsida. Det var hård sjögång, och de tre pumpade ut vatten så fort de kunde.",
-   "Någon hade ringt 112 och bett om sjöräddning. Frivilliga från Sjöräddningssällskapet och en båt från Kustbevakningen kom snabbt till platsen. Båten kantrade till slut, men alla tre räddades. – Flytvästarna räddade deras liv, säger en av räddarna."
+   "Fartyg fraktar enorma mängder varor över haven. Tankfartyg har stora tankar i skrovet och transporterar olja, gas och andra vätskor. Bulkfartyg transporterar lös last utan förpackning, till exempel vete, kol eller järnmalm från norra Sverige, som hälls rakt ner i stora lastrum.",
+   "Lasten måste ligga stilla. Om den flyttar sig när fartyget rullar i vågorna, kommer det mer vikt på ena sidan, och fartyget får slagsida, alltså lutar åt ena sidan. Kraftig slagsida är farlig, eftersom fartyget då kan kantra och lägga sig upp och ner. På färjor surrar besättningen därför fast lastbilarna med kedjor innan färjan lämnar hamnen.",
+   "Om fartyget ändå hamnar i fara skickar kaptenen en nödsignal. Man kan ropa i radion, skjuta upp röda raketer eller trycka på en knapp som skickar fartygets position via satellit. Den som tar emot en nödsignal måste hjälpa till om det går.",
+   "Om man måste lämna fartyget finns det livbåtar, riktiga båtar av hårt material som ofta har motor. Det finns också räddningsflottar, mjuka och runda båtar av gummi med tak. De förvaras i vita behållare på däck och blåses upp av sig själva när de hamnar i vattnet.",
+   "En av de farligaste situationerna är när någon faller i vattnet. Den som ser det ropar ”Man överbord!”, kastar en livboj och håller hela tiden ögonen på personen. Uttrycket används oavsett om den som har fallit i är en man eller en kvinna. I kallt vatten blir kroppen snabbt svag, så varje minut är viktig. Därför övar besättningen på det ofta, med en docka i stället för en människa."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur ofta har besättningen på färjan en säkerhetsövning?",
+    "promptSv": "Vad transporterar ett tankfartyg?",
     "options": [
-     "Varje dag",
-     "En gång om året",
-     "Varje vecka",
-     "Bara när det stormar"
+     "Olja, gas och andra vätskor",
+     "Vete och kol",
+     "Containrar",
+     "Passagerare och bilar"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Varje vecka har besättningen på en färja till Åland en säkerhetsövning.",
-    "explanationJa": "フェリーの{乗組員|のりくみいん}は{毎週|まいしゅう}{安全訓練|あんぜんくんれん}をしています。"
+    "correctIndex": 0,
+    "explanationSv": "Tankfartyg har stora tankar i skrovet och transporterar olja, gas och andra vätskor.",
+    "explanationJa": "タンカーは{石油|せきゆ}やガスなどの{液体|えきたい}を{運|はこ}びます。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Hur många gånger ropar man det särskilda ordet i radion?",
+    "focus": "inference",
+    "promptSv": "Varför surrar man fast lastbilarna på en färja?",
     "options": [
-     "En gång",
-     "Två gånger",
-     "Tre gånger",
-     "Fem gånger"
+     "Så att ingen kan ta dem",
+     "Så att lasten inte flyttar sig och fartyget får slagsida",
+     "Så att de kan köra av snabbare",
+     "Så att färjan går fortare"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Om det är på riktigt ropar man ett särskilt ord tre gånger i radion.",
-    "explanationJa": "{本当|ほんとう}の{非常時|ひじょうじ}には、{無線|むせん}で{決|き}まった{言葉|ことば}（メーデー）を{三回|さんかい}{呼|よ}びかけます。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför började båten läcka?",
-    "options": [
-     "Den hade kört på en container",
-     "Den hade gått på grund",
-     "Motorn hade gått sönder",
-     "Den var för gammal"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "En liten båt med tre personer ombord hade kört på en container som låg och guppade i havet. Efter kollisionen började båten läcka …",
-    "explanationJa": "ボートは{海|うみ}に{浮|う}いていたコンテナにぶつかり、そのあと{水|みず}が{漏|も}れ{始|はじ}めました。"
+    "correctIndex": 1,
+    "explanationSv": "Om den flyttar sig när fartyget rullar i vågorna, kommer det mer vikt på ena sidan, och fartyget får slagsida, alltså lutar åt ena sidan.",
+    "explanationJa": "{荷物|にもつ}が{動|うご}くと{片側|かたがわ}が{重|おも}くなり、{船|ふね}が{傾|かたむ}くからです。"
    },
    {
     "kind": "truefalse",
-    "id": "q4",
+    "id": "q3",
     "focus": "detail",
-    "statementSv": "Båten sjönk aldrig och kantrade inte.",
+    "statementSv": "En räddningsflotte har ofta en motor.",
     "correct": false,
-    "explanationSv": "Båten kantrade till slut, men alla tre räddades.",
-    "explanationJa": "ボートは{最後|さいご}に{転覆|てんぷく}しましたが、{三人|さんにん}とも{助|たす}かりました。"
+    "explanationSv": "Om man måste lämna fartyget finns det livbåtar, riktiga båtar av hårt material som ofta har motor.",
+    "explanationJa": "モーターがあることが{多|おお}いのは{救命|きゅうめい}ボートで、{救命|きゅうめい}いかだはやわらかいゴム{製|せい}です。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "usage",
+    "promptSv": "Vad ropar man när någon har fallit från ett fartyg ner i vattnet?",
+    "options": [
+     "Livbåt!",
+     "Man överbord!",
+     "Slagsida!",
+     "Nödsignal!"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Den som ser det ropar ”Man överbord!”, kastar en livboj och håller hela tiden ögonen på personen.",
+    "explanationJa": "{人|ひと}が{海|うみ}に{落|お}ちたら、「Man överbord!」と{叫|さけ}びます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "De tre på båten hade flytväst på sig.",
+    "statementSv": "Den som faller i kallt vatten måste få hjälp snabbt.",
     "correct": true,
-    "explanationSv": "Flytvästarna räddade deras liv, säger en av räddarna.",
-    "explanationJa": "{救命胴衣|きゅうめいどうい}のおかげで{命|いのち}が{助|たす}かったので、{三人|さんにん}は{救命胴衣|きゅうめいどうい}を{着|つ}ていたとわかります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "I Sverige leds sjöräddningen av Sjöfartsverkets räddningscentral i Göteborg, och man larmar via 112.",
-    "source": "Sjöfartsverket, ”Sjö- och flygräddning”",
-    "checked": "2026-11-23",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Sjöräddningssällskapet är en ideell organisation där frivilliga räddar människor till sjöss.",
-    "source": "Sjöräddningssällskapet (SSRS)",
-    "checked": "2026-11-23",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Mayday är den internationella nödsignalen i radio och upprepas tre gånger.",
-    "source": "Internationella teleunionens radioreglemente; Sjöfartsverket",
-    "checked": "2026-11-23",
-    "recheck": "aldrig"
+    "explanationSv": "I kallt vatten blir kroppen snabbt svag, så varje minut är viktig.",
+    "explanationJa": "{冷|つめ}たい{水|みず}の{中|なか}では{体|からだ}がすぐに{弱|よわ}るので、{一分一秒|いっぷんいちびょう}が{大切|たいせつ}です。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om säkerhet på sjön och till sjöss.",
+  "scenarioSv": "Ni pratar om säkerhet på båtar och fartyg.",
   "discussionPoints": [
-   "Har du någonsin haft flytväst på dig? När?",
+   "Brukar du ha flytväst när du åker båt?",
+   "Har du sett en säkerhetsgenomgång på en färja? Vad minns du av den?",
    "Vad skulle du göra om någon föll i vattnet från en båt?",
-   "Har du varit med om hård sjögång? Hur kändes det?",
-   "Varför tror du att så många vill arbeta frivilligt med sjöräddning?"
+   "Vilka risker finns det för den som arbetar till sjöss?"
   ]
  },
  "standard": 2

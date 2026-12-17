@@ -1,30 +1,24 @@
 {
  "id": "m.tvattstuga-och-tvattmaskiner",
- "contentVersion": 6,
- "updatedAt": "2026-12-13",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-17",
  "titleSv": "Tvättstuga och tvättmaskiner",
- "titleJa": "{洗濯室|せんたくしつ}と{洗濯機|せんたくき}",
- "descriptionSv": "Hur man bokar en tvättid, sorterar tvätten och väljer rätt program, och vad som händer om man tvättar fel.",
- "descriptionJa": "{洗濯室|せんたくしつ}の{予約|よやく}の{仕方|しかた}、{洗濯物|せんたくもの}の{仕分|しわ}け{方|かた}と{正|ただ}しいコースの{選|えら}び{方|かた}、そして{洗|あら}い{方|かた}を{間違|まちが}えるとどうなるかを{学|まな}びます。",
+ "titleJa": "{共同洗濯室|きょうどうせんたくしつ}と{洗濯機|せんたくき}",
+ "descriptionSv": "Lär dig använda en svensk tvättstuga, sortera tvätten och välja rätt tvättprogram, och be en granne om hjälp när du inte vet hur man gör.",
+ "descriptionJa": "スウェーデンの{共同洗濯室|きょうどうせんたくしつ}を{使|つか}い、{洗濯物|せんたくもの}を{分|わ}けて{合|あ}うコースを{選|えら}び、やり{方|かた}が{分|わ}からないときに{近所|きんじょ}の{人|ひと}に{助|たす}けを{頼|たの}めるようになります。",
  "categoryId": "R01-A01-T04",
  "tags": [
-  "hemmet"
+  "vardag",
+  "hemmet",
+  "tvätt"
  ],
- "level": "A2",
+ "level": "B1",
  "prerequisites": [
-  "m.hygienartiklar-hemma"
+  "m.husets-olika-rum"
  ],
  "related": [],
- "recommendedOrder": 226,
+ "recommendedOrder": 200.6132,
  "words": [
-  {
-   "senseId": "s.tvättstuga.1",
-   "active": true
-  },
-  {
-   "senseId": "s.tvättid.1",
-   "active": true
-  },
   {
    "senseId": "s.tvättkorg.1",
    "active": true
@@ -39,7 +33,7 @@
   },
   {
    "senseId": "s.tvättprogram.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.kulörtvätt.1",
@@ -51,116 +45,103 @@
   },
   {
    "senseId": "s.missfärga.1",
-   "active": false
-  },
-  {
-   "senseId": "s.krympa.1",
    "active": true
   },
   {
    "senseId": "s.centrifugera.1",
-   "active": false
-  },
-  {
-   "senseId": "s.torktumlare.1",
    "active": true
   },
   {
-   "senseId": "s.torkskåp.1",
-   "active": false
-  },
-  {
-   "senseId": "s.torkställ.1",
+   "senseId": "s.stapelbar.1",
    "active": true
   },
   {
-   "senseId": "s.klädnypa.1",
-   "active": false
+   "senseId": "s.raka-sig.1",
+   "active": true
   }
  ],
  "reading": {
-  "titleSv": "I tvättstugan",
+  "titleSv": "Jonas första gång i tvättstugan",
   "paragraphs": [
-   "När Aiko och Erik bodde i lägenheten, tvättade de i tvättstugan i källaren. Man måste boka en tvättid. ”Tvättstugan är den svenskaste platsen som finns”, säger Erik.",
-   "En gång glömde Aiko att hon hade tvättid. Grannen blev arg och satte upp en lapp. ”Tvättstugan är ofta orsak till bråk”, skrattar Erik.",
-   "Nu har de en egen tvättmaskin och en torktumlare. Tvättkorgen blir full fort. Aiko sorterar i vittvätt och kulörtvätt.",
-   "Hon har i tvättmedel och lite sköljmedel och väljer tvättprogram. Maskinen tvättar och centrifugerar.",
-   "Erik tvättade en gång en röd tröja med de vita lakanen. Tröjan missfärgade lakanen, och de blev rosa. En annan tröja krympte i torktumlaren.",
-   "På sommaren hänger de tvätten på ett torkställ ute med klädnypor. I tvättstugan i det gamla huset fanns ett torkskåp, men det saknar de inte."
+   "Jonas har nyss flyttat till en lägenhet i ett stort hus. Han har ingen egen tvättmaskin, så han har bokat en tid i tvättstugan i källaren klockan sju på morgonen.",
+   "Jonas vaknar klockan halv sju. Han rakar sig snabbt och tar på sig mjukisbyxor. Sedan bär han ner två fulla tvättkorgar.",
+   "I tvättstugan står grannen Sara och tar ut sina sista kläder. – Första gången? frågar hon. – Ja, hur gör man? säger Jonas. Sara visar honom. – Sortera först i vittvätt och kulörtvätt. Annars kan en röd tröja missfärga dina vita kläder.",
+   "Jonas lägger de vita lakanen i en maskin och väljer ett tvättprogram på sextio grader. De mörka kläderna lägger han i en annan maskin på fyrtio grader. Han häller i tvättmedel och lite sköljmedel, så att handdukarna blir mjuka.",
+   "Efter en timme är tvätten klar. Maskinerna har centrifugerat den, så att den bara är lite fuktig. Jonas hänger upp den i torkrummet. På hyllan står stapelbara korgar som alla i huset kan låna. – Vad bra, tänker han. Nästa gång tar jag en sådan i stället."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad måste man göra för att tvätta i tvättstugan?",
+    "promptSv": "När har Jonas bokat tid i tvättstugan?",
     "options": [
-     "Betala grannen",
-     "Ha egen tvättmaskin",
-     "Tvätta på natten",
-     "Boka en tvättid"
+     "Klockan halv sju på morgonen",
+     "Klockan sju på morgonen",
+     "Klockan sju på kvällen",
+     "På eftermiddagen"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Man måste boka en tvättid.",
-    "explanationJa": "{洗濯室|せんたくしつ}の{時間|じかん}を{予約|よやく}しなければなりません。"
+    "correctIndex": 1,
+    "explanationSv": "Han har ingen egen tvättmaskin, så han har bokat en tid i tvättstugan i källaren klockan sju på morgonen.",
+    "explanationJa": "ヨナスは{朝|あさ}7{時|じ}に{地下|ちか}の{洗濯室|せんたくしつ}を{予約|よやく}しています。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför blev grannen arg?",
+    "focus": "usage",
+    "promptSv": "Varför ska man sortera tvätten, enligt Sara?",
     "options": [
-     "Aiko tvättade för länge.",
-     "Erik var för högljudd.",
-     "Aiko glömde sin tvättid.",
-     "Tvätten var smutsig."
+     "Maskinerna är för små.",
+     "Vita kläder är dyrare.",
+     "En röd tröja kan missfärga vita kläder.",
+     "Det tar kortare tid."
     ],
     "correctIndex": 2,
-    "explanationSv": "Aiko glömde att hon hade tvättid.",
-    "explanationJa": "アイコが{予約時間|よやくじかん}を{忘|わす}れたからです。"
+    "explanationSv": "Annars kan en röd tröja missfärga dina vita kläder.",
+    "explanationJa": "{分|わ}けないと、{赤|あか}いセーターが{白|しろ}い{服|ふく}に{色移|いろうつ}りすることがあるからです。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "Aiko sorterar tvätten i vittvätt och kulörtvätt.",
-    "correct": true,
-    "explanationSv": "Aiko sorterar i vittvätt och kulörtvätt.",
-    "explanationJa": "{白物|しろもの}と{色物|いろもの}に{分|わ}けます。"
+    "statementSv": "Jonas tvättar lakanen på fyrtio grader.",
+    "correct": false,
+    "explanationSv": "Jonas lägger de vita lakanen i en maskin och väljer ett tvättprogram på sextio grader.",
+    "explanationJa": "シーツは60{度|ど}のコースで{洗|あら}います。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "cause",
-    "promptSv": "Varför blev lakanen rosa?",
+    "focus": "inference",
+    "promptSv": "Varför är tvätten bara lite fuktig när den är klar?",
     "options": [
-     "De krympte.",
-     "En röd tröja missfärgade dem.",
-     "Aiko hade för mycket sköljmedel.",
-     "De hängde i solen."
+     "Jonas har torkat den med handdukar.",
+     "Det är varmt i källaren.",
+     "Den har hängt i torkrummet.",
+     "Maskinerna har centrifugerat den."
     ],
-    "correctIndex": 1,
-    "explanationSv": "Den röda tröjan missfärgade lakanen.",
-    "explanationJa": "{赤|あか}いセーターが{色移|いろうつ}りしたからです。"
+    "correctIndex": 3,
+    "explanationSv": "Maskinerna har centrifugerat den, så att den bara är lite fuktig.",
+    "explanationJa": "{洗濯機|せんたくき}が{脱水|だっすい}したので、{少|すこ}し{湿|しめ}っているだけです。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "De saknar torkskåpet från tvättstugan.",
-    "correct": false,
-    "explanationSv": "Texten säger att de inte saknar det.",
-    "explanationJa": "{乾燥|かんそう}キャビネットはなくても{困|こま}っていません。"
+    "statementSv": "Jonas tycker om korgarna på hyllan.",
+    "correct": true,
+    "explanationSv": "– Vad bra, tänker han.",
+    "explanationJa": "ヨナスは「いいな」と{思|おも}っているので、{棚|たな}のかごが{気|き}に{入|い}っています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att tvätta: tvättstuga och egen tvättmaskin, hur man sorterar tvätt, och hur man torkar tvätt i Sverige och i Japan.",
+  "scenarioSv": "Ni pratar om att tvätta kläder.",
   "discussionPoints": [
-   "Var tvättar du dina kläder?",
-   "Hur torkar man tvätt i Japan?",
-   "Har du råkat missfärga eller krympa kläder?",
-   "Vad tycker du om svenska tvättstugor med bokade tider?"
+   "Har du egen tvättmaskin, eller tvättar du i en tvättstuga?",
+   "Hur sorterar du tvätten?",
+   "Har du någon gång missfärgat kläder i tvätten? Vad hände?",
+   "Är det vanligt med gemensamma tvättstugor i Japan?"
   ]
  },
  "standard": 2

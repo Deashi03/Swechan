@@ -1,25 +1,25 @@
 {
  "id": "m.uppsat-och-oaktsamhet",
- "contentVersion": 5,
- "updatedAt": "2026-12-09",
- "titleSv": "Uppsåt och oaktsamhet",
- "titleJa": "{故意|こい}と{過失|かしつ}",
- "descriptionSv": "Du lär dig skilja på om någon har gjort något med avsikt, av oaktsamhet eller genom en olyckshändelse, och varför skillnaden spelar roll när en domstol bestämmer om det är ett brott.",
- "descriptionJa": "だれかが{何|なに}かをわざとしたのか、{不注意|ふちゅうい}でしたのか、それとも{不慮|ふりょ}の{事故|じこ}だったのかを{区別|くべつ}することを{学|まな}びます。また、{裁判所|さいばんしょ}が{犯罪|はんざい}かどうかを{決|き}めるときに、なぜその{違|ちが}いが{大切|たいせつ}なのかも{学|まな}びます。",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Uppsåt, avsikt och ansvar",
+ "titleJa": "{故意|こい}・{意図|いと}・{責任|せきにん}",
+ "descriptionSv": "Lär dig förklara vad uppsåt betyder i juridiken och hur man skiljer en avsiktlig handling från ett misstag.",
+ "descriptionJa": "{法律|ほうりつ}での「{故意|こい}」の{意味|いみ}を{説明|せつめい}し、わざとした{行為|こうい}と{間違|まちが}いを{区別|くべつ}できるようになります。",
  "categoryId": "R03-A02-T02",
  "tags": [
   "juridik",
   "brott"
  ],
- "level": "B2",
+ "level": "C1",
  "prerequisites": [
-  "m.brottets-rekvisit"
+  "m.brott-garning-och-rekvisit"
  ],
  "related": [],
- "recommendedOrder": 1412,
+ "recommendedOrder": 1400.5107,
  "words": [
   {
-   "senseId": "s.medveten.1",
+   "senseId": "s.ansvarsfrihetsgrund.1",
    "active": true
   },
   {
@@ -39,10 +39,6 @@
    "active": true
   },
   {
-   "senseId": "s.av-misstag.1",
-   "active": true
-  },
-  {
    "senseId": "s.förutse.1",
    "active": true
   },
@@ -56,140 +52,95 @@
   },
   {
    "senseId": "s.uppsåtlig.1",
-   "active": false
-  },
-  {
-   "senseId": "s.oaktsam.1",
    "active": true
   },
   {
-   "senseId": "s.oaktsamhet.1",
+   "senseId": "s.uppge.1",
    "active": true
-  },
-  {
-   "senseId": "s.grov-oaktsamhet.1",
-   "active": false
-  },
-  {
-   "senseId": "s.vårdslös.1",
-   "active": true
-  },
-  {
-   "senseId": "s.olyckshändelse.1",
-   "active": true
-  },
-  {
-   "senseId": "s.vållande.1",
-   "active": false
   }
  ],
  "reading": {
-  "titleSv": "Med avsikt eller av misstag?",
+  "titleSv": "Ville hon det som hände?",
   "paragraphs": [
-   "Tre personer skadar en cyklist på samma gata, men på tre olika sätt. Den första, Anders, är arg på cyklisten och slår honom med avsikt. Han vet vad han gör och vill att det ska göra ont. Det är en avsiktlig gärning, och enligt lagen hade Anders uppsåt.",
-   "Den andra, Sara, kastar en sten mot en glasruta för att ha sönder den. Hon ser att cyklisten är på väg förbi, men hon är likgiltig för om han blir träffad. Även det räknas som uppsåt. Den som är medveten om en stor risk och ändå inte bryr sig kan dömas för en uppsåtlig gärning.",
-   "Den tredje, Emil, kör bil och tittar på sin mobil. Han ser inte cyklisten och kör på honom. Emil hade ingen avsikt att skada någon; det hände av misstag. Men han var oaktsam, eftersom han borde ha förutsett att något sådant kunde hända. Att titta på mobilen när man kör är vårdslöst. Om det är grov oaktsamhet kan straffet bli hårdare. Emil kan dömas för vållande till kroppsskada.",
-   "Om en gren plötsligt faller från ett träd och träffar cyklisten, har ingen gjort något fel. Ingen kunde förutse det, och det är en olyckshändelse. Huvudregeln är att bara uppsåtliga gärningar är brott. En oavsiktlig gärning är bara ett brott om lagen säger att också oaktsamhet är straffbar."
+   "När en domstol bedömer ett brott räcker det inte att veta vad som hände. Domstolen måste också veta vad gärningspersonen ville. Huvudregeln i brottsbalken är att en gärning bara är ett brott om den är uppsåtlig.",
+   "Uppsåt är ett juridiskt ord. I vardagen säger man att någon gör något med avsikt. Den som har uppsåt vet vad hon gör och vill att följden ska hända. Men man kan också ha uppsåt om man är likgiltig för följden, till exempel om man kastar en sten från en bro och inte bryr sig om att den kan träffa en bil.",
+   "Därför frågar domstolen om personen kunde förutse vad som skulle hända. En avsiktlig handling är något annat än en oavsiktlig olycka. Om någon tappar en kopp hett kaffe på en annan person av misstag har hon inte haft uppsåt att skada.",
+   "Det är ofta svårt att bevisa vad någon ville. Personen kan själv uppge att det var ett misstag, och då måste domstolen titta på vad som faktiskt hände. Vad gjorde personen före och efter gärningen?",
+   "Även en uppsåtlig gärning blir ibland inte ett brott. Det beror på att det finns ansvarsfrihetsgrunder i lagen, till exempel nödvärn. Den som slår för att stoppa våld mot sig själv har alltså gjort det med avsikt, men kan ändå slippa straff."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Varför hade Anders uppsåt?",
+    "promptSv": "Vad är huvudregeln i brottsbalken?",
     "options": [
-     "Han tittade på sin mobil",
-     "Han ville att det skulle göra ont",
-     "Han såg inte cyklisten",
-     "En gren föll från ett träd"
+     "Alla misstag är brott",
+     "En gärning är bara ett brott om den är uppsåtlig",
+     "Gärningspersonen får alltid bestämma",
+     "Nödvärn är alltid ett brott"
     ],
     "correctIndex": 1,
-    "explanationSv": "Han vet vad han gör och vill att det ska göra ont.",
-    "explanationJa": "{彼|かれ}は{痛|いた}い{思|おも}いをさせたかったからです。"
+    "explanationSv": "Huvudregeln i brottsbalken är att en gärning bara är ett brott om den är uppsåtlig.",
+    "explanationJa": "{刑法典|けいほうてん}の{原則|げんそく}では、{故意|こい}による{行為|こうい}だけが{犯罪|はんざい}になります。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "inference",
-    "promptSv": "Vad har Sara och Anders gemensamt?",
-    "options": [
-     "Båda hade uppsåt",
-     "Båda var oaktsamma",
-     "Båda gjorde det av misstag",
-     "Ingen av dem gjorde något fel"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Även det räknas som uppsåt.",
-    "explanationJa": "サラも{故意|こい}があったとされます。"
+    "statementSv": "Man kan ha uppsåt även om man inte direkt vill skada någon.",
+    "correct": true,
+    "explanationSv": "Men man kan också ha uppsåt om man är likgiltig för följden, till exempel om man kastar en sten från en bro och inte bryr sig om att den kan träffa en bil.",
+    "explanationJa": "{結果|けっか}がどうなってもかまわないと{思|おも}っている{場合|ばあい}も、{故意|こい}があるとされます。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför var Emil oaktsam?",
+    "focus": "usage",
+    "promptSv": "Vilket ord betyder ungefär detsamma som uppsåt i vardagen?",
     "options": [
-     "Han ville skada cyklisten",
-     "Han borde ha förutsett att något kunde hända",
-     "Han kastade en sten",
-     "Han var arg på cyklisten"
+     "Olycka",
+     "Misstag",
+     "Följd",
+     "Avsikt"
     ],
-    "correctIndex": 1,
-    "explanationSv": "… han borde ha förutsett att något sådant kunde hända.",
-    "explanationJa": "{何|なに}かが{起|お}こりうると{予見|よけん}すべきだったからです。"
+    "correctIndex": 3,
+    "explanationSv": "I vardagen säger man att någon gör något med avsikt.",
+    "explanationJa": "{日常|にちじょう}では「uppsåt」の{代|か}わりに「med avsikt」と{言|い}います。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "När grenen föll från trädet var det en olyckshändelse.",
-    "correct": true,
-    "explanationSv": "Ingen kunde förutse det, och det är en olyckshändelse.",
-    "explanationJa": "{誰|だれ}も{予見|よけん}できなかったので、{不慮|ふりょ}の{事故|じこ}です。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q5",
-    "focus": "usage",
-    "statementSv": "En oavsiktlig gärning är alltid ett brott.",
+    "statementSv": "Den som tappar en kopp kaffe av misstag har haft uppsåt att skada.",
     "correct": false,
-    "explanationSv": "En oavsiktlig gärning är bara ett brott om lagen säger att också oaktsamhet är straffbar.",
-    "explanationJa": "{法律|ほうりつ}に{書|か}かれている{場合|ばあい}だけ{犯罪|はんざい}になります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "En gärning utgör brott endast om den begås uppsåtligen, om inte annat är särskilt föreskrivet.",
-    "source": "Brottsbalken 1 kap. 2 §",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "explanationSv": "Om någon tappar en kopp hett kaffe på en annan person av misstag har hon inte haft uppsåt att skada.",
+    "explanationJa": "うっかりしたことなので、{傷|きず}つける{故意|こい}はありません。"
    },
    {
-    "text": "Uppsåt brukar delas in i avsiktsuppsåt, insiktsuppsåt och likgiltighetsuppsåt; likgiltighetsuppsåt har fastställts i Högsta domstolens praxis.",
-    "source": "Sveriges Domstolar (domstol.se); Nationalencyklopedin, uppslagsordet ”uppsåt”",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Vållande till annans död och vållande till kroppsskada är brott som begås av oaktsamhet, och grov oaktsamhet kan göra brottet grovt.",
-    "source": "Brottsbalken 3 kap. 7–8 §§",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Vårdslöshet i trafik är ett brott.",
-    "source": "Lagen (1951:649) om straff för vissa trafikbrott, 1 §",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "kind": "choice",
+    "id": "q5",
+    "focus": "inference",
+    "promptSv": "Varför kan den som slår i nödvärn slippa straff?",
+    "options": [
+     "Det var ett misstag",
+     "Personen var likgiltig",
+     "Personen kunde inte förutse något",
+     "Nödvärn är en ansvarsfrihetsgrund"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Det beror på att det finns ansvarsfrihetsgrunder i lagen, till exempel nödvärn.",
+    "explanationJa": "{正当防衛|せいとうぼうえい}は{違法性阻却事由|いほうせいそきゃくじゆう}なので、わざとしたことでも{罰|ばつ}を{免|まぬか}れることがあります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om skillnaden mellan att göra något med avsikt och av misstag.",
+  "scenarioSv": "Ni läser om ett fall i domstolen där den misstänkta säger att allt var ett misstag.",
   "discussionPoints": [
-   "Har du någon gång gjort något dumt av misstag?",
-   "Ska den som är oaktsam få lika strängt straff som den som har uppsåt?",
-   "Vad är vårdslöst i trafiken, tycker du?",
-   "Kan man alltid förutse vad som kommer att hända?"
+   "Hur kan en domstol veta vad någon ville?",
+   "Ska man kunna få straff för något man gjorde oavsiktligt?",
+   "Är det lika illa att vara likgiltig som att vilja skada någon?",
+   "Har du någon gång gjort något oavsiktligt som blev fel?"
   ]
  },
  "standard": 2

@@ -1,11 +1,11 @@
 {
  "id": "m.kalifaten",
- "contentVersion": 11,
- "updatedAt": "2026-12-09",
+ "contentVersion": 12,
+ "updatedAt": "2026-12-17",
  "titleSv": "Kalifaten",
- "titleJa": "カリフ{制|せい}の{国家|こっか}",
- "descriptionSv": "Lär dig hur kalifatet växte efter Muhammeds död, hur umayyaderna och abbasiderna styrde och hur det osmanska riket senare blev den största muslimska staten.",
- "descriptionJa": "ムハンマドの{死後|しご}にカリフ{国|こく}がどのように{広|ひろ}がったか、ウマイヤ{朝|ちょう}とアッバース{朝|ちょう}がどのように{統治|とうち}したか、そして{後|のち}にオスマン{帝国|ていこく}がどのように{最大|さいだい}のイスラム{国家|こっか}になったかを{学|まな}びます。",
+ "titleJa": "カリフ{国|こく}",
+ "descriptionSv": "Lär dig berätta om kalifaten, islams guldålder och det osmanska riket.",
+ "descriptionJa": "カリフ{国|こく}、イスラムの{黄金時代|おうごんじだい}、そしてオスマン{帝国|ていこく}について{話|はな}せるようになります。",
  "categoryId": "R04-A03-T03",
  "tags": [
   "historia",
@@ -17,42 +17,14 @@
   "m.profeten-muhammeds-tid"
  ],
  "related": [],
- "recommendedOrder": 2123,
+ "recommendedOrder": 2100.5258,
  "words": [
-  {
-   "senseId": "s.efterträdare.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kalif.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kalifat.1",
-   "active": true
-  },
   {
    "senseId": "s.erövra.1",
    "active": true
   },
   {
-   "senseId": "s.rike.1",
-   "active": true
-  },
-  {
-   "senseId": "s.provins.1",
-   "active": false
-  },
-  {
    "senseId": "s.guvernör.1",
-   "active": false
-  },
-  {
-   "senseId": "s.skatt.1",
-   "active": true
-  },
-  {
-   "senseId": "s.huvudstad.1",
    "active": true
   },
   {
@@ -68,16 +40,8 @@
    "active": true
   },
   {
-   "senseId": "s.tolerans.1",
-   "active": true
-  },
-  {
-   "senseId": "s.maktkamp.1",
-   "active": false
-  },
-  {
    "senseId": "s.falla-sönder.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.sultan.1",
@@ -86,22 +50,30 @@
   {
    "senseId": "s.osmansk.1",
    "active": true
+  },
+  {
+   "senseId": "s.moské.1",
+   "active": true
+  },
+  {
+   "senseId": "s.minaret.1",
+   "active": true
   }
  ],
  "reading": {
   "titleSv": "Kalifernas rike",
   "paragraphs": [
    "När profeten Muhammed dog år 632 behövde muslimerna en ny ledare. De valde Abu Bakr, som blev den första kalifen. Ordet kalif betyder efterträdare. Alla höll inte med om valet, och senare blev det en splittring bland muslimerna.",
-   "Under de första kaliferna erövrade arabiska arméer stora områden. Snart var kalifatet ett av de största rikena i världen. Det delades in i provinser, och varje provins hade en guvernör som samlade in skatt till kalifen.",
-   "År 661 tog umayyaderna makten. Det var den första dynastin av kalifer, och huvudstaden blev Damaskus. År 750 tog en ny dynasti över, abbasiderna. De byggde en ny huvudstad, Bagdad, med stora palats, marknader och bibliotek.",
-   "Tiden under abbasiderna kallas ofta islams guldålder. Handeln var stor, och många lärda arbetade i Bagdad. Judar och andra som inte var muslimer kunde ofta leva i kalifatet om de betalade en särskild skatt. Det fanns en viss tolerans, men de hade inte samma rättigheter som muslimerna.",
-   "Efter en tid blev kalifernas makt svagare. Det blev maktkamp, och kalifatet föll sönder i flera mindre riken. Senare blev det osmanska riket den största muslimska staten. De osmanska sultanerna styrde från Istanbul ända fram till år 1922."
+   "Under de första kaliferna erövrade arabiska soldater stora områden. Snart var kalifatet ett av de största rikena i världen. Det delades in i provinser, och varje provins hade en guvernör som samlade in skatt till kalifen.",
+   "År 661 tog umayyaderna makten. Det var den första dynastin av kalifer, och huvudstaden blev Damaskus. År 750 tog en ny dynasti över, abbasiderna. De byggde en ny huvudstad, Bagdad, med stora palats, marknader och bibliotek. Överallt i riket byggdes moskéer, ofta med en hög minaret som syntes på långt håll.",
+   "Tiden under abbasiderna kallas ofta islams guldålder. Handeln var stor, och många lärda arbetade i Bagdad. Människor som inte var muslimer kunde ofta leva i kalifatet om de betalade en särskild skatt, men de hade inte samma rättigheter som muslimerna.",
+   "Efter en tid blev kalifernas makt svagare. Det blev strider om makten, och kalifatet föll sönder i flera mindre riken. Senare blev det osmanska riket den största muslimska staten. De osmanska sultanerna styrde från Istanbul ända fram till år 1922."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "usage",
+    "focus": "detail",
     "promptSv": "Vad betyder ordet kalif?",
     "options": [
      "Kung",
@@ -125,32 +97,32 @@
      "Valde en ny kalif"
     ],
     "correctIndex": 1,
-    "explanationSv": "… varje provins hade en guvernör som samlade in skatt till kalifen.",
-    "explanationJa": "カリフのために{税|ぜい}を{集|あつ}めました。"
+    "explanationSv": "Det delades in i provinser, och varje provins hade en guvernör som samlade in skatt till kalifen.",
+    "explanationJa": "{総督|そうとく}は、カリフのために{税|ぜい}を{集|あつ}めました。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vilken stad byggde abbasiderna som ny huvudstad?",
+    "focus": "usage",
+    "promptSv": "Vad är en minaret?",
     "options": [
-     "Damaskus",
-     "Bagdad",
-     "Mecka",
-     "Istanbul"
+     "Ett stort palats",
+     "En marknad i Bagdad",
+     "En titel för en kung",
+     "Ett högt torn som hör till en moské"
     ],
-    "correctIndex": 1,
-    "explanationSv": "De byggde en ny huvudstad, Bagdad, …",
-    "explanationJa": "バグダッドです。"
+    "correctIndex": 3,
+    "explanationSv": "Överallt i riket byggdes moskéer, ofta med en hög minaret som syntes på långt håll.",
+    "explanationJa": "ミナレットは、モスクに{付|つ}いている{高|たか}い{塔|とう}です。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "inference",
-    "statementSv": "Judar hade samma rättigheter som muslimer i kalifatet.",
+    "statementSv": "De som inte var muslimer hade samma rättigheter som muslimerna i kalifatet.",
     "correct": false,
-    "explanationSv": "Det fanns en viss tolerans, men de hade inte samma rättigheter som muslimerna.",
-    "explanationJa": "ある{程度|ていど}の{寛容|かんよう}はありましたが、{同|おな}じ{権利|けんり}はありませんでした。"
+    "explanationSv": "Människor som inte var muslimer kunde ofta leva i kalifatet om de betalade en särskild skatt, men de hade inte samma rättigheter som muslimerna.",
+    "explanationJa": "ムスリムでない{人|ひと}たちは{特別|とくべつ}な{税|ぜい}を{払|はら}えば{暮|く}らせましたが、ムスリムと{同|おな}じ{権利|けんり}はありませんでした。"
    },
    {
     "kind": "truefalse",
@@ -159,38 +131,32 @@
     "statementSv": "Det osmanska riket fanns kvar till 1900-talet.",
     "correct": true,
     "explanationSv": "De osmanska sultanerna styrde från Istanbul ända fram till år 1922.",
-    "explanationJa": "1922{年|ねん}まで{続|つづ}きました。"
+    "explanationJa": "オスマンのスルタンたちは1922{年|ねん}までイスタンブールから{国|くに}を{治|おさ}めました。"
    }
   ],
   "factSources": [
    {
     "text": "Abu Bakr valdes till den förste kalifen efter Muhammeds död 632. Ordet kalif (arab. khalifa) betyder efterträdare.",
     "source": "Nationalencyklopedin, uppslagsordet kalif",
-    "checked": "2026-12-03",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    },
    {
     "text": "Umayyaderna styrde kalifatet från Damaskus 661–750. Abbasiderna tog makten 750 och grundade Bagdad 762.",
     "source": "Nationalencyklopedin, uppslagsorden umayyader och abbasider",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Kalifatet sträckte sig omkring år 750 från Spanien till Indusdalen.",
-    "source": "Nationalencyklopedin, uppslagsordet kalifat",
-    "checked": "2026-12-03",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    },
    {
     "text": "Judar och kristna (dhimmi) fick utöva sin religion mot att betala en särskild skatt, men hade inte samma rättigheter som muslimer.",
     "source": "Nationalencyklopedin, uppslagsordet dhimmi",
-    "checked": "2026-12-03",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    },
    {
     "text": "Det osmanska riket upphörde 1922 och kalifatet avskaffades 1924.",
     "source": "Nationalencyklopedin, uppslagsordet Osmanska riket",
-    "checked": "2026-12-03",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    }
   ]
@@ -200,8 +166,8 @@
   "discussionPoints": [
    "Varför tror du att det var svårt att styra ett så stort rike?",
    "Vad behöver en huvudstad för att bli ett centrum för kunskap?",
-   "Känner du till någon annan dynasti i historien?",
-   "Vad betyder tolerans för dig?"
+   "Känner du till någon annan dynasti i historien, till exempel i Japan?",
+   "Har du sett en moské? Hur såg den ut?"
   ]
  },
  "standard": 2

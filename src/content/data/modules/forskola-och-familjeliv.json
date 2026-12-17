@@ -1,31 +1,26 @@
 {
- "standard": 2,
  "id": "m.forskola-och-familjeliv",
- "contentVersion": 8,
- "updatedAt": "2026-12-13",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-17",
  "titleSv": "Förskola och familjeliv",
  "titleJa": "{保育園|ほいくえん}と{家庭生活|かていせいかつ}",
- "descriptionSv": "Lär dig prata om förskolan i Sverige, från ansökan och inskolning till vardagen med lämning, hämtning och sjuka barn.",
- "descriptionJa": "スウェーデンの{保育園|ほいくえん}について、{申|もう}し{込|こ}みや{慣|な}らし{保育|ほいく}から、{送|おく}り{迎|むか}えや{子|こ}どもが{病気|びょうき}のときの{毎日|まいにち}まで{話|はな}せるようになります。",
+ "descriptionSv": "Lär dig prata om hur förskolan fungerar i Sverige och om vardagen som förälder till små barn.",
+ "descriptionJa": "スウェーデンの{保育園|ほいくえん}のしくみや、{小|ちい}さな{子|こ}どもを{持|も}つ{親|おや}の{毎日|まいにち}について{話|はな}せるようになります。",
  "categoryId": "R02-A04-T04",
  "tags": [
-  "familj",
-  "förskola",
-  "barn"
+  "vardag",
+  "barn",
+  "familj"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
-  "m.uppfostran-och-granser"
+  "m.salvor-kramer-och-nasspray"
  ],
  "related": [],
- "recommendedOrder": 1035,
+ "recommendedOrder": 1000.7194000000001,
  "words": [
   {
    "senseId": "s.barnomsorg.1",
-   "active": true
-  },
-  {
-   "senseId": "s.förskoleplats.1",
    "active": true
   },
   {
@@ -37,19 +32,7 @@
    "active": true
   },
   {
-   "senseId": "s.förskollärare.1",
-   "active": true
-  },
-  {
    "senseId": "s.barnskötare.1",
-   "active": true
-  },
-  {
-   "senseId": "s.lämna-av.1",
-   "active": true
-  },
-  {
-   "senseId": "s.hämtning.1",
    "active": true
   },
   {
@@ -61,23 +44,7 @@
    "active": true
   },
   {
-   "senseId": "s.matsäck.1",
-   "active": true
-  },
-  {
    "senseId": "s.ombyte.1",
-   "active": true
-  },
-  {
-   "senseId": "s.smittsam.1",
-   "active": true
-  },
-  {
-   "senseId": "s.magsjuka.1",
-   "active": true
-  },
-  {
-   "senseId": "s.vabba.1",
    "active": true
   },
   {
@@ -87,122 +54,95 @@
   {
    "senseId": "s.livspussel.1",
    "active": true
+  },
+  {
+   "senseId": "s.spjälsäng.1",
+   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Mika börjar på förskolan",
+  "titleSv": "Emma börjar på förskolan",
   "paragraphs": [
-   "När Mika var ett år ansökte Karin och Kenji om en förskoleplats. I Sverige har alla barn rätt till barnomsorg, och tack vare maxtaxan är det inte dyrt.",
-   "Inskolningen tog tre dagar, och Kenji var med hela tiden. Mikas förskollärare heter Lisa. På avdelningen finns det också två barnskötare.",
-   "Kenji lämnar av Mika klockan åtta, och Karin har hämtningen klockan fyra. Barnen har utevistelse varje dag, så Mika behöver regnställ. På fredagar har de matsäck med sig till skogen. I Mikas låda finns alltid ett ombyte.",
-   "På vintern går det många smittsamma sjukdomar. I januari fick Mika magsjuka, och sedan fick Karin den också. Kenji fick vabba en hel vecka.",
-   "Som småbarnsföräldrar har Karin och Kenji ofta bråttom. Men med hjälp av mormor går livspusslet ihop, för det mesta."
+   "Yuki och Johan bor i Uppsala med sina två barn. Emma är ett och ett halvt år, och lillebror sover fortfarande i en spjälsäng i föräldrarnas sovrum. Nu ska Yuki börja jobba igen, och Emma har fått en plats på en förskola nära hemmet.",
+   "I Sverige har alla barn rätt till barnomsorg från ett års ålder. Det är kommunen som ordnar den. Yuki blev glad när hon läste om maxtaxan. – I Japan var det dyrare för min syster, säger hon.",
+   "Inskolningen tar en vecka. Första dagen är Johan med hela tiden. En barnskötare som heter Ida leker med Emma och visar henne var hon ska hänga sin jacka. Varje dag stannar Johan lite kortare tid, och på fredagen vinkar Emma glatt till honom när han går.",
+   "Förskolan har utevistelse varje dag, även när det regnar. Därför behöver Emma ett regnställ och varma vantar. Hon måste också ha ett ombyte i sin låda, för hon blir ofta blöt i sandlådan.",
+   "Nu börjar livspusslet. Vem lämnar på morgonen, vem hämtar, och vem handlar mat? – Alla småbarnsföräldrar har det så här, säger Johans mamma. Det blir lättare med tiden."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur lång var Mikas inskolning?",
+    "promptSv": "Var sover lillebror?",
     "options": [
-     "Två veckor",
-     "Tre dagar",
-     "En dag",
-     "En månad"
+     "På förskolan",
+     "I Emmas säng",
+     "Hos sin mormor",
+     "I en spjälsäng i föräldrarnas sovrum"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Inskolningen tog tre dagar …",
-    "explanationJa": "3{日間|みっかかん}でした。"
+    "correctIndex": 3,
+    "explanationSv": "Emma är ett och ett halvt år, och lillebror sover fortfarande i en spjälsäng i föräldrarnas sovrum.",
+    "explanationJa": "{弟|おとうと}はまだ{両親|りょうしん}の{寝室|しんしつ}のベビーベッドで{寝|ね}ています。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vem har hämtningen?",
-    "options": [
-     "Kenji",
-     "Karin",
-     "Mormor",
-     "Lisa"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "… och Karin har hämtningen klockan fyra.",
-    "explanationJa": "お{迎|むか}えはカリンの{担当|たんとう}です。"
+    "statementSv": "Kommunen ordnar barnomsorgen i Sverige.",
+    "correct": true,
+    "explanationSv": "Det är kommunen som ordnar den.",
+    "explanationJa": "スウェーデンでは{自治体|じちたい}が{保育|ほいく}を{用意|ようい}します。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför behöver Mika regnställ?",
+    "focus": "usage",
+    "promptSv": "Vad är inskolningen?",
     "options": [
-     "Hon ska resa till Japan",
-     "Det regnar inne på förskolan",
-     "Hon har magsjuka",
-     "Barnen är ute varje dag"
+     "En kurs för föräldrar",
+     "De första dagarna då en förälder är med på förskolan",
+     "Det högsta priset för förskolan",
+     "Barnens tid ute"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Barnen har utevistelse varje dag, så Mika behöver regnställ.",
-    "explanationJa": "{毎日|まいにち}{外遊|そとあそ}びがあるからです。"
+    "correctIndex": 1,
+    "explanationSv": "Första dagen är Johan med hela tiden.",
+    "explanationJa": "{慣|な}らし{保育|ほいく}では、{最初|さいしょ}は{親|おや}がずっといっしょにいて、{子|こ}どもが{少|すこ}しずつ{慣|な}れていきます。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "usage",
-    "promptSv": "Vad betyder det att Kenji fick vabba?",
+    "focus": "inference",
+    "promptSv": "Varför behöver Emma ett ombyte på förskolan?",
     "options": [
-     "Han fick magsjuka",
-     "Han var hemma från jobbet med ett sjukt barn",
-     "Han jobbade extra mycket",
-     "Han lämnade av Mika på förskolan"
+     "Hon blir ofta blöt när hon leker.",
+     "Hon tycker om att byta kläder.",
+     "Förskolan har inga kläder.",
+     "Det är kallt inne."
     ],
-    "correctIndex": 1,
-    "explanationSv": "Kenji fick vabba en hel vecka.",
-    "explanationJa": "{病気|びょうき}の{子|こ}どもの{世話|せわ}で{仕事|しごと}を{休|やす}みました。"
+    "correctIndex": 0,
+    "explanationSv": "Hon måste också ha ett ombyte i sin låda, för hon blir ofta blöt i sandlådan.",
+    "explanationJa": "エマは{砂場|すなば}でよくぬれるので、{着替|きが}えが{必要|ひつよう}です。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Familjen klarar livspusslet helt utan hjälp.",
+    "statementSv": "Johans mamma tycker att Yuki och Johan har det svårare än andra föräldrar.",
     "correct": false,
-    "explanationSv": "Men med hjälp av mormor går livspusslet ihop …",
-    "explanationJa": "{祖母|そぼ}の{助|たす}けがあって、なんとか{両立|りょうりつ}できています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Barn har rätt till förskola från ett års ålder.",
-    "source": "Skollagen (2010:800) 8 kap. 5–7 §§; Skolverket",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Kommunen ska erbjuda förskola inom fyra månader från det att vårdnadshavaren har anmält att den vill ha en plats.",
-    "source": "Skollagen (2010:800) 8 kap. 14 §",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Avgiften för förskola och fritidshem har ett tak, maxtaxan, och för syskon är taket lägre.",
-    "source": "Skolverket, ”Maxtaxa”",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Tillfällig föräldrapenning (vab) kan betalas när en förälder vårdar ett sjukt barn som är under 12 år.",
-    "source": "Försäkringskassan, ”Tillfällig föräldrapenning”",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "explanationSv": "– Alla småbarnsföräldrar har det så här, säger Johans mamma.",
+    "explanationJa": "ヨハンのお{母|かあ}さんは、{子育|こそだ}て{中|ちゅう}の{親|おや}はみんな{同|おな}じだと{言|い}っています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om förskolan och vardagen i en familj med små barn.",
+  "scenarioSv": "Ni pratar om förskola och om livet med små barn.",
   "discussionPoints": [
-   "Vad är skillnaden mellan förskolan i Sverige och i ditt land?",
-   "Vad tycker du om att barnen är ute varje dag?",
-   "Hur får småbarnsföräldrar livspusslet att gå ihop?",
-   "Vem ska vabba när ett barn är sjukt, tycker du?"
+   "Hur fungerar barnomsorgen i Japan?",
+   "Vad tycker du om att barnen är ute varje dag, även när det regnar?",
+   "Hur får man livspusslet att gå ihop?",
+   "Hur var din första dag i förskolan eller skolan?"
   ]
- }
+ },
+ "standard": 2
 }

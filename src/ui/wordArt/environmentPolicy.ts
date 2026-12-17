@@ -10,7 +10,7 @@
  * contrast. Digits and § only; no words, no brands, no party symbols, no logos of real organisations, no real flags and
  * no pointing fingers.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, waBob, waIn, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, T, arm, bolt } from './people';
 import { P as F, type Mood, greyed } from './blindFix';
@@ -261,7 +261,7 @@ export const ENV_POLICY_MOTIFS: Record<string, Svg> = {
   'mpol.miljözon': all(bg(SKY), ground(), rect(60, 30, 56, 82, '#e8e0d4', 0, null), ...[[70, 40], [90, 40], [70, 64], [90, 64]].map(([x, y]) => rect(x!, y!, 12, 14, '#cfe6f4', 0.5, C.ink, 0.8)), line('M60 30 L60 112', HL, 2.4, '4 3'), post(56, 112, 40), circle(56, 62, 12, WHITE, '#3f9a52', 3), at(56, 66, 0.3, lorry()),
     greyed(at(26, 112, 0.6, lorry('#a0a0a0'))), smoke(6, 90, 0.6), cross(30, 74, 0.7), at(96, 112, 0.5, lorry('#3fa86a'))),
   /** godstransport: a goods train with containers and a lorry with boxes travel side by side; stacks of cardboard boxes wait to be loaded. */
-  'mpol.godstransport': all(bg(SKY), rails(78), loco(22, 78), wagon(56, 78, '#9aa4ae', container(56, 66, '#e07a3a')), wagon(90, 78, '#9aa4ae', container(90, 66, '#3f8ac8')), rect(4, 86, 112, 26, '#a8aeb4', 0, null), at(60, 110, 0.9, lorry('#4f86c6')), box2(102, 108, 12, 10), box2(102, 98, 12, 10), box2(110, 108, 10, 10)),
+  'mpol.godstransport': all(bg(SKY), rails(78), waIn('mpol-godstransport', -16, 0, loco(22, 78), wagon(56, 78, '#9aa4ae', container(56, 66, '#e07a3a')), wagon(90, 78, '#9aa4ae', container(90, 66, '#3f8ac8'))), rect(4, 86, 112, 26, '#a8aeb4', 0, null), at(60, 110, 0.9, lorry('#4f86c6')), box2(102, 108, 12, 10), box2(102, 98, 12, 10), box2(110, 108, 10, 10)),
 
   // ── Medborgarnas miljöval ────────────────────────────────────────────
   /** miljömärkning: an inspector with a clipboard stands at a conveyor belt and puts green leaf labels on several different products passing by – a bottle, a box and a folded shirt – each already labelled product gets a tick; the inspector is ringed. */
@@ -269,7 +269,7 @@ export const ENV_POLICY_MOTIFS: Record<string, Svg> = {
     rect(44, 62, 10, 24, '#8ab8d8', 3, C.ink, 1.1), rect(46, 56, 6, 6, '#8ab8d8', 1, C.ink, 1), rect(66, 66, 18, 20, '#e8d0a0', 1, C.ink, 1.1), path('M92 86 L92 72 L98 68 L104 72 L110 68 L110 86 Z', '#e07a8a', C.ink, 1.1),
     ...[[49, 76], [75, 76], [101, 78]].map(([x, y]) => all(circle(x!, y!, 4.4, '#3f9a52', C.ink, 0.9), leafAt(x!, y!, 0.3, 0, '#c8f0a8'))), check(49, 46, 0.5), check(75, 54, 0.5), mini(20, 112, 0.7, { top: '#2f4f7f', mood: 'calm' }), clipboard(10, 84, 0.5), reach(20, 0.7, 1, 44, 74), ring(20, 74, 18, 40)),
   /** grönmålning: a dirty factory with black smoke is being painted green with a big paint roller by a smiling person in a suit; painted leaves cover the wall, but the black smoke still rises. */
-  'mpol.grönmålning': all(bg(SKY), ground(), factory(70, 112, 1.8, '#9a9a9a', false), smoke(96, 30, 1.4, '#3a3a3a'), path('M34 112 L34 82 L76 82 L76 112 Z', '#5fb04a', null), ...[[44, 92], [58, 100], [68, 88]].map(([x, y]) => leafAt(x!, y!, 0.7, 20, '#a8e08a')), roller(82, 86, 1, 0), mini(20, 112, 0.66, { top: '#3a4a6a', mood: 'smile' }), reach(20, 0.66, 1, 82, 112 - 30), ring(96, 22, 14, 20)),
+  'mpol.grönmålning': all(bg(SKY), ground(), factory(70, 112, 1.8, '#9a9a9a', false), smoke(96, 30, 1.4, '#3a3a3a'), path('M34 112 L34 82 L76 82 L76 112 Z', '#5fb04a', null), ...[[44, 92], [58, 100], [68, 88]].map(([x, y]) => leafAt(x!, y!, 0.7, 20, '#a8e08a')), waBob('mpol-gronmalning', 4, roller(82, 86, 1, 0)), mini(20, 112, 0.66, { top: '#3a4a6a', mood: 'smile' }), reach(20, 0.66, 1, 82, 112 - 30), ring(96, 22, 14, 20)),
   /** köttkonsumtion: a bar chart where each bar is a pile of steaks; the bars get lower from left to right, and the last plate has a small steak beside beans and vegetables; the chart is ringed. */
   'mpol.köttkonsumtion': all(bg(), line('M12 96 L112 96 M12 96 L12 16', C.ink, 1.6), ...[[30, 5], [56, 4], [82, 2]].map(([x, n]) => all(...range(n!).map((i) => steak(x!, 90 - i * 14, 1)))), arrow(28, 20, 88, 52, HL, 2.6), plate(96, 104, 14), steak(92, 103, 0.5), ...[0, 1, 2].map((i) => circle(100 + i * 3, 102, 1.8, '#b8783a', C.ink, 0.5)), leafAt(104, 100, 0.4), box(8, 12, 106, 98)),
   /** klimataktivist: a determined young person holds up a sign with a globe and a heart and shouts into a megaphone; other people with signs stand behind. */

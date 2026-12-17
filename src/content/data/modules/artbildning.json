@@ -1,34 +1,29 @@
 {
  "id": "m.artbildning",
- "contentVersion": 12,
- "updatedAt": "2026-12-13",
+ "contentVersion": 13,
+ "updatedAt": "2026-12-17",
  "titleSv": "Artbildning",
  "titleJa": "{種分化|しゅぶんか}",
- "descriptionSv": "Lär dig hur nya arter uppstår när grupper skiljs åt av hav eller berg, med Darwins finkar på Galapagos som exempel, och varför häst och åsna räknas som olika arter.",
- "descriptionJa": "{海|うみ}や{山|やま}でグループが{隔|へだ}てられると{新|あたら}しい{種|しゅ}ができるしくみを、ガラパゴス{諸島|しょとう}のダーウィンフィンチを{例|れい}に{学|まな}びます。また、なぜ{馬|うま}とロバが{別|べつ}の{種|しゅ}とされるのかを{理解|りかい}します。",
+ "descriptionSv": "Lär dig förklara hur nya arter uppstår när grupper skiljs åt, vad som räknas som en art och hur människans förädling liknar naturens.",
+ "descriptionJa": "グループが{分|わ}かれると{新|あたら}しい{種|しゅ}がどのように{生|う}まれるか、{何|なに}を{一|ひと}つの{種|しゅ}と{呼|よ}ぶか、そして{人間|にんげん}の{品種改良|ひんしゅかいりょう}が{自然|しぜん}とどう{似|に}ているかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A05-T03",
  "tags": [
   "biologi",
-  "evolution",
-  "naturvetenskap"
+  "evolution"
  ],
- "level": "B2",
+ "level": "C1",
  "prerequisites": [
-  "m.anpassning-och-selektion"
+  "m.skydd-mot-fiender-kyla-och-hetta"
  ],
  "related": [],
- "recommendedOrder": 3533,
+ "recommendedOrder": 3510.6052999999997,
  "words": [
   {
+   "senseId": "s.förädla.2",
+   "active": true
+  },
+  {
    "senseId": "s.artbildning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.art.1",
-   "active": true
-  },
-  {
-   "senseId": "s.population.1",
    "active": true
   },
   {
@@ -40,35 +35,15 @@
    "active": true
   },
   {
-   "senseId": "s.ögrupp.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kontinent.1",
-   "active": true
-  },
-  {
    "senseId": "s.landbrygga.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.kolonisera.2",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.fink.1",
-   "active": true
-  },
-  {
-   "senseId": "s.näbb.1",
-   "active": true
-  },
-  {
-   "senseId": "s.generation.1",
-   "active": true
-  },
-  {
-   "senseId": "s.para-sig.1",
    "active": true
   },
   {
@@ -81,10 +56,6 @@
   },
   {
    "senseId": "s.ofruktsam.1",
-   "active": false
-  },
-  {
-   "senseId": "s.sköldpadda.1",
    "active": true
   }
  ],
@@ -94,102 +65,82 @@
    "Galapagos är en ögrupp i Stilla havet, långt från den stora kontinenten Sydamerika. Öarna har aldrig haft någon landbrygga till fastlandet. Djur och växter som koloniserade öarna kom flygande, simmande eller flytande på trädstammar.",
    "För länge sedan kom en liten population finkar till öarna. Havet mellan öarna blev en barriär, och grupperna på de olika öarna blev avskilda från varandra. På varje ö fanns det olika mat.",
    "Generation efter generation förändrades näbbarna. På en ö fick finkarna kraftiga näbbar som kunde knäcka hårda frön, på en annan smala näbbar för insekter. Till slut var skillnaderna så stora att fåglarna från olika öar inte längre parade sig med varandra när de möttes. Det kallas artbildning.",
-   "En art är en grupp som kan para sig och få ungar som också kan få ungar. Häst och åsna kan få en korsning, mulan, men den är nästan alltid ofruktsam. Därför är häst och åsna två olika arter.",
-   "Även de stora sköldpaddorna på Galapagos ser olika ut på olika öar. Darwin besökte öarna år 1835, och det han såg där hjälpte honom att förstå hur nya arter uppstår."
+   "En art är en grupp som kan para sig och få ungar som också kan få ungar. Häst och åsna kan få en korsning, men den är nästan alltid ofruktsam. Därför är häst och åsna två olika arter.",
+   "Darwin besökte öarna år 1835. Han visste att människor kan förädla djur, till exempel hundar och hästar, genom att välja vilka som ska få ungar. Det han såg på öarna hjälpte honom att förstå att naturen kan göra något liknande, och att nya arter kan uppstå så."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur kom djuren och växterna till Galapagos?",
+    "promptSv": "Hur kom djur och växter till Galapagos?",
     "options": [
      "De gick över en landbrygga",
      "Människor tog dit dem",
      "De kom flygande, simmande eller flytande",
-     "De har alltid funnits där"
+     "De fanns där innan öarna bildades"
     ],
     "correctIndex": 2,
     "explanationSv": "Djur och växter som koloniserade öarna kom flygande, simmande eller flytande på trädstammar.",
-    "explanationJa": "{飛|と}んだり、{泳|およ}いだり、{流木|りゅうぼく}に{乗|の}って{流|なが}れ{着|つ}いたりしました。"
+    "explanationJa": "{島|しま}に{来|き}た{動物|どうぶつ}や{植物|しょくぶつ}は、{飛|と}んだり{泳|およ}いだり、{木|き}の{幹|みき}に{乗|の}って{流|なが}されたりしてやって{来|き}ました。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför fick finkarna olika näbbar på olika öar?",
+    "focus": "usage",
+    "promptSv": "Vad blev havet mellan öarna för finkarna?",
     "options": [
-     "Havet var kallare",
-     "Det fanns olika mat på öarna",
-     "De parade sig med andra fåglar",
-     "Darwin gav dem olika mat"
+     "En landbrygga",
+     "En korsning",
+     "En art",
+     "En barriär"
     ],
-    "correctIndex": 1,
-    "explanationSv": "På varje ö fanns det olika mat.",
-    "explanationJa": "{島|しま}によって{食|た}べ{物|もの}が{違|ちが}ったからです。"
+    "correctIndex": 3,
+    "explanationSv": "Havet mellan öarna blev en barriär, och grupperna på de olika öarna blev avskilda från varandra.",
+    "explanationJa": "{島|しま}の{間|あいだ}の{海|うみ}は、フィンチにとって{行|ゆ}き{来|き}を{妨|さまた}げる「barriär（{障壁|しょうへき}）」になりました。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
-    "focus": "usage",
-    "promptSv": "Vad var barriären mellan grupperna av finkar?",
-    "options": [
-     "En bergskedja",
-     "En flod",
-     "Havet mellan öarna",
-     "En öken"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Havet mellan öarna blev en barriär …",
-    "explanationJa": "{島|しま}と{島|しま}の{間|あいだ}の{海|うみ}が{障壁|しょうへき}になりました。"
+    "focus": "inference",
+    "statementSv": "Finkarna på olika öar fick olika näbbar eftersom de åt olika mat.",
+    "correct": true,
+    "explanationSv": "På en ö fick finkarna kraftiga näbbar som kunde knäcka hårda frön, på en annan smala näbbar för insekter.",
+    "explanationJa": "{島|しま}ごとに{食|た}べ{物|もの}が{違|ちが}ったので、{硬|かた}い{種|たね}を{割|わ}る{太|ふと}いくちばしや、{虫|むし}を{取|と}る{細|ほそ}いくちばしができました。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Mulan kan nästan aldrig få egna ungar.",
-    "correct": true,
-    "explanationSv": "… mulan, men den är nästan alltid ofruktsam.",
-    "explanationJa": "ラバはほとんど{子|こ}を{残|のこ}せません。"
+    "statementSv": "En korsning mellan häst och åsna kan nästan alltid få egna ungar.",
+    "correct": false,
+    "explanationSv": "Häst och åsna kan få en korsning, men den är nästan alltid ofruktsam.",
+    "explanationJa": "{馬|うま}とロバの{雑種|ざっしゅ}は、ほとんどの{場合|ばあい}{子|こ}を{残|のこ}せません。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Finkarna på olika öar räknas i dag som samma art.",
-    "correct": false,
-    "explanationSv": "Till slut var skillnaderna så stora att fåglarna från olika öar inte längre parade sig med varandra när de möttes. Det kallas artbildning.",
-    "explanationJa": "{違|ちが}いが{大|おお}きくなり、{別|べつ}の{種|しゅ}に{分|わ}かれました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Galápagosöarna är vulkaniska, ligger omkring 1 000 km väster om Ecuador och har aldrig varit förbundna med fastlandet. Darwin besökte dem år 1835.",
-    "source": "Nationalencyklopedin, uppslagsordet ”Galápagosöarna”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Darwinfinkarnas näbbar är anpassade efter olika föda på olika öar.",
-    "source": "Peter R. Grant och B. Rosemary Grant, How and Why Species Multiply (Princeton University Press, 2008)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Mulan är en korsning mellan häststo och åsnehingst och är nästan alltid steril.",
-    "source": "Nationalencyklopedin, uppslagsordet ”mula”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "promptSv": "Vad är lika när människor förädlar djur och när nya arter uppstår i naturen?",
+    "options": [
+     "Båda kräver en landbrygga",
+     "Båda går mycket snabbt",
+     "Båda gör djuren ofruktsamma",
+     "Vissa djur får ungar och andra inte"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Det han såg på öarna hjälpte honom att förstå att naturen kan göra något liknande, och att nya arter kan uppstå så.",
+    "explanationJa": "{品種改良|ひんしゅかいりょう}では{人間|にんげん}が、{自然|しぜん}の{中|なか}では{環境|かんきょう}が、どの{個体|こたい}が{子|こ}を{残|のこ}すかを{決|き}めます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur nya arter uppstår, till exempel på öar.",
+  "scenarioSv": "Ni pratar om hur nya arter uppstår och om djur som människan har förädlat.",
   "discussionPoints": [
-   "Känner du till något djur som bara finns på en enda ö?",
-   "Vilka barriärer finns det för djur i Sverige eller i Japan?",
-   "Tror du att det uppstår nya arter i dag?",
-   "Vet du någon korsning mellan två djur eller växter?"
+   "Vilka djur eller växter tror du att människan har förädlat mest?",
+   "Känner du till djur som bara finns på en avskild ö?",
+   "Varför tror du att Darwins resa blev så viktig?",
+   "Finns det arter i Japan som bara finns där?"
   ]
  },
  "standard": 2

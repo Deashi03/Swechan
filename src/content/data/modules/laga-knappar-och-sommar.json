@@ -1,11 +1,11 @@
 {
  "id": "m.laga-knappar-och-sommar",
- "contentVersion": 3,
- "updatedAt": "2026-11-28",
+ "contentVersion": 4,
+ "updatedAt": "2026-12-17",
  "titleSv": "Laga knappar och sömmar",
  "titleJa": "ボタンつけと{縫|ぬ}い{目|め}の{修理|しゅうり}",
- "descriptionSv": "Lär dig orden du behöver för att sy i en knapp och laga en söm som har gått upp.",
- "descriptionJa": "ボタンをつけたり、ほつれた{縫|ぬ}い{目|め}を{直|なお}したりするのに{必要|ひつよう}な{言葉|ことば}を{学|まな}びます。",
+ "descriptionSv": "Lär dig berätta hur du syr i en knapp och lagar en söm som har gått upp.",
+ "descriptionJa": "ボタンのつけ{方|かた}や、ほつれた{縫|ぬ}い{目|め}の{直|なお}し{方|かた}を{説明|せつめい}できるようになります。",
  "categoryId": "R01-A03-T05",
  "tags": [
   "kläder",
@@ -13,14 +13,14 @@
  ],
  "level": "B1",
  "prerequisites": [
-  "m.varda-ull-och-siden"
+  "m.stil-och-tillfalle"
  ],
  "related": [],
- "recommendedOrder": 335,
+ "recommendedOrder": 300.7187,
  "words": [
   {
    "senseId": "s.sylåda.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.sytråd.1",
@@ -28,22 +28,14 @@
   },
   {
    "senseId": "s.nålsöga.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.trä-på.1",
-   "active": false
-  },
-  {
-   "senseId": "s.knut.1",
    "active": true
   },
   {
    "senseId": "s.fingerborg.1",
-   "active": false
-  },
-  {
-   "senseId": "s.stygn.1",
    "active": true
   },
   {
@@ -60,23 +52,11 @@
   },
   {
    "senseId": "s.reservknapp.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.gå-upp.1",
    "active": true
-  },
-  {
-   "senseId": "s.klippa-av.1",
-   "active": true
-  },
-  {
-   "senseId": "s.fästa.1",
-   "active": true
-  },
-  {
-   "senseId": "s.handsöm.1",
-   "active": false
   }
  ],
  "reading": {
@@ -87,7 +67,7 @@
    "Först väljer hon en sytråd i samma färg som kavajen. Leo får trä på tråden, men nålsögat är så litet. Till slut går det. Sedan gör farmor en knut i änden.",
    "Erik ska sy i knappen. Han hittar en reservknapp på insidan av kavajen. Han syr några stygn genom knapphålen och använder en fingerborg.",
    "”Fäst tråden ordentligt och klipp av den nära knappen”, säger farmor.",
-   "Leo ska sy fast sömmen i byxorna för hand. Det blir ingen fin handsöm, men den håller. ”Nu kan ni klara er själva”, säger farmor."
+   "Leo syr fast tyget för hand där sömmen har gått upp. Det blir ingen fin handsöm, men den håller. ”Nu kan ni klara er själva”, säger farmor."
   ],
   "questions": [
    {
@@ -103,12 +83,12 @@
     ],
     "correctIndex": 3,
     "explanationSv": "Sömmen i Leos byxor har också gått upp.",
-    "explanationJa": "{縫|ぬ}い{目|め}がほつれました。"
+    "explanationJa": "レオのズボンは{縫|ぬ}い{目|め}がほつれて{開|ひら}いてしまいました。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
+    "focus": "detail",
     "promptSv": "Varför är det svårt för Leo att trä på tråden?",
     "options": [
      "Nålsögat är så litet.",
@@ -118,16 +98,22 @@
     ],
     "correctIndex": 0,
     "explanationSv": "Leo får trä på tråden, men nålsögat är så litet.",
-    "explanationJa": "{針穴|はりあな}がとても{小|ちい}さいからです。"
+    "explanationJa": "{針穴|はりあな}がとても{小|ちい}さいので、レオはなかなか{糸|いと}を{通|とお}せません。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "statementSv": "Erik hittar en reservknapp på insidan av kavajen.",
-    "correct": true,
+    "focus": "usage",
+    "promptSv": "Vad är en reservknapp?",
+    "options": [
+     "En knapp som hänger löst",
+     "En stor knapp på en kavaj",
+     "En knapp av metall",
+     "En extra knapp som följer med plagget"
+    ],
+    "correctIndex": 3,
     "explanationSv": "Han hittar en reservknapp på insidan av kavajen.",
-    "explanationJa": "{内側|うちがわ}に{予備|よび}のボタンがありました。"
+    "explanationJa": "「reservknapp」は{服|ふく}についてくる{予備|よび}のボタンです。エリックのジャケットでは{内側|うちがわ}についていました。"
    },
    {
     "kind": "choice",
@@ -141,8 +127,8 @@
      "Tvätta den"
     ],
     "correctIndex": 2,
-    "explanationSv": "”Fäst tråden ordentligt och klipp av den nära knappen.”",
-    "explanationJa": "{留|と}めて{切|き}ります。"
+    "explanationSv": "”Fäst tråden ordentligt och klipp av den nära knappen”, säger farmor.",
+    "explanationJa": "{最後|さいご}に{糸|いと}をしっかり{留|と}めて、ボタンの{近|ちか}くで{切|き}ります。"
    },
    {
     "kind": "truefalse",
@@ -151,7 +137,7 @@
     "statementSv": "Leos söm är perfekt.",
     "correct": false,
     "explanationSv": "Det blir ingen fin handsöm, men den håller.",
-    "explanationJa": "{少|すこ}しでこぼこですが、もちます。"
+    "explanationJa": "レオの{手縫|てぬ}いはきれいではありませんが、ちゃんともちます。"
    }
   ]
  },

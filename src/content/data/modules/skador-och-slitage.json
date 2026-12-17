@@ -1,55 +1,29 @@
 {
  "id": "m.skador-och-slitage",
- "contentVersion": 8,
- "updatedAt": "2026-12-13",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-17",
  "titleSv": "Skador och slitage",
  "titleJa": "{損傷|そんしょう}と{摩耗|まもう}",
- "descriptionSv": "Du lär dig att beskriva hur saker går sönder och slits ut, och vad du kan göra när en vara är trasig, till exempel att reklamera den.",
- "descriptionJa": "{物|もの}がどのように{壊|こわ}れたりすり{減|へ}ったりするかを{説明|せつめい}し、{品物|しなもの}が{壊|こわ}れたときに、たとえばクレームを{言|い}うなど、どうすればよいかを{学|まな}びます。",
+ "descriptionSv": "Lär dig beskriva skador och slitage i ett hem och prata om att ta fram möbler och förbereda en middag för gäster.",
+ "descriptionJa": "{家|いえ}の{傷|きず}やすり{減|へ}りを{説明|せつめい}し、{家具|かぐ}を{用意|ようい}してお{客|きゃく}さんのための{夕食|ゆうしょく}を{準備|じゅんび}することについて{話|はな}せるようになります。",
  "categoryId": "R01-A01-T05",
  "tags": [
   "hemmet"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.flyttdag-och-adressandring"
+ ],
  "related": [],
- "recommendedOrder": 234,
+ "recommendedOrder": 200.60829999999999,
  "words": [
-  {
-   "senseId": "s.slitage.1",
-   "active": true
-  },
   {
    "senseId": "s.skada.1",
    "active": true
   },
   {
    "senseId": "s.skadad.1",
-   "active": false
-  },
-  {
-   "senseId": "s.gå-sönder.1",
    "active": true
-  },
-  {
-   "senseId": "s.byta-ut.1",
-   "active": true
-  },
-  {
-   "senseId": "s.rost.1",
-   "active": true
-  },
-  {
-   "senseId": "s.rosta.2",
-   "active": false
-  },
-  {
-   "senseId": "s.blekna.1",
-   "active": true
-  },
-  {
-   "senseId": "s.flagna.1",
-   "active": false
   },
   {
    "senseId": "s.buckla.1",
@@ -57,108 +31,115 @@
   },
   {
    "senseId": "s.nött.1",
-   "active": false
-  },
-  {
-   "senseId": "s.livslängd.1",
    "active": true
   },
   {
-   "senseId": "s.garanti.1",
+   "senseId": "s.stapla.1",
    "active": true
   },
   {
-   "senseId": "s.reklamera.1",
+   "senseId": "s.sits.1",
    "active": true
   },
   {
-   "senseId": "s.sliten.1",
+   "senseId": "s.söderläge.1",
+   "active": true
+  },
+  {
+   "senseId": "s.brännskada.1",
+   "active": true
+  },
+  {
+   "senseId": "s.placeringskort.1",
+   "active": true
+  },
+  {
+   "senseId": "s.glasburk.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "När saker går sönder",
+  "titleSv": "Middag i det gamla radhuset",
   "paragraphs": [
-   "Radhuset är trettio år gammalt. Överallt finns det slitage. Färgen flagnar på fasaden, och gardinerna har bleknat i solen. I golvet finns en stor skada.",
-   "Soffan som de fick av Eriks föräldrar är nött och sliten. På den gamla cykeln är det rost. ”Den har rostat i regnet”, säger Erik.",
-   "Kylskåpet har en buckla, men det fungerar. ”Ett kylskåp har en livslängd på femton år”, säger Erik. ”Det här är tjugo år gammalt.”",
-   "Den nya tvättmaskinen går sönder efter en månad. Som tur är har den två års garanti. Aiko reklamerar den i affären, och de får en ny.",
-   "Ett paket med en lampa kommer skadat. Glaset har gått sönder. De byter ut lampan mot en ny.",
-   "”Allt går sönder till slut”, säger Erik. ”Men det mesta kan man laga eller byta ut.”"
+   "Lisa och Per har bott i sitt radhus i ett halvår. Huset är gammalt, och det syns. I golvet i hallen finns en stor skada, och kylskåpet har en buckla. Men trädgården har söderläge, och där är det sol hela dagen.",
+   "På lördag ska de ha middag för åtta personer. Soffan är nött, så Lisa lägger en filt över den. Sedan hämtar Per extra stolar i förrådet, där de står staplade på varandra.",
+   "En av stolarna är skadad: sitsen har ett stort hål. – Den får ingen sitta på i dag, säger Per och ställer tillbaka den.",
+   "Lisa skriver placeringskort och lägger dem på bordet. Till efterrätt gör hon en kall kräm som hon häller i små glasburkar.",
+   "När Per tar ut ugnsformen bränner han sig på handen. Han håller den länge under kallt vatten. – Det är bara en liten brännskada, säger han. Men nästa gång ska jag använda grytlappar."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad har hänt med gardinerna?",
+    "promptSv": "Vad har kylskåpet?",
     "options": [
-     "De har rostat.",
-     "De har flagnat.",
-     "De har gått sönder.",
-     "De har bleknat i solen."
+     "Ett hål",
+     "En buckla",
+     "Söderläge",
+     "En brännskada"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Gardinerna har bleknat i solen.",
-    "explanationJa": "カーテンは{日光|にっこう}で{色|いろ}あせました。"
+    "correctIndex": 1,
+    "explanationSv": "I golvet i hallen finns en stor skada, och kylskåpet har en buckla.",
+    "explanationJa": "{冷蔵庫|れいぞうこ}にはへこみがあります。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför är det rost på cykeln?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att trädgården har söderläge?",
     "options": [
-     "Den är ny.",
-     "Den har en buckla.",
-     "Erik har målat den.",
-     "Den har stått i regnet."
+     "Den är liten och mörk.",
+     "Den ligger bakom förrådet.",
+     "Den har många träd.",
+     "Den är vänd mot söder och får mycket sol."
     ],
     "correctIndex": 3,
-    "explanationSv": "Erik säger att den har rostat i regnet.",
-    "explanationJa": "{雨|あめ}でさびたからです。"
+    "explanationSv": "Men trädgården har söderläge, och där är det sol hela dagen.",
+    "explanationJa": "「söderläge」は{南向|みなみむ}きで、{日|ひ}がよく{当|あ}たるという{意味|いみ}です。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "Kylskåpet är äldre än sin livslängd på femton år.",
+    "statementSv": "Extra stolarna står staplade i förrådet.",
     "correct": true,
-    "explanationSv": "Kylskåpet är tjugo år gammalt, men livslängden är femton år.",
-    "explanationJa": "{冷蔵庫|れいぞうこ}は{寿命|じゅみょう}より{古|ふる}いです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q4",
-    "focus": "cause",
-    "promptSv": "Varför får de en ny tvättmaskin?",
-    "options": [
-     "Den har garanti, och Aiko reklamerar den.",
-     "De köper en ny själva.",
-     "Grannen ger dem en.",
-     "Erik lagar den gamla."
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Den har två års garanti, och Aiko reklamerar den.",
-    "explanationJa": "{保証|ほしょう}があるので、{店|みせ}に{申|もう}し{出|で}て{交換|こうかん}してもらいます。"
+    "explanationSv": "Sedan hämtar Per extra stolar i förrådet, där de står staplade på varandra.",
+    "explanationJa": "{予備|よび}の{椅子|いす}は、{物置|ものおき}に{積|つ}み{重|かさ}ねて{置|お}いてあります。"
    },
    {
     "kind": "truefalse",
-    "id": "q5",
+    "id": "q4",
     "focus": "inference",
-    "statementSv": "Erik tycker att det mesta går att laga eller byta ut.",
-    "correct": true,
-    "explanationSv": "Han säger: ”Det mesta kan man laga eller byta ut.”",
-    "explanationJa": "ほとんどは{修理|しゅうり}か{交換|こうかん}ができると{言|い}っています。"
+    "statementSv": "Gästerna kan sitta på alla stolarna från förrådet.",
+    "correct": false,
+    "explanationSv": "– Den får ingen sitta på i dag, säger Per och ställer tillbaka den.",
+    "explanationJa": "{座面|ざめん}に{大|おお}きな{穴|あな}がある{椅子|いす}は{使|つか}えないので、ペールはそれを{戻|もど}します。"
+   },
+   {
+    "kind": "choice",
+    "id": "q5",
+    "focus": "detail",
+    "promptSv": "Vad gör Per när han har bränt sig?",
+    "options": [
+     "Han ringer en läkare.",
+     "Han håller handen under kallt vatten.",
+     "Han slutar laga mat.",
+     "Han lägger en filt på handen."
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Han håller den länge under kallt vatten.",
+    "explanationJa": "ペールはやけどした{手|て}を、{長|なが}い{間|あいだ}{冷|つめ}たい{水|みず}で{冷|ひ}やします。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om saker som blir slitna eller går sönder: slitage, garanti och reklamation, och om man lagar saker eller köper nya.",
+  "scenarioSv": "Ni pratar om ett gammalt hem: skador och slitage, och hur man förbereder en middag för gäster.",
   "discussionPoints": [
    "Vad har gått sönder hemma hos dig senast?",
-   "Har du reklamerat något? Hur gick det?",
-   "Lagar du gamla saker eller köper du hellre nya?",
-   "Hur länge tycker du att en tvättmaskin borde hålla?"
+   "Lagar du gamla möbler eller köper du hellre nya?",
+   "Använder man placeringskort i Japan?",
+   "Vill du hellre ha en balkong med söderläge eller i skugga?"
   ]
  },
  "standard": 2

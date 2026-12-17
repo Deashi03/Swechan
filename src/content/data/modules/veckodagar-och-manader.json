@@ -1,26 +1,24 @@
 {
  "id": "m.veckodagar-och-manader",
- "contentVersion": 4,
- "updatedAt": "2026-12-13",
- "titleSv": "Veckodagar och månader",
- "titleJa": "{曜日|ようび}と{月|つき}",
- "descriptionSv": "Lär dig prata om dagar, veckor och helger i Sverige, till exempel röda dagar och klämdagar, och säga om något hände förra veckan eller händer nästa vecka.",
- "descriptionJa": "スウェーデンの{曜日|ようび}や{週|しゅう}、{祝日|しゅくじつ}や{飛|と}び{石|いし}の{平日|へいじつ}について{話|はな}し、{何|なに}かが{先週|せんしゅう}あったのか{来週|らいしゅう}あるのかを{言|い}えるようになります。",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Röda dagar och klämdagar",
+ "titleJa": "{祝日|しゅくじつ}と{飛|と}び{石|いし}の{平日|へいじつ}",
+ "descriptionSv": "Lär dig prata om helgdagar och lediga dagar i Sverige, och säga när något hände eller ska hända under veckan.",
+ "descriptionJa": "スウェーデンの{祝日|しゅくじつ}や{休|やす}みの{日|ひ}について{話|はな}し、{一週間|いっしゅうかん}のうちいつ{何|なに}があったか、{何|なに}があるかを{言|い}えるようになります。",
  "categoryId": "R01-A04-T01",
  "tags": [
-  "tid"
+  "tid",
+  "helgdagar",
+  "vardag"
  ],
- "level": "A2",
+ "level": "B1",
  "prerequisites": [
-  "m.klockslag-och-tidpunkter"
+  "m.sista-dagen-fore-sommarlovet"
  ],
  "related": [],
- "recommendedOrder": 402,
+ "recommendedOrder": 400.5103,
  "words": [
-  {
-   "senseId": "s.veckodag.1",
-   "active": true
-  },
   {
    "senseId": "s.arbetsdag.1",
    "active": true
@@ -35,11 +33,11 @@
   },
   {
    "senseId": "s.klämdag.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.storhelg.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.i-måndags.1",
@@ -50,131 +48,101 @@
    "active": true
   },
   {
-   "senseId": "s.varannan.1",
-   "active": true
-  },
-  {
-   "senseId": "s.veckonummer.1",
-   "active": false
-  },
-  {
-   "senseId": "s.dagligen.1",
-   "active": true
-  },
-  {
    "senseId": "s.veckovis.1",
-   "active": false
-  },
-  {
-   "senseId": "s.månadsskifte.1",
-   "active": false
-  },
-  {
-   "senseId": "s.i-år.1",
    "active": true
   },
   {
-   "senseId": "s.i-fjol.1",
+   "senseId": "s.äta-frukost.1",
+   "active": true
+  },
+  {
+   "senseId": "s.frukostbord.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Aikos kalender",
+  "titleSv": "En lång helg i maj",
   "paragraphs": [
-   "Aiko tittar i sin kalender. I Sverige pratar man ofta om veckonummer. ”Vi ses vecka 18”, säger kollegorna, och Aiko måste titta efter vilken vecka det är.",
-   "Första maj är en röd dag, alltså en helgdag. Förra året kom den på en torsdag. Fredagen blev en klämdag, och många tog ledigt.",
-   "”I fjol jobbade jag på klämdagen”, säger Erik. ”I år tar jag ledigt.”",
-   "Familjen betalar räkningarna runt månadsskiftet. Aiko arbetar fem arbetsdagar i veckan, men varannan fredag jobbar hon hemifrån.",
-   "Leo tränar fotboll dagligen på sommaren. På sommaren hyr farmor en stuga veckovis. Mia gick till tandläkaren i måndags och ska till frisören på måndag.",
-   "Under storhelgerna, som jul och midsommar, är många affärer stängda. ”Vilken veckodag är julafton i år?” frågar Leo."
+   "Det är tisdag morgon. Aiko och Erik sitter vid frukostbordet och äter frukost, medan barnen sover lite till.",
+   "– Vet du att det är en röd dag på torsdag? säger Erik. Den helgdagen kommer alltid på en torsdag, oftast i maj.",
+   "– Ja, och då är fredagen en klämdag, säger Aiko. Den är egentligen en vanlig arbetsdag, men jag har redan tagit ledigt. Vi kan åka till stugan och vara där i fyra dagar.",
+   "Erik tittar i kalendern. – Jag pratade med min chef i måndags, säger han. Hon sa att jag också kan vara ledig. Men på måndag måste jag vara på jobbet igen klockan åtta.",
+   "Stugan hyr de veckovis på sommaren, men nu i maj kan de låna den av Eriks syster. Där finns ingen affär nära, så de handlar mat redan på onsdagen.",
+   "– Det är skönt med en lång helg, säger Aiko. I Japan har vi också många helgdagar, men under storhelgerna här i Sverige är det lugnare. Då är nästan allt stängt, och alla är hemma med sin familj."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur pratar kollegorna om tid?",
+    "promptSv": "Vad gör Aiko och Erik på tisdag morgon?",
     "options": [
-     "Med veckonummer",
-     "Med datum",
-     "Med månader",
-     "Med klockslag"
+     "De åker till stugan.",
+     "De handlar mat.",
+     "De äter frukost.",
+     "De sover."
     ],
-    "correctIndex": 0,
-    "explanationSv": "”Vi ses vecka 18”, säger kollegorna.",
-    "explanationJa": "{週番号|しゅうばんごう}を{使|つか}います。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad var fredagen efter första maj förra året?",
-    "options": [
-     "En klämdag",
-     "En röd dag",
-     "En storhelg",
-     "En helgdag"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Fredagen blev en klämdag.",
-    "explanationJa": "{飛|と}び{石|いし}の{平日|へいじつ}でした。"
+    "correctIndex": 2,
+    "explanationSv": "Aiko och Erik sitter vid frukostbordet och äter frukost, medan barnen sover lite till.",
+    "explanationJa": "アイコとエリックは{朝食|ちょうしょく}のテーブルで{朝|あさ}ごはんを{食|た}べています。"
    },
    {
     "kind": "truefalse",
-    "id": "q3",
+    "id": "q2",
     "focus": "detail",
-    "statementSv": "Erik jobbade på klämdagen i fjol.",
-    "correct": true,
-    "explanationSv": "”I fjol jobbade jag på klämdagen”, säger Erik.",
-    "explanationJa": "{去年|きょねん}は{働|はたら}きました。"
+    "statementSv": "Torsdagen är en vanlig arbetsdag.",
+    "correct": false,
+    "explanationSv": "– Vet du att det är en röd dag på torsdag? säger Erik.",
+    "explanationJa": "{木曜日|もくようび}は{祝日|しゅくじつ}で、{働|はたら}く{日|ひ}ではありません。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Varför är fredagen en klämdag?",
+    "options": [
+     "Det är en röd dag.",
+     "Det är en storhelg.",
+     "Alla måste arbeta då.",
+     "Den ligger mellan en röd dag och helgen."
+    ],
+    "correctIndex": 3,
+    "explanationSv": "– Ja, och då är fredagen en klämdag, säger Aiko.",
+    "explanationJa": "{金曜日|きんようび}は、{祝日|しゅくじつ}の{木曜日|もくようび}と{週末|しゅうまつ}にはさまれた{平日|へいじつ}なので「klämdag」です。"
    },
    {
     "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "promptSv": "När ska Mia till frisören?",
+    "promptSv": "När pratade Erik med sin chef?",
     "options": [
-     "I måndags",
-     "På fredag",
      "På måndag",
-     "Varannan dag"
+     "På torsdag",
+     "I måndags",
+     "I dag"
     ],
     "correctIndex": 2,
-    "explanationSv": "Mia ska till frisören på måndag.",
-    "explanationJa": "{今度|こんど}の{月曜日|げつようび}です。"
+    "explanationSv": "– Jag pratade med min chef i måndags, säger han.",
+    "explanationJa": "エリックはこの{前|まえ}の{月曜日|げつようび}に{上司|じょうし}と{話|はな}しました。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Det är lätt för Aiko att förstå veckonummer.",
+    "statementSv": "Familjen kan köpa mat nära stugan.",
     "correct": false,
-    "explanationSv": "Aiko måste titta efter vilken vecka det är.",
-    "explanationJa": "{確|たし}かめないとわかりません。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Första maj är allmän helgdag i Sverige.",
-    "source": "Lag (1989:253) om allmänna helgdagar",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Veckonummer räknas enligt ISO 8601: vecka 1 är den vecka som har årets första torsdag.",
-    "source": "ISO 8601 (SS-ISO 8601), datum och tid",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "explanationSv": "Där finns ingen affär nära, så de handlar mat redan på onsdagen.",
+    "explanationJa": "{小屋|こや}の{近|ちか}くには{店|みせ}がないので、{水曜日|すいようび}に{買|か}い{物|もの}をします。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om veckor, dagar och helgdagar i Sverige och i Japan.",
+  "scenarioSv": "Ni pratar om helgdagar och lediga dagar i Sverige och Japan.",
   "discussionPoints": [
-   "Vilken veckodag tycker du bäst om?",
-   "Vilka röda dagar finns det i Japan?",
-   "Använder man veckonummer i Japan?",
-   "Vad gör du på storhelgerna?"
+   "Vilken helgdag tycker du bäst om? Varför?",
+   "Brukar du ta ledigt på en klämdag?",
+   "Vad gör man under storhelgerna i Japan?",
+   "Vilken dag i veckan tycker du bäst om?"
   ]
  },
  "standard": 2

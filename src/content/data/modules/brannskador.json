@@ -1,24 +1,23 @@
 {
- "standard": 2,
  "id": "m.brannskador",
- "contentVersion": 3,
- "updatedAt": "2026-12-03",
+ "contentVersion": 4,
+ "updatedAt": "2026-12-17",
  "titleSv": "Brännskador",
  "titleJa": "やけど",
- "descriptionSv": "Lär dig ta hand om brännskador, från skållning och solbränna till frätskador och elolyckor, och prata om hur man undviker brand.",
- "descriptionJa": "{熱湯|ねっとう}によるやけどや{日焼|ひや}けから、{化学|かがく}やけどや{感電事故|かんでんじこ}まで、やけどの{手当|てあ}てを{学|まな}び、{火事|かじ}を{防|ふせ}ぐ{方法|ほうほう}について{話|はな}せるようになります。",
+ "descriptionSv": "Lär dig vad man gör vid en brännskada och prata om hur man undviker olyckor med hett vatten och eld hemma.",
+ "descriptionJa": "やけどをしたときの{対処法|たいしょほう}を{学|まな}び、{家|いえ}で{熱湯|ねっとう}や{火|ひ}による{事故|じこ}を{防|ふせ}ぐ{方法|ほうほう}について{話|はな}せるようになります。",
  "categoryId": "R02-A02-T05",
  "tags": [
+  "vardag",
   "hälsa",
-  "första hjälpen",
-  "brännskada"
+  "säkerhet"
  ],
- "level": "A2",
+ "level": "B1",
  "prerequisites": [
-  "m.stukning-och-fraktur"
+  "m.allergier-pa-forskolan"
  ],
  "related": [],
- "recommendedOrder": 843,
+ "recommendedOrder": 800.7101,
  "words": [
   {
    "senseId": "s.skållhet.1",
@@ -33,15 +32,7 @@
    "active": true
   },
   {
-   "senseId": "s.kranvatten.1",
-   "active": true
-  },
-  {
    "senseId": "s.brännblåsa.1",
-   "active": true
-  },
-  {
-   "senseId": "s.solbränna.1",
    "active": true
   },
   {
@@ -53,19 +44,7 @@
    "active": true
   },
   {
-   "senseId": "s.frätskada.1",
-   "active": true
-  },
-  {
-   "senseId": "s.elolycka.1",
-   "active": true
-  },
-  {
    "senseId": "s.rökförgiftning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.brandrisk.1",
    "active": true
   },
   {
@@ -77,119 +56,101 @@
    "active": true
   },
   {
-   "senseId": "s.glöd.1",
+   "senseId": "s.skyddseffekt.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Varmt och farligt",
+  "titleSv": "En olycka i köket",
   "paragraphs": [
-   "Lillebror Max drar ner en kopp skållhett te från bordet och skållar sig på armen. Mamma kyler armen med ljummet vatten från kranen i femton minuter. Kranvatten är bäst, säger hon.",
-   "Efter en stund blir det en brännblåsa. – Stick inte hål på den, säger mamma. Hon täcker skadan löst med plastfolie. Den är ytlig och läker på en vecka.",
-   "Förra sommaren fick Mei svår solbränna. Huden var röd och ömmade, och det kom små blåsor.",
-   "Grannen fick en frätskada när han rensade avloppet med ett starkt medel. En annan gång var det en elolycka, när en trasig sladd gav honom ström.",
-   "Det är stor brandrisk i skogen just nu, så man får inte grilla. Förra året sprang en kille in i ett brinnande hus. Han fick rökförgiftning, och hans hår var svett.",
-   "Efter grillfesten häller pappa vatten på glöden. – Glöden kan vara het länge, säger han. Och bensin är eldfarligt, så den ska inte stå nära grillen."
+   "Karin kokade vatten till te när hennes son Nils, fyra år, drog i sladden till vattenkokaren. Det skållheta vattnet rann ner över hans arm. Nils hade skållat sig, och han skrek högt.",
+   "Karin visste vad hon skulle göra. Hon höll armen under ljummet vatten i tjugo minuter. Inte iskallt, för det kan skada huden ännu mer. Sedan lindade hon plastfolie löst runt armen och åkte till sjukhuset.",
+   "Läkaren tittade på armen. Där fanns några brännblåsor. – Det är en ytlig brännskada, sa hon. Den läker på några veckor. Stick inte hål på blåsorna. Hon frågade också om Nils hade fått alla sina vaccin. – Bra, sa hon. Skyddseffekten håller i många år.",
+   "I väntrummet satt en granne till Karin. Det hade brunnit i hans lägenhet på natten, och han hade fått rökförgiftning. Hans hår var svett på ena sidan. – Jag hade lämnat ett ljus på bordet bredvid gardinerna, sa han. Gardinerna var mycket eldfarliga.",
+   "När Karin kom hem flyttade hon vattenkokaren längre in på bänken. Hon köpte också nya batterier till brandvarnaren. – Nu händer det inte igen, sa hon till Nils, som redan lekte med sina bilar."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur skadar sig Max?",
+    "promptSv": "Hur skadade sig Nils?",
     "options": [
-     "Han ramlar",
-     "Han skär sig",
-     "Han skållar sig på te",
-     "Han får solbränna"
+     "Han drog i sladden till vattenkokaren.",
+     "Han rörde vid spisen.",
+     "Han lekte med ett ljus.",
+     "Han ramlade i köket."
     ],
-    "correctIndex": 2,
-    "explanationSv": "… och skållar sig på armen.",
-    "explanationJa": "お{茶|ちゃ}でやけどします。"
+    "correctIndex": 0,
+    "explanationSv": "Karin kokade vatten till te när hennes son Nils, fyra år, drog i sladden till vattenkokaren.",
+    "explanationJa": "ニルスが{電気|でんき}ケトルのコードを{引|ひ}っ{張|ぱ}りました。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Hur länge kyler mamma armen?",
+    "focus": "usage",
+    "promptSv": "Varför ska man inte använda iskallt vatten?",
     "options": [
-     "I en minut",
-     "I en timme",
-     "I femton minuter",
-     "Inte alls"
+     "Det tar för lång tid.",
+     "Det kan skada huden ännu mer.",
+     "Det gör inte ont.",
+     "Det är dyrt."
     ],
-    "correctIndex": 2,
-    "explanationSv": "Mamma kyler armen med ljummet vatten från kranen i femton minuter.",
-    "explanationJa": "15{分|ふん}です。"
+    "correctIndex": 1,
+    "explanationSv": "Inte iskallt, för det kan skada huden ännu mer.",
+    "explanationJa": "{冷|つめ}たすぎる{水|みず}は{皮膚|ひふ}をもっと{傷|いた}めることがあるからです。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "Mamma sticker hål på brännblåsan.",
+    "statementSv": "Nils har en djup brännskada.",
     "correct": false,
-    "explanationSv": "– Stick inte hål på den, säger mamma.",
-    "explanationJa": "つぶしません。"
-   },
-   {
-    "kind": "choice",
-    "id": "q4",
-    "focus": "detail",
-    "promptSv": "Varför får man inte grilla i skogen?",
-    "options": [
-     "Det är stor brandrisk",
-     "Det regnar",
-     "Det är för kallt",
-     "Det är förbjudet att äta där"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Det är stor brandrisk i skogen just nu, så man får inte grilla.",
-    "explanationJa": "{火災|かさい}の{危険|きけん}が{高|たか}いからです。"
+    "explanationSv": "– Det är en ytlig brännskada, sa hon.",
+    "explanationJa": "{浅|あさ}いやけどです。"
    },
    {
     "kind": "truefalse",
+    "id": "q4",
+    "focus": "inference",
+    "statementSv": "Branden hos grannen började med ett ljus.",
+    "correct": true,
+    "explanationSv": "– Jag hade lämnat ett ljus på bordet bredvid gardinerna, sa han.",
+    "explanationJa": "カーテンの{横|よこ}にろうそくを{置|お}いたままにしていました。"
+   },
+   {
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Man ska vara försiktig med glöd även när elden är borta.",
-    "correct": true,
-    "explanationSv": "– Glöden kan vara het länge …",
-    "explanationJa": "{長|なが}く{熱|あつ}いままです。"
+    "promptSv": "Vad gör Karin för att det inte ska hända igen?",
+    "options": [
+     "Hon köper en ny spis.",
+     "Hon flyttar vattenkokaren längre in.",
+     "Hon slutar dricka te.",
+     "Hon säljer lägenheten."
+    ],
+    "correctIndex": 1,
+    "explanationSv": "När Karin kom hem flyttade hon vattenkokaren längre in på bänken.",
+    "explanationJa": "{電気|でんき}ケトルを{台|だい}の{奥|おく}に{移|うつ}しました。"
    }
   ],
   "factSources": [
    {
-    "text": "En brännskada kyls så snart som möjligt med ljummet vatten, inte iskallt, i ungefär en kvart eller längre.",
+    "text": "Vid en brännskada ska man kyla med ljummet vatten i ungefär 20 minuter, inte iskallt vatten.",
     "source": "1177: Brännskador",
-    "checked": "2026-12-02",
+    "checked": "2026-12-17",
     "recheck": "årligen"
-   },
-   {
-    "text": "Man ska inte sticka hål på brännblåsor, och skadan kan täckas löst med ren plastfolie.",
-    "source": "1177: Brännskador",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Frätande ämnen på huden eller i ögonen sköljs bort med mycket vatten under lång tid.",
-    "source": "Giftinformationscentralen",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Vid en brand ska man hålla sig lågt under röken, eftersom röken är giftig.",
-    "source": "MSB (Myndigheten för samhällsskydd och beredskap)",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om brännskador och brandsäkerhet.",
+  "scenarioSv": "Ni pratar om brännskador och om att undvika olyckor hemma.",
   "discussionPoints": [
-   "Har du bränt dig någon gång?",
-   "Vad gör man med en brännskada?",
-   "Får man grilla i skogen där du bor?",
-   "Hur skyddar du dig mot solbränna?"
+   "Har du någon gång bränt dig? Vad gjorde du?",
+   "Vad gör man med en brännblåsa?",
+   "Hur kan man göra köket säkrare för små barn?",
+   "Har du en brandvarnare hemma? Hur ofta testar du den?"
   ]
- }
+ },
+ "standard": 2
 }

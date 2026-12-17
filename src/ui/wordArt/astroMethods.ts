@@ -9,7 +9,7 @@
  * radioteleskop/parabolantenn (a huge dish in a field with a tiny person, or a small dish on a house wall).
  * Digits and maths signs only; no words, no brands and no pointing fingers.
  */
-import { C, all, circle, ellipse, g, line, path, rect, type Svg } from './kit';
+import { C, all, circle, ellipse, g, line, moving, path, rect, type Svg } from './kit';
 import { HL, arm, globe } from './people';
 import { greyed } from './blindFix';
 import { figure, type Build } from './figures';
@@ -222,8 +222,8 @@ export const ASTROMET_MOTIFS: Record<string, Svg> = {
   /** veckla ut: on the left a small folded bundle (a zigzag of folded paper), an orange arrow, and on the right the same paper opened out big and flat with dashed fold lines; the opened sheet is ringed. */
   'astmet.veckla-ut': all(bg(SOFT), path('M10 54 L28 50 L30 70 L12 74 Z', '#f3ead6', C.ink, 1.4), path('M12 74 L30 70 L32 76 L14 80 Z', '#e2d6bc', C.ink, 1.2), path('M14 80 L32 76 L34 82 L16 86 Z', '#f3ead6', C.ink, 1.2),
     arr(40, 68, 54, 68, HL, 3),
-    path('M62 32 L108 29 L110 98 L64 101 Z', '#f3ead6', C.ink, 1.6), line('M85 31 L87 100 M63 55 L109 52 M64 77 L110 74', '#b8a888', 1.2, '3 3'),
-    path('M70 44 C76 40 80 48 78 60 M92 66 C98 60 104 70 100 86', 'none', '#8fbf7a', 2.4), circle(98, 40, 4, '#9fc6e0', null), frame(58, 25, 56, 80)),
+    moving('astmet-veckla-ut', '0%{transform:translate(63px,0) scaleX(.2) translate(-63px,0);opacity:.3}55%,100%{transform:translate(63px,0) scaleX(1) translate(-63px,0);opacity:1}', { dur: 3 }, path('M62 32 L108 29 L110 98 L64 101 Z', '#f3ead6', C.ink, 1.6), line('M85 31 L87 100 M63 55 L109 52 M64 77 L110 74', '#b8a888', 1.2, '3 3'),
+    path('M70 44 C76 40 80 48 78 60 M92 66 C98 60 104 70 100 86', 'none', '#8fbf7a', 2.4), circle(98, 40, 4, '#9fc6e0', null)), frame(58, 25, 56, 80)),
   /** solsköld: in space the sun on the left sends hot rays to a huge, flat, layered silver-and-pink sheet like a kite; behind the sheet, on the dark cold side, a gold mirror made of hexagons and a snowflake; the sheet is ringed. */
   'astmet.solsköld': all(sky(), ball(12, 60, 9, YEL, '#ffe08a'), ...[44, 56, 68, 80].map((y) => arr(24, y, 38, y, ORANGE, 1.8)),
     ...range(5).map((i) => path(`M${44 + i * 2.2} 60 L${60 + i * 2.2} ${22 + i * 1.5} L${70 + i * 2.2} 60 L${60 + i * 2.2} ${98 - i * 1.5} Z`, i % 2 ? '#e8c6d6' : '#d9dde3', C.ink, 0.9)),

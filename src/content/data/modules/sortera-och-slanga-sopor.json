@@ -1,29 +1,26 @@
 {
  "id": "m.sortera-och-slanga-sopor",
- "contentVersion": 6,
- "updatedAt": "2026-11-26",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-17",
  "titleSv": "Sortera och slänga sopor",
- "titleJa": "ごみの{分別|ぶんべつ}と{処分|しょぶん}",
- "descriptionSv": "Du lär dig hur man sorterar sopor i Sverige, vart olika sorters avfall ska och hur det fungerar med pant på burkar och flaskor.",
- "descriptionJa": "スウェーデンでのごみの{分別|ぶんべつ}のしかた、いろいろなごみをどこに{出|だ}すか、そして{缶|かん}やボトルのデポジットの{仕組|しく}みを{学|まな}びます。",
+ "titleJa": "ごみの{分別|ぶんべつ}と{捨|す}て{方|かた}",
+ "descriptionSv": "Lär dig förstå hur man sorterar sopor i ett svenskt flerbostadshus, var olika saker ska lämnas och hur man pantar burkar och flaskor.",
+ "descriptionJa": "スウェーデンの{集合住宅|しゅうごうじゅうたく}でのごみの{分別|ぶんべつ}の{仕方|しかた}や、いろいろな{物|もの}をどこに{出|だ}すか、{缶|かん}やボトルの{返却|へんきゃく}の{仕方|しかた}が{分|わ}かるようになります。",
  "categoryId": "R01-A01-T05",
  "tags": [
+  "vardag",
   "hemmet",
-  "miljö"
+  "återvinning"
  ],
- "level": "A2",
+ "level": "B1",
  "prerequisites": [
-  "m.tvatta-klader-och-textilier"
+  "m.sangar-och-sovrumsmobler"
  ],
  "related": [],
- "recommendedOrder": 232,
+ "recommendedOrder": 200.6119,
  "words": [
   {
    "senseId": "s.sopor.1",
-   "active": true
-  },
-  {
-   "senseId": "s.återvinna.1",
    "active": true
   },
   {
@@ -31,20 +28,8 @@
    "active": true
   },
   {
-   "senseId": "s.sortera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.källsortera.1",
-   "active": true
-  },
-  {
    "senseId": "s.återvinningsstation.1",
    "active": true
-  },
-  {
-   "senseId": "s.återvinningscentral.1",
-   "active": false
   },
   {
    "senseId": "s.grovsopor.1",
@@ -67,115 +52,96 @@
    "active": true
   },
   {
-   "senseId": "s.sopbil.1",
-   "active": false
-  },
-  {
    "senseId": "s.hushållssopor.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.returpapper.1",
-   "active": false
+   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Sopor i Sverige",
+  "titleSv": "Ett meddelande från föreningen",
   "paragraphs": [
-   "I Sverige källsorterar nästan alla. Aiko var förvånad första veckan. ”Hur många sorters sopor finns det?” frågade hon.",
-   "I lägenheten fanns ett soprum på gården. Där sorterade man hushållssopor, matavfall, plast, papper och glas. Gamla tidningar lade man i returpapper.",
-   "I radhuset finns ingen sådan plats. De tar plast, glas och metall till en återvinningsstation nära affären. Sopbilen hämtar hushållssopor på tisdagar.",
-   "Burkar och flaskor har pant. Aiko pantar dem i affären och får pengar tillbaka. ”Barnen samlar burkar och köper godis för panten”, säger Erik.",
-   "Den gamla soffan och andra grovsopor kör de till återvinningscentralen. Där lämnar de också farligt avfall, till exempel batterier och färg.",
-   "”Man kan återvinna nästan allt avfall”, säger Erik. ”I Japan sorterar vi också mycket”, säger Aiko. ”Men reglerna är olika i varje stad.”"
+   "Hej alla som bor i huset! Det har blivit stökigt i soprummet igen, och det ligger sopor på golvet. Här kommer några påminnelser om hur vi tar hand om vårt avfall.",
+   "Hushållssopor lägger ni i påsar i den stora behållaren. Matavfall har egna bruna påsar. Gamla tidningar och reklam är returpapper och ska ligga i den blå behållaren. Glas, plast och metall tar ni till återvinningsstationen vid busshållplatsen.",
+   "Grovsopor får inte stå i soprummet. Förra veckan stod där en gammal soffa och två cyklar. Stora saker måste ni själva köra till en återvinningscentral.",
+   "Farligt avfall, till exempel batterier, färg och lampor, ska inte heller slängas bland de vanliga soporna. Det är farligt för miljön. Lämna det på återvinningscentralen.",
+   "Burkar och flaskor med pant ska ni inte slänga. Panta dem i affären i stället, så får ni pengar tillbaka. Om ni inte orkar kan ni ställa dem i en påse vid dörren. Barnen i huset samlar in dem till sin klass. Tack för hjälpen! Hälsningar, Karin i styrelsen"
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Var låg soprummet när de bodde i lägenheten?",
+    "promptSv": "Var ska man lägga gamla tidningar?",
     "options": [
-     "I källaren",
-     "I köket",
-     "På vinden",
-     "På gården"
+     "I påsar för matavfall",
+     "I den blå behållaren för returpapper",
+     "På återvinningscentralen",
+     "På golvet i soprummet"
     ],
-    "correctIndex": 3,
-    "explanationSv": "I lägenheten fanns ett soprum på gården.",
-    "explanationJa": "ごみ{置|お}き{場|ば}は{中庭|なかにわ}にありました。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "detail",
-    "promptSv": "När hämtar sopbilen hushållssopor?",
-    "options": [
-     "På tisdagar",
-     "Varje dag",
-     "På lördagar",
-     "En gång i månaden"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Sopbilen hämtar hushållssopor på tisdagar.",
-    "explanationJa": "{火曜日|かようび}に{集|あつ}めに{来|き}ます。"
+    "correctIndex": 1,
+    "explanationSv": "Gamla tidningar och reklam är returpapper och ska ligga i den blå behållaren.",
+    "explanationJa": "{古|ふる}い{新聞|しんぶん}やチラシは{古紙|こし}なので、{青|あお}い{容器|ようき}に{入|い}れます。"
    },
    {
     "kind": "truefalse",
-    "id": "q3",
+    "id": "q2",
     "focus": "detail",
-    "statementSv": "Man får pengar när man pantar burkar.",
-    "correct": true,
-    "explanationSv": "Aiko pantar dem i affären och får pengar tillbaka.",
-    "explanationJa": "{缶|かん}を{返却|へんきゃく}するとお{金|かね}が{戻|もど}ってきます。"
+    "statementSv": "Man får ställa en gammal soffa i soprummet.",
+    "correct": false,
+    "explanationSv": "Grovsopor får inte stå i soprummet.",
+    "explanationJa": "{粗大|そだい}ごみはごみ{置|お}き{場|ば}に{置|お}いてはいけません。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Vilket av dessa är farligt avfall?",
+    "options": [
+     "Tidningar",
+     "Matavfall",
+     "Glasburkar",
+     "Batterier"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Farligt avfall, till exempel batterier, färg och lampor, ska inte heller slängas bland de vanliga soporna.",
+    "explanationJa": "{電池|でんち}、ペンキ、{電球|でんきゅう}は{有害|ゆうがい}ごみです。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "promptSv": "Var lämnar de batterier?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att ”panta” en burk?",
     "options": [
-     "På återvinningscentralen",
-     "I soprummet",
-     "Bland hushållssopor",
-     "På återvinningsstationen"
+     "Lämna den i affären och få pengar tillbaka",
+     "Slänga den i soprummet",
+     "Köpa en ny burk",
+     "Ta den till återvinningscentralen"
     ],
     "correctIndex": 0,
-    "explanationSv": "Farligt avfall som batterier lämnar de på återvinningscentralen.",
-    "explanationJa": "{電池|でんち}はリサイクルセンターに{出|だ}します。"
+    "explanationSv": "Panta dem i affären i stället, så får ni pengar tillbaka.",
+    "explanationJa": "「panta」は、{缶|かん}やボトルを{店|みせ}に{返|かえ}してお{金|かね}を{受|う}け{取|と}ることです。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Reglerna för att sortera sopor är likadana i hela Japan.",
-    "correct": false,
-    "explanationSv": "Aiko säger att reglerna är olika i varje stad.",
-    "explanationJa": "{町|まち}ごとにルールが{違|ちが}うと{言|い}っています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Burkar och PET-flaskor har pant i Sverige, och pantsystemet sköts av Returpack (Pantamera).",
-    "source": "Pantamera (Returpack), pantamera.nu",
-    "checked": "2026-11-26",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Återvinningsstationer och återvinningscentraler drivs av kommunerna; kommunerna tog 2024 över insamlingen av förpackningar från FTI.",
-    "source": "Naturvårdsverket, insamling av förpackningsavfall; förordningen (2022:1274) om producentansvar för förpackningar",
-    "checked": "2026-11-26",
-    "recheck": "årligen"
+    "statementSv": "Karin skriver meddelandet eftersom några inte sorterar rätt.",
+    "correct": true,
+    "explanationSv": "Det har blivit stökigt i soprummet igen, och det ligger sopor på golvet.",
+    "explanationJa": "ごみ{置|お}き{場|ば}がまた{散|ち}らかっているので、カーリンは{注意|ちゅうい}のメッセージを{書|か}いています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om sopor och återvinning: hur man sorterar i Sverige och i Japan, pant, och vad som är svårt att veta var man ska slänga.",
+  "scenarioSv": "Ni pratar om sopor och återvinning hemma.",
   "discussionPoints": [
-   "Hur sorterar du dina sopor?",
-   "Hur fungerar sopsortering i din stad i Japan?",
-   "Vad tycker du om pantsystemet?",
-   "Vad är svårast att veta hur man ska slänga?"
+   "Hur sorterar du sopor där du bor?",
+   "Vad är svårast att sortera, tycker du?",
+   "Finns det pant på burkar och flaskor i Japan?",
+   "Hur gör man med grovsopor i Japan?"
   ]
  },
  "standard": 2

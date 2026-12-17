@@ -217,7 +217,7 @@ export const EVOLUTION_MOTIFS: Record<string, Svg> = {
   'evo.kolonisera.2': all(bg(SKY), sea(70), path('M4 70 L4 50 L24 50 C30 54 32 62 34 70 Z', GRASS, C.ink, 1.4), bush(14, 50, 0.6),
     island(92, 72, 40, SAND), at(84, 66, 1, line('M0 0 L0 -8 M-3 -4 L0 -8 L3 -4', GRASS2, 1.6)), at(98, 66, 0.9, line('M0 0 L0 -8 M-3 -4 L0 -8 L3 -4', GRASS2, 1.6)),
     ellipse(92, 64, 6, 2.6, '#a0673d', C.ink, 1), circle(90, 62.6, 1.6, WHITE, C.ink, 0.6), circle(93.6, 62.6, 1.6, WHITE, C.ink, 0.6),
-    bird(46, 34, 0.55, { legs: false }), bird(62, 28, 0.55, { legs: false }), bird(76, 40, 0.55, { legs: false }), dash('M32 44 C48 20 72 20 88 54', HL, 2), arrow(84, 48, 88, 56, HL, 2)),
+    waIn('evo-kolonisera-2', -16, 10, bird(46, 34, 0.55, { legs: false }), bird(62, 28, 0.55, { legs: false }), bird(76, 40, 0.55, { legs: false })), dash('M32 44 C48 20 72 20 88 54', HL, 2), arrow(84, 48, 88, 56, HL, 2)),
   'evo.fink': all(bg('#e8f0e0'), path('M4 78 L116 70', 'none', BARK, 5), ellipse(26, 72, 7, 3.4, LEAF, C.ink, 0.8), ellipse(100, 64, 7, 3.4, LEAF, C.ink, 0.8),
     bird(58, 58, 1.9, { body: '#d88a5a', wing: '#5a6a4a', head: '#6a7a8a', beak: 'thick' }), ellipse(98, 46, 3, 2, '#c9a160', C.ink, 0.8), ellipse(94, 50, 2.4, 1.6, '#c9a160', C.ink, 0.8), line('M100 42 l3 -3 M95 40 l0 -4', C.ink, 0.8)),
   'evo.åsna': all(bg(SKY), field(100, '#c9b97a'), mountains(90, 100, 0.7), at(52, 108, 1.3, equid(0, 0, 1, 'donkey'))),

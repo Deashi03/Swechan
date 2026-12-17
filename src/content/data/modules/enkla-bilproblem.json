@@ -1,25 +1,23 @@
 {
  "id": "m.enkla-bilproblem",
- "contentVersion": 3,
- "updatedAt": "2026-12-13",
+ "contentVersion": 4,
+ "updatedAt": "2026-12-17",
  "titleSv": "Enkla bilproblem",
  "titleJa": "{車|くるま}のよくあるトラブル",
- "descriptionSv": "Lär dig berätta vad som är fel på bilen, be om hjälp på vägen och prata med en verkstad om vad som behöver göras.",
- "descriptionJa": "{車|くるま}のどこが{悪|わる}いかを{説明|せつめい}し、{道|みち}で{助|たす}けを{頼|たの}み、{修理|しゅうり}{工場|こうじょう}と{必要|ひつよう}な{作業|さぎょう}について{話|はな}せるようになります。",
+ "descriptionSv": "Lär dig berätta vad som har hänt när bilen inte fungerar, be om hjälp och förstå vad mekanikern säger på verkstaden.",
+ "descriptionJa": "{車|くるま}が{動|うご}かないときに{何|なに}が{起|お}きたかを{話|はな}し、{助|たす}けを{頼|たの}んで、{修理|しゅうり}{工場|こうじょう}で{整備士|せいびし}の{言|い}うことが{分|わ}かるようになります。",
  "categoryId": "R01-A06-T03",
  "tags": [
-  "resor",
+  "vardag",
   "bil",
   "problem"
  ],
- "level": "A2",
+ "level": "B1",
  "prerequisites": [
-  "m.trafikskyltar-i-vardagen",
-  "m.bilens-delar",
-  "m.gangvagar-och-overgangsstallen"
+  "m.ombord-pa-flyget"
  ],
  "related": [],
- "recommendedOrder": 627,
+ "recommendedOrder": 600.6106,
  "words": [
   {
    "senseId": "s.punktering.1",
@@ -34,14 +32,6 @@
    "active": true
   },
   {
-   "senseId": "s.domkraft.1",
-   "active": true
-  },
-  {
-   "senseId": "s.varningslampa.1",
-   "active": true
-  },
-  {
    "senseId": "s.motorstopp.1",
    "active": true
   },
@@ -51,10 +41,6 @@
   },
   {
    "senseId": "s.starthjälp.1",
-   "active": true
-  },
-  {
-   "senseId": "s.verkstad.1",
    "active": true
   },
   {
@@ -72,99 +58,90 @@
   {
    "senseId": "s.kylarvätska.1",
    "active": true
-  },
-  {
-   "senseId": "s.bärgningsbil.1",
-   "active": true
-  },
-  {
-   "senseId": "s.krock.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "En dålig vecka för bilen",
+  "titleSv": "En dålig dag med bilen",
   "paragraphs": [
-   "På måndagen fick Erik punktering på väg till jobbet. Han tog fram domkraften och satte på reservhjulet. – Bara en punka, tänkte han.",
-   "På onsdagen var det tjugo grader kallt. Bilen startade inte. Grannen kom med startkablar och gav honom starthjälp.",
-   "På torsdagen började en varningslampa lysa. Det var kylarvätskan. Erik stannade och lät motorn bli kall. Sedan fick han motorstopp två gånger.",
-   "Han ringde efter en bärgningsbil som körde bilen till verkstaden. Mekanikern sa: – Bilen behöver service och ett oljebyte. Och kylarvätskan läcker.",
-   "På fredagen var bilen klar. När Erik körde hem, krockade en annan bil nästan med honom. Men det blev ingen krock.",
-   "– Nästa vecka tar jag bussen, sa Erik."
+   "Det är en kall morgon i januari. Johan ska köra till jobbet, men bilen startar inte. Batteriet är tomt. Han knackar på hos grannen Anna.",
+   "– Kan du ge mig starthjälp? frågar han. Anna har startkablar i sin bil. Hon ställer bilen nära Johans, och efter några minuter startar motorn. – Tack, du räddade min dag! säger Johan.",
+   "Men på vägen till jobbet hör han ett konstigt ljud. Han stannar och ser att ena däcket är platt. Det är punktering. Han tar fram reservhjulet och sätter på det i kylan.",
+   "Några kilometer senare får han motorstopp. En lampa för kylarvätska lyser. Johan ringer efter hjälp, och bilen körs till en verkstad. Mekanikern tittar på motorn. – Bilen behöver service och ett oljebyte, säger hon. Och kylarvätskan läcker.",
+   "På kvällen ringer Johan till sin syster Karin. – Först batteriet, sedan punka och till sist motorstopp! säger han. – Nästa gång tar du bussen, skrattar Karin."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad hände på måndagen?",
+    "promptSv": "Varför startar inte bilen på morgonen?",
     "options": [
-     "Bilen startade inte",
-     "Erik fick punktering",
-     "En lampa lyste",
-     "Erik krockade"
+     "Däcket är platt.",
+     "Batteriet är tomt.",
+     "Kylarvätskan läcker.",
+     "Den behöver ny olja."
     ],
     "correctIndex": 1,
-    "explanationSv": "På måndagen fick Erik punktering.",
-    "explanationJa": "パンクしました。"
+    "explanationSv": "Batteriet är tomt.",
+    "explanationJa": "バッテリーが{上|あ}がっているからです。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vem hjälpte Erik på onsdagen?",
-    "options": [
-     "Mekanikern",
-     "Hans pappa",
-     "En polis",
-     "Grannen"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Grannen kom med startkablar och gav honom starthjälp.",
-    "explanationJa": "{近所|きんじょ}の{人|ひと}です。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q3",
-    "focus": "detail",
-    "statementSv": "Varningslampan gällde kylarvätskan.",
+    "statementSv": "Anna har startkablar i sin bil.",
     "correct": true,
-    "explanationSv": "Det var kylarvätskan.",
-    "explanationJa": "{冷却水|れいきゃくすい}でした。"
+    "explanationSv": "Anna har startkablar i sin bil.",
+    "explanationJa": "アンナは{自分|じぶん}の{車|くるま}にブースターケーブルを{持|も}っています。"
    },
    {
     "kind": "choice",
-    "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vad behövde bilen enligt mekanikern?",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Johan säger ”punka” till Karin. Vad betyder det?",
     "options": [
-     "Service och oljebyte",
-     "Nya däck",
-     "Ett nytt batteri",
-     "En ny motor"
+     "Motorstopp",
+     "Punktering",
+     "Oljebyte",
+     "Service"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Bilen behöver service och ett oljebyte.",
-    "explanationJa": "{点検|てんけん}とオイル{交換|こうかん}です。"
+    "correctIndex": 1,
+    "explanationSv": "– Först batteriet, sedan punka och till sist motorstopp! säger han.",
+    "explanationJa": "「punka」は「punktering（パンク）」のくだけた{言|い}い{方|かた}です。"
    },
    {
     "kind": "truefalse",
+    "id": "q4",
+    "focus": "detail",
+    "statementSv": "Mekanikern säger att bilen behöver ett nytt batteri.",
+    "correct": false,
+    "explanationSv": "– Bilen behöver service och ett oljebyte, säger hon.",
+    "explanationJa": "{整備士|せいびし}は、{点検|てんけん}とオイル{交換|こうかん}が{必要|ひつよう}だと{言|い}っています。"
+   },
+   {
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Erik krockade på fredagen.",
-    "correct": false,
-    "explanationSv": "Men det blev ingen krock.",
-    "explanationJa": "{衝突|しょうとつ}しませんでした。"
+    "promptSv": "Vad tycker Karin att Johan ska göra nästa gång?",
+    "options": [
+     "Köpa en ny bil.",
+     "Bli mekaniker.",
+     "Åka buss i stället för bil.",
+     "Ringa till Anna."
+    ],
+    "correctIndex": 2,
+    "explanationSv": "– Nästa gång tar du bussen, skrattar Karin.",
+    "explanationJa": "カーリンは{冗談|じょうだん}で、{次|つぎ}はバスに{乗|の}ったらと{言|い}っています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om problem med bilar och cyklar, och vad man gör när något går sönder.",
+  "scenarioSv": "Ni pratar om bilar och om problem som kan hända på vägen.",
   "discussionPoints": [
-   "Har du fått punktering någon gång?",
-   "Kan du byta hjul själv?",
-   "Vem ringer du om bilen går sönder?",
-   "Vad är det värsta som har hänt med din bil eller cykel?"
+   "Har du fått punktering någon gång? Vad gjorde du?",
+   "Vem ringer du om bilen eller cykeln går sönder?",
+   "Är det vanligt att grannar hjälper varandra med bilen i Japan?",
+   "Vad måste man tänka på med bilen på vintern?"
   ]
  },
  "standard": 2

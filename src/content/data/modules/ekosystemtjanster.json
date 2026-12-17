@@ -1,29 +1,33 @@
 {
  "id": "m.ekosystemtjanster",
- "contentVersion": 11,
- "updatedAt": "2026-12-13",
+ "contentVersion": 12,
+ "updatedAt": "2026-12-17",
  "titleSv": "Ekosystemtjänster",
  "titleJa": "{生態系|せいたいけい}サービス",
- "descriptionSv": "Lär dig vad naturen gör för människor utan att vi betalar för det, till exempel pollinering, rent vatten och skydd mot översvämningar, och varför det är svårt att ersätta när ett ekosystem förstörs.",
- "descriptionJa": "{受粉|じゅふん}、きれいな{水|みず}、{洪水|こうずい}を{防|ふせ}ぐはたらきなど、お{金|かね}を{払|はら}わなくても{自然|しぜん}が{人間|にんげん}にしてくれることと、{生態系|せいたいけい}が{壊|こわ}れるとそれを{代|か}わりにするのがなぜ{難|むずか}しいのかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara vad naturen gör för människor, som pollinering och skydd mot skadedjur, och varför det är svårt att ersätta.",
+ "descriptionJa": "{受粉|じゅふん}や{害虫|がいちゅう}を{減|へ}らすことなど、{自然|しぜん}が{人間|にんげん}のためにしていることと、それを{代|か}わりのもので{補|おぎな}うのが{難|むずか}しい{理由|りゆう}を{説明|せつめい}できるようになります。",
  "categoryId": "R05-A05-T01",
  "tags": [
-  "natur",
+  "biologi",
   "ekologi"
  ],
  "level": "B2",
  "prerequisites": [
-  "m.ekologiska-nischer"
+  "m.hur-arter-delar-pa-resurser"
  ],
  "related": [],
- "recommendedOrder": 2907,
+ "recommendedOrder": 2900.6295,
  "words": [
   {
-   "senseId": "s.ekosystemtjänst.1",
+   "senseId": "s.parasit.1",
    "active": true
   },
   {
-   "senseId": "s.tjänst-favor.2",
+   "senseId": "s.värd.2",
+   "active": true
+  },
+  {
+   "senseId": "s.ekosystemtjänst.1",
    "active": true
   },
   {
@@ -40,7 +44,7 @@
   },
   {
    "senseId": "s.fröspridning.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.nyckelpiga.1",
@@ -53,158 +57,90 @@
   {
    "senseId": "s.skadedjur.1",
    "active": true
-  },
-  {
-   "senseId": "s.bördig.1",
-   "active": true
-  },
-  {
-   "senseId": "s.våtmark.1",
-   "active": true
-  },
-  {
-   "senseId": "s.dämpa.1",
-   "active": true
-  },
-  {
-   "senseId": "s.översvämning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.vattenrening.1",
-   "active": false
-  },
-  {
-   "senseId": "s.kolsänka.1",
-   "active": false
-  },
-  {
-   "senseId": "s.virke.1",
-   "active": true
-  },
-  {
-   "senseId": "s.rekreation.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kollapsa.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Naturens gratis tjänster",
+  "titleSv": "Det naturen gör gratis",
   "paragraphs": [
-   "Naturen ger oss mycket som vi inte betalar för. Sådana tjänster från naturen kallas ekosystemtjänster. Utan dem skulle vi inte kunna leva.",
-   "Bin, humlor och andra pollinatörer pollinerar många av de växter som vi äter, till exempel äpplen och jordgubbar. Fåglar och andra djur hjälper till med fröspridningen, så att nya träd kan växa.",
-   "I ett äppelträd kan nyckelpigor äta upp bladlöss. På så sätt håller naturen skadedjuren borta utan gift. Daggmaskar och andra nedbrytare gör jorden bördig.",
-   "En våtmark samlar vatten och dämpar översvämningar efter kraftigt regn. Samtidigt sker en naturlig vattenrening, eftersom växter och bakterier tar bort näringsämnen ur vattnet. Skogar och myrar kan också vara kolsänkor som tar upp koldioxid ur luften.",
-   "Skogen ger oss dessutom virke och möjligheter till rekreation. Men om vi förstör för mycket, kan ett ekosystem kollapsa. Då försvinner tjänsterna, och det blir dyrt eller omöjligt att ersätta dem."
+   "Naturen gör mycket för oss utan att vi betalar för det. Skogen gör luften och vattnet renare, och jorden ger oss mat. Sådant kallas ekosystemtjänster. Ordet används för att visa att naturen har ett värde för samhället, också i pengar.",
+   "En av de viktigaste tjänsterna är att insekter pollinerar växter. En pollinatör för pollen från blomma till blomma, så att växten kan få frön och frukt. I Sverige är humlan särskilt viktig, eftersom den kan flyga även när det är kallt och regnar. Utan pollinatörer skulle det bli mycket mindre äpplen, jordgubbar och blåbär.",
+   "Djur hjälper också till med fröspridning. En fågel som äter bär lämnar fröna någon annanstans, och där kan en ny planta växa. På så sätt kan en skog långsamt sprida sig till nya platser.",
+   "En annan tjänst är att naturen håller skadedjur borta. En bladlus suger saft ur växter och kan förstöra en hel odling. Men en nyckelpiga kan äta flera tusen bladlöss under sitt liv. Om det finns många nyckelpigor behöver bonden alltså mindre gift.",
+   "Alla relationer i naturen är inte bra för båda. En parasit lever på eller i ett annat djur, som kallas värd, och tar mat från det. Men även parasiter har en plats i naturen: de kan till exempel se till att en art inte blir för vanlig. Om vi förstör för mycket kan hela systemet gå sönder, och då försvinner tjänsterna. Det är dyrt och svårt att ersätta dem."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "usage",
+    "focus": "detail",
     "promptSv": "Vad är en ekosystemtjänst?",
     "options": [
-     "Ett jobb i en park",
-     "Något bra som naturen ger oss gratis",
-     "En butik som säljer växter",
-     "En sorts skadedjur"
+     "Ett företag som städar i naturen",
+     "Något som naturen gör för oss utan att vi betalar",
+     "En insekt som förstör växter",
+     "Ett gift som bonden använder"
     ],
     "correctIndex": 1,
-    "explanationSv": "Naturen ger oss mycket som vi inte betalar för. Sådana tjänster från naturen kallas ekosystemtjänster.",
-    "explanationJa": "{自然|しぜん}がお{金|かね}をとらずにくれるよいものです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad gör nyckelpigorna i äppelträdet?",
-    "options": [
-     "De pollinerar blommorna",
-     "De gör jorden bördig",
-     "De äter upp bladlöss",
-     "De sprider frön"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "I ett äppelträd kan nyckelpigor äta upp bladlöss.",
-    "explanationJa": "テントウムシはアブラムシを{食|た}べます。"
+    "explanationSv": "Naturen gör mycket för oss utan att vi betalar för det.",
+    "explanationJa": "{自然|しぜん}は、お{金|かね}を{払|はら}わなくても{私|わたし}たちのためにたくさんのことをしてくれます。"
    },
    {
     "kind": "truefalse",
-    "id": "q3",
+    "id": "q2",
     "focus": "detail",
-    "statementSv": "En våtmark kan dämpa översvämningar.",
+    "statementSv": "Humlan kan flyga även när det är kallt.",
     "correct": true,
-    "explanationSv": "En våtmark samlar vatten och dämpar översvämningar efter kraftigt regn.",
-    "explanationJa": "{湿地|しっち}は{水|みず}をためて{洪水|こうずい}を{和|やわ}らげます。"
+    "explanationSv": "I Sverige är humlan särskilt viktig, eftersom den kan flyga även när det är kallt och regnar.",
+    "explanationJa": "マルハナバチは{寒|さむ}いときや{雨|あめ}のときでも{飛|と}べるので、スウェーデンではとくに{大切|たいせつ}です。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "inference",
+    "promptSv": "Varför behöver bonden mindre gift om det finns många nyckelpigor?",
+    "options": [
+     "Nyckelpigorna pollinerar blommorna",
+     "Nyckelpigorna lever som parasiter",
+     "Nyckelpigorna äter bladlössen",
+     "Nyckelpigorna sprider frön"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Men en nyckelpiga kan äta flera tusen bladlöss under sitt liv.",
+    "explanationJa": "テントウムシは{一生|いっしょう}のうちに{何千匹|なんぜんびき}ものアブラムシを{食|た}べるからです。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "cause",
-    "promptSv": "Varför blir vattnet renare i en våtmark?",
+    "focus": "usage",
+    "promptSv": "Vad kallas djuret som en parasit lever på eller i?",
     "options": [
-     "Växter och bakterier tar bort näringsämnen",
-     "Människor filtrerar det",
-     "Fiskarna dricker smutsen",
-     "Solen gör vattnet varmt"
+     "Pollinatör",
+     "Skadedjur",
+     "Värd",
+     "Bladlus"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Samtidigt sker en naturlig vattenrening, eftersom växter och bakterier tar bort näringsämnen ur vattnet.",
-    "explanationJa": "{植物|しょくぶつ}と{細菌|さいきん}が{栄養素|えいようそ}を{取|と}り{除|のぞ}くからです。"
+    "correctIndex": 2,
+    "explanationSv": "En parasit lever på eller i ett annat djur, som kallas värd, och tar mat från det.",
+    "explanationJa": "{寄生生物|きせいせいぶつ}がすみつく{動物|どうぶつ}を「värd（{宿主|しゅくしゅ}）」と{言|い}います。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Det är lätt och billigt att ersätta naturens tjänster om ett ekosystem kollapsar.",
+    "statementSv": "Det är lätt och billigt att ersätta naturens tjänster.",
     "correct": false,
-    "explanationSv": "Då försvinner tjänsterna, och det blir dyrt eller omöjligt att ersätta dem.",
-    "explanationJa": "お{金|かね}がかかるか、{不可能|ふかのう}です。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Ekosystemtjänster är det som naturens ekosystem ger människor och som bidrar till vår välfärd, till exempel pollinering, vattenrening och rekreation.",
-    "source": "Naturvårdsverket, ”Ekosystemtjänster”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Bin och humlor pollinerar bland annat äpplen och jordgubbar. Nyckelpigor och deras larver äter bladlöss.",
-    "source": "Nationalencyklopedin, ”pollinering”, ”nyckelpigor”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Fåglar och andra djur sprider frön, till exempel när de äter bär.",
-    "source": "Nationalencyklopedin, ”fröspridning”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Våtmarker håller kvar vatten, minskar risken för översvämningar och kan rena vatten från näringsämnen som kväve och fosfor.",
-    "source": "Naturvårdsverket, ”Våtmarker”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Skogar och opåverkade myrar kan binda kol, men dikade myrar släpper i stället ut koldioxid.",
-    "source": "Naturvårdsverket, ”Våtmarker”; SLU",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "explanationSv": "Det är dyrt och svårt att ersätta dem.",
+    "explanationJa": "{自然|しぜん}のサービスを{代|か}わりのもので{補|おぎな}うのは、お{金|かね}がかかり、{難|むずか}しいことです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om vad naturen gör för er i vardagen.",
+  "scenarioSv": "Ni pratar om vad naturen gör för människor.",
   "discussionPoints": [
-   "Vilken ekosystemtjänst är viktigast för dig?",
-   "Hur använder du naturen för rekreation?",
-   "Vad kan man göra för att hjälpa pollinatörer i en stad?",
-   "Vad skulle hända om alla bin och humlor försvann?"
+   "Vilka ekosystemtjänster har du nytta av i din vardag?",
+   "Vad kan man göra i en trädgård eller på en balkong för att hjälpa bin och humlor?",
+   "Hur ska man räkna värdet av naturen, tycker du? Går det att räkna i pengar?",
+   "Har du haft problem med skadedjur hemma eller i en odling?"
   ]
  },
  "standard": 2

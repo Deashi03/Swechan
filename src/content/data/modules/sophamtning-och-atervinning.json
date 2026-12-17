@@ -1,27 +1,24 @@
 {
  "id": "m.sophamtning-och-atervinning",
- "contentVersion": 8,
- "updatedAt": "2026-12-13",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-17",
  "titleSv": "Sophämtning och återvinning",
  "titleJa": "ごみ{収集|しゅうしゅう}とリサイクル",
- "descriptionSv": "Lär dig hur sophämtningen fungerar i en svensk kommun: hur man sorterar förpackningar och matavfall, vart elavfallet ska och vad som händer med soporna efteråt.",
- "descriptionJa": "スウェーデンの{自治体|じちたい}でごみ{収集|しゅうしゅう}がどのように{行|おこな}われているかを{学|まな}びます。{容器|ようき}・{包装|ほうそう}や{生|なま}ごみの{分|わ}け{方|かた}、{電気|でんき}ごみの{出|だ}し{先|さき}、そしてごみがその{後|あと}どうなるのかがわかるようになります。",
+ "descriptionSv": "Lär dig förstå hur man sorterar sopor där man bor och vart man ska med stora saker.",
+ "descriptionJa": "{住|す}んでいる{所|ところ}でのごみの{分|わ}け{方|かた}と、{大|おお}きなものをどこへ{持|も}っていけばいいかがわかるようになります。",
  "categoryId": "R03-A05-T03",
  "tags": [
-  "samhällsservice",
-  "avfall"
+  "samhälle",
+  "sopor",
+  "återvinning"
  ],
  "level": "B1",
  "prerequisites": [
-  "m.besoka-en-offentlig-byggnad"
+  "m.stadshus-och-myndighetskontor"
  ],
  "related": [],
- "recommendedOrder": 1721,
+ "recommendedOrder": 1700.7076,
  "words": [
-  {
-   "senseId": "s.sophämtning.1",
-   "active": true
-  },
   {
    "senseId": "s.soptunna.1",
    "active": true
@@ -32,7 +29,7 @@
   },
   {
    "senseId": "s.renhållning.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.källsortera.1",
@@ -55,146 +52,96 @@
    "active": true
   },
   {
-   "senseId": "s.matavfall.1",
-   "active": true
-  },
-  {
    "senseId": "s.matavfallspåse.1",
-   "active": true
-  },
-  {
-   "senseId": "s.elavfall.1",
    "active": true
   },
   {
    "senseId": "s.återvinningscentral.1",
    "active": true
-  },
-  {
-   "senseId": "s.återvinning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.förbränning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.deponi.1",
-   "active": false
-  },
-  {
-   "senseId": "s.kretslopp.1",
-   "active": false
   }
  ],
  "reading": {
-  "titleSv": "Nya soptunnor i kvarteret",
+  "titleSv": "Nytt soprum på gården",
   "paragraphs": [
-   "Familjen Berg bor i ett radhus utanför stan. En dag kommer ett brev från kommunen om sophämtningen. Varje hus ska få två nya soptunnor med fyra fack var.",
-   "Nu ska alla källsortera hemma. Plastförpackningar, pappersförpackningar, glasförpackningar och metallförpackningar får egna fack. Matavfallet ska ligga i en brun matavfallspåse.",
-   "Sopbilen kommer varannan vecka och tömmer en tunna i taget. Det är kommunen som tar hand om renhållningen, och familjen betalar för den varje år.",
-   "Elavfall, till exempel en gammal mobil, kör familjen till återvinningscentralen. Där är det gratis att lämna det.",
-   "Det som inte kan gå till återvinning går till förbränning. Värmen från förbränningen värmer husen i stan. Nästan inga sopor går till deponi i dag. – Så blir det ett kretslopp, säger Anna Berg."
+   "Till alla som bor på Björkvägen! Från och med nästa månad har vi ett nytt soprum på gården. Nu kan alla källsortera nära hemmet, och ni behöver inte längre gå till återvinningsstationen vid affären.",
+   "I soprummet finns olika tunnor: en för plastförpackningar, en för pappersförpackningar, en för glasförpackningar och en för metallförpackningar. Se till att förpackningarna är tomma och rena. Gör pappersförpackningarna platta, så blir det mer plats.",
+   "Matavfallet lägger ni i en matavfallspåse. Påsarna får ni gratis av kommunen. Den fulla påsen lägger ni i den bruna soptunnan.",
+   "Sopbilen kommer på onsdagar. Ställ inga saker framför dörren till soprummet, för då kan personalen från renhållningen inte komma in.",
+   "Stora saker, som möbler, och farligt avfall, som färg och batterier, får inte stå i soprummet. Dem kör ni själva till återvinningscentralen. Har ni frågor kan ni mejla oss. Hälsningar, styrelsen"
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad får varje hus enligt brevet?",
+    "promptSv": "Vad är nytt för dem som bor på Björkvägen?",
     "options": [
-     "En ny sopbil",
-     "En karta till återvinningscentralen",
-     "En ny räkning varje vecka",
-     "Två nya soptunnor med fyra fack var"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Varje hus ska få två nya soptunnor med fyra fack var.",
-    "explanationJa": "{各家庭|かくかてい}に、{四|よっ}つの{区画|くかく}がある{新|あたら}しいごみ{容器|ようき}が{二|ふた}つずつ{届|とど}きます。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "detail",
-    "promptSv": "Var ska matavfallet ligga?",
-    "options": [
-     "I en brun matavfallspåse",
-     "Bland metallförpackningarna",
-     "I en plastpåse",
-     "I elavfallet"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Matavfallet ska ligga i en brun matavfallspåse.",
-    "explanationJa": "{生|なま}ごみは{茶色|ちゃいろ}の{紙袋|かみぶくろ}に{入|い}れます。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q3",
-    "focus": "detail",
-    "statementSv": "Sopbilen kommer varje dag.",
-    "correct": false,
-    "explanationSv": "Sopbilen kommer varannan vecka …",
-    "explanationJa": "ごみ{収集車|しゅうしゅうしゃ}は{二週間|にしゅうかん}に{一度|いちど}{来|き}ます。"
-   },
-   {
-    "kind": "choice",
-    "id": "q4",
-    "focus": "inference",
-    "promptSv": "Varför kör familjen den gamla mobilen till återvinningscentralen?",
-    "options": [
-     "Sopbilen är trasig",
-     "Elavfall får inte ligga i soptunnan",
-     "Det kostar mindre att köra dit",
-     "Mobilen är en glasförpackning"
+     "Sopbilen kommer två gånger i veckan.",
+     "De har fått ett soprum på gården.",
+     "De måste köpa matavfallspåsar.",
+     "Återvinningscentralen har flyttat."
     ],
     "correctIndex": 1,
-    "explanationSv": "Elavfall, till exempel en gammal mobil, kör familjen till återvinningscentralen.",
-    "explanationJa": "{電気|でんき}ごみはごみ{容器|ようき}に{捨|す}てられないからです。"
+    "explanationSv": "Från och med nästa månad har vi ett nytt soprum på gården.",
+    "explanationJa": "{来月|らいげつ}から、{中庭|なかにわ}に{新|あたら}しいごみ{置|お}き{場|ば}ができます。"
    },
    {
     "kind": "truefalse",
-    "id": "q5",
-    "focus": "cause",
-    "statementSv": "Värmen från förbränningen värmer husen i stan.",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Man måste betala för matavfallspåsarna.",
+    "correct": false,
+    "explanationSv": "Påsarna får ni gratis av kommunen.",
+    "explanationJa": "{生|なま}ごみ{用|よう}の{袋|ふくろ}は{自治体|じちたい}から{無料|むりょう}でもらえます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Var ska en tom burk från tomater ligga?",
+    "options": [
+     "Bland metallförpackningarna",
+     "Bland glasförpackningarna",
+     "I matavfallspåsen",
+     "På återvinningscentralen"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "I soprummet finns olika tunnor: en för plastförpackningar, en för pappersförpackningar, en för glasförpackningar och en för metallförpackningar.",
+    "explanationJa": "トマトの{缶|かん}は{金属|きんぞく}なので、{金属|きんぞく}の{容器|ようき}のごみ{箱|ばこ}に{入|い}れます。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
+    "focus": "inference",
+    "statementSv": "Personalen från renhållningen behöver komma in i soprummet på onsdagar.",
     "correct": true,
-    "explanationSv": "Värmen från förbränningen värmer husen i stan.",
-    "explanationJa": "ごみを{燃|も}やした{熱|ねつ}で{家|いえ}が{暖|あたた}められます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Mycket lite hushållsavfall läggs på deponi i Sverige; det mesta återvinns eller går till förbränning med energiåtervinning.",
-    "source": "Avfall Sverige, Svensk avfallshantering",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "explanationSv": "Ställ inga saker framför dörren till soprummet, för då kan personalen från renhållningen inte komma in.",
+    "explanationJa": "ごみ{収集車|しゅうしゅうしゃ}は{水曜日|すいようび}に{来|く}るので、その{日|ひ}は{清掃|せいそう}の{職員|しょくいん}がごみ{置|お}き{場|ば}に{入|はい}る{必要|ひつよう}があります。"
    },
    {
-    "text": "Det är förbjudet att deponera brännbart avfall (sedan 2002) och organiskt avfall (sedan 2005).",
-    "source": "Naturvårdsverket; avfallsförordningen",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Sedan den 1 januari 2024 ska alla kommuner erbjuda separat insamling av matavfall från hushållen.",
-    "source": "Naturvårdsverket; avfallsförordningen (2020:614)",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Hushåll kan lämna elavfall utan avgift på kommunens återvinningscentraler.",
-    "source": "Avfall Sverige; kommunernas information om återvinningscentraler",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "kind": "choice",
+    "id": "q5",
+    "focus": "usage",
+    "promptSv": "Vad gör man med en gammal soffa?",
+    "options": [
+     "Ställer den i soprummet",
+     "Lägger den i soptunnan",
+     "Ställer den framför dörren",
+     "Kör den till återvinningscentralen"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Dem kör ni själva till återvinningscentralen.",
+    "explanationJa": "{家具|かぐ}のような{大|おお}きなものは、{自分|じぶん}でリサイクルセンターに{運|はこ}びます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur man sorterar sopor där ni bor, i Sverige och i Japan.",
+  "scenarioSv": "Du pratar med en ny granne om hur man sorterar sopor där ni bor.",
   "discussionPoints": [
-   "Hur många fack har er soptunna?",
-   "Är det lätt eller svårt att källsortera hemma?",
-   "Vad gör du med elavfall?",
-   "Hur ofta kommer sopbilen där du bor?"
+   "Hur källsorterar du hemma? Var har du de olika påsarna?",
+   "Vilka förpackningar är svårast att veta var man ska slänga?",
+   "Har du varit på en återvinningscentral? Vad lämnade du där?",
+   "Hur skiljer sig sortering av sopor i Sverige och i Japan?"
   ]
  },
  "standard": 2

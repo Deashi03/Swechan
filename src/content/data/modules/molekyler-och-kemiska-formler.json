@@ -1,53 +1,34 @@
 {
  "id": "m.molekyler-och-kemiska-formler",
- "contentVersion": 12,
- "updatedAt": "2026-12-13",
+ "contentVersion": 13,
+ "updatedAt": "2026-12-17",
  "titleSv": "Molekyler och kemiska formler",
  "titleJa": "{分子|ぶんし}と{化学式|かがくしき}",
- "descriptionSv": "Lär dig hur atomer binder till varandra och bildar molekyler, och hur man läser och skriver kemiska formler som H₂O, O₂ och CO₂.",
- "descriptionJa": "{原子|げんし}どうしが{結合|けつごう}して{分子|ぶんし}をつくるしくみと、H₂O、O₂、CO₂のような{化学式|かがくしき}の{読|よ}み{方|かた}と{書|か}き{方|かた}を{学|まな}びます。",
+ "descriptionSv": "Lär dig läsa och skriva enkla kemiska formler, förklara skillnaden mellan formel och strukturformel och beskriva några vanliga gaser.",
+ "descriptionJa": "{簡単|かんたん}な{化学式|かがくしき}を{読|よ}み{書|か}きし、{化学式|かがくしき}と{構造式|こうぞうしき}の{違|ちが}いを{説明|せつめい}し、よく{知|し}られたいくつかの{気体|きたい}について{説明|せつめい}できるようになります。",
  "categoryId": "R06-A04-T02",
  "tags": [
+  "natur",
   "kemi",
-  "kemiska bindningar"
+  "molekyler"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
   "m.elektronskal-och-valenselektroner"
  ],
  "related": [],
- "recommendedOrder": 3421,
+ "recommendedOrder": 3410.5147,
  "words": [
   {
-   "senseId": "s.atom.1",
+   "senseId": "s.ta-upp-kropp.3",
    "active": true
   },
   {
-   "senseId": "s.bindning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.molekyl.1",
+   "senseId": "s.jon.1",
    "active": true
   },
   {
    "senseId": "s.bestå-av.1",
-   "active": true
-  },
-  {
-   "senseId": "s.binda.1",
-   "active": true
-  },
-  {
-   "senseId": "s.grundämne.1",
-   "active": true
-  },
-  {
-   "senseId": "s.förening.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kemisk.1",
    "active": true
   },
   {
@@ -56,18 +37,14 @@
   },
   {
    "senseId": "s.index.3",
-   "active": false
-  },
-  {
-   "senseId": "s.strukturformel.1",
-   "active": false
-  },
-  {
-   "senseId": "s.molekylmodell.1",
    "active": true
   },
   {
-   "senseId": "s.vattenmolekyl.1",
+   "senseId": "s.strukturformel.1",
+   "active": true
+  },
+  {
+   "senseId": "s.molekylmodell.1",
    "active": true
   },
   {
@@ -81,114 +58,90 @@
   {
    "senseId": "s.koldioxid.1",
    "active": true
-  },
-  {
-   "senseId": "s.ozon.1",
-   "active": false
   }
  ],
  "reading": {
-  "titleSv": "Kemi vid köksbordet",
+  "titleSv": "Hur man skriver och bygger molekyler",
   "paragraphs": [
-   "Yuki läser kemi på kvällarna. I dag har hon med sig en låda med en molekylmodell till köket. Hennes son Haruto vill också vara med.",
-   "– Allt omkring oss består av atomer, säger Yuki. När atomer binder till varandra bildas en bindning, och så blir det molekyler. Hon tar en röd kula och två vita kulor och sätter ihop dem med pinnar. – Det här är en vattenmolekyl.",
-   "– Vatten är en kemisk förening, för det består av två olika grundämnen: väte och syre. Den kemiska formeln är H₂O. Tvåan är ett index. Den visar att det finns två väteatomer. Yuki ritar också strukturformeln H–O–H på ett papper.",
-   "Haruto vill bygga mer. Han sätter ihop två röda kulor. – Det är syrgas, O₂, säger Yuki. Det är den vi behöver när vi andas. Två vita kulor blir vätgas, H₂. Med tre röda kulor blir det ozon, O₃.",
-   "Till sist bygger Haruto en svart kula med två röda kulor på var sin sida. – Koldioxid! säger Yuki. Den andas vi ut. Haruto ser på sitt glas med vatten. – Så det är fullt av små molekyler? – Ja, fler än man kan räkna, säger Yuki och skrattar."
+   "Atomer kan hålla ihop på olika sätt. Ibland avger en atom en elektron, och en annan atom tar upp den. Då får båda en laddning och blir joner. Vanligt salt består av joner av natrium och klor.",
+   "Andra atomer delar på elektroner och bildar molekyler. För att visa vad en molekyl består av skriver man en kemisk formel. Vattnets formel är H₂O. Den lilla tvåan kallas index och visar att det finns två väteatomer. Syreatomen har ingen siffra, eftersom det bara finns en.",
+   "En formel säger inte hur atomerna sitter ihop. Det visar en strukturformel, där varje bindning ritas som ett streck. För vatten skriver man H–O–H, och då ser man att syreatomen sitter i mitten.",
+   "Man kan också bygga en molekylmodell med kulor och pinnar. Två röda kulor blir syrgas, O₂, som vi behöver när vi andas. Två vita kulor blir vätgas, H₂, som är mycket lätt och brinner lätt.",
+   "Med en svart kula och två röda bygger man koldioxid, CO₂. Den gasen andas vi ut, och den kommer också från bilar och fabriker."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad har Yuki med sig till köket?",
+    "promptSv": "Vad består vanligt salt av?",
     "options": [
-     "En bok om matlagning",
-     "Ett glas med koldioxid",
-     "En flaska syrgas",
-     "En låda med en molekylmodell"
+     "Molekyler av vätgas",
+     "Syrgas och koldioxid",
+     "Joner av natrium och klor",
+     "Bara kolatomer"
     ],
-    "correctIndex": 3,
-    "explanationSv": "I dag har hon med sig en låda med en molekylmodell till köket.",
-    "explanationJa": "{分子模型|ぶんしもけい}の{箱|はこ}を{持|も}ってきました。"
+    "correctIndex": 2,
+    "explanationSv": "Vanligt salt består av joner av natrium och klor.",
+    "explanationJa": "ふつうの{塩|しお}は、ナトリウムと{塩素|えんそ}のイオンでできています。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför är vatten en kemisk förening?",
-    "options": [
-     "Det är en gas",
-     "Det har bara en sorts atomer",
-     "Det består av två olika grundämnen",
-     "Det finns i köket"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Vatten är en kemisk förening, för det består av två olika grundämnen: väte och syre.",
-    "explanationJa": "{水素|すいそ}と{酸素|さんそ}という2つの{異|こと}なる{元素|げんそ}でできているからです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
     "focus": "usage",
     "promptSv": "Vad visar tvåan i H₂O?",
     "options": [
+     "Att det finns två väteatomer",
      "Att det finns två syreatomer",
-     "Att vattnet är varmt",
-     "Att molekylen är stor",
-     "Att det finns två väteatomer"
+     "Att molekylen är tung",
+     "Att vatten är en gas"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Tvåan är ett index. Den visar att det finns två väteatomer.",
-    "explanationJa": "{添|そ}え{字|じ}の2は、{水素原子|すいそげんし}が2つあることを{示|しめ}します。"
+    "correctIndex": 0,
+    "explanationSv": "Den lilla tvåan kallas index och visar att det finns två väteatomer.",
+    "explanationJa": "H₂Oの2は{添|そ}え{字|じ}で、{水素原子|すいそげんし}が2つあることを{示|しめ}します。"
    },
    {
     "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "En vanlig formel visar hur atomerna sitter ihop.",
+    "correct": false,
+    "explanationSv": "En formel säger inte hur atomerna sitter ihop.",
+    "explanationJa": "{化学式|かがくしき}は{原子|げんし}のつながり{方|かた}を{示|しめ}しません。それを{示|しめ}すのは{構造式|こうぞうしき}です。"
+   },
+   {
+    "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Med tre röda kulor bygger Haruto ozon.",
-    "correct": true,
-    "explanationSv": "Med tre röda kulor blir det ozon, O₃.",
-    "explanationJa": "{赤|あか}い{玉|たま}3つでオゾンになります。"
+    "promptSv": "Vilken gas bygger man med två vita kulor?",
+    "options": [
+     "Syrgas",
+     "Vätgas",
+     "Koldioxid",
+     "Vatten"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Två vita kulor blir vätgas, H₂, som är mycket lätt och brinner lätt.",
+    "explanationJa": "{白|しろ}い{玉|たま}2つで{水素|すいそ}ガス（H₂）になります。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Koldioxid är något som vi andas in för att leva.",
-    "correct": false,
-    "explanationSv": "Koldioxid! … Den andas vi ut.",
-    "explanationJa": "{二酸化炭素|にさんかたんそ}は{吐|は}き{出|だ}すものです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Vatten har formeln H₂O och strukturformeln H–O–H. Syrgas är O₂, vätgas H₂, ozon O₃ och koldioxid CO₂ (O=C=O).",
-    "source": "Nationalencyklopedin, uppslaget ”kemisk formel”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "I molekylmodeller är syre oftast rött, väte vitt och kol svart.",
-    "source": "CPK-färgkoden, som används i de flesta molekylbyggsatser",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "En droppe vatten (cirka 0,05 ml) innehåller ungefär 10²¹ vattenmolekyler, alltså långt fler än man kan räkna.",
-    "source": "Beräkning med Avogadros konstant (SI-systemet, BIPM)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "statementSv": "En molekyl koldioxid har tre atomer.",
+    "correct": true,
+    "explanationSv": "Med en svart kula och två röda bygger man koldioxid, CO₂.",
+    "explanationJa": "{二酸化炭素|にさんかたんそ}は{炭素|たんそ}1つと{酸素|さんそ}2つで、{原子|げんし}は3つです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om molekyler och kemiska formler i vardagen.",
+  "scenarioSv": "Ni pratar om kemi i skolan och i vardagen.",
   "discussionPoints": [
-   "Vilka kemiska formler kan du redan?",
-   "Har du byggt en molekylmodell någon gång?",
-   "Vilka molekyler finns i ditt kök?",
-   "Vad tycker du är lättast att förstå: en formel eller en strukturformel?"
+   "Har du byggt en molekylmodell någon gång? Hur såg den ut?",
+   "Vilka kemiska formler kommer du ihåg från skolan?",
+   "Vad tycker du om bilar som går på vätgas?",
+   "Hur kan man minska hur mycket koldioxid man släpper ut i vardagen?"
   ]
  },
  "standard": 2

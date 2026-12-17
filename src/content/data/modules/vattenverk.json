@@ -1,26 +1,38 @@
 {
  "id": "m.vattenverk",
- "contentVersion": 9,
- "updatedAt": "2026-12-13",
- "titleSv": "Vattenverk",
- "titleJa": "{浄水場|じょうすいじょう}",
- "descriptionSv": "Du lär dig hur kranvattnet blir rent: var kommunen hämtar sitt vatten, hur vattnet renas och kontrolleras i vattenverket och hur det sedan når husen.",
- "descriptionJa": "{水道|すいどう}の{水|みず}がどのようにきれいになるかを{学|まな}びます。{市|し}がどこから{水|みず}をとるか、{浄水場|じょうすいじょう}で{水|みず}をどう{浄化|じょうか}して{検査|けんさ}するか、そしてその{水|みず}がどのように{家|いえ}まで{届|とど}くかがわかるようになります。",
+ "contentVersion": 10,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Vattenverk och besiktning av hus",
+ "titleJa": "{浄水場|じょうすいじょう}と{家|いえ}の{検査|けんさ}",
+ "descriptionSv": "Lär dig förklara hur dricksvatten renas och kontrolleras, och vilka kontroller som skyddar den som bygger eller köper ett hus.",
+ "descriptionJa": "{飲|の}み{水|みず}がどのように{浄化|じょうか}・{検査|けんさ}されるか、そして{家|いえ}を{建|た}てる{人|ひと}や{買|か}う{人|ひと}を{守|まも}る{検査|けんさ}について{説明|せつめい}できるようになります。",
  "categoryId": "R07-A05-T03",
  "tags": [
+  "teknik",
   "vatten",
-  "infrastruktur",
-  "samhälle"
+  "bygg"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
   "m.slutbesiktning"
  ],
  "related": [],
- "recommendedOrder": 4131,
+ "recommendedOrder": 4110.6206,
  "words": [
   {
-   "senseId": "s.vattenverk.1",
+   "senseId": "s.kontrollansvarig.1",
+   "active": true
+  },
+  {
+   "senseId": "s.skötselanvisning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.garantibesiktning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.dolt-fel.1",
    "active": true
   },
   {
@@ -32,15 +44,7 @@
    "active": true
   },
   {
-   "senseId": "s.grundvatten.1",
-   "active": true
-  },
-  {
    "senseId": "s.råvatten.1",
-   "active": false
-  },
-  {
-   "senseId": "s.rena.1",
    "active": true
   },
   {
@@ -48,142 +52,96 @@
    "active": true
   },
   {
-   "senseId": "s.filtrera.2",
-   "active": true
-  },
-  {
-   "senseId": "s.desinficera.1",
-   "active": true
-  },
-  {
    "senseId": "s.uv-ljus.1",
    "active": true
   },
   {
-   "senseId": "s.klor.1",
-   "active": false
-  },
-  {
    "senseId": "s.vattenprov.1",
    "active": true
-  },
-  {
-   "senseId": "s.vattenkvalitet.1",
-   "active": true
-  },
-  {
-   "senseId": "s.hårt-vatten.1",
-   "active": true
-  },
-  {
-   "senseId": "s.vattentorn.1",
-   "active": true
-  },
-  {
-   "senseId": "s.vattenskyddsområde.1",
-   "active": false
-  },
-  {
-   "senseId": "s.vattenförbrukning.1",
-   "active": false
   }
  ],
  "reading": {
-  "titleSv": "Praktik på vattenverket",
+  "titleSv": "Kontroller som skyddar oss",
   "paragraphs": [
-   "Yuki studerar till ingenjör och gör praktik på kommunens vattenverk. Första dagen visar hennes handledare Lars henne runt. – Vår vattentäkt är den stora sjön här bredvid, säger han. Vi använder alltså ytvatten. Andra kommuner tar grundvatten ur marken.",
-   "Råvattnet kommer in i vattenverket genom ett långt rör från sjön. Först tar man bort större smuts. Sedan rinner vattnet genom stora sandfilter. – Här filtrerar vi bort små partiklar, förklarar Lars. Efter filtren är vattnet klart.",
-   "Men det räcker inte att vattnet är klart. Det ska vara rent också. Till sist desinficerar man vattnet, så att inga bakterier finns kvar. Vattenverket använder UV-ljus och lite klor.",
-   "Varje dag tar Yuki vattenprov som hon undersöker i laboratoriet. Vattenkvaliteten måste vara god, eftersom dricksvatten räknas som ett livsmedel i Sverige. Här har man hårt vatten, alltså vatten med mycket kalk.",
-   "Från vattenverket går vattnet till ett vattentorn på en kulle och sedan vidare ut till husen. Runt sjön finns ett vattenskyddsområde, där man inte får hälla ut bensin eller kemikalier. – Det är lättare att skydda vattnet än att rena det, säger Lars. Vattenförbrukningen är störst på morgonen, när alla duschar."
+   "Mycket av det vi tar för givet hemma bygger på kontroller som vi sällan ser. Två exempel är dricksvattnet i kranen och själva huset vi bor i.",
+   "Dricksvattnet kommer från en vattentäkt. I Sverige kommer ungefär hälften av vattnet från grundvatten och hälften från ytvatten, alltså vatten i sjöar och älvar. Vattnet som kommer in i vattenverket kallas råvatten. Ytvatten blir lättare smutsigt och behöver därför renas mer än grundvatten.",
+   "I vattenverket rinner vattnet först långsamt genom ett sandfilter, där smutsen fastnar mellan sandkornen. Sedan lyser starka lampor med UV-ljus på vattnet. Ljuset dödar bakterier och virus, men vattnet får ingen smak av det. Varje vecka tar man vattenprov på flera ställen, både i vattenverket och ute i ledningarna, för att vara säker på att vattnet går att dricka.",
+   "Även ett nytt hus kontrolleras. För många byggen som kräver bygglov måste den som bygger ha en kontrollansvarig, en person med särskild utbildning som ser till att bygget följer reglerna. När huset är klart får ägaren skötselanvisningar som förklarar till exempel hur ofta man ska byta filter i ventilationen.",
+   "Vissa fel märks först efter en tid. Därför görs en garantibesiktning innan garantitiden tar slut, oftast efter två år. Fel som hittas då måste byggföretaget rätta. Den som köper ett äldre hus kan i stället ha problem med dolda fel, alltså fel som köparen inte kunde se. Då kan säljaren behöva betala, men det är ofta svårt att visa att felet verkligen var dolt."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Var tar vattenverket sitt vatten?",
+    "promptSv": "Vad dödar UV-ljuset i vattenverket?",
     "options": [
-     "Från en stor sjö",
-     "Från havet",
-     "Ur marken",
-     "Från ett annat vattenverk"
+     "Sand och smuts",
+     "Smaken i vattnet",
+     "Bakterier och virus",
+     "Allt grundvatten"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Vår vattentäkt är den stora sjön här bredvid.",
-    "explanationJa": "{水源|すいげん}はすぐそばの{大|おお}きな{湖|みずうみ}です。"
+    "correctIndex": 2,
+    "explanationSv": "Ljuset dödar bakterier och virus, men vattnet får ingen smak av det.",
+    "explanationJa": "{紫外線|しがいせん}は{細菌|さいきん}やウイルスを{殺|ころ}しますが、{水|みず}に{味|あじ}はつきません。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad händer i sandfiltren?",
-    "options": [
-     "Vattnet blir varmare",
-     "Man tillsätter klor",
-     "Vattnet får mer kalk",
-     "Små partiklar fastnar"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Här filtrerar vi bort små partiklar.",
-    "explanationJa": "{砂|すな}ろ{過|か}{池|ち}で{小|ちい}さな{粒子|りゅうし}が{取|と}り{除|のぞ}かれます。"
+    "statementSv": "Ytvatten behöver oftast renas mer än grundvatten.",
+    "correct": true,
+    "explanationSv": "Ytvatten blir lättare smutsigt och behöver därför renas mer än grundvatten.",
+    "explanationJa": "{地表水|ちひょうすい}は{汚|よご}れやすいので、{地下水|ちかすい}よりも{多|おお}く{浄化|じょうか}する{必要|ひつよう}があります。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför måste vattenkvaliteten vara god?",
+    "focus": "usage",
+    "promptSv": "Vad kallas vattnet när det kommer in i vattenverket?",
     "options": [
-     "Dricksvatten räknas som ett livsmedel",
-     "Vattnet ska säljas till andra länder",
-     "Fiskarna i sjön behöver det",
-     "Annars blir vattnet hårt"
+     "Ytvatten",
+     "Råvatten",
+     "Dricksvatten",
+     "Vattenprov"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Vattenkvaliteten måste vara god, eftersom dricksvatten räknas som ett livsmedel i Sverige.",
-    "explanationJa": "スウェーデンでは{飲|の}み{水|みず}は{食品|しょくひん}とみなされるからです。"
+    "correctIndex": 1,
+    "explanationSv": "Vattnet som kommer in i vattenverket kallas råvatten.",
+    "explanationJa": "{浄水場|じょうすいじょう}に{入|はい}ってくる{水|みず}は「råvatten（{原水|げんすい}）」と{呼|よ}ばれます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Vattnet i kommunen innehåller lite kalk.",
-    "correct": false,
-    "explanationSv": "Här har man hårt vatten, alltså vatten med mycket kalk.",
-    "explanationJa": "この{市|し}の{水|みず}は{硬水|こうすい}で、{石灰|せっかい}が{多|おお}く{含|ふく}まれています。"
+    "focus": "inference",
+    "promptSv": "Varför görs en garantibesiktning?",
+    "options": [
+     "Kommunen vill ta vattenprov",
+     "Vissa fel syns först när man har bott en tid i huset",
+     "Huset ska säljas",
+     "Den kontrollansvarige har ingen utbildning"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Vissa fel märks först efter en tid.",
+    "explanationJa": "ある{種|しゅ}の{欠陥|けっかん}は、しばらく{経|た}ってから{初|はじ}めてわかります。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Lars tycker att det är viktigt att skydda sjön.",
-    "correct": true,
-    "explanationSv": "Det är lättare att skydda vattnet än att rena det.",
-    "explanationJa": "{水|みず}を{浄化|じょうか}するより{守|まも}るほうが{簡単|かんたん}だと{言|い}っています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "I Sverige kommer ungefär hälften av dricksvattnet från ytvatten (sjöar och vattendrag) och resten från grundvatten, naturligt eller konstgjort.",
-    "source": "Svenskt Vatten, ”Dricksvatten – fakta”",
-    "checked": "2026-11-22",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Dricksvatten räknas som ett livsmedel och kontrolleras enligt Livsmedelsverkets föreskrifter om dricksvatten.",
-    "source": "Livsmedelsverket, föreskrifter om dricksvatten (LIVSFS 2022:12)",
-    "checked": "2026-11-22",
-    "recheck": "årligen"
+    "statementSv": "Det är alltid enkelt för en köpare att få betalt för ett dolt fel.",
+    "correct": false,
+    "explanationSv": "Då kan säljaren behöva betala, men det är ofta svårt att visa att felet verkligen var dolt.",
+    "explanationJa": "その{場合|ばあい}、{売|う}り{手|て}が{支払|しはら}うこともありますが、{欠陥|けっかん}が{本当|ほんとう}に{隠|かく}れていたと{示|しめ}すのは{難|むずか}しいことが{多|おお}いです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om kranvattnet där ni bor och om hur det blir rent.",
+  "scenarioSv": "Ni pratar om kontroller av dricksvatten och hus.",
   "discussionPoints": [
-   "Dricker du vatten direkt från kranen? Varför eller varför inte?",
-   "Vet du var dricksvattnet i din kommun kommer ifrån?",
-   "Är vattnet hårt eller mjukt där du bor? Hur märker du det?",
-   "Hur är kranvattnet i Japan jämfört med i Sverige?"
+   "Dricker du vatten direkt ur kranen? Varför eller varför inte?",
+   "Var kommer dricksvattnet ifrån där du bor?",
+   "Vad skulle du kontrollera om du köpte ett hus?",
+   "Har du hört talas om någon som hittade ett dolt fel? Vad hände?"
   ]
  },
  "standard": 2

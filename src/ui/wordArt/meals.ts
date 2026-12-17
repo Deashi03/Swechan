@@ -2,7 +2,7 @@
  * Meals (0.16, backfill of Vardag & hem → Mat & dryck 126–131): breakfast, lunch and dinner,
  * fika, portions and side dishes, restaurant menus, ordering and paying.
  */
-import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, waGrow, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, waGrow, waIn, type Svg } from './kit';
 import { figure } from './figures';
 import { HL, T, bubble, phone, heart } from './people';
 import { ground, steam, plate, bowl, glass, cream, bottle, check, cross, leaf, pot, cup, micro, bun, spoon, fingers, potato, stars, lettuce } from './kitchenKit';
@@ -86,7 +86,7 @@ export const MEAL_MOTIFS: Record<string, Svg> = {
   'mål.snål': all(plate(60, 84, 48), meatballs(60, 80, 1), T(60, 40, '?', 18, C.grey)),
   'mål.räcka-till': all(pot(60, 50, 1), ...[20, 46, 74, 100].map((x) => all(plate(x, 96, 12), circle(x, 92, 4, '#e8a05a', C.ink, 1))), check(100, 20, 1.2)),
   'mål.ta-om': all(plate(60, 90, 36), meatballs(60, 84, 2), bowl(60, 46, 26, C.white, '#e8a05a'), g('translate(84 50) rotate(40)', spoon(0, 0, 0, 0.8, '#e8a05a')), arrow(60, 60, 60, 78, HL, 2.4), T(98, 96, '+1', 11, HL)),
-  'mål.påfyllning': all(glass(46, 74, 1.4, '#c9302c'), g('translate(84 36) rotate(-20)', path('M-10 -20 L10 -20 L10 18 L-10 18 Z', C.red, C.ink, 1.6)), arrow(70, 50, 56, 44, HL, 2.4), sticker(98, 94, '0 kr', C.green)),
+  'mål.påfyllning': all(glass(46, 74, 1.4, '#c9302c'), moving('mal-pafyllning', '0%{transform:rotate(24deg)}50%,100%{transform:rotate(0)}', { dur: 2.8, spin: true }, g('translate(84 36) rotate(-20)', path('M-10 -20 L10 -20 L10 18 L-10 18 Z', C.red, C.ink, 1.6))), waIn('mal-pafyllning-pil', 8, 3, arrow(70, 50, 56, 44, HL, 2.4)), sticker(98, 94, '0 kr', C.green)),
   'mål.tillbehör': all(plate(60, 80, 48), g('translate(42 74)', path('M-14 0 C-14 -8 0 -10 6 -8 C14 -6 14 2 10 4 C4 6 -12 6 -14 0 Z', '#c97b3c', C.ink, 1.4)), circle(78, 70, 6, '#f6e8b0', C.ink, 1), circle(86, 80, 6, '#f6e8b0', C.ink, 1), lettuce(66, 88, 0.5), circle(78, 76, 18, 'none', HL, 2)),
   'mål.pommes-frites': all(fries(60, 74, 1.8)),
   'mål.klyftpotatis': all(all(rect(14, 84, 92, 6, C.silver, 2, C.ink, 1.6)), ...[[30, 76], [46, 72], [62, 76], [78, 72], [92, 76]].map(([x, y], i) => g(`translate(${x} ${y}) rotate(${i * 30})`, path('M-12 4 C-6 -8 6 -8 12 4 Z', '#e8b860', C.ink, 1.4), path('M-10 4 C-4 -4 4 -4 10 4', 'none', '#b88a40', 1))), leaf(50, 60, -20, 0.5)),

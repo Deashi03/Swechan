@@ -1,8 +1,7 @@
 {
- "standard": 2,
  "id": "m.familjesammankomster",
- "contentVersion": 4,
- "updatedAt": "2026-12-03",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-17",
  "titleSv": "Familjesammankomster",
  "titleJa": "{家族|かぞく}の{集|あつ}まり",
  "descriptionSv": "Lär dig prata om stora släktträffar: att ta emot långväga gäster, äta tillsammans vid långbordet och hålla sams med hela släkten.",
@@ -15,10 +14,10 @@
  ],
  "level": "B1",
  "prerequisites": [
-  "m.begravning-och-sorg"
+  "m.foraldraledighet"
  ],
  "related": [],
- "recommendedOrder": 1047,
+ "recommendedOrder": 1000.6118,
  "words": [
   {
    "senseId": "s.familjehögtid.1",
@@ -59,38 +58,6 @@
   {
    "senseId": "s.värdpar.1",
    "active": true
-  },
-  {
-   "senseId": "s.turas-om.1",
-   "active": true
-  },
-  {
-   "senseId": "s.långbord.1",
-   "active": true
-  },
-  {
-   "senseId": "s.barnbord.1",
-   "active": true
-  },
-  {
-   "senseId": "s.tacka-för-maten.1",
-   "active": true
-  },
-  {
-   "senseId": "s.familjefoto.1",
-   "active": true
-  },
-  {
-   "senseId": "s.familjebråk.1",
-   "active": true
-  },
-  {
-   "senseId": "s.hålla-sams.1",
-   "active": true
-  },
-  {
-   "senseId": "s.sammanhållning.1",
-   "active": true
   }
  ],
  "reading": {
@@ -115,8 +82,8 @@
      "Ungefär fyrtio"
     ],
     "correctIndex": 3,
-    "explanationSv": "… hela tjocka släkten kommer, ungefär fyrtio personer.",
-    "explanationJa": "{約|やく}40{人|にん}です。"
+    "explanationSv": "Det är den viktigaste familjehögtiden på hela året, och hela tjocka släkten kommer, ungefär fyrtio personer.",
+    "explanationJa": "{親戚|しんせき}{一同|いちどう}、{約|やく}40{人|にん}が{集|あつ}まります。"
    },
    {
     "kind": "choice",
@@ -130,8 +97,8 @@
      "På luftmadrass på vinden"
     ],
     "correctIndex": 3,
-    "explanationSv": "… barnen sover på luftmadrass på vinden.",
-    "explanationJa": "{屋根裏|やねうら}のエアマットレスです。"
+    "explanationSv": "De långväga gästerna övernattar i huset, och barnen sover på luftmadrass på vinden.",
+    "explanationJa": "{子|こ}どもたちは{屋根裏|やねうら}でエアマットレスに{寝|ね}ます。"
    },
    {
     "kind": "choice",
@@ -145,13 +112,13 @@
      "Bara de som bor nära"
     ],
     "correctIndex": 1,
-    "explanationSv": "… hela tjocka släkten kommer, ungefär fyrtio personer.",
-    "explanationJa": "あまり{会|あ}わない{人|ひと}も{含|ふく}めた{親戚|しんせき}{全員|ぜんいん}です。"
+    "explanationSv": "Det är den viktigaste familjehögtiden på hela året, och hela tjocka släkten kommer, ungefär fyrtio personer.",
+    "explanationJa": "「tjocka släkten」は、あまり{会|あ}わない{人|ひと}も{含|ふく}めた{親戚|しんせき}{全員|ぜんいん}です。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför blir det mycket folk?",
     "options": [
      "Karin kommer från en storfamilj",
@@ -161,7 +128,7 @@
     ],
     "correctIndex": 0,
     "explanationSv": "Karin kommer från en storfamilj med sju syskon, så det blir mycket folk.",
-    "explanationJa": "カリンが{大家族|だいかぞく}の{出身|しゅっしん}だからです。"
+    "explanationJa": "カリンは7{人|にん}きょうだいの{大家族|だいかぞく}の{出身|しゅっしん}なので、{人|ひと}がたくさん{集|あつ}まります。"
    },
    {
     "kind": "truefalse",
@@ -169,8 +136,8 @@
     "focus": "inference",
     "statementSv": "Släktträffarna har inte alltid varit lugna.",
     "correct": true,
-    "explanationSv": "Förr var det ofta familjebråk på träffarna …",
-    "explanationJa": "{昔|むかし}はよく{家族|かぞく}げんかがありました。"
+    "explanationSv": "Förr var det ofta familjebråk på träffarna, men i år har alla bestämt sig för att hålla sams.",
+    "explanationJa": "{昔|むかし}は{集|あつ}まりでよく{家族|かぞく}げんかがありました。"
    }
   ]
  },
@@ -182,5 +149,6 @@
    "Brukar ni säga något som liknar tack för maten i ditt land?",
    "Hur kan man hålla sams när många släktingar är på samma ställe?"
   ]
- }
+ },
+ "standard": 2
 }

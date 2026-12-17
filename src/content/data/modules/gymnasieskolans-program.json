@@ -1,11 +1,11 @@
 {
  "id": "m.gymnasieskolans-program",
- "contentVersion": 5,
- "updatedAt": "2026-12-13",
- "titleSv": "Gymnasieskolans program",
- "titleJa": "{高校|こうこう}のプログラム",
- "descriptionSv": "Du lär dig hur man väljer och söker till gymnasiet i Sverige: skillnaden mellan högskoleförberedande program och yrkesprogram, vad som krävs för att komma in och hur meritvärdet avgör, och vad man läser och gör under tre år fram till examen.",
- "descriptionJa": "スウェーデンの{高校|こうこう}の{選|えら}び{方|かた}と{出願|しゅつがん}のしかたを{学|まな}びます。{大学進学準備|だいがくしんがくじゅんび}のプログラムと{職業|しょくぎょう}プログラムの{違|ちが}い、{入学|にゅうがく}に{必要|ひつよう}な{条件|じょうけん}と{内申点|ないしんてん}による{選考|せんこう}、そして{卒業|そつぎょう}までの3{年間|ねんかん}に{何|なに}を{学|まな}び、{何|なに}をするかがわかるようになります。",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Från skolval till gymnasieval",
+ "titleJa": "{学校選択|がっこうせんたく}から{高校|こうこう}の{進路選択|しんろせんたく}まで",
+ "descriptionSv": "Lär dig förstå hur svenska familjer väljer skola, från den första skolan till gymnasiet, och vilka utbildningar gymnasiet har.",
+ "descriptionJa": "スウェーデンの{家族|かぞく}が、{最初|さいしょ}の{学校|がっこう}から{高校|こうこう}までどのように{学校|がっこう}を{選|えら}ぶか、そして{高校|こうこう}にどんな{課程|かてい}があるかを{理解|りかい}できるようになります。",
  "categoryId": "R03-A04-T01",
  "tags": [
   "skola",
@@ -17,8 +17,24 @@
   "m.forskola-och-grundskola"
  ],
  "related": [],
- "recommendedOrder": 1602,
+ "recommendedOrder": 1600.5052,
  "words": [
+  {
+   "senseId": "s.skolval.1",
+   "active": true
+  },
+  {
+   "senseId": "s.skolplacering.1",
+   "active": true
+  },
+  {
+   "senseId": "s.fritidshem.1",
+   "active": true
+  },
+  {
+   "senseId": "s.föräldramöte.1",
+   "active": true
+  },
   {
    "senseId": "s.gymnasieskola.1",
    "active": true
@@ -42,174 +58,90 @@
   {
    "senseId": "s.naturvetenskapsprogram.1",
    "active": true
-  },
-  {
-   "senseId": "s.samhällsvetenskapsprogram.1",
-   "active": true
-  },
-  {
-   "senseId": "s.introduktionsprogram.1",
-   "active": false
-  },
-  {
-   "senseId": "s.inriktning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.söka-in.1",
-   "active": true
-  },
-  {
-   "senseId": "s.behörighet.1",
-   "active": true
-  },
-  {
-   "senseId": "s.meritvärde.1",
-   "active": true
-  },
-  {
-   "senseId": "s.antagning.1",
-   "active": false
-  },
-  {
-   "senseId": "s.gymnasiegemensamt-ämne.1",
-   "active": false
-  },
-  {
-   "senseId": "s.individuellt-val.1",
-   "active": false
-  },
-  {
-   "senseId": "s.gymnasiepoäng.1",
-   "active": false
-  },
-  {
-   "senseId": "s.arbetsplatsförlagt-lärande.1",
-   "active": false
-  },
-  {
-   "senseId": "s.gymnasiearbete.1",
-   "active": true
-  },
-  {
-   "senseId": "s.gymnasieexamen.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Emma väljer gymnasium",
+  "titleSv": "Att välja skola i Sverige",
   "paragraphs": [
-   "Emma går i nian, och nu är det dags för gymnasievalet. Gymnasieskolan är frivillig, men nästan alla elever går dit. Det finns 18 nationella program att välja mellan. Sex av dem är högskoleförberedande, och tolv är yrkesprogram.",
-   "Emma är intresserad av djur och natur och funderar på naturvetenskapsprogrammet. Hennes bästa vän Ida vill gå samhällsvetenskapsprogrammet. Emmas kusin Johan går ett yrkesprogram och ska bli elektriker. Under arbetsplatsförlagt lärande är han ute på en arbetsplats flera veckor och lär sig yrket på riktigt.",
-   "För att söka in till ett nationellt program måste man vara behörig. Man behöver godkända betyg i svenska, engelska och matematik och i flera andra ämnen. Elever som inte har behörighet kan börja på ett introduktionsprogram, till exempel om de nyss har kommit till Sverige.",
-   "Om många söker samma skola är det meritvärdet som bestämmer. Det räknas ut från betygen i nian. Antagningen är klar i juli, och då vet Emma om hon har kommit in.",
-   "På gymnasiet läser alla gymnasiegemensamma ämnen, som svenska och historia. I årskurs 2 väljer man inriktning, och som individuellt val kan man läsa till exempel ett nytt språk. Varje ämne ger gymnasiepoäng. Det sista året gör man ett gymnasiearbete. Den som får godkänt i tillräckligt många ämnen får en gymnasieexamen."
+   "I Sverige får familjer själva välja skola. Innan barnet börjar i förskoleklass gör föräldrarna ett skolval. De kan önska en kommunal skola eller en friskola. Om det inte finns plats för alla, får de barn som bor närmast skolan oftast gå först. Kommunens beslut kallas skolplacering, och det är inte säkert att familjen får den skola som den helst ville ha.",
+   "För yngre barn är det viktigt att skolan har ett fritidshem. Där kan eleverna vara före och efter lektionerna medan föräldrarna arbetar. Ett par gånger om året har klassen föräldramöte, där läraren berättar om arbetet i skolan och föräldrarna kan ställa frågor.",
+   "I årskurs 9 kommer nästa stora val. Gymnasieskolan är frivillig, men nästan alla ungdomar går där. Gymnasievalet gör man på vintern, oftast på nätet. Eleven väljer flera utbildningar och skolor i den ordning som hon helst vill gå där.",
+   "Det finns 18 nationella program. Sex av dem är högskoleförberedande, till exempel naturvetenskapsprogrammet, där man läser mycket matematik, biologi, fysik och kemi. De andra tolv är yrkesprogram, där man lär sig ett yrke, till exempel inom bygg eller vård.",
+   "För att komma in på ett nationellt program måste man ha godkända betyg i flera ämnen, bland annat svenska, engelska och matematik. Den som saknar ett sådant betyg kan få läsa in ämnet på gymnasiet först."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur många nationella program är yrkesprogram?",
+    "promptSv": "Vilka barn får oftast gå först om det inte finns plats för alla?",
     "options": [
-     "12",
-     "6",
-     "18",
-     "3"
+     "De som har bäst betyg",
+     "De som söker först",
+     "De som har syskon på skolan",
+     "De som bor närmast skolan"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Sex av dem är högskoleförberedande, och tolv är yrkesprogram.",
-    "explanationJa": "12です。"
+    "correctIndex": 3,
+    "explanationSv": "Om det inte finns plats för alla, får de barn som bor närmast skolan oftast gå först.",
+    "explanationJa": "{全員|ぜんいん}が{入|はい}れないときは、たいてい{学校|がっこう}のいちばん{近|ちか}くに{住|す}む{子|こ}どもが{優先|ゆうせん}されます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad gör Johan under arbetsplatsförlagt lärande?",
-    "options": [
-     "Han skriver ett gymnasiearbete",
-     "Han är ute på en arbetsplats och lär sig yrket",
-     "Han läser ett nytt språk",
-     "Han hjälper Emma med gymnasievalet"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Under arbetsplatsförlagt lärande är han ute på en arbetsplats flera veckor …",
-    "explanationJa": "{職場|しょくば}で{実際|じっさい}に{職業|しょくぎょう}を{学|まな}びます。"
+    "statementSv": "Gymnasieskolan är obligatorisk.",
+    "correct": false,
+    "explanationSv": "Gymnasieskolan är frivillig, men nästan alla ungdomar går där.",
+    "explanationJa": "{高校|こうこう}は{義務|ぎむ}ではありませんが、ほとんどの{若者|わかもの}が{通|かよ}います。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Vad bestämmer vem som kommer in när många söker samma skola?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? En utbildning på gymnasiet där man lär sig ett yrke är ett …",
     "options": [
-     "Var man bor",
-     "Meritvärdet",
-     "Vem som söker först",
-     "Ett prov i juli"
+     "yrkesprogram",
+     "fritidshem",
+     "föräldramöte",
+     "skolval"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Om många söker samma skola är det meritvärdet som bestämmer.",
-    "explanationJa": "{内申点|ないしんてん}で{決|き}まります。"
+    "correctIndex": 0,
+    "explanationSv": "De andra tolv är yrkesprogram, där man lär sig ett yrke, till exempel inom bygg eller vård.",
+    "explanationJa": "{職業|しょくぎょう}を{学|まな}ぶ{高校|こうこう}の{課程|かてい}は「yrkesprogram（{職業|しょくぎょう}プログラム）」です。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Elever som inte är behöriga kan börja på ett introduktionsprogram.",
+    "focus": "inference",
+    "statementSv": "Den som vill studera vidare på universitetet kan välja naturvetenskapsprogrammet.",
     "correct": true,
-    "explanationSv": "Elever som inte har behörighet kan börja på ett introduktionsprogram …",
-    "explanationJa": "{資格|しかく}がない{生徒|せいと}は{導入|どうにゅう}プログラムに{入|はい}れます。"
+    "explanationSv": "Sex av dem är högskoleförberedande, till exempel naturvetenskapsprogrammet, där man läser mycket matematik, biologi, fysik och kemi.",
+    "explanationJa": "{自然科学|しぜんかがく}プログラムは{大学進学|だいがくしんがく}{向|む}けなので、{大学|だいがく}で{学|まな}びたい{人|ひと}に{合|あ}っています。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Bara elever på yrkesprogram läser svenska på gymnasiet.",
-    "correct": false,
-    "explanationSv": "På gymnasiet läser alla gymnasiegemensamma ämnen, som svenska och historia.",
-    "explanationJa": "スウェーデン{語|ご}は{全員|ぜんいん}が{学|まな}ぶ{共通科目|きょうつうかもく}です。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Gymnasieskolan har 18 nationella program: 6 högskoleförberedande program och 12 yrkesprogram. Elever som inte är behöriga till ett nationellt program kan gå ett introduktionsprogram, till exempel språkintroduktion.",
-    "source": "Skolverket (skolverket.se); skollagen (2010:800) 15–17 kap.",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "En gymnasieutbildning omfattar 2 500 gymnasiepoäng. Sedan den 1 juli 2025 (Gy25) läser eleverna ämnen med nivåer i stället för kurser och får ämnesbetyg. I alla program ingår gymnasiegemensamma ämnen, inriktningar, individuellt val och gymnasiearbete.",
-    "source": "Skolverket (skolverket.se)",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Arbetsplatsförlagt lärande (APL) på yrkesprogram omfattar minst 15 veckor.",
-    "source": "Gymnasieförordningen (2010:2039) 4 kap.; Skolverket (skolverket.se)",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Behörighet till yrkesprogram kräver godkänt betyg i svenska eller svenska som andraspråk, engelska och matematik och i fem andra ämnen; högskoleförberedande program kräver godkänt i fler ämnen. Om det finns fler sökande än platser görs urvalet efter meritvärdet från grundskolans slutbetyg.",
-    "source": "Skollagen (2010:800) 16 kap.; Skolverket (skolverket.se)",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Gymnasieexamen är antingen högskoleförberedande examen eller yrkesexamen; den som inte når kraven får ett studiebevis.",
-    "source": "Skolverket (skolverket.se)",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "promptSv": "Varför behöver yngre elever ett fritidshem?",
+    "options": [
+     "De har inga lektioner",
+     "De måste göra läxor där",
+     "Föräldrarna arbetar före och efter lektionerna",
+     "Föräldramötet är där"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Där kan eleverna vara före och efter lektionerna medan föräldrarna arbetar.",
+    "explanationJa": "{親|おや}が{働|はたら}いている{間|あいだ}、{授業|じゅぎょう}の{前|まえ}と{後|あと}に{子|こ}どもが{過|す}ごせる{場所|ばしょ}が{必要|ひつよう}だからです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att välja utbildning efter grundskolan.",
+  "scenarioSv": "Ni jämför hur man väljer skola i Sverige och i Japan.",
   "discussionPoints": [
-   "Vilket program skulle du välja på gymnasiet i Sverige? Varför?",
-   "Är det bättre att gå ett yrkesprogram eller ett högskoleförberedande program?",
-   "Hur väljer man gymnasium i ditt land?",
-   "Är det bra att betygen avgör vem som kommer in?"
+   "Är det bra att familjer får välja skola själva? Varför eller varför inte?",
+   "Hur valde du gymnasium eller högskola i Japan?",
+   "Vad tycker du om att man väljer ett yrke redan när man är sexton år?",
+   "Vad skulle du vilja fråga på ett föräldramöte?"
   ]
  },
  "standard": 2

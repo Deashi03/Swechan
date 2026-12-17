@@ -1,22 +1,23 @@
 {
  "id": "m.bokhandlar-och-presentbutiker",
- "contentVersion": 3,
- "updatedAt": "2026-12-02",
+ "contentVersion": 4,
+ "updatedAt": "2026-12-17",
  "titleSv": "Bokhandlar och presentbutiker",
  "titleJa": "{書店|しょてん}とギフトショップ",
- "descriptionSv": "Lär dig välja och köpa en present i bokhandeln eller presentbutiken, och be personalen slå in den.",
- "descriptionJa": "{本屋|ほんや}やギフトショップでプレゼントを{選|えら}んで{買|か}い、{店員|てんいん}に{包|つつ}んでもらえるようになります。",
+ "descriptionSv": "Lär dig fråga och berätta när du köper böcker och presenter, och be butiken slå in det du köper.",
+ "descriptionJa": "{本|ほん}やプレゼントを{買|か}うときに{質問|しつもん}したり{話|はな}したりし、{包装|ほうそう}を{頼|たの}めるようになります。",
  "categoryId": "R01-A05-T03",
  "tags": [
-  "handel",
-  "butik"
+  "vardag",
+  "handla",
+  "presenter"
  ],
- "level": "A2",
+ "level": "B1",
  "prerequisites": [
-  "m.apotek-och-hygienbutiker"
+  "m.kundtjanst-och-support"
  ],
  "related": [],
- "recommendedOrder": 518,
+ "recommendedOrder": 500.62100000000004,
  "words": [
   {
    "senseId": "s.bokhandel.1",
@@ -28,10 +29,6 @@
   },
   {
    "senseId": "s.inbunden.1",
-   "active": true
-  },
-  {
-   "senseId": "s.bästsäljare.1",
    "active": true
   },
   {
@@ -59,117 +56,92 @@
    "active": true
   },
   {
-   "senseId": "s.slå-in.1",
-   "active": true
-  },
-  {
    "senseId": "s.presentinslagning.1",
-   "active": false
-  },
-  {
-   "senseId": "s.rosett.1",
    "active": true
-  },
-  {
-   "senseId": "s.gratulationskort.1",
-   "active": true
-  },
-  {
-   "senseId": "s.byteslapp.1",
-   "active": false
   }
  ],
  "reading": {
-  "titleSv": "En present till farmor",
+  "titleSv": "Presenter till Japan",
   "paragraphs": [
-   "Farmor fyller sjuttio år, och Aiko och Mia ska köpa en present. Först går de till en bokhandel. Bästsäljarna står vid ingången.",
-   "Farmor läser mycket. En inbunden bok kostar 299 kronor, och samma bok som pocketbok kostar 99. ”Vänta till bokrean i februari”, säger Mia. ”Då är allt billigare.”",
-   "De går vidare till en presentbutik. Där finns prydnader, ljus och souvenirer från hela Sverige. Mia hittar en fin liten fågel av glas.",
-   "”Vi ger bort både boken och fågeln”, säger Aiko. ”Kan du slå in dem?” frågar hon. ”Presentinslagning är gratis”, säger personalen.",
-   "Personalen slår in presenterna i blått presentpapper och sätter en röd rosett på paketet. ”Vill du ha en byteslapp?” Aiko tar en, om farmor redan har boken.",
-   "Till sist köper de ett gratulationskort. Mia skriver: ”Grattis, farmor!”"
+   "Om en vecka ska Hiroshi åka hem till Japan över jul. Han vill ha med sig presenter till familjen, så en lördag går han och hans kollega Maria på stan i Lund.",
+   "Först går de till en bokhandel. Hiroshis syster läser mycket, och han vill ge bort en svensk deckare. Den finns som pocketbok och som inbunden bok. – Den inbundna är dyrare, men den är finare som present, säger Maria. – Annars får du vänta till bokrean i februari.",
+   "Sedan går de in i en liten presentbutik. Där finns glas, ljus och trähästar från Dalarna. Hiroshi köper en röd häst till sin mamma. – Det är en riktig souvenir från Sverige, säger Maria.",
+   "Till sin pappa köper han en liten prydnad av glas, en fågel som kan stå på hyllan. – Har ni presentinslagning? frågar han. – Ja, det är gratis i december, svarar kvinnan i kassan.",
+   "Boken får han slå in själv. På vägen hem köper han presentpapper och band i en annan butik. På kvällen sitter han vid köksbordet och slår in boken, och han är nöjd med dagen."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur gammal blir farmor?",
+    "promptSv": "Vem ska få boken?",
     "options": [
-     "Sextio år",
-     "Åttio år",
-     "Sjuttio år",
-     "Femtio år"
+     "Hiroshis syster",
+     "Hiroshis mamma",
+     "Hiroshis pappa",
+     "Maria"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Farmor fyller sjuttio år.",
-    "explanationJa": "70{歳|さい}です。"
+    "correctIndex": 0,
+    "explanationSv": "Hiroshis syster läser mycket, och han vill ge bort en svensk deckare.",
+    "explanationJa": "ヒロシは、{本|ほん}をよく{読|よ}む{姉|あね}にスウェーデンのミステリーをあげたいと{思|おも}っています。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad kostar boken som pocketbok?",
+    "focus": "usage",
+    "promptSv": "Vad är skillnaden mellan pocketboken och den inbundna boken?",
     "options": [
-     "299 kronor",
-     "99 kronor",
-     "199 kronor",
-     "Ingenting"
+     "Pocketboken är större.",
+     "Den inbundna är billigare.",
+     "Den inbundna är dyrare och finare.",
+     "Pocketboken har hårda pärmar."
     ],
-    "correctIndex": 1,
-    "explanationSv": "Samma bok som pocketbok kostar 99.",
-    "explanationJa": "99クローナです。"
+    "correctIndex": 2,
+    "explanationSv": "– Den inbundna är dyrare, men den är finare som present, säger Maria.",
+    "explanationJa": "ハードカバーの{本|ほん}は{高|たか}いですが、プレゼントとしてはより{立派|りっぱ}です。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "promptSv": "Vad hittar Mia i presentbutiken?",
-    "options": [
-     "Ett ljus",
-     "En liten fågel av glas",
-     "En souvenir",
-     "En bok"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Mia hittar en fin liten fågel av glas.",
-    "explanationJa": "ガラスの{小|ちい}さな{鳥|とり}です。"
+    "statementSv": "Hiroshi köper en trähäst till sin mamma.",
+    "correct": true,
+    "explanationSv": "Hiroshi köper en röd häst till sin mamma.",
+    "explanationJa": "ヒロシはお{母|かあ}さんに{赤|あか}い{木|き}の{馬|うま}を{買|か}います。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Presentinslagning kostar extra.",
+    "statementSv": "Presentinslagning kostar extra i december.",
     "correct": false,
-    "explanationSv": "”Presentinslagning är gratis.”",
-    "explanationJa": "{無料|むりょう}です。"
+    "explanationSv": "– Ja, det är gratis i december, svarar kvinnan i kassan.",
+    "explanationJa": "12{月|がつ}はギフト{包装|ほうそう}が{無料|むりょう}です。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Farmor kan byta boken om hon redan har den.",
-    "correct": true,
-    "explanationSv": "Aiko tar en byteslapp, om farmor redan har boken.",
-    "explanationJa": "{交換|こうかん}{券|けん}があります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Den stora bokrean i Sverige är varje år i februari, oftast i slutet av månaden.",
-    "source": "Svenska Förläggareföreningen: rapporten ”Bokrean” (forlaggare.se)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "promptSv": "Varför köper Hiroshi presentpapper?",
+    "options": [
+     "Han vill sälja det i Japan.",
+     "Han har glömt fågeln.",
+     "Han måste slå in boken själv.",
+     "Presentbutiken var stängd."
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Boken får han slå in själv.",
+    "explanationJa": "{本屋|ほんや}では{包|つつ}んでもらえなかったので、{自分|じぶん}で{包|つつ}むために{包装紙|ほうそうし}を{買|か}います。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om bokhandlar och presenter: vilka böcker ni köper, vad ni ger bort och hur man slår in presenter.",
+  "scenarioSv": "Ni pratar om att köpa böcker och presenter.",
   "discussionPoints": [
-   "Köper du helst inbundna böcker eller pocketböcker?",
-   "Vad är en bra present till någon som fyller år?",
-   "Vilken souvenir från Sverige skulle du ge bort i Japan?",
-   "Är det vanligt med presentinslagning i japanska butiker?"
+   "Läser du hellre pocketböcker eller inbundna böcker?",
+   "Vilken souvenir skulle du köpa från Sverige till någon i Japan?",
+   "Har du några prydnader hemma? Vilka?",
+   "Är det viktigt hur en present är inslagen i Japan och i Sverige?"
   ]
  },
  "standard": 2

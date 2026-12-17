@@ -1,36 +1,30 @@
 {
  "id": "m.stormstegar-och-anterhakar",
- "contentVersion": 6,
- "updatedAt": "2026-12-13",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-17",
  "titleSv": "Stormstegar och änterhakar",
  "titleJa": "{攻城|こうじょう}ばしごとかぎ{縄|なわ}",
  "descriptionSv": "Lär dig hur soldater försökte ta sig upp på en mur med stegar och rep, och hur försvararna stoppade dem.",
- "descriptionJa": "{兵士|へいし}たちがはしごや{縄|なわ}を{使|つか}って{城壁|じょうへき}に{登|のぼ}ろうとした{方法|ほうほう}と、{守|まも}る{側|がわ}がそれをどう{防|ふせ}いだかを{学|まな}びます。",
+ "descriptionJa": "{兵士|へいし}たちがはしごや{縄|なわ}で{城壁|じょうへき}を{登|のぼ}ろうとしたこと、そして{守|まも}る{側|がわ}がそれをどのように{防|ふせ}いだかを{学|まな}びます。",
  "categoryId": "R04-A02-T03",
  "tags": [
   "historia",
   "krig",
-  "medeltiden"
+  "belägring"
  ],
  "level": "B2",
  "prerequisites": [
-  "m.kontravallationslinjer-och-kringvarn",
-  "m.medeltida-borgar",
-  "m.krig-forsvar"
+  "m.kontravallationslinjer-och-kringvarn"
  ],
  "related": [],
- "recommendedOrder": 2024,
+ "recommendedOrder": 2000.6362,
  "words": [
   {
+   "senseId": "s.omsluta.1",
+   "active": true
+  },
+  {
    "senseId": "s.stormstege.1",
-   "active": true
-  },
-  {
-   "senseId": "s.stege.1",
-   "active": true
-  },
-  {
-   "senseId": "s.storma.1",
    "active": true
   },
   {
@@ -43,7 +37,7 @@
   },
   {
    "senseId": "s.lina.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.haka-fast.1",
@@ -54,18 +48,6 @@
    "active": true
   },
   {
-   "senseId": "s.bestiga.1",
-   "active": true
-  },
-  {
-   "senseId": "s.mur.1",
-   "active": true
-  },
-  {
-   "senseId": "s.murkrön.1",
-   "active": false
-  },
-  {
    "senseId": "s.fotfäste.1",
    "active": true
   },
@@ -74,30 +56,18 @@
    "active": true
   },
   {
-   "senseId": "s.störta.1",
-   "active": true
-  },
-  {
    "senseId": "s.forcera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.port.1",
-   "active": true
-  },
-  {
-   "senseId": "s.avvärja.1",
    "active": true
   }
  ],
  "reading": {
   "titleSv": "Natten vid muren",
   "paragraphs": [
-   "De skulle storma muren på natten, när det var mörkt och tyst. Soldaterna bar fram långa stormstegar och lade dem på marken nära muren. Några hade änterhakar och linor; varje hake satt på ett starkt rep.",
+   "När en hög mur omsluter en stad finns det bara två vägar in: genom porten eller över muren. Ett vanligt sätt att ta en stad var därför att storma muren på natten, när det var mörkt och tyst. Soldaterna bar fram långa stormstegar och lade dem på marken nära muren. Några hade änterhakar och linor; varje hake satt på ett starkt rep.",
    "När allt var klart reste de stegarna mot muren. En soldat kastade upp en änterhake så att den hakade fast i kanten högst upp. Sedan började männen klänga uppför stegarna och linorna, så snabbt och tyst de kunde.",
-   "Det var svårt att få fotfäste på den våta muren. Den förste som försökte bestiga muren var nästan uppe vid murkrönet. Men en försvarare fick syn på honom. Han ropade, och snart var hela muren full av män.",
-   "Försvararna hivade upp stora stenar och stötte bort stegarna. En soldat tappade taget och störtade ner. Anfallet hade upptäckts för tidigt, och försvararna avvärjde det.",
-   "Vid porten försökte en annan grupp forcera porten med en tung stock. Men porten höll. När det började ljusna drog sig angriparna tillbaka. De skulle få försöka igen en annan natt, kanske med bättre stegar och fler linor."
+   "Det var svårt att få fotfäste på den våta muren. Den förste som försökte var nästan uppe vid murkrönet. Men en försvarare fick syn på honom. Han ropade, och snart var hela muren full av män.",
+   "Försvararna hivade upp stora stenar och stötte bort stegarna. En soldat tappade taget och störtade ner. Anfallet hade upptäckts för tidigt, och försvararna lyckades stoppa det.",
+   "Vid porten försökte en annan grupp forcera porten med en tung stock. Men porten höll. När det började ljusna drog sig angriparna tillbaka. Ett sådant anfall var farligt och misslyckades ofta. Därför valde många angripare i stället att vänta och svälta ut staden."
   ],
   "questions": [
    {
@@ -113,73 +83,65 @@
     ],
     "correctIndex": 3,
     "explanationSv": "Soldaterna bar fram långa stormstegar och lade dem på marken nära muren.",
-    "explanationJa": "{長|なが}い{攻城|こうじょう}ばしごを{運|はこ}んで{壁|かべ}の{近|ちか}くに{置|お}きました。"
+    "explanationJa": "{兵士|へいし}たちは{長|なが}い{攻城|こうじょう}ばしごを{運|はこ}んで、{壁|かべ}の{近|ちか}くの{地面|じめん}に{置|お}きました。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "usage",
-    "promptSv": "Vad gjorde soldaten med änterhaken?",
+    "promptSv": "Vad gjorde änterhaken när soldaten kastade upp den?",
     "options": [
-     "Han grävde ner den",
-     "Han kastade upp den så att den hakade fast i kanten",
-     "Han band fast den vid en båt",
-     "Han gömde den under muren"
+     "Den slog sönder porten",
+     "Den hakade fast i kanten",
+     "Den föll i vattnet",
+     "Den tände en eld"
     ],
     "correctIndex": 1,
     "explanationSv": "En soldat kastade upp en änterhake så att den hakade fast i kanten högst upp.",
-    "explanationJa": "{縁|へり}に{引|ひ}っかかるように{投|な}げ{上|あ}げました。"
+    "explanationJa": "{兵士|へいし}がかぎ{縄|なわ}を{投|な}げ{上|あ}げると、いちばん{上|うえ}の{縁|へり}に{引|ひ}っかかりました。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför blev muren snart full av försvarare?",
-    "options": [
-     "En försvarare fick syn på en soldat och ropade",
-     "Det var redan morgon",
-     "Angriparna gav upp",
-     "Porten öppnades"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Men en försvarare fick syn på honom. Han ropade, och snart var hela muren full av män.",
-    "explanationJa": "{守|まも}る{側|がわ}の{者|もの}が{気|き}づいて{叫|さけ}んだからです。"
+    "focus": "detail",
+    "statementSv": "Det var lätt att få fotfäste på muren.",
+    "correct": false,
+    "explanationSv": "Det var svårt att få fotfäste på den våta muren.",
+    "explanationJa": "ぬれた{壁|かべ}では、{足場|あしば}を{得|え}るのが{難|むずか}しかったのです。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Försvararna hivade upp stenar och stötte bort stegarna.",
+    "focus": "inference",
+    "statementSv": "Anfallet misslyckades eftersom försvararna upptäckte det för tidigt.",
     "correct": true,
-    "explanationSv": "Försvararna hivade upp stora stenar och stötte bort stegarna.",
-    "explanationJa": "{守|まも}る{側|がわ}は{石|いし}を{引|ひ}き{上|あ}げてはしごを{押|お}しのけました。"
+    "explanationSv": "Anfallet hade upptäckts för tidigt, och försvararna lyckades stoppa det.",
+    "explanationJa": "{攻撃|こうげき}は{早|はや}すぎる{段階|だんかい}で{見|み}つかり、{守|まも}る{側|がわ}はそれを{止|と}めることができました。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Det första anfallet lyckades, och staden föll samma natt.",
-    "correct": false,
-    "explanationSv": "Anfallet hade upptäckts för tidigt, och försvararna avvärjde det.",
-    "explanationJa": "{最初|さいしょ}の{攻撃|こうげき}は{失敗|しっぱい}しました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Att klättra över en mur med stegar kallas eskalad. Stormstegar och änterhakar hör till de äldsta och enklaste sätten att storma en mur.",
-    "source": "Nationalencyklopedin, artiklarna belägring och stormstege",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "promptSv": "Varför valde många angripare att vänta i stället för att storma?",
+    "options": [
+     "De hade inga stegar",
+     "De ville inte ha staden",
+     "Porten var alltid öppen",
+     "Ett anfall var farligt och misslyckades ofta"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Ett sådant anfall var farligt och misslyckades ofta.",
+    "explanationJa": "そのような{攻撃|こうげき}は{危険|きけん}で、よく{失敗|しっぱい}しました。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur farligt det var att storma en mur och om mod.",
+  "scenarioSv": "Ni pratar om hur man försökte ta sig in i en stad med murar.",
   "discussionPoints": [
-   "Varför tror du att man ofta anföll på natten?",
-   "Vad behöver man för att klättra säkert uppför en hög mur?",
-   "Vem hade det svårast, den som klängde upp eller den som försvarade uppifrån? Varför?",
-   "Har du någon gång klättrat upp för något högt? Hur kändes det?"
+   "Hur tror du att det kändes att klänga uppför en stege i mörkret?",
+   "Vad var det bästa sättet att försvara en mur, tycker du?",
+   "Varför tror du att man anföll på natten?",
+   "Har du sett en film med en sådan scen? Vad hände?"
   ]
  },
  "standard": 2

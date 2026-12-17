@@ -1,11 +1,11 @@
 {
  "id": "m.fargpaletter",
- "contentVersion": 4,
- "updatedAt": "2026-12-09",
- "titleSv": "Färgpaletter",
- "titleJa": "カラーパレット",
- "descriptionSv": "Du lär dig att välja och beskriva färger för en design: hur en färgpalett byggs upp av bakgrundsfärg och accentfärg, när färger känns harmoniska eller gälla, varför färger ser olika ut på skärm och papper och hur man tänker på dem som är färgblinda.",
- "descriptionJa": "デザインの{色|いろ}を{選|えら}び、{説明|せつめい}できるようになります。{背景色|はいけいしょく}と{差|さ}し{色|いろ}からカラーパレットを{組|く}み{立|た}てる{方法|ほうほう}、{色|いろ}が{調和|ちょうわ}して{見|み}えるときとけばけばしく{見|み}えるとき、{画面|がめん}と{紙|かみ}で{色|いろ}が{違|ちが}って{見|み}える{理由|りゆう}、{色覚|しきかく}{異常|いじょう}の{人|ひと}への{配慮|はいりょ}を{学|まな}びます。",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Färger och bokstäver",
+ "titleJa": "{色|いろ}と{文字|もじ}",
+ "descriptionSv": "Du lär dig att välja och beskriva färger för en design, hur en färgpalett byggs upp och när färger känns harmoniska, och att tala om hur en text blir lätt att läsa.",
+ "descriptionJa": "デザインの{色|いろ}を{選|えら}んで{説明|せつめい}し、カラーパレットの{組|く}み{立|た}て{方|かた}や、{色|いろ}が{調和|ちょうわ}して{見|み}えるのはどんなときかを{学|まな}びます。また、{文章|ぶんしょう}を{読|よ}みやすくする{方法|ほうほう}についても{話|はな}せるようになります。",
  "categoryId": "R08-A03-T05",
  "tags": [
   "design",
@@ -14,11 +14,23 @@
  ],
  "level": "B1",
  "prerequisites": [
-  "m.layout-och-rutnat"
+  "m.perspektiv"
  ],
  "related": [],
- "recommendedOrder": 4554,
+ "recommendedOrder": 4510.7192,
  "words": [
+  {
+   "senseId": "s.läsbarhet.1",
+   "active": true
+  },
+  {
+   "senseId": "s.skrivstil.1",
+   "active": true
+  },
+  {
+   "senseId": "s.tryckbokstav.1",
+   "active": true
+  },
   {
    "senseId": "s.färgpalett.1",
    "active": true
@@ -28,27 +40,7 @@
    "active": true
   },
   {
-   "senseId": "s.bakgrundsfärg.1",
-   "active": true
-  },
-  {
-   "senseId": "s.accentfärg.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kontrast.1",
-   "active": true
-  },
-  {
-   "senseId": "s.matcha.1",
-   "active": true
-  },
-  {
    "senseId": "s.harmonisk.1",
-   "active": true
-  },
-  {
-   "senseId": "s.gäll.1",
    "active": true
   },
   {
@@ -64,19 +56,7 @@
    "active": true
   },
   {
-   "senseId": "s.färgkod.2",
-   "active": true
-  },
-  {
    "senseId": "s.tryckfärg.1",
-   "active": false
-  },
-  {
-   "senseId": "s.gråskala.1",
-   "active": false
-  },
-  {
-   "senseId": "s.färgblind.1",
    "active": true
   }
  ],
@@ -87,6 +67,7 @@
    "Hon frågar sin kusin Maja, som är grafisk formgivare. Maja börjar med bakgrundsfärgen. – En ljus bakgrund ger god kontrast mot mörk text, säger hon.",
    "Sedan väljer de en accentfärg: en klar orange. Den används bara på små detaljer, som prislapparna. Färgerna matchar varandra och känns harmoniska. Yuki vill inte ha några gälla färger.",
    "När de färgsätter skylten pratar de om rött. – Rött är en signalfärg. Det passar bättre på en varningsskylt än på ett lugnt kafé, säger Maja. Hon skriver ner färgkoderna för skärmen och tryckfärgerna för menyn.",
+   "Dagens kakor vill Yuki skriva för hand på en svart tavla vid kassan. Hon har en fin skrivstil, men Maja skakar på huvudet. – Läsbarheten är viktigare än en vacker skrivstil. Skriv med tryckbokstäver, så kan alla läsa, säger hon.",
    "I färgaffären håller Yuki ett färgprov mot väggen. Till sist tittar Maja på allt i gråskala, så att även gäster som är färgblinda kan läsa menyn."
   ],
   "questions": [
@@ -136,13 +117,19 @@
     "explanationJa": "{赤|あか}は{警告色|けいこくしょく}で、{落|お}ち{着|つ}いたカフェより{警告|けいこく}の{標識|ひょうしき}に{合|あ}うからです。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Yuki vill ha gälla färger i kaféet.",
-    "correct": false,
-    "explanationSv": "Yuki vill inte ha några gälla färger.",
-    "explanationJa": "ユキはけばけばしい{色|いろ}を{使|つか}いたくありません。"
+    "focus": "inference",
+    "promptSv": "Varför vill Maja att Yuki skriver med tryckbokstäver på tavlan?",
+    "options": [
+     "Det går fortare än skrivstil",
+     "Tavlan är för liten",
+     "Yuki kan inte skriva skrivstil",
+     "Gästerna kan läsa dem lättare"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "– Läsbarheten är viktigare än en vacker skrivstil.",
+    "explanationJa": "マヤは、{筆記体|ひっきたい}がきれいかどうかより、{読|よ}みやすさのほうが{大切|たいせつ}だと{考|かんが}えています。ブロック{体|たい}ならだれでも{読|よ}めます。"
    },
    {
     "kind": "truefalse",

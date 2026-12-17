@@ -1,11 +1,11 @@
 {
  "id": "m.primar-och-sekundarkallor",
- "contentVersion": 14,
- "updatedAt": "2026-12-13",
- "titleSv": "Primär- och sekundärkällor",
- "titleJa": "{一次資料|いちじしりょう}と{二次資料|にじしりょう}",
- "descriptionSv": "Lär dig skilja på källor från någon som var med och källor som bygger på andra, och varför tid och beroende mellan källor spelar roll när du bedömer en uppgift.",
- "descriptionJa": "その{場|ば}にいた{人|ひと}による{情報源|じょうほうげん}と、ほかの{情報源|じょうほうげん}に{基|もと}づく{情報源|じょうほうげん}を{区別|くべつ}する{方法|ほうほう}、そして{情報|じょうほう}を{判断|はんだん}するときに{時間|じかん}や{情報源|じょうほうげん}どうしの{依存関係|いぞんかんけい}が{大切|たいせつ}な{理由|りゆう}を{学|まな}びます。",
+ "contentVersion": 15,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Granska källor och fakta",
+ "titleJa": "{情報源|じょうほうげん}と{事実|じじつ}を{検証|けんしょう}する",
+ "descriptionSv": "Lär dig bedöma om en källa går att lita på och skilja mellan fakta och åsikter i en text.",
+ "descriptionJa": "{情報源|じょうほうげん}が{信頼|しんらい}できるかどうかを{判断|はんだん}し、{文章|ぶんしょう}の{中|なか}の{事実|じじつ}と{意見|いけん}を{区別|くべつ}できるようになります。",
  "categoryId": "R03-A06-T02",
  "tags": [
   "medier",
@@ -13,58 +13,12 @@
   "historia"
  ],
  "level": "B2",
- "prerequisites": [
-  "m.aktier-och-fonder"
- ],
+ "prerequisites": [],
  "related": [],
- "recommendedOrder": 1812,
+ "recommendedOrder": 1800.5083,
  "words": [
   {
-   "senseId": "s.primärkälla.1",
-   "active": true
-  },
-  {
-   "senseId": "s.sekundärkälla.1",
-   "active": true
-  },
-  {
-   "senseId": "s.förstahandskälla.1",
-   "active": true
-  },
-  {
-   "senseId": "s.andrahandskälla.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ögonvittne.1",
-   "active": true
-  },
-  {
-   "senseId": "s.samtida.1",
-   "active": true
-  },
-  {
-   "senseId": "s.tidsnärhet.1",
-   "active": false
-  },
-  {
-   "senseId": "s.arkiv.1",
-   "active": true
-  },
-  {
    "senseId": "s.originaldokument.1",
-   "active": false
-  },
-  {
-   "senseId": "s.dokumentera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.tolkning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.återberätta.1",
    "active": true
   },
   {
@@ -72,16 +26,8 @@
    "active": true
   },
   {
-   "senseId": "s.hänvisa.2",
-   "active": true
-  },
-  {
-   "senseId": "s.studie.1",
-   "active": false
-  },
-  {
    "senseId": "s.beroende.2",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.i-andra-hand.2",
@@ -90,98 +36,110 @@
   {
    "senseId": "s.återge.1",
    "active": true
+  },
+  {
+   "senseId": "s.sakuppgift.1",
+   "active": true
+  },
+  {
+   "senseId": "s.värderande.1",
+   "active": true
+  },
+  {
+   "senseId": "s.värdeord.1",
+   "active": true
+  },
+  {
+   "senseId": "s.faktagranskning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.oberoende-källa.1",
+   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Översvämningen i Norrby",
+  "titleSv": "Att granska källor",
   "paragraphs": [
-   "Sara ska skriva en text i skolan om den stora översvämningen i Norrby år 1951. Hennes lärare Erik säger att hon ska använda både primärkällor och sekundärkällor.",
-   "En primärkälla, eller förstahandskälla, kommer från någon som var med eller från tiden då det hände. Sara hittar en dagbok av en flicka som bodde vid floden. Flickan var ett ögonvittne och skrev samma kväll. Dagboken har alltså god tidsnärhet.",
-   "I kommunens arkiv hittar Sara också samtida tidningar och ett originaldokument från brandkåren, där man dokumenterade alla skador. – Tänk på att tolkningen kan vara svår, säger kvinnan som arbetar i arkivet. Språket var annorlunda förr.",
-   "Sedan läser Sara en bok från 1990 som återberättar vad som hände. Boken är en sekundärkälla, eller andrahandskälla. Författaren var inte med själv, utan boken bygger på intervjuer och på samma dagbok som Sara har läst. Boken hänvisar också till en studie om floden.",
-   "– Om två källor säger samma sak, betyder det inte alltid att det är sant, säger Erik. Man måste tänka på beroende: kanske bygger båda på samma källa. Och den som har hört något i andra hand återger det kanske inte rätt."
+   "Den som skriver om historia eller samhälle måste kunna lita på sina källor. Bäst är ofta ett originaldokument, till exempel ett brev som en person själv har skrivit. En kopia eller en text som någon har skrivit av kan innehålla fel.",
+   "Många texter bygger på andra texter. Om en artikel bara återger det som en annan tidning redan har skrivit, finns det ett beroende mellan dem. Då har man egentligen bara en källa, även om två texter säger samma sak. En oberoende källa har i stället fått sina uppgifter själv. Därför vill journalister ofta ha två oberoende källor innan de skriver om något.",
+   "Det är också viktigt att veta hur nära källan var det som hände. Den som har sett något själv är oftast en bättre källa än den som bara har hört det i andra hand. En uppgift kan nämligen ändras lite varje gång den berättas vidare.",
+   "När man läser en text bör man skilja mellan sakuppgifter och åsikter. En sakuppgift går att kontrollera: att en bro kostade två miljarder kronor är en sakuppgift. Men om texten säger att bron var ett onödigt och dyrt projekt, är den värderande. Ord som onödig, fantastisk och hemsk kallas värdeord.",
+   "Många tidningar gör faktagranskning, särskilt före ett val. De kontrollerar om det som politiker säger stämmer, och berättar sedan om påståendet var sant, delvis sant eller fel."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Varför har dagboken god tidsnärhet?",
+    "promptSv": "Varför kan en kopia vara sämre än ett originaldokument?",
     "options": [
-     "Den är skriven på dator",
-     "Den finns i ett arkiv",
-     "Flickan skrev samma kväll",
-     "Den är mycket kort"
+     "Den är alltid för kort",
+     "Den är alltid värderande",
+     "Den kan innehålla fel",
+     "Den bygger på en oberoende källa"
     ],
     "correctIndex": 2,
-    "explanationSv": "Flickan var ett ögonvittne och skrev samma kväll.",
-    "explanationJa": "{少女|しょうじょ}はその{日|ひ}の{夜|よる}に{書|か}いたからです。"
+    "explanationSv": "En kopia eller en text som någon har skrivit av kan innehålla fel.",
+    "explanationJa": "コピーや{書|か}き{写|うつ}した{文章|ぶんしょう}には、{間違|まちが}いが{含|ふく}まれていることがあります。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad hittar Sara i kommunens arkiv?",
-    "options": [
-     "Samtida tidningar och ett originaldokument",
-     "En film om översvämningen",
-     "En bok från 1990",
-     "Flickans dagbok"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "I kommunens arkiv hittar Sara också samtida tidningar och ett originaldokument från brandkåren …",
-    "explanationJa": "{同時代|どうじだい}の{新聞|しんぶん}と{消防隊|しょうぼうたい}の{原本|げんぽん}です。"
+    "statementSv": "Journalister vill ofta ha två oberoende källor.",
+    "correct": true,
+    "explanationSv": "Därför vill journalister ofta ha två oberoende källor innan de skriver om något.",
+    "explanationJa": "{記者|きしゃ}は{記事|きじ}にする{前|まえ}に、{二|ふた}つの{独立|どくりつ}した{情報源|じょうほうげん}をほしがることが{多|おお}いです。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Varför är boken från 1990 en sekundärkälla?",
+    "promptSv": "Vilket ord passar? Ord som onödig, fantastisk och hemsk kallas …",
     "options": [
-     "Författaren var inte med själv",
-     "Den är för gammal",
-     "Den har inga bilder",
-     "En flicka har skrivit den"
+     "sakuppgifter",
+     "värdeord",
+     "originaldokument",
+     "källor"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Författaren var inte med själv, utan boken bygger på intervjuer …",
-    "explanationJa": "{著者|ちょしゃ}は{自分|じぶん}でその{場|ば}にいなかったからです。"
+    "correctIndex": 1,
+    "explanationSv": "Ord som onödig, fantastisk och hemsk kallas värdeord.",
+    "explanationJa": "「{不要|ふよう}な」「すばらしい」「ひどい」のような{言葉|ことば}は「värdeord」と{呼|よ}ばれます。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Erik säger att det alltid är sant om två källor säger samma sak.",
+    "focus": "inference",
+    "statementSv": "Två texter som säger samma sak är alltid två oberoende källor.",
     "correct": false,
-    "explanationSv": "– Om två källor säger samma sak, betyder det inte alltid att det är sant …",
-    "explanationJa": "{二|ふた}つの{情報源|じょうほうげん}が{同|おな}じことを{言|い}っても、いつも{正|ただ}しいとは{限|かぎ}りません。"
+    "explanationSv": "Då har man egentligen bara en källa, även om två texter säger samma sak.",
+    "explanationJa": "{一方|いっぽう}がもう{一方|いっぽう}をもとにしているなら、{同|おな}じことを{言|い}っていても{情報源|じょうほうげん}は{実際|じっさい}には{一|ひと}つだけです。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Flickan som skrev dagboken såg själv översvämningen.",
-    "correct": true,
-    "explanationSv": "Flickan var ett ögonvittne …",
-    "explanationJa": "{少女|しょうじょ}は{目撃者|もくげきしゃ}でした。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "De klassiska källkritiska kriterierna är äkthet, tidsnärhet, oberoende och tendens.",
-    "source": "Nationalencyklopedin, uppslagsordet källkritik",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "promptSv": "Varför är en uppgift i andra hand ofta mindre säker?",
+    "options": [
+     "Den är alltid en åsikt",
+     "Den finns bara i kopior",
+     "Den är alltid för gammal",
+     "Den kan ändras när den berättas vidare"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "En uppgift kan nämligen ändras lite varje gång den berättas vidare.",
+    "explanationJa": "{情報|じょうほう}は{人|ひと}から{人|ひと}へ{伝|つた}わるたびに、{少|すこ}しずつ{変|か}わることがあるからです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om olika sorters källor.",
+  "scenarioSv": "Ni diskuterar hur man kan veta om en uppgift är sann.",
   "discussionPoints": [
-   "Vilka primärkällor finns det om din egen familj?",
-   "Litar du mer på ett ögonvittne eller på en expert?",
-   "Har du hört en historia i andra hand som inte stämde?",
-   "Varför kan det vara svårt att tolka gamla dokument?"
+   "Hur kontrollerar du om en nyhet på nätet är sann?",
+   "Har du någon gång trott på något som du hört i andra hand och som inte stämde?",
+   "Hitta tre värdeord i en text som du har läst nyligen.",
+   "Tycker du att tidningar i Japan gör faktagranskning före ett val?"
   ]
  },
  "standard": 2

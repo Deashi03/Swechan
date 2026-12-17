@@ -1,30 +1,29 @@
 {
  "id": "m.hydraulik",
- "contentVersion": 7,
- "updatedAt": "2026-12-09",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-17",
  "titleSv": "Hydraulik",
  "titleJa": "{油圧|ゆあつ}",
- "descriptionSv": "Hur hydraulik fungerar i grävmaskiner, domkrafter och pressar, och hur man på en verkstad beskriver delarna, letar efter en läcka och pratar om säkerhet när det finns högt tryck i en maskin.",
- "descriptionJa": "ショベルカーやジャッキ、プレス{機|き}の{中|なか}で{油圧|ゆあつ}がどのように{働|はたら}くか、そして{整備工場|せいびこうじょう}で{部品|ぶひん}を{説明|せつめい}したり、もれを{探|さが}したり、{機械|きかい}に{高|たか}い{圧力|あつりょく}がかかっているときの{安全|あんぜん}について{話|はな}したりする{方法|ほうほう}を{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur en maskin med hydraulik kan lyfta tunga saker med en liten kraft, och vad man måste tänka på när man tar hand om den.",
+ "descriptionJa": "{油圧|ゆあつ}{機械|きかい}がどのように{小|ちい}さな{力|ちから}で{重|おも}いものを{持|も}ち{上|あ}げるか、また{整備|せいび}するときに{何|なに}に{気|き}をつけるべきかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A04-T01",
  "tags": [
   "teknik",
-  "maskiner",
-  "industri"
+  "maskiner"
  ],
  "level": "B2",
  "prerequisites": [
-  "m.skruvar-och-muttrar"
+  "m.skruvar-bultar-och-muttrar"
  ],
  "related": [],
- "recommendedOrder": 4016,
+ "recommendedOrder": 4010.505,
  "words": [
   {
-   "senseId": "s.vätska.1",
+   "senseId": "s.nita.1",
    "active": true
   },
   {
-   "senseId": "s.tryck.2",
+   "senseId": "s.rosta-fast.1",
    "active": true
   },
   {
@@ -53,131 +52,95 @@
   },
   {
    "senseId": "s.ventil.4",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.hydraulolja.1",
    "active": true
-  },
-  {
-   "senseId": "s.packning.2",
-   "active": true
-  },
-  {
-   "senseId": "s.läcka.1",
-   "active": true
-  },
-  {
-   "senseId": "s.oljefläck.1",
-   "active": true
-  },
-  {
-   "senseId": "s.domkraft.1",
-   "active": true
-  },
-  {
-   "senseId": "s.press.3",
-   "active": false
-  },
-  {
-   "senseId": "s.grävmaskin.1",
-   "active": true
-  },
-  {
-   "senseId": "s.skopa.2",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Praktik på maskinverkstaden",
+  "titleSv": "Hydraulik: stor kraft med olja",
   "paragraphs": [
-   "Takeshi läser till industritekniker på komvux. Nu gör han praktik på en verkstad som lagar grävmaskiner och andra stora maskiner. Hans handledare heter Lena och har arbetat med maskiner i trettio år.",
-   "– Nästan allt här fungerar med hydraulik, säger Lena. En pump pumpar hydraulolja genom slangar till cylindrarna. Trycket i vätskan skjuter ut kolven, och då rör sig armen. Med ventilerna styr föraren vart oljan ska gå. Därför kan en grävmaskin lyfta en skopa full med sten.",
-   "I dag står en grävmaskin på gården. Det är en stor oljefläck på marken under den. – Den läcker, säger Lena. Kan du hitta var? Takeshi letar länge. Till slut ser han att en slang är sprucken och att en packning i en cylinder är sliten. – Bra! säger Lena. Men stäng alltid av maskinen först. Det kan finnas högt tryck i slangarna, så håll händerna borta från slangen.",
-   "Efter lunch visar Lena verkstadens stora press, som också fungerar med hydraulik. Takeshi berättar att hans pappa har en liten bilverkstad i Osaka. – Där finns en domkraft som lyfter bilar. Jag visste inte att den fungerar på samma sätt, säger han.",
-   "På kvällen ringer han till sin pappa. – Jag har bytt en slang och en packning på en grävmaskin i dag, berättar han stolt. Pappan skrattar. – Då kan du hjälpa mig i verkstaden när du kommer hem i sommar."
+   "En grävmaskin kan lyfta flera ton, men föraren behöver bara röra några små spakar. Det beror på hydraulik, en teknik där en vätska under tryck gör jobbet. Vätskan är oftast hydraulolja. Olja passar bra, eftersom den inte går att trycka ihop och samtidigt smörjer delarna.",
+   "En pump trycker oljan genom slangar till en cylinder. Inne i cylindern sitter en kolv. När pumpen pumpar in mer olja, skjuts kolven ut, och då rör sig till exempel armen på grävmaskinen. Ventiler bestämmer vart oljan ska gå. Föraren öppnar och stänger ventilerna med sina spakar.",
+   "Det viktiga med hydraulik är att trycket sprider sig lika mycket åt alla håll i vätskan. Om kolven i den stora cylindern har tio gånger större yta än kolven vid pumpen, blir kraften också tio gånger större. En liten kraft kan alltså lyfta något mycket tungt.",
+   "Man måste ta hand om hydrauliken. Oljan ska vara ren, eftersom smuts kan skada pumpen och ventilerna. En slang som går sönder kan släppa ut mycket olja på marken, och då måste man byta den direkt.",
+   "Många delar i en maskin sitter ihop med skruvar och bultar, och de kan rosta fast efter några år ute i regn. Andra delar, till exempel plåtar som inte ska tas isär, nitar man ihop. Den som arbetar med stora maskiner behöver därför kunna både hydraulik och vanligt arbete med verktyg."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad gör pumpen i en grävmaskin?",
+    "promptSv": "Varför passar olja bra i hydraulik?",
     "options": [
-     "Den pumpar luft till däcken",
-     "Den kyler motorn",
-     "Den pumpar hydraulolja till cylindrarna",
-     "Den lyfter skopan själv"
+     "Den är billig",
+     "Den brinner lätt",
+     "Den går inte att trycka ihop och smörjer delarna",
+     "Den blir tjock i kyla"
     ],
     "correctIndex": 2,
-    "explanationSv": "En pump pumpar hydraulolja genom slangar till cylindrarna.",
-    "explanationJa": "ポンプは{作動油|さどうゆ}をシリンダーへ{送|おく}ります。"
+    "explanationSv": "Olja passar bra, eftersom den inte går att trycka ihop och samtidigt smörjer delarna.",
+    "explanationJa": "オイルは{押|お}し{縮|ちぢ}められず、{同時|どうじ}に{部品|ぶひん}をなめらかにするので{適|てき}しています。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Hur ser Takeshi och Lena att grävmaskinen läcker?",
-    "options": [
-     "Den låter konstigt",
-     "Skopan är trasig",
-     "Motorn är varm",
-     "Det är en stor oljefläck under den"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Det är en stor oljefläck på marken under den.",
-    "explanationJa": "{下|した}の{地面|じめん}に{大|おお}きな{油|あぶら}のしみがあります。"
+    "statementSv": "Ventilerna bestämmer vart oljan ska gå.",
+    "correct": true,
+    "explanationSv": "Ventiler bestämmer vart oljan ska gå.",
+    "explanationJa": "オイルがどこへ{流|なが}れるかはバルブが{決|き}めます。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför ska man hålla händerna borta från slangen?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Muttern har suttit ute i regn i tio år och har ___.”",
     "options": [
-     "Oljan är mycket kall",
-     "Slangen är svår att se",
-     "Det kan finnas högt tryck i slangarna",
-     "Lena vill göra det själv"
+     "nitat",
+     "rostat fast",
+     "pumpat",
+     "lossat"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Det kan finnas högt tryck i slangarna, så håll händerna borta från slangen.",
-    "explanationJa": "ホースの{中|なか}に{高|たか}い{圧力|あつりょく}が{残|のこ}っていることがあるからです。"
+    "correctIndex": 1,
+    "explanationSv": "Många delar i en maskin sitter ihop med skruvar och bultar, och de kan rosta fast efter några år ute i regn.",
+    "explanationJa": "{雨|あめ}に{長|なが}く{当|あ}たってさびて{動|うご}かなくなることを「rosta fast」と{言|い}います。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Takeshi hittar en sprucken slang och en sliten packning.",
+    "focus": "inference",
+    "statementSv": "Med hydraulik kan en liten kraft bli en stor kraft.",
     "correct": true,
-    "explanationSv": "Till slut ser han att en slang är sprucken och att en packning i en cylinder är sliten.",
-    "explanationJa": "タケシは{割|わ}れたホースとすり{減|へ}ったパッキンを{見|み}つけました。"
+    "explanationSv": "En liten kraft kan alltså lyfta något mycket tungt.",
+    "explanationJa": "{小|ちい}さな{力|ちから}で、とても{重|おも}いものを{持|も}ち{上|あ}げることができます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Takeshi visste redan att en domkraft fungerar med hydraulik.",
-    "correct": false,
-    "explanationSv": "– Jag visste inte att den fungerar på samma sätt, säger han.",
-    "explanationJa": "タケシはジャッキが{同|おな}じしくみだと{知|し}りませんでした。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "I en vätska som står under tryck sprids trycket lika mycket åt alla håll, så att en liten kraft på en liten kolv kan ge en stor kraft på en stor kolv. Det används i hydrauliska maskiner som grävmaskiner, domkrafter och pressar.",
-    "source": "Nationalencyklopedin, uppslagen ”hydraulik” och ”Pascals princip”",
-    "checked": "2026-11-21",
-    "recheck": "aldrig"
+    "focus": "detail",
+    "promptSv": "Varför ska hydrauloljan vara ren?",
+    "options": [
+     "Smuts kan skada pumpen och ventilerna",
+     "Annars blir den för tunn",
+     "Annars luktar den illa",
+     "Smuts gör kolven större"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Oljan ska vara ren, eftersom smuts kan skada pumpen och ventilerna.",
+    "explanationJa": "{汚|よご}れがあるとポンプやバルブを{傷|いた}めるからです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om stora maskiner och om att arbeta i en verkstad.",
+  "scenarioSv": "Ni pratar om stora maskiner och om att arbeta med maskiner.",
   "discussionPoints": [
    "Vilka maskiner med hydraulik har du sett, till exempel på en byggarbetsplats?",
-   "Skulle du vilja arbeta i en verkstad? Vad skulle vara roligt eller svårt?",
-   "Vad gör du om du ser en oljefläck under din bil eller cykel?",
-   "Vilka yrken inom industrin är vanliga där du kommer ifrån?"
+   "Skulle du vilja köra en grävmaskin? Varför eller varför inte?",
+   "Har du försökt lossa något som har rostat fast? Hur gick det?",
+   "Vilka yrken med maskiner finns det i din stad?"
   ]
  },
  "standard": 2

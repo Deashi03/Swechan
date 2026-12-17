@@ -1,62 +1,30 @@
 {
  "id": "m.talteori",
- "contentVersion": 8,
- "updatedAt": "2026-12-13",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-17",
  "titleSv": "Talteori",
  "titleJa": "{整数論|せいすうろん}",
- "descriptionSv": "Lär dig vad delare, multipler och primtal är, hur man hittar största gemensamma delare och minsta gemensamma multipel i vardagen och hur klockaritmetik fungerar.",
- "descriptionJa": "{約数|やくすう}・{倍数|ばいすう}・{素数|そすう}とは{何|なに}か、{日常|にちじょう}の{場面|ばめん}で{最大公約数|さいだいこうやくすう}と{最小公倍数|さいしょうこうばいすう}を{求|もと}める{方法|ほうほう}、そして{時計|とけい}の{算術|さんじゅつ}のしくみを{学|まな}びます。",
+ "descriptionSv": "Lär dig beskriva hur heltal är byggda av primtal, använda några enkla knep och regler om delare och förklara några kända frågor i matematiken.",
+ "descriptionJa": "{整数|せいすう}が{素数|そすう}からどのようにできているかを{説明|せつめい}し、{約数|やくすう}についての{簡単|かんたん}な{方法|ほうほう}や{規則|きそく}を{使|つか}い、{数学|すうがく}の{有名|ゆうめい}な{問題|もんだい}をいくつか{説明|せつめい}できるようになります。",
  "categoryId": "R06-A02-T06",
  "tags": [
   "matematik",
   "talteori"
  ],
- "level": "B2",
+ "level": "C1",
  "prerequisites": [
-  "m.algoritmisk-komplexitet"
+  "m.rekursion"
  ],
  "related": [],
- "recommendedOrder": 3261,
+ "recommendedOrder": 3210.5142,
  "words": [
   {
    "senseId": "s.talteori.1",
    "active": true
   },
   {
-   "senseId": "s.heltal.1",
-   "active": true
-  },
-  {
-   "senseId": "s.jämn.3",
-   "active": true
-  },
-  {
-   "senseId": "s.udda.2",
-   "active": true
-  },
-  {
-   "senseId": "s.gå-jämnt-upp.1",
-   "active": true
-  },
-  {
-   "senseId": "s.delare.1",
-   "active": true
-  },
-  {
-   "senseId": "s.multipel.1",
-   "active": true
-  },
-  {
-   "senseId": "s.primtal.1",
-   "active": true
-  },
-  {
    "senseId": "s.sammansatt-tal.1",
    "active": true
-  },
-  {
-   "senseId": "s.kvadrattal.1",
-   "active": false
   },
   {
    "senseId": "s.primtalsfaktorisering.1",
@@ -75,124 +43,104 @@
    "active": true
   },
   {
-   "senseId": "s.oändlighet.1",
-   "active": false
-  },
-  {
    "senseId": "s.tvillingprimtal.1",
-   "active": false
-  },
-  {
-   "senseId": "s.rest.2",
    "active": true
   },
   {
    "senseId": "s.klockaritmetik.1",
-   "active": false
+   "active": true
+  },
+  {
+   "senseId": "s.topologi.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kaffekopp.1",
+   "active": true
   }
  ],
  "reading": {
   "titleSv": "Talens hemligheter",
   "paragraphs": [
-   "Kenji går en kvällskurs i talteori på universitetet. Läraren Eva börjar med en enkel fråga: Vilka heltal går jämnt upp i 12? Svaret är 1, 2, 3, 4, 6 och 12. Det är delarna till 12. Talen 24, 36 och 48 är multipler av 12.",
-   "Ett primtal har bara två delare: 1 och talet självt. 2, 3, 5, 7 och 11 är primtal. 2 är det enda jämna primtalet; alla andra primtal är udda. Tal som 9 och 12 är sammansatta tal. Kvadrattal som 25 = 5 · 5 är också sammansatta tal. Varje sammansatt tal har en primtalsfaktorisering, till exempel 60 = 2 · 2 · 3 · 5.",
-   "Sedan visar Eva ett knep. Siffersumman av 471 är 4 + 7 + 1 = 12. Eftersom 3 går jämnt upp i 12, går 3 också jämnt upp i 471. Kenji räknar på telefonen: 471 = 3 · 157. Det stämmer!",
-   "Efter pausen räknar de med exempel från vardagen. Kenji har 12 onigiri och 18 kakor till en fest och vill lägga dem på så många likadana tallrikar som möjligt. Den största gemensamma delaren till 12 och 18 är 6, så det blir 6 tallrikar. Den gröna bussen går var fjärde minut och den röda var sjätte. Den minsta gemensamma multipeln av 4 och 6 är 12, så bussarna går samtidigt var 12:e minut.",
-   "Till sist berättar Eva att det finns en oändlighet av primtal. Det visade man i Grekland redan för mer än 2 000 år sedan. Men ingen vet om det finns oändligt många tvillingprimtal, som 11 och 13. Hon ritar också en klocka på tavlan. I klockaritmetik är 10 + 5 = 3, eftersom man bara tittar på resten när man delar med 12. – Det har ni gjort hela livet utan att veta om det, säger hon."
+   "Talteori handlar om heltal och hur de hänger ihop. Ett primtal har bara två delare: 1 och talet självt, som 2, 3, 5, 7 och 11. Tal som 9 och 12 är sammansatta tal. Varje sammansatt tal har en primtalsfaktorisering, till exempel 60 = 2 · 2 · 3 · 5.",
+   "Det finns enkla knep. Siffersumman av 471 är 4 + 7 + 1 = 12. Eftersom 3 går jämnt upp i 12, går 3 också jämnt upp i 471. Och mycket riktigt: 471 = 3 · 157.",
+   "Talteori finns också i vardagen. Om man har 12 onigiri och 18 kakor och vill lägga dem på så många likadana tallrikar som möjligt, behöver man den största gemensamma delaren till 12 och 18. Den är 6. Om en buss går var fjärde minut och en annan var sjätte, går de samtidigt var 12:e minut, eftersom 12 är den minsta gemensamma multipeln av 4 och 6.",
+   "Redan för mer än 2 000 år sedan visade man i Grekland att det finns oändligt många primtal. Men ingen vet om det finns oändligt många tvillingprimtal, som 11 och 13. I klockaritmetik är 10 + 5 = 3, eftersom man bara tittar på resten när man delar med 12.",
+   "En helt annan del av matematiken är topologi. Där spelar längder ingen roll, bara hur många hål en sak har. En kaffekopp och en munk har båda ett hål och räknas därför som samma form."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vilka tal är delare till 12?",
+    "promptSv": "Hur många delare har ett primtal?",
     "options": [
-     "24, 36 och 48",
-     "2, 3, 5, 7 och 11",
-     "Bara 1 och 12",
-     "1, 2, 3, 4, 6 och 12"
+     "Två",
+     "En",
+     "Tre",
+     "Många"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Svaret är 1, 2, 3, 4, 6 och 12. Det är delarna till 12.",
-    "explanationJa": "12を{割|わ}り{切|き}る{数|かず}は1、2、3、4、6、12です。"
+    "correctIndex": 0,
+    "explanationSv": "Ett primtal har bara två delare: 1 och talet självt, som 2, 3, 5, 7 och 11.",
+    "explanationJa": "{素数|そすう}の{約数|やくすう}は、1とその{数|かず}{自身|じしん}の2つだけです。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vilket är det enda jämna primtalet?",
+    "focus": "usage",
+    "promptSv": "Varför går 3 jämnt upp i 471?",
     "options": [
-     "4",
-     "2",
-     "9",
-     "12"
+     "Talet slutar på 1",
+     "471 är ett primtal",
+     "4 och 7 är udda",
+     "Siffersumman 12 går att dela med 3"
     ],
-    "correctIndex": 1,
-    "explanationSv": "2 är det enda jämna primtalet; alla andra primtal är udda.",
-    "explanationJa": "{偶数|ぐうすう}の{素数|そすう}は2だけです。"
+    "correctIndex": 3,
+    "explanationSv": "Eftersom 3 går jämnt upp i 12, går 3 också jämnt upp i 471.",
+    "explanationJa": "{各位|かくい}の{数字|すうじ}の{和|わ}12が3で{割|わ}り{切|き}れるので、471も3で{割|わ}り{切|き}れます。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Hur vet Kenji att 3 går jämnt upp i 471?",
+    "focus": "detail",
+    "promptSv": "Hur ofta går de två bussarna samtidigt?",
     "options": [
-     "471 är ett primtal",
-     "Siffersumman är 12, och 3 går jämnt upp i 12",
-     "471 är ett jämnt tal",
-     "Talet slutar på 1"
+     "Var 12:e minut",
+     "Var fjärde minut",
+     "Var sjätte minut",
+     "Var 24:e minut"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Siffersumman av 471 är 4 + 7 + 1 = 12. Eftersom 3 går jämnt upp i 12, går 3 också jämnt upp i 471.",
-    "explanationJa": "{各位|かくい}の{数字|すうじ}の{和|わ}12が3で{割|わ}り{切|き}れるからです。"
+    "correctIndex": 0,
+    "explanationSv": "Om en buss går var fjärde minut och en annan var sjätte, går de samtidigt var 12:e minut, eftersom 12 är den minsta gemensamma multipeln av 4 och 6.",
+    "explanationJa": "4と6の{最小公倍数|さいしょうこうばいすう}は12なので、12{分|ふん}ごとに{同時|どうじ}に{出|で}ます。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "usage",
-    "statementSv": "Den gröna och den röda bussen går samtidigt var 12:e minut.",
-    "correct": true,
-    "explanationSv": "Den minsta gemensamma multipeln av 4 och 6 är 12, så bussarna går samtidigt var 12:e minut.",
-    "explanationJa": "4と6の{最小公倍数|さいしょうこうばいすう}は12なので、12{分|ふん}ごとに{同時|どうじ}に{出|で}ます。"
+    "focus": "detail",
+    "statementSv": "Man vet säkert att det finns oändligt många tvillingprimtal.",
+    "correct": false,
+    "explanationSv": "Men ingen vet om det finns oändligt många tvillingprimtal, som 11 och 13.",
+    "explanationJa": "{双子素数|ふたごそすう}が{無限|むげん}にあるかどうかは、まだわかっていません。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "I dag vet man att det finns oändligt många tvillingprimtal.",
-    "correct": false,
-    "explanationSv": "Men ingen vet om det finns oändligt många tvillingprimtal …",
-    "explanationJa": "{双子素数|ふたごそすう}が{無限|むげん}にあるかどうかは、まだわかっていません。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "471 = 3 · 157 och 60 = 2 · 2 · 3 · 5. Den största gemensamma delaren till 12 och 18 är 6, och den minsta gemensamma multipeln av 4 och 6 är 12.",
-    "source": "Uträkning",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Att det finns oändligt många primtal bevisades i Euklides Elementa omkring 300 f.Kr.",
-    "source": "Nationalencyklopedin, uppslaget ”primtal”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Det är fortfarande obevisat att det finns oändligt många tvillingprimtal.",
-    "source": "Encyclopaedia Britannica, ”twin prime conjecture”",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "statementSv": "I topologi räknas en kaffekopp och en munk som samma form.",
+    "correct": true,
+    "explanationSv": "En kaffekopp och en munk har båda ett hål och räknas därför som samma form.",
+    "explanationJa": "どちらも{穴|あな}が{一|ひと}つなので、トポロジーでは{同|おな}じ{形|かたち}とみなされます。"
    }
   ]
  },
  "conversation": {
   "scenarioSv": "Ni pratar om tal och mönster i vardagen.",
   "discussionPoints": [
-   "Har du ett favorittal? Varför tycker du om det?",
-   "När räknar du med klockaritmetik i vardagen, till exempel med tider och veckodagar?",
-   "Hur skulle du dela 24 kakor och 36 mandariner i lika stora grupper?",
-   "Tycker du att olösta problem i matematiken är spännande?"
+   "Vilket tal tycker du om, och varför?",
+   "Kan du hitta på ett problem där man behöver den största gemensamma delaren?",
+   "Var använder du klockaritmetik i vardagen utan att tänka på det?",
+   "Vilka saker hemma har ett hål, som en kaffekopp?"
   ]
  },
  "standard": 2

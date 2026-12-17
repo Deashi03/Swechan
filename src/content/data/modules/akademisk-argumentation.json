@@ -1,62 +1,42 @@
 {
  "id": "m.akademisk-argumentation",
- "contentVersion": 10,
- "updatedAt": "2026-12-13",
- "titleSv": "Akademisk argumentation",
- "titleJa": "{学術的|がくじゅつてき}な{論証|ろんしょう}",
- "descriptionSv": "Du lär dig att argumentera akademiskt: att formulera en tes, stödja den med belägg, ta upp och bemöta motargument och ge en nyanserad bild av en fråga.",
- "descriptionJa": "{学術的|がくじゅつてき}に{議論|ぎろん}する{方法|ほうほう}を{学|まな}びます。{主張|しゅちょう}を{立|た}て、{根拠|こんきょ}で{支|ささ}え、{反論|はんろん}を{取|と}り{上|あ}げて{答|こた}え、{問題|もんだい}を{多面的|ためんてき}に{示|しめ}します。",
+ "contentVersion": 11,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Forskningsfusk och motargument",
+ "titleJa": "{研究不正|けんきゅうふせい}と{反論|はんろん}",
+ "descriptionSv": "Lär dig förstå vilka former av fusk som finns i forskning och hur forskare prövar och svarar på varandras påståenden.",
+ "descriptionJa": "{研究|けんきゅう}にどんな{不正|ふせい}があるか、そして{研究者|けんきゅうしゃ}がお{互|たが}いの{主張|しゅちょう}をどのように{確|たし}かめ、{反論|はんろん}するかを{理解|りかい}できるようになります。",
  "categoryId": "R03-A04-T05",
  "tags": [
-  "utbildning",
+  "studier",
   "forskning",
   "argumentation"
  ],
- "level": "B2",
+ "level": "C1",
  "prerequisites": [
   "m.forskningsetik"
  ],
  "related": [],
- "recommendedOrder": 1647,
+ "recommendedOrder": 1600.5015,
  "words": [
   {
-   "senseId": "s.akademisk.1",
+   "senseId": "s.fabricera.1",
    "active": true
   },
   {
-   "senseId": "s.argument.1",
+   "senseId": "s.förfalska.1",
    "active": true
   },
   {
-   "senseId": "s.argumentera.1",
+   "senseId": "s.forskningsfusk.1",
+   "active": true
+  },
+  {
+   "senseId": "s.intressekonflikt.1",
    "active": true
   },
   {
    "senseId": "s.tes.1",
-   "active": true
-  },
-  {
-   "senseId": "s.påstående.1",
-   "active": true
-  },
-  {
-   "senseId": "s.belägg.1",
-   "active": true
-  },
-  {
-   "senseId": "s.motivera.2",
-   "active": true
-  },
-  {
-   "senseId": "s.resonemang.1",
-   "active": true
-  },
-  {
-   "senseId": "s.logisk.1",
-   "active": true
-  },
-  {
-   "senseId": "s.motargument.1",
    "active": true
   },
   {
@@ -65,14 +45,6 @@
   },
   {
    "senseId": "s.vederlägga.1",
-   "active": false
-  },
-  {
-   "senseId": "s.saklig.1",
-   "active": true
-  },
-  {
-   "senseId": "s.objektiv.1",
    "active": true
   },
   {
@@ -80,100 +52,96 @@
    "active": true
   },
   {
-   "senseId": "s.generalisera.1",
+   "senseId": "s.grundskola.1",
    "active": true
   },
   {
-   "senseId": "s.ifrågasätta.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ståndpunkt.1",
+   "senseId": "s.årskurs.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Ett seminarium om läxor",
+  "titleSv": "När forskning blir fel",
   "paragraphs": [
-   "På ett seminarium ska studenterna öva på att argumentera akademiskt. Läraren Karin delar ut en kort text. Författaren argumenterar för att alla läxor ska tas bort. Hans tes står i första meningen: Läxor hjälper inte eleverna.",
-   "– Vilka argument har han? frågar Karin. Olle svarar att författaren påstår att elever blir stressade av läxor. – Men har han några belägg för det påståendet? frågar Karin. Det har han inte. Han motiverar sin ståndpunkt bara med att hans egna barn inte tycker om läxor.",
-   "Maja tycker att resonemanget inte är logiskt. – Han generaliserar. Bara för att hans barn inte gillar läxor betyder det inte att alla elever blir stressade. Karin håller med. Hon säger att en saklig text ska bygga på studier, inte bara på egna upplevelser. Den ska vara så objektiv som möjligt.",
-   "Sedan tittar de på motargument. Det finns studier som visar att vissa läxor hjälper äldre elever. Författaren bemöter inte de studierna alls. – Om man inte kan vederlägga ett motargument, måste man i alla fall ta upp det, säger Karin.",
-   "Till sist ska studenterna skriva en egen text. Sofia vill ifrågasätta både författaren och de som tycker att läxor alltid är bra. Hon skriver en nyanserad text: läxor kan vara bra för vissa elever och i vissa ämnen, men inte för alla. Karin ger henne beröm."
+   "Forskning bygger på att man kan lita på resultaten. Forskningsfusk är därför mycket allvarligt. Det finns tre vanliga former. Den som fabricerar hittar på uppgifter från början, till exempel svar från deltagare som aldrig har funnits. Den som förfalskar ändrar riktiga uppgifter, till exempel tar bort siffror som inte passar. Den tredje formen är att ta någon annans text och säga att den är ens egen.",
+   "Tänk dig ett exempel. En forskare har en tes: elever i grundskolan lär sig mer om de inte får några läxor. Han säger att han har frågat tusen elever i årskurs 7–9. Senare visar det sig att många av svaren är fabricerade.",
+   "Andra forskare kan bemöta en sådan studie. De läser den noga, gör egna mätningar och jämför resultaten. Om de nya mätningarna visar något helt annat, kan de vederlägga tesen. Då har de visat med belägg att den inte stämmer.",
+   "Ibland är problemet inte forskningsfusk utan en intressekonflikt. Om en forskare får pengar från ett företag som säljer det som hon prövar, kan det påverka hennes arbete, även om hon inte vill det. Därför måste forskare berätta om sådana pengar i sina artiklar.",
+   "En bra forskare är nyanserad. Hon skriver inte att läxor är helt bra eller helt dåliga, utan visar vad som gäller för vilka elever och i vilka ämnen. En nyanserad slutsats är ofta svårare att sälja i en rubrik, men den ligger närmare verkligheten."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad är författarens tes?",
+    "promptSv": "Vad gör den som förfalskar uppgifter?",
     "options": [
-     "Elever borde få fler läxor",
-     "Skolan ska börja senare",
-     "Lärare borde få högre lön",
-     "Läxor hjälper inte eleverna"
+     "Ändrar riktiga uppgifter",
+     "Hittar på svar från början",
+     "Bemöter kritik",
+     "Tar pengar från ett företag"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Hans tes står i första meningen: Läxor hjälper inte eleverna.",
-    "explanationJa": "「{宿題|しゅくだい}は{生徒|せいと}の{役|やく}に{立|た}たない」という{主張|しゅちょう}です。"
+    "correctIndex": 0,
+    "explanationSv": "Den som förfalskar ändrar riktiga uppgifter, till exempel tar bort siffror som inte passar.",
+    "explanationJa": "{改|かい}ざんする{人|ひと}は、たとえば{合|あ}わない{数字|すうじ}を{消|け}すなど、{本当|ほんとう}のデータを{変|か}えます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "usage",
-    "promptSv": "Varför tycker Maja att författaren generaliserar?",
-    "options": [
-     "Han använder för många studier",
-     "Han skriver för långa meningar",
-     "Han håller med Karin",
-     "Han drar en slutsats om alla elever från sina egna barn"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Bara för att hans barn inte gillar läxor betyder det inte att alla elever blir stressade.",
-    "explanationJa": "{自分|じぶん}の{子|こ}どもの{例|れい}から、{生徒|せいと}{全員|ぜんいん}について{結論|けつろん}を{出|だ}しているからです。"
+    "focus": "detail",
+    "statementSv": "Forskaren i texten säger att han har frågat elever i årskurs 7–9.",
+    "correct": true,
+    "explanationSv": "Han säger att han har frågat tusen elever i årskurs 7–9.",
+    "explanationJa": "{研究者|けんきゅうしゃ}は、7〜9{年生|ねんせい}の{生徒|せいと}{千人|せんにん}に{質問|しつもん}したと{言|い}っています。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad saknas i författarens text enligt Karin?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? Forskarna visade med nya mätningar att tesen var fel. De … den.",
     "options": [
-     "En rubrik",
-     "Belägg för påståendet",
-     "Hans egna upplevelser",
-     "En tes"
+     "fabricerade",
+     "förfalskade",
+     "bemötte",
+     "vederlade"
     ],
-    "correctIndex": 1,
-    "explanationSv": "– Men har han några belägg för det påståendet? frågar Karin. Det har han inte.",
-    "explanationJa": "{主張|しゅちょう}の{根拠|こんきょ}がありません。"
+    "correctIndex": 3,
+    "explanationSv": "Om de nya mätningarna visar något helt annat, kan de vederlägga tesen.",
+    "explanationJa": "{新|あたら}しい{測定|そくてい}で{主張|しゅちょう}が{間違|まちが}っていると{示|しめ}すことを「vederlägga（{論破|ろんぱ}する）」と{言|い}います。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Författaren bemöter studierna som visar att läxor kan hjälpa.",
+    "focus": "inference",
+    "statementSv": "En intressekonflikt betyder alltid att det är forskningsfusk.",
     "correct": false,
-    "explanationSv": "Författaren bemöter inte de studierna alls.",
-    "explanationJa": "{著者|ちょしゃ}はそれらの{研究|けんきゅう}にまったく{答|こた}えていません。"
+    "explanationSv": "Ibland är problemet inte forskningsfusk utan en intressekonflikt.",
+    "explanationJa": "{利益相反|りえきそうはん}は{不正|ふせい}と{同|おな}じではありません。{研究|けんきゅう}に{影響|えいきょう}するおそれがある{状態|じょうたい}です。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Sofias text visar att frågan om läxor har flera sidor.",
-    "correct": true,
-    "explanationSv": "Hon skriver en nyanserad text: läxor kan vara bra för vissa elever och i vissa ämnen, men inte för alla.",
-    "explanationJa": "{多面的|ためんてき}な{文章|ぶんしょう}を{書|か}きました。"
+    "promptSv": "Varför är en nyanserad slutsats svårare att sälja i en rubrik?",
+    "options": [
+     "Den bygger på fabricerade svar",
+     "Den säger inte att något är helt bra eller helt dåligt",
+     "Den gäller bara några få elever",
+     "Den handlar bara om grundskolan"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Hon skriver inte att läxor är helt bra eller helt dåliga, utan visar vad som gäller för vilka elever och i vilka ämnen.",
+    "explanationJa": "{多面的|ためんてき}な{結論|けつろん}は「{完全|かんぜん}によい」「{完全|かんぜん}に{悪|わる}い」と{言|い}い{切|き}らないので、{短|みじか}い{見出|みだ}しにしにくいのです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni övar på att argumentera akademiskt.",
+  "scenarioSv": "Ni diskuterar fusk i forskning och hur man svarar på andras argument.",
   "discussionPoints": [
-   "Välj en tes om skolan och ge två argument för den.",
-   "Vilket är det starkaste motargumentet mot din tes? Hur bemöter du det?",
-   "Är det lätt eller svårt att vara objektiv? Varför?",
-   "Hur argumenterar man i skolan och på universitetet i ditt hemland?"
+   "Varför tror du att en forskare kan välja att fabricera resultat?",
+   "Hur kan man som läsare se om en studie har en intressekonflikt?",
+   "Vilken tes skulle du vilja driva i en text om skolan?",
+   "Är det svårt att vara nyanserad när man diskuterar något man bryr sig om?"
   ]
  },
  "standard": 2

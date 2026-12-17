@@ -1,38 +1,29 @@
 {
  "id": "m.hoghastighetstag",
- "contentVersion": 8,
- "updatedAt": "2026-12-13",
- "titleSv": "Höghastighetståg",
- "titleJa": "{高速列車|こうそくれっしゃ}",
- "descriptionSv": "Du lär dig att beskriva höghastighetståg och varför de ser ut som de gör, och att följa en diskussion om att bygga nya snabba järnvägar.",
- "descriptionJa": "{高速列車|こうそくれっしゃ}と、それがなぜあのような{形|かたち}をしているのかを{説明|せつめい}できるようになります。{新|あたら}しい{高速鉄道|こうそくてつどう}を{造|つく}るかどうかという{議論|ぎろん}も{理解|りかい}できるようになります。",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Snabbtåg eller flyg?",
+ "titleJa": "{高速列車|こうそくれっしゃ}か{飛行機|ひこうき}か",
+ "descriptionSv": "Lär dig jämföra snabba tåg och flygplan: form, fart, ljud och vinter, och vilket som sparar mest tid.",
+ "descriptionJa": "{高速列車|こうそくれっしゃ}と{飛行機|ひこうき}を、{形|かたち}、{速|はや}さ、{音|おと}、{冬|ふゆ}の{対策|たいさく}、そしてどちらが{時間|じかん}を{節約|せつやく}できるかという{点|てん}で{比|くら}べられるようになります。",
  "categoryId": "R07-A06-T03",
  "tags": [
-  "järnväg",
-  "fordon",
-  "resor"
+  "teknik",
+  "transport"
  ],
  "level": "B2",
  "prerequisites": [
-  "m.jarnvagsunderhall"
+  "m.tagtrafikledning"
  ],
  "related": [],
- "recommendedOrder": 4237,
+ "recommendedOrder": 4210.6297,
  "words": [
   {
-   "senseId": "s.höghastighetståg.1",
+   "senseId": "s.avisning.1",
    "active": true
   },
   {
    "senseId": "s.höghastighetsbana.1",
-   "active": true
-  },
-  {
-   "senseId": "s.snabbtåg.1",
-   "active": true
-  },
-  {
-   "senseId": "s.platsbiljett.1",
    "active": true
   },
   {
@@ -44,19 +35,7 @@
    "active": true
   },
   {
-   "senseId": "s.luftmotstånd.1",
-   "active": false
-  },
-  {
    "senseId": "s.tryckvåg.1",
-   "active": true
-  },
-  {
-   "senseId": "s.tunnel.1",
-   "active": true
-  },
-  {
-   "senseId": "s.accelerera.1",
    "active": true
   },
   {
@@ -64,126 +43,112 @@
    "active": true
   },
   {
-   "senseId": "s.kilometer-i-timmen.1",
-   "active": false
-  },
-  {
-   "senseId": "s.viadukt.1",
-   "active": false
-  },
-  {
    "senseId": "s.bullerskydd.1",
-   "active": true
-  },
-  {
-   "senseId": "s.restid.1",
-   "active": true
-  },
-  {
-   "senseId": "s.pendla.1",
    "active": true
   },
   {
    "senseId": "s.tidsvinst.1",
    "active": true
+  },
+  {
+   "senseId": "s.vinge.2",
+   "active": true
+  },
+  {
+   "senseId": "s.flygkropp.1",
+   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Med höghastighetståg i Japan",
+  "titleSv": "Snabbt tåg eller flygplan?",
   "paragraphs": [
-   "Aiko och Erik hälsar på Aikos familj i Japan. De ska åka från Tokyo till Kyoto med det japanska höghastighetståget. Erik har köpt platsbiljetter på nätet.",
-   "Tåget har en lång och spetsig nos. – Formen är aerodynamisk, förklarar Aiko. Den minskar luftmotståndet. Den minskar också tryckvågen när tåget kör in i en tunnel. Annars kan det bli ett högt ljud när tåget kommer ut på andra sidan.",
-   "Tåget accelererar snabbt och når snart sin topphastighet, nästan 300 kilometer i timmen. Höghastighetsbanan går rakt fram över viadukter och genom tunnlar. På många ställen finns det bullerskydd, så att de som bor nära banan inte störs så mycket.",
-   "Restiden mellan Tokyo och Kyoto är lite mer än två timmar. Erik blir förvånad när Aiko berättar att en del japaner pendlar långa sträckor med höghastighetståg varje dag.",
-   "Erik berättar att man diskuterar höghastighetståg i Sverige också. Där kör snabbtågen i högst 200 kilometer i timmen. – Med en höghastighetsbana skulle tidsvinsten bli stor, säger han. Men den kostar mycket pengar, och det tar många år att bygga den."
+   "Japan öppnade världens första höghastighetsbana mellan Tokyo och Osaka redan 1964. I dag kör de snabbaste tågen där i nästan 300 kilometer i timmen. Många resenärer väljer tåget i stället för flyget, trots att flygplanet har en betydligt högre topphastighet.",
+   "Ett snabbt tåg och ett flygplan har mycket gemensamt. Båda har en aerodynamisk form med en lång, spetsig nos, så att luften lätt kommer förbi. Flygplanet har en lång flygkropp där passagerarna sitter, och vingarna håller det uppe i luften. Tåget behöver inga vingar, men det måste vara lika slätt för att inte dra onödigt mycket energi.",
+   "Nosen fyller också en annan funktion. När ett tåg kör in i en tunnel i hög hastighet bildas en tryckvåg, och vid tunnelns andra ände kan det höras en hög knall. En lång nos gör att trycket byggs upp långsammare. Längs banan bygger man dessutom bullerskydd där människor bor nära spåret.",
+   "På vintern har både tåg och flyg samma problem: is. Ett flygplan kan inte lyfta med is på vingarna, så det får avisning med varm vätska innan det startar. Tåg kör ibland in i en varm hall så att isen under vagnarna smälter.",
+   "Vad är då den verkliga tidsvinsten? Flyget är snabbare i luften, men man måste åka ut till flygplatsen och vara där i god tid. Tåget går från centrum till centrum. På resor upp till ungefär tre timmar med tåg är det därför ofta tåget som vinner."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vart ska Aiko och Erik åka?",
+    "promptSv": "När öppnade Japan sin första höghastighetsbana?",
     "options": [
-     "Från Kyoto till Osaka",
-     "Från Stockholm till Göteborg",
-     "Från Tokyo till Kyoto",
-     "Från Tokyo till Osaka"
+     "1946",
+     "1994",
+     "1964",
+     "2004"
     ],
     "correctIndex": 2,
-    "explanationSv": "De ska åka från Tokyo till Kyoto med höghastighetståg.",
-    "explanationJa": "{東京|とうきょう}から{京都|きょうと}まで{行|い}きます。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför har tåget en lång och spetsig nos?",
-    "options": [
-     "Den gör att tåget kan bära mer bagage",
-     "Den skyddar föraren mot regn",
-     "Den gör att tåget kan byta spår",
-     "Den minskar luftmotståndet och tryckvågen i tunnlar"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Aiko säger att formen minskar luftmotståndet och tryckvågen i tunnlar.",
-    "explanationJa": "{空気抵抗|くうきていこう}とトンネルの{圧力波|あつりょくは}を{小|ちい}さくするためです。"
+    "explanationSv": "Japan öppnade världens första höghastighetsbana mellan Tokyo och Osaka redan 1964.",
+    "explanationJa": "{日本|にほん}は1964{年|ねん}に、{東京|とうきょう}と{大阪|おおさか}の{間|あいだ}に{世界初|せかいはつ}の{高速鉄道|こうそくてつどう}を{開業|かいぎょう}しました。"
    },
    {
     "kind": "truefalse",
-    "id": "q3",
+    "id": "q2",
     "focus": "detail",
-    "statementSv": "Tågets topphastighet är nästan 300 kilometer i timmen.",
-    "correct": true,
-    "explanationSv": "Texten säger att tåget når sin topphastighet, nästan 300 kilometer i timmen.",
-    "explanationJa": "{最高速度|さいこうそくど}は{時速|じそく}300キロ{近|ちか}くです。"
+    "statementSv": "Ett flygplan kan lyfta även om det har is på vingarna.",
+    "correct": false,
+    "explanationSv": "Ett flygplan kan inte lyfta med is på vingarna, så det får avisning med varm vätska innan det startar.",
+    "explanationJa": "{飛行機|ひこうき}は{翼|つばさ}に{氷|こおり}がついたままでは{離陸|りりく}できないので、{出発前|しゅっぱつまえ}に{温|あたた}かい{液体|えきたい}で{除氷|じょひょう}します。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Vad kallas delen av flygplanet där passagerarna sitter?",
+    "options": [
+     "Flygkroppen",
+     "Nosen",
+     "Vingen",
+     "Bullerskyddet"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Flygplanet har en lång flygkropp där passagerarna sitter, och vingarna håller det uppe i luften.",
+    "explanationJa": "{飛行機|ひこうき}には{乗客|じょうきゃく}が{座|すわ}る{長|なが}い{胴体|どうたい}があり、{翼|つばさ}が{飛行機|ひこうき}を{空|そら}に{浮|う}かせています。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "usage",
-    "promptSv": "Vad är bullerskydden till för?",
+    "focus": "inference",
+    "promptSv": "Varför har snabba tåg en lång nos?",
     "options": [
-     "De stoppar snö från att komma in på spåret",
-     "De visar vägen till stationen",
-     "De gör att de som bor nära banan inte störs så mycket",
-     "De gör att tåget kan köra fortare"
+     "Den gör tåget tyngre",
+     "Den behövs för avisning",
+     "Den minskar luftmotståndet och dämpar tryckvågen i tunnlar",
+     "Passagerarna sitter i den"
     ],
     "correctIndex": 2,
-    "explanationSv": "Bullerskydden finns för att de som bor nära banan inte ska störas så mycket.",
-    "explanationJa": "{近|ちか}くに{住|す}む{人|ひと}が{音|おと}に{悩|なや}まされないようにするためです。"
+    "explanationSv": "En lång nos gör att trycket byggs upp långsammare.",
+    "explanationJa": "{長|なが}い{先頭部|せんとうぶ}によって、{圧力|あつりょく}がゆっくり{高|たか}まります。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "I Sverige finns redan tåg som kör i 300 kilometer i timmen.",
-    "correct": false,
-    "explanationSv": "Erik säger att snabbtågen i Sverige kör i högst 200 kilometer i timmen.",
-    "explanationJa": "スウェーデンの{特急列車|とっきゅうれっしゃ}は{最高|さいこう}で{時速|じそく}200キロです。"
+    "statementSv": "Enligt texten är tidsvinsten med flyg mindre än man tror på korta resor.",
+    "correct": true,
+    "explanationSv": "Flyget är snabbare i luften, men man måste åka ut till flygplatsen och vara där i god tid.",
+    "explanationJa": "{飛行機|ひこうき}は{空|そら}の{上|うえ}では{速|はや}いですが、{空港|くうこう}まで{行|い}って、{早|はや}めに{着|つ}いていなければなりません。"
    }
   ],
   "factSources": [
    {
-    "text": "Den första höghastighetsbanan i Japan, mellan Tokyo och Osaka, öppnade 1964.",
-    "source": "Nationalencyklopedin, uppslaget ”Shinkansen”",
-    "checked": "2026-11-23",
+    "text": "Japans första höghastighetsbana, Tokaido Shinkansen mellan Tokyo och Osaka, öppnade 1964.",
+    "source": "JR Central",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
-   },
-   {
-    "text": "Snabbtågen i Sverige kör i högst 200 kilometer i timmen.",
-    "source": "Trafikverket, Järnvägsnätsbeskrivningen",
-    "checked": "2026-11-23",
-    "recheck": "årligen"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om snabba tåg och om höghastighetsbanor i Japan och Sverige.",
+  "scenarioSv": "Ni ska resa till en stad som ligger tre timmar bort med tåg och planerar resan.",
   "discussionPoints": [
-   "Har du åkt Shinkansen eller något annat höghastighetståg? Hur var det?",
-   "Skulle du hellre ta höghastighetståg eller flyg mellan två storstäder? Varför?",
-   "Tycker du att Sverige borde bygga höghastighetsbanor, trots att de kostar mycket?",
-   "Hur lång restid tycker du är okej för att pendla till jobbet?"
+   "Tar du hellre tåget eller flyget på en sådan resa? Varför?",
+   "Har du åkt med ett mycket snabbt tåg någon gång?",
+   "Tycker du att Sverige borde bygga nya banor för snabba tåg?",
+   "Hur viktig är tidsvinsten för dig när du väljer hur du ska resa?"
   ]
  },
  "standard": 2

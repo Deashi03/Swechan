@@ -1,45 +1,29 @@
 {
  "id": "m.vektorer",
- "contentVersion": 9,
- "updatedAt": "2026-12-13",
+ "contentVersion": 10,
+ "updatedAt": "2026-12-17",
  "titleSv": "Vektorer",
  "titleJa": "ベクトル",
- "descriptionSv": "Lär dig vad en vektor är, hur man beskriver den med riktning, belopp och komponenter, och hur man adderar vektorer, till exempel när vind påverkar hur något rör sig.",
- "descriptionJa": "ベクトルとは{何|なに}か、{向|む}き・{大|おお}きさ・{成分|せいぶん}でどう{表|あらわ}すか、そして{風|かぜ}がものの{動|うご}きに{影響|えいきょう}するときのように、ベクトルをどう{足|た}すかを{学|まな}びます。",
+ "descriptionSv": "Lär dig beskriva storheter som har både storlek och riktning, räkna med dem och använda dem för att beskriva hur något flyttas.",
+ "descriptionJa": "{大|おお}きさと{向|む}きをもつ{量|りょう}を{説明|せつめい}し、それを{使|つか}って{計算|けいさん}したり、ものの{移動|いどう}を{表|あらわ}したりできるようになります。",
  "categoryId": "R06-A02-T03",
  "tags": [
   "matematik",
-  "linjär algebra"
+  "geometri"
  ],
  "level": "B2",
  "prerequisites": [
-  "m.modellering-av-forandring"
+  "m.differentialekvationer"
  ],
  "related": [],
- "recommendedOrder": 3231,
+ "recommendedOrder": 3210.5068,
  "words": [
   {
    "senseId": "s.vektor.1",
    "active": true
   },
   {
-   "senseId": "s.skalär.1",
-   "active": false
-  },
-  {
-   "senseId": "s.pil.2",
-   "active": true
-  },
-  {
-   "senseId": "s.riktning.1",
-   "active": true
-  },
-  {
    "senseId": "s.belopp.2",
-   "active": true
-  },
-  {
-   "senseId": "s.hastighet.1",
    "active": true
   },
   {
@@ -51,138 +35,112 @@
    "active": true
   },
   {
-   "senseId": "s.startpunkt.1",
-   "active": true
-  },
-  {
-   "senseId": "s.spets.2",
-   "active": true
-  },
-  {
    "senseId": "s.nollvektor.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.enhetsvektor.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.motsatt.1",
    "active": true
   },
   {
-   "senseId": "s.parallell.1",
-   "active": false
-  },
-  {
-   "senseId": "s.koordinat.1",
-   "active": true
-  },
-  {
    "senseId": "s.förskjutning.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.vindriktning.1",
    "active": true
+  },
+  {
+   "senseId": "s.matris.1",
+   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Ett spel med pilar",
+  "titleSv": "Pilar med storlek och riktning",
   "paragraphs": [
-   "Sara studerar matematik och gör ett litet spel på fritiden. I spelet flyger en drönare över en stad. Varje sekund flyttas drönaren enligt en vektor. En vektor är som en pil: den har en riktning och en längd.",
-   "Sara ritar vektorerna i ett koordinatsystem. Varje pil har en startpunkt och en spets. Vektorn (3, 4) har komponenterna 3 och 4. Pilens belopp, alltså längden, är 5. Det betyder att drönaren har hastigheten 5 rutor per sekund.",
-   "Men i spelet blåser det också. Vindriktningen ändras hela tiden. När vinden kommer från höger adderar Sara vindens vektor (−1, 0) till drönarens vektor. Då blir förskjutningen varje sekund (2, 4) i stället för (3, 4).",
-   "Om vinden är lika stark som drönaren och blåser i motsatt riktning, står drönaren helt still. Summan av de två vektorerna blir då nollvektorn. Två vektorer som pekar åt samma håll, eller rakt åt motsatt håll, kallas parallella.",
-   "Temperaturen i staden visas också i spelet, men den är ingen pil. Den är en skalär, ett vanligt tal utan riktning. – Matte är roligare när man ser det röra sig, säger Sara. Nästa vecka vill hon lära sig mer om enhetsvektorer och koordinater i tre dimensioner."
+   "Vissa storheter kan man beskriva med ett enda tal, till exempel temperatur. Andra behöver både en storlek och en riktning. Ett flygplan som flyger 200 meter per sekund mot norr har en hastighet som är en vektor. Man ritar en vektor som en pil.",
+   "I ett koordinatsystem skriver man en vektor med två komponenter. Vektorn (3, 4) går 3 steg åt sidan och 4 steg uppåt. Dess belopp, alltså pilens längd, är 5, enligt Pythagoras sats. En vektor med beloppet 1 kallas en enhetsvektor. Vektorerna (1, 0) och (0, 1) är enhetsvektorer längs axlarna.",
+   "Man adderar vektorer komponent för komponent: (3, 4) + (−1, 0) = (2, 4). Om vinden blåser från öster ändras alltså flygplanets väg. Därför är vindriktningen viktig när man räknar ut en resa. Om två vektorer är lika långa men har motsatt riktning blir summan nollvektorn, (0, 0).",
+   "En vektor kan också beskriva en förskjutning. Vektorn (4, 0) flyttar en figur fyra rutor åt höger, utan att vrida den eller ändra dess storlek.",
+   "När man har många vektorer på en gång kan man ställa upp talen i en matris, en tabell med rader och kolumner. Matriser används till exempel i datorer för att flytta och vrida bilder på en skärm."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad har en vektor enligt texten?",
+    "promptSv": "Vad behöver en vektor, enligt texten?",
     "options": [
-     "Bara ett tal",
-     "Bara en färg",
-     "En startpunkt men ingen spets",
-     "En riktning och en längd"
+     "En storlek och en riktning",
+     "Bara en storlek",
+     "Bara en riktning",
+     "Rader och kolumner"
     ],
-    "correctIndex": 3,
-    "explanationSv": "En vektor är som en pil: den har en riktning och en längd.",
-    "explanationJa": "ベクトルには{方向|ほうこう}と{長|なが}さがあります。"
+    "correctIndex": 0,
+    "explanationSv": "Andra behöver både en storlek och en riktning.",
+    "explanationJa": "ベクトルには{大|おお}きさと{向|む}きの{両方|りょうほう}が{必要|ひつよう}です。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Hur lång är vektorn (3, 4)?",
+    "promptSv": "Hur långt är beloppet av vektorn (3, 4)?",
     "options": [
      "3",
-     "5",
      "4",
+     "5",
      "7"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Pilens belopp, alltså längden, är 5.",
-    "explanationJa": "ベクトル(3, 4)の{大|おお}きさは5です。"
+    "correctIndex": 2,
+    "explanationSv": "Dess belopp, alltså pilens längd, är 5, enligt Pythagoras sats.",
+    "explanationJa": "ピタゴラスの{定理|ていり}により、ベクトル(3, 4)の{大|おお}きさは5です。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför blir förskjutningen (2, 4) i stället för (3, 4)?",
-    "options": [
-     "Sara adderar vindens vektor",
-     "Drönaren blir tyngre",
-     "Spelet blir långsammare",
-     "Temperaturen ändras"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "När vinden kommer från höger adderar Sara vindens vektor (−1, 0) till drönarens vektor.",
-    "explanationJa": "{風|かぜ}のベクトル(−1, 0)を{足|た}すからです。"
+    "focus": "usage",
+    "statementSv": "Vektorn (0, 1) är en enhetsvektor.",
+    "correct": true,
+    "explanationSv": "Vektorerna (1, 0) och (0, 1) är enhetsvektorer längs axlarna.",
+    "explanationJa": "(0, 1) は{長|なが}さが1なので{単位|たんい}ベクトルです。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "inference",
-    "statementSv": "Om vinden är lika stark och blåser i motsatt riktning, rör sig drönaren snabbare.",
+    "statementSv": "Två lika långa vektorer med motsatt riktning ger en lång vektor tillsammans.",
     "correct": false,
-    "explanationSv": "… står drönaren helt still.",
-    "explanationJa": "ドローンはまったく{動|うご}かなくなります。"
+    "explanationSv": "Om två vektorer är lika långa men har motsatt riktning blir summan nollvektorn, (0, 0).",
+    "explanationJa": "{同|おな}じ{長|なが}さで{逆向|ぎゃくむ}きのベクトルを{足|た}すと、ゼロベクトルになります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "usage",
-    "statementSv": "Temperaturen är en skalär eftersom den inte har någon riktning.",
-    "correct": true,
-    "explanationSv": "Den är en skalär, ett vanligt tal utan riktning.",
-    "explanationJa": "{気温|きおん}には{向|む}きがないので、スカラーです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Vektorn (3, 4) har längden 5 (3² + 4² = 5²), och (3, 4) + (−1, 0) = (2, 4).",
-    "source": "Kontrollräkning (ren matematik, Pythagoras sats)",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "En vektor har både storlek och riktning, medan en skalär bara har storlek.",
-    "source": "Nationalencyklopedin, uppslagen ”vektor” och ”skalär”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "focus": "detail",
+    "promptSv": "Vad gör förskjutningen (4, 0)?",
+    "options": [
+     "Vrider en figur",
+     "Flyttar en figur fyra rutor åt höger",
+     "Gör en figur fyra gånger större",
+     "Flyttar en figur fyra rutor uppåt"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Vektorn (4, 0) flyttar en figur fyra rutor åt höger, utan att vrida den eller ändra dess storlek.",
+    "explanationJa": "(4, 0) は{図形|ずけい}を{右|みぎ}へ4マス{動|うご}かします。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om saker i vardagen som har både storlek och riktning.",
+  "scenarioSv": "Ni pratar om saker som har både storlek och riktning.",
   "discussionPoints": [
-   "Vilka saker i vardagen kan man beskriva med en vektor?",
-   "Är temperatur, vikt och pris skalärer eller vektorer?",
-   "Hur ser man vindriktningen på en väderkarta?",
-   "Hur skulle du förklara vad en vektor är för ett barn?"
+   "Vilka saker i vardagen har en riktning, och vilka har det inte?",
+   "Hur påverkar vindriktningen dig när du cyklar eller går?",
+   "Hur skulle du beskriva vägen från ditt hem till skolan med några vektorer?",
+   "Var tror du att datorer använder matriser?"
   ]
  },
  "standard": 2

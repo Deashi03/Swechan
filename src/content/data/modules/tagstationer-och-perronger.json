@@ -1,27 +1,24 @@
 {
  "id": "m.tagstationer-och-perronger",
- "contentVersion": 5,
- "updatedAt": "2026-12-03",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-17",
  "titleSv": "Tågstationer och perronger",
  "titleJa": "{駅|えき}とホーム",
- "descriptionSv": "Lär dig hitta rätt på en tågstation: var man väntar, var tåget går från, vad tavlorna och utropen säger och hur man gör när spåret ändras.",
- "descriptionJa": "{駅|えき}で{迷|まよ}わないための{言葉|ことば}を{学|まな}びます。どこで{待|ま}つか、{列車|れっしゃ}がどこから{出|で}るか、{掲示板|けいじばん}やアナウンスが{何|なに}を{伝|つた}えているか、{番線|ばんせん}が{変|か}わったときにどうするかが{分|わ}かるようになります。",
+ "descriptionSv": "Lär dig hitta rätt på en järnvägsstation och förstå meddelanden om spår och förseningar.",
+ "descriptionJa": "{駅|えき}で{迷|まよ}わずに{移動|いどう}し、{番線|ばんせん}や{遅|おく}れについての{案内|あんない}が{分|わ}かるようになります。",
  "categoryId": "R01-A06-T05",
  "tags": [
-  "resor",
+  "vardag",
+  "resa",
   "tåg"
  ],
- "level": "A2",
+ "level": "B1",
  "prerequisites": [
-  "m.vaglag-och-sakerhet"
+  "m.in-och-utcheckning"
  ],
  "related": [],
- "recommendedOrder": 641,
+ "recommendedOrder": 600.7048000000001,
  "words": [
-  {
-   "senseId": "s.järnväg.1",
-   "active": true
-  },
   {
    "senseId": "s.järnvägsstation.1",
    "active": true
@@ -43,10 +40,6 @@
    "active": true
   },
   {
-   "senseId": "s.perrong.1",
-   "active": true
-  },
-  {
    "senseId": "s.plattform.1",
    "active": true
   },
@@ -65,111 +58,90 @@
   {
    "senseId": "s.ankommande.1",
    "active": true
-  },
-  {
-   "senseId": "s.avgående.1",
-   "active": true
-  },
-  {
-   "senseId": "s.säkerhetslinje.1",
-   "active": true
-  },
-  {
-   "senseId": "s.tågtrafik.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "På Centralstationen",
+  "titleSv": "En lång dag på stationen",
   "paragraphs": [
-   "Yui ska åka tåg från Stockholm till Göteborg. Hon kommer till Centralstationen en halvtimme innan tåget går. Järnvägen mellan städerna är mer än 150 år gammal.",
-   "Stationsbyggnaden är stor och gammal. Det finns en väntsal, affärer och en stor tavla med avgående och ankommande tåg.",
-   "Enligt biljetten går tåget från spår 12. Yui går ner till perrongen. Där är det kallt, så hon går tillbaka till väntsalen.",
-   "Plötsligt hör hon ett utrop: ”Spårändring! Tåget till Göteborg går från spår 15.” Yui skyndar sig till rätt plattform.",
-   "Sedan kommer ett nytt utrop: ”På grund av spårspring är tågtrafiken försenad.” Det tar tio minuter.",
-   "När tåget kommer står alla bakom säkerhetslinjen. I Göteborg kommer Yui fram till ett stort resecentrum, där järnvägsstationen och bussarna finns tillsammans. Där tar hon bussen vidare."
+   "Kenji ska åka från Västerås till Göteborg och hälsa på en vän. Han tar bussen till resecentrum, där både tåg och bussar stannar. Den gamla stationsbyggnaden av rött tegel står kvar bredvid, men i dag finns det ett kafé i den.",
+   "Tåget går till Stockholm först, där Kenji ska byta. På centralstationen tittar han på den stora tavlan. Hans tåg till Göteborg ska gå från spår 14. Han går ner till plattformen och väntar.",
+   "Men tio minuter före avgång hör han i högtalaren: – Det är spårändring för tåget till Göteborg. Tåget avgår nu från spår 11. Kenji och många andra resenärer skyndar sig till det andra spåret.",
+   "Där kommer nästa meddelande: – Tåget är försenat på grund av spårspring söder om Stockholm. Det är alltså människor som går på spåren, och då måste alla tåg stå still.",
+   "Kenji går upp till väntsalen. Där är det varmt, och han köper en kaffe. På skärmen ser han alla ankommande tåg. Efter fyrtio minuter kommer hans tåg. – En vanlig dag på en svensk järnvägsstation, skrattar en kvinna bredvid honom."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vart ska Yui åka?",
+    "promptSv": "Vad finns i den gamla stationsbyggnaden i dag?",
     "options": [
-     "Till Göteborg",
-     "Till Malmö",
-     "Till Umeå",
-     "Till Kyoto"
+     "En väntsal",
+     "Ett kafé",
+     "En biljettautomat",
+     "Ett hotell"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Yui ska åka tåg från Stockholm till Göteborg.",
-    "explanationJa": "ヨーテボリです。"
+    "correctIndex": 1,
+    "explanationSv": "Den gamla stationsbyggnaden av rött tegel står kvar bredvid, men i dag finns det ett kafé i den.",
+    "explanationJa": "{古|ふる}い{駅舎|えきしゃ}には、{今|いま}はカフェが{入|はい}っています。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Från vilket spår går tåget till slut?",
+    "focus": "usage",
+    "promptSv": "Vad är ett resecentrum?",
     "options": [
-     "12",
-     "2",
-     "4",
-     "15"
+     "Ett rum där man väntar",
+     "En plats där tåg och bussar möts",
+     "En butik för biljetter",
+     "Ett spår för snabba tåg"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Tåget till Göteborg går från spår 15.",
-    "explanationJa": "15{番線|ばんせん}です。"
+    "correctIndex": 1,
+    "explanationSv": "Han tar bussen till resecentrum, där både tåg och bussar stannar.",
+    "explanationJa": "「resecentrum」は{電車|でんしゃ}やバスが{集|あつ}まり、{乗|の}り{換|か}えやすい{場所|ばしょ}です。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "Yui väntar hela tiden på perrongen.",
+    "statementSv": "Kenjis tåg går till sist från spår 14.",
     "correct": false,
-    "explanationSv": "Där är det kallt, så hon går tillbaka till väntsalen.",
-    "explanationJa": "{待合室|まちあいしつ}に{戻|もど}ります。"
+    "explanationSv": "Tåget avgår nu från spår 11.",
+    "explanationJa": "{番線|ばんせん}{変更|へんこう}があって、11{番線|ばんせん}から{出発|しゅっぱつ}します。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "cause",
-    "promptSv": "Varför blir tåget försenat?",
+    "focus": "inference",
+    "promptSv": "Varför står tågen still?",
     "options": [
-     "Signalfel",
-     "Snö",
-     "Spårarbete",
-     "Spårspring"
+     "Människor går på spåren.",
+     "Det snöar mycket.",
+     "Föraren är sjuk.",
+     "Det är spårändring."
     ],
-    "correctIndex": 3,
-    "explanationSv": "På grund av spårspring är tågtrafiken försenad.",
-    "explanationJa": "{線路|せんろ}への{立|た}ち{入|い}りのためです。"
+    "correctIndex": 0,
+    "explanationSv": "Det är alltså människor som går på spåren, och då måste alla tåg stå still.",
+    "explanationJa": "{線路|せんろ}に{人|ひと}が{立|た}ち{入|い}ったので、すべての{電車|でんしゃ}が{止|と}まっています。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "I Göteborg kan Yui byta till buss på samma ställe.",
+    "statementSv": "Kvinnan menar att förseningar är vanliga på svenska stationer.",
     "correct": true,
-    "explanationSv": "… ett stort resecentrum, där järnvägsstationen och bussarna finns tillsammans.",
-    "explanationJa": "{同|おな}じ{場所|ばしょ}で{乗|の}り{換|か}えられます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Västra stambanan mellan Stockholm och Göteborg blev klar 1862.",
-    "source": "Nationalencyklopedin, uppslagsordet ”Västra stambanan”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "explanationSv": "– En vanlig dag på en svensk järnvägsstation, skrattar en kvinna bredvid honom.",
+    "explanationJa": "「スウェーデンの{駅|えき}のよくある{一日|いちにち}」と{言|い}って、{遅|おく}れはよくあることだと{笑|わら}っています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om tågstationer: hur de ser ut och vad man gör där.",
+  "scenarioSv": "Ni pratar om att resa med tåg.",
   "discussionPoints": [
-   "Hur ser den största stationen där du bor ut?",
-   "Vad gör du medan du väntar på tåget?",
-   "Har du varit med om en spårändring?",
-   "Finns det säkerhetslinjer på perrongerna i Japan?"
+   "Hur ofta åker du tåg? Vart brukar du åka?",
+   "Vad gör du när tåget är försenat?",
+   "Hur ser järnvägsstationen ut i staden där du bor?",
+   "Vad är skillnaden mellan tåg i Japan och i Sverige?"
   ]
  },
  "standard": 2

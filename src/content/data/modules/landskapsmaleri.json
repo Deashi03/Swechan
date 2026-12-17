@@ -1,23 +1,23 @@
 {
  "id": "m.landskapsmaleri",
- "contentVersion": 5,
- "updatedAt": "2026-12-03",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-17",
  "titleSv": "Landskapsmåleri",
  "titleJa": "{風景画|ふうけいが}",
- "descriptionSv": "Att måla landskap utomhus: hur man bygger upp en bild av en utsikt, hur ljus, väder och årstid påverkar det man ser, och hur man beskriver känslan i ett landskap, med exempel från fjällen och från svenska landskapsmålare.",
- "descriptionJa": "{屋外|おくがい}で{風景画|ふうけいが}を{描|か}く：{景色|けしき}の{絵|え}の{組|く}み{立|た}て{方|かた}、{光|ひかり}や{天気|てんき}、{季節|きせつ}が{見|み}えるものにどう{影響|えいきょう}するか、そして{風景|ふうけい}から{受|う}ける{気分|きぶん}の{言|い}い{表|あらわ}し{方|かた}を、{山|やま}の{例|れい}やスウェーデンの{風景画家|ふうけいがか}とともに{学|まな}びます。",
+ "descriptionSv": "Lär dig prata om att måla landskap utomhus: hur ljus och väder påverkar det man ser, och hur man beskriver känslan i ett landskap.",
+ "descriptionJa": "{屋外|おくがい}で{風景画|ふうけいが}を{描|か}くことについて{話|はな}せるようになります。{光|ひかり}や{天気|てんき}が{見|み}えるものにどう{影響|えいきょう}するか、{風景|ふうけい}から{受|う}ける{気分|きぶん}をどう{言|い}い{表|あらわ}すかを{学|まな}びます。",
  "categoryId": "R08-A03-T02",
  "tags": [
-  "konst",
-  "måleri",
-  "natur"
+  "vardag",
+  "fritid",
+  "konst"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
-  "m.portrattmaleri"
+  "m.stenhuggeri"
  ],
  "related": [],
- "recommendedOrder": 4526,
+ "recommendedOrder": 4510.705199999999,
  "words": [
   {
    "senseId": "s.landskap.3",
@@ -36,14 +36,6 @@
    "active": true
   },
   {
-   "senseId": "s.horisont.1",
-   "active": true
-  },
-  {
-   "senseId": "s.fjäll.1",
-   "active": true
-  },
-  {
    "senseId": "s.ödslig.1",
    "active": true
   },
@@ -52,31 +44,19 @@
    "active": true
   },
   {
-   "senseId": "s.dimma.1",
-   "active": true
-  },
-  {
-   "senseId": "s.skymning.1",
-   "active": true
-  },
-  {
    "senseId": "s.spegling.1",
    "active": true
   },
   {
    "senseId": "s.idyllisk.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.stämningsfull.1",
    "active": true
   },
   {
-   "senseId": "s.nationalromantik.1",
-   "active": false
-  },
-  {
-   "senseId": "s.skärgård.1",
+   "senseId": "s.grodperspektiv.1",
    "active": true
   }
  ],
@@ -84,7 +64,7 @@
   "titleSv": "Kenji målar fjällen",
   "paragraphs": [
    "Kenji brukar fotografera fjällen, men i somras ville han prova något annat. Han gick en kurs i friluftsmåleri i Jämtland. Varje morgon bar deltagarna ut ett fältstaffli, en låda med färg och en termos kaffe.",
-   "Första dagen målade de en utsikt över en sjö. – Börja med horisonten, sa kursledaren Elin. Sedan målar ni himlen och till sist det som ligger närmast. Kenji tyckte att fjällen kändes stora och lite ödsliga, utan ett enda hus.",
+   "Första dagen målade de en utsikt över en sjö. – Börja med horisonten, sa kursledaren Elin. Sedan målar ni himlen och till sist det som ligger närmast. Kenji tyckte att fjällen kändes stora och lite ödsliga, utan ett enda hus. Dagen efter lade han sig på marken och målade en stor gran i grodperspektiv.",
    "Ljuset i fjällen skiftar hela tiden. På morgonen låg det dimma över sjön, och vid lunch var allt klart och skarpt. – Därför målar man snabbt när man målar utomhus, sa Elin. Ljuset väntar inte på dig.",
    "Sista kvällen målade Kenji en sjö i skymningen. Speglingen av bergen i vattnet blev det bästa i hela bilden. Elin tyckte att landskapet var stämningsfullt. – Det påminner om nationalromantiken, sa hon. Runt år 1900 ville många svenska konstnärer måla den nordiska naturen.",
    "Hemma i Stockholm gick Kenji till Prins Eugens Waldemarsudde. Prins Eugen var landskapsmålare, och hans hem på Djurgården är i dag ett museum. Där såg Kenji bilder av skärgården och idylliska sommarkvällar. – Nu vet jag hur svårt det är, tänkte han."
@@ -123,17 +103,17 @@
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför målar man snabbt utomhus?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att ljuset i fjällen skiftar?",
     "options": [
-     "Det blir kallt",
-     "Ljuset skiftar hela tiden",
-     "Färgen torkar för snabbt",
-     "Kursen är kort"
+     "Det är alltid starkt.",
+     "Det kommer bara på morgonen.",
+     "Det ändrar sig hela tiden.",
+     "Det syns inte i dimma."
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "explanationSv": "Ljuset i fjällen skiftar hela tiden.",
-    "explanationJa": "{光|ひかり}が{絶|た}えず{変|か}わるからです。"
+    "explanationJa": "「skifta」は{変|か}わることです。{山|やま}の{光|ひかり}は{朝|あさ}から{昼|ひる}まで{絶|た}えず{変|か}わります。"
    },
    {
     "kind": "truefalse",
@@ -158,13 +138,13 @@
    {
     "text": "Prins Eugen (1865–1947) var landskapsmålare, och hans hem Waldemarsudde på Djurgården i Stockholm är i dag ett museum.",
     "source": "Prins Eugens Waldemarsudde; Nationalencyklopedin, uppslaget ”Eugen”",
-    "checked": "2026-11-27",
+    "checked": "2026-12-17",
     "recheck": "aldrig"
    },
    {
     "text": "Nationalromantiken i Sverige omkring år 1900 skildrade gärna den nordiska naturen.",
     "source": "Nationalencyklopedin, uppslaget ”nationalromantik”",
-    "checked": "2026-11-27",
+    "checked": "2026-12-17",
     "recheck": "aldrig"
    }
   ]

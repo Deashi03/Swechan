@@ -1,36 +1,30 @@
 {
  "id": "m.belagringsmaskiner",
- "contentVersion": 5,
- "updatedAt": "2026-12-09",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-17",
  "titleSv": "Belägringsmaskiner",
  "titleJa": "{攻城兵器|こうじょうへいき}",
  "descriptionSv": "Lär dig hur de stora maskinerna vid en belägring fungerade: maskiner som kastade sten, slog mot porten eller rullades fram till muren.",
- "descriptionJa": "{包囲戦|ほういせん}で{使|つか}われた{大|おお}きな{機械|きかい}、つまり{石|いし}を{投|な}げる{機械|きかい}、{門|もん}を{打|う}つ{機械|きかい}、{城壁|じょうへき}まで{運|はこ}ばれる{塔|とう}がどのように{働|はたら}いたかを{学|まな}びます。",
+ "descriptionJa": "{石|いし}を{投|な}げる{機械|きかい}、{門|もん}に{打|う}ちつける{機械|きかい}、{城壁|じょうへき}まで{転|ころ}がしていく{機械|きかい}など、{包囲戦|ほういせん}で{使|つか}われた{大|おお}きな{機械|きかい}の{仕組|しく}みを{学|まな}びます。",
  "categoryId": "R04-A02-T03",
  "tags": [
   "historia",
   "krig",
-  "medeltiden"
+  "belägring"
  ],
  "level": "B2",
  "prerequisites": [
-  "m.stormstegar-och-anterhakar",
-  "m.medeltida-borgar",
-  "m.krig-forsvar"
+  "m.stormstegar-och-anterhakar"
  ],
  "related": [],
- "recommendedOrder": 2025,
+ "recommendedOrder": 2000.6377,
  "words": [
   {
+   "senseId": "s.avvärja.1",
+   "active": true
+  },
+  {
    "senseId": "s.belägringsmaskin.1",
-   "active": true
-  },
-  {
-   "senseId": "s.katapult.1",
-   "active": true
-  },
-  {
-   "senseId": "s.slunga-verb.1",
    "active": true
   },
   {
@@ -39,7 +33,7 @@
   },
   {
    "senseId": "s.motvikt.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.murbräcka.1",
@@ -51,137 +45,103 @@
   },
   {
    "senseId": "s.ballista.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.projektil.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.avfyra.1",
    "active": true
   },
   {
-   "senseId": "s.rasera.1",
-   "active": false
-  },
-  {
    "senseId": "s.slagkraft.1",
-   "active": false
-  },
-  {
-   "senseId": "s.splittra.1",
-   "active": true
-  },
-  {
-   "senseId": "s.mur.1",
-   "active": true
-  },
-  {
-   "senseId": "s.bräsch.1",
-   "active": true
-  },
-  {
-   "senseId": "s.storma.1",
    "active": true
   }
  ],
  "reading": {
   "titleSv": "Maskiner mot muren",
   "paragraphs": [
-   "När en stad inte ville ge upp tog angriparna fram sina belägringsmaskiner. De flesta var stora maskiner av trä. En vanlig och enkel maskin var katapulten, som kastade sten. Men det fanns också andra och starkare maskiner.",
-   "Den starkaste kastmaskinen var blidan. Den hade en lång arm. I ena änden satt en mycket tung motvikt, och i den andra en stor sten. När motvikten föll slungade armen stenen högt över muren. En sådan sten hade enorm slagkraft.",
-   "För att slå hål på själva muren använde man andra maskiner. En murbräcka var en tung stock som soldaterna slog mot porten, slag efter slag. En ballista avfyrade långa pilar och stenar på långt håll. Sådana projektiler kunde splittra både trä och sten.",
-   "Mot höga murar rullade angriparna fram ett belägringstorn. Det var ett högt torn på hjul. Uppifrån tornet kunde soldaterna gå rakt över på muren. Tornet var klätt med blöt hud så att försvararna inte skulle kunna bränna det.",
-   "Dag efter dag slog stenarna mot samma ställe. Till slut kunde angriparna rasera en del av muren. Stenarna hade slagit en bräsch, ett stort hål, i den. Genom bräschen kunde soldaterna sedan storma in i staden."
+   "När en stad inte ville ge upp tog angriparna fram sina belägringsmaskiner. De flesta var stora maskiner av trä, och det kunde ta många dagar att bygga dem.",
+   "Den starkaste kastmaskinen var blidan. Den hade en lång arm. I ena änden satt en mycket tung motvikt, och i den andra en stor sten. När motvikten föll kastade armen stenen högt över muren. En sådan sten hade enorm slagkraft.",
+   "För att slå hål på själva muren använde man andra maskiner. En murbräcka var en tung stock som soldaterna slog mot porten, slag efter slag. En ballista avfyrade långa pilar och stenar på långt håll. Sådana projektiler kunde slå sönder både trä och sten.",
+   "Mot höga murar rullade angriparna fram ett belägringstorn. Det var ett högt torn på hjul. Uppifrån tornet kunde soldaterna gå rakt över på muren. Tornet var klätt med blöta skinn så att försvararna inte skulle kunna bränna det.",
+   "Försvararna försökte förstås avvärja anfallen. De sköt brinnande pilar mot maskinerna och kastade stenar på soldaterna vid porten. Men om angriparna hade tid och starka maskiner slog stenarna dag efter dag mot samma ställe. Till slut gick en del av muren sönder, och genom hålet kunde soldaterna storma in i staden."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vilken enkel maskin kastade sten?",
+    "promptSv": "Vad fick armen på blidan att kasta stenen?",
     "options": [
-     "Katapulten",
-     "Belägringstornet",
-     "Ballistan",
-     "Murbräckan"
+     "Många soldater som drog",
+     "En tung motvikt som föll",
+     "Ett starkt rep",
+     "En stor eld"
     ],
-    "correctIndex": 0,
-    "explanationSv": "En vanlig och enkel maskin var katapulten, som kastade sten.",
-    "explanationJa": "{石|いし}を{投|な}げる{簡単|かんたん}な{機械|きかい}はカタパルトでした。"
+    "correctIndex": 1,
+    "explanationSv": "När motvikten föll kastade armen stenen högt över muren.",
+    "explanationJa": "{重|おも}りが{落|お}ちると、{腕|うで}が{石|いし}を{城壁|じょうへき}の{上|うえ}へ{高|たか}く{投|な}げました。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför slungade armen på blidan stenen högt över muren?",
-    "options": [
-     "För att soldaterna blåste på den",
-     "För att den tunga motvikten föll",
-     "För att det blåste hårt",
-     "För att stenen var lätt"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "När motvikten föll slungade armen stenen högt över muren.",
-    "explanationJa": "{重|おも}い{釣|つ}り{合|あ}いおもりが{落|お}ちたからです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad användes en murbräcka till?",
+    "promptSv": "Vad gjorde man med en murbräcka?",
     "options": [
-     "Att slå mot porten, slag efter slag",
-     "Att kasta sten över muren",
-     "Att skjuta pilar",
-     "Att rulla fram till muren med soldater"
+     "Kastade stenar över muren",
+     "Klättrade upp på muren",
+     "Slog den mot porten",
+     "Sköt pilar på långt håll"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "explanationSv": "En murbräcka var en tung stock som soldaterna slog mot porten, slag efter slag.",
-    "explanationJa": "{門|もん}を{何度|なんど}も{打|う}つために{使|つか}いました。"
+    "explanationJa": "{破城槌|はじょうつい}は、{兵士|へいし}たちが{門|もん}に{何度|なんど}も{打|う}ちつけた{重|おも}い{木|き}の{幹|みき}でした。"
    },
    {
     "kind": "truefalse",
-    "id": "q4",
+    "id": "q3",
     "focus": "detail",
-    "statementSv": "Belägringstornet var klätt med blöt hud så att det inte skulle kunna brännas.",
-    "correct": true,
-    "explanationSv": "Tornet var klätt med blöt hud så att försvararna inte skulle kunna bränna det.",
-    "explanationJa": "ぬれた{皮|かわ}で{覆|おお}われ、{燃|も}やされないようにしていました。"
+    "statementSv": "En ballista sköt bara på mycket kort håll.",
+    "correct": false,
+    "explanationSv": "En ballista avfyrade långa pilar och stenar på långt håll.",
+    "explanationJa": "バリスタは{長|なが}い{矢|や}や{石|いし}を{遠|とお}くまで{撃|う}ち{出|だ}しました。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "inference",
+    "promptSv": "Varför var belägringstornet klätt med blöta skinn?",
+    "options": [
+     "Så att det skulle bli tyngre",
+     "Så att det skulle se större ut",
+     "Så att det inte skulle brinna",
+     "Så att soldaterna skulle hålla sig varma"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Tornet var klätt med blöta skinn så att försvararna inte skulle kunna bränna det.",
+    "explanationJa": "{塔|とう}は、{守|まも}る{側|がわ}に{焼|や}かれないように、ぬれた{皮|かわ}で{覆|おお}われていました。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "En bräsch i muren gjorde det svårare för soldaterna att ta sig in.",
-    "correct": false,
-    "explanationSv": "Genom bräschen kunde soldaterna sedan storma in i staden.",
-    "explanationJa": "{突破口|とっぱこう}から{兵士|へいし}は{中|なか}へ{突入|とつにゅう}できました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Blida (trebuchet med motvikt), murbräcka, belägringstorn och ballista användes vid belägringar under antiken och medeltiden.",
-    "source": "Nationalencyklopedin, artiklarna belägringsmaskin, blida och murbräcka",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Ballistan användes redan av romarna. Blidan med motvikt spreds i Europa under 1100- och 1200-talen.",
-    "source": "Nationalencyklopedin, artiklarna ballista och blida",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "statementSv": "Med tid och starka maskiner kunde angriparna till slut ta sig in.",
+    "correct": true,
+    "explanationSv": "Till slut gick en del av muren sönder, och genom hålet kunde soldaterna storma in i staden.",
+    "explanationJa": "やがて{城壁|じょうへき}の{一部|いちぶ}が{壊|こわ}れ、その{穴|あな}から{兵士|へいし}たちは{町|まち}へ{攻|せ}め{込|こ}むことができました。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur människor förr byggde maskiner för krig.",
+  "scenarioSv": "Ni pratar om maskinerna som man använde vid en belägring.",
   "discussionPoints": [
-   "Vilken av maskinerna tycker du låter smartast byggd? Varför?",
-   "Varför tror du att maskinerna nästan alltid var gjorda av trä?",
-   "Vad behövde man veta för att bygga en blida som fungerade?",
-   "Människor har alltid byggt maskiner, både för krig och för fred. Vad tänker du om det?"
+   "Vilken av maskinerna tycker du verkar mest effektiv? Varför?",
+   "Hur tror du att försvararna kunde skydda sig mot en blida?",
+   "Varför tror du att maskinerna oftast var gjorda av trä?",
+   "Har du sett en kopia av en gammal kastmaskin någon gång?"
   ]
  },
  "standard": 2

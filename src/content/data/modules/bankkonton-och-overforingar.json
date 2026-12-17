@@ -1,23 +1,47 @@
 {
  "id": "m.bankkonton-och-overforingar",
- "contentVersion": 8,
- "updatedAt": "2026-12-13",
- "titleSv": "Bankkonton och överföringar",
- "titleJa": "{銀行口座|ぎんこうこうざ}と{送金|そうきん}",
- "descriptionSv": "Lär dig hur ett svenskt bankkonto fungerar och hur du sköter dina pengar i vardagen, från lönen som kommer in till räkningar och sparande.",
- "descriptionJa": "スウェーデンの{銀行口座|ぎんこうこうざ}のしくみと、{入|はい}ってくる{給料|きゅうりょう}から{請求書|せいきゅうしょ}の{支払|しはら}いや{貯蓄|ちょちく}まで、{毎日|まいにち}のお{金|かね}の{管理|かんり}のしかたを{学|まな}びます。",
- "categoryId": "R03-A03-T06",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Penningpolitik och eget sparande",
+ "titleJa": "{金融政策|きんゆうせいさく}と{自分|じぶん}の{貯金|ちょきん}",
+ "descriptionSv": "Lär dig förklara hur Riksbanken arbetar för stabila priser, varför staten ibland måste spara och hur räntan påverkar dina egna konton.",
+ "descriptionJa": "スウェーデン{国立|こくりつ}{銀行|ぎんこう}が{物価|ぶっか}を{安定|あんてい}させるために{何|なに}をするか、{国|くに}がなぜ{支出|ししゅつ}を{減|へ}らすことがあるのか、そして{金利|きんり}が{自分|じぶん}の{口座|こうざ}にどう{影響|えいきょう}するかを{説明|せつめい}できるようになります。",
+ "categoryId": "R03-A03-T05",
  "tags": [
   "ekonomi",
   "bank"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
   "m.ekonomisk-politik"
  ],
  "related": [],
- "recommendedOrder": 1551,
+ "recommendedOrder": 1500.6008,
  "words": [
+  {
+   "senseId": "s.statsskuld.1",
+   "active": true
+  },
+  {
+   "senseId": "s.inflationsmål.1",
+   "active": true
+  },
+  {
+   "senseId": "s.prisstabilitet.1",
+   "active": true
+  },
+  {
+   "senseId": "s.deflation.1",
+   "active": true
+  },
+  {
+   "senseId": "s.penningpolitik.1",
+   "active": true
+  },
+  {
+   "senseId": "s.åtstramning.1",
+   "active": true
+  },
   {
    "senseId": "s.bankkonto.1",
    "active": true
@@ -33,172 +57,90 @@
   {
    "senseId": "s.sparkonto.1",
    "active": true
-  },
-  {
-   "senseId": "s.kontonummer.1",
-   "active": true
-  },
-  {
-   "senseId": "s.clearingnummer.1",
-   "active": false
-  },
-  {
-   "senseId": "s.internetbank.1",
-   "active": true
-  },
-  {
-   "senseId": "s.saldo.1",
-   "active": true
-  },
-  {
-   "senseId": "s.sätta-in.1",
-   "active": true
-  },
-  {
-   "senseId": "s.insättning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ta-ut-pengar.1",
-   "active": true
-  },
-  {
-   "senseId": "s.uttag.2",
-   "active": true
-  },
-  {
-   "senseId": "s.föra-över.1",
-   "active": true
-  },
-  {
-   "senseId": "s.överföring.1",
-   "active": true
-  },
-  {
-   "senseId": "s.stående-överföring.1",
-   "active": false
-  },
-  {
-   "senseId": "s.kontoutdrag.1",
-   "active": false
-  },
-  {
-   "senseId": "s.avgift.1",
-   "active": true
-  },
-  {
-   "senseId": "s.insättningsgaranti.1",
-   "active": false
   }
  ],
  "reading": {
-  "titleSv": "Ett eget bankkonto",
+  "titleSv": "Räntan, staten och ditt konto",
   "paragraphs": [
-   "När Maria fick sitt första jobb i Sverige behövde hon ett bankkonto. Hon gick till en bank för att öppna ett konto. Banken bad om hennes legitimation och frågade var hennes pengar kom ifrån och vad hon skulle använda kontot till. Det måste banken fråga alla nya kunder.",
-   "Maria fick två konton: ett lönekonto och ett sparkonto. Hon fick också ett kontonummer. – De första fyra siffrorna är clearingnumret. Det visar vilken bank kontot finns i, förklarade kvinnan på banken.",
-   "Nu kommer lönen in på lönekontot varje månad. I internetbanken kan Maria se saldot och betala räkningar. Ibland vill hon sätta in kontanter, men det är inte alla bankkontor som tar emot kontanter. När hon behöver kontanter brukar hon ta ut pengar i en uttagsautomat. Varje insättning och varje uttag syns på kontot.",
-   "Maria vill spara till en resa. Hon har gjort en stående överföring, så att banken för över 800 kronor till sparkontot dagen efter löningen. En gång i månaden läser hon kontoutdraget för att se vart pengarna har tagit vägen.",
-   "Kontot kostar ingen avgift så länge hon har sin lön där. Och om banken skulle gå i konkurs finns insättningsgarantin. Då får hon tillbaka pengarna på kontot, upp till en viss gräns."
+   "I Sverige är det Riksbanken som ansvarar för penningpolitiken. Målet är prisstabilitet, alltså att priserna inte ska stiga eller sjunka för snabbt. Sedan 1990-talet har Riksbanken ett inflationsmål på två procent per år. Regeringen får inte bestämma över penningpolitiken.",
+   "Riksbankens viktigaste verktyg är styrräntan. Om priserna stiger för snabbt höjer Riksbanken styrräntan. Det kallas ibland en åtstramning, eftersom det blir dyrare att låna och människor köper mindre. Om priserna i stället sjunker under en längre tid kallas det deflation. Japan hade deflation under många år. Det kan låta bra, men om alla väntar med att köpa säljer företagen mindre.",
+   "Staten har också en egen ekonomi. Om staten gör av med mer pengar än den får in i skatt måste den låna, och då växer statsskulden. Efter krisen i början av 1990-talet var statsskulden mycket stor. Då kom flera år av åtstramningar: staten minskade sina utgifter och höjde en del skatter. I dag har Sverige en ganska låg statsskuld jämfört med många andra länder.",
+   "Räntan påverkar också vanliga människors pengar. Nästan alla vuxna i Sverige har ett bankkonto, och många har både ett lönekonto och ett sparkonto. Lönen kommer in på lönekontot, och därifrån betalar man räkningar. På sparkontot får man ränta på sina pengar. När styrräntan är hög brukar bankerna ge högre ränta på sparkonton, och när den är låg blir räntan på sparkontot också låg.",
+   "Den som vill öppna ett konto måste visa legitimation och svara på frågor om sina pengar, till exempel var de kommer ifrån. Enligt lagen måste banken nämligen veta vilka kunderna är."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad visar clearingnumret?",
+    "promptSv": "Hur stort är Riksbankens inflationsmål?",
     "options": [
-     "Vilken bank kontot finns i",
-     "Hur mycket pengar det finns på kontot",
-     "Vem som äger kontot",
-     "När lönen kommer"
+     "Noll procent per år",
+     "Fem procent per år",
+     "Två procent per år",
+     "Tio procent per år"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Det visar vilken bank kontot finns i.",
-    "explanationJa": "どの{銀行|ぎんこう}の{口座|こうざ}かを{示|しめ}します。"
+    "correctIndex": 2,
+    "explanationSv": "Sedan 1990-talet har Riksbanken ett inflationsmål på två procent per år.",
+    "explanationJa": "インフレ{目標|もくひょう}は{年|ねん}2パーセントです。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför frågade banken var Marias pengar kom ifrån?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? När priserna sjunker under en längre tid kallas det …",
     "options": [
-     "Banken måste fråga alla nya kunder",
-     "Maria ville låna pengar",
-     "Hon hade glömt sin legitimation",
-     "Hon ville ha en lägre avgift"
+     "inflation",
+     "åtstramning",
+     "deflation",
+     "prisstabilitet"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Det måste banken fråga alla nya kunder.",
-    "explanationJa": "{銀行|ぎんこう}はすべての{新|あたら}しい{客|きゃく}に{聞|き}かなければならないからです。"
+    "correctIndex": 2,
+    "explanationSv": "Om priserna i stället sjunker under en längre tid kallas det deflation.",
+    "explanationJa": "{物価|ぶっか}が{長|なが}い{間|あいだ}{下|さ}がり{続|つづ}けることを「deflation（デフレ）」と{言|い}います。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
-    "focus": "usage",
-    "promptSv": "Vad gör en stående överföring?",
-    "options": [
-     "Visar alla betalningar under en månad",
-     "Tar ut kontanter ur uttagsautomaten",
-     "Stänger kontot efter ett år",
-     "Flyttar samma summa varje månad automatiskt"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Banken för över 800 kronor till sparkontot dagen efter löningen.",
-    "explanationJa": "{毎月|まいつき}{同|おな}じ{金額|きんがく}を{自動的|じどうてき}に{移|うつ}します。"
+    "focus": "inference",
+    "statementSv": "När styrräntan sjunker får man ofta mindre ränta på sitt sparkonto.",
+    "correct": true,
+    "explanationSv": "När styrräntan är hög brukar bankerna ge högre ränta på sparkonton, och när den är låg blir räntan på sparkontot också låg.",
+    "explanationJa": "{政策金利|せいさくきんり}が{低|ひく}いと、{貯蓄口座|ちょちくこうざ}の{金利|きんり}も{低|ひく}くなります。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Maria betalar en avgift för kontot varje månad.",
+    "statementSv": "Lönen kommer oftast in på sparkontot.",
     "correct": false,
-    "explanationSv": "Kontot kostar ingen avgift så länge hon har sin lön där.",
-    "explanationJa": "{給料|きゅうりょう}が{入|はい}る{限|かぎ}り、{手数料|てすうりょう}はかかりません。"
+    "explanationSv": "Lönen kommer in på lönekontot, och därifrån betalar man räkningar.",
+    "explanationJa": "{給料|きゅうりょう}は{給与振込口座|きゅうよふりこみこうざ}に{入|はい}ります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Insättningsgarantin skyddar pengarna även om banken går i konkurs.",
-    "correct": true,
-    "explanationSv": "Då får hon tillbaka pengarna på kontot, upp till en viss gräns.",
-    "explanationJa": "{銀行|ぎんこう}が{破産|はさん}しても、{一定|いってい}の{上限|じょうげん}までお{金|かね}が{戻|もど}ります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Banker måste känna sina kunder och fråga nya kunder bland annat varifrån pengarna kommer och vad kontot ska användas till.",
-    "source": "Lagen (2017:630) om åtgärder mot penningtvätt och finansiering av terrorism, 3 kap.; Finansinspektionen (fi.se)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Ett svenskt kontonummer består av ett clearingnummer med fyra eller fem siffror och ett kontonummer.",
-    "source": "Svenska Bankföreningen (bankforeningen.se)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Insättningsgarantin skyddar pengar på konton upp till 1 050 000 kronor per person och bank.",
-    "source": "Riksgälden (riksgalden.se); lagen (1995:1571) om insättningsgaranti",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Konsumenter som bor lagligt i EU har rätt till ett betalkonto med grundläggande funktioner.",
-    "source": "Lagen (2010:751) om betaltjänster; Finansinspektionen (fi.se)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "promptSv": "Varför växer statsskulden?",
+    "options": [
+     "Riksbanken höjer styrräntan",
+     "Staten gör av med mer pengar än den får in",
+     "Priserna sjunker under en längre tid",
+     "Fler människor öppnar sparkonton"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Om staten gör av med mer pengar än den får in i skatt måste den låna, och då växer statsskulden.",
+    "explanationJa": "{国|くに}が{税収|ぜいしゅう}より{多|おお}くのお{金|かね}を{使|つか}うと、お{金|かね}を{借|か}りなければならず、{借金|しゃっきん}が{増|ふ}えます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om bankkonton och om hur ni sköter era pengar.",
+  "scenarioSv": "Ni pratar om räntor, priser och hur ni sköter era egna pengar.",
   "discussionPoints": [
+   "Har du märkt att priserna har stigit eller sjunkit de senaste åren? Vad har blivit dyrare?",
+   "Vad tror du händer i ett land som har deflation under många år?",
    "Hur många bankkonton har du, och vad använder du dem till?",
-   "Använder du internetbanken eller går du hellre till ett bankkontor?",
-   "Har du en stående överföring till ett sparkonto? Varför eller varför inte?",
-   "Hur fungerar bankerna i ditt hemland jämfört med i Sverige?"
+   "Hur går det till att öppna ett konto i Japan jämfört med i Sverige?"
   ]
  },
  "standard": 2

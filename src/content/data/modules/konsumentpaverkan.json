@@ -1,11 +1,11 @@
 {
  "id": "m.konsumentpaverkan",
- "contentVersion": 8,
- "updatedAt": "2026-12-09",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-17",
  "titleSv": "Konsumentpåverkan",
  "titleJa": "{消費者|しょうひしゃ}への{影響|えいきょう}",
- "descriptionSv": "Lär dig prata om vad som får dig att köpa saker, och om hur du kan genomskåda reklam och bli en mer medveten konsument.",
- "descriptionJa": "{何|なに}があなたに{物|もの}を{買|か}わせるのか、そして{広告|こうこく}を{見抜|みぬ}いて、もっと{意識|いしき}の{高|たか}い{消費者|しょうひしゃ}になる{方法|ほうほう}について{話|はな}せるようになります。",
+ "descriptionSv": "Lär dig prata om vad som får dig att köpa saker, hur reklam försöker påverka dig och hur frågan diskuteras i tidningarna.",
+ "descriptionJa": "{何|なに}があなたに{物|もの}を{買|か}わせるのか、{広告|こうこく}がどのように{影響|えいきょう}を{与|あた}えようとするのか、そしてこの{問題|もんだい}が{新聞|しんぶん}でどう{議論|ぎろん}されるのかを{話|はな}せるようになります。",
  "categoryId": "R03-A06-T04",
  "tags": [
   "medier",
@@ -13,29 +13,17 @@
  ],
  "level": "B2",
  "prerequisites": [
-  "m.produktplacering"
+  "m.fortal-och-namn-i-medierna"
  ],
  "related": [],
- "recommendedOrder": 1837,
+ "recommendedOrder": 1800.6016,
  "words": [
   {
    "senseId": "s.påverkan.1",
    "active": true
   },
   {
-   "senseId": "s.konsumtion.1",
-   "active": true
-  },
-  {
-   "senseId": "s.behov.1",
-   "active": true
-  },
-  {
    "senseId": "s.köpbeslut.1",
-   "active": true
-  },
-  {
-   "senseId": "s.frestelse.1",
    "active": true
   },
   {
@@ -48,7 +36,7 @@
   },
   {
    "senseId": "s.köphets.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.lockpris.1",
@@ -59,27 +47,15 @@
    "active": true
   },
   {
-   "senseId": "s.grupptryck.1",
-   "active": true
-  },
-  {
    "senseId": "s.slit-och-släng.1",
    "active": true
   },
   {
-   "senseId": "s.överkonsumtion.1",
-   "active": false
-  },
-  {
-   "senseId": "s.köpstopp.1",
+   "senseId": "s.debattsida.1",
    "active": true
   },
   {
-   "senseId": "s.genomskåda.1",
-   "active": true
-  },
-  {
-   "senseId": "s.medveten.1",
+   "senseId": "s.ledare.2",
    "active": true
   }
  ],
@@ -87,10 +63,11 @@
   "titleSv": "Eva och köpsuget",
   "paragraphs": [
    "Det är slutet av november, och köphetsen är som störst. Överallt står det att rabatterna bara gäller i tre dagar. Eva får mejl från sin kundklubb flera gånger om dagen, och på nätet ser hon reklam för samma jacka hela tiden.",
-   "Eva märker att hon får köpsug. Hon behöver egentligen ingen ny jacka, men frestelsen är stor. På väg hem går hon in i en butik som har ett lockpris på strumpor. När hon kommer ut har hon också köpt en mössa och en tröja. Det blev ett impulsköp igen.",
+   "Eva märker att hon får köpsug. Hon behöver egentligen ingen ny jacka, men lusten är stor. På väg hem går hon in i en butik som har ett lockpris på mössor. När hon kommer ut har hon också köpt en halsduk och en tröja. Det blev ett impulsköp igen.",
    "På kvällen pratar hon med sin vän Sara. – Jag tror att jag är för mycket under påverkan av reklam, säger Eva. Och alla mina kollegor köper nya saker. Det är nästan som ett grupptryck. – Fundera på om det är ett behov eller bara en lust, svarar Sara. Ta inga köpbeslut när du är trött.",
    "Sara berättar att hon själv har köpstopp i ett år. Hon tycker inte om slit och släng. – Överkonsumtion är dåligt för miljön och för plånboken, säger hon. Nu köper hon bara saker som hon verkligen behöver, eller begagnat.",
-   "Eva bestämmer sig för att bli en mer medveten konsument. Hon går ur kundklubben och väntar alltid en dag innan hon köper något. Nu genomskådar hon reklamen lättare. – Min konsumtion har blivit mindre, och jag mår bättre, säger hon."
+   "Eva bestämmer sig för att bli en mer medveten konsument. Hon går ur kundklubben och väntar alltid en dag innan hon köper något. Nu ser hon lättare vad reklamen vill. – Min konsumtion har blivit mindre, och jag mår bättre, säger hon.",
+   "Eva skriver också en text på tidningens debattsida om köphetsen före jul. Några dagar senare tar tidningen upp samma fråga i en ledare och håller med henne."
   ],
   "questions": [
    {
@@ -105,7 +82,7 @@
      "Hon har beställt en jacka"
     ],
     "correctIndex": 1,
-    "explanationSv": "Eva får mejl från sin kundklubb flera gånger om dagen …",
+    "explanationSv": "Eva får mejl från sin kundklubb flera gånger om dagen, och på nätet ser hon reklam för samma jacka hela tiden.",
     "explanationJa": "{会員|かいいん}クラブに{入|はい}っているからです。"
    },
    {
@@ -117,11 +94,11 @@
      "Ett högt pris på en jacka",
      "En rabatt i kundklubben",
      "Ett pris som Eva hittar på nätet",
-     "Ett mycket lågt pris på strumpor som får Eva att gå in i butiken"
+     "Ett mycket lågt pris på mössor som får Eva att gå in i butiken"
     ],
     "correctIndex": 3,
-    "explanationSv": "På väg hem går hon in i en butik som har ett lockpris på strumpor.",
-    "explanationJa": "{客|きゃく}を{店|みせ}に{入|い}れるための、{靴下|くつした}のとても{安|やす}い{値段|ねだん}です。"
+    "explanationSv": "På väg hem går hon in i en butik som har ett lockpris på mössor.",
+    "explanationJa": "{客|きゃく}を{店|みせ}に{入|い}れるための、{帽子|ぼうし}のとても{安|やす}い{値段|ねだん}です。"
    },
    {
     "kind": "choice",
@@ -155,14 +132,6 @@
     "correct": false,
     "explanationSv": "– Min konsumtion har blivit mindre, och jag mår bättre, säger hon.",
     "explanationJa": "{消費|しょうひ}が{減|へ}ったと{言|い}っています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "I slutet av november har många butiker stora rabatter under Black Friday och Black Week, och det är en av årets största perioder för handeln.",
-    "source": "Svensk Handel: Black Week",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
    }
   ]
  },

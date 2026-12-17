@@ -1,24 +1,23 @@
 {
- "standard": 2,
  "id": "m.naring-och-kostvanor",
- "contentVersion": 4,
- "updatedAt": "2026-12-13",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-17",
  "titleSv": "Näring och kostvanor",
  "titleJa": "{栄養|えいよう}と{食習慣|しょくしゅうかん}",
- "descriptionSv": "Lär dig prata om vad och när du äter, läsa på förpackningar och förstå råd om bra mat och dryck.",
- "descriptionJa": "{何|なに}をいつ{食|た}べるかについて{話|はな}し、{食品|しょくひん}のパッケージを{読|よ}み、よい{食|た}べ{物|もの}や{飲|の}み{物|もの}についての{助言|じょげん}がわかるようになります。",
+ "descriptionSv": "Lär dig beskriva hur och när du äter, förstå råd om nyttig mat och prata om hur man kan ändra sina kostvanor.",
+ "descriptionJa": "いつどのように{食|た}べているかを{説明|せつめい}し、{体|からだ}によい{食|た}べ{物|もの}についての{助言|じょげん}を{理解|りかい}し、{食習慣|しょくしゅうかん}をどう{変|か}えられるかについて{話|はな}せるようになります。",
  "categoryId": "R02-A02-T06",
  "tags": [
   "hälsa",
-  "förebyggande",
-  "mat"
+  "mat",
+  "vanor"
  ],
  "level": "B1",
  "prerequisites": [
-  "m.motion-och-aterhamtning"
+  "m.somn-mat-och-halsa"
  ],
  "related": [],
- "recommendedOrder": 852,
+ "recommendedOrder": 800.6208,
  "words": [
   {
    "senseId": "s.kostvana.1",
@@ -45,14 +44,6 @@
    "active": true
   },
   {
-   "senseId": "s.varierad.1",
-   "active": true
-  },
-  {
-   "senseId": "s.proteinrik.1",
-   "active": true
-  },
-  {
    "senseId": "s.fiberrik.1",
    "active": true
   },
@@ -65,118 +56,93 @@
    "active": true
   },
   {
-   "senseId": "s.sockerhalt.1",
-   "active": true
-  },
-  {
-   "senseId": "s.energidryck.1",
-   "active": true
-  },
-  {
-   "senseId": "s.vätskeintag.1",
-   "active": true
-  },
-  {
-   "senseId": "s.nyckelhålsmärkt.1",
+   "senseId": "s.spatel.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Bättre kostvanor",
+  "titleSv": "Takeshi ändrar sina kostvanor",
   "paragraphs": [
-   "Max har dåliga kostvanor. Han hoppar ofta över frukosten, äter skräpmat till lunch och dricker en energidryck på eftermiddagen. Han är trött och har svårt att koncentrera sig.",
-   "Han pratar med en sjuksköterska på vårdcentralen. – Det viktigaste är att äta regelbundet, säger hon. En bra måltidsordning är frukost, lunch, middag och ett eller två mellanmål. Då behöver du inte småäta hela dagen.",
-   "Sjuksköterskan visar tallriksmodellen. Halva tallriken ska vara grönsaker. Resten är proteinrik mat, som fisk, ägg eller kött, och fiberrik mat, som fullkornsprodukter.",
-   "– Ät varierad mat och tänk på portionsstorleken, säger hon. Var försiktig med allt som är sockerrikt. Läs hur hög sockerhalten är innan du köper något.",
-   "– Och glöm inte ditt vätskeintag. Drick vatten i stället för läsk. När du handlar kan du välja mat som är nyckelhålsmärkt. Den innehåller mindre socker och salt."
+   "Takeshi har varit trött i flera veckor och har ont i halsen. Han går till vårdcentralen. Läkaren tittar i halsen med en spatel och säger att det bara är en vanlig förkylning. Men hon frågar också vad han äter.",
+   "– Jag hoppar ofta över frukost, säger Takeshi. Sedan småäter jag hela dagen, mest kakor och chips. På kvällen äter jag skräpmat framför datorn.",
+   "– Då har du nog inte en bra måltidsordning, säger läkaren. Försök att äta regelbundet: frukost, lunch och middag, och kanske ett mellanmål. Då får du jämnare energi.",
+   "Hon ger honom fler råd. – Välj fullkornsprodukter, till exempel fullkornsbröd och havregryn. Fiberrik mat gör att man känner sig mätt länge. Var försiktig med sockerrika drycker, som läsk. Och tänk på portionsstorleken på kvällen.",
+   "Nu har det gått en månad. Takeshi har nya kostvanor. Han äter frukost varje morgon och lagar middag själv. – Jag är mycket piggare, säger han. Men på fredagar äter jag fortfarande pizza!"
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad dricker Max på eftermiddagen?",
+    "promptSv": "Vad använder läkaren för att titta i halsen?",
     "options": [
-     "En energidryck",
-     "Kaffe",
-     "Vatten",
-     "Mjölk"
+     "En sked",
+     "En kamera",
+     "En lampa",
+     "En spatel"
     ],
-    "correctIndex": 0,
-    "explanationSv": "… dricker en energidryck på eftermiddagen.",
-    "explanationJa": "エナジードリンクです。"
+    "correctIndex": 3,
+    "explanationSv": "Läkaren tittar i halsen med en spatel och säger att det bara är en vanlig förkylning.",
+    "explanationJa": "{舌圧子|ぜつあつし}を{使|つか}って{喉|のど}を{見|み}ます。"
    },
    {
     "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "statementSv": "Sjuksköterskan säger att Max ska småäta hela dagen.",
+    "statementSv": "Takeshi äter alltid frukost.",
     "correct": false,
-    "explanationSv": "Då behöver du inte småäta hela dagen.",
-    "explanationJa": "だらだら{食|た}べなくてすむようにと{言|い}っています。"
+    "explanationSv": "– Jag hoppar ofta över frukost, säger Takeshi.",
+    "explanationJa": "タケシはよく{朝|あさ}ごはんを{抜|ぬ}きます。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Hur mycket av tallriken ska vara grönsaker?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att Takeshi småäter?",
     "options": [
-     "Halva",
-     "Lite",
-     "Hela",
-     "Ingenting"
+     "Han äter mycket lite.",
+     "Han äter lite då och då hela dagen.",
+     "Han äter bara frukt.",
+     "Han äter tre stora måltider."
     ],
-    "correctIndex": 0,
-    "explanationSv": "Halva tallriken ska vara grönsaker.",
-    "explanationJa": "{半分|はんぶん}です。"
+    "correctIndex": 1,
+    "explanationSv": "Sedan småäter jag hela dagen, mest kakor och chips.",
+    "explanationJa": "「småäta」は、ちゃんとした{食事|しょくじ}の{代|か}わりに、1{日中|にちじゅう}ちょこちょこ{食|た}べることです。"
    },
    {
     "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "promptSv": "Vad ska Max dricka i stället för läsk?",
+    "promptSv": "Varför är fiberrik mat bra enligt läkaren?",
     "options": [
-     "Juice",
-     "Kaffe",
-     "Vatten",
-     "Mjölk"
+     "Den är billig.",
+     "Den smakar sött.",
+     "Man känner sig mätt länge.",
+     "Den är lätt att laga."
     ],
     "correctIndex": 2,
-    "explanationSv": "Drick vatten i stället för läsk.",
-    "explanationJa": "{水|みず}です。"
+    "explanationSv": "Fiberrik mat gör att man känner sig mätt länge.",
+    "explanationJa": "{食物繊維|しょくもつせんい}の{多|おお}い{食|た}べ{物|もの}は、{長|なが}い{間|あいだ}お{腹|なか}がいっぱいに{感|かん}じられるからです。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Det är bra att välja mat som är nyckelhålsmärkt.",
+    "statementSv": "De nya kostvanorna har gett Takeshi mer energi.",
     "correct": true,
-    "explanationSv": "Den innehåller mindre socker och salt.",
-    "explanationJa": "{砂糖|さとう}と{塩|しお}が{少|すく}ないので、よい{選択|せんたく}です。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Nyckelhålet är en symbol för livsmedel som har mindre socker och salt, mer fibrer och fullkorn eller nyttigare fett än andra livsmedel av samma typ.",
-    "source": "Livsmedelsverket: Nyckelhålet",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Tallriksmodellen visar hur man kan fördela maten på tallriken, med en stor del grönsaker.",
-    "source": "Livsmedelsverket: Tallriksmodellen",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "explanationSv": "– Jag är mycket piggare, säger han.",
+    "explanationJa": "{食習慣|しょくしゅうかん}を{変|か}えて、ずっと{元気|げんき}になりました。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om vad ni äter.",
+  "scenarioSv": "Ni pratar om mat och kostvanor.",
   "discussionPoints": [
-   "Äter du regelbundet?",
+   "Äter du regelbundet, eller småäter du ofta?",
+   "Vilken skräpmat är svårast att låta bli?",
    "Vad äter du till frukost?",
-   "Brukar du småäta mellan måltiderna?",
-   "Finns det en symbol som Nyckelhålet i Japan?"
+   "Vad är skillnaden mellan svenska och japanska måltider?"
   ]
- }
+ },
+ "standard": 2
 }

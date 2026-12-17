@@ -1,24 +1,23 @@
 {
- "standard": 2,
  "id": "m.gemensam-vardag",
- "contentVersion": 2,
- "updatedAt": "2026-12-03",
+ "contentVersion": 3,
+ "updatedAt": "2026-12-17",
  "titleSv": "Gemensam vardag",
- "titleJa": "{二人|ふたり}の{日常|にちじょう}",
- "descriptionSv": "Lär dig prata om hur ett par delar på sysslor, pengar och ansvar i vardagen, och om hur man håller kärleken levande.",
- "descriptionJa": "カップルが{毎日|まいにち}の{家事|かじ}・お{金|かね}・{責任|せきにん}をどう{分|わ}け{合|あ}うか、そして{愛|あい}をどう{保|たも}つかについて{話|はな}せるようになります。",
+ "titleJa": "{共|とも}に{過|す}ごす{日常|にちじょう}",
+ "descriptionSv": "Lär dig prata om hur ett par delar på sysslor och pengar när de bor tillsammans, och om små saker som stör i vardagen.",
+ "descriptionJa": "{一緒|いっしょ}に{暮|く}らすカップルが{家事|かじ}やお{金|かね}をどう{分|わ}けるか、また{日常|にちじょう}のちょっとしたイライラについて{話|はな}せるようになります。",
  "categoryId": "R02-A04-T03",
  "tags": [
-  "kärlek",
-  "vardag",
-  "par"
+  "relationer",
+  "hemmet",
+  "vardag"
  ],
  "level": "B1",
  "prerequisites": [
-  "m.sambo-och-aktenskap"
+  "m.vanner-ovanner-och-att-prata-ut"
  ],
  "related": [],
- "recommendedOrder": 1025,
+ "recommendedOrder": 1000.6148000000001,
  "words": [
   {
    "senseId": "s.vardagsliv.1",
@@ -41,15 +40,7 @@
    "active": true
   },
   {
-   "senseId": "s.ta-ansvar.1",
-   "active": true
-  },
-  {
    "senseId": "s.jämställd.1",
-   "active": true
-  },
-  {
-   "senseId": "s.jämställdhet.1",
    "active": true
   },
   {
@@ -67,114 +58,91 @@
   {
    "senseId": "s.irritationsmoment.1",
    "active": true
-  },
-  {
-   "senseId": "s.gnata.1",
-   "active": true
-  },
-  {
-   "senseId": "s.dejtkväll.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kvalitetstid.1",
-   "active": true
-  },
-  {
-   "senseId": "s.vardagsromantik.1",
-   "active": true
-  },
-  {
-   "senseId": "s.sova-sked.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kärleksfull.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Vardag för två",
+  "titleSv": "Sara och Johan bor ihop",
   "paragraphs": [
-   "Sara och Johan har varit gifta i ett år. Vardagslivet är inte så romantiskt. Efter smekmånaden kom vardagslunken med jobb, middagar och disk.",
-   "Sara tycker att den värsta hushållssysslan är att tvätta. De delar på sysslorna: – Jag lagade mat i går, så nu är det din tur att diska, säger hon. Johan tar ansvar för städningen.",
-   "De vill ha ett jämställt förhållande. För Sara är jämställdhet viktigt. De har gemensam ekonomi och betalar räkningarna från ett gemensamt konto.",
-   "Johan har vant sig vid att Sara sjunger i duschen. Ett irritationsmoment är Johans strumpor på golvet, och ibland gnatar Sara om dem.",
-   "Varje fredag har de dejtkväll. Det är kvalitetstid utan mobiler. Johan tror på vardagsromantik och lägger en lapp i Saras väska. De sover sked på natten. – Vardagen kan också vara kärleksfull, säger Sara."
+   "För ett halvår sedan flyttade Sara och Johan ihop. De tyckte att det skulle bli lätt, men vardagslivet blev annorlunda än de trodde.",
+   "Först bestämde de att de skulle dela på sysslorna. Båda vill ha ett jämställt förhållande. På kylskåpet sitter en lista med alla hushållssysslor: diska, tvätta, städa badrummet och handla. Johan tycker minst om att städa badrummet. – Din tur i dag, säger Sara varje söndag och ler.",
+   "De har också gemensam ekonomi. Båda sätter in pengar på ett gemensamt konto, och därifrån betalar de hyran, maten och räkningarna. Det har fungerat bra.",
+   "Det tog tid att vänja sig vid varandras vanor. Johan har vant sig vid att Sara sjunger i duschen. Men ett irritationsmoment finns kvar: Johans strumpor på golvet.",
+   "Nu har de kommit in i vardagslunken. Det är jobb, middag, tv och sömn. – Ibland är det lite tråkigt, säger Johan. – Men jag tycker att det känns tryggt, säger Sara. Därför har de bestämt att fredagen är deras kväll, utan mobiler."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vilken hushållssyssla tycker Sara är värst?",
+    "promptSv": "Vilken syssla tycker Johan minst om?",
     "options": [
      "Att diska",
-     "Att städa",
      "Att tvätta",
-     "Att laga mat"
+     "Att handla",
+     "Att städa badrummet"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Sara tycker att den värsta hushållssysslan är att tvätta.",
-    "explanationJa": "{洗濯|せんたく}です。"
+    "correctIndex": 3,
+    "explanationSv": "Johan tycker minst om att städa badrummet.",
+    "explanationJa": "ヨハンはバスルームの{掃除|そうじ}がいちばん{嫌|きら}いです。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vem tar ansvar för städningen?",
-    "options": [
-     "Johan",
-     "Sara",
-     "Båda",
-     "Ingen"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Johan tar ansvar för städningen.",
-    "explanationJa": "ヨハンです。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q3",
-    "focus": "detail",
-    "statementSv": "De har var sitt konto för räkningarna.",
-    "correct": false,
-    "explanationSv": "… betalar räkningarna från ett gemensamt konto.",
-    "explanationJa": "{共同|きょうどう}{口座|こうざ}から{払|はら}っています。"
+    "statementSv": "Sara och Johan betalar hyran från ett gemensamt konto.",
+    "correct": true,
+    "explanationSv": "Båda sätter in pengar på ett gemensamt konto, och därifrån betalar de hyran, maten och räkningarna.",
+    "explanationJa": "{共同|きょうどう}{口座|こうざ}から{家賃|やちん}を{払|はら}っています。"
    },
    {
     "kind": "choice",
-    "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vad är ett irritationsmoment?",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Vad menar Sara när hon säger ”Din tur i dag”?",
     "options": [
-     "Saras sång",
-     "Johans strumpor på golvet",
-     "Dejtkvällen",
-     "Disken"
+     "Att Johan får välja vad de ska äta.",
+     "Att Johan ska gå ut först.",
+     "Att det är Johan som ska städa badrummet.",
+     "Att det är Johan som har fel."
     ],
-    "correctIndex": 1,
-    "explanationSv": "Ett irritationsmoment är Johans strumpor på golvet …",
-    "explanationJa": "ヨハンの{靴下|くつした}です。"
+    "correctIndex": 2,
+    "explanationSv": "– Din tur i dag, säger Sara varje söndag och ler.",
+    "explanationJa": "「din tur」は「あなたの{番|ばん}」で、ヨハンがバスルームを{掃除|そうじ}する{番|ばん}だという{意味|いみ}です。"
    },
    {
     "kind": "truefalse",
+    "id": "q4",
+    "focus": "detail",
+    "statementSv": "Sara stör sig på att Johan sjunger i duschen.",
+    "correct": false,
+    "explanationSv": "Johan har vant sig vid att Sara sjunger i duschen.",
+    "explanationJa": "シャワーで{歌|うた}うのはサラで、ヨハンはそれに{慣|な}れました。"
+   },
+   {
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Johan gör små romantiska saker i vardagen.",
-    "correct": true,
-    "explanationSv": "Johan tror på vardagsromantik och lägger en lapp i Saras väska.",
-    "explanationJa": "{小|ちい}さなロマンチックなことをします。"
+    "promptSv": "Varför har de bestämt att fredagen är deras kväll?",
+    "options": [
+     "De jobbar inte på fredagar.",
+     "Vardagslunken kan bli lite tråkig.",
+     "Johan vill titta på tv.",
+     "De har inte gemensam ekonomi."
+    ],
+    "correctIndex": 1,
+    "explanationSv": "– Ibland är det lite tråkigt, säger Johan.",
+    "explanationJa": "いつもの{毎日|まいにち}が{少|すこ}し{退屈|たいくつ}になることもあるので、{金曜|きんよう}の{夜|よる}を{二人|ふたり}の{時間|じかん}にしています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om vardagen i ett förhållande.",
+  "scenarioSv": "Ni pratar om hur man delar på vardagen när man bor tillsammans med någon.",
   "discussionPoints": [
-   "Hur delar ni på hushållssysslorna där du bor?",
-   "Vad är ett vanligt irritationsmoment?",
-   "Vad är vardagsromantik för dig?",
-   "Tycker du att par ska ha gemensam ekonomi?"
+   "Hur delar ni på sysslorna där du bor?",
+   "Vilken hushållssyssla tycker du minst om?",
+   "Vad tycker du om gemensam ekonomi för ett par?",
+   "Hur delar par på sysslorna i Japan, tror du?"
   ]
- }
+ },
+ "standard": 2
 }

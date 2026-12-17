@@ -1,11 +1,11 @@
 {
  "id": "m.inspelning-och-mixning",
- "contentVersion": 3,
- "updatedAt": "2026-12-13",
+ "contentVersion": 4,
+ "updatedAt": "2026-12-17",
  "titleSv": "Inspelning och mixning",
  "titleJa": "{録音|ろくおん}とミキシング",
- "descriptionSv": "Hur man talar om att spela in musik i en studio: tagningar och spår, att göra pålägg och ta om, och hur ljudet blandas och redigeras till en färdig inspelning.",
- "descriptionJa": "スタジオで{音楽|おんがく}を{録音|ろくおん}することについて{話|はな}す{言葉|ことば}：テイクとトラック、{重|かさ}ね{録|ど}りや{録|と}り{直|なお}し、{音|おと}を{混|ま}ぜて{編集|へんしゅう}し、{完成|かんせい}した{録音|ろくおん}にするまでを{学|まな}びます。",
+ "descriptionSv": "Lär dig berätta hur det går till att spela in musik i en studio, från de första försöken till en färdig inspelning, och vad man gör när något inte blev bra.",
+ "descriptionJa": "スタジオで{音楽|おんがく}を{録音|ろくおん}する{流|なが}れを、{最初|さいしょ}のテイクから{完成|かんせい}まで{話|はな}し、うまくいかなかったときにどうするかを{説明|せつめい}できるようになります。",
  "categoryId": "R08-A02-T04",
  "tags": [
   "musik",
@@ -14,25 +14,13 @@
  ],
  "level": "B1",
  "prerequisites": [
-  "m.musikproduktion"
+  "m.trablasinstrument"
  ],
  "related": [],
- "recommendedOrder": 4445,
+ "recommendedOrder": 4410.627,
  "words": [
   {
-   "senseId": "s.spela-in.1",
-   "active": true
-  },
-  {
-   "senseId": "s.inspelning.1",
-   "active": true
-  },
-  {
    "senseId": "s.studio.1",
-   "active": true
-  },
-  {
-   "senseId": "s.hörlur.1",
    "active": true
   },
   {
@@ -53,18 +41,10 @@
   },
   {
    "senseId": "s.pålägg.3",
-   "active": false
-  },
-  {
-   "senseId": "s.mixerbord.1",
    "active": true
   },
   {
-   "senseId": "s.reglage.1",
-   "active": false
-  },
-  {
-   "senseId": "s.volym.1",
+   "senseId": "s.mixerbord.1",
    "active": true
   },
   {
@@ -73,10 +53,6 @@
   },
   {
    "senseId": "s.ljudbild.1",
-   "active": false
-  },
-  {
-   "senseId": "s.brus.1",
    "active": true
   },
   {
@@ -88,8 +64,8 @@
   "titleSv": "En vecka i studion",
   "paragraphs": [
    "I september åker Kenjis band till Stockholm för att spela in sin första skiva. Skivbolaget har hyrt en studio i en gammal fabrik i fem dagar. Lisa, producenten, och en ljudtekniker, Daniel, väntar på dem.",
-   "Först spelar bandet in grunden: trummor, bas och gitarr. Alla har hörlurar på sig. Varje instrument hamnar på ett eget spår, så att man kan ändra det senare. Efter den fjärde tagningen säger Lisa: – Nu sitter den!",
-   "Sedan gör Kenji pålägg med en andra gitarr, och Maja går in i sångbåset. Hon sjunger refrängen många gånger. – Ta om den sista raden, säger Lisa genom mikrofonen. Lite mjukare den här gången.",
+   "Först spelar bandet in grunden: trummor och bas. Alla har hörlurar på sig. Varje instrument hamnar på ett eget spår, så att man kan ändra det senare. Efter den fjärde tagningen säger Lisa: – Nu sitter den!",
+   "Sedan gör Kenji pålägg på piano, och Maja går in i sångbåset. Hon sjunger refrängen många gånger. – Ta om den sista raden, säger Lisa genom mikrofonen. Lite mjukare den här gången.",
    "Den sista dagen är det mixning. Daniel sitter vid mixerbordet och flyttar reglage upp och ner. Han sänker volymen på trummorna och höjer sången. Han tar också bort ett brus från en gammal förstärkare.",
    "Till sist klipper Lisa bort några sekunder tystnad i början av en låt. Bandet lyssnar på hela inspelningen. – Ljudbilden är fantastisk, säger Oskar. Det låter som ett riktigt band. – Ni är ett riktigt band, svarar Lisa."
   ],
@@ -107,12 +83,12 @@
     ],
     "correctIndex": 2,
     "explanationSv": "Skivbolaget har hyrt en studio i en gammal fabrik i fem dagar.",
-    "explanationJa": "5{日間|かかん}です。"
+    "explanationJa": "{古|ふる}い{工場|こうじょう}のスタジオを5{日間|かかん}{借|か}りています。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför spelas varje instrument in på ett eget spår?",
     "options": [
      "Så att det låter högre",
@@ -122,7 +98,7 @@
     ],
     "correctIndex": 1,
     "explanationSv": "Varje instrument hamnar på ett eget spår, så att man kan ändra det senare.",
-    "explanationJa": "{後|あと}で{変|か}えられるようにするためです。"
+    "explanationJa": "{後|あと}でそれぞれの{楽器|がっき}の{音|おと}を{変|か}えられるようにするためです。"
    },
    {
     "kind": "choice",
@@ -137,7 +113,7 @@
     ],
     "correctIndex": 1,
     "explanationSv": "– Ta om den sista raden, säger Lisa genom mikrofonen.",
-    "explanationJa": "マヤにその{行|ぎょう}をもう{一度|いちど}{歌|うた}ってほしいのです。"
+    "explanationJa": "「ta om」はもう{一度|いちど}やり{直|なお}すことです。マヤにその{行|ぎょう}をもう{一度|いちど}{歌|うた}ってほしいのです。"
    },
    {
     "kind": "truefalse",

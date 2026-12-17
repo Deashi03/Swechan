@@ -1,49 +1,29 @@
 {
  "id": "m.overklaga-myndighetsbeslut",
- "contentVersion": 8,
- "updatedAt": "2026-12-13",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-17",
  "titleSv": "Överklaga myndighetsbeslut",
  "titleJa": "{行政|ぎょうせい}の{決定|けってい}への{不服申立|ふふくもうした}て",
- "descriptionSv": "Lär dig hur du överklagar ett beslut som du inte håller med om, vilka tider som gäller och vilka domstolar som kan pröva saken.",
- "descriptionJa": "{納得|なっとく}できない{決定|けってい}への{不服|ふふく}の{申|もう}し{立|た}て{方|かた}、{期限|きげん}、{審理|しんり}する{裁判所|さいばんしょ}について{学|まな}びます。",
+ "descriptionSv": "Lär dig förstå hur du överklagar ett beslut från en svensk myndighet, vad som händer sedan och hur du kan ta del av myndighetens handlingar.",
+ "descriptionJa": "スウェーデンの{役所|やくしょ}の{決定|けってい}に{不服|ふふく}を{申|もう}し{立|た}てる{方法|ほうほう}、その{後|あと}の{流|なが}れ、そして{役所|やくしょ}の{文書|ぶんしょ}を{見|み}る{方法|ほうほう}を{理解|りかい}できるようになります。",
  "categoryId": "R03-A02-T06",
  "tags": [
-  "juridik",
-  "förvaltning"
+  "samhälle",
+  "myndigheter"
  ],
- "level": "B2",
+ "level": "C1",
  "prerequisites": [
   "m.ansokan-och-tillstand"
  ],
  "related": [],
- "recommendedOrder": 1453,
+ "recommendedOrder": 1400.6231,
  "words": [
-  {
-   "senseId": "s.överklaga.1",
-   "active": true
-  },
-  {
-   "senseId": "s.överklagandetid.1",
-   "active": true
-  },
   {
    "senseId": "s.överklagandehänvisning.1",
    "active": true
   },
   {
-   "senseId": "s.skriftlig.1",
-   "active": true
-  },
-  {
-   "senseId": "s.lämna-in.1",
-   "active": true
-  },
-  {
    "senseId": "s.avvisa.1",
-   "active": false
-  },
-  {
-   "senseId": "s.ompröva.1",
    "active": true
   },
   {
@@ -51,24 +31,8 @@
    "active": true
   },
   {
-   "senseId": "s.rätta.1",
-   "active": true
-  },
-  {
-   "senseId": "s.rättelse.1",
-   "active": true
-  },
-  {
-   "senseId": "s.förvaltningsrätt.1",
-   "active": true
-  },
-  {
-   "senseId": "s.upphäva.1",
-   "active": true
-  },
-  {
    "senseId": "s.inhibition.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.kammarrätt.1",
@@ -76,143 +40,107 @@
   },
   {
    "senseId": "s.Högsta-förvaltningsdomstolen.1",
-   "active": false
-  },
-  {
-   "senseId": "s.vinna-laga-kraft.1",
    "active": true
   },
   {
    "senseId": "s.Justitieombudsmannen.1",
-   "active": false
+   "active": true
+  },
+  {
+   "senseId": "s.begära-ut.1",
+   "active": true
+  },
+  {
+   "senseId": "s.diarium.1",
+   "active": true
+  },
+  {
+   "senseId": "s.diarieföra.1",
+   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Eva vill överklaga",
+  "titleSv": "När man inte är nöjd med ett beslut",
   "paragraphs": [
-   "Eva har ont i knäna och kan inte längre åka buss. Hon sökte färdtjänst, men kommunen sa nej. – Jag tycker att beslutet är fel, säger hon till sin dotter Sara. – Då ska du överklaga, svarar Sara.",
-   "Sist i beslutet finns en överklagandehänvisning. Där står att hon måste överklaga skriftligt och att överklagandetiden är tre veckor från den dag Eva fick beslutet. Det står också att hon ska lämna in sitt brev till kommunen, inte direkt till domstolen. Om brevet kommer in för sent, kommer kommunen att avvisa det.",
-   "Eva skriver ett brev och bifogar ett nytt läkarintyg. Kommunen måste först ompröva beslutet. Vid omprövningen ändrar den inte sitt nej, men den rättar ett datum som var fel. Efter den rättelsen skickar kommunen Evas brev vidare till förvaltningsrätten.",
-   "Förvaltningsrätten ger Eva rätt och upphäver kommunens beslut. Kommunen kan överklaga till kammarrätten och sedan till Högsta förvaltningsdomstolen, men gör det inte. Beslutet vinner laga kraft efter tre veckor.",
-   "Evas granne har också fått ett beslut: han ska riva ett gammalt garage inom en månad. Han har överklagat och ber förvaltningsrätten om inhibition, så att han inte behöver riva garaget innan domstolen har bestämt sig. Han tycker dessutom att kommunen har varit otrevlig mot honom. Det kan han anmäla till Justitieombudsmannen, JO."
+   "Den som får ett beslut från en myndighet och inte är nöjd kan oftast överklaga. Hur man gör står i överklagandehänvisningen, som brukar finnas i slutet av beslutet. Där står att man ska överklaga skriftligt, vart brevet ska skickas och hur lång tid man har på sig.",
+   "Brevet skickas först till den myndighet som har fattat beslutet. Myndigheten gör då en omprövning, alltså tittar på sitt eget beslut igen. Om den ser att beslutet var fel ändrar den det. Annars skickar den överklagandet vidare till förvaltningsrätten. Om brevet kommer in för sent kommer myndigheten att avvisa det. Det betyder att ingen tittar på vad det handlar om alls. Ett avslag är något annat: då har man tittat på saken och sagt nej.",
+   "Många beslut gäller direkt, även när de har överklagats. Om det kan bli svårt att ändra saker i efterhand, till exempel om någon måste flytta, kan man be domstolen om inhibition. Då väntar man med att genomföra beslutet tills domstolen har bestämt sig. Förvaltningsrättens dom kan i sin tur överklagas till en kammarrätt, och till sist till Högsta förvaltningsdomstolen. Den tar bara upp ett fåtal mål varje år, främst sådana som visar hur lagen ska användas i andra fall.",
+   "Den som tycker att en myndighet har behandlat en fel kan också vända sig till Justitieombudsmannen, JO. Sverige var det första landet med en sådan ombudsman, redan 1809. JO kan kritisera en myndighet men kan inte ändra ett beslut.",
+   "För att kunna överklaga behöver man ofta veta vad som finns hos myndigheten. Enligt offentlighetsprincipen får alla begära ut allmänna handlingar, utan att säga vem de är. När en handling kommer in ska myndigheten som huvudregel diarieföra den. Det gör att man kan se i myndighetens diarium vilka handlingar som finns, även om själva handlingen är hemlig."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur lång är överklagandetiden för Eva?",
+    "promptSv": "Var står det hur man överklagar ett beslut?",
     "options": [
-     "En vecka",
-     "Tre veckor",
-     "Tre månader",
-     "Ett år"
+     "I diariet",
+     "Hos JO",
+     "I överklagandehänvisningen",
+     "I kammarrätten"
     ],
-    "correctIndex": 1,
-    "explanationSv": "… överklagandetiden är tre veckor från den dag Eva fick beslutet.",
-    "explanationJa": "{不服申立期間|ふふくもうしたてきかん}は{三週間|さんしゅうかん}です。"
+    "correctIndex": 2,
+    "explanationSv": "Hur man gör står i överklagandehänvisningen, som brukar finnas i slutet av beslutet.",
+    "explanationJa": "{不服|ふふく}の{申|もう}し{立|た}て{方|かた}は、{決定|けってい}の{最後|さいご}にある{不服申立|ふふくもうした}ての{教示|きょうじ}に{書|か}かれています。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vart ska Eva skicka brevet där hon överklagar?",
-    "options": [
-     "Till kommunen",
-     "Direkt till förvaltningsrätten",
-     "Till JO",
-     "Till kammarrätten"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "… hon ska lämna in sitt brev till kommunen, inte direkt till domstolen.",
-    "explanationJa": "{決定|けってい}を{下|くだ}した{市|し}に{出|だ}します。"
+    "statementSv": "JO kan ändra ett beslut från en myndighet.",
+    "correct": false,
+    "explanationSv": "JO kan kritisera en myndighet men kan inte ändra ett beslut.",
+    "explanationJa": "JOは{役所|やくしょ}を{批判|ひはん}できますが、{決定|けってい}を{変|か}えることはできません。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad ändrade kommunen efter omprövningen?",
+    "promptSv": "Ett överklagande kom in en vecka för sent, och ingen läste vad det handlade om. Vad hände med det?",
     "options": [
-     "Hela beslutet",
-     "Ett datum som var fel",
-     "Ingenting alls",
-     "Evas adress"
+     "Det fick bifall",
+     "Det diariefördes inte",
+     "Det fick inhibition",
+     "Det avvisades"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Vid omprövningen ändrar den inte sitt nej, men den rättar ett datum som var fel.",
-    "explanationJa": "{間違|まちが}っていた{日付|ひづけ}だけを{訂正|ていせい}しました。"
+    "correctIndex": 3,
+    "explanationSv": "Om brevet kommer in för sent kommer myndigheten att avvisa det.",
+    "explanationJa": "{期限|きげん}を{過|す}ぎて{届|とど}いた{不服申立|ふふくもうした}ては、{審理|しんり}されずに{却下|きゃっか}されます。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Förvaltningsrätten upphävde kommunens beslut.",
+    "focus": "inference",
+    "statementSv": "Man kan få veta att en hemlig handling finns, även om man inte får läsa den.",
     "correct": true,
-    "explanationSv": "Förvaltningsrätten ger Eva rätt och upphäver kommunens beslut.",
-    "explanationJa": "{行政裁判所|ぎょうせいさいばんしょ}は{市|し}の{決定|けってい}を{取|と}り{消|け}しました。"
+    "explanationSv": "Det gör att man kan se i myndighetens diarium vilka handlingar som finns, även om själva handlingen är hemlig.",
+    "explanationJa": "{文書|ぶんしょ}そのものが{秘密|ひみつ}でも、{文書登録簿|ぶんしょとうろくぼ}を{見|み}ればどんな{文書|ぶんしょ}があるかがわかります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "JO kan ändra beslutet om garaget.",
-    "correct": false,
-    "explanationSv": "Han tycker dessutom att kommunen har varit otrevlig mot honom. Det kan han anmäla till Justitieombudsmannen, JO.",
-    "explanationJa": "JOは{役所|やくしょ}の{対応|たいおう}を{調|しら}べますが、{決定|けってい}は{変|か}えられません。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Ett beslut av en förvaltningsmyndighet överklagas som huvudregel till allmän förvaltningsdomstol. Överklagandet ska vara skriftligt, ges in till den myndighet som har meddelat beslutet och ha kommit in inom tre veckor från den dag då klaganden fick del av beslutet (40–44 §§).",
-    "source": "Förvaltningslagen (2017:900) 40–44 §§",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Den myndighet som har meddelat beslutet prövar om överklagandet har kommit in i rätt tid och avvisar det om det har kommit in för sent; om beslutet inte ändras skickas överklagandet vidare till den instans som ska pröva det (45–46 §§).",
-    "source": "Förvaltningslagen (2017:900) 45–46 §§",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "En myndighet får rätta ett beslut som innehåller en uppenbar felaktighet till följd av skrivfel, räknefel eller liknande förbiseende (36 §). Den ska ändra ett beslut som den har meddelat som första instans om beslutet i något väsentligt avseende är oriktigt och kan ändras snabbt och enkelt utan att det blir till nackdel för någon enskild part (38 §).",
-    "source": "Förvaltningslagen (2017:900) 36 och 38 §§",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Den domstol som ska pröva ett överklagande får bestämma att det överklagade beslutet tills vidare inte ska gälla, så kallad inhibition (28 §).",
-    "source": "Förvaltningsprocesslagen (1971:291) 28 §",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Beslut i ärenden om färdtjänst får överklagas hos allmän förvaltningsdomstol, och prövningstillstånd krävs vid överklagande till kammarrätten.",
-    "source": "Lagen (1997:736) om färdtjänst",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "De allmänna förvaltningsdomstolarna är förvaltningsrätterna, de fyra kammarrätterna (Stockholm, Göteborg, Sundsvall och Jönköping) och Högsta förvaltningsdomstolen, som hette Regeringsrätten fram till 2011.",
-    "source": "Sveriges Domstolar, domstol.se",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Justitieombudsmannen (JO) granskar på riksdagens uppdrag att myndigheterna följer lagar och förordningar. JO kan kritisera men inte ändra myndigheternas beslut. Ämbetet inrättades 1809.",
-    "source": "Riksdagens ombudsmän (JO), jo.se",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "promptSv": "När kan det vara viktigt att be om inhibition?",
+    "options": [
+     "När man vill begära ut en handling",
+     "När ett beslut skulle tvinga någon att flytta",
+     "När JO har kritiserat myndigheten",
+     "När beslutet är gynnande"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Om det kan bli svårt att ändra saker i efterhand, till exempel om någon måste flytta, kan man be domstolen om inhibition.",
+    "explanationJa": "{引|ひ}っ{越|こ}しなど、あとから{元|もと}に{戻|もど}すのが{難|むずか}しい{場合|ばあい}は、{執行停止|しっこうていし}を{求|もと}めることができます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att överklaga beslut från myndigheter.",
+  "scenarioSv": "Ni pratar om att överklaga beslut och om insyn i myndigheter.",
   "discussionPoints": [
    "Har du eller någon du känner överklagat ett beslut? Hur gick det?",
-   "Är tre veckor en rimlig överklagandetid? Varför eller varför inte?",
-   "Vad är skillnaden mellan att överklaga och att anmäla till JO?",
-   "Hur fungerar det i Japan om man inte håller med en myndighet?"
+   "Vad tycker du om att alla får begära ut allmänna handlingar?",
+   "Finns det något som liknar JO i Japan?",
+   "Varför är det viktigt att ett beslut förklarar hur man överklagar?"
   ]
  },
  "standard": 2

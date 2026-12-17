@@ -1,23 +1,31 @@
 {
  "id": "m.virus-och-viruspartiklar",
- "contentVersion": 9,
- "updatedAt": "2026-12-13",
+ "contentVersion": 10,
+ "updatedAt": "2026-12-17",
  "titleSv": "Virus och viruspartiklar",
  "titleJa": "ウイルスとウイルス{粒子|りゅうし}",
- "descriptionSv": "Lär dig hur ett virus är byggt och hur det använder våra celler för att bli fler, och hur förkylning, magsjuka, vaccin och immunitet hänger ihop.",
- "descriptionJa": "ウイルスの{構造|こうぞう}と、ウイルスがわたしたちの{細胞|さいぼう}を{使|つか}って{増|ふ}えるしくみを{学|まな}び、{風邪|かぜ}、{胃腸炎|いちょうえん}、ワクチン、{免疫|めんえき}の{関係|かんけい}を{理解|りかい}します。",
+ "descriptionSv": "Lär dig förklara skillnaden mellan virus och bakterier och beskriva hur ett virus tar sig in i en cell och blir fler.",
+ "descriptionJa": "ウイルスと{細菌|さいきん}の{違|ちが}いを{説明|せつめい}し、ウイルスがどのように{細胞|さいぼう}に{入|はい}り{込|こ}んで{増|ふ}えるかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A05-T04",
  "tags": [
   "biologi",
-  "mikrobiologi"
+  "virus"
  ],
  "level": "B2",
  "prerequisites": [
   "m.bakteriers-uppbyggnad"
  ],
  "related": [],
- "recommendedOrder": 3542,
+ "recommendedOrder": 3510.6241,
  "words": [
+  {
+   "senseId": "s.mjölksyrabakterie.1",
+   "active": true
+  },
+  {
+   "senseId": "s.tarmflora.1",
+   "active": true
+  },
   {
    "senseId": "s.virus.1",
    "active": true
@@ -27,12 +35,8 @@
    "active": true
   },
   {
-   "senseId": "s.arvsmassa.1",
-   "active": true
-  },
-  {
    "senseId": "s.proteinhölje.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.infektera.1",
@@ -40,7 +44,7 @@
   },
   {
    "senseId": "s.värdcell.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.virusinfektion.1",
@@ -48,69 +52,37 @@
   },
   {
    "senseId": "s.bakteriofag.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.förkylning.1",
    "active": true
-  },
-  {
-   "senseId": "s.magsjuka.1",
-   "active": true
-  },
-  {
-   "senseId": "s.symtom.1",
-   "active": true
-  },
-  {
-   "senseId": "s.inkubationstid.1",
-   "active": true
-  },
-  {
-   "senseId": "s.immun.1",
-   "active": true
-  },
-  {
-   "senseId": "s.vaccin.1",
-   "active": true
-  },
-  {
-   "senseId": "s.mässling.1",
-   "active": true
-  },
-  {
-   "senseId": "s.munsår.1",
-   "active": true
-  },
-  {
-   "senseId": "s.vårta.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Virus i familjen",
+  "titleSv": "Virus – inte riktigt levande",
   "paragraphs": [
-   "Det är februari, och hela familjen Sato är sjuk. Först fick dottern Mika en förkylning med snuva och hosta. Sedan fick pappa Hiro magsjuka. – Det här är virus, säger mamma Saki, som är sjuksköterska.",
-   "På kvällen förklarar Saki för Mika hur ett virus fungerar. Ett virus är mycket mindre än en bakterie. De flesta virus kan man bara se i ett elektronmikroskop. Det består av arvsmassa och ett proteinhölje runt den, men det har ingen egen cell.",
-   "Viruset sätter sig på en cell i kroppen och tar sig in. Det infekterar cellen och använder den som värdcell. Där gör värdcellen tusentals nya virus, som sedan går ut och infekterar fler celler. – Så det är därför jag blir sjuk! säger Mika.",
-   "Det dröjer några dagar innan man får symtom. Den tiden kallas inkubationstid. Efter en virusinfektion blir man ofta immun mot just det viruset en tid. Mot vissa virus, till exempel mässling, finns det vaccin.",
-   "Mika visar en vårta på foten. – Är det också virus? – Ja, säger Saki. Munsår kommer också från ett virus. Det finns till och med virus som bara infekterar bakterier. De kallas bakteriofager."
+   "Alla bakterier är inte farliga. I tarmen lever miljarder bakterier som tillsammans kallas tarmfloran. De hjälper till att bryta ner maten och skyddar oss mot andra bakterier. Mjölksyrabakterier är ett annat exempel på nyttiga bakterier. De gör mjölk till yoghurt och fil och finns också naturligt i tarmen.",
+   "Ett virus är något helt annat än en bakterie. Det är ingen cell, och det är så litet att man inte kan se det i ett vanligt mikroskop. Först när elektronmikroskopet kom på 1930-talet kunde forskarna se hur virus ser ut. Ett virus består bara av arvsmassa och ett proteinhölje som skyddar den.",
+   "Ett virus kan inte äta, växa eller bli fler på egen hand. Därför diskuterar forskare om virus verkligen är levande. För att bli fler måste viruset infektera en cell, som då kallas värdcell. Viruset får värdcellen att göra nya virus i stället för det som cellen brukar göra. Till slut går cellen ofta sönder, och tusentals nya virus kommer ut.",
+   "Vissa virus angriper inte människor, utan bara bakterier. De kallas bakteriofager. En bakteriofag sätter sig på en bakterie och sprutar in sin arvsmassa. Forskare undersöker om man kan använda bakteriofager för att behandla svåra infektioner.",
+   "Den vanligaste virusinfektionen hos människor är förkylning. Viruset infekterar cellerna i näsan och halsen, och man får snuva och ont i halsen. Medicin som dödar bakterier hjälper inte mot virus. Det bästa är oftast att vila, dricka mycket och vänta tills kroppen själv har blivit av med viruset."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur kan man se ett virus?",
+    "promptSv": "Vad gör tarmfloran, enligt texten?",
     "options": [
-     "I ett elektronmikroskop",
-     "Med bara ögonen",
-     "I ett vanligt förstoringsglas",
-     "I en petriskål"
+     "Den gör mjölk till yoghurt",
+     "Den hjälper till att bryta ner maten",
+     "Den gör nya virus",
+     "Den gör oss förkylda"
     ],
-    "correctIndex": 0,
-    "explanationSv": "De flesta virus kan man bara se i ett elektronmikroskop.",
-    "explanationJa": "ほとんどのウイルスは{電子顕微鏡|でんしけんびきょう}でしか{見|み}えません。"
+    "correctIndex": 1,
+    "explanationSv": "De hjälper till att bryta ner maten och skyddar oss mot andra bakterier.",
+    "explanationJa": "{腸内細菌|ちょうないさいきん}は{食|た}べ{物|もの}の{分解|ぶんかい}を{助|たす}け、ほかの{細菌|さいきん}からわたしたちを{守|まも}ります。"
    },
    {
     "kind": "choice",
@@ -118,89 +90,57 @@
     "focus": "detail",
     "promptSv": "Vad består ett virus av?",
     "options": [
-     "En cell med cellkärna",
-     "Bara protein",
+     "En cell med en flagell",
+     "Tusentals små bakterier",
      "Arvsmassa och ett proteinhölje",
-     "Socker och vatten"
+     "Protein och fett från värdcellen"
     ],
     "correctIndex": 2,
-    "explanationSv": "Det består av arvsmassa och ett proteinhölje runt den, men det har ingen egen cell.",
-    "explanationJa": "{遺伝情報|いでんじょうほう}とタンパク{質|しつ}の{殻|から}でできています。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "usage",
-    "promptSv": "Vad är en värdcell i texten?",
-    "options": [
-     "En cell som dödar virus",
-     "En cell som viruset använder för att göra nya virus",
-     "En bakterie i tarmen",
-     "Ett vaccin"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Det infekterar cellen och använder den som värdcell. Där gör värdcellen tusentals nya virus …",
-    "explanationJa": "ウイルスが{新|あたら}しいウイルスを{作|つく}るために{使|つか}う{細胞|さいぼう}です。"
+    "explanationSv": "Ett virus består bara av arvsmassa och ett proteinhölje som skyddar den.",
+    "explanationJa": "ウイルスは{遺伝情報|いでんじょうほう}と、それを{守|まも}るタンパク{質|しつ}の{殻|から}だけでできています。"
    },
    {
     "kind": "truefalse",
-    "id": "q4",
-    "focus": "detail",
-    "statementSv": "Man får symtom samma dag som viruset kommer in i kroppen.",
+    "id": "q3",
+    "focus": "inference",
+    "statementSv": "Man kan se ett virus i ett vanligt mikroskop.",
     "correct": false,
-    "explanationSv": "Det dröjer några dagar innan man får symtom.",
-    "explanationJa": "{症状|しょうじょう}が{出|で}るまでに{数日|すうじつ}かかります。"
+    "explanationSv": "Det är ingen cell, och det är så litet att man inte kan se det i ett vanligt mikroskop.",
+    "explanationJa": "ウイルスはとても{小|ちい}さいので、ふつうの{顕微鏡|けんびきょう}では{見|み}えません。{電子顕微鏡|でんしけんびきょう}が{必要|ひつよう}です。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "usage",
+    "promptSv": "Vad är en värdcell?",
+    "options": [
+     "En cell som skyddar kroppen mot virus",
+     "En bakterie som lever i tarmen",
+     "Ett virus som angriper bakterier",
+     "En cell som ett virus använder för att bli fler"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "För att bli fler måste viruset infektera en cell, som då kallas värdcell.",
+    "explanationJa": "ウイルスが{増|ふ}えるために{感染|かんせん}する{細胞|さいぼう}を{宿主細胞|しゅくしゅさいぼう}と{言|い}います。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "En bakteriofag kan inte göra Mika sjuk.",
+    "focus": "detail",
+    "statementSv": "Medicin mot bakterier hjälper inte mot förkylning.",
     "correct": true,
-    "explanationSv": "Det finns till och med virus som bara infekterar bakterier. De kallas bakteriofager.",
-    "explanationJa": "バクテリオファージは{細菌|さいきん}にしか{感染|かんせん}しないので、{人|ひと}は{病気|びょうき}になりません。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Ett virus består av arvsmassa (DNA eller RNA) i ett proteinhölje, ibland med ett fetthölje utanpå. Virus har ingen egen ämnesomsättning och förökar sig bara i värdceller.",
-    "source": "Nationalencyklopedin, uppslagsordet ”virus”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "De flesta virus är för små för ett ljusmikroskop och syns bara i elektronmikroskop.",
-    "source": "Nationalencyklopedin, uppslagsordet ”virus”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Förkylning och vinterkräksjuka (norovirus) orsakas av virus. Vårtor orsakas av humant papillomvirus och munsår av herpes simplex-virus.",
-    "source": "1177 Vårdguiden",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Bakteriofager är virus som bara infekterar bakterier.",
-    "source": "Nationalencyklopedin, uppslagsordet ”bakteriofager”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Vaccin mot mässling ingår i det svenska barnvaccinationsprogrammet.",
-    "source": "Folkhälsomyndigheten",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "explanationSv": "Medicin som dödar bakterier hjälper inte mot virus.",
+    "explanationJa": "{風邪|かぜ}はウイルスによるので、{細菌|さいきん}を{殺|ころ}す{薬|くすり}は{効|き}きません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om förkylning, magsjuka och vaccin.",
+  "scenarioSv": "Ni pratar om virus, bakterier och om hur man tar hand om sig när man är sjuk.",
   "discussionPoints": [
-   "Hur ofta får du en förkylning?",
-   "Vad gör du när du är sjuk hemma?",
-   "Vilka vaccin har du fått?",
-   "Tycker du att ett virus är levande? Varför eller varför inte?"
+   "Vad gör du när du har fått en förkylning?",
+   "Äter du mat med mjölksyrabakterier, till exempel yoghurt eller natto?",
+   "Tycker du att virus är levande? Varför eller varför inte?",
+   "Vad gör man i Japan för att inte sprida virus till andra?"
   ]
  },
  "standard": 2

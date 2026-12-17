@@ -1,34 +1,27 @@
 {
  "id": "m.kundtjanst-och-support",
- "contentVersion": 3,
- "updatedAt": "2026-12-13",
+ "contentVersion": 4,
+ "updatedAt": "2026-12-17",
  "titleSv": "Kundtjänst och support",
  "titleJa": "カスタマーサービスとサポート",
- "descriptionSv": "Lär dig kontakta kundtjänst i telefon eller chatt och få hjälp när något inte fungerar.",
- "descriptionJa": "{電話|でんわ}やチャットでカスタマーサービスに{連絡|れんらく}し、{何|なに}かが{動|うご}かないときに{助|たす}けてもらう{方法|ほうほう}を{学|まな}びます。",
+ "descriptionSv": "Lär dig ringa kundtjänst, förstå vad den automatiska rösten säger och reda ut ett fel med en faktura.",
+ "descriptionJa": "カスタマーサービスに{電話|でんわ}し、{自動|じどう}{音声|おんせい}の{案内|あんない}を{理解|りかい}して、{請求書|せいきゅうしょ}の{間違|まちが}いを{解決|かいけつ}できるようになります。",
  "categoryId": "R01-A05-T06",
  "tags": [
-  "tjänster",
-  "kommunikation"
+  "vardag",
+  "kundtjänst",
+  "ekonomi"
  ],
- "level": "A2",
+ "level": "B2",
  "prerequisites": [
-  "m.kemtvatt-och-skradderi"
+  "m.brev-och-paket-som-kommer-fram"
  ],
  "related": [],
- "recommendedOrder": 538,
+ "recommendedOrder": 500.62050000000005,
  "words": [
   {
-   "senseId": "s.kundtjänst.1",
-   "active": true
-  },
-  {
-   "senseId": "s.support.1",
-   "active": true
-  },
-  {
    "senseId": "s.knappval.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.vänligen.1",
@@ -43,125 +36,112 @@
    "active": true
   },
   {
-   "senseId": "s.ringa-tillbaka.1",
+   "senseId": "s.kvittens.1",
    "active": true
   },
   {
-   "senseId": "s.chatt.1",
+   "senseId": "s.portokod.1",
    "active": true
   },
   {
-   "senseId": "s.chatta.1",
+   "senseId": "s.frankera.1",
    "active": true
   },
   {
-   "senseId": "s.chattbot.1",
+   "senseId": "s.bankgiro.1",
    "active": true
   },
   {
-   "senseId": "s.koppla-vidare.1",
+   "senseId": "s.OCR-nummer.1",
    "active": true
   },
   {
-   "senseId": "s.handläggare.1",
-   "active": false
-  },
-  {
-   "senseId": "s.ärendenummer.1",
-   "active": true
-  },
-  {
-   "senseId": "s.felsöka.1",
-   "active": false
-  },
-  {
-   "senseId": "s.starta-om.1",
+   "senseId": "s.påminnelseavgift.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Internet fungerar inte",
+  "titleSv": "Lars ringer kundtjänst",
   "paragraphs": [
-   "Erik har inget internet hemma. Han ringer kundtjänst hos företaget. ”Gör ett knappval: tryck 1 för faktura, tryck 2 för support”, säger telefonen. Erik trycker 2.",
-   "”Vänligen vänta. Du har köplats nummer tolv.” Erik får vänta i telefon i fyrtio minuter. Till slut väljer han att de ska ringa tillbaka.",
-   "Under tiden försöker Aiko chatta med kundtjänst på nätet. Först svarar en chattbot, men den förstår inte frågan. ”Jag kopplar vidare till en person”, skriver den.",
-   "En handläggare tar över chatten. Hon ger Aiko ett ärendenummer. ”Prova att starta om routern”, skriver hon.",
-   "Det hjälper inte. ”Vi ska felsöka problemet och återkomma”, säger företaget när de ringer tillbaka.",
-   "Nästa dag fungerar internet igen. Det var ett fel på hela gatan."
+   "Lars får ett brev från elbolaget. Det är en påminnelse: han har inte betalat fakturan för förra månaden, och nu måste han också betala en påminnelseavgift. Men Lars vet att han har betalat.",
+   "Han ringer kundtjänst. En röst ber honom göra ett knappval: ”Tryck 1 för faktura, tryck 2 för flytt.” Han trycker 1. ”Du har köplats nummer fjorton. Vänligen vänta.” Lars får vänta i telefon i nästan en halvtimme.",
+   "Till sist svarar en kvinna som heter Ingrid. Hon tittar i systemet. – Du har betalat till rätt bankgiro, säger hon, men OCR-numret är fel. Därför vet vi inte att pengarna kommer från dig.",
+   "– Kan du skicka en kopia av betalningen med posten? frågar Ingrid. Avgiften tar vi bort. När vi har fått brevet får du en kvittens i mejlen.",
+   "Lars har inga frimärken hemma. Han köper en portokod i appen, skriver den på kuvertet och frankerar brevet på det sättet. Sedan lägger han det i en brevlåda på vägen till jobbet. Nästa gång ska han kontrollera numret två gånger."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vilken siffra trycker Erik?",
+    "promptSv": "Varför får Lars en påminnelseavgift?",
     "options": [
-     "1",
-     "12",
-     "2",
-     "40"
+     "Han har betalat för mycket.",
+     "Han har flyttat.",
+     "Han har ringt för sent.",
+     "Företaget tror att han inte har betalat."
     ],
-    "correctIndex": 2,
-    "explanationSv": "Erik trycker 2.",
-    "explanationJa": "2です。"
+    "correctIndex": 3,
+    "explanationSv": "Det är en påminnelse: han har inte betalat fakturan för förra månaden, och nu måste han också betala en påminnelseavgift.",
+    "explanationJa": "{電力会社|でんりょくがいしゃ}は、ラーシュがまだ{払|はら}っていないと{思|おも}っているので、{督促手数料|とくそくてすうりょう}を{請求|せいきゅう}しています。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Hur länge väntar Erik i telefon?",
+    "focus": "usage",
+    "promptSv": "Vad betyder ”Du har köplats nummer fjorton”?",
     "options": [
-     "Tolv minuter",
-     "En timme",
-     "Fyrtio minuter",
-     "Fem minuter"
+     "Lars ska trycka 14.",
+     "Lars får vänta fjorton minuter.",
+     "Det är tretton personer före Lars i kön.",
+     "Det är fjorton personer efter Lars."
     ],
     "correctIndex": 2,
-    "explanationSv": "Erik får vänta i telefon i fyrtio minuter.",
-    "explanationJa": "40{分|ぷん}です。"
+    "explanationSv": "”Du har köplats nummer fjorton. Vänligen vänta.”",
+    "explanationJa": "14{番目|ばんめ}ということは、ラーシュの{前|まえ}に13{人|にん}が{待|ま}っているということです。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "Chattboten kan svara på Aikos fråga.",
+    "statementSv": "Lars har betalat till fel bankgiro.",
     "correct": false,
-    "explanationSv": "Först svarar en chattbot, men den förstår inte frågan.",
-    "explanationJa": "{理解|りかい}できません。"
-   },
-   {
-    "kind": "choice",
-    "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vad säger handläggaren att Aiko ska göra?",
-    "options": [
-     "Ringa kundtjänst",
-     "Starta om routern",
-     "Köpa en ny router",
-     "Vänta en vecka"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "”Prova att starta om routern.”",
-    "explanationJa": "ルーターを{再起動|さいきどう}することです。"
+    "explanationSv": "– Du har betalat till rätt bankgiro, säger hon, men OCR-numret är fel.",
+    "explanationJa": "バンクジーロは{正|ただ}しかったのですが、OCR{番号|ばんごう}が{間違|まちが}っていました。"
    },
    {
     "kind": "truefalse",
+    "id": "q4",
+    "focus": "detail",
+    "statementSv": "Lars får en kvittens när företaget har fått hans brev.",
+    "correct": true,
+    "explanationSv": "När vi har fått brevet får du en kvittens i mejlen.",
+    "explanationJa": "{会社|かいしゃ}が{手紙|てがみ}を{受|う}け{取|と}ったら、メールで{受領|じゅりょう}{証明|しょうめい}が{届|とど}きます。"
+   },
+   {
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Felet fanns inte bara hos Erik och Aiko.",
-    "correct": true,
-    "explanationSv": "Det var ett fel på hela gatan.",
-    "explanationJa": "{通|とお}り{全体|ぜんたい}の{問題|もんだい}でした。"
+    "promptSv": "Hur betalar Lars för att skicka brevet?",
+    "options": [
+     "Med frimärken",
+     "Med kontanter på posten",
+     "Med en portokod från appen",
+     "Han behöver inte betala."
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Han köper en portokod i appen, skriver den på kuvertet och frankerar brevet på det sättet.",
+    "explanationJa": "ラーシュはアプリで{料金|りょうきん}コードを{買|か}って{封筒|ふうとう}に{書|か}きます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om kundtjänst: hur länge ni väntar i telefon, om ni hellre chattar och vad ni tycker om chattbotar.",
+  "scenarioSv": "Ni pratar om att ringa kundtjänst och betala räkningar.",
   "discussionPoints": [
-   "När ringde du kundtjänst senast? Varför?",
-   "Väntar du i telefon eller vill du att de ringer tillbaka?",
-   "Vad tycker du om chattbotar?",
-   "Är kundtjänst i Japan annorlunda än i Sverige?"
+   "Hur länge har du fått vänta i telefon som längst?",
+   "Tycker du om knappval, eller vill du hellre tala med en person direkt?",
+   "Hur betalar du fakturor: i appen, på papper eller på något annat sätt?",
+   "Hur skickar man brev i Japan och i Sverige?"
   ]
  },
  "standard": 2

@@ -12,7 +12,7 @@
  * towards blue.
  * Digits, maths signs and ? only; no words, no brands and no agency logos.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, moving, type Svg } from './kit';
 import { HL } from './people';
 import { greyed } from './blindFix';
 import { figure } from './figures';
@@ -165,8 +165,9 @@ export const GALAX_MOTIFS: Record<string, Svg> = {
   /** expandera: the same square of nine dots in three steps, small, bigger and biggest (framed); the distance between all the dots grows, shown by an orange measure under each step that gets longer. */
   'galax.expandera': all(bg(C.paper), ...([[6, 18, 0.45], [30, 30, 0.7], [66, 48, 1]] as const).map(([x, w, o], i) => {
     const y = 58 - w / 2, d = w * 0.3;
-    return all(op(o, rect(x, y, w, w, '#e4ecf8', 2, C.grey, 1.2)), ...range(9).map((j) => circle(f1(x + w * (0.2 + (j % 3) * 0.3)), f1(y + w * (0.2 + Math.floor(j / 3) * 0.3)), 2.2, '#3f6fb5', C.ink, 0.8)),
+    const it = all(op(o, rect(x, y, w, w, '#e4ecf8', 2, C.grey, 1.2)), ...range(9).map((j) => circle(f1(x + w * (0.2 + (j % 3) * 0.3)), f1(y + w * (0.2 + Math.floor(j / 3) * 0.3)), 2.2, '#3f6fb5', C.ink, 0.8)),
       line(`M${f1(x + w * 0.2)} ${f1(y + w + 8)} L${f1(x + w * 0.2 + d)} ${f1(y + w + 8)}`, i === 2 ? HL : C.grey, 2.4), line(`M${f1(x + w * 0.2)} ${f1(y + w + 5)} l0 6 M${f1(x + w * 0.2 + d)} ${f1(y + w + 5)} l0 6`, i === 2 ? HL : C.grey, 1.6));
+    return i === 2 ? moving('galax-expandera', '0%{transform:scale(.6);opacity:.6}60%,100%{transform:scale(1);opacity:1}', { dur: 3.2, spin: true }, it) : it;
   }), frame(62, 30, 56, 56)),
   /** mörk energi: above, in grey, two galaxies pulled together by gravity (grey arrows inwards); below, framed, the same two galaxies pushed apart by an unknown dark purple force with a ? between them (orange arrows outwards). */
   'galax.mörk-energi': all(bg(), starDots(20, 67),

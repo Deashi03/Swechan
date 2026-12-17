@@ -1,7 +1,7 @@
 {
  "id": "m.spraklig-forandring-i-nutid",
- "contentVersion": 5,
- "updatedAt": "2026-12-13",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-17",
  "titleSv": "Språklig förändring i nutid",
  "titleJa": "{現代|げんだい}の{言語変化|げんごへんか}",
  "descriptionSv": "Hur svenskan förändras i dag genom nyord, sociala medier och nya sätt att prata, och hur man diskuterar språkriktighet, könsneutrala ord och språklagen.",
@@ -16,22 +16,10 @@
   "m.svenska-dialektomraden"
  ],
  "related": [],
- "recommendedOrder": 4367,
+ "recommendedOrder": 4310.6066,
  "words": [
   {
-   "senseId": "s.språkförändring.1",
-   "active": true
-  },
-  {
-   "senseId": "s.sociala-medier.1",
-   "active": false
-  },
-  {
    "senseId": "s.nyordslista.1",
-   "active": true
-  },
-  {
-   "senseId": "s.nyord.1",
    "active": true
   },
   {
@@ -51,14 +39,6 @@
    "active": true
   },
   {
-   "senseId": "s.anglicism.1",
-   "active": false
-  },
-  {
-   "senseId": "s.emoji.1",
-   "active": false
-  },
-  {
    "senseId": "s.språkförfall.1",
    "active": true
   },
@@ -75,19 +55,15 @@
    "active": true
   },
   {
-   "senseId": "s.minoritetsspråk.1",
+   "senseId": "s.olaga-integritetsintrång.1",
    "active": true
-  },
-  {
-   "senseId": "s.modersmål.1",
-   "active": false
   }
  ],
  "reading": {
   "titleSv": "Hen, nyord och multietnolekt",
   "paragraphs": [
    "Kenji läser kultursidan i tidningen. Där finns en krönika om språkförändring. Skribenten menar att svenskan förändras snabbare än någonsin, bland annat på grund av sociala medier.",
-   "Varje år publicerar Språkrådet och Språktidningen en nyordslista. Där finns nyord från politik, teknik och vardag. Vissa nyord är slang som bara unga använder, och de försvinner snart. Andra blir en del av standardsvenskan.",
+   "Varje år publicerar Språkrådet och Språktidningen en nyordslista. Där finns nyord från politik, teknik och vardag. Nya ord kommer också från lagar. När olaga integritetsintrång blev ett brott 2018 lärde sig många ett nytt och långt ord, eftersom tidningarna skrev om det när någon hade spridit privata bilder på nätet. Vissa nyord är slang som bara unga använder, och de försvinner snart. Andra blir en del av standardsvenskan.",
    "Ett exempel är pronomenet hen. Det är könsneutralt och används om en person när man inte vet eller inte vill säga om det är en man eller en kvinna. Hen kom med i Svenska Akademiens ordlista 2015. I början var många kritiska, men i dag är ordet vanligt.",
    "I flerspråkiga förorter har ett nytt sätt att prata vuxit fram, som forskare kallar multietnolekt. Det har ord från flera andra språk. Enligt forskarna är det inte dålig svenska, utan en egen variant med egna regler.",
    "Vissa tycker att anglicismer och emojier leder till språkförfall. Andra menar att språkriktighet är viktigt men att förändring är naturlig. Språklagen från 2009 säger att svenska är huvudspråket i Sverige och att fem andra språk är nationella minoritetsspråk. Den som har ett minoritetsspråk som modersmål har rätt att lära sig och använda det. – Äldre klagar på ungdomarnas språk i Japan också, tänker Kenji, och skickar en emoji till en vän."
@@ -148,39 +124,19 @@
     "explanationJa": "{研究者|けんきゅうしゃ}によると、{下手|へた}なスウェーデン{語|ご}ではありません。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "detail",
-    "statementSv": "Sverige har fem nationella minoritetsspråk.",
-    "correct": true,
-    "explanationSv": "Språklagen från 2009 säger att svenska är huvudspråket i Sverige och att fem andra språk är nationella minoritetsspråk.",
-    "explanationJa": "{国|くに}の{少数言語|しょうすうげんご}は{五|いつ}つです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Språkrådet och Språktidningen publicerar varje år en nyordslista.",
-    "source": "Institutet för språk och folkminnen (Isof), Nyordslistor",
-    "checked": "2026-11-26",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Pronomenet hen kom med i den fjortonde upplagan av SAOL 2015.",
-    "source": "Svenska Akademien, SAOL 14 (2015)",
-    "checked": "2026-11-26",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Språklagen (2009:600) säger att svenska är huvudspråk i Sverige och att finska, jiddisch, meänkieli, romani chib och samiska är nationella minoritetsspråk.",
-    "source": "Språklag (2009:600) 4–7 §§",
-    "checked": "2026-11-26",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Den som tillhör en nationell minoritet ska ges möjlighet att lära sig, utveckla och använda minoritetsspråket.",
-    "source": "Språklag (2009:600) 14 §",
-    "checked": "2026-11-26",
-    "recheck": "årligen"
+    "focus": "inference",
+    "promptSv": "Vad tänker Kenji troligen om klagomålen på språkförfall?",
+    "options": [
+     "Att svenskan håller på att försvinna",
+     "Att man inte ska använda emojier",
+     "Att japanskan aldrig förändras",
+     "Att äldre klagar på ungas språk i många länder"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "– Äldre klagar på ungdomarnas språk i Japan också, tänker Kenji, och skickar en emoji till en vän.",
+    "explanationJa": "{日本|にほん}でも{年配|ねんぱい}の{人|ひと}は{若者|わかもの}の{言葉|ことば}に{文句|もんく}を{言|い}う、とケンジは{考|かんが}えています。つまり、どこの{国|くに}にもあることだと{思|おも}っているのでしょう。"
    }
   ]
  },

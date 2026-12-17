@@ -1,11 +1,11 @@
 {
  "id": "m.husrannsakan-och-beslag",
- "contentVersion": 8,
- "updatedAt": "2026-12-09",
- "titleSv": "Husrannsakan och beslag",
- "titleJa": "{家宅捜索|かたくそうさく}と{押収|おうしゅう}",
- "descriptionSv": "Här lär du dig hur man pratar om de tvångsmedel som polisen kan använda för att leta efter bevis. Du får veta vad som skiljer en husrannsakan från en kroppsvisitation och vad som händer med saker som polisen tar i beslag.",
- "descriptionJa": "ここでは、{警察|けいさつ}が{証拠|しょうこ}を{探|さが}すために{使|つか}える{強制処分|きょうせいしょぶん}について{話|はな}す{言葉|ことば}を{学|まな}びます。{家宅捜索|かたくそうさく}とボディチェックの{違|ちが}いや、{警察|けいさつ}が{押収|おうしゅう}した{物|もの}がどうなるかがわかります。",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Häktning och husrannsakan",
+ "titleJa": "{勾留|こうりゅう}と{家宅捜索|かたくそうさく}",
+ "descriptionSv": "Lär dig förklara vilka tvångsmedel polisen får använda, när en domstol kan häkta någon och vilka skäl som krävs för det.",
+ "descriptionJa": "{警察|けいさつ}が{使|つか}える{強制処分|きょうせいしょぶん}、{裁判所|さいばんしょ}が{人|ひと}を{勾留|こうりゅう}できる{場合|ばあい}、そしてそれに{必要|ひつよう}な{理由|りゆう}を{説明|せつめい}できるようになります。",
  "categoryId": "R03-A02-T03",
  "tags": [
   "juridik",
@@ -16,15 +16,35 @@
   "m.gripande-och-anhallande"
  ],
  "related": [],
- "recommendedOrder": 1426,
+ "recommendedOrder": 1400.6034,
  "words": [
   {
-   "senseId": "s.tvångsmedel.1",
-   "active": false
+   "senseId": "s.underrätta.1",
+   "active": true
   },
   {
-   "senseId": "s.ingrepp.1",
-   "active": false
+   "senseId": "s.flyktfara.1",
+   "active": true
+  },
+  {
+   "senseId": "s.försvåra.1",
+   "active": true
+  },
+  {
+   "senseId": "s.häkta.1",
+   "active": true
+  },
+  {
+   "senseId": "s.häkte.1",
+   "active": true
+  },
+  {
+   "senseId": "s.på-fri-fot.1",
+   "active": true
+  },
+  {
+   "senseId": "s.tvångsmedel.1",
+   "active": true
   },
   {
    "senseId": "s.husrannsakan.1",
@@ -32,161 +52,95 @@
   },
   {
    "senseId": "s.genomsöka.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.bryta-upp.2",
    "active": true
-  },
-  {
-   "senseId": "s.polishund.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kroppsvisitera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kroppsvisitation.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kroppsbesiktning.1",
-   "active": false
-  },
-  {
-   "senseId": "s.beslag.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ta-i-beslag.1",
-   "active": true
-  },
-  {
-   "senseId": "s.fynd.2",
-   "active": true
-  },
-  {
-   "senseId": "s.stöldgods.1",
-   "active": true
-  },
-  {
-   "senseId": "s.förvara.1",
-   "active": true
-  },
-  {
-   "senseId": "s.återlämna.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Husrannsakan klockan sju",
+  "titleSv": "Tvångsmedel i en utredning",
   "paragraphs": [
-   "Polisen misstänker att en man har tagit en dator och smycken från en lägenhet. Därför beslutar den som leder utredningen om husrannsakan hos honom. En husrannsakan är ett tvångsmedel och ett stort ingrepp i en människas liv. Därför måste det finnas starka skäl.",
-   "Klockan sju på morgonen ringer poliserna på hans dörr. Ingen öppnar. Till slut måste de bryta upp dörren. De genomsöker hela lägenheten, och en polishund letar i förrådet i källaren.",
-   "Mannen är hemma. Poliserna kroppsvisiterar honom, och vid kroppsvisitationen hittar de en nyckel i hans ficka. Senare görs också en kroppsbesiktning: han får lämna ett prov från munnen.",
-   "Nyckeln går till ett garage. Där gör polisen flera fynd: två datorer, en låda med smycken och mycket annat stöldgods. Poliserna tar i beslag allt som de hittar. Beslaget skrivs in i ett protokoll, och polisen förvarar det på polisstationen.",
-   "En vecka senare får kvinnan som äger datorn komma till polisstationen. Hon känner igen sin dator och sina smycken. När polisen inte längre behöver sakerna för utredningen, återlämnar polisen dem till henne."
+   "När polisen arbetar med ett brott får de ibland använda tvångsmedel. Det är saker som polisen får göra mot en person fast personen inte vill, till exempel gripa hen, häkta hen eller leta i hens bostad. Eftersom tvångsmedel är allvarliga får de bara användas när lagen tillåter det.",
+   "Ett vanligt tvångsmedel är husrannsakan. Då får polisen genomsöka en bostad, ett rum eller en bil för att hitta bevis. Om ingen öppnar dörren kan polisen bryta upp den. Beslutet fattas oftast av den som leder utredningen, men om det är bråttom får polisen göra husrannsakan direkt.",
+   "Den som har gripits och anhållits kan inte sitta i en cell hur länge som helst. Om personen ska stanna kvar längre måste en domstol besluta att häkta hen. Då måste personen vara misstänkt på sannolika skäl, och det måste också finnas ett särskilt skäl.",
+   "Ett sådant skäl är flyktfara, alltså risken att personen flyr och gömmer sig. Ett annat är att personen kan försvåra utredningen, till exempel genom att förstöra bevis eller prata med vittnen. Den som häktas får sitta på ett häkte. Där väntar hen på domstolen, men hen är inte dömd.",
+   "Om domstolen inte tycker att det finns skäl att häkta personen släpps hen på fri fot. Hen kan ändå vara misstänkt, och utredningen fortsätter. När någon har anhållits ska polisen också underrätta en närstående, till exempel en förälder eller en partner, om det inte skadar utredningen."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför måste det finnas starka skäl för en husrannsakan?",
-    "options": [
-     "Det tar lång tid",
-     "Det kostar mycket pengar",
-     "Polishunden blir trött",
-     "Det är ett stort ingrepp i en människas liv"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "En husrannsakan är ett tvångsmedel och ett stort ingrepp i en människas liv. Därför måste det finnas starka skäl.",
-    "explanationJa": "{人|ひと}の{生活|せいかつ}への{大|おお}きな{介入|かいにゅう}だからです。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q2",
     "focus": "detail",
-    "statementSv": "Mannen öppnar dörren för poliserna.",
-    "correct": false,
-    "explanationSv": "Ingen öppnar. Till slut måste de bryta upp dörren.",
-    "explanationJa": "{誰|だれ}も{開|あ}けなかったので、ドアをこじ{開|あ}けました。"
+    "promptSv": "Vem beslutar att häkta någon?",
+    "options": [
+     "En domstol",
+     "Polisen på gatan",
+     "Den misstänkta personen själv",
+     "En närstående"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Om personen ska stanna kvar längre måste en domstol besluta att häkta hen.",
+    "explanationJa": "{勾留|こうりゅう}を{決|き}めるのは{裁判所|さいばんしょ}です。"
    },
    {
     "kind": "choice",
+    "id": "q2",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? Risken att en misstänkt person flyr och gömmer sig kallas …",
+    "options": [
+     "flyktfara",
+     "tvångsmedel",
+     "husrannsakan",
+     "häkte"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Ett sådant skäl är flyktfara, alltså risken att personen flyr och gömmer sig.",
+    "explanationJa": "{逃|に}げて{隠|かく}れるおそれを「flyktfara（{逃亡|とうぼう}のおそれ）」と{言|い}います。"
+   },
+   {
+    "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "promptSv": "Vad hittar poliserna vid kroppsvisitationen?",
-    "options": [
-     "En dator",
-     "En nyckel",
-     "En kniv",
-     "Smycken"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "... vid kroppsvisitationen hittar de en nyckel i hans ficka.",
-    "explanationJa": "ポケットから{鍵|かぎ}が{見|み}つかりました。"
-   },
-   {
-    "kind": "choice",
-    "id": "q4",
-    "focus": "usage",
-    "promptSv": "Vad händer med sakerna i garaget?",
-    "options": [
-     "De lämnas kvar",
-     "Polisen tar dem i beslag",
-     "Mannen får behålla dem",
-     "De slängs"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Poliserna tar i beslag allt som de hittar.",
-    "explanationJa": "すべて{押収|おうしゅう}されます。"
+    "statementSv": "Den som sitter på ett häkte är redan dömd.",
+    "correct": false,
+    "explanationSv": "Där väntar hen på domstolen, men hen är inte dömd.",
+    "explanationJa": "{拘置所|こうちしょ}にいる{人|ひと}は{裁判|さいばん}を{待|ま}っているだけで、まだ{有罪|ゆうざい}ではありません。"
    },
    {
     "kind": "truefalse",
+    "id": "q4",
+    "focus": "inference",
+    "statementSv": "Polisen får ibland bryta upp en dörr vid en husrannsakan.",
+    "correct": true,
+    "explanationSv": "Om ingen öppnar dörren kan polisen bryta upp den.",
+    "explanationJa": "{誰|だれ}もドアを{開|あ}けなければ、{警察|けいさつ}はドアをこじ{開|あ}けることができます。"
+   },
+   {
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Kvinnan får tillbaka sina saker när polisen inte längre behöver dem.",
-    "correct": true,
-    "explanationSv": "När polisen inte längre behöver sakerna för utredningen, återlämnar polisen dem till henne.",
-    "explanationJa": "{捜査|そうさ}に{必要|ひつよう}なくなれば{返|かえ}されます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Husrannsakan får göras vid misstanke om brott som kan ge fängelse och bara om skälen uppväger intrånget. Beslut fattas av undersökningsledaren, åklagaren eller rätten, och av polisen om det är fara i dröjsmål.",
-    "source": "Rättegångsbalken 28 kap. 1, 3 a, 4 och 5 §§",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Kroppsvisitation gäller kläder och det som någon bär med sig; kroppsbesiktning gäller undersökning av kroppen, till exempel blodprov.",
-    "source": "Rättegångsbalken 28 kap. 11–13 §§",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Föremål som kan ha betydelse för utredningen får tas i beslag. Rätten kan pröva beslaget, beslaget hävs när det inte längre behövs, och protokoll ska föras.",
-    "source": "Rättegångsbalken 27 kap. 1, 6, 8 och 13 §§",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Den som tar emot stöldgods kan dömas för häleri.",
-    "source": "Brottsbalken 9 kap. 6 §",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "promptSv": "Varför kan det vara ett problem om en misstänkt person pratar med vittnen?",
+    "options": [
+     "Hen blir då dömd direkt",
+     "Hen kan försvåra utredningen",
+     "Hen släpps då på fri fot",
+     "Hen kan då inte häktas"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Ett annat är att personen kan försvåra utredningen, till exempel genom att förstöra bevis eller prata med vittnen.",
+    "explanationJa": "{目撃者|もくげきしゃ}と{話|はな}すことで、{捜査|そうさ}を{妨|さまた}げるおそれがあるからです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om husrannsakan, beslag och om rätten att vara i fred i sitt hem.",
+  "scenarioSv": "Ni pratar om vad polisen får och inte får göra under en utredning.",
   "discussionPoints": [
-   "Varför tror du att lagen skyddar hemmet så starkt?",
-   "När tycker du att polisen ska få göra en husrannsakan?",
-   "Vad skulle du känna om polisen tog din telefon i beslag?",
-   "Har du blivit kroppsvisiterad, till exempel på en flygplats?"
+   "Varför tror du att bara en domstol får häkta någon?",
+   "Vad tycker du är viktigast att tänka på när polisen gör en husrannsakan?",
+   "Varför ska en närstående underrättas när någon har anhållits?",
+   "Hur länge får man sitta i en cell innan rättegången i Japan, tror du?"
   ]
  },
  "standard": 2

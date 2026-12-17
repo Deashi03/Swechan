@@ -1,42 +1,29 @@
 {
  "id": "m.spelregler-och-turordning",
- "contentVersion": 10,
- "updatedAt": "2026-12-13",
+ "contentVersion": 11,
+ "updatedAt": "2026-12-17",
  "titleSv": "Spelregler och turordning",
  "titleJa": "ゲームのルールと{順番|じゅんばん}",
- "descriptionSv": "Hur man talar om regler när man spelar: vems tur det är, åt vilket håll turordningen går och vad som är tillåtet. Du lär dig också säga att någon måste stå över och att berätta om egna husregler.",
- "descriptionJa": "ゲームのルールについて{話|はな}すしかたを{学|まな}びます。{誰|だれ}の{番|ばん}か、{順番|じゅんばん}がどちら{回|まわ}りか、{何|なに}が{許|ゆる}されているかを{言|い}えるようになります。また、{一回|いっかい}{休|やす}みになることや、{自分|じぶん}たちのハウスルールについても{話|はな}せるようになります。",
+ "descriptionSv": "Lär dig förklara reglerna i ett spel, säga vems tur det är och vad som är tillåtet, och förstå när någon berättar om husregler.",
+ "descriptionJa": "ゲームのルールを{説明|せつめい}し、{誰|だれ}の{番|ばん}か、{何|なに}をしてもいいかを{言|い}い、ハウスルールについての{話|はなし}がわかるようになります。",
  "categoryId": "R08-A05-T01",
  "tags": [
-  "spel",
   "fritid",
-  "regler"
+  "spel"
  ],
  "level": "B1",
  "prerequisites": [
-  "m.kortspel"
+  "m.bradspelens-delar"
  ],
  "related": [],
- "recommendedOrder": 4714,
+ "recommendedOrder": 4710.504,
  "words": [
-  {
-   "senseId": "s.regel.1",
-   "active": true
-  },
-  {
-   "senseId": "s.spelregel.1",
-   "active": true
-  },
   {
    "senseId": "s.tur.2",
    "active": true
   },
   {
    "senseId": "s.turordning.2",
-   "active": true
-  },
-  {
-   "senseId": "s.turas-om.1",
    "active": true
   },
   {
@@ -56,14 +43,6 @@
    "active": true
   },
   {
-   "senseId": "s.stå-över.1",
-   "active": true
-  },
-  {
-   "senseId": "s.hoppa-över.1",
-   "active": true
-  },
-  {
    "senseId": "s.gälla.1",
    "active": true
   },
@@ -72,23 +51,11 @@
    "active": true
   },
   {
-   "senseId": "s.bryta-mot.1",
-   "active": true
-  },
-  {
-   "senseId": "s.undantag.1",
-   "active": false
-  },
-  {
    "senseId": "s.husregel.1",
    "active": true
   },
   {
-   "senseId": "s.dra-lott.1",
-   "active": true
-  },
-  {
-   "senseId": "s.minuspoäng.1",
+   "senseId": "s.motdrag.1",
    "active": true
   }
  ],
@@ -98,8 +65,8 @@
    "Familjen ska spela ett nytt kortspel, och Erik läser spelreglerna högt. – Först ska vi dra lott om vem som börjar, säger han. Alla tar ett kort, och den som får det högsta kortet börjar. Det blir Mia.",
    "– Sedan går turordningen medsols, säger Erik. Efter Mia är det alltså Aikos tur, sedan Leos och sist min. I varje omgång gör alla ett drag: man lägger ett kort eller tar ett nytt.",
    "Leo vill lägga två kort på en gång. – Det är inte tillåtet, säger Mia. Du bryter mot reglerna! – Det finns ett undantag, säger Erik. Om du har två likadana kort får du lägga båda. Leo ler och lägger två sjuor.",
-   "Vissa kort är speciella. Den som lägger en åtta bestämmer att nästa spelare måste stå över. Den som lägger en kung vänder på turordningen, så att den går motsols. Aiko lägger en åtta, så man hoppar över Leo. – Inte igen! säger han.",
-   "När någon har lagt sitt sista kort är omgången slut. De andra får minuspoäng för korten som de har kvar. – Hos oss gäller också en husregel, säger Erik. Den som vinner en omgång blandar och delar ut nästa gång. Och vi turas om att räkna poängen."
+   "Vissa kort är speciella. Den som lägger en åtta bestämmer att nästa spelare måste stå över. Den som lägger en kung vänder på turordningen, så att den går motsols. Aiko lägger en åtta, så man hoppar över Leo. – Inte igen! säger han. Men nästa gång har han ett motdrag: han lägger en kung, och turordningen vänder igen.",
+   "När någon har lagt sitt sista kort är omgången slut. De andra får minuspoäng för korten som de har kvar. – Hos oss gäller också en husregel, säger Erik. Den som vinner en omgång blandar och delar ut nästa gång."
   ],
   "questions": [
    {
@@ -115,7 +82,7 @@
     ],
     "correctIndex": 1,
     "explanationSv": "– Först ska vi dra lott om vem som börjar, säger han.",
-    "explanationJa": "くじで{決|き}めます。"
+    "explanationJa": "{誰|だれ}が{最初|さいしょ}にするか、くじで{決|き}めます。"
    },
    {
     "kind": "choice",
@@ -145,7 +112,7 @@
     ],
     "correctIndex": 0,
     "explanationSv": "Den som lägger en åtta bestämmer att nästa spelare måste stå över.",
-    "explanationJa": "{今回|こんかい}は{自分|じぶん}の{番|ばん}を{休|やす}まなければならない、という{意味|いみ}です。"
+    "explanationJa": "「stå över」は、{自分|じぶん}の{番|ばん}を{一回|いっかい}{飛|と}ばされるという{意味|いみ}です。"
    },
    {
     "kind": "truefalse",
@@ -154,26 +121,26 @@
     "statementSv": "Det är aldrig tillåtet att lägga två kort på en gång.",
     "correct": false,
     "explanationSv": "Om du har två likadana kort får du lägga båda.",
-    "explanationJa": "{同|おな}じカードが2{枚|まい}あれば、{両方|りょうほう}{出|だ}してもかまいません。"
+    "explanationJa": "{同|おな}じカードが{二枚|にまい}あれば、{両方|りょうほう}{出|だ}してもかまいません。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "detail",
+    "focus": "inference",
     "statementSv": "Familjen har en egen regel om vem som blandar och delar ut.",
     "correct": true,
     "explanationSv": "Den som vinner en omgång blandar och delar ut nästa gång.",
-    "explanationJa": "{勝|か}った{人|ひと}が{次|つぎ}の{回|かい}にカードを{切|き}って{配|くば}ります。"
+    "explanationJa": "ラウンドに{勝|か}った{人|ひと}が{次|つぎ}にカードを{切|き}って{配|くば}るという、{家族|かぞく}だけのルールがあります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni ska spela ett spel som ingen har spelat förut och bestämmer reglerna.",
+  "scenarioSv": "Ni pratar om regler i spel och om att turas om.",
   "discussionPoints": [
-   "Hur bestämmer ni vem som ska börja när ni spelar?",
-   "Vad gör du om någon bryter mot reglerna i ett spel?",
-   "Har din familj några husregler när ni spelar? Berätta.",
-   "Vad tycker du om spel där man ofta måste stå över?"
+   "Hur bestämmer ni vem som börjar när ni spelar?",
+   "Har din familj eller dina vänner någon husregel i ett spel?",
+   "Vad gör ni om någon bryter mot reglerna?",
+   "Vilket kortspel kan du förklara för en kompis?"
   ]
  },
  "standard": 2

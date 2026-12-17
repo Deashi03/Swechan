@@ -1,21 +1,21 @@
 {
  "id": "m.besoka-frisoren",
- "contentVersion": 4,
- "updatedAt": "2026-12-13",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-17",
  "titleSv": "Besöka frisören",
  "titleJa": "{美容院|びよういん}に{行|い}く",
- "descriptionSv": "Lär dig säga vad du vill hos frisören, från att boka tid till klippning, färgning och permanent.",
- "descriptionJa": "{予約|よやく}からカット、カラー、パーマまで、{美容院|びよういん}で{希望|きぼう}を{伝|つた}えられるようになります。",
+ "descriptionSv": "Lär dig säga vad du vill hos frisören, till exempel hur mycket som ska klippas bort och om håret ska tvättas.",
+ "descriptionJa": "どのくらい{切|き}るか、シャンプーをするかなど、{美容院|びよういん}で{自分|じぶん}の{希望|きぼう}を{伝|つた}えられるようになります。",
  "categoryId": "R01-A03-T06",
  "tags": [
   "skönhet"
  ],
  "level": "B1",
  "prerequisites": [
-  "m.nagelvard-och-rakning"
+  "m.monster-och-texturer-pa-tyg"
  ],
  "related": [],
- "recommendedOrder": 342,
+ "recommendedOrder": 300.71729999999997,
  "words": [
   {
    "senseId": "s.frisör.1",
@@ -26,12 +26,8 @@
    "active": true
   },
   {
-   "senseId": "s.drop-in.1",
-   "active": false
-  },
-  {
    "senseId": "s.frisörstol.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.klippning.1",
@@ -39,14 +35,10 @@
   },
   {
    "senseId": "s.skyddskappa.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.hårtvätt.1",
-   "active": false
-  },
-  {
-   "senseId": "s.önskemål.1",
    "active": true
   },
   {
@@ -63,18 +55,6 @@
   },
   {
    "senseId": "s.tunna-ur.1",
-   "active": false
-  },
-  {
-   "senseId": "s.färgning.1",
-   "active": false
-  },
-  {
-   "senseId": "s.permanenta.1",
-   "active": false
-  },
-  {
-   "senseId": "s.missnöjd.1",
    "active": true
   }
  ],
@@ -83,26 +63,26 @@
   "paragraphs": [
    "Leos lugg går ner i ögonen. ”Leo måste klippa sig”, säger Aiko. På lördag har frisörsalongen på hörnet drop-in.",
    "Leo sätter sig i frisörstolen, och frisören Sara sätter en skyddskappa runt honom. ”Har du några önskemål?” frågar hon.",
-   "”Kort, men inte snagg”, säger Leo. Klippningen tar en kvart. Leo snurrar i stolen hela tiden.",
+   "”Kort, men inte för kort”, säger Leo. Klippningen tar en kvart. Leo snurrar i stolen hela tiden.",
    "Efter Leo är det Aikos tur. Hon vill bara toppa håret, men det är så tjockt att Sara vill tunna ur det också. Klippning med hårtvätt kostar mer än utan.",
-   "Mia vill ha färgning, men det tar för lång tid i dag. Farfar kommer in och vill att Sara ska trimma hans skägg.",
-   "Farmor berättar att hon ofta permanentade håret förr. ”En gång var jag så missnöjd att jag grät”, skrattar hon."
+   "Mia vill färga håret, men det tar för lång tid i dag. Farfar kommer in och vill att Sara ska trimma hans skägg.",
+   "Farmor berättar om en gång förr när hon klippte sig mycket kort. ”Jag var så missnöjd att jag grät”, skrattar hon."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
+    "focus": "detail",
     "promptSv": "Varför måste Leo klippa sig?",
     "options": [
      "Han ska på fest.",
      "Han har tovigt hår.",
-     "Han vill ha snagg.",
+     "Han vill ha kortare hår än Aiko.",
      "Luggen går ner i ögonen."
     ],
     "correctIndex": 3,
     "explanationSv": "Leos lugg går ner i ögonen.",
-    "explanationJa": "{前髪|まえがみ}が{目|め}に{入|はい}るからです。"
+    "explanationJa": "レオの{前髪|まえがみ}が{伸|の}びて{目|め}にかかっているからです。"
    },
    {
     "kind": "choice",
@@ -116,17 +96,17 @@
      "En skyddskappa"
     ],
     "correctIndex": 3,
-    "explanationSv": "Frisören Sara sätter en skyddskappa runt honom.",
-    "explanationJa": "ケープです。"
+    "explanationSv": "Leo sätter sig i frisörstolen, och frisören Sara sätter en skyddskappa runt honom.",
+    "explanationJa": "{美容師|びようし}のサラは、{髪|かみ}が{服|ふく}につかないようにレオにケープをかけます。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
-    "focus": "detail",
-    "statementSv": "Aiko vill ha en kort frisyr.",
+    "focus": "usage",
+    "statementSv": "När Aiko vill toppa håret, vill hon att det ska bli mycket kortare.",
     "correct": false,
-    "explanationSv": "Hon vill bara toppa håret.",
-    "explanationJa": "{毛先|けさき}を{揃|そろ}えるだけです。"
+    "explanationSv": "Hon vill bara toppa håret, men det är så tjockt att Sara vill tunna ur det också.",
+    "explanationJa": "「toppa」は{毛先|けさき}を{少|すこ}しだけ{切|き}りそろえることなので、{長|なが}さはほとんど{変|か}わりません。"
    },
    {
     "kind": "choice",
@@ -135,13 +115,13 @@
     "promptSv": "Vad vill farfar?",
     "options": [
      "Att Sara trimmar skägget",
-     "En färgning",
+     "Att Sara färgar håret",
      "En klippning",
      "En hårtvätt"
     ],
     "correctIndex": 0,
-    "explanationSv": "Farfar vill att Sara ska trimma hans skägg.",
-    "explanationJa": "ひげを{整|ととの}えてほしいです。"
+    "explanationSv": "Farfar kommer in och vill att Sara ska trimma hans skägg.",
+    "explanationJa": "おじいさんは、サラにひげを{整|ととの}えてほしいと{思|おも}っています。"
    },
    {
     "kind": "truefalse",
@@ -149,8 +129,8 @@
     "focus": "inference",
     "statementSv": "Farmor var en gång mycket ledsen över en frisyr.",
     "correct": true,
-    "explanationSv": "”En gång var jag så missnöjd att jag grät.”",
-    "explanationJa": "{泣|な}くほど{不満|ふまん}でした。"
+    "explanationSv": "”Jag var så missnöjd att jag grät”, skrattar hon.",
+    "explanationJa": "おばあさんは{昔|むかし}、{髪|かみ}をとても{短|みじか}く{切|き}ったとき、{泣|な}くほど{不満|ふまん}だったそうです。"
    }
   ]
  },

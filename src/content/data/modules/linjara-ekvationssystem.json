@@ -1,53 +1,41 @@
 {
  "id": "m.linjara-ekvationssystem",
- "contentVersion": 10,
- "updatedAt": "2026-12-13",
+ "contentVersion": 11,
+ "updatedAt": "2026-12-17",
  "titleSv": "Linjära ekvationssystem",
  "titleJa": "{連立一次方程式|れんりついちじほうていしき}",
- "descriptionSv": "Lär dig ställa upp och lösa ekvationssystem med två obekanta med substitutionsmetoden, additionsmetoden och grafiskt, pröva lösningen och förstå när ett system saknar lösning eller har oändligt många.",
- "descriptionJa": "{未知数|みちすう}が{二|ふた}つの{連立方程式|れんりつほうていしき}を{立|た}て、{代入法|だいにゅうほう}・{加減法|かげんほう}・グラフで{解|と}く{方法|ほうほう}を{学|まな}びます。{解|かい}を{確|たし}かめ、{解|かい}がない{場合|ばあい}や{無数|むすう}にある{場合|ばあい}も{理解|りかい}します。",
+ "descriptionSv": "Lär dig lösa ekvationssystem med två obekanta på olika sätt, förklara när ett system saknar lösning och hur man kan skriva större system med matriser.",
+ "descriptionJa": "2つの{未知数|みちすう}をもつ{連立方程式|れんりつほうていしき}をいろいろな{方法|ほうほう}で{解|と}き、{解|かい}がない{場合|ばあい}や、{大|おお}きな{連立方程式|れんりつほうていしき}を{行列|ぎょうれつ}で{書|か}く{方法|ほうほう}を{説明|せつめい}できるようになります。",
  "categoryId": "R06-A02-T03",
  "tags": [
   "matematik",
-  "linjär algebra"
+  "algebra"
  ],
- "level": "B2",
+ "level": "C1",
  "prerequisites": [
-  "m.matrisoperationer"
+  "m.matriser"
  ],
  "related": [],
- "recommendedOrder": 3234,
+ "recommendedOrder": 3210.508,
  "words": [
   {
-   "senseId": "s.ekvation.1",
+   "senseId": "s.skalärprodukt.1",
    "active": true
   },
   {
-   "senseId": "s.obekant.1",
+   "senseId": "s.kommutativ.1",
+   "active": true
+  },
+  {
+   "senseId": "s.transponera.1",
+   "active": true
+  },
+  {
+   "senseId": "s.invers.1",
    "active": true
   },
   {
    "senseId": "s.ekvationssystem.1",
-   "active": true
-  },
-  {
-   "senseId": "s.lösning.2",
-   "active": true
-  },
-  {
-   "senseId": "s.samtidigt.1",
-   "active": false
-  },
-  {
-   "senseId": "s.uppfylla.1",
-   "active": false
-  },
-  {
-   "senseId": "s.sätta-in.2",
-   "active": true
-  },
-  {
-   "senseId": "s.lösa-ut.1",
    "active": true
   },
   {
@@ -56,18 +44,10 @@
   },
   {
    "senseId": "s.eliminera.1",
-   "active": false
-  },
-  {
-   "senseId": "s.additionsmetod.1",
    "active": true
   },
   {
-   "senseId": "s.grafiskt.1",
-   "active": false
-  },
-  {
-   "senseId": "s.skärningspunkt.1",
+   "senseId": "s.additionsmetod.1",
    "active": true
   },
   {
@@ -76,109 +56,91 @@
   },
   {
    "senseId": "s.oändligt-många-lösningar.1",
-   "active": false
-  },
-  {
-   "senseId": "s.pröva.2",
    "active": true
   }
  ],
  "reading": {
   "titleSv": "Vad kostar en bulle?",
   "paragraphs": [
-   "Ali och Elsa går till samma kafé. Ali köper två kaffe och en bulle för 85 kronor. Elsa köper en kaffe och två bullar för 80 kronor. Men vad kostar en kaffe, och vad kostar en bulle? De skriver det som ett ekvationssystem med två obekanta: 2k + b = 85 och k + 2b = 80.",
-   "Ali vill använda substitutionsmetoden. Han löser ut b ur den första ekvationen: b = 85 − 2k. Han sätter in uttrycket i den andra ekvationen och får k + 2(85 − 2k) = 80. Det blir en vanlig ekvation med bara en obekant, och lösningen är k = 30.",
-   "Elsa tycker att additionsmetoden är snabbare. Hon räknar den andra ekvationen gånger 2 och subtraherar den första. På det sättet eliminerar hon k och får 3b = 75, alltså b = 25. Svaret är detsamma: en kaffe kostar 30 kronor och en bulle 25 kronor. De två talen uppfyller båda ekvationerna samtidigt.",
-   "Till sist prövar de lösningen: 2 · 30 + 25 = 85 och 30 + 2 · 25 = 80. Det stämmer! Elsa ritar också ekvationerna grafiskt som två linjer. Linjernas skärningspunkt ligger precis vid k = 30 och b = 25.",
-   "– Men tänk om linjerna är parallella? frågar Ali. – Då säger man att systemet saknar lösning, svarar Elsa. Och om de två linjerna ligger på varandra finns det oändligt många lösningar."
+   "Ali köper två kaffe och en bulle för 85 kronor. Elsa köper en kaffe och två bullar för 80 kronor. Vad kostar en kaffe, och vad kostar en bulle? Man kan skriva det som ett ekvationssystem med två obekanta: 2k + b = 85 och k + 2b = 80.",
+   "Med substitutionsmetoden löser man ut b ur den första ekvationen, b = 85 − 2k, och sätter in uttrycket i den andra. Då får man en ekvation med bara k, och lösningen är k = 30. Med additionsmetoden räknar man i stället den andra ekvationen gånger 2 och subtraherar den första. Då eliminerar man k och får 3b = 75, alltså b = 25.",
+   "Om man ritar ekvationerna som två linjer, ligger skärningspunkten vid k = 30 och b = 25. Ett system där linjerna är parallella saknar lösning. Om de ligger på varandra finns det oändligt många lösningar.",
+   "Större system skriver man ofta med matriser. Varje rad i matrisen innehåller talen framför de obekanta. När man räknar en rad gånger en kolumn får man en skalärprodukt: (2, 1) och (30, 25) ger 2 · 30 + 1 · 25 = 85. Om matrisen har en invers kan man lösa systemet genom att räkna inversen gånger högerledet.",
+   "Man måste vara noga med ordningen, eftersom matrismultiplikation inte är kommutativ: A gånger B blir oftast inte samma sak som B gånger A. Ibland behöver man också transponera en matris, alltså låta rader och kolumner byta plats."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur mycket betalar Ali?",
+    "promptSv": "Vad kostar en bulle?",
     "options": [
+     "30 kronor",
      "80 kronor",
-     "55 kronor",
      "85 kronor",
-     "30 kronor"
+     "25 kronor"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Ali köper två kaffe och en bulle för 85 kronor.",
-    "explanationJa": "アリは85クローナ{払|はら}います。"
+    "correctIndex": 3,
+    "explanationSv": "Då eliminerar man k och får 3b = 75, alltså b = 25.",
+    "explanationJa": "3b = 75 なので、パンは25クローナです。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "usage",
-    "promptSv": "Vad gör Ali när han använder substitutionsmetoden?",
+    "promptSv": "Vad gör man i substitutionsmetoden?",
     "options": [
-     "Han löser ut b och sätter in det i den andra ekvationen",
-     "Han adderar de två ekvationerna",
-     "Han ritar två linjer",
-     "Han frågar kassan"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Han löser ut b ur den första ekvationen … Han sätter in uttrycket i den andra ekvationen …",
-    "explanationJa": "bについて{解|と}き、それをもう{一方|いっぽう}の{方程式|ほうていしき}に{代入|だいにゅう}します。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad kostar en bulle?",
-    "options": [
-     "30 kronor",
-     "25 kronor",
-     "20 kronor",
-     "35 kronor"
+     "Adderar de två ekvationerna",
+     "Löser ut en obekant och sätter in den i den andra ekvationen",
+     "Ritar två linjer",
+     "Transponerar en matris"
     ],
     "correctIndex": 1,
-    "explanationSv": "… en kaffe kostar 30 kronor och en bulle 25 kronor.",
-    "explanationJa": "パン{一|ひと}つは25クローナです。"
+    "explanationSv": "Med substitutionsmetoden löser man ut b ur den första ekvationen, b = 85 − 2k, och sätter in uttrycket i den andra.",
+    "explanationJa": "{代入法|だいにゅうほう}では、{一|ひと}つの{未知数|みちすう}を{表|あらわ}して、もう{一方|いっぽう}の{方程式|ほうていしき}に{代入|だいにゅう}します。"
    },
    {
     "kind": "truefalse",
+    "id": "q3",
+    "focus": "inference",
+    "statementSv": "Om två linjer är parallella finns det en enda lösning.",
+    "correct": false,
+    "explanationSv": "Ett system där linjerna är parallella saknar lösning.",
+    "explanationJa": "{平行|へいこう}な{直線|ちょくせん}は{交|まじ}わらないので、{解|かい}がありません。"
+   },
+   {
+    "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Linjernas skärningspunkt visar samma lösning som Ali och Elsa räknade fram.",
-    "correct": true,
-    "explanationSv": "Linjernas skärningspunkt ligger precis vid k = 30 och b = 25.",
-    "explanationJa": "{交点|こうてん}は{計算|けいさん}と{同|おな}じ{解|かい}を{示|しめ}しています。"
+    "promptSv": "Vilken skalärprodukt ger (2, 1) och (30, 25)?",
+    "options": [
+     "80",
+     "85",
+     "55",
+     "60"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "När man räknar en rad gånger en kolumn får man en skalärprodukt: (2, 1) och (30, 25) ger 2 · 30 + 1 · 25 = 85.",
+    "explanationJa": "2 · 30 + 1 · 25 ＝ 85 です。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Om de två linjerna är parallella har systemet oändligt många lösningar.",
+    "focus": "detail",
+    "statementSv": "Matrismultiplikation är kommutativ.",
     "correct": false,
-    "explanationSv": "– Då säger man att systemet saknar lösning, svarar Elsa.",
-    "explanationJa": "{平行|へいこう}なら{解|かい}はありません。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Räkneexemplen stämmer: 2 · 30 + 25 = 85 och 30 + 2 · 25 = 80; x + y = 10 och x − y = 2 ger x = 6 och y = 4.",
-    "source": "Kontrollräkning (ren matematik)",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Ett linjärt ekvationssystem har antingen exakt en lösning, ingen lösning eller oändligt många lösningar.",
-    "source": "Nationalencyklopedin, uppslaget ”ekvationssystem”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "explanationSv": "Man måste vara noga med ordningen, eftersom matrismultiplikation inte är kommutativ: A gånger B blir oftast inte samma sak som B gånger A.",
+    "explanationJa": "{行列|ぎょうれつ}の{掛|か}け{算|ざん}では、ふつう AB と BA は{同|おな}じになりません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att lösa problem med flera obekanta.",
+  "scenarioSv": "Ni pratar om problem i vardagen som man kan lösa med ekvationssystem.",
   "discussionPoints": [
-   "Kan du komma på en situation i vardagen med två obekanta?",
-   "Vilken metod tycker du är lättast: substitutionsmetoden, additionsmetoden eller att rita grafiskt?",
-   "Varför är det bra att pröva lösningen?",
-   "Hur förklarar du för en vän att ett system kan sakna lösning?"
+   "Kan du hitta på ett problem om priser som man löser med två ekvationer?",
+   "Vilken metod tycker du bäst om: substitutionsmetoden eller additionsmetoden? Varför?",
+   "Kan du komma på något i vardagen där ordningen spelar roll, som i matrismultiplikation?",
+   "Hur skulle du förklara för en vän att ett system kan sakna lösning?"
   ]
  },
  "standard": 2

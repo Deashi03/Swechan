@@ -1,30 +1,26 @@
 {
  "id": "m.reparera-en-cykel",
- "contentVersion": 7,
- "updatedAt": "2026-12-03",
- "titleSv": "Reparera en cykel",
- "titleJa": "{自転車|じてんしゃ}の{修理|しゅうり}",
- "descriptionSv": "Lär dig laga en punktering och göra andra enkla reparationer på cykeln, och beskriva vad som är fel med den.",
- "descriptionJa": "パンクを{直|なお}したり、{自転車|じてんしゃ}のほかの{簡単|かんたん}な{修理|しゅうり}をしたりする{言葉|ことば}と、どこが{悪|わる}いかを{説明|せつめい}する{言葉|ことば}を{学|まな}びます。",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Laga cykeln och parkera bilen",
+ "titleJa": "{自転車|じてんしゃ}の{修理|しゅうり}と{車|くるま}の{駐車|ちゅうしゃ}",
+ "descriptionSv": "Lär dig berätta hur du lagar en enkel skada på cykeln och förstå reglerna för att parkera på gatan i en svensk stad.",
+ "descriptionJa": "{自転車|じてんしゃ}の{簡単|かんたん}な{故障|こしょう}の{直|なお}し{方|かた}を{説明|せつめい}し、スウェーデンの{町|まち}で{路上|ろじょう}{駐車|ちゅうしゃ}するときの{規則|きそく}を{理解|りかい}できるようになります。",
  "categoryId": "R01-A06-T04",
  "tags": [
-  "resor",
   "cykel",
-  "reparation"
+  "bil",
+  "trafik"
  ],
- "level": "A2",
+ "level": "B2",
  "prerequisites": [
-  "m.hjalmar-och-reflexer"
+  "m.vaskor-och-platser-pa-taget"
  ],
  "related": [],
- "recommendedOrder": 636,
+ "recommendedOrder": 600.719,
  "words": [
   {
    "senseId": "s.cykelverkstad.1",
-   "active": true
-  },
-  {
-   "senseId": "s.pumpa-verb.1",
    "active": true
   },
   {
@@ -44,125 +40,109 @@
    "active": true
   },
   {
-   "senseId": "s.skiftnyckel.1",
-   "active": true
-  },
-  {
-   "senseId": "s.insexnyckel.1",
-   "active": true
-  },
-  {
-   "senseId": "s.mutter.1",
-   "active": true
-  },
-  {
-   "senseId": "s.dra-åt.1",
-   "active": true
-  },
-  {
-   "senseId": "s.lossa.1",
-   "active": true
-  },
-  {
-   "senseId": "s.hoppa-av.1",
-   "active": true
-  },
-  {
    "senseId": "s.bromskloss.1",
    "active": true
   },
   {
-   "senseId": "s.gnissla.1",
+   "senseId": "s.kontrollavgift.1",
    "active": true
   },
   {
-   "senseId": "s.rostig.1",
+   "senseId": "s.boendeparkering.1",
+   "active": true
+  },
+  {
+   "senseId": "s.datumparkering.1",
+   "active": true
+  },
+  {
+   "senseId": "s.fickparkera.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Erik lagar sin cykel",
+  "titleSv": "Cykeln och bilen",
   "paragraphs": [
-   "Eriks gamla cykel har många problem. Han vill inte betala för cykelverkstaden, så han lagar den själv.",
-   "Först har bakhjulet punktering. Erik lossar muttrarna med en skiftnyckel och tar av hjulet. Med två däckjärn får han av däcket.",
-   "Han tar fram en lagningssats. Men slangen har ett stort hål, så det är svårt att laga punktering. Han bestämmer sig för att byta slang i stället. Sedan pumpar han däcket.",
-   "Kedjan är rostig och hoppar av när han cyklar. Han tar olja på den. Sadeln sitter löst, så han tar en insexnyckel för att dra åt skruven.",
-   "Till sist gnisslar bromsarna. Bromsklossarna är helt slitna, så han byter dem.",
-   "Efter tre timmar är cykeln som ny. – Det var billigare än verkstaden, säger Erik glatt."
+   "Ida ska cykla till jobbet, men bakdäcket är platt. Hon har en lagningssats i hallen, så hon försöker laga punktering själv. Med två däckjärn får hon av däcket och tar ut slangen.",
+   "Men hålet är för stort. Hon bestämmer sig för att byta slang i stället. Det går snabbare, och efter tjugo minuter är cykeln klar.",
+   "När hon bromsar i backen låter det illa. Bromsklossarna är slitna. På eftermiddagen lämnar hon cykeln på cykelverkstaden nära jobbet.",
+   "Hennes sambo Johan har tagit bilen till stan. Han kör runt länge innan han hittar en lucka på gatan. Han är dålig på att fickparkera, men till sist står bilen rätt.",
+   "Hemma har de boendeparkering, så det kostar inte så mycket att stå på gatan. Men i kväll gäller datumparkering, och de måste flytta bilen till andra sidan.",
+   "Förra månaden fick Johan en kontrollavgift på parkeringen vid affären, för han hade glömt att betala. – Det händer inte igen, säger han."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför lagar Erik cykeln själv?",
-    "options": [
-     "Verkstaden är stängd",
-     "Han är mekaniker",
-     "Han vill inte betala för verkstaden",
-     "Hans pappa säger det"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Han vill inte betala för cykelverkstaden.",
-    "explanationJa": "{修理|しゅうり}{代|だい}を{払|はら}いたくないからです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad använder Erik för att få av däcket?",
+    "promptSv": "Vad använder Ida för att få av däcket?",
     "options": [
-     "En skiftnyckel",
+     "En lagningssats",
      "Två däckjärn",
-     "En insexnyckel",
-     "En pump"
+     "En ny slang",
+     "En bromskloss"
     ],
     "correctIndex": 1,
-    "explanationSv": "Med två däckjärn får han av däcket.",
-    "explanationJa": "タイヤレバー{二本|にほん}です。"
+    "explanationSv": "Med två däckjärn får hon av däcket och tar ut slangen.",
+    "explanationJa": "イーダはタイヤレバーを2{本|ほん}{使|つか}ってタイヤを{外|はず}し、チューブを{取|と}り{出|だ}します。"
    },
    {
     "kind": "truefalse",
+    "id": "q2",
+    "focus": "inference",
+    "statementSv": "Ida lagar hålet i den gamla slangen.",
+    "correct": false,
+    "explanationSv": "Hon bestämmer sig för att byta slang i stället.",
+    "explanationJa": "{穴|あな}が{大|おお}きすぎるので、イーダはパンクを{直|なお}すのをやめて、チューブを{交換|こうかん}します。"
+   },
+   {
+    "kind": "choice",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "Erik lagar hålet i slangen.",
-    "correct": false,
-    "explanationSv": "Han bestämmer sig för att byta slang i stället.",
-    "explanationJa": "チューブを{交換|こうかん}します。"
+    "promptSv": "Varför lämnar Ida cykeln på cykelverkstaden?",
+    "options": [
+     "Däcket är platt igen.",
+     "Bromsklossarna är slitna.",
+     "Hon har ingen lagningssats.",
+     "Cykeln är för gammal."
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Bromsklossarna är slitna.",
+    "explanationJa": "ブレーキシューがすり{減|へ}っているので、{自転車|じてんしゃ}を{修理|しゅうり}{店|てん}に{預|あず}けます。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "cause",
-    "promptSv": "Varför gnisslar bromsarna?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att fickparkera?",
     "options": [
-     "Kedjan är rostig",
-     "Hjulet är löst",
-     "Bromsklossarna är slitna",
-     "Det är kallt"
+     "Parkera längs gatan mellan två bilar",
+     "Parkera på en privat plats",
+     "Parkera utan att betala",
+     "Parkera i ett garage"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Bromsklossarna är helt slitna.",
-    "explanationJa": "ブレーキシューがすり{減|へ}っているからです。"
+    "correctIndex": 0,
+    "explanationSv": "Han är dålig på att fickparkera, men till sist står bilen rätt.",
+    "explanationJa": "「fickparkera」は、{道|みち}に{沿|そ}って2{台|だい}の{車|くるま}の{間|あいだ}に{止|と}める{縦列駐車|じゅうれつちゅうしゃ}のことです。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Erik är nöjd med resultatet.",
-    "correct": true,
-    "explanationSv": "… säger Erik glatt.",
-    "explanationJa": "{満足|まんぞく}しています。"
+    "statementSv": "Johan och Ida kan låta bilen stå på samma plats hela natten.",
+    "correct": false,
+    "explanationSv": "Men i kväll gäller datumparkering, och de måste flytta bilen till andra sidan.",
+    "explanationJa": "{今夜|こんや}は{日付|ひづけ}{制|せい}{駐車|ちゅうしゃ}の{規制|きせい}があるので、{車|くるま}を{道|みち}の{反対側|はんたいがわ}に{移|うつ}さなければなりません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att laga cyklar och andra saker själv.",
+  "scenarioSv": "Ni pratar om att laga en cykel själv och om att parkera bilen i en svensk stad.",
   "discussionPoints": [
-   "Kan du laga punktering på en cykel?",
-   "Vilka verktyg har du hemma?",
-   "Lagar du saker själv eller lämnar du dem till en verkstad?",
-   "Vad är det svåraste du har lagat?"
+   "Kan du laga punktering eller byta slang själv?",
+   "Lämnar du cykeln på en verkstad när något går sönder?",
+   "Är det svårt att fickparkera, tycker du?",
+   "Finns det regler som liknar datumparkering i Japan?"
   ]
  },
  "standard": 2

@@ -1,30 +1,26 @@
 {
  "id": "m.anstallningsavtal",
- "contentVersion": 9,
- "updatedAt": "2026-12-13",
+ "contentVersion": 10,
+ "updatedAt": "2026-12-17",
  "titleSv": "Anställningsavtal",
  "titleJa": "{雇用契約|こようけいやく}",
  "descriptionSv": "Lär dig vad som står i ett anställningsavtal, som villkor, tillträdesdag och kollektivavtal, och vad man ska tänka på innan man skriver under.",
  "descriptionJa": "{条件|じょうけん}、{勤務開始日|きんむかいしび}、{労働協約|ろうどうきょうやく}など、{雇用契約書|こようけいやくしょ}に{書|か}かれていることと、{署名|しょめい}する{前|まえ}に{気|き}をつけることを{学|まな}びます。",
  "categoryId": "R03-A03-T03",
  "tags": [
+  "vardag",
   "arbete",
-  "anställning",
   "avtal"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
-  "m.anstallningsformer"
+  "m.arbetsuppgifter-och-ansvar"
  ],
  "related": [],
- "recommendedOrder": 1525,
+ "recommendedOrder": 1500.6183999999998,
  "words": [
   {
    "senseId": "s.anställningsavtal.1",
-   "active": true
-  },
-  {
-   "senseId": "s.arbetsgivare.1",
    "active": true
   },
   {
@@ -36,44 +32,16 @@
    "active": true
   },
   {
-   "senseId": "s.villkor.1",
-   "active": true
-  },
-  {
-   "senseId": "s.skriftlig.1",
-   "active": true
-  },
-  {
-   "senseId": "s.muntlig.1",
-   "active": true
-  },
-  {
-   "senseId": "s.bindande.1",
-   "active": true
-  },
-  {
    "senseId": "s.tillträdesdag.1",
-   "active": false
-  },
-  {
-   "senseId": "s.tillträda.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.arbetsort.1",
    "active": true
   },
   {
-   "senseId": "s.kollektivavtal.1",
-   "active": true
-  },
-  {
-   "senseId": "s.fackförening.1",
-   "active": true
-  },
-  {
    "senseId": "s.konkurrensklausul.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.sekretessavtal.1",
@@ -84,18 +52,22 @@
    "active": true
   },
   {
-   "senseId": "s.skriva-under.1",
+   "senseId": "s.jobba-hemifrån.1",
+   "active": true
+  },
+  {
+   "senseId": "s.lån.1",
    "active": true
   }
  ],
  "reading": {
   "titleSv": "Avtalet",
   "paragraphs": [
-   "Lina har fått jobbet i Malmö. Innan hon börjar ska hon och företaget skriva ett anställningsavtal. Där står vad arbetsgivaren och arbetstagaren har avtalat om.",
+   "Lisa har fått jobbet i Malmö. Innan hon börjar ska hon och företaget skriva ett anställningsavtal. Där står vad arbetsgivaren och arbetstagaren har avtalat om.",
    "Avtalet behöver inte vara skriftligt. Ett muntligt avtal är också bindande. Men det är svårt att visa vad man har sagt, och enligt lagen ska arbetsgivaren ge den anställda skriftlig information om de viktigaste villkoren senast sju dagar efter att anställningen har börjat.",
-   "I Linas avtal står hennes befattning, lön och hur många timmar hon ska arbeta i veckan. Där står också anställningsformen: en provanställning på sex månader. Hennes tillträdesdag är den första maj, och arbetsort är Malmö. Hon ska alltså tillträda sin tjänst om tre veckor.",
-   "Företaget har kollektivavtal. Det betyder att en fackförening och arbetsgivarna har kommit överens om till exempel lön, semester och försäkringar. Lina funderar på att bli medlem i facket.",
-   "Avtalet har ingen konkurrensklausul, men Lina måste skriva under ett sekretessavtal om företagets kunder. Hon läser allt noga och frågar om det hon inte förstår. Sedan skriver hon under. Avtalet finns i två exemplar: ett till Lina och ett till företaget."
+   "I Lisas avtal står hennes befattning, lön och hur många timmar hon ska arbeta i veckan. Där står också anställningsformen: en provanställning på sex månader. Hennes tillträdesdag är den första maj, och arbetsort är Malmö. Två dagar i veckan får hon jobba hemifrån.",
+   "Företaget har kollektivavtal. Det betyder att en fackförening och arbetsgivarna har kommit överens om till exempel lön, semester och försäkringar. Lisa funderar på att bli medlem i facket.",
+   "Avtalet har ingen konkurrensklausul, men Lisa måste skriva under ett sekretessavtal om företagets kunder. Hon läser allt noga och frågar om det hon inte förstår. Sedan skriver hon under. Avtalet finns i två exemplar: ett till Lisa och ett till företaget. Med en fast lön hoppas hon kunna få ett lån till en egen lägenhet."
   ],
   "questions": [
    {
@@ -104,20 +76,20 @@
     "focus": "detail",
     "promptSv": "Är ett muntligt anställningsavtal bindande?",
     "options": [
-     "Nej, aldrig",
-     "Bara om det finns en fackförening",
-     "Ja, men det är svårt att visa vad man har sagt",
-     "Bara för tjänstemän"
+     "Nej, aldrig.",
+     "Bara om det finns en fackförening.",
+     "Ja, men det är svårt att visa vad man har sagt.",
+     "Bara för den som jobbar hemifrån."
     ],
     "correctIndex": 2,
-    "explanationSv": "Ett muntligt avtal är också bindande. Men det är svårt att visa vad man har sagt …",
-    "explanationJa": "{口頭|こうとう}の{契約|けいやく}も{有効|ゆうこう}ですが、{証明|しょうめい}するのが{難|むずか}しいです。"
+    "explanationSv": "Ett muntligt avtal är också bindande.",
+    "explanationJa": "{口頭|こうとう}の{契約|けいやく}も{有効|ゆうこう}ですが、{何|なに}を{言|い}ったかを{証明|しょうめい}するのは{難|むずか}しいです。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "När är Linas tillträdesdag?",
+    "promptSv": "När är Lisas tillträdesdag?",
     "options": [
      "Om sju dagar",
      "Den första maj",
@@ -125,8 +97,8 @@
      "Den första mars"
     ],
     "correctIndex": 1,
-    "explanationSv": "Hennes tillträdesdag är den första maj …",
-    "explanationJa": "5{月|がつ}1{日|にち}です。"
+    "explanationSv": "Hennes tillträdesdag är den första maj, och arbetsort är Malmö.",
+    "explanationJa": "リサの{勤務開始日|きんむかいしび}は5{月|がつ}1{日|にち}です。"
    },
    {
     "kind": "choice",
@@ -134,23 +106,23 @@
     "focus": "usage",
     "promptSv": "Vad betyder det att avtalet finns i två exemplar?",
     "options": [
-     "Det finns två olika avtal",
-     "Avtalet gäller i två år",
-     "Det finns två likadana avtal, ett till var",
-     "Två personer har skrivit avtalet"
+     "Det finns två olika avtal.",
+     "Avtalet gäller i två år.",
+     "Det finns två likadana avtal, ett till var.",
+     "Två personer har skrivit avtalet."
     ],
     "correctIndex": 2,
-    "explanationSv": "Avtalet finns i två exemplar: ett till Lina och ett till företaget.",
+    "explanationSv": "Avtalet finns i två exemplar: ett till Lisa och ett till företaget.",
     "explanationJa": "{同|おな}じ{契約書|けいやくしょ}が2{通|つう}あり、{双方|そうほう}が1{通|つう}ずつ{持|も}ちます。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Lina måste skriva under en konkurrensklausul.",
+    "statementSv": "Lisa måste skriva under en konkurrensklausul.",
     "correct": false,
-    "explanationSv": "Avtalet har ingen konkurrensklausul, men Lina måste skriva under ett sekretessavtal …",
-    "explanationJa": "{競業避止条項|きょうぎょうひしじょうこう}はありませんが、{秘密保持契約|ひみつほじけいやく}があります。"
+    "explanationSv": "Avtalet har ingen konkurrensklausul, men Lisa måste skriva under ett sekretessavtal om företagets kunder.",
+    "explanationJa": "{競業避止条項|きょうぎょうひしじょうこう}はありませんが、{秘密保持契約|ひみつほじけいやく}に{署名|しょめい}しなければなりません。"
    },
    {
     "kind": "truefalse",
@@ -158,7 +130,7 @@
     "focus": "inference",
     "statementSv": "I ett kollektivavtal kan det stå något om lön.",
     "correct": true,
-    "explanationSv": "… en fackförening och arbetsgivarna har kommit överens om till exempel lön, semester och försäkringar.",
+    "explanationSv": "Det betyder att en fackförening och arbetsgivarna har kommit överens om till exempel lön, semester och försäkringar.",
     "explanationJa": "{労働協約|ろうどうきょうやく}には{給料|きゅうりょう}についても{書|か}かれています。"
    }
   ],
@@ -195,7 +167,7 @@
    "Vad är det viktigaste att läsa i ett anställningsavtal?",
    "Har du någon gång skrivit under ett avtal som du inte förstod helt?",
    "Är det vanligt med kollektivavtal och fackföreningar i ditt land?",
-   "Vad tycker du om konkurrensklausuler?"
+   "Vill du hellre jobba hemifrån eller på en arbetsplats?"
   ]
  },
  "standard": 2

@@ -1,11 +1,11 @@
 {
  "id": "m.befal-och-formationer",
- "contentVersion": 7,
- "updatedAt": "2026-12-09",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-17",
  "titleSv": "Befäl och formationer",
  "titleJa": "{指揮|しき}と{隊形|たいけい}",
- "descriptionSv": "Lär dig hur en antik armé leddes och ställdes upp: skillnaden mellan strategi och taktik, varför en kolonn var sårbar för bakhåll och hur en mindre armé kunde vinna genom att omringa fienden.",
- "descriptionJa": "{古代|こだい}の{軍隊|ぐんたい}がどのように{指揮|しき}され、{配置|はいち}されたか、つまり{戦略|せんりゃく}と{戦術|せんじゅつ}の{違|ちが}い、{縦隊|じゅうたい}がなぜ{待|ま}ち{伏|ぶ}せに{弱|よわ}かったか、そして{小|ちい}さな{軍|ぐん}が{敵|てき}を{包囲|ほうい}してどのように{勝|か}てたのかを{学|まな}びます。",
+ "descriptionSv": "Lär dig berätta hur en armé leddes och ställdes upp förr, från marschen till slaget och reträtten. Du kan också förklara på svenska skillnaden mellan strategi och taktik.",
+ "descriptionJa": "{昔|むかし}の{軍隊|ぐんたい}が、{行進|こうしん}から{戦闘|せんとう}、{退却|たいきゃく}まで、どのように{指揮|しき}され、{並|なら}べられたかを{説明|せつめい}できるようになります。また、{戦略|せんりゃく}と{戦術|せんじゅつ}の{違|ちが}いを、スウェーデン{語|ご}で{話|はな}せるようになります。",
  "categoryId": "R04-A02-T01",
  "tags": [
   "historia",
@@ -13,46 +13,21 @@
  ],
  "level": "B2",
  "prerequisites": [
-  "m.falttag-och-forsorjning",
-  "m.grekiska-falangen"
+  "m.falttag-och-forsorjning"
  ],
  "related": [],
- "recommendedOrder": 2007,
+ "recommendedOrder": 2000.6278,
  "words": [
-  {
-   "senseId": "s.officer.1",
-   "active": true
-  },
-  {
-   "senseId": "s.general.1",
-   "active": true
-  },
-  {
-   "senseId": "s.befäl.1",
-   "active": true
-  },
   {
    "senseId": "s.befälhavare.1",
    "active": true
   },
   {
-   "senseId": "s.fältherre.1",
-   "active": false
-  },
-  {
    "senseId": "s.anföra.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.order.1",
-   "active": true
-  },
-  {
-   "senseId": "s.lyda.1",
-   "active": true
-  },
-  {
-   "senseId": "s.taktik.1",
    "active": true
   },
   {
@@ -68,14 +43,6 @@
    "active": true
   },
   {
-   "senseId": "s.slagordning.1",
-   "active": false
-  },
-  {
-   "senseId": "s.flank.1",
-   "active": true
-  },
-  {
    "senseId": "s.reserv.1",
    "active": true
   },
@@ -86,110 +53,94 @@
   {
    "senseId": "s.retirera.1",
    "active": true
+  },
+  {
+   "senseId": "s.byggnadsdel.1",
+   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Fältherrens val",
+  "titleSv": "Att leda en armé",
   "paragraphs": [
-   "I en antik armé var det fältherren som hade befälet. Han bestämde arméns strategi, alltså den stora planen för hela kriget: vart armén skulle gå, när den skulle slåss och när den hellre skulle vänta. Under honom fanns generaler och officerare som anförde var sin del av armén.",
-   "På marsch gick armén i en lång kolonn. Det gick snabbt, men det var farligt. År 9 efter Kristus gick tre romerska legioner rakt in i ett bakhåll i en stor skog i det som i dag är Tyskland. Soldaterna hann inte ställa upp sig i någon formation, och nästan alla dödades.",
-   "Före ett slag ställde befälhavaren upp armén i slagordning. Det tunga infanteriet stod ofta i mitten och kavalleriet på varje flank. Romarna ställde gärna upp sina legioner i tre linjer, och den sista linjen var en reserv som skickades in först när den behövdes.",
-   "Under striden var det svårt att höra något. Order gavs med horn och fälttecken, och soldaterna måste lyda direkt. Om en del av armén retirerade utan order kunde hela slagordningen gå sönder.",
-   "Den kanske mest kända taktiken kommer från ett slag i Italien år 216 före Kristus. Mitten av fiendens armé drog sig långsamt bakåt, och romarna följde efter. Sedan anföll fiendens infanteri från båda flankerna och kavalleriet bakifrån. Den romerska armén var mycket större, men soldaterna fick fiender på alla sidor och förlorade slaget."
+   "I en armé måste någon bestämma. Befälhavaren är den som har befälet och ger order till soldaterna. I äldre tider anförde kungen ofta själv armén i slaget, men senare blev det vanligare att en general tog befälet medan kungen stannade hemma.",
+   "En befälhavare måste tänka på två sätt. Strategin är den stora planen för hela kriget: vilka mål man har, var man ska slåss och hur länge kriget får pågå. Taktiken handlar om hur man vinner varje enskild strid. Ibland gick det att vinna ett krig med en klok strategi, utan att vinna ett enda stort slag.",
+   "På vägen marscherade armén i en lång kolonn. Det var snabbt, men farligt, eftersom soldaterna inte kunde slåss åt sidan. År 9 gick tre romerska legioner i ett bakhåll i en skog i det som i dag är Tyskland. Fienden låg gömd längs vägen och anföll den långa kolonnen från sidan. Nästan alla romare dog.",
+   "Före ett slag ställde man därför upp soldaterna i en formation, till exempel i flera täta rader. En klok befälhavare höll också en del av armén i reserv bakom raderna och skickade in den först när striden var som svårast.",
+   "Om slaget gick dåligt kunde armén retirera. Det behövde inte betyda att allt var förlorat: ibland retirerade man med flit för att locka fienden in i en fälla. Annars drog man sig tillbaka till en borg. Där var tornet ofta den starkaste byggnadsdelen, och dit gick försvararna allra sist."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "detail",
-    "promptSv": "Vad är en strategi enligt texten?",
+    "focus": "usage",
+    "promptSv": "Vad är skillnaden mellan strategi och taktik enligt texten?",
     "options": [
-     "Den stora planen för hela kriget",
-     "Ett sätt att ställa upp infanteriet",
-     "Ett slags vapen",
-     "En signal med horn"
+     "Strategi handlar om varje strid, taktik om hela kriget",
+     "Det finns ingen skillnad",
+     "Strategi är planen för hela kriget, taktik handlar om varje strid",
+     "Strategi är bara för kungar"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Han bestämde arméns strategi, alltså den stora planen för hela kriget …",
-    "explanationJa": "{戦争|せんそう}{全体|ぜんたい}の{大|おお}きな{計画|けいかく}のことです。"
+    "correctIndex": 2,
+    "explanationSv": "Strategin är den stora planen för hela kriget: vilka mål man har, var man ska slåss och hur länge kriget får pågå.",
+    "explanationJa": "{戦略|せんりゃく}は{戦争|せんそう}{全体|ぜんたい}の{大|おお}きな{計画|けいかく}で、{戦術|せんじゅつ}は{一|ひと}つ{一|ひと}つの{戦闘|せんとう}に{勝|か}つ{方法|ほうほう}です。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför gick det så illa för de tre legionerna i skogen?",
-    "options": [
-     "De hade ingen mat kvar",
-     "De hann inte ställa upp sig i någon formation",
-     "Det var mitt i vintern",
-     "De hade inga officerare"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Soldaterna hann inte ställa upp sig i någon formation, och nästan alla dödades.",
-    "explanationJa": "{隊形|たいけい}を{組|く}む{時間|じかん}がなかったからです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
     "focus": "detail",
-    "promptSv": "Var stod kavalleriet ofta i slagordningen?",
+    "promptSv": "Varför var det farligt att marschera i en lång kolonn?",
     "options": [
-     "I mitten",
-     "Långt bakom reserven",
-     "Framför infanteriet",
-     "På varje flank"
+     "Soldaterna kunde inte slåss åt sidan",
+     "Det gick för långsamt",
+     "Soldaterna blev för trötta",
+     "Befälhavaren kunde inte se dem"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Det tunga infanteriet stod ofta i mitten och kavalleriet på varje flank.",
-    "explanationJa": "{騎兵|きへい}は{両側|りょうがわ}の{側面|そくめん}にいました。"
+    "correctIndex": 0,
+    "explanationSv": "Det var snabbt, men farligt, eftersom soldaterna inte kunde slåss åt sidan.",
+    "explanationJa": "{兵士|へいし}たちは{横|よこ}に{向|む}かって{戦|たたか}えなかったからです。"
    },
    {
     "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "De romerska legionerna i skogen såg fienden långt innan den anföll.",
+    "correct": false,
+    "explanationSv": "Fienden låg gömd längs vägen och anföll den långa kolonnen från sidan.",
+    "explanationJa": "{敵|てき}は{道|みち}に{沿|そ}って{隠|かく}れていて、{長|なが}い{縦隊|じゅうたい}を{横|よこ}から{攻撃|こうげき}しました。"
+   },
+   {
+    "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Den romerska reserven skickades in i striden redan från början.",
-    "correct": false,
-    "explanationSv": "… den sista linjen var en reserv som skickades in först när den behövdes.",
-    "explanationJa": "{予備|よび}は{必要|ひつよう}になってから{送|おく}り{込|こ}まれました。"
+    "promptSv": "När skickade en klok befälhavare in reserven?",
+    "options": [
+     "Före slaget",
+     "När striden var som svårast",
+     "När armén marscherade",
+     "När kriget var slut"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "En klok befälhavare höll också en del av armén i reserv bakom raderna och skickade in den först när striden var som svårast.",
+    "explanationJa": "{賢|かしこ}い{指揮官|しきかん}は{軍|ぐん}の{一部|いちぶ}を{予備|よび}として{残|のこ}し、{戦|たたか}いがいちばん{苦|くる}しいときに{送|おく}り{込|こ}みました。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "I slaget år 216 före Kristus vann den mindre armén tack vare en klok taktik.",
+    "statementSv": "En armé som retirerar har inte alltid förlorat.",
     "correct": true,
-    "explanationSv": "Den romerska armén var mycket större, men soldaterna fick fiender på alla sidor och förlorade slaget.",
-    "explanationJa": "{小|ちい}さいほうの{軍|ぐん}が、{巧|たく}みな{戦術|せんじゅつ}で{勝|か}ちました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "År 9 e.Kr. förintades tre romerska legioner under Varus i ett bakhåll i Teutoburgerskogen i nuvarande Tyskland.",
-    "source": "Nationalencyklopedin, ”Teutoburgerskogen”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Vid Cannae 216 f.Kr. omringade och besegrade Hannibal en betydligt större romersk armé. Hans mitt gav vika medan infanteriet på flankerna och kavalleriet slöt ringen.",
-    "source": "Nationalencyklopedin, ”Cannae”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Den romerska legionen ställdes under republiken upp i tre linjer, där den bakersta fungerade som reserv.",
-    "source": "Nationalencyklopedin, ”legion”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "explanationSv": "Det behövde inte betyda att allt var förlorat: ibland retirerade man med flit för att locka fienden in i en fälla.",
+    "explanationJa": "{退却|たいきゃく}は{必|かなら}ずしも{負|ま}けを{意味|いみ}しません。{敵|てき}を{罠|わな}におびき{寄|よ}せるために、わざと{退却|たいきゃく}することもありました。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur man ledde och ställde upp en armé i antiken.",
+  "scenarioSv": "Ni pratar om hur arméer leddes förr.",
   "discussionPoints": [
-   "Vad är skillnaden mellan taktik och strategi?",
-   "Varför var det farligt att marschera i en lång kolonn?",
-   "Varför var det så viktigt att soldaterna lydde order direkt?",
-   "Vilka egenskaper tycker du att en bra befälhavare ska ha?"
+   "Känner du till något berömt bakhåll eller slag i Japans historia?",
+   "Tycker du att en kung skulle anföra sin armé själv? Varför?",
+   "Var använder man ordet strategi i vardagen i dag?",
+   "Vilka egenskaper tror du att en bra befälhavare behöver?"
   ]
  },
  "standard": 2

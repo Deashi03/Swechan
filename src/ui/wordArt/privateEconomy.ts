@@ -7,7 +7,7 @@
  * block with a flag, here the tax office), a navy shield (insurance), the % sign (interest), price
  * tags with arrows (prices), and a grey reference where a contrast helps. Amounts are digits only.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, waIn, waPulse, waShake, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, waIn, waPulse, waShake, waGrow, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, T, arm } from './people';
 import { P as F, type Mood, greyed } from './blindFix';
@@ -148,7 +148,7 @@ export const PRIVATE_ECONOMY_MOTIFS: Record<string, Svg> = {
   'pek.extrainkomst': all(greyed(column(26, 104, 56, 22)), column(64, 104, 22, 18), plusB(64, 70, 8), arrow(84, 70, 70, 74, HL, 2.2), fig(98, C.orange, 'laugh', { h: 0.72 }), bag(110, 104, 0.45), ring(64, 90, 18), ground),
   'pek.bidrag': all(office(24, 86, 0.75), curveArrow('M40 46 C54 30 70 34 74 48', 74, 48, 70, C.green, 2.4), coin(52, 34, 4.5), coin(62, 32, 4.5), fig(84, C.orange, 'smile', { h: 0.78 }), child(106, C.yellow), ground),
   'pek.försörjningsstöd': all(townHall(26, 90, 0.9), curveArrow('M44 60 C56 46 70 46 78 56', 78, 56, 50, C.green, 2.4), coin(60, 46, 4.5), fig(90, C.orange, 'frown', { h: 0.8 }), openWallet(110, 92, 0.45), house(74, 24, 0.6), food(106, 24, 0.6), ground),
-  'pek.gå-plus': all(bars(24, 104, 24, 10, [70, 40], [C.green, RED]), stack(70, 72, 3, 9), limit(58, 82, 64, C.green), plusB(96, 30, 13), fig(100, C.orange, 'laugh', { h: 0.6 }), ground),
+  'pek.gå-plus': all(bars(24, 104, 24, 10, [70, 40], [C.green, RED]), waIn('pek-ga-plus', 0, -10, stack(70, 72, 3, 9)), limit(58, 82, 64, C.green), waGrow('pek-ga-plus-2', plusB(96, 30, 13)), fig(100, C.orange, 'laugh', { h: 0.6 }), ground),
   'pek.gå-minus': all(bars(24, 104, 24, 10, [40, 70], [C.green, RED]), limit(20, 50, 64, RED), waPulse('pek-ga-minus', minusB(96, 30, 13)), fig(100, C.orange, 'frown', { h: 0.6 }), ground),
   'pek.spendera': all(fig(54, C.orange, 'laugh', { h: 0.85 }), reach(54, 0.85, -1, 30, 72), bag(26, 86, 0.9, C.orange), bag(82, 88, 0.9, C.purple), reach(54, 0.85, 1, 80, 74), waIn('pek-spendera', 12, 16, coin(30, 44, 5), coin(20, 30, 5), coin(36, 22, 5), curveArrow('M42 56 C36 44 30 36 22 22', 22, 22, 240, RED, 1.8)), ground),
   'pek.lägga-pengar-på': all(fig(22, C.orange, 'smile', { h: 0.78 }), reach(22, 0.78, 1, 40, 62), waIn('pek-lagga-pengar-pa', -12, 4, coin(44, 58, 5), curveArrow('M50 54 C60 44 66 44 72 50', 72, 50, 40, HL, 2.2)), stack(58, 46, 2, 6), shirt(78, 72, 1.1), shirt(98, 74, 1.1, C.green), shirt(88, 96, 1.1, C.red), shirt(106, 98, 1, C.yellow), ground),
@@ -225,7 +225,7 @@ export const PRIVATE_ECONOMY_MOTIFS: Record<string, Svg> = {
   'pek.skattetabell': all(rect(14, 16, 76, 88, C.white, 3, C.ink, 1.6), ...[0, 1, 2, 3, 4, 5].map((i) => all(line(`M14 ${30 + i * 12} L90 ${30 + i * 12}`, C.grey2, 1.2), rect(20, 22 + i * 12, 20, 5, C.grey2, 1, null), rect(52, 22 + i * 12, 30, 5, i === 3 ? HL : C.grey2, 1, null))), line('M46 16 L46 104', C.grey2, 1.2), townHall(104, 92, 0.5), ring(52, 61, 12, HL)),
   'pek.preliminärskatt': all(...[0, 1, 2].map((i) => all(page(20 + i * 26, 28, 0.6), coin(20 + i * 26, 46, 4.5))), curveArrow('M24 60 C40 74 60 76 76 72', 76, 72, -10, C.grey, 2), office(98, 86, 0.55), q(104, 30, 16), ground),
   'pek.jobbskatteavdrag': all(fig(30, C.orange, 'smile', { h: 0.8 }), briefcase(46, 96, 0.8), stack(30, 22, 2, 8, '#9aa3ad'), greyed(fig(88, C.green, 'calm', { h: 0.8 }), stack(88, 22, 4, 8, '#9aa3ad')), T(60, 40, '<', 18, HL), ground),
-  'pek.deklarera.2': all(fig(28, C.orange, 'calm', { h: 0.8 }), laptop(62, 84, 1, doc(0, -10, 0.3, '', 3)), reach(28, 0.8, 1, 50, 80), curveArrow('M70 54 C80 40 90 40 96 48', 96, 48, 60, HL, 2), office(100, 90, 0.5), flower(14, 100, 0.8), ground),
+  'pek.deklarera.2': all(fig(28, C.orange, 'calm', { h: 0.8 }), laptop(62, 84, 1, doc(0, -10, 0.3, '', 3)), reach(28, 0.8, 1, 50, 80), waIn('pek-deklarera-2', -10, 8, curveArrow('M70 54 C80 40 90 40 96 48', 96, 48, 60, HL, 2)), office(100, 90, 0.5), flower(14, 100, 0.8), ground),
   'pek.deklaration': all(doc(50, 58, 2, all(flagSE(-10, -16, 0.4), ...[0, 1, 2].map((i) => rect(-9, -4 + i * 6, 18, 4, C.white, 1, C.ink, 0.6)), line('M-8 14 C-5 11 -3 16 0 13', C.navy, 0.8)), 0), envelope(100, 90, 0.8), ground),
   'pek.avdrag': all(column(32, 104, 52, 24, '#9aa3ad'), path('M18 52 L46 52', 'none', RED, 2.4), T(32, 40, '−', 18, RED), bus(84, 50, 1.4), arrow(70, 60, 50, 62, HL, 2.2), column(88, 104, 16, 22, '#9aa3ad'), ground),
   'pek.skatteåterbäring': all(office(26, 82, 0.8), curveArrow('M46 44 C62 30 78 32 86 46', 86, 46, 60, C.green, 2.6), coin(60, 34, 5), coin(72, 32, 5), fig(96, C.orange, 'laugh', { h: 0.78 }), ground),

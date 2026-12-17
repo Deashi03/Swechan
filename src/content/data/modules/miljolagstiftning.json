@@ -1,26 +1,29 @@
 {
  "id": "m.miljolagstiftning",
- "contentVersion": 6,
- "updatedAt": "2026-12-13",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-17",
  "titleSv": "Miljölagstiftning",
- "titleJa": "{環境法制|かんきょうほうせい}",
- "descriptionSv": "Du lär dig prata om hur miljölagarna fungerar i Sverige: vilka principer de bygger på, vem som kontrollerar att de följs och vad som händer när någon bryter mot dem.",
- "descriptionJa": "スウェーデンの{環境|かんきょう}の{法律|ほうりつ}がどう{働|はたら}くか、つまりどんな{原則|げんそく}に{基|もと}づいているか、{誰|だれ}が{守|まも}られているかを{確|たし}かめるのか、{違反|いはん}したらどうなるのかについて{話|はな}せるようになります。",
+ "titleJa": "{環境法|かんきょうほう}",
+ "descriptionSv": "Lär dig förklara hur miljön övervakas, vilka principer miljöbalken bygger på och vad som händer när ett företag inte följer reglerna.",
+ "descriptionJa": "{環境|かんきょう}がどのように{監視|かんし}されているか、{環境法典|かんきょうほうてん}がどんな{原則|げんそく}にもとづいているか、{企業|きぎょう}がルールを{守|まも}らないとどうなるかを{説明|せつめい}できるようになります。",
  "categoryId": "R05-A05-T06",
  "tags": [
-  "natur",
   "miljö",
-  "miljöpolitik"
+  "lag"
  ],
- "level": "B2",
+ "level": "C1",
  "prerequisites": [
   "m.miljomal"
  ],
  "related": [],
- "recommendedOrder": 2952,
+ "recommendedOrder": 2900.6513999999997,
  "words": [
   {
-   "senseId": "s.lagstiftning.1",
+   "senseId": "s.indikator.1",
+   "active": true
+  },
+  {
+   "senseId": "s.miljöövervakning.1",
    "active": true
   },
   {
@@ -29,14 +32,6 @@
   },
   {
    "senseId": "s.verksamhetsutövare.1",
-   "active": false
-  },
-  {
-   "senseId": "s.tillståndspliktig.1",
-   "active": true
-  },
-  {
-   "senseId": "s.tillstånd.1",
    "active": true
   },
   {
@@ -57,139 +52,95 @@
   },
   {
    "senseId": "s.föreläggande.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.vite.1",
-   "active": false
-  },
-  {
-   "senseId": "s.miljösanktionsavgift.1",
-   "active": false
-  },
-  {
-   "senseId": "s.miljöbrott.1",
-   "active": true
-  },
-  {
-   "senseId": "s.miljöskada.1",
-   "active": true
-  },
-  {
-   "senseId": "s.åklagare.1",
-   "active": true
-  },
-  {
-   "senseId": "s.domstol.1",
-   "active": true
-  },
-  {
-   "senseId": "s.skadestånd.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Oljan i bäcken",
+  "titleSv": "Lagen som skyddar miljön",
   "paragraphs": [
-   "Sverige har en omfattande lagstiftning om miljön. Den viktigaste lagen är miljöbalken, som började gälla 1999. Den gäller alla, men den ställer särskilda krav på en verksamhetsutövare, alltså den som driver till exempel en fabrik, en verkstad eller ett stort jordbruk.",
-   "Vissa verksamheter är tillståndspliktiga. En stor fabrik måste ansöka om tillstånd innan den får börja. Miljöbalken bygger också på några principer. Enligt försiktighetsprincipen ska man skydda miljön redan när det finns risk för skada. Enligt principen att förorenaren betalar ska den som orsakar en skada också betala för att rätta till den.",
-   "Kommunen och länsstyrelsen har tillsyn över att reglerna följs. En dag i april kommer miljöinspektören Sara till en liten bilverkstad utanför Gävle. Bakom verkstaden luktar det olja, och i bäcken bredvid syns en tunn, glänsande hinna. En gammal behållare för olja läcker.",
-   "Sara tar prover och skriver ett föreläggande: behållaren ska tas bort före den 1 juni. Om ägaren inte gör det, måste han betala ett vite. Eftersom verkstaden inte heller har lämnat in sina papper om utsläppen i tid, får den dessutom en miljösanktionsavgift.",
-   "Proverna visar att fisk har dött i bäcken. Det kan vara ett miljöbrott, så Sara anmäler det. Nu är det åklagaren som ska utreda om ägaren har gjort sig skyldig till ett brott. Miljöskadan måste också åtgärdas. I andra fall, när det gäller tillstånd eller stora skador, kan ärendet hamna i domstol. I Sverige finns särskilda domstolar för mark och miljö. Där kan det också bli fråga om skadestånd."
+   "För att veta om miljön blir bättre eller sämre behövs mätningar. Miljöövervakningen i Sverige mäter regelbundet luft, vatten, mark, djur och växter. Vissa saker fungerar som en indikator, ett tecken som visar hur det går. Om det kläcks fler ungar hos havsörnen, betyder det till exempel att det finns mindre gift i Östersjön.",
+   "Den viktigaste lagen om miljön är miljöbalken. Den samlar de flesta regler om natur, utsläpp, kemikalier och avfall. Lagen gäller alla, men den ställer särskilda krav på verksamhetsutövaren, alltså den som driver en verksamhet, till exempel en fabrik, en bensinstation eller en bilverkstad.",
+   "Två principer är centrala i miljöbalken. Den första är försiktighetsprincipen: man ska skydda miljön redan när det finns risk för skada, även om forskarna inte är helt säkra. Den andra brukar kallas förorenaren betalar. Den som har orsakat en skada ska också betala för att rätta till den, inte skattebetalarna.",
+   "Någon måste också kontrollera att reglerna följs. Den kontrollen kallas tillsyn, och för mindre verksamheter är det oftast kommunen som har ansvaret. En miljöinspektör besöker till exempel en bilverkstad, tittar på hur man tar hand om olja och farligt avfall och tar ibland prover.",
+   "Hittar miljöinspektören ett problem, kan kommunen skriva ett föreläggande. Det är ett beslut om att ägaren måste göra något, till exempel ta bort en läckande behållare, före ett visst datum. Ofta har föreläggandet ett vite. Det betyder att ägaren måste betala en summa pengar om han eller hon inte gör det som har bestämts."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "När började miljöbalken gälla?",
+    "promptSv": "Vad kan det betyda att det kläcks fler ungar hos havsörnen?",
     "options": [
-     "År 1909",
-     "År 1999",
-     "År 2011",
-     "År 2015"
+     "Att det finns fler fiskar",
+     "Att vädret har blivit kallare",
+     "Att det finns mindre gift i Östersjön",
+     "Att det finns fler fåglar i skogen"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Den viktigaste lagen är miljöbalken, som började gälla 1999.",
-    "explanationJa": "1999{年|ねん}に{施行|しこう}されました。"
+    "correctIndex": 2,
+    "explanationSv": "Om det kläcks fler ungar hos havsörnen, betyder det till exempel att det finns mindre gift i Östersjön.",
+    "explanationJa": "オジロワシのひなが{増|ふ}えれば、バルト{海|かい}の{毒|どく}が{減|へ}ったことを{意味|いみ}します。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "usage",
-    "promptSv": "Vad betyder principen att förorenaren betalar?",
+    "promptSv": "Vem är verksamhetsutövare?",
     "options": [
-     "Den som orsakar en skada ska betala för att rätta till den",
-     "Alla skattebetalare ska dela på kostnaden",
-     "Kommunen betalar för alla miljöskador",
-     "Den som upptäcker en skada får betalt"
+     "Den som driver en verksamhet",
+     "Den som kontrollerar en verksamhet",
+     "Den som skriver lagen",
+     "Den som mäter luften"
     ],
     "correctIndex": 0,
-    "explanationSv": "Enligt principen att förorenaren betalar ska den som orsakar en skada också betala för att rätta till den.",
-    "explanationJa": "{害|がい}を{起|お}こした{者|もの}が{回復|かいふく}の{費用|ひよう}を{払|はら}います。"
+    "explanationSv": "Lagen gäller alla, men den ställer särskilda krav på verksamhetsutövaren, alltså den som driver en verksamhet, till exempel en fabrik, en bensinstation eller en bilverkstad.",
+    "explanationJa": "{事業者|じぎょうしゃ}とは、{工場|こうじょう}や{自動車修理工場|じどうしゃしゅうりこうじょう}などの{事業|じぎょう}を{営|いとな}む{人|ひと}のことです。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför får verkstaden en miljösanktionsavgift?",
-    "options": [
-     "Den har sålt gamla bilar",
-     "Ägaren har inte betalat skatt",
-     "Den saknar en miljöinspektör",
-     "Den har inte lämnat in sina papper om utsläppen i tid"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Eftersom verkstaden inte heller har lämnat in sina papper om utsläppen i tid, får den dessutom en miljösanktionsavgift.",
-    "explanationJa": "{環境報告書|かんきょうほうこくしょ}を{期限|きげん}までに{出|だ}さなかったからです。"
+    "focus": "detail",
+    "statementSv": "Enligt försiktighetsprincipen måste man vara helt säker på en skada innan man skyddar miljön.",
+    "correct": false,
+    "explanationSv": "Den första är försiktighetsprincipen: man ska skydda miljön redan när det finns risk för skada, även om forskarna inte är helt säkra.",
+    "explanationJa": "{予防原則|よぼうげんそく}では、{研究者|けんきゅうしゃ}が{完全|かんぜん}に{確|たし}かでなくても、{害|がい}のおそれがあれば{環境|かんきょう}を{守|まも}ります。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "usage",
-    "statementSv": "Vitet ska bara betalas om behållaren inte är borttagen före den 1 juni.",
+    "focus": "detail",
+    "statementSv": "För mindre verksamheter är det oftast kommunen som har tillsyn.",
     "correct": true,
-    "explanationSv": "Om ägaren inte gör det, måste han betala ett vite.",
-    "explanationJa": "{正|ただ}しいです。{命令|めいれい}に{従|したが}わなかった{場合|ばあい}だけ{払|はら}います。"
+    "explanationSv": "Den kontrollen kallas tillsyn, och för mindre verksamheter är det oftast kommunen som har ansvaret.",
+    "explanationJa": "{小|ちい}さな{事業|じぎょう}の{監督|かんとく}は、ふつう{市町村|しちょうそん}が{担当|たんとう}します。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Miljöinspektören bestämmer själv om ägaren ska dömas för miljöbrott.",
-    "correct": false,
-    "explanationSv": "Nu är det åklagaren som ska utreda om ägaren har gjort sig skyldig till ett brott.",
-    "explanationJa": "{犯罪|はんざい}かどうかを{調|しら}べるのは{検察官|けんさつかん}です。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Miljöbalken (1998:808) trädde i kraft den 1 januari 1999 och ersatte ett femtontal tidigare miljölagar. De allmänna hänsynsreglerna i 2 kap. innehåller bland annat försiktighetsprincipen (2 kap. 3 §) och principen att förorenaren betalar (2 kap. 8 §).",
-    "source": "Riksdagen, SFS 1998:808; Naturvårdsverket",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Tillsynen enligt miljöbalken utförs främst av kommunernas miljönämnder och länsstyrelserna. Tillsynsmyndigheten kan meddela förelägganden och förbud, som får förenas med vite (miljöbalken 26 kap.). Miljösanktionsavgift tas ut av tillsynsmyndigheten även om överträdelsen inte skett med uppsåt eller av oaktsamhet (miljöbalken 30 kap.).",
-    "source": "Riksdagen, SFS 1998:808, 26 och 30 kap.",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Misstänkta miljöbrott ska anmälas till polis eller åklagare (miljöbalken 26 kap. 2 §, 29 kap.). Sedan 2011 finns fem mark- och miljödomstolar, vid tingsrätterna i Umeå, Östersund, Nacka, Växjö och Vänersborg.",
-    "source": "Riksdagen, SFS 1998:808; Sveriges Domstolar",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "promptSv": "Varför har ett föreläggande ofta ett vite?",
+    "options": [
+     "För att kommunen ska få mer pengar",
+     "För att ägaren ska göra det som har bestämts",
+     "För att miljöinspektören ska komma tillbaka",
+     "För att ägaren ska slippa göra något"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Det betyder att ägaren måste betala en summa pengar om han eller hon inte gör det som har bestämts.",
+    "explanationJa": "{決|き}められたことをしないと{所有者|しょゆうしゃ}はお{金|かね}を{払|はら}わなければならないので、{命令|めいれい}が{守|まも}られやすくなります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om miljölagar och om vem som har ansvar för miljön.",
+  "scenarioSv": "Ni pratar om lagar och kontroller som ska skydda miljön.",
   "discussionPoints": [
-   "Tycker du att försiktighetsprincipen är rimlig? Varför eller varför inte?",
-   "Är det rättvist att förorenaren betalar, även om skadan var ett misstag?",
-   "Borde miljöbrott straffas hårdare?",
-   "Hur fungerar miljölagstiftningen i Japan jämfört med Sverige?"
+   "Tycker du att försiktighetsprincipen är rimlig? Ge ett exempel.",
+   "Är det rätt att förorenaren betalar, även om skadan hände för länge sedan?",
+   "Vilket arbete gör en miljöinspektör, tror du? Skulle du vilja arbeta så?",
+   "Hur kontrolleras miljöregler i Japan?"
   ]
  },
  "standard": 2

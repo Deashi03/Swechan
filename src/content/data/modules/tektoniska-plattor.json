@@ -1,7 +1,7 @@
 {
  "id": "m.tektoniska-plattor",
- "contentVersion": 9,
- "updatedAt": "2026-12-13",
+ "contentVersion": 10,
+ "updatedAt": "2026-12-17",
  "titleSv": "Tektoniska plattor",
  "titleJa": "プレート",
  "descriptionSv": "Lär dig förklara att jordskorpan är delad i plattor som rör sig, vad som händer vid olika sorters plattgränser och varför marken skakar så ofta i Japan.",
@@ -17,7 +17,7 @@
   "m.manteln-och-karnan"
  ],
  "related": [],
- "recommendedOrder": 2523,
+ "recommendedOrder": 2500.6423,
  "words": [
   {
    "senseId": "s.platta.2",
@@ -33,14 +33,10 @@
   },
   {
    "senseId": "s.litosfär.1",
-   "active": false
-  },
-  {
-   "senseId": "s.plattgräns.1",
    "active": true
   },
   {
-   "senseId": "s.hastighet.1",
+   "senseId": "s.plattgräns.1",
    "active": true
   },
   {
@@ -48,28 +44,12 @@
    "active": true
   },
   {
-   "senseId": "s.spricka.1",
-   "active": true
-  },
-  {
    "senseId": "s.mittoceanisk-rygg.1",
-   "active": false
-  },
-  {
-   "senseId": "s.enorm.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kollidera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.sjunka.1",
    "active": true
   },
   {
    "senseId": "s.subduktion.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.djuphavsgrav.1",
@@ -102,7 +82,7 @@
      "De rör sig inte alls"
     ],
     "correctIndex": 2,
-    "explanationSv": "Hastigheten är bara 2–10 centimeter om året …",
+    "explanationSv": "Hastigheten är bara 2–10 centimeter om året, ungefär lika fort som våra naglar växer.",
     "explanationJa": "プレートは1{年|ねん}に2〜10センチメートル{動|うご}きます。"
    },
    {
@@ -123,11 +103,11 @@
    {
     "kind": "truefalse",
     "id": "q3",
-    "focus": "detail",
+    "focus": "usage",
     "statementSv": "Vid subduktion sjunker en platta ner i manteln.",
     "correct": true,
-    "explanationSv": "… sjunker den tunga plattan ner i manteln. Det kallas subduktion.",
-    "explanationJa": "{沈|しず}み{込|こ}みでは、プレートがマントルの{中|なか}へ{沈|しず}みます。"
+    "explanationSv": "Om en tung oceanisk platta kolliderar med en lättare platta, sjunker den tunga plattan ner i manteln.",
+    "explanationJa": "{沈|しず}み{込|こ}みでは、{重|おも}いプレートがマントルの{中|なか}へ{沈|しず}みます。"
    },
    {
     "kind": "choice",
@@ -141,7 +121,7 @@
      "Sju"
     ],
     "correctIndex": 1,
-    "explanationSv": "Japan ligger där fyra plattor möts …",
+    "explanationSv": "Japan ligger där fyra plattor möts: Eurasiska plattan, Nordamerikanska plattan, Filippinska plattan och Stillahavsplattan.",
     "explanationJa": "{日本|にほん}は{四|よっ}つのプレートが{出会|であ}う{場所|ばしょ}にあります。"
    },
    {
@@ -150,7 +130,7 @@
     "focus": "inference",
     "statementSv": "Atlanten blir långsamt bredare.",
     "correct": true,
-    "explanationSv": "På vissa ställen finns det plattor som glider isär. … Så har den mittoceaniska ryggen i Atlanten blivit till.",
+    "explanationSv": "På vissa ställen finns det plattor som glider isär.",
     "explanationJa": "{大西洋|たいせいよう}の{海嶺|かいれい}でプレートが{離|はな}れているので、{大西洋|たいせいよう}は{少|すこ}しずつ{広|ひろ}がっています。"
    }
   ],
@@ -158,31 +138,31 @@
    {
     "text": "Litosfären omfattar jordskorpan och den översta, stela delen av manteln (i regel upp till cirka 100 km tjock) och är uppdelad i ett antal stora och många mindre plattor som rör sig ovanpå den mjukare astenosfären.",
     "source": "Encyclopaedia Britannica, ”plate tectonics”; USGS, ”This Dynamic Earth”",
-    "checked": "2026-12-02",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    },
    {
     "text": "Plattornas hastighet är i regel 2–10 cm per år; naglar växer ungefär 3–4 cm per år. Konvektion i manteln är en av drivkrafterna bakom plattornas rörelser.",
     "source": "USGS, ”This Dynamic Earth”; Encyclopaedia Britannica, ”plate tectonics”",
-    "checked": "2026-12-02",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    },
    {
     "text": "Mittatlantiska ryggen är cirka 16 000 km lång och är en divergent plattgräns där ny oceanisk jordskorpa bildas.",
     "source": "Encyclopaedia Britannica, ”Mid-Atlantic Ridge”",
-    "checked": "2026-12-02",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    },
    {
     "text": "Vid subduktionszoner sjunker oceanisk litosfär ned i manteln och djuphavsgravar bildas; Japangraven är över 8 000 m djup och Marianergraven nästan 11 000 m.",
     "source": "Encyclopaedia Britannica, ”Japan Trench”, ”Mariana Trench”",
-    "checked": "2026-12-02",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    },
    {
     "text": "Japan ligger där Eurasiska plattan, Nordamerikanska plattan (ibland räknas den norra delen som Ochotskplattan), Filippinska plattan och Stillahavsplattan möts.",
     "source": "Japan Meteorological Agency; USGS",
-    "checked": "2026-12-02",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    }
   ]

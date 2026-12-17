@@ -1,24 +1,23 @@
 {
- "standard": 2,
  "id": "m.hjart-karlsjukdomar",
- "contentVersion": 3,
- "updatedAt": "2026-12-03",
+ "contentVersion": 4,
+ "updatedAt": "2026-12-17",
  "titleSv": "Hjärt-kärlsjukdomar",
- "titleJa": "{心血管疾患|しんけっかんしっかん}",
- "descriptionSv": "Lär dig känna igen tecken på hjärtsjukdom och stroke, förstå vad läkaren säger om behandlingen och veta när du ska ringa 112.",
- "descriptionJa": "{心臓|しんぞう}の{病気|びょうき}や{脳卒中|のうそっちゅう}のサインに{気|き}づき、{治療|ちりょう}についての{医師|いし}の{説明|せつめい}を{理解|りかい}し、いつ112に{電話|でんわ}すべきかがわかるようになります。",
+ "titleJa": "{心臓|しんぞう}と{血管|けっかん}の{病気|びょうき}",
+ "descriptionSv": "Lär dig förstå vad läkaren säger om vanliga sjukdomar i hjärtat och veta vad man ska göra om någon får stroke.",
+ "descriptionJa": "{心臓|しんぞう}によくある{病気|びょうき}について{医者|いしゃ}の{説明|せつめい}を{理解|りかい}し、{誰|だれ}かが{脳卒中|のうそっちゅう}になったときにどうすればよいかが{分|わ}かるようになります。",
  "categoryId": "R02-A02-T03",
  "tags": [
+  "vardag",
   "hälsa",
-  "sjukdom",
-  "hjärta"
+  "hjärtat"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
-  "m.allergier-och-astma"
+  "m.biverkningar-och-varningar"
  ],
  "related": [],
- "recommendedOrder": 824,
+ "recommendedOrder": 800.7119,
  "words": [
   {
    "senseId": "s.hjärt-kärlsjukdom.1",
@@ -59,137 +58,91 @@
   {
    "senseId": "s.hängande-mungipa.1",
    "active": true
-  },
-  {
-   "senseId": "s.domning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.talsvårighet.1",
-   "active": true
-  },
-  {
-   "senseId": "s.förlamning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.halvsidig.1",
-   "active": true
-  },
-  {
-   "senseId": "s.AKUT-testet.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Morfars hjärta",
+  "titleSv": "Pappas hjärta",
   "paragraphs": [
-   "Meis svenska morfar har en hjärt-kärlsjukdom. För några år sedan fick han kärlkramp. Han fick ont i bröstet när han gick uppför backar, men det gick över när han vilade.",
-   "En dag fick han plötslig bröstsmärta som inte gick över. Det var en hjärtinfarkt. På sjukhuset gjordes en ballongvidgning, och nu mår han bättre.",
-   "Morfar har också förmaksflimmer. Han får ibland hjärtklappning, och han tar blodförtunnande medicin så att det inte bildas blodproppar. Läkaren säger att han har lite hjärtsvikt och ska röra på sig varje dag.",
-   "I skolan lär sig Mei AKUT-testet. Läraren visar hur man känner igen en stroke: en hängande mungipa, domning i ena armen eller halvsidig förlamning, och talsvårigheter.",
-   "– Ring 112 direkt, säger läraren. Om man kommer till sjukhuset snabbt kan man få propplösande behandling, och då kan förlamningen bli mindre.",
-   "På kvällen berättar Mei om testet för morfar. – Bra, säger han. Nu kan du rädda liv."
+   "Johans pappa Lars är sjuttiotvå år. I somras fick han plötsligt bröstsmärta när han klippte gräset. Mamma ringde 112, och ambulansen kom efter tio minuter.",
+   "På sjukhuset fick Lars veta att han hade kärlkramp. Ett av blodkärlen till hjärtat var för trångt. Läkarna gjorde en ballongvidgning, och redan dagen efter fick han åka hem.",
+   "Nu tar han blodförtunnande medicin varje morgon. Han har också förmaksflimmer, och ibland får han hjärtklappning på kvällen. – Det känns som om hjärtat springer, säger han.",
+   "Läkaren har förklarat att hjärt-kärlsjukdomar är vanliga i Sverige, särskilt hos äldre. Hon har också sagt att Lars ska röra på sig och sluta äta så mycket salt. Annars kan han få hjärtsvikt med åren.",
+   "Johan har lärt sig vad man ska göra om någon får stroke. Om en person plötsligt får en hängande mungipa eller inte kan lyfta ena armen, ska man ringa 112 direkt. Propplösande medicin hjälper bara om den ges snabbt."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "När fick morfar ont av kärlkrampen?",
+    "promptSv": "Vad hände med Lars i somras?",
     "options": [
-     "När han sov",
-     "När han åt",
-     "När han gick uppför backar",
-     "När han satt stilla"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Han fick ont i bröstet när han gick uppför backar …",
-    "explanationJa": "{坂|さか}を{上|のぼ}ったときです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad gjordes på sjukhuset efter hjärtinfarkten?",
-    "options": [
-     "En ballongvidgning",
-     "En röntgen av foten",
-     "Ett allergitest",
-     "Ingenting"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "På sjukhuset gjordes en ballongvidgning …",
-    "explanationJa": "バルーン{拡張術|かくちょうじゅつ}です。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q3",
-    "focus": "detail",
-    "statementSv": "Morfar tar blodförtunnande medicin.",
-    "correct": true,
-    "explanationSv": "… han tar blodförtunnande medicin så att det inte bildas blodproppar.",
-    "explanationJa": "{血栓|けっせん}ができないように{飲|の}んでいます。"
-   },
-   {
-    "kind": "choice",
-    "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vad är ett tecken på stroke enligt AKUT-testet?",
-    "options": [
-     "Hög feber",
-     "Snuva",
-     "Hosta",
-     "En hängande mungipa"
+     "Han fick stroke.",
+     "Han ramlade i trädgården.",
+     "Han fick hjärtsvikt.",
+     "Han fick ont i bröstet."
     ],
     "correctIndex": 3,
-    "explanationSv": "… en hängande mungipa …",
-    "explanationJa": "{口角|こうかく}が{垂|た}れることです。"
+    "explanationSv": "I somras fick han plötsligt bröstsmärta när han klippte gräset.",
+    "explanationJa": "{夏|なつ}に、{芝生|しばふ}を{刈|か}っていたとき、{突然|とつぜん}{胸|むね}が{痛|いた}くなりました。"
    },
    {
     "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Lars fick stanna på sjukhuset i flera veckor.",
+    "correct": false,
+    "explanationSv": "Läkarna gjorde en ballongvidgning, och redan dagen efter fick han åka hem.",
+    "explanationJa": "バルーン{拡張術|かくちょうじゅつ}の{翌日|よくじつ}には、もう{家|いえ}に{帰|かえ}れました。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Hur beskriver Lars hjärtklappning?",
+    "options": [
+     "Som om hjärtat står stilla.",
+     "Som om det gör ont i armen.",
+     "Som om han är mycket trött.",
+     "Som om hjärtat springer."
+    ],
+    "correctIndex": 3,
+    "explanationSv": "– Det känns som om hjärtat springer, säger han.",
+    "explanationJa": "{動悸|どうき}を「{心臓|しんぞう}が{走|はし}っているみたい」と{表|あらわ}しています。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
+    "focus": "inference",
+    "statementSv": "Lars kan minska risken för hjärtsvikt själv.",
+    "correct": true,
+    "explanationSv": "Hon har också sagt att Lars ska röra på sig och sluta äta så mycket salt.",
+    "explanationJa": "{体|からだ}を{動|うご}かし、{塩分|えんぶん}を{減|へ}らせば、{心不全|しんふぜん}のリスクを{下|さ}げられます。"
+   },
+   {
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Det är viktigt att komma snabbt till sjukhuset vid stroke.",
-    "correct": true,
-    "explanationSv": "Om man kommer till sjukhuset snabbt kan man få propplösande behandling …",
-    "explanationJa": "{早|はや}ければ{治療|ちりょう}が{受|う}けられます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "AKUT-testet (Ansikte, Kroppsdel, Uttal, Tid) används för att känna igen stroke; vid misstanke ska man ringa 112 direkt.",
-    "source": "Hjärnfonden: AKUT-testet; 1177: Stroke",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Propplösande behandling vid stroke måste ges inom några timmar efter att symtomen började.",
-    "source": "1177: Stroke",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Kärlkramp ger smärta i bröstet vid ansträngning, och smärtan brukar gå över vid vila.",
-    "source": "1177: Kärlkramp",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Vid förmaksflimmer får många blodförtunnande läkemedel för att förebygga blodproppar och stroke.",
-    "source": "1177: Förmaksflimmer",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "promptSv": "Varför ska man ringa 112 direkt vid stroke?",
+    "options": [
+     "Ambulansen kommer bara på dagen.",
+     "Det är dyrt att vänta.",
+     "Medicinen mot proppen hjälper bara om den ges snabbt.",
+     "Man måste få en ballongvidgning."
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Propplösande medicin hjälper bara om den ges snabbt.",
+    "explanationJa": "{血栓|けっせん}を{溶|と}かす{薬|くすり}は、{早|はや}く{使|つか}わないと{効|き}かないからです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hjärtat och om stroke.",
+  "scenarioSv": "Ni pratar om hjärtat och om hur man kan ta hand om det.",
   "discussionPoints": [
-   "Vet du vad AKUT-testet betyder?",
-   "Är hjärt-kärlsjukdomar vanliga i Japan?",
    "Vad kan man göra för att må bra i hjärtat?",
-   "Får du hjärtklappning av kaffe?"
+   "Vet du vad man ska göra om någon får ont i bröstet?",
+   "Vilket nummer ringer man i Japan när man behöver en ambulans?",
+   "Hur ser man att någon kanske har fått stroke?"
   ]
- }
+ },
+ "standard": 2
 }

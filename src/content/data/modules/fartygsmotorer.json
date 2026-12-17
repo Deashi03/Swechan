@@ -1,25 +1,40 @@
 {
  "id": "m.fartygsmotorer",
- "contentVersion": 7,
- "updatedAt": "2026-12-13",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-17",
  "titleSv": "Fartygsmotorer",
  "titleJa": "{船|ふね}のエンジン",
- "descriptionSv": "Du lär dig att tala om vad som händer i ett fartygs maskinrum: hur motorerna driver fartyget och ger el ombord, vilka bränslen fartyg använder och hur rederier minskar utsläppen, till exempel med el från land i hamnen.",
- "descriptionJa": "{船|ふね}の{機関室|きかんしつ}で{何|なに}が{起|お}きているかを{話|はな}せるようになります。エンジンが{船|ふね}を{動|うご}かし{船内|せんない}に{電気|でんき}を{送|おく}るしくみ、{船|ふね}が{使|つか}う{燃料|ねんりょう}、そして{港|みなと}で{陸|りく}から{電気|でんき}をもらうなど、{海運会社|かいうんがいしゃ}が{排出物|はいしゅつぶつ}を{減|へ}らす{方法|ほうほう}を{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur ett fartyg byggs och drivs, vem som arbetar i maskinrummet och hur fartygen minskar sina utsläpp.",
+ "descriptionJa": "{船|ふね}がどのように{造|つく}られ{動|うご}くのか、{機関室|きかんしつ}で{誰|だれ}が{働|はたら}いているのか、そして{船|ふね}が{排出|はいしゅつ}をどう{減|へ}らしているのかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A06-T05",
  "tags": [
   "sjöfart",
-  "fordon",
-  "teknik"
+  "teknik",
+  "miljö"
  ],
  "level": "B2",
  "prerequisites": [
-  "m.skrov-och-dack",
-  "m.amerikas-lander-och-huvudstader"
+  "m.skrov-och-dack"
  ],
  "related": [],
- "recommendedOrder": 4252,
+ "recommendedOrder": 4210.6363,
  "words": [
+  {
+   "senseId": "s.mast.1",
+   "active": true
+  },
+  {
+   "senseId": "s.landgång.1",
+   "active": true
+  },
+  {
+   "senseId": "s.varv.2",
+   "active": true
+  },
+  {
+   "senseId": "s.sjösätta.1",
+   "active": true
+  },
   {
    "senseId": "s.maskinrum.1",
    "active": true
@@ -37,150 +52,96 @@
    "active": true
   },
   {
-   "senseId": "s.driva.3",
-   "active": true
-  },
-  {
-   "senseId": "s.varvtal.1",
-   "active": false
-  },
-  {
-   "senseId": "s.kylvatten.1",
-   "active": true
-  },
-  {
-   "senseId": "s.bränsle.1",
-   "active": true
-  },
-  {
    "senseId": "s.tjockolja.1",
-   "active": true
-  },
-  {
-   "senseId": "s.metanol.1",
-   "active": false
-  },
-  {
-   "senseId": "s.svavel.1",
-   "active": false
-  },
-  {
-   "senseId": "s.utsläpp.1",
    "active": true
   },
   {
    "senseId": "s.skrubber.1",
    "active": true
-  },
-  {
-   "senseId": "s.landström.1",
-   "active": true
-  },
-  {
-   "senseId": "s.bunkra.1",
-   "active": true
-  },
-  {
-   "senseId": "s.knop.2",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "En dag i maskinrummet",
+  "titleSv": "Fartygets hjärta",
   "paragraphs": [
-   "Omar arbetar som maskinist på en färja som går över Östersjön. Hans arbetsplats är maskinrummet längst ner i fartyget, där det är varmt och mycket bullrigt.",
-   "Färjan har två stora huvudmotorer som driver fartyget framåt. Dessutom finns det hjälpmotorer som ger el till lampor, kök och hytter. Omar kontrollerar varvtalet och temperaturen på kylvattnet varje timme.",
-   "Förr gick färjan på tjockolja, ett billigt men smutsigt bränsle. Sedan 2015 får fartyg i Östersjön bara använda bränsle med mycket lite svavel, om de inte renar avgaserna. Därför byggde företaget om motorerna, så att de nu kan gå på metanol. Utsläppen har minskat mycket.",
-   "Andra fartyg har i stället en skrubber, som tvättar svavlet ur avgaserna med vatten innan de går ut genom skorstenen.",
-   "I hamnen stänger man av motorerna och kopplar in landström. Då blir det tyst ombord, och luften i staden blir renare. Innan färjan går igen ska den bunkra. Omar kontrollerar att allt är klart: om en timme ska de gå ut i 20 knop."
+   "Ett fartyg byggs på ett varv, en plats med stora hallar och kranar där man bygger och lagar fartyg och båtar. När skrovet är klart sjösätter man fartyget, alltså låter det glida ner i vattnet för första gången. Det är en stor dag, och ofta krossar någon en flaska mot skrovet för att önska lycka. Sedan sätter man upp masten, där lampor, flaggor och antenner sitter.",
+   "Passagerare och besättning går mellan land och fartyg på en landgång, en bro eller trappa från kajen. Få passagerare ser någonsin den viktigaste delen av fartyget: maskinrummet längst ner, där motorerna står. Där är det varmt och bullrigt, och där arbetar maskinisterna, som tar hand om och lagar maskinerna.",
+   "I maskinrummet finns två sorters motorer. Huvudmotorn får fartyget att gå framåt. På ett stort lastfartyg kan den vara flera våningar hög. Hjälpmotorerna är mindre. De driver generatorer som gör el till lampor, pumpar, kök och datorer.",
+   "Många stora fartyg har länge använt tjockolja som bränsle. Det är en tjock och billig olja som blir kvar när man har gjort bensin och diesel. Den innehåller mycket svavel, och när den brinner blir luften smutsig. Därför finns det i dag hårda regler i Östersjön och Nordsjön om hur mycket svavel bränslet får innehålla.",
+   "Det finns två vägar att följa reglerna. Man kan byta till ett renare och dyrare bränsle. Eller så kan man bygga in en skrubber, en maskin som tvättar avgaserna med vatten, så att svavlet följer med vattnet i stället för att gå ut i luften. Men tvättvattnet innehåller farliga ämnen, och därför får det inte släppas ut i vissa hamnar."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "detail",
-    "promptSv": "Var arbetar Omar?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att man sjösätter ett fartyg?",
     "options": [
-     "I maskinrummet på en färja",
-     "På bryggan",
-     "På hamnens kontor",
-     "På ett varv"
+     "Det glider ner i vattnet för första gången",
+     "Det får en ny motor",
+     "Det åker till ett varv",
+     "Det tankar bränsle"
     ],
     "correctIndex": 0,
-    "explanationSv": "Hans arbetsplats är maskinrummet längst ner i fartyget.",
-    "explanationJa": "オマルの{職場|しょくば}は、{船|ふね}の{一番下|いちばんした}にある{機関室|きかんしつ}です。"
+    "explanationSv": "När skrovet är klart sjösätter man fartyget, alltså låter det glida ner i vattnet för första gången.",
+    "explanationJa": "「sjösätta」とは、{新|あたら}しい{船|ふね}を{初|はじ}めて{水|みず}に{浮|う}かべることです。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad gör hjälpmotorerna?",
+    "promptSv": "Var arbetar maskinisterna?",
     "options": [
-     "De driver fartyget framåt",
-     "De ger el till lampor, kök och hytter",
-     "De tvättar avgaserna",
-     "De fyller på bränsle"
+     "I maskinrummet",
+     "På landgången",
+     "Uppe i masten",
+     "På kajen"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Dessutom finns det hjälpmotorer som ger el till lampor, kök och hytter.",
-    "explanationJa": "{補機|ほき}は{照明|しょうめい}や{調理場|ちょうりば}、{客室|きゃくしつ}に{電気|でんき}を{送|おく}ります。"
+    "correctIndex": 0,
+    "explanationSv": "Där är det varmt och bullrigt, och där arbetar maskinisterna, som tar hand om och lagar maskinerna.",
+    "explanationJa": "{機関士|きかんし}は{機関室|きかんしつ}で{働|はたら}いています。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför byggde företaget om motorerna?",
-    "options": [
-     "Tjockoljan tog slut i hamnen",
-     "Färjan skulle gå fortare",
-     "Fartyg i Östersjön får bara använda bränsle med lite svavel",
-     "Maskinisterna ville ha det tystare"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Sedan 2015 får fartyg i Östersjön bara använda bränsle med mycket lite svavel, om de inte renar avgaserna. Därför byggde företaget om motorerna …",
-    "explanationJa": "2015{年|ねん}から、バルト{海|かい}の{船|ふね}は{硫黄|いおう}の{少|すく}ない{燃料|ねんりょう}しか{使|つか}えなくなったからです。"
+    "focus": "detail",
+    "statementSv": "Hjälpmotorerna får fartyget att gå framåt.",
+    "correct": false,
+    "explanationSv": "Huvudmotorn får fartyget att gå framåt.",
+    "explanationJa": "{船|ふね}を{前|まえ}に{進|すす}めるのは{主機|しゅき}です。{補機|ほき}は{電気|でんき}を{作|つく}ります。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "En skrubber tvättar avgaserna med vatten.",
+    "focus": "inference",
+    "statementSv": "Tjockolja är ett problem för luften eftersom den innehåller mycket svavel.",
     "correct": true,
-    "explanationSv": "Andra fartyg har i stället en skrubber, som tvättar svavlet ur avgaserna med vatten …",
-    "explanationJa": "スクラバーは{水|みず}で{排|はい}ガスから{硫黄|いおう}を{洗|あら}い{落|お}とします。"
+    "explanationSv": "Den innehåller mycket svavel, och när den brinner blir luften smutsig.",
+    "explanationJa": "{重油|じゅうゆ}は{硫黄|いおう}を{多|おお}く{含|ふく}むので、{燃|も}やすと{空気|くうき}が{汚|よご}れます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Motorerna går hela tiden när färjan ligger i hamnen.",
-    "correct": false,
-    "explanationSv": "I hamnen stänger man av motorerna och kopplar in landström.",
-    "explanationJa": "{港|みなと}ではエンジンを{止|と}めて、{陸上電力|りくじょうでんりょく}を{使|つか}います。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Sedan 2015 får fartyg i Östersjön och Nordsjön bara använda bränsle med högst 0,10 procent svavel, om de inte renar avgaserna, till exempel med en skrubber.",
-    "source": "Transportstyrelsen, ”Svavelhalt i marint bränsle”; MARPOL bilaga VI (IMO)",
-    "checked": "2026-11-23",
-    "recheck": "årligen"
-   },
-   {
-    "text": "En knop är en sjömil i timmen, det vill säga 1,852 kilometer i timmen.",
-    "source": "Nationalencyklopedin, uppslagsordet ”knop”",
-    "checked": "2026-11-23",
-    "recheck": "aldrig"
+    "promptSv": "Varför kan ett fartyg med skrubber fortsätta att använda tjockolja?",
+    "options": [
+     "Skrubbern gör oljan billigare",
+     "Skrubbern ger el till fartyget",
+     "Skrubbern tar bort svavlet ur avgaserna",
+     "Skrubbern gör motorn större"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Eller så kan man bygga in en skrubber, en maskin som tvättar avgaserna med vatten, så att svavlet följer med vattnet i stället för att gå ut i luften.",
+    "explanationJa": "スクラバーが{排|はい}ガスから{硫黄|いおう}を{取|と}り{除|のぞ}くので、{重油|じゅうゆ}を{使|つか}い{続|つづ}けられます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om fartyg, bränsle och miljö.",
+  "scenarioSv": "Ni pratar om fartyg och om miljön till sjöss.",
   "discussionPoints": [
+   "Har du sett ett stort fartyg från nära håll? Vad tänkte du?",
    "Skulle du vilja arbeta i ett maskinrum? Varför eller varför inte?",
-   "Vad är viktigast när ett rederi väljer bränsle: priset eller miljön?",
-   "Har du märkt avgaser eller buller från fartyg i en hamn?",
-   "Vilka fordon i din stad kopplas in till el när de står stilla?"
+   "Vem tycker du ska betala för renare bränsle till fartygen?",
+   "Vet du om det finns stora varv i Japan i dag?"
   ]
  },
  "standard": 2

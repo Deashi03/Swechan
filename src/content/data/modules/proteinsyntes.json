@@ -1,25 +1,28 @@
 {
  "id": "m.proteinsyntes",
- "contentVersion": 12,
- "updatedAt": "2026-12-13",
- "titleSv": "Proteinsyntes",
- "titleJa": "たんぱく{質|しつ}{合成|ごうせい}",
- "descriptionSv": "Lär dig vad proteiner är, hur cellen bygger dem av aminosyror och varför man oftast får tillräckligt med protein från vanlig mat.",
- "descriptionJa": "たんぱく{質|しつ}とは{何|なに}か、{細胞|さいぼう}がアミノ{酸|さん}からどのようにたんぱく{質|しつ}をつくるか、ふつうの{食事|しょくじ}でたいてい{十分|じゅうぶん}なたんぱく{質|しつ}がとれるのはなぜかを{学|まな}びます。",
+ "contentVersion": 13,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Proteiner i kroppen",
+ "titleJa": "{体|からだ}の{中|なか}のたんぱく{質|しつ}",
+ "descriptionSv": "Lär dig förklara hur cellen bygger proteiner, vilka uppgifter olika proteiner har i kroppen och vad som händer i musklerna vid hårt arbete.",
+ "descriptionJa": "{細胞|さいぼう}がたんぱく{質|しつ}をどのようにつくるか、{体|からだ}の{中|なか}でいろいろなたんぱく{質|しつ}がどんな{働|はたら}きをするか、そして{激|はげ}しい{運動|うんどう}のとき{筋肉|きんにく}で{何|なに}が{起|お}こるかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A05-T01",
  "tags": [
+  "natur",
   "biologi",
-  "cellbiologi"
+  "kroppen"
  ],
- "level": "B2",
- "prerequisites": [
-  "m.afrikas-lander-och-huvudstader"
- ],
+ "level": "C1",
+ "prerequisites": [],
  "related": [],
- "recommendedOrder": 3515,
+ "recommendedOrder": 3510.5029,
  "words": [
   {
-   "senseId": "s.protein.1",
+   "senseId": "s.syrebrist.1",
+   "active": true
+  },
+  {
+   "senseId": "s.mjölksyra.1",
    "active": true
   },
   {
@@ -27,19 +30,11 @@
    "active": true
   },
   {
-   "senseId": "s.byggsten.1",
-   "active": true
-  },
-  {
    "senseId": "s.ribosom.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.proteinsyntes.1",
-   "active": true
-  },
-  {
-   "senseId": "s.tillverka.1",
    "active": true
   },
   {
@@ -48,7 +43,7 @@
   },
   {
    "senseId": "s.antikropp.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.keratin.1",
@@ -56,147 +51,95 @@
   },
   {
    "senseId": "s.kollagen.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.muskelmassa.1",
    "active": true
-  },
-  {
-   "senseId": "s.proteinrik.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kosttillskott.1",
-   "active": true
-  },
-  {
-   "senseId": "s.proteinpulver.1",
-   "active": true
-  },
-  {
-   "senseId": "s.äggvita.1",
-   "active": true
-  },
-  {
-   "senseId": "s.stelna.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Ägg och proteinpulver",
+  "titleSv": "Proteinerna som bygger kroppen",
   "paragraphs": [
-   "Johan har börjat träna på gym. Han vill få större muskelmassa och har köpt en stor burk proteinpulver. Hans sambo Mika står och steker ägg till frukost. – Titta, säger hon. Äggvitan stelnar och blir vit. Det är proteinerna som ändrar form när de blir varma.",
-   "Mika är biologilärare. Hon förklarar att ett protein är en lång kedja av aminosyror. Aminosyrorna är byggstenarna, och ordningen bestämmer vad proteinet gör. När vi äter protein delas det upp i aminosyror i magen och tarmen, och sedan använder cellerna dem för att tillverka nya proteiner.",
-   "Det kallas proteinsyntes. Hur proteinet ska se ut står i arvsmassan i cellkärnan. En kopia går ut till ribosomerna i cytoplasman, och där sätts aminosyrorna ihop i rätt ordning, en i taget.",
-   "Kroppen gör tusentals olika proteiner: enzym som hjälper till i magen, antikroppar som skyddar mot bakterier, keratin i hår och naglar och kollagen i huden. – Och muskler, säger Johan.",
-   "– Ja, men du behöver nog inget kosttillskott, säger Mika. Om du äter proteinrik mat, som ägg, fisk, bönor och mjölk, får du tillräckligt. Johan tittar på burken. – Då kanske jag tar ett ägg till i stället."
+   "Proteiner är några av kroppens viktigaste ämnen. Ett protein är en lång kedja av små molekyler som kallas aminosyror. Det finns 20 olika aminosyror, och ordningen mellan dem bestämmer vilket protein det blir och hur det fungerar.",
+   "När cellen bygger ett protein kallas det proteinsyntes. Hur proteinet ska se ut står i arvsmassan i cellkärnan. Cellen gör en kopia av den del som behövs. Kopian går ut till en ribosom, som läser den och sätter ihop aminosyrorna i rätt ordning.",
+   "Kroppen har tusentals olika proteiner med olika uppgifter. Keratin gör hår och naglar hårda, och kollagen håller ihop huden och senorna. Ett enzym är ett protein som får kemiska reaktioner att gå snabbare, till exempel när maten bryts ner. En antikropp är ett protein som känner igen ett virus eller en bakterie.",
+   "Musklerna består också till stor del av protein. När man tränar styrka och äter tillräckligt med protein kan muskelmassan öka. Om man inte tränar minskar den, särskilt när man blir äldre.",
+   "För att arbeta behöver musklerna syre. Vid mycket hårt arbete räcker syret inte till, och musklerna får syrebrist. Då bildas mjölksyra, och benen känns tunga. Efter en stund med lugn andning blir det bättre igen."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför blir äggvitan vit och fast i stekpannan?",
+    "focus": "detail",
+    "promptSv": "Vad bestämmer vilket protein det blir?",
     "options": [
-     "Ägget får mer salt",
-     "Vattnet blir till luft",
-     "Proteinerna ändrar form när de blir varma",
-     "Mika har lagt i mjölk"
+     "Hur stor cellen är",
+     "Ordningen mellan aminosyrorna",
+     "Hur mycket syre det finns",
+     "Vilken färg cellkärnan har"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Det är proteinerna som ändrar form när de blir varma.",
-    "explanationJa": "{熱|ねつ}でたんぱく{質|しつ}の{形|かたち}が{変|か}わるからです。"
+    "correctIndex": 1,
+    "explanationSv": "Det finns 20 olika aminosyror, och ordningen mellan dem bestämmer vilket protein det blir och hur det fungerar.",
+    "explanationJa": "アミノ{酸|さん}の{並|なら}ぶ{順番|じゅんばん}で、どのたんぱく{質|しつ}になるかが{決|き}まります。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad är ett protein enligt Mika?",
+    "focus": "usage",
+    "promptSv": "Vad gör en ribosom?",
     "options": [
-     "En sorts socker",
-     "En lång kedja av aminosyror",
-     "Ett litet hål i cellen",
-     "En sorts fett"
+     "Den bryter ner maten",
+     "Den sätter ihop aminosyror till ett protein",
+     "Den känner igen virus",
+     "Den gör håret hårt"
     ],
     "correctIndex": 1,
-    "explanationSv": "Hon förklarar att ett protein är en lång kedja av aminosyror.",
-    "explanationJa": "アミノ{酸|さん}の{長|なが}い{鎖|くさり}です。"
+    "explanationSv": "Kopian går ut till en ribosom, som läser den och sätter ihop aminosyrorna i rätt ordning.",
+    "explanationJa": "リボソームはコピーを{読|よ}んで、アミノ{酸|さん}を{正|ただ}しい{順番|じゅんばん}につなげます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "promptSv": "Var sätts aminosyrorna ihop?",
-    "options": [
-     "I cellkärnan",
-     "I ribosomerna",
-     "I magen",
-     "I naglarna"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "En kopia går ut till ribosomerna i cytoplasman, och där sätts aminosyrorna ihop i rätt ordning.",
-    "explanationJa": "リボソームでつなげられます。"
+    "statementSv": "Ett enzym är ett protein.",
+    "correct": true,
+    "explanationSv": "Ett enzym är ett protein som får kemiska reaktioner att gå snabbare, till exempel när maten bryts ner.",
+    "explanationJa": "{酵素|こうそ}は、{化学反応|かがくはんのう}を{速|はや}めるたんぱく{質|しつ}です。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Keratin finns i hår och naglar.",
-    "correct": true,
-    "explanationSv": "… keratin i hår och naglar …",
-    "explanationJa": "ケラチンは{髪|かみ}と{爪|つめ}にあります。"
+    "focus": "inference",
+    "statementSv": "Muskelmassan ökar av sig själv när man blir äldre.",
+    "correct": false,
+    "explanationSv": "Om man inte tränar minskar den, särskilt när man blir äldre.",
+    "explanationJa": "{年|とし}をとると、トレーニングをしなければ{筋肉量|きんにくりょう}は{減|へ}ります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Mika tycker att Johan måste dricka proteinpulver för att få tillräckligt med protein.",
-    "correct": false,
-    "explanationSv": "Om du äter proteinrik mat, som ägg, fisk, bönor och mjölk, får du tillräckligt.",
-    "explanationJa": "たんぱく{質|しつ}の{多|おお}い{食事|しょくじ}で{十分|じゅうぶん}だと{言|い}っています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Människans proteiner byggs av 20 aminosyror. Nio av dem är essentiella för vuxna och måste komma från maten.",
-    "source": "Nationalencyklopedin, uppslaget ”aminosyror”; Livsmedelsverket, ”Protein”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Vid proteinsyntesen skrivs genen av till mRNA i cellkärnan. mRNA går ut genom kärnporerna och översätts av ribosomerna i cytoplasman till en kedja av aminosyror.",
-    "source": "Nationalencyklopedin, uppslaget ”proteinsyntes”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Keratin finns i hår, naglar och hudens yttersta lager. Kollagen är kroppens vanligaste protein och finns i hud, senor, brosk och ben.",
-    "source": "Nationalencyklopedin, uppslagen ”keratin” och ”kollagen”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Äggvitans proteiner ändrar form (denatureras) och stelnar när de värms upp.",
-    "source": "Nationalencyklopedin, uppslaget ”denaturering”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "De flesta som äter varierat får tillräckligt med protein från vanlig mat och behöver inget proteintillskott.",
-    "source": "Livsmedelsverket, ”Protein” och ”Kosttillskott”",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "promptSv": "Varför bildas mjölksyra vid mycket hårt arbete?",
+    "options": [
+     "Musklerna får för mycket protein",
+     "Kroppen bildar antikroppar",
+     "Musklerna får för lite syre",
+     "Huden förlorar kollagen"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Vid mycket hårt arbete räcker syret inte till, och musklerna får syrebrist.",
+    "explanationJa": "{激|はげ}しい{運動|うんどう}では{酸素|さんそ}が{足|た}りなくなり、{乳酸|にゅうさん}ができるからです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om protein i maten och i kroppen.",
+  "scenarioSv": "Ni pratar om protein, mat och träning.",
   "discussionPoints": [
-   "Vilken proteinrik mat äter du ofta?",
-   "Vad tycker du om kosttillskott och proteinpulver?",
-   "Vilka proteiner i kroppen kommer du ihåg från texten?",
-   "Hur skulle du förklara proteinsyntes med en bild från vardagen, till exempel en fabrik eller ett kök?"
+   "Vilken mat med mycket protein äter du ofta?",
+   "Har du känt mjölksyra i benen? När?",
+   "Varför tror du att många köper produkter med kollagen?",
+   "Hur tränar du för att behålla din muskelmassa?"
   ]
  },
  "standard": 2

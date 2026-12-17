@@ -226,13 +226,13 @@
     {
      "id": "s.var-åttonde-timme.1",
      "ja": "8{時間|じかん}ごとに",
-     "defSv": "Med åtta timmar emellan, alltså tre gånger per dygn.",
+     "defSv": "Med åtta timmar emellan, alltså tre gånger på 24 timmar.",
      "defJa": "8{時間|じかん}おきに、つまり1{日|にち}3{回|かい}。",
      "concept": false,
      "examples": [
       {
-       "sv": "Antibiotikan ska tas var åttonde timme.",
-       "ja": "{抗生物質|こうせいぶっしつ}は8{時間|じかん}ごとに{飲|の}んでください。"
+       "sv": "Medicinen ska tas var åttonde timme.",
+       "ja": "この{薬|くすり}は8{時間|じかん}ごとに{飲|の}んでください。"
       }
      ],
      "tags": [
@@ -243,8 +243,8 @@
       "status": "ai-draft"
      },
      "explanation": {
-      "sv": "Var åttonde timme betyder att det går åtta timmar mellan varje gång, till exempel klockan sju, tre och elva. Det blir tre gånger per dygn.",
-      "ja": "var åttonde timme は、たとえば7{時|じ}、15{時|じ}、23{時|じ}のように、8{時間|じかん}ごとにという{意味|いみ}です。1{日|にち}3{回|かい}になります。"
+      "sv": "Var åttonde timme betyder att det går åtta timmar mellan varje gång, till exempel klockan sju, tre och elva. Det blir tre gånger på 24 timmar.",
+      "ja": "var åttonde timme は、たとえば7{時|じ}、15{時|じ}、23{時|じ}のように、8{時間|じかん}ごとにという{意味|いみ}です。24{時間|じかん}で3{回|かい}になります。"
      }
     }
    ],
@@ -270,7 +270,7 @@
     {
      "id": "s.dygnsdos.1",
      "ja": "1{日量|にちりょう}",
-     "defSv": "Hur mycket av ett läkemedel man tar under ett dygn.",
+     "defSv": "Hur mycket av ett läkemedel man tar under 24 timmar.",
      "defJa": "1{日|にち}（24{時間|じかん}）に{飲|の}む{薬|くすり}の{量|りょう}。",
      "concept": false,
      "examples": [
@@ -284,8 +284,8 @@
       }
      ],
      "explanation": {
-      "sv": "Dygnsdos betyder hela mängden läkemedel som man tar under ett dygn, alltså 24 timmar. Om man ska ta två tabletter tre gånger om dagen är dygnsdosen sex tabletter. På förpackningen står det ofta en högsta dygnsdos, som man inte får gå över.",
-      "ja": "「dygnsdos」は、1{日|にち}（24{時間|じかん}）に{飲|の}む{薬|くすり}の{合計量|ごうけいりょう}です。1{日|にち}3{回|かい}2{錠|じょう}ずつ{飲|の}むなら、1{日量|にちりょう}は6{錠|じょう}です。{箱|はこ}には、{超|こ}えてはいけない1{日|にち}の{最大量|さいだいりょう}がよく{書|か}いてあります。"
+      "sv": "Dygnsdos betyder hela mängden läkemedel som man tar under 24 timmar, alltså en hel dag och natt. Om man ska ta två tabletter tre gånger om dagen är dygnsdosen sex tabletter. På förpackningen står det ofta en högsta dygnsdos, som man inte får gå över.",
+      "ja": "「dygnsdos」は、24{時間|じかん}、つまり{昼|ひる}と{夜|よる}を{合|あ}わせた1{日|にち}に{飲|の}む{薬|くすり}の{合計量|ごうけいりょう}です。1{日|にち}3{回|かい}2{錠|じょう}ずつ{飲|の}むなら、1{日量|にちりょう}は6{錠|じょう}です。{箱|はこ}には、{超|こ}えてはいけない1{日|にち}の{最大量|さいだいりょう}がよく{書|か}いてあります。"
      },
      "tags": [
       "hälsa",
@@ -299,8 +299,8 @@
       "dela upp dygnsdosen"
      ],
      "usageNote": {
-      "sv": "Dosen är det man tar en gång. Dygnsdosen är allt man tar under ett dygn. Om man tar medicinen en gång om dagen är dosen och dygnsdosen samma.",
-      "ja": "dos は1{回|かい}に{飲|の}む{量|りょう}です。dygnsdos は1{日|にち}に{飲|の}む{量|りょう}の{合計|ごうけい}です。en gång om dagen（1{日|にち}1{回|かい}）{飲|の}む{薬|くすり}なら、dos と dygnsdos は{同|おな}じです。"
+      "sv": "Dosen är det man tar en gång. Dygnsdosen är allt man tar under 24 timmar. Om man tar medicinen en gång om dagen är dosen och dygnsdosen samma.",
+      "ja": "dos は1{回|かい}に{飲|の}む{量|りょう}です。dygnsdos は24{時間|じかん}に{飲|の}む{量|りょう}の{合計|ごうけい}です。en gång om dagen（1{日|にち}1{回|かい}）{飲|の}む{薬|くすり}なら、dos と dygnsdos は{同|おな}じです。"
      }
     }
    ],
@@ -340,8 +340,8 @@
       }
      ],
      "explanation": {
-      "sv": "Maxdos är den högsta dos som är säker att ta, per gång eller per dygn. Om man tar mer kan läkemedlet bli farligt, även vanliga värktabletter. Därför ska man inte ta två olika mediciner med samma verksamma substans samtidigt, eftersom man då lätt går över maxdosen utan att märka det.",
-      "ja": "「maxdos」は、1{回|かい}または1{日|にち}に{安全|あんぜん}に{飲|の}める{最大|さいだい}の{量|りょう}です。それより{多|おお}く{飲|の}むと、ふつうの{痛|いた}み{止|ど}めでも{危険|きけん}になることがあります。そのため、{同|おな}じ{有効成分|ゆうこうせいぶん}を{含|ふく}む{別|べつ}の{薬|くすり}を{同時|どうじ}に{飲|の}んではいけません。{気|き}づかないうちに{最大量|さいだいりょう}を{超|こ}えてしまいやすいからです。"
+      "sv": "Maxdos är den högsta dos som är säker att ta, per gång eller på 24 timmar. Om man tar mer kan läkemedlet bli farligt, även vanliga värktabletter. Därför ska man inte ta två olika mediciner med samma verksamma substans samtidigt, eftersom man då lätt går över maxdosen utan att märka det.",
+      "ja": "「maxdos」は、1{回|かい}または24{時間|じかん}に{安全|あんぜん}に{飲|の}める{最大|さいだい}の{量|りょう}です。それより{多|おお}く{飲|の}むと、ふつうの{痛|いた}み{止|ど}めでも{危険|きけん}になることがあります。そのため、{同|おな}じ{有効成分|ゆうこうせいぶん}を{含|ふく}む{別|べつ}の{薬|くすり}を{同時|どうじ}に{飲|の}んではいけません。{気|き}づかないうちに{最大量|さいだいりょう}を{超|こ}えてしまいやすいからです。"
      },
      "tags": [
       "hälsa",

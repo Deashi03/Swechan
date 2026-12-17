@@ -1,42 +1,33 @@
 {
  "id": "m.snofall-och-hagel",
- "contentVersion": 5,
- "updatedAt": "2026-12-03",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-17",
  "titleSv": "Snöfall och hagel",
  "titleJa": "{降雪|こうせつ}とひょう",
- "descriptionSv": "Lär dig beskriva olika sorters snö och snöväder och förklara hur hagel bildas i stora åskmoln.",
- "descriptionJa": "いろいろな{種類|しゅるい}の{雪|ゆき}や{雪|ゆき}の{天気|てんき}を{説明|せつめい}できるようになり、{大|おお}きな{雷雲|らいうん}の{中|なか}でひょうがどうやってできるかを{学|まな}びます。",
+ "descriptionSv": "Lär dig beskriva olika sorters snö och vinterväder, förklara hur hagel bildas och förstå en väderprognos för vintern.",
+ "descriptionJa": "いろいろな{雪|ゆき}や{冬|ふゆ}の{天気|てんき}を{描写|びょうしゃ}し、ひょうがどのようにできるかを{説明|せつめい}し、{冬|ふゆ}の{天気予報|てんきよほう}を{理解|りかい}できるようになります。",
  "categoryId": "R05-A02-T03",
  "tags": [
-  "natur",
-  "väder",
-  "snö"
+  "geografi",
+  "väder"
  ],
  "level": "B1",
  "prerequisites": [
   "m.regnskurar-och-ihallande-regn"
  ],
  "related": [],
- "recommendedOrder": 2623,
+ "recommendedOrder": 2600.6209,
  "words": [
+  {
+   "senseId": "s.uppklarnande.1",
+   "active": true
+  },
   {
    "senseId": "s.snöfall.1",
    "active": true
   },
   {
-   "senseId": "s.snöflinga.1",
-   "active": true
-  },
-  {
-   "senseId": "s.minusgrader.1",
-   "active": true
-  },
-  {
    "senseId": "s.singla.1",
-   "active": false
-  },
-  {
-   "senseId": "s.nysnö.1",
    "active": true
   },
   {
@@ -53,18 +44,10 @@
   },
   {
    "senseId": "s.snöyra.1",
-   "active": false
-  },
-  {
-   "senseId": "s.snödriva.1",
    "active": true
   },
   {
    "senseId": "s.snöblandat-regn.1",
-   "active": false
-  },
-  {
-   "senseId": "s.tina.1",
    "active": true
   },
   {
@@ -74,120 +57,90 @@
   {
    "senseId": "s.hagla.1",
    "active": true
-  },
-  {
-   "senseId": "s.hagelkorn.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Snö i Östersund",
+  "titleSv": "När det faller is från himlen",
   "paragraphs": [
-   "I januari åker Yuki till Östersund för att hälsa på Eriks familj. När hon går av tåget pågår ett stort snöfall. Det är tolv minusgrader, och stora snöflingor singlar ner från himlen. – Iskristallerna i en snöflinga har nästan alltid sex armar, säger Eriks pappa Anders. Men man hittar nästan aldrig två snöflingor som är exakt lika.",
-   "På morgonen ligger det trettio centimeter nysnö, och hela staden är täckt av ett vitt snötäcke. Det är kallt och torrt, så snön är lätt pudersnö. – Pudersnö är lätt och fin, säger Anders. När det är nära noll grader blir snön i stället tung och blöt. Den kallas blötsnö, och den är bra om man vill bygga en snögubbe.",
-   "På eftermiddagen börjar det blåsa, och det blir snöyra. Vinden lyfter snön och samlar den i höga snödrivor längs vägen. Några dagar senare blir det varmare. Då kommer snöblandat regn, och snön börjar tina.",
-   "Yuki frågar om det någon gång haglar i Sverige. – Ja, men oftast på sommaren, svarar Anders. Hagel bildas i stora bymoln. Starka vindar i molnet bär små bitar av is upp och ner, och varje gång fryser ett nytt skikt av is fast på dem. Till slut blir de så tunga att de faller ner.",
-   "– De flesta hagelkorn är mindre än en centimeter, fortsätter Anders. Men en sommar såg jag hagelkorn som var flera centimeter stora. De gjorde hål i växthuset! Yuki skrattar. – I Japan har vi två ord för hagel: ett för stora korn och ett för små."
+   "I Sverige faller nederbörden ofta som snö under vintern. Ett snöfall börjar högt uppe i molnen, där det är kallare än noll grader. Där bildas små iskristaller, som växer och blir till snöflingor. Hur snön blir när den når marken beror mest på temperaturen i luften under molnet.",
+   "När det är mycket kallt och torrt blir snön lätt. Flingorna singlar långsamt ner, och på marken ligger de löst. Den här pudersnön är perfekt för skidåkning. Om temperaturen är nära noll grader smälter flingorna lite på vägen ner och fastnar i varandra. Då blir det blötsnö, som är tung att skotta. Är det ännu lite varmare kommer snöblandat regn.",
+   "Om det samtidigt blåser hårt kan det bli snöyra. Snön flyger runt i luften, och man ser nästan ingenting. Det är farligt att köra bil, och ibland stänger man vägar.",
+   "I norra Sverige kan snötäcket ligga kvar i flera månader, ibland från oktober till maj. I södra Sverige smälter snön ofta efter några dagar. En klar natt efter ett snöfall kan det bli mycket kallt. När meteorologen säger att det blir uppklarnande på kvällen, betyder det alltså ofta att natten blir kall.",
+   "Hagel är något annat än snö. Det bildas i stora bymoln, där starka vindar bär små bitar av is upp och ner. För varje gång fryser ett nytt lager is fast, och till slut blir kornen så tunga att de faller. Därför haglar det oftast på sommaren, i samband med åska, och inte på vintern."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur många armar har iskristallerna i en snöflinga?",
+    "promptSv": "Vad bestämmer mest hur snön blir när den når marken?",
     "options": [
-     "Sex",
-     "Fyra",
-     "Åtta",
-     "Tolv"
+     "Hur högt molnet är",
+     "Hur mycket det blåser",
+     "Vilken tid på dagen det är",
+     "Temperaturen i luften under molnet"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Iskristallerna i en snöflinga har nästan alltid sex armar …",
-    "explanationJa": "{雪|ゆき}のひとひらをつくる{氷|こおり}の{結晶|けっしょう}には、ほとんどいつも{六|ろっ}{本|ぽん}の{腕|うで}があります。"
+    "correctIndex": 3,
+    "explanationSv": "Hur snön blir när den når marken beror mest på temperaturen i luften under molnet.",
+    "explanationJa": "{地面|じめん}に{届|とど}く{雪|ゆき}の{性質|せいしつ}は、おもに{雲|くも}の{下|した}の{空気|くうき}の{温度|おんど}で{決|き}まります。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför var snön lätt pudersnö på morgonen?",
-    "options": [
-     "Det var kallt och torrt",
-     "Det var nära noll grader",
-     "Det hade regnat under natten",
-     "Det blåste mycket"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Det är kallt och torrt, så snön är lätt pudersnö.",
-    "explanationJa": "{寒|さむ}くて{乾|かわ}いていたからです。"
+    "focus": "detail",
+    "statementSv": "Blötsnö är lätt att skotta.",
+    "correct": false,
+    "explanationSv": "Då blir det blötsnö, som är tung att skotta.",
+    "explanationJa": "{湿|しめ}った{雪|ゆき}は{重|おも}くて、{雪|ゆき}かきが{大変|たいへん}です。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad är en snödriva?",
+    "promptSv": "Vilket ord passar? ”Stora flingor … ner från himlen.”",
     "options": [
-     "En hög av snö som vinden har samlat",
-     "Snö som faller långsamt",
-     "Regn med snö i",
-     "Ett tunt lager av is"
+     "haglade",
+     "blåste",
+     "singlade",
+     "skottade"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Vinden lyfter snön och samlar den i höga snödrivor längs vägen.",
-    "explanationJa": "{風|かぜ}が{集|あつ}めた{雪|ゆき}の{山|やま}です。"
+    "correctIndex": 2,
+    "explanationSv": "Flingorna singlar långsamt ner, och på marken ligger de löst.",
+    "explanationJa": "「singla」は、{雪|ゆき}がひらひらとゆっくり{舞|ま}い{落|お}ちることです。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "promptSv": "Var bildas hagel?",
+    "focus": "inference",
+    "promptSv": "Varför haglar det oftast på sommaren?",
     "options": [
-     "I tunna fjädermoln",
-     "I stora bymoln",
-     "I dimma nära marken",
-     "I snödrivor"
+     "Det är för varmt för snö på vintern",
+     "Hagel bildas i stora bymoln vid åska",
+     "Snötäcket smälter på sommaren",
+     "Det blir uppklarnande på kvällen"
     ],
     "correctIndex": 1,
-    "explanationSv": "Hagel bildas i stora bymoln.",
-    "explanationJa": "ひょうは{大|おお}きな{積乱雲|せきらんうん}の{中|なか}でできます。"
+    "explanationSv": "Därför haglar det oftast på sommaren, i samband med åska, och inte på vintern.",
+    "explanationJa": "ひょうは{雷|かみなり}をともなう{大|おお}きな{積乱雲|せきらんうん}でできるので、{夏|なつ}によく{降|ふ}ります。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Enligt Anders är hagel vanligast på vintern.",
-    "correct": false,
-    "explanationSv": "– Ja, men oftast på sommaren, svarar Anders.",
-    "explanationJa": "ひょうは{夏|なつ}によく{降|ふ}ります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Snökristaller är sexkantiga och har ofta sex armar; en snöflinga består ofta av flera kristaller som har fastnat i varandra. Vid låga temperaturer blir snön torr och lätt, nära 0 °C blir den blöt och tung.",
-    "source": "SMHI Kunskapsbanken, ”Snö”; Nationalencyklopedin, ”snö”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Hagel bildas i bymoln med kraftiga uppvindar, där iskornen växer i skikt när de förs upp och ned i molnet. I Sverige är hagel vanligast under sommarhalvåret i samband med åska; de flesta hagelkorn är mindre än 1 cm, men korn på flera centimeter förekommer.",
-    "source": "SMHI Kunskapsbanken, ”Hagel”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Japanska meteorologer skiljer på 雹 (hyō, iskorn som är 5 mm eller större) och 霰 (arare, mindre än 5 mm).",
-    "source": "Japan Meteorological Agency, 予報用語",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "statementSv": "Efter ett uppklarnande på kvällen kan natten bli kall.",
+    "correct": true,
+    "explanationSv": "När meteorologen säger att det blir uppklarnande på kvällen, betyder det alltså ofta att natten blir kall.",
+    "explanationJa": "{夜|よる}に{晴|は}れると、{夜|よる}は{寒|さむ}くなることが{多|おお}いです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om snö, vinter och hagel.",
+  "scenarioSv": "Ni pratar om snö, hagel och vinterväder.",
   "discussionPoints": [
-   "Snöar det där du kommer ifrån? Hur mycket?",
-   "Vilken sorts snö tycker du bäst om: pudersnö eller blötsnö? Varför?",
-   "Har du varit med om hagel? Hur var det?",
-   "Vad kan man göra när det har kommit mycket nysnö?"
+   "Vilken sorts snö tycker du bäst om?",
+   "Har du varit med om snöyra eller hagel? Vad hände?",
+   "Hur mycket snö kommer det där du kommer ifrån?",
+   "Vad behöver man tänka på när man kör bil på vintern?"
   ]
  },
  "standard": 2

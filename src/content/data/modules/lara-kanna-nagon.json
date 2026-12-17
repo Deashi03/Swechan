@@ -1,8 +1,7 @@
 {
- "standard": 2,
  "id": "m.lara-kanna-nagon",
- "contentVersion": 3,
- "updatedAt": "2026-12-03",
+ "contentVersion": 4,
+ "updatedAt": "2026-12-17",
  "titleSv": "Lära känna någon",
  "titleJa": "{人|ひと}と{知|し}り{合|あ}う",
  "descriptionSv": "Lär dig ta kontakt med nya människor, kallprata och lära känna någon, så att en ny bekantskap kan bli en vänskap.",
@@ -14,11 +13,9 @@
   "samtal"
  ],
  "level": "B1",
- "prerequisites": [
-  "m.bekanta-och-vanner"
- ],
+ "prerequisites": [],
  "related": [],
- "recommendedOrder": 1012,
+ "recommendedOrder": 1000.6004,
  "words": [
   {
    "senseId": "s.främling.1",
@@ -29,15 +26,7 @@
    "active": true
   },
   {
-   "senseId": "s.ta-kontakt.1",
-   "active": true
-  },
-  {
    "senseId": "s.ta-initiativ.1",
-   "active": true
-  },
-  {
-   "senseId": "s.presentera-sig.1",
    "active": true
   },
   {
@@ -50,10 +39,6 @@
   },
   {
    "senseId": "s.lära-känna.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ställa-frågor.1",
    "active": true
   },
   {
@@ -70,26 +55,6 @@
   },
   {
    "senseId": "s.göra-ett-gott-intryck.1",
-   "active": true
-  },
-  {
-   "senseId": "s.byta-nummer.1",
-   "active": true
-  },
-  {
-   "senseId": "s.bjuda-in.1",
-   "active": true
-  },
-  {
-   "senseId": "s.bekantskap.1",
-   "active": true
-  },
-  {
-   "senseId": "s.stifta-bekantskap.1",
-   "active": true
-  },
-  {
-   "senseId": "s.slå-följe.1",
    "active": true
   }
  ],
@@ -116,22 +81,22 @@
     ],
     "correctIndex": 2,
     "explanationSv": "När Aiko kom till Uppsala var alla främlingar för henne.",
-    "explanationJa": "{誰|だれ}も{知|し}り{合|あ}いがいなかったからです。"
+    "explanationJa": "ウプサラに{来|き}たとき、{周|まわ}りは{知|し}らない{人|ひと}ばかりでした。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad fick de berätta om som isbrytare?",
+    "focus": "usage",
+    "promptSv": "Varför fick alla berätta om sin favoritmat?",
     "options": [
-     "Sin familj",
-     "Sitt jobb",
-     "Sitt hemland",
-     "Sin favoritmat"
+     "För att laga mat tillsammans",
+     "För att börja prata och slappna av",
+     "För att läraren var hungrig",
+     "För att välja en restaurang"
     ],
-    "correctIndex": 3,
+    "correctIndex": 1,
     "explanationSv": "Som isbrytare fick de berätta om sin favoritmat.",
-    "explanationJa": "{好|す}きな{食|た}べ{物|もの}です。"
+    "explanationJa": "「isbrytare」は、{人|ひと}が{話|はな}し{始|はじ}めてリラックスできるようにするものです。{好|す}きな{食|た}べ{物|もの}の{話|はなし}で{場|ば}をなごませました。"
    },
    {
     "kind": "truefalse",
@@ -139,8 +104,8 @@
     "focus": "detail",
     "statementSv": "Aiko och Sara har samma intresse: matlagning.",
     "correct": true,
-    "explanationSv": "… de hade ett gemensamt intresse: matlagning.",
-    "explanationJa": "{料理|りょうり}という{共通|きょうつう}の{趣味|しゅみ}があります。"
+    "explanationSv": "Sara ställde frågor om Japan, och de upptäckte att de hade ett gemensamt intresse: matlagning.",
+    "explanationJa": "{二人|ふたり}には{料理|りょうり}という{共通|きょうつう}の{趣味|しゅみ}があります。"
    },
    {
     "kind": "choice",
@@ -154,8 +119,8 @@
      "Japanskt te"
     ],
     "correctIndex": 0,
-    "explanationSv": "… så hon tog med hembakade kakor nästa gång.",
-    "explanationJa": "{手作|てづく}りのお{菓子|かし}です。"
+    "explanationSv": "Aiko ville göra ett gott intryck, så hon tog med hembakade kakor nästa gång.",
+    "explanationJa": "よい{印象|いんしょう}を{与|あた}えたかったので、{次|つぎ}の{回|かい}に{手作|てづく}りのお{菓子|かし}を{持|も}っていきました。"
    },
    {
     "kind": "truefalse",
@@ -163,8 +128,8 @@
     "focus": "inference",
     "statementSv": "Aiko och Sara bor långt från varandra.",
     "correct": false,
-    "explanationSv": "De bor nära varandra …",
-    "explanationJa": "{近|ちか}くに{住|す}んでいます。"
+    "explanationSv": "De bor nära varandra och slår följe till jobbet varje dag.",
+    "explanationJa": "{二人|ふたり}は{近|ちか}くに{住|す}んでいて、{毎日|まいにち}いっしょに{仕事|しごと}に{行|い}きます。"
    }
   ]
  },
@@ -176,5 +141,6 @@
    "Var har du träffat dina bästa vänner?",
    "Hur gör man ett gott intryck i ditt land?"
   ]
- }
+ },
+ "standard": 2
 }

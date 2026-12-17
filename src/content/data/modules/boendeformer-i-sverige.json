@@ -1,21 +1,23 @@
 {
  "id": "m.boendeformer-i-sverige",
- "contentVersion": 5,
- "updatedAt": "2026-11-26",
- "titleSv": "Boendeformer i Sverige",
- "titleJa": "スウェーデンの{住居形態|じゅうきょけいたい}",
- "descriptionSv": "Lär dig hur boende fungerar i Sverige, vem som äger bostaden och varför det kan vara svårt att hitta en lägenhet.",
- "descriptionJa": "スウェーデンの{住|す}まいのしくみ、{誰|だれ}が{住|す}まいを{所有|しょゆう}しているか、なぜ{部屋|へや}を{見|み}つけるのが{難|むずか}しいことがあるのかがわかります。",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Boendeformer och förvaring",
+ "titleJa": "{住居形態|じゅうきょけいたい}と{収納|しゅうのう}",
+ "descriptionSv": "Lär dig berätta om du hyr eller äger din bostad, förklara de svenska boendeformerna och prata om hur du förvarar saker när du flyttar.",
+ "descriptionJa": "{住|す}まいを{借|か}りているか{所有|しょゆう}しているかを{話|はな}し、スウェーデンの{住居形態|じゅうきょけいたい}を{説明|せつめい}して、{引|ひ}っ{越|こ}しのときの{物|もの}のしまい{方|かた}について{話|はな}せるようになります。",
  "categoryId": "R01-A01-T01",
  "tags": [
-  "hemmet"
+  "vardag",
+  "hemmet",
+  "boende"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
-  "m.flytta-till-ny-bostad"
+  "m.skador-och-slitage"
  ],
  "related": [],
- "recommendedOrder": 207,
+ "recommendedOrder": 200.6094,
  "words": [
   {
    "senseId": "s.boendeform.1",
@@ -23,10 +25,6 @@
   },
   {
    "senseId": "s.äga.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ägare.1",
    "active": true
   },
   {
@@ -39,148 +37,111 @@
   },
   {
    "senseId": "s.äganderätt.1",
-   "active": false
-  },
-  {
-   "senseId": "s.bostadskö.1",
    "active": true
-  },
-  {
-   "senseId": "s.köa.1",
-   "active": true
-  },
-  {
-   "senseId": "s.bostadsbrist.1",
-   "active": false
-  },
-  {
-   "senseId": "s.i-andra-hand.1",
-   "active": true
-  },
-  {
-   "senseId": "s.inneboende.1",
-   "active": false
   },
   {
    "senseId": "s.kollektiv.1",
    "active": true
   },
   {
-   "senseId": "s.studentkorridor.1",
-   "active": false
+   "senseId": "s.plastburk.1",
+   "active": true
   },
   {
-   "senseId": "s.äldreboende.1",
-   "active": false
+   "senseId": "s.plastlåda.1",
+   "active": true
   },
   {
-   "senseId": "s.sommarstuga.1",
+   "senseId": "s.förvaringsburk.1",
+   "active": true
+  },
+  {
+   "senseId": "s.skruvlock.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Hur bor svenskarna?",
+  "titleSv": "Sara flyttar till ett kollektiv",
   "paragraphs": [
-   "I Sverige finns det tre vanliga boendeformer. Man kan bo i en hyresrätt, äga en bostadsrätt, eller ha äganderätt, till exempel till en villa.",
-   "I en hyresrätt betalar man hyra varje månad. För att få en hyresrätt i Stockholm måste man stå i bostadskö, ibland i tio år eller mer. Det är bostadsbrist.",
-   "Därför hyr många unga i andra hand. Andra bor som inneboende hos någon, eller i kollektiv med vänner. Studenter bor ofta i studentkorridor.",
-   "I en bostadsrätt köper man rätten att bo i lägenheten. Huset ägs av alla som bor där tillsammans. Ägarna bestämmer tillsammans om huset.",
-   "Eriks farfar bor på ett äldreboende. Familjen har också en sommarstuga på landet, där de bor i juli.",
-   "”I Japan hyr många, men man köper också hus”, säger Aiko. ”Men jag har aldrig behövt köa i tio år för en lägenhet!”"
+   "Sara har bott i en liten hyresrätt i fem år. Nu ska hon flytta till ett kollektiv med tre vänner. – Jag vill inte bo ensam längre, säger hon till sin kollega Johan.",
+   "Johan bor själv i en bostadsrätt. – Vi som bor i huset äger det tillsammans, berättar han. Varje månad betalar jag pengar till föreningen för huset. Hans föräldrar bor i en villa med äganderätt. De äger både huset och marken.",
+   "– Det finns många olika boendeformer i Sverige, säger Sara. Men i ett kollektiv delar man kök, och då måste man vara bra på att städa!",
+   "På kvällen packar Sara köket. Kläder och böcker lägger hon i stora plastlådor med lock. Mjöl, socker och kaffe får vara kvar i sina förvaringsburkar.",
+   "Sist tar hon fram alla plastburkar med mat från frysen. En burk har inget skruvlock, så hon lägger den överst i en låda. – Den äter vi i morgon, när vi har flyttat in, tänker hon."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur många vanliga boendeformer finns det i Sverige, enligt texten?",
+    "promptSv": "Var har Sara bott i fem år?",
     "options": [
-     "Två",
-     "Tre",
-     "Fem",
-     "En"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Texten säger att det finns tre vanliga boendeformer.",
-    "explanationJa": "3つの{一般的|いっぱんてき}な{住居形態|じゅうきょけいたい}があります。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför måste man stå i bostadskö i Stockholm?",
-    "options": [
-     "Hyrorna är låga.",
-     "Alla vill bo på landet.",
-     "Det finns för många lägenheter.",
-     "Det är bostadsbrist."
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Det är bostadsbrist i Stockholm.",
-    "explanationJa": "{住宅不足|じゅうたくぶそく}だからです。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q3",
-    "focus": "detail",
-    "statementSv": "Studenter bor ofta i studentkorridor.",
-    "correct": true,
-    "explanationSv": "Texten säger att studenter ofta bor i studentkorridor.",
-    "explanationJa": "{学生|がくせい}はよく{学生寮|がくせいりょう}に{住|す}みます。"
-   },
-   {
-    "kind": "choice",
-    "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vem äger huset när man har en bostadsrätt?",
-    "options": [
-     "Staten",
-     "En enda person",
-     "Alla som bor där tillsammans",
-     "Ingen"
+     "I en bostadsrätt",
+     "I en villa",
+     "I en liten hyresrätt",
+     "I ett kollektiv"
     ],
     "correctIndex": 2,
-    "explanationSv": "Huset ägs av alla som bor där tillsammans. Ägarna bestämmer tillsammans om huset.",
-    "explanationJa": "{建物|たてもの}は{住民全員|じゅうみんぜんいん}で{所有|しょゆう}しています。"
+    "explanationSv": "Sara har bott i en liten hyresrätt i fem år.",
+    "explanationJa": "サラは{小|ちい}さな{賃貸|ちんたい}アパートに5{年|ねん}{住|す}んでいます。"
    },
    {
     "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Johans föräldrar äger både huset och marken.",
+    "correct": true,
+    "explanationSv": "De äger både huset och marken.",
+    "explanationJa": "ヨハンの{両親|りょうしん}は{家|いえ}と{土地|とち}の{両方|りょうほう}を{所有|しょゆう}しています。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att man bor i ett kollektiv?",
+    "options": [
+     "Man äger huset helt själv.",
+     "Flera personer som inte är familj bor tillsammans.",
+     "Man bor ensam i en liten lägenhet.",
+     "Man bor hos sina föräldrar."
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Men i ett kollektiv delar man kök, och då måste man vara bra på att städa!",
+    "explanationJa": "「kollektiv」は{家族|かぞく}ではない{人|ひと}たちが{一緒|いっしょ}に{住|す}み、{台所|だいどころ}を{共有|きょうゆう}する{住|す}まいです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
+    "focus": "inference",
+    "statementSv": "Sara tycker att det är tråkigt att bo ensam.",
+    "correct": true,
+    "explanationSv": "– Jag vill inte bo ensam längre, säger hon till sin kollega Johan.",
+    "explanationJa": "サラはもう{一人|ひとり}で{住|す}みたくないと{言|い}っているので、{一人暮|ひとりぐ}らしが{好|す}きではないと{分|わ}かります。"
+   },
+   {
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Aiko tycker att det är konstigt att man måste vänta så länge på en lägenhet i Sverige.",
-    "correct": true,
-    "explanationSv": "Hon säger att hon aldrig har behövt köa i tio år för en lägenhet.",
-    "explanationJa": "10{年|ねん}も{並|なら}んだことはないと{驚|おどろ}いています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "I Sverige finns tre vanliga upplåtelseformer för bostäder: hyresrätt, bostadsrätt och äganderätt.",
-    "source": "SCB, Boende i Sverige (hushåll efter upplåtelseform); Boverket",
-    "checked": "2026-11-26",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "I en bostadsrätt äger bostadsrättsföreningen huset, och medlemmarna har rätt att bo i sina lägenheter och bestämmer tillsammans på föreningsstämman.",
-    "source": "Bostadsrättslagen (1991:614)",
-    "checked": "2026-11-26",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Den som får en hyresrätt genom Stockholms bostadsförmedling har ofta stått i kö i tio år eller mer.",
-    "source": "Bostadsförmedlingen i Stockholm, statistik över kötider",
-    "checked": "2026-11-26",
-    "recheck": "årligen"
+    "promptSv": "Varför lägger Sara en burk överst i en låda?",
+    "options": [
+     "Den är tom.",
+     "Den är av glas.",
+     "Den ska till Johan.",
+     "Den har inget lock och kan inte ligga under annat."
+    ],
+    "correctIndex": 3,
+    "explanationSv": "En burk har inget skruvlock, så hon lägger den överst i en låda.",
+    "explanationJa": "ねじぶたがない{容器|ようき}なので、こぼれないように{箱|はこ}のいちばん{上|うえ}に{置|お}きます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om olika sätt att bo: hyra eller äga, bostadskö och bostadsbrist, kollektiv och sommarstugor, i Sverige och i Japan.",
+  "scenarioSv": "Ni pratar om olika sätt att bo och om att flytta.",
   "discussionPoints": [
-   "Hyr du eller äger du din bostad?",
-   "Hur hittar man en hyreslägenhet i Japan?",
-   "Skulle du vilja bo i kollektiv? Varför eller varför inte?",
-   "Vad tycker du om den svenska traditionen med sommarstugor?"
+   "Vilken boendeform har du nu? Vill du byta?",
+   "Skulle du vilja bo i ett kollektiv? Varför eller varför inte?",
+   "Är det vanligt att äga sin bostad i Japan?",
+   "Hur packar du när du flyttar?"
   ]
  },
  "standard": 2

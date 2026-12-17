@@ -1,30 +1,25 @@
 {
  "id": "m.rackvidd-och-energiforbrukning",
- "contentVersion": 8,
- "updatedAt": "2026-12-13",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-17",
  "titleSv": "Räckvidd och energiförbrukning",
  "titleJa": "{航続距離|こうぞくきょり}とエネルギー{消費|しょうひ}",
- "descriptionSv": "Hur långt en elbil kommer och vad som påverkar det: hur kyla, fart och last ändrar energiförbrukningen, vad man kan göra för att köra sparsamt och hur man planerar en lång resa med laddning på vägen.",
- "descriptionJa": "{電気自動車|でんきじどうしゃ}がどこまで{走|はし}れるか、そしてそれに{影響|えいきょう}するもの：{寒|さむ}さ、{速度|そくど}、{荷物|にもつ}がエネルギー{消費|しょうひ}をどう{変|か}えるか、{節約|せつやく}して{運転|うんてん}するために{何|なに}ができるか、そして{途中|とちゅう}で{充電|じゅうでん}しながら{長距離|ちょうきょり}の{旅行|りょこう}をどう{計画|けいかく}するかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara vad som påverkar hur långt en elbil kan köra och hur man planerar en lång resa med laddstopp.",
+ "descriptionJa": "{電気自動車|でんきじどうしゃ}が{走|はし}れる{距離|きょり}に{何|なに}が{影響|えいきょう}するか、そして{充電|じゅうでん}を{入|い}れた{長|なが}い{旅|たび}をどう{計画|けいかく}するかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A06-T02",
  "tags": [
-  "elbilar",
-  "körning",
-  "resor"
+  "teknik",
+  "elbil"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
   "m.regenerativ-bromsning"
  ],
  "related": [],
- "recommendedOrder": 4227,
+ "recommendedOrder": 4210.618200000001,
  "words": [
   {
-   "senseId": "s.räckvidd.1",
-   "active": true
-  },
-  {
-   "senseId": "s.mil.1",
+   "senseId": "s.stadstrafik.1",
    "active": true
   },
   {
@@ -32,27 +27,7 @@
    "active": true
   },
   {
-   "senseId": "s.förbrukning.1",
-   "active": false
-  },
-  {
-   "senseId": "s.hastighet.1",
-   "active": true
-  },
-  {
-   "senseId": "s.motorväg.1",
-   "active": true
-  },
-  {
-   "senseId": "s.luftmotstånd.1",
-   "active": false
-  },
-  {
    "senseId": "s.takbox.1",
-   "active": true
-  },
-  {
-   "senseId": "s.minusgrader.1",
    "active": true
   },
   {
@@ -60,23 +35,11 @@
    "active": true
   },
   {
-   "senseId": "s.värmepump.1",
-   "active": false
-  },
-  {
-   "senseId": "s.lufttryck.1",
-   "active": false
-  },
-  {
    "senseId": "s.körstil.1",
    "active": true
   },
   {
    "senseId": "s.körläge.1",
-   "active": true
-  },
-  {
-   "senseId": "s.sparsam.1",
    "active": true
   },
   {
@@ -90,98 +53,95 @@
   {
    "senseId": "s.ruttplanerare.1",
    "active": true
+  },
+  {
+   "senseId": "s.tåg.1",
+   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Med elbil till fjällen",
+  "titleSv": "Hur långt kommer en elbil?",
   "paragraphs": [
-   "I februari ska Kenji och hans fru Lena åka från Stockholm till Åre för att åka skidor. Det är ungefär 60 mil. Det är första gången de kör så långt med sin elbil, och Lena har lite räckviddsångest. Enligt bilen är räckvidden 45 mil, men den siffran gäller på sommaren.",
-   "Kenji förklarar att energiförbrukningen ändras med vädret och vägen. På sommaren är förbrukningen ungefär 1,6 kilowattimmar per mil. På vintern, när det är tio minusgrader, kan den bli mycket högre. Det behövs energi för att värma batteriet och bilen. Som tur är har bilen en värmepump, som gör att värmen kostar mindre el.",
-   "Hög hastighet på motorvägen drar också mycket energi, eftersom luftmotståndet blir större. Takboxen med skidorna gör det ännu värre. Kenji kontrollerar lufttrycket i däcken, eftersom för lite luft också ökar förbrukningen.",
-   "På morgonen förvärmer de bilen medan den fortfarande laddar hemma. Då används el från elnätet och inte från batteriet. Kenji väljer det sparsamma körläget och kör med en lugn körstil. De håller 100 kilometer i timmen i stället för 120.",
-   "Bilens ruttplanerare föreslår två laddstopp, ett i Sundsvall och ett i Östersund. Vid varje laddstopp äter de och sträcker på benen. När de kommer fram till Åre är laddnivån 15 procent. – Det gick ju jättebra, säger Lena. Min räckviddsångest är borta!"
+   "Räckvidden är hur långt en elbil kan köra på en laddning. Tillverkaren anger ett värde, men i verkligheten beror räckvidden på bilens energiförbrukning, och den ändras med väder, väg och förare.",
+   "Hastigheten spelar stor roll. På motorvägen måste bilen hela tiden ta sig fram genom luften, och då går det åt mycket energi. I stadstrafik kör bilen långsammare och kan få tillbaka energi när den bromsar. Därför drar en elbil ofta mindre el i staden än på motorvägen, tvärtom mot en bil med bensin. En takbox på taket gör också att luften tar emot mer, och räckvidden kan bli kortare.",
+   "Kylan är elbilens största fiende. Ett kallt batteri ger mindre energi, och värmen i bilen tar också el. Ett bra råd är att förvärma bilen medan den fortfarande laddar. Då kommer värmen från elnätet och inte från batteriet.",
+   "Föraren kan själv göra mycket. En lugn och jämn körstil sparar energi, eftersom man inte behöver bromsa och öka farten hela tiden. Många bilar har också ett sparsamt körläge, där bilen ökar farten långsammare och värmen är lite lägre.",
+   "Många som funderar på att köpa elbil har räckviddsångest. De är oroliga för att batteriet ska ta slut långt från närmaste laddare. Här hjälper en ruttplanerare. Den räknar med väder, hastighet och laddnivå och föreslår var man ska göra sina laddstopp. Ofta blir de ungefär lika långa som en vanlig paus för mat och kaffe.",
+   "För den som reser långt ensam är tåget ändå ofta det mest sparsamma valet. Ett tåg kan ta hundratals människor och har mycket låg energiförbrukning per person."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Varför har Lena räckviddsångest?",
+    "promptSv": "Var drar en elbil ofta mest el?",
     "options": [
-     "Bilen är gammal",
-     "Hon har aldrig åkt skidor",
-     "Kenji kör för snabbt",
-     "Det är första gången de kör så långt med elbilen"
+     "I stadstrafik",
+     "I ett laddstopp",
+     "På motorvägen",
+     "I garaget"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Det är första gången de kör så långt med sin elbil, och Lena har lite räckviddsångest.",
-    "explanationJa": "{電気自動車|でんきじどうしゃ}でこんなに{遠|とお}くまで{行|い}くのは{初|はじ}めてだからです。"
+    "correctIndex": 2,
+    "explanationSv": "Därför drar en elbil ofta mindre el i staden än på motorvägen, tvärtom mot en bil med bensin.",
+    "explanationJa": "そのため、{電気自動車|でんきじどうしゃ}は{高速道路|こうそくどうろ}より{町|まち}の{中|なか}のほうが{電気|でんき}を{使|つか}わないことが{多|おお}く、ガソリン{車|しゃ}とは{逆|ぎゃく}です。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför ökar energiförbrukningen på vintern?",
-    "options": [
-     "Vägarna är längre",
-     "Det behövs energi för att värma batteriet och bilen",
-     "Bilen blir tyngre",
-     "Laddstolparna är långsammare"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Det behövs energi för att värma batteriet och bilen.",
-    "explanationJa": "バッテリーと{車内|しゃない}を{温|あたた}めるのにエネルギーが{必要|ひつよう}だからです。"
+    "focus": "detail",
+    "statementSv": "En takbox kan göra räckvidden kortare.",
+    "correct": true,
+    "explanationSv": "En takbox på taket gör också att luften tar emot mer, och räckvidden kan bli kortare.",
+    "explanationJa": "{屋根|やね}にルーフボックスを{付|つ}けると、{空気|くうき}の{抵抗|ていこう}が{大|おお}きくなり、{航続距離|こうぞくきょり}が{短|みじか}くなることがあります。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Varför förvärmer de bilen medan den laddar?",
+    "promptSv": "När är det bäst att förvärma bilen?",
     "options": [
-     "Då används el från elnätet och inte från batteriet",
-     "Då går laddningen snabbare",
-     "Då blir däcken varma",
-     "Då behövs ingen värmepump"
+     "Medan den fortfarande laddar",
+     "När batteriet är nästan tomt",
+     "Efter ett långt laddstopp",
+     "När man kör på motorvägen"
     ],
     "correctIndex": 0,
-    "explanationSv": "Då används el från elnätet och inte från batteriet.",
-    "explanationJa": "バッテリーではなく、{電力網|でんりょくもう}の{電気|でんき}を{使|つか}えるからです。"
+    "explanationSv": "Ett bra råd är att förvärma bilen medan den fortfarande laddar.",
+    "explanationJa": "まだ{充電|じゅうでん}している{間|あいだ}に{車|くるま}を{温|あたた}めておくのがよい{方法|ほうほう}です。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Takboxen gör att bilen drar mindre energi.",
-    "correct": false,
-    "explanationSv": "Takboxen med skidorna gör det ännu värre.",
-    "explanationJa": "ルーフボックスがあると、もっとエネルギーを{使|つか}います。"
+    "focus": "inference",
+    "promptSv": "Vad kan minska räckviddsångesten?",
+    "options": [
+     "En takbox på taket",
+     "En ruttplanerare som visar var man ska ladda",
+     "Att köra fortare på motorvägen",
+     "Att stänga av körläget"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Den räknar med väder, hastighet och laddnivå och föreslår var man ska göra sina laddstopp.",
+    "explanationJa": "ルートプランナーは{天気|てんき}や{速度|そくど}、{電池残量|でんちざんりょう}をもとに{計算|けいさん}し、どこで{充電|じゅうでん}のために{止|と}まればよいかを{提案|ていあん}します。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Resan till Åre gick bättre än Lena hade trott.",
-    "correct": true,
-    "explanationSv": "– Det gick ju jättebra, säger Lena. Min räckviddsångest är borta!",
-    "explanationJa": "{心配|しんぱい}していたより、ずっとうまくいきました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "En elbils räckvidd blir kortare i kyla och vid hög hastighet, och att förvärma bilen medan den är inkopplad sparar batteriet.",
-    "source": "Energimyndigheten, Kör energismart med elbil",
-    "checked": "2026-11-23",
-    "recheck": "årligen"
+    "statementSv": "Laddstoppen på en lång resa brukar ta flera timmar.",
+    "correct": false,
+    "explanationSv": "Ofta blir de ungefär lika långa som en vanlig paus för mat och kaffe.",
+    "explanationJa": "たいていは、{食事|しょくじ}やコーヒーのための{普通|ふつう}の{休憩|きゅうけい}と{同|おな}じくらいの{長|なが}さです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om långa resor med bil och om hur man kan spara energi.",
+  "scenarioSv": "Ni pratar om hur man reser långt med elbil, bil eller tåg.",
   "discussionPoints": [
-   "Har du kört en lång bilresa på vintern? Vart åkte du?",
-   "Hur skulle du planera en resa med elbil till fjällen?",
-   "Har du någon gång haft räckviddsångest eller varit rädd att mobilen ska ta slut?",
-   "Vad kan man göra för att köra mer sparsamt?"
+   "Har du kört eller åkt elbil på vintern? Hur gick det?",
+   "Vad gör du för att spara energi när du reser?",
+   "Skulle du känna räckviddsångest på en lång resa? Varför?",
+   "När väljer du tåget i stället för bilen?"
   ]
  },
  "standard": 2

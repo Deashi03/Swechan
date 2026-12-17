@@ -328,8 +328,8 @@
      "concept": false,
      "examples": [
       {
-       "sv": "Du kan avboka tiden via e-tjänsten.",
-       "ja": "オンラインサービスで{予約|よやく}をキャンセルできます。"
+       "sv": "Du kan ändra tiden via e-tjänsten.",
+       "ja": "オンラインサービスで{予約|よやく}の{時間|じかん}を{変更|へんこう}できます。"
       },
       {
        "sv": "I e-tjänsten kan du se dina recept och skicka frågor.",
@@ -337,8 +337,8 @@
       }
      ],
      "explanation": {
-      "sv": "En e-tjänst är en digital tjänst, oftast från en myndighet eller vården. I vården kan man med e-tjänster boka och avboka tider, skicka frågor, se sina recept och läsa vad läkaren har skrivit. Man går oftast in med BankID. Bokstaven e visar att tjänsten är digital.",
-      "ja": "「e-tjänst」は、たいてい{役所|やくしょ}や{医療機関|いりょうきかん}が{提供|ていきょう}するデジタルサービスです。{医療|いりょう}のオンラインサービスでは、{予約|よやく}の{取得|しゅとく}やキャンセル、{質問|しつもん}の{送信|そうしん}、{処方箋|しょほうせん}の{確認|かくにん}、{医者|いしゃ}が{書|か}いた{内容|ないよう}の{閲覧|えつらん}ができます。たいていBankIDでログインします。「e」はデジタルであることを{示|しめ}しています。"
+      "sv": "En e-tjänst är en digital tjänst, oftast från en myndighet eller vården. I vården kan man med e-tjänster boka tider och ändra dem, skicka frågor, se sina recept och läsa vad läkaren har skrivit. Man går oftast in med BankID. Bokstaven e visar att tjänsten är digital.",
+      "ja": "「e-tjänst」は、たいてい{役所|やくしょ}や{医療機関|いりょうきかん}が{提供|ていきょう}するデジタルサービスです。{医療|いりょう}のオンラインサービスでは、{予約|よやく}の{取得|しゅとく}や{変更|へんこう}、{質問|しつもん}の{送信|そうしん}、{処方箋|しょほうせん}の{確認|かくにん}、{医者|いしゃ}が{書|か}いた{内容|ないよう}の{閲覧|えつらん}ができます。たいていBankIDでログインします。「e」はデジタルであることを{示|しめ}しています。"
      },
      "collocations": [
       "logga in i e-tjänsten",
@@ -346,8 +346,8 @@
       "boka via e-tjänsten"
      ],
      "usageNote": {
-      "sv": "En e-tjänst är platsen på webben där man ordnar saker. Ett videosamtal kan man ha genom en e-tjänst, och en sms-påminnelse får man i mobilen utan att gå in någonstans.",
-      "ja": "「e-tjänst」は、ウェブ{上|じょう}でいろいろな{手続|てつづ}きができる{場所|ばしょ}です。ビデオ{通話|つうわ}（videosamtal）はオンラインサービスを{通|つう}じてできますが、SMSのリマインダー（sms-påminnelse）はログインしなくても{携帯|けいたい}に{届|とど}きます。"
+      "sv": "En e-tjänst är platsen på webben där man ordnar saker. Ett videosamtal kan man ha genom en e-tjänst, men ett sms med en påminnelse får man i mobilen utan att logga in någonstans.",
+      "ja": "「e-tjänst」は、ウェブ{上|じょう}でいろいろな{手続|てつづ}きができる{場所|ばしょ}です。ビデオ{通話|つうわ}（videosamtal）はオンラインサービスを{通|つう}じてできますが、リマインダーのSMSはログインしなくても{携帯|けいたい}に{届|とど}きます。"
      },
      "tags": [
       "hälsa",
@@ -356,7 +356,13 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "synonyms": [
+      {
+       "senseId": "s.sms-påminnelse.1",
+       "relation": "related"
+      }
+     ]
     }
    ],
    "senseInventory": {
@@ -478,8 +484,8 @@
      ],
      "labelSv": "brev",
      "explanation": {
-      "sv": "En kallelse betyder att någon annan har bokat en tid åt en och nu kallar en dit. I vården får man till exempel kallelser till kontroller, vaccin eller samtal med en läkare, ofta i brevlådan eller i en app. Där står det när och var man ska komma. Kan man inte komma ska man avboka.",
-      "ja": "「kallelse」は、{誰|だれ}かが{自分|じぶん}のために{予約|よやく}をとり、そこへ{来|く}るように{呼|よ}び{出|だ}すものです。{医療|いりょう}では、{定期検査|ていきけんさ}・{予防接種|よぼうせっしゅ}・{検査|けんさ}などの{呼|よ}び{出|だ}しが、{郵便受|ゆうびんう}けやアプリに{届|とど}きます。いつ、どこに{来|く}ればよいかが{書|か}いてあります。{行|い}けないときはキャンセルしなければなりません。"
+      "sv": "En kallelse betyder att någon annan har bokat en tid åt en och nu kallar en dit. I vården får man till exempel kallelser till kontroller eller samtal med en läkare, ofta i brevlådan eller i en app. Där står det när och var man ska komma. Kan man inte komma ska man höra av sig och boka en ny tid.",
+      "ja": "「kallelse」は、{誰|だれ}かが{自分|じぶん}のために{予約|よやく}をとり、そこへ{来|く}るように{呼|よ}び{出|だ}すものです。{医療|いりょう}では、{検査|けんさ}や{医師|いし}との{面談|めんだん}などの{呼|よ}び{出|だ}しが、{郵便受|ゆうびんう}けやアプリに{届|とど}きます。いつ、どこに{来|く}ればよいかが{書|か}いてあります。{行|い}けないときは{連絡|れんらく}して、{新|あたら}しい{時間|じかん}を{予約|よやく}しなければなりません。"
      },
      "collocations": [
       "få en kallelse",
@@ -487,8 +493,8 @@
       "kallelse i brevlådan"
      ],
      "usageNote": {
-      "sv": "En kallelse är brevet eller meddelandet, och bli kallad är det som händer med en. En läkartid kan man boka själv, men en kallelse får man när någon annan har bokat. En sms-påminnelse kommer bara för att man inte ska glömma.",
-      "ja": "「kallelse」は{手紙|てがみ}やメッセージのことで、「bli kallad」は{呼|よ}び{出|だ}されることです。{診察|しんさつ}の{予約|よやく}（läkartid）は{自分|じぶん}でとれますが、「kallelse」はほかの{人|ひと}が{予約|よやく}したときに{届|とど}きます。SMSのリマインダー（sms-påminnelse）は{忘|わす}れないためだけのものです。"
+      "sv": "En kallelse är brevet eller meddelandet, och bli kallad är det som händer med en. En läkartid kan man boka själv, men en kallelse får man när någon annan har bokat. Ett sms som påminner en om tiden kommer bara för att man inte ska glömma.",
+      "ja": "「kallelse」は{手紙|てがみ}やメッセージのことで、「bli kallad」は{呼|よ}び{出|だ}されることです。{診察|しんさつ}の{予約|よやく}（läkartid）は{自分|じぶん}でとれますが、「kallelse」はほかの{人|ひと}が{予約|よやく}したときに{届|とど}きます。{時間|じかん}を{知|し}らせるSMSは、{忘|わす}れないためだけのものです。"
      },
      "tags": [
       "hälsa",
@@ -497,7 +503,13 @@
      ],
      "quality": {
       "status": "ai-draft"
-     }
+     },
+     "synonyms": [
+      {
+       "senseId": "s.sms-påminnelse.1",
+       "relation": "related"
+      }
+     ]
     },
     {
      "id": "s.kallelse.2",
@@ -555,8 +567,8 @@
     {
      "id": "s.uteblivet-besök.1",
      "ja": "{無断|むだん}キャンセル",
-     "defSv": "När man inte kommer till en bokad tid och inte har avbokat.",
-     "defJa": "{予約|よやく}した{時間|じかん}に{来|こ}ず、キャンセルもしなかったこと。",
+     "defSv": "När man inte kommer till en bokad tid och inte har hört av sig innan.",
+     "defJa": "{予約|よやく}した{時間|じかん}に{来|こ}ず、{前|まえ}もって{連絡|れんらく}もしなかったこと。",
      "concept": false,
      "examples": [
       {
@@ -569,16 +581,16 @@
       }
      ],
      "explanation": {
-      "sv": "Ett uteblivet besök är när man har en bokad tid men inte kommer och inte har hört av sig. I svensk vård kostar det ofta pengar, även för barn och för den som har frikort. Tiden kunde ha gått till någon annan som behövde den. Därför är det viktigt att avboka i tid.",
-      "ja": "「uteblivet besök」は、{予約|よやく}があるのに{来|こ}ず、{連絡|れんらく}もしなかったことです。スウェーデンの{医療|いりょう}では、{子|こ}どもや{医療費|いりょうひ}{免除|めんじょ}カードを{持|も}っている{人|ひと}でも、{料金|りょうきん}がかかることがよくあります。その{時間|じかん}は、{必要|ひつよう}としているほかの{人|ひと}に{使|つか}えたはずだからです。そのため、{早|はや}めにキャンセルすることが{大切|たいせつ}です。"
+      "sv": "Ett uteblivet besök är när man har en bokad tid men inte kommer och inte har hört av sig. I många regioner får man betala för ett uteblivet besök, även om besöket annars hade varit gratis. Tiden kunde ha gått till någon annan som behövde den. Därför är det viktigt att ringa i tid om man inte kan komma.",
+      "ja": "「uteblivet besök」は、{予約|よやく}があるのに{来|こ}ず、{連絡|れんらく}もしなかったことです。{多|おお}くの{地域|ちいき}では、ふだんは{無料|むりょう}の{受診|じゅしん}でも、{無断|むだん}キャンセルには{料金|りょうきん}がかかります。その{時間|じかん}は、{必要|ひつよう}としているほかの{人|ひと}に{使|つか}えたはずです。だから、{行|い}けないときは{早|はや}めに{電話|でんわ}することが{大切|たいせつ}です。"
      },
      "collocations": [
       "avgift för uteblivet besök",
       "betala för ett uteblivet besök"
      ],
      "usageNote": {
-      "sv": "Ett uteblivet besök är en läkartid som man inte kom till och inte avbokade.",
-      "ja": "「uteblivet besök」は、{行|い}かず、キャンセルもしなかった{診察|しんさつ}の{予約|よやく}（läkartid）のことです。"
+      "sv": "Ett uteblivet besök är en läkartid som man inte kom till och inte ringde om.",
+      "ja": "「uteblivet besök」は、{行|い}かず、{電話|でんわ}もしなかった{診察|しんさつ}の{予約|よやく}のことです。"
      },
      "tags": [
       "hälsa",

@@ -1,0 +1,149 @@
+{
+ "id": "m.tunnelbana-buss-och-farja",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-16",
+ "titleSv": "Tunnelbana, buss och färja",
+ "titleJa": "{地下鉄|ちかてつ}、バス、フェリー",
+ "descriptionSv": "Lär dig åka kollektivt i en svensk stad: hitta rätt på kartan, förstå vad som sägs på tåget och vad du gör när du har åkt fel.",
+ "descriptionJa": "スウェーデンの{町|まち}で{公共交通|こうきょうこうつう}を{使|つか}えるようになります。{路線図|ろせんず}で{行|い}き{方|かた}を{調|しら}べ、{車内|しゃない}のアナウンスを{理解|りかい}し、{乗|の}り{間違|まちが}えたときにどうするかがわかります。",
+ "categoryId": "R01-A06-T01",
+ "tags": [
+  "resor",
+  "kollektivtrafik",
+  "stad"
+ ],
+ "level": "B1",
+ "prerequisites": [
+  "m.vinterdack-och-hala-vagar"
+ ],
+ "related": [],
+ "recommendedOrder": 600.5097,
+ "words": [
+  {
+   "senseId": "s.resenär.1",
+   "active": true
+  },
+  {
+   "senseId": "s.avgå.1",
+   "active": true
+  },
+  {
+   "senseId": "s.ändhållplats.1",
+   "active": true
+  },
+  {
+   "senseId": "s.ta-tunnelbanan.1",
+   "active": true
+  },
+  {
+   "senseId": "s.åka-förbi.1",
+   "active": true
+  },
+  {
+   "senseId": "s.tunnelbanekarta.1",
+   "active": true
+  },
+  {
+   "senseId": "s.dörrarna-stängs.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kliva-av.1",
+   "active": true
+  },
+  {
+   "senseId": "s.åka-fel.1",
+   "active": true
+  },
+  {
+   "senseId": "s.gå-ombord.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "En dag i Stockholm",
+  "paragraphs": [
+   "Kenji hälsar på sin vän Oskar i Stockholm. En lördag vill de åka båt till Djurgården. Båten går från Slussen, så först ska de ta tunnelbanan dit från centrum.",
+   "Det är mycket folk på perrongen, och alla resenärer har bråttom. Oskar tittar på tunnelbanekartan och säger att det bara är två stopp till Slussen. De kliver på ett tåg. – Dörrarna stängs, säger en röst.",
+   "Men efter en stund ser Oskar att något är fel. – Vi har åkt fel! Tåget går åt andra hållet. De kliver av och tar ett tåg tillbaka.",
+   "På vägen pratar de så mycket att de åker förbi Slussen. Kenji skrattar. – I Tokyo hände det här mig hela tiden.",
+   "Till slut kommer de fram. Båten avgår om fem minuter, och de hinner gå ombord precis i tid. Från båten ser de hela stan i solen.",
+   "På kvällen tar de bussen hem till Oskar. Han bor nära ändhållplatsen, så de kan sitta kvar tills alla andra har klivit av."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Varifrån går båten till Djurgården?",
+    "options": [
+     "Från centrum",
+     "Från Tokyo",
+     "Från Slussen",
+     "Från ändhållplatsen"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Båten går från Slussen, så först ska de ta tunnelbanan dit från centrum.",
+    "explanationJa": "ジュールゴーデン{行|ゆ}きの{船|ふね}はスルッセンから{出|で}ます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att de har åkt fel?",
+    "options": [
+     "De har kommit för sent.",
+     "De har tagit ett tåg åt fel håll.",
+     "Tåget är trasigt.",
+     "De har inga biljetter."
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Tåget går åt andra hållet.",
+    "explanationJa": "「åka fel」は{乗|の}り{間違|まちが}えることです。{電車|でんしゃ}が{反対|はんたい}{方向|ほうこう}に{走|はし}っていました。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Kenji och Oskar åker förbi Slussen för att de pratar.",
+    "correct": true,
+    "explanationSv": "På vägen pratar de så mycket att de åker förbi Slussen.",
+    "explanationJa": "{話|はな}しすぎて、スルッセンを{乗|の}り{過|す}ごしてしまいます。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
+    "focus": "detail",
+    "statementSv": "De missar båten.",
+    "correct": false,
+    "explanationSv": "Båten avgår om fem minuter, och de hinner gå ombord precis i tid.",
+    "explanationJa": "{出発|しゅっぱつ}の5{分前|ふんまえ}で、ぎりぎり{乗|の}りこめました。"
+   },
+   {
+    "kind": "choice",
+    "id": "q5",
+    "focus": "inference",
+    "promptSv": "Varför kan de sitta kvar i bussen till slut?",
+    "options": [
+     "Bussen är tom hela vägen.",
+     "Kenji är trött.",
+     "De har åkt fel.",
+     "Oskar bor nära ändhållplatsen."
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Han bor nära ändhållplatsen, så de kan sitta kvar tills alla andra har klivit av.",
+    "explanationJa": "オスカルは{終点|しゅうてん}の{近|ちか}くに{住|す}んでいるので、{最後|さいご}まで{座|すわ}っていられます。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om att åka buss, tunnelbana och båt i en stad.",
+  "discussionPoints": [
+   "Har du åkt tunnelbana i Stockholm? Hur var det?",
+   "Har du åkt fel eller åkt förbi där du skulle kliva av?",
+   "Vad är skillnaden mellan att åka tåg i Tokyo och i Stockholm?",
+   "Vilket är ditt favoritsätt att resa i en stad?"
+  ]
+ },
+ "standard": 2
+}

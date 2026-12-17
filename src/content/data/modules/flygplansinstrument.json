@@ -1,24 +1,47 @@
 {
  "id": "m.flygplansinstrument",
- "contentVersion": 8,
- "updatedAt": "2026-12-03",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-17",
  "titleSv": "Flygplansinstrument",
- "titleJa": "{飛行機|ひこうき}の{計器|けいき}",
- "descriptionSv": "Du lär dig vad instrumenten i en cockpit visar och vad piloten styr med, och kan beskriva hur en pilot flyger i moln och vad som händer när ett larm går.",
- "descriptionJa": "コックピットの{計器|けいき}が{何|なに}を{示|しめ}すのか、パイロットが{何|なに}で{操縦|そうじゅう}するのかを{学|まな}びます。{雲|くも}の{中|なか}をどう{飛|と}ぶのか、{警報|けいほう}が{鳴|な}ったときに{何|なに}が{起|お}こるのかを{説明|せつめい}できるようになります。",
+ "titleJa": "{航空機|こうくうき}の{計器|けいき}",
+ "descriptionSv": "Lär dig förklara hur ett plan tar sig från flygfältet upp i luften och vad piloten läser av på instrumentpanelen.",
+ "descriptionJa": "{飛行機|ひこうき}が{飛行場|ひこうじょう}からどのように{空|そら}へ{上|あ}がるか、そしてパイロットが{計器盤|けいきばん}で{何|なに}を{読|よ}み{取|と}るかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A06-T04",
  "tags": [
   "flyg",
-  "teknik",
-  "fordon"
+  "teknik"
  ],
- "level": "B2",
+ "level": "B1",
  "prerequisites": [
   "m.propellerflygplan"
  ],
  "related": [],
- "recommendedOrder": 4245,
+ "recommendedOrder": 4210.631200000001,
  "words": [
+  {
+   "senseId": "s.landningsbana.1",
+   "active": true
+  },
+  {
+   "senseId": "s.flygfält.1",
+   "active": true
+  },
+  {
+   "senseId": "s.taxa.1",
+   "active": true
+  },
+  {
+   "senseId": "s.sjöflygplan.1",
+   "active": true
+  },
+  {
+   "senseId": "s.helikopter.1",
+   "active": true
+  },
+  {
+   "senseId": "s.konstflygning.1",
+   "active": true
+  },
   {
    "senseId": "s.instrumentpanel.1",
    "active": true
@@ -34,160 +57,90 @@
   {
    "senseId": "s.höjdmätare.1",
    "active": true
-  },
-  {
-   "senseId": "s.hastighetsmätare.1",
-   "active": true
-  },
-  {
-   "senseId": "s.knop.2",
-   "active": true
-  },
-  {
-   "senseId": "s.kompass.1",
-   "active": true
-  },
-  {
-   "senseId": "s.konstgjord-horisont.1",
-   "active": true
-  },
-  {
-   "senseId": "s.bränslemätare.1",
-   "active": true
-  },
-  {
-   "senseId": "s.varningslampa.1",
-   "active": true
-  },
-  {
-   "senseId": "s.larma.1",
-   "active": true
-  },
-  {
-   "senseId": "s.display.1",
-   "active": true
-  },
-  {
-   "senseId": "s.läsa-av.2",
-   "active": true
-  },
-  {
-   "senseId": "s.styrspak.1",
-   "active": true
-  },
-  {
-   "senseId": "s.gasreglage.1",
-   "active": false
-  },
-  {
-   "senseId": "s.autopilot.1",
-   "active": true
-  },
-  {
-   "senseId": "s.övervaka.1",
-   "active": false
-  },
-  {
-   "senseId": "s.instrumentflygning.1",
-   "active": false
   }
  ],
  "reading": {
-  "titleSv": "Inne i molnen",
+  "titleSv": "Från flygfält till flyghöjd",
   "paragraphs": [
-   "En grå dag i oktober kan Hiroshi inte flyga, för molnen hänger lågt över flygfältet. I stället övar han i klubbens simulator tillsammans med Karin. – I dag ska vi titta på instrumentpanelen, säger hon.",
-   "Karin pekar på mätarna en efter en. Höjdmätaren visar flyghöjden, och hastighetsmätaren visar farten i knop. Kompassen visar åt vilket håll planet flyger, och bränslemätaren hur mycket bränsle som finns kvar.",
-   "Mitt på panelen sitter den konstgjorda horisonten. Den visar om planet lutar. – Inne i molnen kan du inte lita på din kropp, säger Karin. Då måste du läsa av mätarna hela tiden. Det kallas instrumentflygning.",
-   "Hiroshi håller i styrspaken med höger hand och har vänster hand på gasreglaget. Plötsligt tänds en varningslampa, och simulatorn larmar. På displayen står det att det finns för lite olja i motorn. Hiroshi blir nervös, men han lyckas landa planet.",
-   "Efteråt berättar Karin om sitt gamla jobb på flygbolaget. – I stora plan flyger autopiloten största delen av resan, säger hon. Men piloterna måste övervaka den och kunna ta över när som helst."
+   "Ett flygfält är ett område där flygplan kan starta och landa. Det är ofta mindre än en flygplats och har kanske bara en landningsbana. På ett litet fält kan banan vara av gräs, medan stora flygplatser har långa banor av asfalt.",
+   "Innan ett plan kan lyfta måste det ta sig från sin plats till banan. Det kallas att taxa: planet rullar långsamt på sina hjul med hjälp av motorn, men lyfter inte. Efter landningen taxar planet tillbaka. Alla flygplan behöver dock inte en bana. Ett sjöflygplan startar och landar på vatten, och en helikopter kan lyfta rakt upp från en liten plats, till exempel taket på ett sjukhus.",
+   "När planet är i luften läser piloten av instrumentpanelen. Där sitter mätarna som visar hur planet flyger. En av de viktigaste är höjdmätaren, som visar planets flyghöjd. Den mäter lufttrycket, som blir lägre ju högre upp man kommer. Därför måste piloten ställa in den efter dagens lufttryck före starten.",
+   "Ett stort passagerarplan har ofta en flyghöjd på omkring tio kilometer, medan ett litet plan flyger mycket lägre. På en flygdag kan publiken se konstflygning, där piloter gör loopar och låter planet snurra runt. Då håller piloten noga koll på höjden, så att det alltid finns plats kvar till marken.",
+   "Piloter övar mycket i en simulator. Det är en maskin där allt ser ut och känns som i ett riktigt plan, men där man står kvar på marken. Där kan man öva på svåra lägen, som en motor som stannar, utan att någon kommer till skada."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför övar Hiroshi i simulatorn?",
+    "focus": "detail",
+    "promptSv": "Vad är landningsbanan ofta gjord av på ett litet flygfält?",
     "options": [
-     "Molnen hänger lågt",
-     "Planet är trasigt",
-     "Karin är sjuk",
-     "Det är natt"
+     "Asfalt",
+     "Gräs",
+     "Sten",
+     "Sand"
     ],
-    "correctIndex": 0,
-    "explanationSv": "En grå dag i oktober kan Hiroshi inte flyga, för molnen hänger lågt över flygfältet.",
-    "explanationJa": "{雲|くも}が{低|ひく}く{垂|た}れ{込|こ}めていて{飛|と}べないからです。"
+    "correctIndex": 1,
+    "explanationSv": "På ett litet fält kan banan vara av gräs, medan stora flygplatser har långa banor av asfalt.",
+    "explanationJa": "{小|ちい}さな{飛行場|ひこうじょう}では、{滑走路|かっそうろ}が{草地|くさち}のことがあります。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad visar den konstgjorda horisonten?",
+    "focus": "usage",
+    "promptSv": "Vad gör ett plan som taxar?",
     "options": [
-     "Hur mycket bränsle som finns kvar",
-     "Hur fort planet flyger",
-     "Vilken tid det är",
-     "Om planet lutar"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Mitt på panelen sitter den konstgjorda horisonten. Den visar om planet lutar.",
-    "explanationJa": "{飛行機|ひこうき}が{傾|かたむ}いているかどうかを{示|しめ}します。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad händer när varningslampan tänds?",
-    "options": [
-     "Autopiloten slås på",
-     "Simulatorn larmar",
-     "Karin går ut",
-     "Hiroshi slutar flyga"
+     "Landar på vatten",
+     "Rullar långsamt på marken",
+     "Flyger upp och ner",
+     "Står stilla i luften"
     ],
     "correctIndex": 1,
-    "explanationSv": "Plötsligt tänds en varningslampa, och simulatorn larmar.",
-    "explanationJa": "シミュレーターが{警報|けいほう}を{鳴|な}らします。"
+    "explanationSv": "Det kallas att taxa: planet rullar långsamt på sina hjul med hjälp av motorn, men lyfter inte.",
+    "explanationJa": "「taxa」とは、{飛行機|ひこうき}がエンジンの{力|ちから}で{地上|ちじょう}をゆっくり{走|はし}ることです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Höjdmätaren mäter lufttrycket.",
+    "correct": true,
+    "explanationSv": "Den mäter lufttrycket, som blir lägre ju högre upp man kommer.",
+    "explanationJa": "{高度計|こうどけい}は{気圧|きあつ}を{測|はか}ります。{気圧|きあつ}は{高|たか}いところほど{低|ひく}くなります。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Hastighetsmätaren visar farten i kilometer i timmen.",
+    "focus": "inference",
+    "statementSv": "Höjdmätaren visar alltid rätt höjd, vad piloten än gör.",
     "correct": false,
-    "explanationSv": "… hastighetsmätaren visar farten i knop.",
-    "explanationJa": "{速度計|そくどけい}はノットで{速|はや}さを{示|しめ}します。"
+    "explanationSv": "Därför måste piloten ställa in den efter dagens lufttryck före starten.",
+    "explanationJa": "{離陸前|りりくまえ}にその{日|ひ}の{気圧|きあつ}に{合|あ}わせて{設定|せってい}しないと、{正|ただ}しい{高度|こうど}を{示|しめ}しません。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Piloter i stora plan kan inte bara lämna allt åt autopiloten.",
-    "correct": true,
-    "explanationSv": "Men piloterna måste övervaka den och kunna ta över när som helst.",
-    "explanationJa": "パイロットは{自動操縦|じどうそうじゅう}を{監視|かんし}し、いつでも{代|か}われるようにしていなければなりません。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "En knop är en sjömil i timmen, alltså 1 852 meter i timmen.",
-    "source": "Nationalencyklopedin, uppslaget ”knop”",
-    "checked": "2026-11-23",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Flygplanets höjdmätare mäter lufttrycket och måste ställas in efter det aktuella lufttrycket.",
-    "source": "Nationalencyklopedin, uppslaget ”höjdmätare”",
-    "checked": "2026-11-23",
-    "recheck": "aldrig"
+    "promptSv": "Varför övar piloter svåra lägen i en simulator?",
+    "options": [
+     "Det går fortare att flyga där",
+     "Det finns inga mätare där",
+     "Ingen kommer till skada där",
+     "Den lär ut konstflygning"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Där kan man öva på svåra lägen, som en motor som stannar, utan att någon kommer till skada.",
+    "explanationJa": "シミュレーターなら、{危|あぶ}ない{場面|ばめん}を{練習|れんしゅう}しても{誰|だれ}もけがをしないからです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om instrument, mätare och teknik som hjälper oss.",
+  "scenarioSv": "Ni pratar om att flyga och om de olika sorters flygplan ni har sett.",
   "discussionPoints": [
-   "Vilka mätare och varningslampor finns i en bil eller på en maskin som du använder?",
-   "Skulle du lita på ett plan som flög helt utan piloter? Varför eller varför inte?",
-   "Har du provat en simulator eller ett spel där man flyger eller kör?",
-   "När i livet måste man lita på instrument mer än på sina egna sinnen?"
+   "Har du åkt helikopter eller sjöflygplan? Vill du göra det?",
+   "Vad tror du är svårast för en pilot: att starta, att flyga eller att landa?",
+   "Skulle du våga prova en flygsimulator? Varför?",
+   "Vad tycker du om flygdagar med konstflygning?"
   ]
  },
  "standard": 2

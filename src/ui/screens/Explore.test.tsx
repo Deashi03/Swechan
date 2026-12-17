@@ -30,15 +30,16 @@ describe('Kurser (catalog navigation)', () => {
     expect(screen.queryByText('Medeltida slott och belägringar')).toBeNull();
     cleanup();
     wrap(<Explore categoryId="R04-A02-T02" />);
-    expect((await choices()).length).toBe(8);
-    expect(screen.getByText('Medeltida slott och belägringar')).toBeInTheDocument();
+    expect((await choices()).length).toBe(7); // 1.13: the original module (now a ten-word module of Fördjupning) + six more
+    expect(screen.getByText('Vapen, stormning och svält')).toBeInTheDocument();
   });
 
-  it('a topic group lists its seven planned modules, clearly marked and not startable', async () => {
+  it('a topic group lists its planned modules, clearly marked and not startable', async () => {
     wrap(<Explore categoryId="R08-A06-T01" />);
     const items = await choices();
-    expect(items.length).toBe(7);
-    expect(screen.getAllByText('Planerad').length).toBeGreaterThanOrEqual(7);
+    // 1.13: three entries are merged into ten-word modules of Vardag 3, and one of them (Karta och kompass) sits here
+    expect(items.length).toBe(5);
+    expect(screen.getAllByText('Planerad').length).toBeGreaterThanOrEqual(4);
     expect(screen.getByText('Vandringsutrustning')).toBeInTheDocument();
     expect(screen.queryByRole('button', { name: /Starta/ })).toBeNull();
   });

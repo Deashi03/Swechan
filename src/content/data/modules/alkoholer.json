@@ -1,11 +1,11 @@
 {
  "id": "m.alkoholer",
- "contentVersion": 9,
- "updatedAt": "2026-12-03",
+ "contentVersion": 10,
+ "updatedAt": "2026-12-17",
  "titleSv": "Alkoholer",
- "titleJa": "アルコール",
- "descriptionSv": "Lär dig vad som gör ett ämne till en alkohol, hur etanol bildas vid jäsning och varför metanol, glykol och rödsprit är farliga att dricka men nyttiga i hemmet och i bilen.",
- "descriptionJa": "どんな{物質|ぶっしつ}がアルコールなのか、エタノールが{発酵|はっこう}でどのようにできるのか、そしてメタノールやグリコール、{燃料用|ねんりょうよう}アルコールが{飲|の}むと{危険|きけん}なのに{家庭|かてい}や{車|くるま}で{役|やく}に{立|た}つ{理由|りゆう}を{学|まな}びます。",
+ "titleJa": "アルコール{類|るい}",
+ "descriptionSv": "Lär dig förklara vad en alkohol är i kemin, hur etanol bildas och hur olika alkoholer används i vardagen och som bränsle.",
+ "descriptionJa": "{化学|かがく}でいうアルコールとは{何|なに}か、エタノールがどのようにできるか、そしていろいろなアルコールが{日常|にちじょう}や{燃料|ねんりょう}としてどう{使|つか}われるかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A04-T05",
  "tags": [
   "kemi",
@@ -16,10 +16,14 @@
   "m.kolvaten"
  ],
  "related": [],
- "recommendedOrder": 3452,
+ "recommendedOrder": 3410.6189,
  "words": [
   {
-   "senseId": "s.jäst.1",
+   "senseId": "s.fossilt-bränsle.1",
+   "active": true
+  },
+  {
+   "senseId": "s.brandfarlig.1",
    "active": true
   },
   {
@@ -28,18 +32,6 @@
   },
   {
    "senseId": "s.desinficera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.avdunsta.1",
-   "active": true
-  },
-  {
-   "senseId": "s.spolarvätska.1",
-   "active": true
-  },
-  {
-   "senseId": "s.giftig.1",
    "active": true
   },
   {
@@ -65,136 +57,90 @@
   {
    "senseId": "s.glykol.1",
    "active": true
-  },
-  {
-   "senseId": "s.glycerol.1",
-   "active": true
-  },
-  {
-   "senseId": "s.hydroxylgrupp.1",
-   "active": false
-  },
-  {
-   "senseId": "s.alkohol.2",
-   "active": true
-  },
-  {
-   "senseId": "s.lösa-sig.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kokpunkt.1",
-   "active": false
   }
  ],
  "reading": {
-  "titleSv": "Alkohol är mer än vin",
+  "titleSv": "Mer än det man dricker",
   "paragraphs": [
-   "Kenji kommer från Japan och studerar kemi i Uppsala. – När svenskar säger alkohol menar de oftast öl och vin, säger han. Men i kemin är alkoholer en hel grupp av ämnen. Alla har minst en hydroxylgrupp, alltså en syreatom och en väteatom som sitter ihop.",
-   "Den kända alkoholen i drycker heter etanol. Den bildas när jäst äter socker. Vid jäsningen bildas också koldioxid, och det är den som gör bubblor i öl. Alkoholhalten i vin är ofta tolv eller tretton procent.",
-   "Etanol finns också i handsprit. Den desinficerar händerna och avdunstar snabbt, så händerna blir torra igen. Hemma har Kenji en flaska rödsprit. Den kan man inte dricka, men den är bra när han gör rent fönster.",
-   "Metanol är den minsta alkoholen. Den är mycket giftig, och redan lite kan göra en människa blind. Glykol är en annan alkohol som finns i kylarvätska, och i spolarvätska finns ofta etanol, så att den inte fryser på vintern.",
-   "Glycerol har tre hydroxylgrupper och finns i Kenjis handkräm. – De små alkoholerna löser sig i vatten, säger han. Och alkoholer har högre kokpunkt än kolväten som är lika stora. Det beror på hydroxylgruppen."
+   "I vardagen betyder alkohol oftast öl och vin. Men i kemin är alkoholer en hel grupp ämnen. De liknar kolväten, men på minst ett ställe i molekylen sitter en syreatom och en väteatom ihop. Den lilla gruppen gör att alkoholer löser sig bättre i vatten och kokar vid högre temperatur än kolväten av samma storlek.",
+   "Den minsta alkoholen är metanol, med bara en kolatom. Den luktar nästan som etanol, men den är mycket giftig. Redan lite metanol kan göra en människa blind. Etanol har två kolatomer och är den alkohol som finns i öl och vin.",
+   "Etanol bildas vid jäsning. Då bryter jäst ner socker utan syre, och det blir etanol och koldioxid. Alkoholhalten visar hur stor del av en dryck som är etanol. Ett vanligt vin har en alkoholhalt på ungefär tolv procent.",
+   "Etanol används också på många andra sätt. Den dödar bakterier och virus, och därför desinficerar man händerna med handsprit, som till stor del är etanol. Rödsprit är etanol med röd färg och dålig smak, så att ingen ska dricka den. Man gör rent fönster med den och använder den i små kök när man är ute i naturen. Etanol är brandfarlig, och man ska hålla den borta från eld.",
+   "Etanol kan även ersätta bensin i bilar. Bensin och diesel är fossila bränslen, men etanol kan göras av växter. Därför ger den mindre ny koldioxid till luften. En annan alkohol, glykol, har två grupper av syre och väte. Den fryser inte lätt, och därför har man den i bilens kylarvätska. Glykol smakar sött, men den är också giftig."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad har alla alkoholer?",
+    "promptSv": "Vad har alla alkoholer, enligt texten?",
     "options": [
-     "En dubbelbindning",
+     "Bara kol och väte",
+     "En syreatom och en väteatom som sitter ihop",
      "Två kolatomer",
-     "En hydroxylgrupp",
      "En röd färg"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Alla har minst en hydroxylgrupp, alltså en syreatom och en väteatom som sitter ihop.",
-    "explanationJa": "すべて{少|すく}なくとも{一|ひと}つのヒドロキシ{基|き}をもっています。"
+    "correctIndex": 1,
+    "explanationSv": "De liknar kolväten, men på minst ett ställe i molekylen sitter en syreatom och en väteatom ihop.",
+    "explanationJa": "アルコールの{分子|ぶんし}には、{酸素|さんそ}{原子|げんし}と{水素|すいそ}{原子|げんし}がつながった{部分|ぶぶん}が{少|すく}なくとも{一|ひと}つあります。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför finns det bubblor i öl?",
-    "options": [
-     "Det bildas koldioxid vid jäsningen",
-     "Man tillsätter syre",
-     "Etanol kokar",
-     "Glykol gör bubblor"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Vid jäsningen bildas också koldioxid, och det är den som gör bubblor i öl.",
-    "explanationJa": "{発酵|はっこう}で{二酸化炭素|にさんかたんそ}ができるからです。"
+    "focus": "detail",
+    "statementSv": "Metanol är ofarlig att dricka.",
+    "correct": false,
+    "explanationSv": "Redan lite metanol kan göra en människa blind.",
+    "explanationJa": "メタノールは{少|すこ}し{飲|の}んだだけでも、{目|め}が{見|み}えなくなることがあります。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "detail",
-    "promptSv": "Vad använder Kenji rödsprit till?",
+    "promptSv": "Vad bildas vid jäsning?",
     "options": [
-     "Att dricka",
-     "Att baka bröd",
-     "Att göra rent fönster",
-     "Att ha i bilen"
+     "Etanol och koldioxid",
+     "Metanol och syre",
+     "Glykol och vatten",
+     "Socker och jäst"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Den är bra när han gör rent fönster.",
-    "explanationJa": "{窓|まど}の{掃除|そうじ}に{使|つか}います。"
+    "correctIndex": 0,
+    "explanationSv": "Då bryter jäst ner socker utan syre, och det blir etanol och koldioxid.",
+    "explanationJa": "{発酵|はっこう}では、{酵母|こうぼ}が{糖|とう}を{分解|ぶんかい}してエタノールと{二酸化炭素|にさんかたんそ}ができます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Metanol är ofarlig att dricka.",
-    "correct": false,
-    "explanationSv": "Den är mycket giftig, och redan lite kan göra en människa blind.",
-    "explanationJa": "メタノールはとても{有毒|ゆうどく}です。"
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Sjuksköterskan … händerna med handsprit.”",
+    "options": [
+     "jäser",
+     "desinficerar",
+     "fryser",
+     "bränner"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Den dödar bakterier och virus, och därför desinficerar man händerna med handsprit, som till stor del är etanol.",
+    "explanationJa": "{手指|しゅし}{消毒|しょうどく}{液|えき}で{手|て}を「desinficera（{消毒|しょうどく}する）」と{言|い}います。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Handsprit gör händerna blöta länge.",
-    "correct": false,
-    "explanationSv": "Den desinficerar händerna och avdunstar snabbt, så händerna blir torra igen.",
-    "explanationJa": "すぐに{蒸発|じょうはつ}するので、{手|て}はすぐ{乾|かわ}きます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Alkoholer har en eller flera hydroxylgrupper (OH), och namnen slutar ofta på -ol. Etanol har två kolatomer och metanol en; glykol (etandiol) har två OH-grupper och glycerol tre.",
-    "source": "Nationalencyklopedin, uppslaget ”alkoholer”; IUPAC, nomenklatur för organisk kemi",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Vid jäsning omvandlar jäst socker till etanol och koldioxid. Vin har oftast 11–14 procent alkohol, och i Sverige säljs drycker med mer än 3,5 procent alkohol bara på Systembolaget.",
-    "source": "Nationalencyklopedin, uppslaget ”jäsning”; Systembolaget; alkohollagen (2010:1622)",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Metanol är mycket giftig; små mängder kan ge blindhet och död. Glykol används i kylarvätska och är giftig. Rödsprit är denaturerad etanol som säljs för rengöring och som bränsle.",
-    "source": "Giftinformationscentralen, om metanol, glykol och rödsprit",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Alkoholer har högre kokpunkt än kolväten av samma storlek på grund av vätebindningar mellan hydroxylgrupperna. Personerna i texten är påhittade.",
-    "source": "Nationalencyklopedin, uppslaget ”alkoholer”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "statementSv": "Rödsprit har röd färg för att varna människor.",
+    "correct": true,
+    "explanationSv": "Rödsprit är etanol med röd färg och dålig smak, så att ingen ska dricka den.",
+    "explanationJa": "{燃料用|ねんりょうよう}アルコールは、{誰|だれ}も{飲|の}まないように{赤|あか}い{色|いろ}とまずい{味|あじ}がつけてあります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om alkoholer som ni har hemma eller i bilen.",
+  "scenarioSv": "Ni pratar om alkoholer i vardagen.",
   "discussionPoints": [
-   "Vilka produkter med alkohol har du hemma?",
-   "Varför tror du att rödsprit har röd färg?",
-   "Hur gör man vin eller öl? Har du provat själv?",
-   "Varför är det viktigt att ha rätt vätskor i bilen på vintern?"
+   "Var använder du handsprit i vardagen?",
+   "Vilken mat och vilka drycker görs med jäsning i Japan?",
+   "Vad tycker du om att bilar kör på etanol i stället för bensin?",
+   "Hur förvarar du brandfarliga vätskor hemma?"
   ]
  },
  "standard": 2

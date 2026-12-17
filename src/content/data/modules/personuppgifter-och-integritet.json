@@ -1,33 +1,37 @@
 {
  "id": "m.personuppgifter-och-integritet",
- "contentVersion": 10,
- "updatedAt": "2026-12-13",
+ "contentVersion": 11,
+ "updatedAt": "2026-12-17",
  "titleSv": "Personuppgifter och integritet",
  "titleJa": "{個人情報|こじんじょうほう}とプライバシー",
- "descriptionSv": "Lär dig vilka regler som gäller när företag och myndigheter samlar in uppgifter om dig, och hur du kan se, ändra eller ta bort dem.",
- "descriptionJa": "{会社|かいしゃ}や{役所|やくしょ}があなたの{情報|じょうほう}を{集|あつ}めるときのルールと、その{情報|じょうほう}を{見|み}たり、{変|か}えたり、{消|け}したりする{方法|ほうほう}を{学|まな}びます。",
+ "descriptionSv": "Lär dig förstå vilka rättigheter du har när andra behandlar dina uppgifter, och när hemliga uppgifter ändå får eller måste lämnas ut.",
+ "descriptionJa": "{他人|たにん}があなたの{情報|じょうほう}を{扱|あつか}うときにどんな{権利|けんり}があるか、そして{秘密|ひみつ}の{情報|じょうほう}でもいつ{渡|わた}してよいか、{渡|わた}さなければならないかを{理解|りかい}できるようになります。",
  "categoryId": "R03-A02-T06",
  "tags": [
-  "juridik",
-  "förvaltning"
+  "samhälle",
+  "juridik"
  ],
- "level": "B2",
+ "level": "C1",
  "prerequisites": [
-  "m.sekretess-och-tystnadsplikt"
+  "m.offentlighetsprincipen"
  ],
  "related": [],
- "recommendedOrder": 1456,
+ "recommendedOrder": 1400.6243,
  "words": [
   {
-   "senseId": "s.personuppgift.1",
+   "senseId": "s.sekretessbrytande.1",
    "active": true
   },
   {
-   "senseId": "s.personnummer.1",
+   "senseId": "s.anmälningsplikt.1",
    "active": true
   },
   {
-   "senseId": "s.integritet.1",
+   "senseId": "s.skyddad-identitet.1",
+   "active": true
+  },
+  {
+   "senseId": "s.sekretessmarkering.1",
    "active": true
   },
   {
@@ -35,43 +39,11 @@
    "active": true
   },
   {
-   "senseId": "s.dataskyddsförordningen.1",
-   "active": false
-  },
-  {
-   "senseId": "s.behandla-personuppgifter.1",
-   "active": true
-  },
-  {
    "senseId": "s.personuppgiftsansvarig.1",
-   "active": false
-  },
-  {
-   "senseId": "s.samla-in.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ändamål.1",
    "active": true
   },
   {
    "senseId": "s.känsliga-personuppgifter.1",
-   "active": false
-  },
-  {
-   "senseId": "s.register.1",
-   "active": true
-  },
-  {
-   "senseId": "s.registerutdrag.1",
-   "active": true
-  },
-  {
-   "senseId": "s.lagra.1",
-   "active": true
-  },
-  {
-   "senseId": "s.radera.1",
    "active": true
   },
   {
@@ -84,129 +56,91 @@
   },
   {
    "senseId": "s.Integritetsskyddsmyndigheten.1",
-   "active": false
+   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Vad vet gymmet om mig?",
+  "titleSv": "Vem vet vad om dig?",
   "paragraphs": [
-   "Lina har slutat på sitt gym, men hon får fortfarande mejl därifrån. Hon undrar vilka personuppgifter gymmet har om henne. När hon blev medlem fick hon lämna namn, adress, personnummer och till och med uppgifter om sin hälsa.",
-   "Lina läser på nätet om dataskyddsförordningen. Den säger att alla som behandlar personuppgifter måste följa vissa regler. Gymmet är personuppgiftsansvarigt för medlemmarnas uppgifter. Det får bara samla in de uppgifter som behövs för ett visst ändamål, och uppgifter om hälsa är känsliga personuppgifter med ett extra starkt skydd.",
-   "Lina skickar ett mejl och ber om ett registerutdrag. Efter två veckor får hon svar. Hennes namn finns kvar i gymmets register, och gymmet lagrar också bilder från kamerabevakningen i entrén.",
-   "Lina vill inte att gymmet sparar hennes uppgifter längre. Hon använder rätten att bli bortglömd och ber gymmet radera allt. Gymmet svarar att det måste spara kvittona i några år enligt lag, men att det raderar resten.",
-   "Lina tycker att hennes integritet är viktig. Om gymmet inte hade svarat, kunde hon ha klagat hos Integritetsskyddsmyndigheten. – Det känns integritetskränkande att ett gym vet så mycket om ens hälsa, säger hon till sin vän Johan."
+   "Gymmet, banken, skolan och vården har alla uppgifter om dig. Den som bestämmer varför och hur uppgifterna ska användas är personuppgiftsansvarig. Det är oftast ett företag, en förening eller en myndighet. Det är dit du ska vända dig om du vill veta vilka uppgifter som finns om dig.",
+   "Enligt dataskyddsförordningen, som gäller i hela EU, har du flera rättigheter. En av dem kallas ofta rätten att bli bortglömd. Den betyder att du kan kräva att ett företag tar bort dina uppgifter, till exempel när du har slutat vara kund. Men rätten gäller inte uppgifter som företaget måste spara enligt lag. Vissa uppgifter har ett särskilt starkt skydd. Det gäller känsliga personuppgifter, till exempel om hälsa, religion och politiska åsikter.",
+   "Det kan vara integritetskränkande att samla in mycket mer uppgifter än man behöver, att läsa någons mejl eller att filma en granne. Kamerabevakning i en butik eller på en station är tillåten om den behövs, men det måste finnas en skylt om den. Den som tycker att uppgifter behandlas fel kan klaga hos Integritetsskyddsmyndigheten, som kan ge företag mycket höga böter.",
+   "Hos myndigheterna gäller också sekretess för många uppgifter. Men ibland finns det en sekretessbrytande regel, som gör att en hemlig uppgift ändå får lämnas ut, till exempel till polisen vid vissa allvarliga brott. Den som arbetar i skolan, vården eller socialtjänsten har dessutom anmälningsplikt. Om man tror att ett barn far illa måste man kontakta socialtjänsten, även om man annars har tystnadsplikt.",
+   "Vissa personer behöver extra skydd, till exempel den som har flytt från en partner som har slagit henne. De kan få skyddad identitet. Det vanligaste sättet är en sekretessmarkering hos Skatteverket. Då kontrolleras alla som vill ha uppgifter om personen, till exempel adressen, och personen kan få sin post via Skatteverket."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vilka uppgifter lämnade Lina när hon blev medlem?",
+    "promptSv": "Vart kan man vända sig om ett företag behandlar ens uppgifter fel?",
     "options": [
-     "Namn, adress, personnummer och uppgifter om hälsan",
-     "Bara sitt namn",
-     "Bara sitt telefonnummer",
-     "Uppgifter om sin lön"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "… fick hon lämna namn, adress, personnummer och till och med uppgifter om sin hälsa.",
-    "explanationJa": "{名前|なまえ}、{住所|じゅうしょ}、{個人番号|こじんばんごう}、{健康|けんこう}についての{情報|じょうほう}です。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad ber Lina om i sitt första mejl?",
-    "options": [
-     "Pengar tillbaka",
-     "Ett registerutdrag",
-     "Ett nytt medlemskort",
-     "En ny tid"
+     "Till socialtjänsten",
+     "Till Integritetsskyddsmyndigheten",
+     "Till Skatteverket",
+     "Till gymmet"
     ],
     "correctIndex": 1,
-    "explanationSv": "Lina skickar ett mejl och ber om ett registerutdrag.",
-    "explanationJa": "{登録情報|とうろくじょうほう}の{写|うつ}しを{求|もと}めます。"
+    "explanationSv": "Den som tycker att uppgifter behandlas fel kan klaga hos Integritetsskyddsmyndigheten, som kan ge företag mycket höga böter.",
+    "explanationJa": "{個人情報|こじんじょうほう}の{扱|あつか}いがおかしいと{思|おも}ったら、プライバシー{保護庁|ほごちょう}に{苦情|くじょう}を{申|もう}し{立|た}てられます。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Rätten att bli bortglömd gäller alla uppgifter, även sådana som måste sparas enligt lag.",
+    "correct": false,
+    "explanationSv": "Men rätten gäller inte uppgifter som företaget måste spara enligt lag.",
+    "explanationJa": "{法律|ほうりつ}で{保存|ほぞん}しなければならない{情報|じょうほう}には、この{権利|けんり}は{適用|てきよう}されません。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Varför har uppgifter om hälsa ett extra starkt skydd?",
+    "promptSv": "Vilket exempel är känsliga personuppgifter?",
     "options": [
-     "De är gamla",
-     "De är svåra att läsa",
-     "De är känsliga personuppgifter",
-     "De är dyra att spara"
+     "Uppgifter om en persons hälsa",
+     "En persons skostorlek",
+     "Ett gyms öppettider",
+     "Priset på ett medlemskap"
     ],
-    "correctIndex": 2,
-    "explanationSv": "… uppgifter om hälsa är känsliga personuppgifter med ett extra starkt skydd.",
-    "explanationJa": "{健康|けんこう}の{情報|じょうほう}は{要配慮個人情報|ようはいりょこじんじょうほう}だからです。"
+    "correctIndex": 0,
+    "explanationSv": "Det gäller känsliga personuppgifter, till exempel om hälsa, religion och politiska åsikter.",
+    "explanationJa": "{健康|けんこう}、{宗教|しゅうきょう}、{政治的|せいじてき}な{意見|いけん}などは{要配慮個人情報|ようはいりょこじんじょうほう}です。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Gymmet raderar alla Linas uppgifter.",
-    "correct": false,
-    "explanationSv": "Gymmet svarar att det måste spara kvittona i några år enligt lag, men att det raderar resten.",
-    "explanationJa": "{領収書|りょうしゅうしょ}は{法律|ほうりつ}によって{数年間|すうねんかん}{保存|ほぞん}しなければなりません。"
+    "focus": "inference",
+    "statementSv": "En lärare som tror att ett barn far illa måste berätta det för socialtjänsten.",
+    "correct": true,
+    "explanationSv": "Om man tror att ett barn far illa måste man kontakta socialtjänsten, även om man annars har tystnadsplikt.",
+    "explanationJa": "{子|こ}どもがつらい{目|め}にあっていると{思|おも}ったら、{守秘義務|しゅひぎむ}があっても{社会福祉|しゃかいふくし}サービスに{知|し}らせなければなりません。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Lina kunde ha vänt sig till en myndighet om gymmet inte hade svarat.",
-    "correct": true,
-    "explanationSv": "Om gymmet inte hade svarat, kunde hon ha klagat hos Integritetsskyddsmyndigheten.",
-    "explanationJa": "プライバシー{保護庁|ほごちょう}に{苦情|くじょう}を{申|もう}し{立|た}てることができました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Dataskyddsförordningen tillämpas sedan den 25 maj 2018. Den definierar personuppgifter, behandling och personuppgiftsansvarig (artikel 4) och kräver bland annat att personuppgifter samlas in för särskilda, uttryckligt angivna och berättigade ändamål och inte lagras längre än nödvändigt (artikel 5).",
-    "source": "Dataskyddsförordningen (EU) 2016/679",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Behandling av särskilda kategorier av personuppgifter, bland annat uppgifter om etniskt ursprung, politiska åsikter, religiös övertygelse, medlemskap i fackförening, hälsa och sexualliv eller sexuell läggning, är som huvudregel förbjuden (artikel 9).",
-    "source": "Dataskyddsförordningen (EU) 2016/679 artikel 9",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Den registrerade har rätt till bekräftelse på och en kostnadsfri kopia av de personuppgifter som behandlas (artikel 15), och den personuppgiftsansvarige ska som huvudregel svara inom en månad (artikel 12.3).",
-    "source": "Dataskyddsförordningen (EU) 2016/679 artiklarna 12 och 15",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Den registrerade har i vissa fall rätt att få sina personuppgifter raderade utan onödigt dröjsmål, till exempel när de inte längre behövs (artikel 17, ”rätten att bli bortglömd”), men inte när behandlingen behövs för att uppfylla en rättslig förpliktelse (artikel 17.3).",
-    "source": "Dataskyddsförordningen (EU) 2016/679 artikel 17",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Räkenskapsinformation, till exempel kvitton, ska bevaras i sju år (7 kap. 2 §).",
-    "source": "Bokföringslagen (1999:1078)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Integritetsskyddsmyndigheten (IMY), som hette Datainspektionen fram till 2021, är tillsynsmyndighet för dataskyddsförordningen och kamerabevakningslagen, och den som anser att hans eller hennes personuppgifter behandlas felaktigt kan klaga hos IMY.",
-    "source": "IMY, imy.se; kamerabevakningslagen (2018:1200); dataskyddsförordningen artikel 77",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "promptSv": "Varför kan en person med sekretessmarkering få sin post via Skatteverket?",
+    "options": [
+     "Så att ingen ska få veta var hon bor",
+     "Så att posten kommer snabbare",
+     "För att hon har anmälningsplikt",
+     "För att hon är personuppgiftsansvarig"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Då kontrolleras alla som vill ha uppgifter om personen, till exempel adressen, och personen kan få sin post via Skatteverket.",
+    "explanationJa": "{住所|じゅうしょ}などを{知|し}ろうとする{人|ひと}はすべて{確認|かくにん}され、{郵便|ゆうびん}も{税務署|ぜいむしょ}を{通|とお}して{届|とど}きます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om personuppgifter och integritet.",
+  "scenarioSv": "Ni pratar om personuppgifter och privatliv.",
   "discussionPoints": [
-   "Vilka företag tror du har flest uppgifter om dig?",
-   "Har du någon gång bett om ett registerutdrag?",
-   "Tycker du att kamerabevakning på allmänna platser är bra eller integritetskränkande?",
-   "Hur skyddas personuppgifter i Japan jämfört med i Sverige?"
+   "Vilka företag tror du har mest uppgifter om dig?",
+   "Är kamerabevakning på stationer bra eller integritetskränkande? Varför?",
+   "Har du någon gång bett ett företag att ta bort dina uppgifter?",
+   "Hur skyddas personuppgifter i Japan, jämfört med i EU?"
   ]
  },
  "standard": 2

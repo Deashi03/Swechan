@@ -1,7 +1,7 @@
 {
  "id": "m.regler-och-domare",
- "contentVersion": 4,
- "updatedAt": "2026-12-13",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-17",
  "titleSv": "Regler och domare",
  "titleJa": "ルールと{審判|しんぱん}",
  "descriptionSv": "Hur regler fungerar i lagsporter och vad domaren gör: att blåsa av, visa kort, döma straff och visa ut spelare. Du lär dig också att tala om vad som är tillåtet och förbjudet och om vad som händer efter en match, när en spelare stängs av eller en klubb vill överklaga.",
@@ -14,19 +14,11 @@
  ],
  "level": "B1",
  "prerequisites": [
-  "m.tavlingar-och-turneringar"
+  "m.matcher-och-regler-i-bollsport"
  ],
  "related": [],
- "recommendedOrder": 4665,
+ "recommendedOrder": 4610.5252,
  "words": [
-  {
-   "senseId": "s.regel.1",
-   "active": true
-  },
-  {
-   "senseId": "s.domare.2",
-   "active": true
-  },
   {
    "senseId": "s.döma.2",
    "active": true
@@ -41,14 +33,6 @@
   },
   {
    "senseId": "s.linjedomare.1",
-   "active": true
-  },
-  {
-   "senseId": "s.tillåten.1",
-   "active": true
-  },
-  {
-   "senseId": "s.förbjuden.1",
    "active": true
   },
   {
@@ -73,11 +57,7 @@
   },
   {
    "senseId": "s.protest.2",
-   "active": false
-  },
-  {
-   "senseId": "s.överklaga.1",
-   "active": false
+   "active": true
   }
  ],
  "reading": {
@@ -86,8 +66,8 @@
    "Ali är sexton år och dömer innebandymatcher för barn på helgerna. Han har gått en kurs för unga domare och har en egen visselpipa. – Det viktigaste är att kunna reglerna, säger han.",
    "I innebandy är det inte tillåtet att spela bollen med huvudet, och det är förbjudet att slå på någon annans klubba. När någon bryter mot reglerna brukar Ali blåsa av, och det andra laget får ett frislag. Om det är grovt kan Ali visa ut spelaren i två minuter. En tidtagare vid bordet stoppar klockan.",
    "På kvällen tittar Ali på fotboll på tv. Där finns en domare och två linjedomare med flaggor. En spelare får gult kort som varning och senare ett gult kort till. Två gula kort i samma match blir ett rött kort, så domaren måste visa ut honom.",
-   "Efter ett rött kort kan spelaren bli avstängd i nästa match. Samma vecka beslutar förbundet att stänga av en annan spelare i tre matcher, efter ett slag mot en motståndare. Hans klubb vill överklaga beslutet. Ett annat lag lämnar in en protest, eftersom motståndarna spelade med en spelare utan licens. Ali tycker att det är lätt att klaga på domaren från soffan. Ibland dömer domaren straff, och halva publiken blir arg.",
-   "Ali tycker att det är roligt att döma, men det är tufft när föräldrar skriker. – Utan domare blir det ingen match, säger han. Hans pappa berättar att den som dömer i ringen i sumo heter gyoji. Han har fina kläder och en platt solfjäder av trä, gunbai, i stället för en visselpipa."
+   "Efter ett rött kort kan spelaren inte vara med i nästa match. Samma vecka beslutar förbundet att stänga av en annan spelare i tre matcher, efter ett slag mot en motståndare. Hans klubb vill överklaga beslutet. Ett annat lag lämnar in en protest, eftersom motståndarna spelade med en spelare utan licens.",
+   "Ali tycker att det är roligt att döma, men det är jobbigt när föräldrar skriker. – Det är lätt att klaga på domaren från soffan, säger han. Utan domare blir det ingen match. Hans pappa berättar att den som dömer i ringen i sumo heter gyoji. Han har fina kläder och en platt solfjäder av trä, gunbai, i stället för en visselpipa."
   ],
   "questions": [
    {
@@ -117,23 +97,23 @@
      "Att spela bollen med huvudet"
     ],
     "correctIndex": 3,
-    "explanationSv": "I innebandy är det inte tillåtet att spela bollen med huvudet …",
+    "explanationSv": "I innebandy är det inte tillåtet att spela bollen med huvudet, och det är förbjudet att slå på någon annans klubba.",
     "explanationJa": "ボールを{頭|あたま}で{扱|あつか}うことは{認|みと}められていません。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför måste fotbollsspelaren lämna planen?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att domaren måste visa ut fotbollsspelaren?",
     "options": [
-     "Han har fått två gula kort",
-     "Han är skadad",
-     "Matchen är slut",
-     "Han har gjort tre mål"
+     "Han måste lämna planen.",
+     "Han får en varning men spelar vidare.",
+     "Han får skjuta en straff.",
+     "Han ska visa andra var utgången är."
     ],
     "correctIndex": 0,
     "explanationSv": "Två gula kort i samma match blir ett rött kort, så domaren måste visa ut honom.",
-    "explanationJa": "イエローカードを2{枚|まい}もらって、レッドカードになったからです。"
+    "explanationJa": "{選手|せんしゅ}はフィールドから{出|で}なければならない、という{意味|いみ}です。"
    },
    {
     "kind": "truefalse",
@@ -150,21 +130,21 @@
     "focus": "inference",
     "statementSv": "Ali tycker att domare ofta får mycket kritik.",
     "correct": true,
-    "explanationSv": "Ali tycker att det är lätt att klaga på domaren från soffan. … det är tufft när föräldrar skriker.",
-    "explanationJa": "{審判|しんぱん}が{批判|ひはん}されやすいと{感|かん}じています。"
+    "explanationSv": "Ali tycker att det är roligt att döma, men det är jobbigt när föräldrar skriker.",
+    "explanationJa": "{親|おや}が{叫|さけ}ぶのはつらいと{言|い}っているので、{審判|しんぱん}は{批判|ひはん}されやすいと{感|かん}じています。"
    }
   ],
   "factSources": [
    {
     "text": "I fotboll visar domaren gult kort som varning och rött kort när en spelare visas ut; två gula kort i samma match ger rött kort. Linjedomarna heter officiellt assisterande domare.",
     "source": "IFAB:s spelregler för fotboll, regel 6 och 12 (Svenska Fotbollförbundets svenska utgåva)",
-    "checked": "2026-11-27",
+    "checked": "2026-12-16",
     "recheck": "årligen"
    },
    {
     "text": "I innebandy får man inte spela bollen med huvudet eller slå på en motståndares klubba, och domaren kan visa ut en spelare i två minuter.",
     "source": "Spelregler för innebandy (Svenska Innebandyförbundet, IFF:s regler)",
-    "checked": "2026-11-27",
+    "checked": "2026-12-16",
     "recheck": "årligen"
    }
   ]

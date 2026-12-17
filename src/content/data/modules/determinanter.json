@@ -1,31 +1,23 @@
 {
  "id": "m.determinanter",
- "contentVersion": 12,
- "updatedAt": "2026-12-13",
- "titleSv": "Determinanter",
- "titleJa": "{行列式|ぎょうれつしき}",
- "descriptionSv": "Lär dig räkna ut determinanten av en 2 × 2-matris och förstå vad den visar: hur mycket en yta förstoras, när en bild blir spegelvänd och varför en matris med determinanten 0 saknar invers.",
- "descriptionJa": "2×2{行列|ぎょうれつ}の{行列式|ぎょうれつしき}の{計算|けいさん}を{学|まな}び、それが{何|なに}を{表|あらわ}すかを{理解|りかい}します。{面積|めんせき}が{何倍|なんばい}になるか、{画像|がぞう}がいつ{左右反転|さゆうはんてん}するか、そして{行列式|ぎょうれつしき}が0の{行列|ぎょうれつ}に{逆行列|ぎゃくぎょうれつ}がない{理由|りゆう}です。",
+ "contentVersion": 13,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Determinanter och egenvärden",
+ "titleJa": "{行列式|ぎょうれつしき}と{固有値|こゆうち}",
+ "descriptionSv": "Lär dig räkna ut och tolka determinanten för en matris och förklara vad egenvektorer och egenvärden säger om hur en matris ändrar planet.",
+ "descriptionJa": "{行列|ぎょうれつ}の{行列式|ぎょうれつしき}を{計算|けいさん}して{解釈|かいしゃく}し、{固有|こゆう}ベクトルと{固有値|こゆうち}が、{行列|ぎょうれつ}による{平面|へいめん}の{変化|へんか}について{何|なに}を{示|しめ}すかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A02-T03",
  "tags": [
   "matematik",
-  "linjär algebra"
+  "algebra"
  ],
- "level": "B2",
+ "level": "C1",
  "prerequisites": [
   "m.linjara-ekvationssystem"
  ],
  "related": [],
- "recommendedOrder": 3235,
+ "recommendedOrder": 3210.5086,
  "words": [
-  {
-   "senseId": "s.kvadratisk.1",
-   "active": true
-  },
-  {
-   "senseId": "s.huvuddiagonal.1",
-   "active": false
-  },
   {
    "senseId": "s.determinant.1",
    "active": true
@@ -35,150 +27,120 @@
    "active": true
   },
   {
-   "senseId": "s.formel.1",
-   "active": false
-  },
-  {
-   "senseId": "s.förtecken.1",
-   "active": true
-  },
-  {
-   "senseId": "s.byta-tecken.1",
-   "active": false
-  },
-  {
-   "senseId": "s.absolutbelopp.1",
-   "active": true
-  },
-  {
-   "senseId": "s.parallellogram.1",
-   "active": true
-  },
-  {
    "senseId": "s.skalfaktor.1",
    "active": true
-  },
-  {
-   "senseId": "s.volym.2",
-   "active": false
   },
   {
    "senseId": "s.inverterbar.1",
    "active": true
   },
   {
-   "senseId": "s.platta-till.1",
+   "senseId": "s.egenvektor.1",
    "active": true
   },
   {
-   "senseId": "s.rät-linje.1",
-   "active": false
-  },
-  {
-   "senseId": "s.spegelvänd.1",
+   "senseId": "s.egenvärde.1",
    "active": true
   },
   {
-   "senseId": "s.kontrollera.1",
+   "senseId": "s.karakteristisk-ekvation.1",
+   "active": true
+  },
+  {
+   "senseId": "s.diagonalisera.1",
+   "active": true
+  },
+  {
+   "senseId": "s.transformation.1",
+   "active": true
+  },
+  {
+   "senseId": "s.rotation.2",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Ett tal som säger mycket",
+  "titleSv": "Tal som säger mycket om en matris",
   "paragraphs": [
-   "Oskar gör en app som ändrar bilder. Varje ändring styrs av en kvadratisk 2 × 2-matris. Hans lärare säger att han ska räkna ut matrisens determinant innan han testar den på en bild.",
-   "Formeln är enkel: man räknar elementen korsvis och tar skillnaden. För matrisen med raderna 3, 1 och 2, 4 räknar man talen 3 och 4 på huvuddiagonalen gånger varandra och drar bort 1 · 2. Determinanten blir 3 · 4 − 1 · 2 = 10. Determinanten byter tecken om man byter plats på de två raderna. Den blir då −10.",
-   "Determinanten visar hur mycket bilden växer. En liten kvadrat på bilden blir en parallellogram, och dess area blir tio gånger större. Determinantens absolutbelopp, alltså 10, är skalfaktorn för ytan. I tre dimensioner visar determinanten i stället hur mycket en volym ändras.",
-   "Förtecknet säger också något viktigt. När Oskar testar en matris med determinanten −1 blir bilden spegelvänd: höger och vänster byter plats. En matris med determinanten 0 plattar till hela bilden, och allt hamnar på en rät linje.",
-   "– Kan jag få tillbaka bilden? frågar Oskar. – Nej, svarar läraren. En matris med determinanten 0 är inte inverterbar. Därför ska du alltid kontrollera determinanten först."
+   "En matris kan beskriva en transformation av planet, alltså en regel som flyttar varje punkt till en ny plats. En rotation vrider alla punkter runt origo, och andra matriser sträcker eller trycker ihop planet. Många datorprogram som ändrar bilder räknar på det här sättet.",
+   "Determinanten är ett tal som säger mycket om en sådan matris. För en 2 × 2-matris räknar man elementen korsvis: för matrisen med raderna 3, 1 och 2, 4 blir determinanten 3 · 4 − 1 · 2 = 10. Determinanten är skalfaktorn för ytor. En liten kvadrat i planet får en area som är tio gånger större.",
+   "Om determinanten är noll trycks hela planet ihop till en linje. Då kan man inte komma tillbaka, och matrisen är inte inverterbar. En rotation har däremot alltid determinanten 1, eftersom ytorna inte ändras.",
+   "De flesta vektorer byter riktning när matrisen verkar på dem. Men vissa behåller sin riktning och blir bara längre eller kortare. De kallas egenvektorer. Talet som visar hur mycket längre de blir kallas egenvärde. Om egenvärdet är 2 blir egenvektorn dubbelt så lång.",
+   "För att hitta egenvärdena löser man den karakteristiska ekvationen. För matrisen ovan blir egenvärdena 2 och 5. Sedan kan man ofta diagonalisera matrisen, alltså skriva om den så att egenvärdena står på huvuddiagonalen och det står nollor på alla andra platser. Då blir det mycket lättare att räkna ut vad som händer efter många steg."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad är determinanten av matrisen med raderna 3, 1 och 2, 4?",
+    "promptSv": "Vad är determinanten för matrisen med raderna 3, 1 och 2, 4?",
     "options": [
      "14",
-     "5",
-     "10",
-     "−10"
+     "7",
+     "2",
+     "10"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Determinanten blir 3 · 4 − 1 · 2 = 10.",
-    "explanationJa": "{行列式|ぎょうれつしき}は10です。"
+    "correctIndex": 3,
+    "explanationSv": "För en 2 × 2-matris räknar man elementen korsvis: för matrisen med raderna 3, 1 och 2, 4 blir determinanten 3 · 4 − 1 · 2 = 10.",
+    "explanationJa": "3 · 4 − 1 · 2 ＝ 10 です。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "usage",
-    "promptSv": "Vad visar determinantens absolutbelopp?",
-    "options": [
-     "Hur många rader matrisen har",
-     "Hur många gånger större en yta blir",
-     "Vilken färg bilden får",
-     "Hur lång tid appen tar"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Determinantens absolutbelopp, alltså 10, är skalfaktorn för ytan.",
-    "explanationJa": "{面積|めんせき}が{何倍|なんばい}になるかを{示|しめ}します。"
+    "focus": "inference",
+    "statementSv": "En matris med determinanten noll är inverterbar.",
+    "correct": false,
+    "explanationSv": "Då kan man inte komma tillbaka, och matrisen är inte inverterbar.",
+    "explanationJa": "{行列式|ぎょうれつしき}が0の{行列|ぎょうれつ}は{平面|へいめん}を{線|せん}につぶしてしまうので、{逆行列|ぎゃくぎょうれつ}をもちません。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför blir bilden spegelvänd?",
+    "focus": "usage",
+    "promptSv": "Varför har en rotation determinanten 1?",
     "options": [
-     "Determinanten är 10",
-     "Matrisen är för stor",
-     "Oskar har tagit fel bild",
-     "Determinanten är negativ"
+     "Ytorna ändras inte",
+     "Den trycker ihop planet",
+     "Den gör ytor dubbelt så stora",
+     "Den har inga egenvektorer"
     ],
-    "correctIndex": 3,
-    "explanationSv": "När Oskar testar en matris med determinanten −1 blir bilden spegelvänd …",
-    "explanationJa": "{行列式|ぎょうれつしき}が{負|ふ}だからです。"
+    "correctIndex": 0,
+    "explanationSv": "En rotation har däremot alltid determinanten 1, eftersom ytorna inte ändras.",
+    "explanationJa": "{回転|かいてん}では{面積|めんせき}が{変|か}わらないので、{行列式|ぎょうれつしき}は1です。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Med determinanten 0 hamnar hela bilden på en rät linje.",
-    "correct": true,
-    "explanationSv": "En matris med determinanten 0 plattar till hela bilden, och allt hamnar på en rät linje.",
-    "explanationJa": "{画像|がぞう}{全体|ぜんたい}が{一本|いっぽん}の{直線上|ちょくせんじょう}につぶれます。"
+    "promptSv": "Vad händer med en egenvektor när matrisen verkar på den?",
+    "options": [
+     "Den behåller sin riktning men blir längre eller kortare",
+     "Den vrids åt ett nytt håll",
+     "Den blir alltid nollvektorn",
+     "Den byter plats med en annan vektor"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Men vissa behåller sin riktning och blir bara längre eller kortare.",
+    "explanationJa": "{固有|こゆう}ベクトルは{向|む}きが{変|か}わらず、{長|なが}さだけが{変|か}わります。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "En matris med determinanten 0 har en invers.",
-    "correct": false,
-    "explanationSv": "En matris med determinanten 0 är inte inverterbar.",
-    "explanationJa": "{行列式|ぎょうれつしき}が0の{行列|ぎょうれつ}には{逆行列|ぎゃくぎょうれつ}がありません。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Determinanten av matrisen med raderna 3, 1 och 2, 4 är 3 · 4 − 1 · 2 = 10, och om man byter plats på raderna blir den −10.",
-    "source": "Kontrollräkning (ren matematik)",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Determinantens absolutbelopp är skalfaktorn för areor vid en linjär avbildning i planet; en negativ determinant betyder spegling, och en matris med determinanten 0 saknar invers.",
-    "source": "Nationalencyklopedin, uppslaget ”determinant”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "focus": "detail",
+    "statementSv": "Man löser den karakteristiska ekvationen för att hitta egenvärdena.",
+    "correct": true,
+    "explanationSv": "För att hitta egenvärdena löser man den karakteristiska ekvationen.",
+    "explanationJa": "{固有値|こゆうち}は{固有方程式|こゆうほうていしき}を{解|と}いて{求|もと}めます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att förstora, förminska och spegla bilder.",
+  "scenarioSv": "Ni pratar om hur matriser kan ändra bilder och former.",
   "discussionPoints": [
-   "Har du sett en spegelvänd text? Var?",
-   "Hur förstorar eller förminskar du bilder i telefonen?",
-   "Varför är det bra att kontrollera en uträkning innan man använder den?",
-   "Kan du förklara med egna ord vad en determinant visar?"
+   "Vilka program eller appar känner du till som vrider eller sträcker bilder?",
+   "Hur skulle du förklara vad en determinant visar för någon som inte läser matematik?",
+   "Varför tror du att det är bra att kunna räkna ut vad som händer efter många steg?",
+   "Vilket av dagens ord tycker du är svårast att komma ihåg?"
   ]
  },
  "standard": 2

@@ -1,22 +1,20 @@
 {
  "id": "m.tvatta-klader-och-textilier",
- "contentVersion": 4,
- "updatedAt": "2026-12-13",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-17",
  "titleSv": "Tvätta kläder och textilier",
  "titleJa": "{衣類|いるい}・{布製品|ぬのせいひん}の{洗濯|せんたく}",
- "descriptionSv": "Du lär dig att läsa tvättråden i kläderna och att prata om hur man tvättar, stryker och tar hand om olika tyger.",
- "descriptionJa": "{服|ふく}の{洗濯表示|せんたくひょうじ}を{読|よ}み、いろいろな{生地|きじ}をどう{洗|あら}い、アイロンをかけ、{手入|てい}れするかを{話|はな}せるようになります。",
+ "descriptionSv": "Du lär dig att läsa tvättråden i kläderna och att prata om hur man tvättar, stryker och tar hand om olika tyger hemma.",
+ "descriptionJa": "{服|ふく}の{洗濯表示|せんたくひょうじ}を{読|よ}み、いろいろな{生地|きじ}をどう{洗|あら}い、アイロンをかけ、{家|いえ}で{手入|てい}れするかを{話|はな}せるようになります。",
  "categoryId": "R01-A01-T05",
  "tags": [
   "hemmet",
   "städning"
  ],
  "level": "B1",
- "prerequisites": [
-  "m.dammsuga-och-torka-golv"
- ],
+ "prerequisites": [],
  "related": [],
- "recommendedOrder": 231,
+ "recommendedOrder": 200.6017,
  "words": [
   {
    "senseId": "s.tvättråd.1",
@@ -31,63 +29,42 @@
    "active": true
   },
   {
-   "senseId": "s.ylle.1",
-   "active": true
-  },
-  {
-   "senseId": "s.linne.1",
-   "active": false
-  },
-  {
-   "senseId": "s.siden.1",
-   "active": false
-  },
-  {
    "senseId": "s.syntet.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.fläckmedel.1",
    "active": true
   },
   {
-   "senseId": "s.stryka.1",
-   "active": true
-  },
-  {
-   "senseId": "s.strykjärn.1",
-   "active": true
-  },
-  {
    "senseId": "s.strykbräda.1",
-   "active": false
-  },
-  {
-   "senseId": "s.skrynklig.1",
    "active": true
   },
   {
-   "senseId": "s.noppig.1",
-   "active": false
+   "senseId": "s.flyttbil.1",
+   "active": true
   },
   {
-   "senseId": "s.kemtvätt.1",
-   "active": false
+   "senseId": "s.förvaringslåda.1",
+   "active": true
   },
   {
-   "senseId": "s.vädra.1",
+   "senseId": "s.klädsel.1",
+   "active": true
+  },
+  {
+   "senseId": "s.bäddsoffa.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Tvättråd",
+  "titleSv": "Tvätt inför besöket",
   "paragraphs": [
-   "Aiko har en fin tröja av ylle från sin mamma. Innan hon tvättar den läser hon tvättråden. Tvättsymbolen visar en hand. ”Den måste jag handtvätta”, säger hon.",
-   "Eriks favorittröja har fått en fläck av vin. Han har på fläckmedel innan han tvättar den.",
-   "Efter tvätten är tröjan skrynklig. Erik ställer fram strykbrädan och stryker den med strykjärnet. Aiko tycker inte om att stryka.",
-   "Kläder av olika material behöver olika tvätt. Linne och siden är känsliga. Syntet torkar snabbt.",
-   "Eriks fina jacka tål inte vatten. Den lämnar han på kemtvätten. En gammal tröja har blivit noppig, men Aiko tycker ändå om den.",
-   "På våren vädrar de täcken och kuddar på balkongen. ”I Japan vädrar vi futon i solen”, säger Aiko."
+   "Aiko har en fin tröja av ylle från sin mamma. Innan hon tvättar den läser hon tvättråden på lappen. Tvättsymbolen visar en hand i vatten. – Den måste jag handtvätta, säger hon.",
+   "Eriks favorittröja har fått en fläck av rödvin. Han har på fläckmedel innan han lägger den i maskinen. Tröjan är av syntet, så den torkar snabbt.",
+   "Efter tvätten är skjortorna skrynkliga. Erik ställer fram strykbrädan och stryker dem. Aiko tycker inte om att stryka, så hon viker handdukarna i stället.",
+   "På lördag kommer Eriks kusin Johan och sover över. Han ska sova på bäddsoffan i vardagsrummet. Klädseln på soffan har fått fläckar, men den går att ta av och tvätta i maskin.",
+   "Johan har just köpt en lägenhet i stan. På söndag hyr han och Erik en flyttbil och kör alla hans saker dit. Aiko lånar ut några förvaringslådor till hans kläder och böcker."
   ],
   "questions": [
    {
@@ -98,27 +75,27 @@
     "options": [
      "En maskin",
      "En sol",
-     "En hand",
-     "En jacka"
+     "En hand i vatten",
+     "Ett strykjärn"
     ],
     "correctIndex": 2,
-    "explanationSv": "Tvättsymbolen visar en hand, så hon måste handtvätta.",
-    "explanationJa": "{手|て}の{絵|え}なので{手洗|てあら}いです。"
+    "explanationSv": "Tvättsymbolen visar en hand i vatten.",
+    "explanationJa": "{洗濯|せんたく}マークには、{水|みず}の{中|なか}の{手|て}が{描|か}いてあります。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad gör Erik med fläcken?",
+    "focus": "usage",
+    "promptSv": "Vad använder man fläckmedel till?",
     "options": [
-     "Han stryker den.",
-     "Han lämnar tröjan på kemtvätten.",
-     "Han slänger tröjan.",
-     "Han har på fläckmedel."
+     "Att stryka kläder",
+     "Att göra tröjor torra",
+     "Att läsa tvättråd",
+     "Att ta bort fläckar innan man tvättar"
     ],
     "correctIndex": 3,
-    "explanationSv": "Han har på fläckmedel innan han tvättar.",
-    "explanationJa": "{洗|あら}う{前|まえ}にしみ{抜|ぬ}き{剤|ざい}をつけます。"
+    "explanationSv": "Han har på fläckmedel innan han lägger den i maskinen.",
+    "explanationJa": "しみ{抜|ぬ}き{剤|ざい}は、{洗|あら}う{前|まえ}にしみを{取|と}るために{使|つか}います。"
    },
    {
     "kind": "truefalse",
@@ -126,42 +103,42 @@
     "focus": "detail",
     "statementSv": "Aiko tycker om att stryka.",
     "correct": false,
-    "explanationSv": "Aiko tycker inte om att stryka.",
-    "explanationJa": "アイコはアイロンがけが{好|す}きではありません。"
-   },
-   {
-    "kind": "choice",
-    "id": "q4",
-    "focus": "cause",
-    "promptSv": "Varför lämnar Erik jackan på kemtvätten?",
-    "options": [
-     "Den tål inte vatten.",
-     "Den är noppig.",
-     "Han har ingen tid.",
-     "Den är skrynklig."
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Jackan tål inte vatten.",
-    "explanationJa": "{水|みず}で{洗|あら}えないからです。"
+    "explanationSv": "Aiko tycker inte om att stryka, så hon viker handdukarna i stället.",
+    "explanationJa": "アイコはアイロンがけが{好|す}きではないので、かわりにタオルをたたみます。"
    },
    {
     "kind": "truefalse",
-    "id": "q5",
+    "id": "q4",
     "focus": "inference",
-    "statementSv": "Man vädrar sängkläder både i Sverige och i Japan.",
+    "statementSv": "Johan behöver inte ta med sig någon säng när han sover över.",
     "correct": true,
-    "explanationSv": "De vädrar täcken på balkongen, och Aiko säger att man vädrar futon i Japan.",
-    "explanationJa": "どちらの{国|くに}でも{布団|ふとん}を{干|ほ}します。"
+    "explanationSv": "Han ska sova på bäddsoffan i vardagsrummet.",
+    "explanationJa": "ヨハンはリビングのソファベッドで{寝|ね}るので、ベッドは{必要|ひつよう}ありません。"
+   },
+   {
+    "kind": "choice",
+    "id": "q5",
+    "focus": "detail",
+    "promptSv": "Vad gör Johan och Erik på söndag?",
+    "options": [
+     "De kör Johans saker med en flyttbil.",
+     "De tvättar klädseln.",
+     "De köper en bäddsoffa.",
+     "De handtvättar tröjor."
+    ],
+    "correctIndex": 0,
+    "explanationSv": "På söndag hyr han och Erik en flyttbil och kör alla hans saker dit.",
+    "explanationJa": "{日曜日|にちようび}には、ヨハンとエリックが{引|ひ}っ{越|こ}し{用|よう}トラックを{借|か}りて、{荷物|にもつ}を{全部|ぜんぶ}{運|はこ}びます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att ta hand om kläder: tvättråd och material, att stryka, fläckar, och att vädra futon och täcken.",
+  "scenarioSv": "Ni pratar om att ta hand om kläder och textilier hemma: tvättråd, fläckar, att stryka och att tvätta soffan.",
   "discussionPoints": [
    "Läser du tvättråden innan du tvättar?",
    "Stryker du dina kläder?",
    "Hur tar du bort fläckar?",
-   "Hur ofta vädrar man futon i Japan?"
+   "Har du en bäddsoffa för gäster hemma?"
   ]
  },
  "standard": 2

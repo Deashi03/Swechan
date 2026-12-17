@@ -1,30 +1,41 @@
 {
  "id": "m.reglerkretsar",
- "contentVersion": 8,
- "updatedAt": "2026-12-13",
- "titleSv": "Reglerkretsar",
- "titleJa": "{制御|せいぎょ}ループ",
- "descriptionSv": "Du lär dig att förklara hur saker kan styra sig själva: hur något mäts och jämförs med ett önskat värde, vad som rättar till skillnaden och hur samma idé finns i toaletten, i bilen och i husets värme.",
- "descriptionJa": "ものがどうやって{自分|じぶん}で{自分|じぶん}を{制御|せいぎょ}するのかを{説明|せつめい}できるようになります。{何|なに}かを{測|はか}って{目標|もくひょう}の{値|あたい}と{比|くら}べるしくみ、そのずれを{直|なお}すもの、そして{同|おな}じ{考|かんが}え{方|かた}がトイレ、{車|くるま}、{家|いえ}の{暖房|だんぼう}にもあることを{学|まな}びます。",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Mäta och styra med reglerkretsar",
+ "titleJa": "{制御|せいぎょ}ループによる{測定|そくてい}と{制御|せいぎょ}",
+ "descriptionSv": "Lär dig förklara hur en reglerkrets mäter, jämför och ändrar, och känna igen reglerkretsar i vardagen.",
+ "descriptionJa": "{制御|せいぎょ}ループがどのように{測|はか}り、{比|くら}べ、{調整|ちょうせい}するかを{説明|せつめい}し、{身|み}の{回|まわ}りの{制御|せいぎょ}ループに{気|き}づけるようになります。",
  "categoryId": "R07-A03-T06",
  "tags": [
-  "el",
   "teknik",
-  "automation"
+  "styrning"
  ],
  "level": "B2",
  "prerequisites": [
-  "m.matgivare"
+  "m.energibesparing-i-hemmet"
  ],
  "related": [],
- "recommendedOrder": 3962,
+ "recommendedOrder": 3910.6234,
  "words": [
   {
-   "senseId": "s.reglerkrets.1",
+   "senseId": "s.mätgivare.1",
    "active": true
   },
   {
-   "senseId": "s.reglera.1",
+   "senseId": "s.signal.2",
+   "active": true
+  },
+  {
+   "senseId": "s.mätområde.1",
+   "active": true
+  },
+  {
+   "senseId": "s.logga.1",
+   "active": true
+  },
+  {
+   "senseId": "s.reglerkrets.1",
    "active": true
   },
   {
@@ -36,27 +47,7 @@
    "active": true
   },
   {
-   "senseId": "s.avvikelse.1",
-   "active": false
-  },
-  {
-   "senseId": "s.ventil.4",
-   "active": true
-  },
-  {
    "senseId": "s.ställdon.1",
-   "active": false
-  },
-  {
-   "senseId": "s.flottör.1",
-   "active": true
-  },
-  {
-   "senseId": "s.vattennivå.1",
-   "active": true
-  },
-  {
-   "senseId": "s.hastighet.1",
    "active": true
   },
   {
@@ -66,106 +57,90 @@
   {
    "senseId": "s.automatisk.1",
    "active": true
-  },
-  {
-   "senseId": "s.manuell.1",
-   "active": true
-  },
-  {
-   "senseId": "s.justera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.slå-till.2",
-   "active": true
-  },
-  {
-   "senseId": "s.konstant-adj.1",
-   "active": false
   }
  ],
  "reading": {
-  "titleSv": "Toaletten och bilen",
+  "titleSv": "Mät, jämför, ändra",
   "paragraphs": [
-   "Johan läser till elektriker. I dag börjar läraren Per lektionen med en fråga: – Vad har en toalett och en bil gemensamt? Ingen svarar. – Båda har en reglerkrets, säger Per och ler.",
-   "Han ritar en toalett på tavlan. I vattentanken finns en flottör. När man spolar sjunker vattennivån, och flottören följer med ner. Då öppnas en ventil och nytt vatten rinner in. När vattnet stiger, stiger också flottören, och till slut stänger den ventilen igen. – Ingen människa behöver göra något. Det är helt automatiskt, säger Per.",
-   "– En reglerkrets har alltid ett börvärde, alltså det värde man vill ha. Här är det en viss vattennivå. Något mäter hur det är just nu. Om det finns en avvikelse, alltså om mätvärdet inte stämmer med börvärdet, gör reglerkretsen något åt det. I toaletten är det flottören som både mäter och styr ventilen.",
-   "Sedan visar Per en bild av en bil. – Farthållaren reglerar hastigheten på samma sätt. Du väljer 80 kilometer i timmen. Går det uppför och bilen tappar fart, ger farthållaren mer gas. Går det nerför, gasar den mindre. Hastigheten blir nästan konstant.",
-   "– Hemma gör värmen samma sak, fortsätter Per. När det blir för kallt hör man hur pannan slår till, och ett ställdon öppnar ventilen så att varmt vatten kommer in. Förr fick man justera allt för hand. Det går fortfarande att styra manuellt, men i dag är det mesta automatiskt."
+   "Många apparater omkring oss sköter sig själva. Värmen i huset, temperaturen i frysen och farten i bilen kan hållas jämn utan att någon behöver göra något. Bakom detta finns ofta en reglerkrets.",
+   "En reglerkrets består av tre delar. Först mäter en mätgivare hur det är just nu, till exempel temperaturen i ett rum. Mätgivaren skickar värdet som en signal till en liten dator. Datorn jämför värdet med börvärdet, alltså det värde man vill ha. Om det är för kallt skickar datorn en signal till ett ställdon, som öppnar en ventil så att mer varmt vatten kommer in i elementen. Sedan mäter mätgivaren igen, och allt börjar om.",
+   "Varje mätgivare har ett mätområde. En mätgivare som är gjord för att mäta temperaturen i ett rum kan inte mäta temperaturen i en ugn. Om värdet hamnar utanför mätområdet blir mätningen fel. Många system loggar också sina värden med tid och datum. Då kan en tekniker i efterhand se vad som hände, till exempel om temperaturen i en frys har varit för hög under natten.",
+   "Ett exempel som de flesta känner till är farthållaren i en bil. Föraren väljer en hastighet, och bilen mäter hela tiden hur fort den kör. I en uppförsbacke saktar bilen ner, och då ger farthållaren mer gas. Här är det inte föraren utan reglerkretsen som styr motorn.",
+   "Det som gör en reglerkrets automatisk är att den aldrig slutar mäta. En människa kan glömma att vrida på värmen, men reglerkretsen jämför och ändrar om och om igen, dygnet runt."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad gör flottören när vattnet stiger?",
+    "promptSv": "Vad gör ställdonet i en reglerkrets för värme?",
     "options": [
-     "Den stiger och stänger till slut ventilen",
-     "Den sjunker och öppnar ventilen",
-     "Den spolar toaletten",
-     "Den mäter hur varmt vattnet är"
+     "Det mäter temperaturen",
+     "Det öppnar en ventil",
+     "Det jämför med börvärdet",
+     "Det loggar värden"
     ],
-    "correctIndex": 0,
-    "explanationSv": "När vattnet stiger, stiger också flottören, och till slut stänger den ventilen igen.",
-    "explanationJa": "{水|みず}が{増|ふ}えるとフロートも{上|あ}がり、{最後|さいご}に{弁|べん}を{閉|し}めます。"
+    "correctIndex": 1,
+    "explanationSv": "Om det är för kallt skickar datorn en signal till ett ställdon, som öppnar en ventil så att mer varmt vatten kommer in i elementen.",
+    "explanationJa": "{寒|さむ}すぎると、コンピューターがアクチュエーターに{信号|しんごう}を{送|おく}り、{弁|べん}を{開|あ}けて{温|あたた}かい{水|みず}をもっとラジエーターに{入|い}れます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "usage",
-    "promptSv": "Vad är börvärdet i en reglerkrets?",
-    "options": [
-     "Det värde man vill ha",
-     "Det värde som mäts just nu",
-     "Skillnaden mellan två mätningar",
-     "Priset på en reglerkrets"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "En reglerkrets har alltid ett börvärde, alltså det värde man vill ha.",
-    "explanationJa": "{目標値|もくひょうち}とは、そうなってほしい{値|あたい}のことです。"
+    "focus": "detail",
+    "statementSv": "En mätgivare för temperaturen i ett rum kan också mäta temperaturen i en ugn.",
+    "correct": false,
+    "explanationSv": "En mätgivare som är gjord för att mäta temperaturen i ett rum kan inte mäta temperaturen i en ugn.",
+    "explanationJa": "{部屋|へや}の{温度|おんど}を{測|はか}るためのセンサーで、オーブンの{温度|おんど}は{測|はか}れません。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad gör farthållaren när det går uppför?",
+    "focus": "usage",
+    "promptSv": "Vad kallas det värde som man vill att reglerkretsen ska hålla?",
     "options": [
-     "Den bromsar",
-     "Den ger mer gas",
-     "Den stänger av motorn",
-     "Den väljer en lägre hastighet"
+     "Mätområde",
+     "Signal",
+     "Ställdon",
+     "Börvärde"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Går det uppför och bilen tappar fart, ger farthållaren mer gas.",
-    "explanationJa": "{上|のぼ}り{坂|ざか}で{速度|そくど}が{落|お}ちると、アクセルを{強|つよ}めます。"
+    "correctIndex": 3,
+    "explanationSv": "Datorn jämför värdet med börvärdet, alltså det värde man vill ha.",
+    "explanationJa": "コンピューターはその{値|あたい}を、{目標値|もくひょうち}つまり{望|のぞ}む{値|あたい}と{比|くら}べます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "I toaletten måste någon stänga ventilen för hand.",
-    "correct": false,
-    "explanationSv": "Ingen människa behöver göra något. Det är helt automatiskt, säger Per.",
-    "explanationJa": "{人|ひと}は{何|なに}もしなくてよく、すべて{自動|じどう}です。"
+    "focus": "inference",
+    "promptSv": "Varför är det bra att ett system loggar sina värden?",
+    "options": [
+     "Man kan i efterhand se vad som hände",
+     "Mätgivaren mäter då snabbare",
+     "Mätområdet blir större",
+     "Bilen kör fortare"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Då kan en tekniker i efterhand se vad som hände, till exempel om temperaturen i en frys har varit för hög under natten.",
+    "explanationJa": "そうすれば{技術者|ぎじゅつしゃ}は、たとえば{夜|よる}の{間|あいだ}に{冷凍庫|れいとうこ}の{温度|おんど}が{高|たか}すぎなかったかなど、{何|なに}が{起|お}きたかをあとで{確|たし}かめられます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Per menar att man inte kan styra värmen manuellt längre.",
-    "correct": false,
-    "explanationSv": "Det går fortfarande att styra manuellt, men i dag är det mesta automatiskt.",
-    "explanationJa": "{手動|しゅどう}の{操作|そうさ}も{残|のこ}っていますが、{今|いま}はほとんどが{自動|じどう}です。"
+    "statementSv": "När farthållaren är på är det reglerkretsen som bestämmer hur mycket gas motorn får.",
+    "correct": true,
+    "explanationSv": "Här är det inte föraren utan reglerkretsen som styr motorn.",
+    "explanationJa": "ここでは、エンジンを{制御|せいぎょ}しているのは{運転|うんてん}する{人|ひと}ではなく{制御|せいぎょ}ループです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om saker omkring er som styr sig själva.",
+  "scenarioSv": "Ni pratar om apparater som sköter sig själva.",
   "discussionPoints": [
-   "Vilka apparater i ditt hem slår till och från av sig själva?",
-   "Har du kört bil med farthållare? Vad tycker du om det?",
-   "Vad gör du hellre manuellt än automatiskt?",
-   "Kan du förklara hur flottören i en toalett fungerar, på svenska eller japanska?"
+   "Vilka automatiska apparater använder du varje dag?",
+   "Har du kört bil med farthållare? Vad tyckte du?",
+   "Vilka saker vill du hellre styra själv än låta en dator styra?",
+   "Kan du komma på en reglerkrets i naturen eller i kroppen?"
   ]
  },
  "standard": 2

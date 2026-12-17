@@ -1,7 +1,7 @@
 {
  "id": "m.manipulerade-bilder",
- "contentVersion": 9,
- "updatedAt": "2026-12-13",
+ "contentVersion": 10,
+ "updatedAt": "2026-12-17",
  "titleSv": "Manipulerade bilder",
  "titleJa": "{加工|かこう}された{画像|がぞう}",
  "descriptionSv": "Lär dig hur bilder kan ändras eller användas för att lura, och hur du kan kontrollera om en bild är äkta.",
@@ -17,14 +17,22 @@
   "m.desinformation-och-rykten"
  ],
  "related": [],
- "recommendedOrder": 1816,
+ "recommendedOrder": 1800.5095,
  "words": [
   {
-   "senseId": "s.manipulera.1",
+   "senseId": "s.myt.1",
    "active": true
   },
   {
-   "senseId": "s.detalj.1",
+   "senseId": "s.konspirationsteori.1",
+   "active": true
+  },
+  {
+   "senseId": "s.motbevisa.1",
+   "active": true
+  },
+  {
+   "senseId": "s.manipulera.1",
    "active": true
   },
   {
@@ -33,18 +41,6 @@
   },
   {
    "senseId": "s.omvänd-bildsökning.1",
-   "active": false
-  },
-  {
-   "senseId": "s.förfalska.1",
-   "active": true
-  },
-  {
-   "senseId": "s.bildtext.1",
-   "active": true
-  },
-  {
-   "senseId": "s.äkta.1",
    "active": true
   },
   {
@@ -62,104 +58,80 @@
   {
    "senseId": "s.deepfake.1",
    "active": true
-  },
-  {
-   "senseId": "s.skärmdump.1",
-   "active": true
-  },
-  {
-   "senseId": "s.förfalskning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.retuschera.1",
-   "active": false
-  },
-  {
-   "senseId": "s.äkthet.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Fisken på gatan",
+  "titleSv": "Bilder som ljuger",
   "paragraphs": [
-   "Olle visar en bild för sitt barnbarn Maja. På bilden simmar en jättestor fisk på en gata i Göteborg efter ett kraftigt regn. – Titta, den är från i går! säger han. Bilden har fått stor spridning.",
-   "Maja tittar noga på detaljerna. Fisken är skarp, men vattnet runt den ser suddigt ut, och skuggorna går åt olika håll. – Jag tror att bilden är manipulerad, säger hon. Det ser ut som ett fotomontage av två olika foton.",
-   "Hon gör en omvänd bildsökning. Den visar att samma fisk har funnits på nätet i tio år, i olika städer. Någon har alltså förfalskat bilden. – Men det står ju i bildtexten att den är från i går, säger Olle. – Bildtexten kan vara lika falsk som bilden, svarar Maja.",
-   "Maja berättar att även en äkta bild kan vilseleda. Om man beskär en bild, kan viktiga delar försvinna. En bild kan också vara ryckt ur sitt sammanhang: den är verklig, men den är från en annan plats eller en annan tid.",
-   "I dag finns det dessutom AI-genererade bilder och deepfakes, filmer där kända personer säger saker som de aldrig har sagt. Även en skärmdump kan vara en förfalskning. Bilder i reklam är ofta retuscherade, men det är inte samma sak som desinformation. – Det blir svårare och svårare att veta något om äktheten i en bild, säger Maja. Men man kan alltid fråga sig var bilden kommer ifrån."
+   "Förr sa man att en bild inte kan ljuga. Det är en myt. En bild kan manipuleras på många sätt, till exempel genom att någon tar bort en person eller lägger till något som inte fanns där. Ett fotomontage sätter ihop delar från olika foton till en ny bild. Ofta syns det på detaljerna: ljuset och skuggorna passar inte ihop.",
+   "Även en äkta bild kan vilseleda. Om man beskär en bild, kan något viktigt försvinna vid kanten. En bild kan också vara ryckt ur sitt sammanhang. Den är verklig, men den kommer från en annan plats eller en annan tid än texten säger.",
+   "I dag är det dessutom lätt att göra AI-genererade bilder som ser helt verkliga ut. En deepfake är en film där en känd person säger eller gör något som hen aldrig har gjort. Sådana filmer kan användas för att skada en person eller för att sprida desinformation.",
+   "Manipulerade bilder används ofta för att stödja en konspirationsteori, alltså tanken att en hemlig grupp i smyg styr något viktigt. Den som tror på teorin ser ofta alla fakta som talar emot den som en del av planen. Därför är det svårt att motbevisa den, även när det finns starka belägg.",
+   "Ett enkelt sätt att kontrollera en bild är att göra en omvänd bildsökning. Då söker man med själva bilden i stället för med ord, och ser var den har funnits tidigare. Om samma bild fanns på nätet för tio år sedan, kan den inte vara från i går."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad visar bilden som Olle har fått?",
+    "promptSv": "Vad kan en omvänd bildsökning visa?",
     "options": [
-     "Ett regn vid havet",
-     "En bil i vattnet",
-     "En stor fisk på en gata",
-     "Ett barn som simmar"
+     "Vem som har tagit bilden",
+     "Hur mycket bilden kostar",
+     "Var bilden har funnits tidigare",
+     "Om bilden är beskuren"
     ],
     "correctIndex": 2,
-    "explanationSv": "På bilden simmar en jättestor fisk på en gata i Göteborg …",
-    "explanationJa": "{道路|どうろ}を{泳|およ}ぐ{大|おお}きな{魚|さかな}です。"
+    "explanationSv": "Då söker man med själva bilden i stället för med ord, och ser var den har funnits tidigare.",
+    "explanationJa": "{言葉|ことば}ではなく{画像|がぞう}そのもので{検索|けんさく}して、それが{以前|いぜん}どこにあったかを{調|しら}べられます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad ser Maja när hon tittar noga på detaljerna?",
-    "options": [
-     "Fisken är mycket liten",
-     "Skuggorna går åt olika håll",
-     "Bilden är svart och vit",
-     "Det finns ingen bildtext"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "… vattnet runt den ser suddigt ut, och skuggorna går åt olika håll.",
-    "explanationJa": "{影|かげ}の{向|む}きがばらばらです。"
+    "statementSv": "En bild som är ryckt ur sitt sammanhang kan vara äkta.",
+    "correct": true,
+    "explanationSv": "Den är verklig, men den kommer från en annan plats eller en annan tid än texten säger.",
+    "explanationJa": "{写真|しゃしん}そのものは{本物|ほんもの}でも、{説明|せつめい}とは{違|ちが}う{場所|ばしょ}や{時代|じだい}のものであることがあります。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad visar den omvända bildsökningen?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? En bild som är gjord av delar från flera foton är ett …",
     "options": [
-     "Att bilden är från i går",
-     "Att fisken har funnits på nätet i tio år",
-     "Att Olle har tagit bilden",
-     "Att bilden är äkta"
+     "sammanhang",
+     "belägg",
+     "ljus",
+     "fotomontage"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Den visar att samma fisk har funnits på nätet i tio år, i olika städer.",
-    "explanationJa": "{同|おな}じ{魚|さかな}の{画像|がぞう}が10{年|ねん}{前|まえ}からネットにあったことです。"
+    "correctIndex": 3,
+    "explanationSv": "Ett fotomontage sätter ihop delar från olika foton till en ny bild.",
+    "explanationJa": "いくつかの{写真|しゃしん}の{一部|いちぶ}を{組|く}み{合|あ}わせた{画像|がぞう}は「fotomontage（{合成写真|ごうせいしゃしん}）」です。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Maja menar att en äkta bild aldrig kan vilseleda.",
+    "focus": "inference",
+    "statementSv": "Det är lätt att motbevisa en konspirationsteori för den som tror på den.",
     "correct": false,
-    "explanationSv": "Maja berättar att även en äkta bild kan vilseleda.",
-    "explanationJa": "{本物|ほんもの}の{写真|しゃしん}でも{誤解|ごかい}を{招|まね}くことがあります。"
+    "explanationSv": "Därför är det svårt att motbevisa den, även när det finns starka belägg.",
+    "explanationJa": "{陰謀論|いんぼうろん}を{信|しん}じる{人|ひと}は{反対|はんたい}の{事実|じじつ}も{計画|けいかく}の{一部|いちぶ}だと{考|かんが}えるので、{反証|はんしょう}するのは{難|むずか}しいのです。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "detail",
-    "statementSv": "Maja tycker att man alltid kan fråga sig var en bild kommer ifrån.",
-    "correct": true,
-    "explanationSv": "Men man kan alltid fråga sig var bilden kommer ifrån.",
-    "explanationJa": "そのとおりです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Bilder av hajar som simmar på översvämmade gator och vägar har spridits efter många stormar. De är fotomontage eller gamla bilder från andra platser.",
-    "source": "Faktagranskningar av bilden på en haj på en översvämmad motorväg, till exempel Snopes",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "focus": "inference",
+    "promptSv": "Varför kan en beskuren bild vilseleda?",
+    "options": [
+     "Den är alltid AI-genererad",
+     "Något viktigt kan försvinna vid kanten",
+     "Den är alltid ett fotomontage",
+     "Den är alltid från i går"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Om man beskär en bild, kan något viktigt försvinna vid kanten.",
+    "explanationJa": "{写真|しゃしん}をトリミングすると、{端|はし}にあった{大事|だいじ}なものが{消|き}えてしまうことがあるからです。"
    }
   ]
  },
@@ -167,8 +139,8 @@
   "scenarioSv": "Ni pratar om bilder som kan vara manipulerade.",
   "discussionPoints": [
    "Har du sett en bild som visade sig vara falsk?",
-   "Hur kan man se om en bild är manipulerad?",
-   "Är det okej att retuschera bilder i reklam?",
+   "Hur kan man se om en bild är AI-genererad?",
+   "Varför tror du att människor tror på konspirationsteorier?",
    "Varför kan deepfakes vara farliga?"
   ]
  },

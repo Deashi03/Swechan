@@ -23,7 +23,7 @@ describe('illustrations (0.5)', () => {
   it('every topic group (ämnesgrupp) in the catalog has its own picture, distinct from roots, areas and modules', () => {
     const catalog = JSON.parse(fs.readFileSync('planning/catalog/swechan-catalog.v2.json', 'utf8')) as { categories: { catalogCategoryId: string }[] };
     const groups = catalog.categories.map((c) => c.catalogCategoryId).filter((id) => id.length === 11);
-    expect(groups.length).toBe(329);
+    expect(groups.length).toBe(344);
     const motifs = groups.map((id) => { const a = artFor(id); expect(a, id).not.toBeNull(); return a!.motif; });
     expect(new Set(motifs).size).toBe(groups.length);
     const others = new Set([...Object.values(ROOT_MOTIF), ...Object.values(AREA_MOTIF), ...Object.values(MODULE_MOTIF)]);

@@ -1,33 +1,25 @@
 {
  "id": "m.logiska-operatorer",
- "contentVersion": 12,
- "updatedAt": "2026-12-13",
+ "contentVersion": 13,
+ "updatedAt": "2026-12-17",
  "titleSv": "Logiska operatorer",
  "titleJa": "{論理演算子|ろんりえんざんし}",
- "descriptionSv": "Lär dig hur och, eller, inte och om … så fungerar i logik, hur man gör en sanningstabell och vad skillnaden är mellan ett tillräckligt och ett nödvändigt villkor.",
- "descriptionJa": "{論理|ろんり}での「かつ」「または」「でない」「ならば」のはたらき、{真理値表|しんりちひょう}の{作|つく}り{方|かた}、そして{十分条件|じゅうぶんじょうけん}と{必要条件|ひつようじょうけん}の{違|ちが}いを{学|まな}びます。",
+ "descriptionSv": "Lär dig koppla ihop påståenden med logiska ord, avgöra när de är sanna och förklara varför en sann regel inte alltid gäller åt andra hållet.",
+ "descriptionJa": "{論理|ろんり}の{言葉|ことば}で{命題|めいだい}を{結|むす}びつけ、それがいつ{真|しん}になるかを{判断|はんだん}し、{正|ただ}しい{規則|きそく}でも{逆|ぎゃく}が{成|な}り{立|た}つとはかぎらない{理由|りゆう}を{説明|せつめい}できるようになります。",
  "categoryId": "R06-A02-T05",
  "tags": [
   "matematik",
-  "diskret matematik"
+  "logik"
  ],
- "level": "B2",
+ "level": "C1",
  "prerequisites": [
   "m.mangder-och-relationer"
  ],
  "related": [],
- "recommendedOrder": 3252,
+ "recommendedOrder": 3210.5123,
  "words": [
   {
-   "senseId": "s.påstående.1",
-   "active": true
-  },
-  {
-   "senseId": "s.sanningsvärde.1",
-   "active": true
-  },
-  {
-   "senseId": "s.logisk.1",
+   "senseId": "s.ordnat-par.1",
    "active": true
   },
   {
@@ -35,23 +27,11 @@
    "active": true
   },
   {
-   "senseId": "s.strömbrytare.1",
-   "active": false
-  },
-  {
    "senseId": "s.sanningstabell.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.disjunktion.1",
-   "active": true
-  },
-  {
-   "senseId": "s.antingen-eller.1",
-   "active": true
-  },
-  {
-   "senseId": "s.både-och.1",
    "active": true
   },
   {
@@ -59,19 +39,7 @@
    "active": true
   },
   {
-   "senseId": "s.villkor.1",
-   "active": false
-  },
-  {
    "senseId": "s.implikation.1",
-   "active": true
-  },
-  {
-   "senseId": "s.tillräckligt-villkor.1",
-   "active": true
-  },
-  {
-   "senseId": "s.nödvändigt-villkor.1",
    "active": true
   },
   {
@@ -81,98 +49,98 @@
   {
    "senseId": "s.ekvivalens.1",
    "active": true
+  },
+  {
+   "senseId": "s.sats.1",
+   "active": true
+  },
+  {
+   "senseId": "s.halvera.1",
+   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Regler för en ny lampa",
+  "titleSv": "Sant, falskt och logiska ord",
   "paragraphs": [
-   "Aiko har köpt en lampa till hallen som hon kan styra med en app. I appen kan hon skriva egna regler. Varje villkor i en regel är ett påstående som har ett sanningsvärde: det är antingen sant eller falskt. – Det känns logiskt, tänker hon.",
-   "Den första regeln är en konjunktion: lampan tänds om det är mörkt och någon går i hallen. Båda delarna måste vara sanna. Aiko gör en liten sanningstabell med alla fyra fallen, och lampan lyser bara i ett av dem. Det fungerar som två strömbrytare efter varandra: båda måste vara på.",
-   "Den andra regeln är en disjunktion: musiken startar om Aiko kommer hem eller om klockan är sju. Det räcker att en av delarna är sann, men det går också bra om båda är det. I vardagen betyder eller ofta antingen eller, alltså bara det ena av två. I logik betyder eller däremot också både och.",
-   "Med en negation vänder man på sanningsvärdet. ”Lampan lyser inte” är sant precis när ”lampan lyser” är falskt. En implikation har formen ”om A, så B”: om det regnar, så blir gatan blöt. Regn är alltså ett tillräckligt villkor för en blöt gata, och en blöt gata är ett nödvändigt villkor för regn.",
-   "Men omvändningen gäller inte: gatan kan vara blöt för att någon har spolat den. Om både en implikation och dess omvändning är sanna har man en ekvivalens. Då gäller A om och endast om B gäller. – Nu förstår jag varför lampan aldrig tänds på dagen, skrattar Aiko."
+   "Logik är grunden för bevis i matematiken och för datorer. Ett påstående är något som är antingen sant eller falskt. Med logiska ord kan man koppla ihop påståenden till nya. En konjunktion, ”A och B”, är sann bara om båda delarna är sanna. En disjunktion, ”A eller B”, är sann om minst en av delarna är sann.",
+   "En negation vänder på påståendet. Negationen av ”lampan lyser” är ”lampan lyser inte”. För att se hur ett sammansatt påstående fungerar kan man göra en sanningstabell. Med två påståenden får tabellen fyra rader, en för varje kombination av sant och falskt.",
+   "En implikation har formen ”om A, så B”, till exempel ”om det regnar, så blir gatan blöt”. Omvändningen är ”om gatan är blöt, så regnar det”. Den gäller inte, eftersom gatan kan vara blöt av andra skäl. Om både en implikation och dess omvändning är sanna har man en ekvivalens.",
+   "En sats är ett påstående som har bevisats, till exempel Pythagoras sats. Många satser handlar om ordnade par, som punkter i ett koordinatsystem. Där spelar ordningen roll: (2, 5) och (5, 2) är olika punkter.",
+   "Logik används också när datorer söker. Om en dator letar efter ett namn i en lista i bokstavsordning, kan den halvera listan varje gång: är namnet i den första eller den andra halvan? En lista med tusen namn kräver då bara ungefär tio steg."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "När tänds lampan enligt den första regeln?",
+    "promptSv": "När är en konjunktion sann?",
     "options": [
-     "När det är mörkt eller någon går i hallen",
-     "När det är mörkt och någon går i hallen",
-     "När klockan är sju",
-     "När Aiko kommer hem"
+     "När minst en del är sann",
+     "När båda delarna är falska",
+     "När båda delarna är sanna",
+     "Alltid"
     ],
-    "correctIndex": 1,
-    "explanationSv": "… lampan tänds om det är mörkt och någon går i hallen.",
-    "explanationJa": "{暗|くら}くて、かつ{誰|だれ}かが{廊下|ろうか}を{歩|ある}いているときです。"
+    "correctIndex": 2,
+    "explanationSv": "En konjunktion, ”A och B”, är sann bara om båda delarna är sanna.",
+    "explanationJa": "{連言|れんげん}は、{両方|りょうほう}が{真|しん}のときだけ{真|しん}です。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "usage",
-    "promptSv": "Vad räcker för att en disjunktion ska vara sann?",
+    "focus": "detail",
+    "promptSv": "Hur många rader har en sanningstabell med två påståenden?",
     "options": [
-     "Att båda delarna är falska",
-     "Att exakt en av delarna är falsk",
-     "Att minst en av delarna är sann",
-     "Att det finns en negation"
+     "Två",
+     "Tre",
+     "Åtta",
+     "Fyra"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Det räcker att en av delarna är sann, men det går också bra om båda är det.",
-    "explanationJa": "{少|すく}なくとも{一方|いっぽう}が{真|しん}であれば{十分|じゅうぶん}です。"
+    "correctIndex": 3,
+    "explanationSv": "Med två påståenden får tabellen fyra rader, en för varje kombination av sant och falskt.",
+    "explanationJa": "{命題|めいだい}が2つなら、{真理値表|しんりちひょう}は4{行|ぎょう}です。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
-    "focus": "usage",
-    "statementSv": "I logik betyder eller alltid antingen eller.",
+    "focus": "inference",
+    "statementSv": "Om gatan är blöt vet man säkert att det regnar.",
     "correct": false,
-    "explanationSv": "I logik betyder eller däremot också både och.",
-    "explanationJa": "{論理|ろんり}の「または」は「{両方|りょうほう}」の{場合|ばあい}も{含|ふく}みます。"
+    "explanationSv": "Den gäller inte, eftersom gatan kan vara blöt av andra skäl.",
+    "explanationJa": "{道|みち}がぬれている{理由|りゆう}はほかにもあるので、{逆|ぎゃく}は{成|な}り{立|た}ちません。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "cause",
-    "promptSv": "Varför gäller inte omvändningen av ”om det regnar, så blir gatan blöt”?",
+    "focus": "usage",
+    "promptSv": "Vad kallas ett påstående som har bevisats?",
     "options": [
-     "Det regnar aldrig på gatan",
-     "Regn gör inte gatan blöt",
-     "Implikationen är falsk",
-     "Gatan kan vara blöt av andra skäl"
+     "En negation",
+     "En omvändning",
+     "En sats",
+     "En disjunktion"
     ],
-    "correctIndex": 3,
-    "explanationSv": "… gatan kan vara blöt för att någon har spolat den.",
-    "explanationJa": "{道|みち}がぬれているのは、{誰|だれ}かが{水|みず}をまいたからかもしれないからです。"
+    "correctIndex": 2,
+    "explanationSv": "En sats är ett påstående som har bevisats, till exempel Pythagoras sats.",
+    "explanationJa": "{証明|しょうめい}された{命題|めいだい}は{定理|ていり}と{呼|よ}ばれます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "detail",
-    "statementSv": "En negation vänder på sanningsvärdet.",
+    "statementSv": "En dator behöver ungefär tio steg för att hitta ett namn i en lista med tusen namn i bokstavsordning.",
     "correct": true,
-    "explanationSv": "Med en negation vänder man på sanningsvärdet.",
-    "explanationJa": "{否定|ひてい}は{真理値|しんりち}を{逆|ぎゃく}にします。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "En konjunktion (A och B) är sann bara om båda delarna är sanna, och en disjunktion (A eller B) är sann om minst en del är sann. En implikation (om A, så B) är falsk bara när A är sant och B är falskt.",
-    "source": "Nationalencyklopedin, uppslaget ”satslogik”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "explanationSv": "En lista med tusen namn kräver då bara ungefär tio steg.",
+    "explanationJa": "{毎回|まいかい}{半分|はんぶん}にすれば、{千人|せんにん}のリストでも{約|やく}10{回|かい}で{見|み}つかります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om logik i vardagen och om ord som och, eller och om.",
+  "scenarioSv": "Ni pratar om logik i vardagen och i matematiken.",
   "discussionPoints": [
-   "När betyder eller ”antingen eller” för dig, och när betyder det ”både och”?",
-   "Kan du ge ett exempel på en regel med ”om …, så …” från ditt liv?",
-   "Har du någon gång trott att omvändningen av något var sann, fast den inte var det?",
-   "Hur säger man ”och”, ”eller” och ”inte” på japanska i logik?"
+   "Kan du hitta på en implikation om vädret som är sann, men där omvändningen inte är det?",
+   "När betyder ”eller” i vardagen ”det ena eller det andra, men inte båda”?",
+   "Vilken matematisk sats kommer du ihåg från skolan?",
+   "Hur letar du efter ett ord i en ordbok? Liknar det att halvera en lista?"
   ]
  },
  "standard": 2

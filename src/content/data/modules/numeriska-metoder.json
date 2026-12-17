@@ -1,57 +1,41 @@
 {
  "id": "m.numeriska-metoder",
- "contentVersion": 12,
- "updatedAt": "2026-12-13",
- "titleSv": "Numeriska metoder",
- "titleJa": "{数値計算法|すうちけいさんほう}",
- "descriptionSv": "Lär dig hur datorer räknar fram närmevärden steg för steg, varför avrundningsfel uppstår och hur metoder som iteration och intervallhalvering används i väderprognoser.",
- "descriptionJa": "コンピューターが{一歩|いっぽ}ずつ{近似値|きんじち}を{求|もと}めるしくみ、{丸|まる}め{誤差|ごさ}が{生|しょう}じる{理由|りゆう}、そして{反復|はんぷく}や{二分法|にぶんほう}などの{方法|ほうほう}が{天気予報|てんきよほう}にどう{使|つか}われているかを{学|まな}びます。",
+ "contentVersion": 13,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Talplanet och numeriska metoder",
+ "titleJa": "{複素数平面|ふくそすうへいめん}と{数値計算|すうちけいさん}",
+ "descriptionSv": "Lär dig visa komplexa tal som punkter i ett plan och förklara hur en dator kan räkna fram ett närmevärde i många små steg.",
+ "descriptionJa": "{複素数|ふくそすう}を{平面|へいめん}{上|じょう}の{点|てん}として{表|あらわ}し、コンピューターがたくさんの{小|ちい}さな{段階|だんかい}で{近似値|きんじち}を{求|もと}める{方法|ほうほう}を{説明|せつめい}できるようになります。",
  "categoryId": "R06-A02-T06",
  "tags": [
   "matematik",
-  "numeriska metoder"
+  "numerik"
  ],
- "level": "B2",
+ "level": "C1",
  "prerequisites": [
   "m.komplexa-tal"
  ],
  "related": [],
- "recommendedOrder": 3264,
+ "recommendedOrder": 3210.5154,
  "words": [
   {
-   "senseId": "s.algoritm.1",
-   "active": false
+   "senseId": "s.imaginärdel.1",
+   "active": true
+  },
+  {
+   "senseId": "s.talplan.1",
+   "active": true
+  },
+  {
+   "senseId": "s.konjugat.1",
+   "active": true
   },
   {
    "senseId": "s.numerisk.1",
    "active": true
   },
   {
-   "senseId": "s.exakt.1",
-   "active": true
-  },
-  {
-   "senseId": "s.närmevärde.1",
-   "active": true
-  },
-  {
-   "senseId": "s.decimal.1",
-   "active": false
-  },
-  {
-   "senseId": "s.avrunda.1",
-   "active": true
-  },
-  {
    "senseId": "s.avrundningsfel.1",
-   "active": true
-  },
-  {
-   "senseId": "s.noggrannhet.2",
-   "active": true
-  },
-  {
-   "senseId": "s.gissning.1",
    "active": true
   },
   {
@@ -63,15 +47,7 @@
    "active": true
   },
   {
-   "senseId": "s.konvergera.1",
-   "active": false
-  },
-  {
    "senseId": "s.intervallhalvering.1",
-   "active": true
-  },
-  {
-   "senseId": "s.simulera.1",
    "active": true
   },
   {
@@ -79,116 +55,92 @@
    "active": true
   },
   {
-   "senseId": "s.väderprognos.1",
+   "senseId": "s.målfunktion.1",
    "active": true
-  },
-  {
-   "senseId": "s.miniräknare.1",
-   "active": false
   }
  ],
  "reading": {
-  "titleSv": "Datorn som räknar steg för steg",
+  "titleSv": "Räkna i små steg",
   "paragraphs": [
-   "Elin gör praktik på en arbetsplats där man gör väderprognoser. Hennes handledare Hiroshi visar henne de stora datorerna. – Vädret går inte att räkna ut exakt med en formel, säger han. Vi använder numeriska metoder. Datorn följer en algoritm och räknar fram närmevärden.",
-   "Hiroshi börjar med ett enkelt exempel: kvadratroten ur 2. Det exakta värdet har oändligt många decimaler. Han tar 1 som startvärde. Sedan räknar han ut medelvärdet av 1 och 2/1 och får 1,5. Han gör samma sak med 1,5 och får ungefär 1,4167. Efter tre iterationer får han 1,414216. Det rätta värdet är ungefär 1,414214. Närmevärdena konvergerar alltså snabbt mot √2.",
-   "– Men datorn kan inte spara alla decimaler, säger Hiroshi. Den måste avrunda, och då blir det små avrundningsfel. Om datorn räknar miljoner steg, kan felen växa. Därför kontrollerar vi alltid noggrannheten.",
-   "Sedan visar han intervallhalvering. – Det är som när barn ska gissa ett tal mellan 1 och 100, säger han. Man börjar i mitten och får höra ”högre” eller ”lägre”. Efter varje gissning är intervallet hälften så stort. På samma sätt kan datorn hitta lösningen till en ekvation. Det går mycket snabbare än att pröva ett tal i taget med en miniräknare.",
-   "Till sist får Elin se hur prognosen görs. Datorn simulerar luften över hela Europa och räknar fram hur vädret ändras, med en steglängd på några minuter. Med en kortare steglängd skulle väderprognosen bli bättre, men då skulle datorn inte bli klar i tid. – Vi måste alltid välja mellan tid och noggrannhet, säger Hiroshi."
+   "Ett komplext tal som 3 + 2i har två delar. Realdelen är 3 och imaginärdelen är 2. Man kan rita talet som en punkt i talplanet: tre steg åt höger och två steg uppåt. Konjugatet till 3 + 2i är 3 − 2i. Det ligger lika långt under tallinjen som talet ligger över.",
+   "Många ekvationer går inte att lösa med en formel. Då använder man en numerisk metod, där en dator räknar fram ett närmevärde i många små steg. Man börjar med ett startvärde, en gissning, och gör den bättre steg för steg. Varje sådant steg kallas en iteration.",
+   "En enkel metod är intervallhalvering. Om man vet att en lösning finns mellan 1 och 2, tittar man på mitten, 1,5, och behåller den halva där lösningen finns. Efter tio steg är intervallet mer än tusen gånger mindre.",
+   "När en dator räknar ut hur vädret eller en boll rör sig, räknar den i små steg i tiden. Med en kort steglängd blir svaret bättre, men det tar längre tid. Datorn sparar också bara ett visst antal decimaler, så det blir små avrundningsfel. Efter miljoner steg kan de bli stora.",
+   "Numeriska metoder används också för att hitta den bästa lösningen på ett problem. Man skriver det man vill göra så litet som möjligt, till exempel en kostnad, som en målfunktion. Sedan letar datorn efter de värden som ger det minsta värdet."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför använder man numeriska metoder för att räkna fram vädret?",
+    "focus": "detail",
+    "promptSv": "Vad är imaginärdelen i 3 + 2i?",
     "options": [
-     "Datorerna är gamla",
-     "Det är billigare att gissa",
-     "Formlerna är hemliga",
-     "Vädret går inte att räkna ut exakt med en formel"
+     "3",
+     "2",
+     "2i",
+     "−2"
     ],
-    "correctIndex": 3,
-    "explanationSv": "– Vädret går inte att räkna ut exakt med en formel, säger han. Vi använder numeriska metoder.",
-    "explanationJa": "{天気|てんき}は{公式|こうしき}で{厳密|げんみつ}に{計算|けいさん}できないからです。"
+    "correctIndex": 1,
+    "explanationSv": "Realdelen är 3 och imaginärdelen är 2.",
+    "explanationJa": "3 + 2i の{虚部|きょぶ}は2です。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vilket startvärde väljer Hiroshi för kvadratroten ur 2?",
+    "promptSv": "Vad är konjugatet till 3 + 2i?",
     "options": [
-     "2",
-     "1",
-     "1,5",
-     "0"
+     "3 − 2i",
+     "−3 + 2i",
+     "−3 − 2i",
+     "2 + 3i"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Han tar 1 som startvärde.",
-    "explanationJa": "{初期値|しょきち}は1です。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför blir det avrundningsfel i datorn?",
-    "options": [
-     "Hiroshi räknar fel",
-     "Datorn kan inte spara alla decimaler",
-     "Formeln är fel",
-     "Startvärdet är för litet"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "– Men datorn kan inte spara alla decimaler, säger Hiroshi. Den måste avrunda …",
-    "explanationJa": "コンピューターはすべての{桁|けた}を{保存|ほぞん}できないからです。"
+    "correctIndex": 0,
+    "explanationSv": "Konjugatet till 3 + 2i är 3 − 2i.",
+    "explanationJa": "3 + 2i の{共役複素数|きょうやくふくそすう}は 3 − 2i です。"
    },
    {
     "kind": "truefalse",
-    "id": "q4",
+    "id": "q3",
     "focus": "usage",
-    "statementSv": "Vid intervallhalvering blir intervallet hälften så stort efter varje gissning.",
+    "statementSv": "En numerisk metod ger oftast ett närmevärde.",
     "correct": true,
-    "explanationSv": "Efter varje gissning är intervallet hälften så stort.",
-    "explanationJa": "{毎回|まいかい}、{区間|くかん}は{半分|はんぶん}になります。"
+    "explanationSv": "Då använder man en numerisk metod, där en dator räknar fram ett närmevärde i många små steg.",
+    "explanationJa": "{数値的|すうちてき}な{方法|ほうほう}では、コンピューターが{近似値|きんじち}を{求|もと}めます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "detail",
+    "promptSv": "Var tittar man först om lösningen finns mellan 1 och 2?",
+    "options": [
+     "På 1",
+     "På 2",
+     "På 0",
+     "På 1,5"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Om man vet att en lösning finns mellan 1 och 2, tittar man på mitten, 1,5, och behåller den halva där lösningen finns.",
+    "explanationJa": "1と2の{真|ま}ん{中|なか}の1.5を{調|しら}べます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "En kortare steglängd skulle göra väderprognosen sämre.",
+    "statementSv": "En lång steglängd ger alltid det bästa svaret.",
     "correct": false,
-    "explanationSv": "Med en kortare steglängd skulle väderprognosen bli bättre, men då skulle datorn inte bli klar i tid.",
-    "explanationJa": "{刻|きざ}み{幅|はば}を{短|みじか}くすると{予報|よほう}はよくなりますが、{時間|じかん}がかかります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Herons metod x → (x + 2/x)/2 med startvärdet 1 ger 1,5; 1,41667 och 1,414216. √2 = 1,4142136 …",
-    "source": "Uträkning (Herons metod för kvadratrötter)",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Med intervallhalvering räcker sju gissningar för talen 1–100, eftersom 2⁷ = 128.",
-    "source": "Uträkning",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Väderprognoser räknas fram med numeriska modeller i korta tidssteg. Stegens längd skiljer sig mellan modeller, så ”några minuter” är en förenkling.",
-    "source": "SMHI, om numeriska prognosmodeller",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "explanationSv": "Med en kort steglängd blir svaret bättre, men det tar längre tid.",
+    "explanationJa": "{刻|きざ}み{幅|はば}が{短|みじか}いほうが{答|こた}えは{正確|せいかく}になります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att räkna ungefär och att räkna exakt.",
+  "scenarioSv": "Ni pratar om hur datorer räknar ut saker som är för svåra att räkna för hand.",
   "discussionPoints": [
-   "När räcker det att räkna ungefär, och när måste man räkna exakt?",
-   "Hur skulle du gissa ett tal mellan 1 och 1 000 så snabbt som möjligt?",
-   "Litar du på väderprognosen? Varför eller varför inte?",
-   "Har du varit med om att ett litet fel blev ett stort problem?"
+   "Vilka saker i samhället tror du att datorer räknar ut i små steg, som vädret?",
+   "Har du märkt ett avrundningsfel på en miniräknare eller i ett kalkylprogram?",
+   "Om du ska gissa ett tal mellan 1 och 100, hur gör du för att gissa så få gånger som möjligt?",
+   "Vad skulle din målfunktion vara om du planerade en resa?"
   ]
  },
  "standard": 2

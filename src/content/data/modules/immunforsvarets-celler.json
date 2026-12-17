@@ -1,7 +1,7 @@
 {
  "id": "m.immunforsvarets-celler",
- "contentVersion": 8,
- "updatedAt": "2026-12-03",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-17",
  "titleSv": "Immunförsvarets celler",
  "titleJa": "{免疫|めんえき}の{細胞|さいぼう}",
  "descriptionSv": "Lär dig hur immunförsvaret skyddar kroppen mot smitta. Du får veta vad de olika vita blodkropparna gör, varför ett sår blir rött och svullet och hur ett vaccin gör en immun.",
@@ -16,27 +16,11 @@
   "m.njurarnas-filtrering"
  ],
  "related": [],
- "recommendedOrder": 3557,
+ "recommendedOrder": 3510.6431,
  "words": [
   {
-   "senseId": "s.immunförsvar.1",
-   "active": true
-  },
-  {
-   "senseId": "s.vit-blodkropp.1",
-   "active": true
-  },
-  {
-   "senseId": "s.benmärg.1",
-   "active": true
-  },
-  {
-   "senseId": "s.lymfkörtel.1",
-   "active": true
-  },
-  {
    "senseId": "s.mjälte.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.inflammation.1",
@@ -51,50 +35,38 @@
    "active": true
   },
   {
-   "senseId": "s.feber.1",
-   "active": true
-  },
-  {
    "senseId": "s.ätcell.1",
    "active": true
   },
   {
    "senseId": "s.var-sår.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.antigen.1",
-   "active": false
-  },
-  {
-   "senseId": "s.antikropp.1",
    "active": true
   },
   {
    "senseId": "s.mördarcell.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.minnescell.1",
    "active": true
   },
   {
-   "senseId": "s.immun.1",
-   "active": true
-  },
-  {
-   "senseId": "s.vaccin.1",
+   "senseId": "s.cellandning.1",
    "active": true
   }
  ],
  "reading": {
   "titleSv": "Ett litet sår och en stor armé",
   "paragraphs": [
-   "Aiko skär sig i fingret när hon gör sallad. Hon tvättar såret och sätter på ett plåster. Hon vet inte att en stor armé redan är på väg. Det är immunförsvaret, kroppens försvar mot smitta.",
-   "Immunförsvarets viktigaste celler är de vita blodkropparna. De bildas i benmärgen och finns i blodet, i lymfkörtlarna och i mjälten. Snart får Aiko en inflammation runt såret. Fingret får en rodnad och en liten svullnad. Det är ett tecken på att försvaret arbetar.",
-   "Först kommer ätcellerna. De äter upp bakterierna som har kommit in i såret. Döda celler och bakterier blir till var. Om bakterierna sprider sig i kroppen kan man också få feber.",
-   "Andra vita blodkroppar känner igen bakteriernas antigen, ett slags namnskylt på ytan. De gör antikroppar som passar precis till antigenet. Om ett virus gömmer sig inne i kroppens egna celler kommer mördarcellerna och dödar de infekterade cellerna.",
-   "När allt är över stannar några minnesceller kvar. Om samma smitta kommer igen känner de igen den direkt, och man blir oftast inte sjuk. Då är man immun. Ett vaccin fungerar på samma sätt: kroppen får träffa ett ofarligt antigen och gör minnesceller utan att bli sjuk. Efter en vecka är Aikos finger helt läkt."
+   "Sara skär sig i fingret när hon gör sallad. Hon tvättar såret och sätter på ett plåster. Hon vet inte att en stor armé redan är på väg. Det är immunförsvaret, kroppens försvar mot smitta.",
+   "Immunförsvarets viktigaste celler är de vita blodkropparna. De bildas i benmärgen och finns i blodet, i lymfkörtlarna och i mjälten. Snart får Sara en inflammation runt såret. Fingret får en rodnad och en liten svullnad. Det är ett tecken på att försvaret arbetar: blodkärlen blir större, så att fler vita blodkroppar kommer fram.",
+   "Först kommer ätcellerna. De äter upp bakterierna som har kommit in i såret. Döda celler och bakterier blir till var. Allt detta arbete kostar energi. Precis som alla andra celler får de vita blodkropparna energi genom cellandning, när de använder syre för att få energi ur socker.",
+   "Andra vita blodkroppar känner igen bakteriernas antigen, ett slags namnskylt på ytan. De gör antikroppar som passar precis till antigenet, som en nyckel i ett lås. Om ett virus gömmer sig inne i kroppens egna celler kommer mördarcellerna och dödar de infekterade cellerna.",
+   "När allt är över stannar några minnesceller kvar. Om samma smitta kommer igen känner de igen den direkt, och man blir oftast inte sjuk. Då är man immun. Ett vaccin fungerar på samma sätt: kroppen får träffa ett ofarligt antigen och gör minnesceller utan att bli sjuk. Efter en vecka är Saras finger helt läkt."
   ],
   "questions": [
    {
@@ -110,7 +82,7 @@
     ],
     "correctIndex": 0,
     "explanationSv": "De bildas i benmärgen och finns i blodet, i lymfkörtlarna och i mjälten.",
-    "explanationJa": "{骨髄|こつずい}でつくられます。"
+    "explanationJa": "{白血球|はっけっきゅう}は{骨髄|こつずい}でつくられます。"
    },
    {
     "kind": "choice",
@@ -124,8 +96,8 @@
      "De dödar infekterade celler"
     ],
     "correctIndex": 1,
-    "explanationSv": "Först kommer ätcellerna. De äter upp bakterierna som har kommit in i såret.",
-    "explanationJa": "{細菌|さいきん}を{食|た}べます。"
+    "explanationSv": "De äter upp bakterierna som har kommit in i såret.",
+    "explanationJa": "{食細胞|しょくさいぼう}は、{傷|きず}に{入|はい}った{細菌|さいきん}を{食|た}べます。"
    },
    {
     "kind": "choice",
@@ -133,13 +105,13 @@
     "focus": "usage",
     "promptSv": "Varför blir fingret rött och svullet?",
     "options": [
-     "Aiko har fått ett vaccin",
+     "Sara har fått ett vaccin",
      "Minnescellerna har dött",
      "Det är en inflammation när försvaret arbetar",
      "Plåstret sitter för hårt"
     ],
     "correctIndex": 2,
-    "explanationSv": "Snart får Aiko en inflammation runt såret. ... Det är ett tecken på att försvaret arbetar.",
+    "explanationSv": "Snart får Sara en inflammation runt såret.",
     "explanationJa": "{免疫|めんえき}が{働|はたら}いて{炎症|えんしょう}が{起|お}きているからです。"
    },
    {
@@ -157,33 +129,33 @@
     "focus": "inference",
     "statementSv": "Ett vaccin gör att man blir sjuk för att få minnesceller.",
     "correct": false,
-    "explanationSv": "Kroppen får träffa ett ofarligt antigen och gör minnesceller utan att bli sjuk.",
-    "explanationJa": "ワクチンでは{病気|びょうき}にならずに{記憶細胞|きおくさいぼう}ができます。"
+    "explanationSv": "Ett vaccin fungerar på samma sätt: kroppen får träffa ett ofarligt antigen och gör minnesceller utan att bli sjuk.",
+    "explanationJa": "ワクチンでは、{病気|びょうき}にならずに{記憶細胞|きおくさいぼう}ができます。"
    }
   ],
   "factSources": [
    {
     "text": "Vita blodkroppar bildas i benmärgen och finns i blodet, lymfkörtlarna och mjälten.",
     "source": "Nationalencyklopedin, uppslaget ”vita blodkroppar”; 1177 Vårdguiden, ”Immunförsvaret”",
-    "checked": "2026-12-03",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    },
    {
     "text": "Vid en inflammation blir stället rött, varmt, svullet och ömt. Ätceller kommer tidigt, och var består av döda vita blodkroppar, bakterier och rester av vävnad.",
     "source": "Nationalencyklopedin, uppslagen ”inflammation” och ”var”",
-    "checked": "2026-12-03",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    },
    {
     "text": "Antikroppar binder till ett bestämt antigen. Mördarceller (cytotoxiska T-celler och NK-celler) dödar celler som är infekterade av virus och cancerceller.",
     "source": "Nationalencyklopedin, uppslaget ”immunförsvar”",
-    "checked": "2026-12-03",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    },
    {
-    "text": "Minnesceller ger ett snabbare försvar när man möter samma antigen igen, och vaccin bygger på detta. Den som har haft mässling blir i regel immun hela livet.",
-    "source": "Folkhälsomyndigheten, ”Mässling”; 1177 Vårdguiden, ”Vaccinationer”",
-    "checked": "2026-12-03",
+    "text": "Minnesceller ger ett snabbare försvar när man möter samma antigen igen, och vaccin bygger på detta.",
+    "source": "Folkhälsomyndigheten; 1177 Vårdguiden, ”Vaccinationer”",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    }
   ]

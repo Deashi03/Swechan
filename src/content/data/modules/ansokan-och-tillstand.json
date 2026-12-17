@@ -1,61 +1,37 @@
 {
  "id": "m.ansokan-och-tillstand",
- "contentVersion": 16,
- "updatedAt": "2026-12-13",
+ "contentVersion": 17,
+ "updatedAt": "2026-12-17",
  "titleSv": "Ansökan och tillstånd",
  "titleJa": "{申請|しんせい}と{許可|きょか}",
- "descriptionSv": "Lär dig hur du ansöker om ett tillstånd, vilka papper du kan behöva skicka med och vad som gäller när du har fått ja.",
- "descriptionJa": "{許可|きょか}の{申請|しんせい}のしかた、{一緒|いっしょ}に{送|おく}る{必要|ひつよう}のある{書類|しょるい}、{許可|きょか}が{出|で}たあとのルールを{学|まな}びます。",
+ "descriptionSv": "Lär dig förstå hur man söker ett tillstånd hos en myndighet, vad som händer med beslutet och vad du kan göra om du inte är nöjd.",
+ "descriptionJa": "{役所|やくしょ}に{許可|きょか}を{申請|しんせい}する{方法|ほうほう}、{決定|けってい}がどうなるか、そして{納得|なっとく}できないときに{何|なに}ができるかを{理解|りかい}できるようになります。",
  "categoryId": "R03-A02-T06",
  "tags": [
-  "juridik",
-  "förvaltning"
+  "samhälle",
+  "myndigheter"
  ],
- "level": "B2",
+ "level": "C1",
  "prerequisites": [
   "m.forvaltningsbeslut"
  ],
  "related": [],
- "recommendedOrder": 1452,
+ "recommendedOrder": 1400.6227,
  "words": [
   {
-   "senseId": "s.ansökan.1",
+   "senseId": "s.gynnande.1",
    "active": true
   },
   {
-   "senseId": "s.ansöka.1",
+   "senseId": "s.betungande.1",
    "active": true
-  },
-  {
-   "senseId": "s.sökande.1",
-   "active": false
   },
   {
    "senseId": "s.blankett.1",
    "active": true
   },
   {
-   "senseId": "s.fylla-i.1",
-   "active": true
-  },
-  {
-   "senseId": "s.bifoga.1",
-   "active": true
-  },
-  {
-   "senseId": "s.bilaga.1",
-   "active": false
-  },
-  {
    "senseId": "s.intyg.1",
-   "active": true
-  },
-  {
-   "senseId": "s.komplettera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.komplettering.1",
    "active": true
   },
   {
@@ -63,31 +39,7 @@
    "active": true
   },
   {
-   "senseId": "s.tillstånd.1",
-   "active": true
-  },
-  {
    "senseId": "s.tillståndspliktig.1",
-   "active": false
-  },
-  {
-   "senseId": "s.bevilja.1",
-   "active": true
-  },
-  {
-   "senseId": "s.villkor.1",
-   "active": true
-  },
-  {
-   "senseId": "s.giltig.1",
-   "active": true
-  },
-  {
-   "senseId": "s.giltighetstid.1",
-   "active": true
-  },
-  {
-   "senseId": "s.förlänga.1",
    "active": true
   },
   {
@@ -96,123 +48,99 @@
   },
   {
    "senseId": "s.dispens.1",
-   "active": false
+   "active": true
+  },
+  {
+   "senseId": "s.överklagandetid.1",
+   "active": true
+  },
+  {
+   "senseId": "s.andrahandsuthyrning.1",
+   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Matvagnen på torget",
+  "titleSv": "Att söka tillstånd",
   "paragraphs": [
-   "Hiro vill sälja japansk mat från en liten matvagn på torget. Torget är en allmän plats, och det är tillståndspliktigt att använda en sådan plats för att sälja saker. Hiro måste därför ansöka om tillstånd hos Polisen.",
-   "Han laddar ner en blankett på Polisens webbplats och fyller i den. Han bifogar en karta som visar var vagnen ska stå, och ett intyg om att vagnen är godkänd av kommunen. Sedan skickar han in sin ansökan och betalar ansökningsavgiften.",
-   "Två veckor senare får han ett brev. Polisen ber om en komplettering: den sökande måste också visa hur stor vagnen är. Hiro kompletterar med en ritning som en ny bilaga.",
-   "I maj beviljar Polisen ansökan. Tillståndet är giltigt i ett år, och det finns några villkor: vagnen måste vara borta från torget klockan 22, och det ska vara rent runt den. Om Hiro inte följer villkoren, kan Polisen återkalla tillståndet. När giltighetstiden är slut, kan han söka igen för att förlänga det.",
-   "Det finns ett problem till. Hiro måste köra in på gågatan för att komma till torget, och där får man inte köra bil. Han söker därför dispens hos kommunen och får lov att köra in före klockan tio på morgonen."
+   "Många saker i samhället är tillståndspliktiga. Det betyder att man inte får göra dem utan tillstånd från en myndighet. Det gäller till exempel att sälja mat på torget, att sälja alkohol eller att ordna en stor fest på en gata. Den som gör något tillståndspliktigt utan tillstånd kan få böter.",
+   "För att få ett tillstånd skickar man en ansökan. Ofta fyller man i en blankett, på papper eller på nätet. Ibland behöver man också skicka med ett intyg, till exempel från en arbetsgivare eller en läkare, som visar att det man skriver är sant. För många ansökningar måste man betala en ansökningsavgift. Man får oftast inte tillbaka den, inte ens om svaret blir nej.",
+   "Ibland vill man slippa följa en viss regel. Då kan man söka dispens, alltså ett undantag i just det fallet. En butiksägare kan till exempel få dispens för att köra in på en gågata tidigt på morgonen. Regeln gäller ändå för alla andra.",
+   "Juristerna skiljer mellan gynnande och betungande beslut. Ett gynnande beslut ger en person något bra, till exempel ett tillstånd. Ett betungande beslut ger en skyldighet eller tar något ifrån en, till exempel en avgift. Ett tillstånd kan också återkallas om man inte följer villkoren. Polisen kan till exempel återkalla ett tillstånd för en fest om arrangören bryter mot reglerna.",
+   "Den som inte är nöjd med ett beslut kan överklaga det. För de flesta beslut från myndigheter är överklagandetiden tre veckor från den dag man fick beslutet. Det gäller även i vardagen. Den som vill hyra ut sin lägenhet behöver tillstånd för andrahandsuthyrning från hyresvärden. Om hyresvärden säger nej kan man vända sig till hyresnämnden."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Varför måste Hiro söka tillstånd?",
+    "promptSv": "Hur lång är överklagandetiden för de flesta myndighetsbeslut?",
     "options": [
-     "Det är tillståndspliktigt att sälja saker på en allmän plats",
-     "Han har inget körkort",
-     "Han vill bo på torget",
-     "Han har ingen matvagn"
+     "Tre veckor",
+     "En vecka",
+     "Tre månader",
+     "Ett år"
     ],
     "correctIndex": 0,
-    "explanationSv": "… det är tillståndspliktigt att använda en sådan plats för att sälja saker.",
-    "explanationJa": "{公共|こうきょう}の{場所|ばしょ}で{物|もの}を{売|う}るには{許可|きょか}が{必要|ひつよう}だからです。"
+    "explanationSv": "För de flesta beslut från myndigheter är överklagandetiden tre veckor från den dag man fick beslutet.",
+    "explanationJa": "{役所|やくしょ}の{決定|けってい}の{多|おお}くは、{受|う}け{取|と}った{日|ひ}から{三週間|さんしゅうかん}が{不服申立期間|ふふくもうしたてきかん}です。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad bifogade Hiro till ansökan först?",
-    "options": [
-     "Ett foto av sin familj",
-     "En meny och ett pris",
-     "Ett pass och ett körkort",
-     "En karta och ett intyg"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Han bifogar en karta … och ett intyg om att vagnen är godkänd av kommunen.",
-    "explanationJa": "{地図|ちず}と{証明書|しょうめいしょ}を{添付|てんぷ}しました。"
+    "statementSv": "Man får alltid tillbaka ansökningsavgiften om man får avslag.",
+    "correct": false,
+    "explanationSv": "Man får oftast inte tillbaka den, inte ens om svaret blir nej.",
+    "explanationJa": "{却下|きゃっか}されても、{申請手数料|しんせいてすうりょう}はたいてい{返|かえ}ってきません。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad betyder det att Polisen ber om en komplettering?",
+    "promptSv": "En butiksägare får köra in på gågatan, fast det annars är förbjudet. Vad har han fått?",
     "options": [
-     "Att ansökan har fått avslag",
-     "Att något saknas i ansökan",
-     "Att Hiro måste betala mer",
-     "Att tillståndet är klart"
+     "Ett betungande beslut",
+     "En blankett",
+     "En överklagandetid",
+     "Dispens"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Polisen ber om en komplettering: den sökande måste också visa hur stor vagnen är.",
-    "explanationJa": "{申請|しんせい}に{足|た}りないものがあるという{意味|いみ}です。"
+    "correctIndex": 3,
+    "explanationSv": "En butiksägare kan till exempel få dispens för att köra in på en gågata tidigt på morgonen.",
+    "explanationJa": "ある{規則|きそく}に{従|したが}わなくてよいという{特別|とくべつ}な{許可|きょか}を「dispens」と{言|い}います。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Tillståndet gäller i två år.",
-    "correct": false,
-    "explanationSv": "Tillståndet är giltigt i ett år …",
-    "explanationJa": "{許可|きょか}の{有効期間|ゆうこうきかん}は{一年|いちねん}です。"
+    "focus": "inference",
+    "statementSv": "Ett beslut om att någon måste betala en avgift är ett betungande beslut.",
+    "correct": true,
+    "explanationSv": "Ett betungande beslut ger en skyldighet eller tar något ifrån en, till exempel en avgift.",
+    "explanationJa": "{不利益|ふりえき}な{決定|けってい}は、{手数料|てすうりょう}のように{義務|ぎむ}を{課|か}したり、{何|なに}かを{取|と}り{上|あ}げたりします。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Utan dispens skulle Hiro inte få köra in på gågatan.",
-    "correct": true,
-    "explanationSv": "… där får man inte köra bil. Han söker därför dispens …",
-    "explanationJa": "{特別許可|とくべつきょか}がなければ、{歩行者天国|ほこうしゃてんごく}に{車|くるま}で{入|はい}れません。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "En offentlig plats får inte utan tillstånd från Polismyndigheten användas på ett sätt som inte stämmer överens med det ändamål som platsen har upplåtits för, till exempel för försäljning (3 kap. 1–2 §§).",
-    "source": "Ordningslagen (1993:1617); Polisen, polisen.se",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Polismyndigheten tar ut en avgift för att pröva en ansökan om tillstånd att använda offentlig plats.",
-    "source": "Förordningen (1993:1632) om avgifter för prövning enligt ordningslagen m.m.",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "En ansökan ska innehålla de uppgifter som behövs, och om den är ofullständig ska myndigheten som huvudregel uppmana den sökande att komplettera den (19–20 §§).",
-    "source": "Förvaltningslagen (2017:900) 19–20 §§",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Den som startar en verksamhet med livsmedel, till exempel en matvagn, ska registrera den hos kontrollmyndigheten, som oftast är kommunen.",
-    "source": "Livsmedelsverket, livsmedelsverket.se",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Kommunen kan i ett särskilt fall medge undantag (dispens) från lokala trafikföreskrifter (13 kap. 3 §).",
-    "source": "Trafikförordningen (1998:1276)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "promptSv": "Varför kan det vara bra att skicka med ett intyg?",
+    "options": [
+     "Det visar att det man skriver är sant",
+     "Det gör ansökan gratis",
+     "Det förlänger överklagandetiden",
+     "Det ger alltid bifall"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Ibland behöver man också skicka med ett intyg, till exempel från en arbetsgivare eller en läkare, som visar att det man skriver är sant.",
+    "explanationJa": "{証明書|しょうめいしょ}は、{書|か}いた{内容|ないよう}が{本当|ほんとう}であることを{示|しめ}します。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att söka tillstånd och fylla i blanketter.",
+  "scenarioSv": "Ni pratar om ansökningar och tillstånd.",
   "discussionPoints": [
-   "Vilka ansökningar har du skickat till en myndighet?",
-   "Vad är svårast när man fyller i en blankett?",
-   "Har du någon gång fått en begäran om komplettering?",
-   "Vilka saker tycker du borde vara tillståndspliktiga?"
+   "Vilka tillstånd har du själv behövt söka, i Sverige eller i Japan?",
+   "Är det rätt att man måste betala en ansökningsavgift? Varför?",
+   "När tycker du att någon ska kunna få dispens från en regel?",
+   "Är det enklare att fylla i blanketter på papper eller på nätet?"
   ]
  },
  "standard": 2

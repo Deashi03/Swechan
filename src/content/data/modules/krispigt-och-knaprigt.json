@@ -1,21 +1,23 @@
 {
  "id": "m.krispigt-och-knaprigt",
- "contentVersion": 5,
- "updatedAt": "2026-11-28",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-17",
  "titleSv": "Krispigt och knaprigt",
- "titleJa": "パリパリ・カリカリ",
- "descriptionSv": "Ord för mat som är krispig, knaprig och frasig, och hur man gör den så.",
- "descriptionJa": "パリパリ・カリカリ・サクサクした{食|た}べ{物|もの}を{表|あらわ}す{言葉|ことば}と、その{作|つく}り{方|かた}。",
+ "titleJa": "パリパリとカリカリ",
+ "descriptionSv": "Lär dig beskriva hur mat känns och låter när man äter den, och säga när den har blivit mjuk och tråkig.",
+ "descriptionJa": "{食|た}べ{物|もの}を{食|た}べるときの{食感|しょっかん}や{音|おと}を{説明|せつめい}し、しけっておいしくなくなったときにそう{言|い}えるようになります。",
  "categoryId": "R01-A02-T04",
  "tags": [
-  "mat"
+  "vardag",
+  "mat",
+  "konsistens"
  ],
  "level": "B1",
  "prerequisites": [
-  "m.starka-och-milda-smaker"
+  "m.middag-med-tempura-och-mochi"
  ],
  "related": [],
- "recommendedOrder": 122,
+ "recommendedOrder": 5.616499999999999,
  "words": [
   {
    "senseId": "s.ljud.1",
@@ -35,7 +37,7 @@
   },
   {
    "senseId": "s.frasighet.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.kex.1",
@@ -43,7 +45,7 @@
   },
   {
    "senseId": "s.spröd.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.knapra.1",
@@ -51,116 +53,95 @@
   },
   {
    "senseId": "s.krasa.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.chips.1",
    "active": true
-  },
-  {
-   "senseId": "s.skorpa.1",
-   "active": false
-  },
-  {
-   "senseId": "s.krutong.1",
-   "active": false
-  },
-  {
-   "senseId": "s.panera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.fritera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.smula.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Ljudet av mat",
+  "titleSv": "Ljudet av god mat",
   "paragraphs": [
-   "Aiko säger att ljudet är en viktig del av smaken. ”Krispig mat smakar bättre när man hör den”, säger hon.",
-   "Hon och Erik gör ett test. Först äter de chips ur en ny påse. De är knapriga och krasar högt. Sedan äter de chips från en påse som har stått öppen i en vecka. ”Usch, de är mjuka!” säger Erik.",
-   "Till middag panerar Aiko fisk och steker den. Hon friterar också grönsaker som tempura. Allt blir frasigt och krispigt.",
-   "Erik gör en sallad med krutonger. Till efterrätt äter de en paj med frasig botten. Men pajen från i går har förlorat sin frasighet i kylskåpet.",
-   "På kvällen knaprar Erik på en morot framför tv:n. Aiko doppar en skorpa i teet. ”Det är en svensk vana”, säger Erik. Kexet som hon äter sedan är tunt och sprött.",
-   "Efter middagen är det smulor överallt på bordet. ”Det är priset för krispig mat”, skrattar Aiko."
+   "Det är fredag kväll hemma hos Aiko och Erik. Familjen sitter i soffan och tittar på film. På bordet står en stor skål med chips. Många familjer i Sverige äter chips och godis på fredagskvällen.",
+   "Leo tar en handfull chips. Det krasar högt när han tuggar. – Tyst, vi hör inte filmen! säger Mia. – Men det är ju ljudet som gör chips goda, svarar Leo. Erik skrattar. – Han har rätt. Krispig mat smakar bättre när man hör den.",
+   "Mia vill göra ett test. Hon hämtar en gammal påse som har stått öppen i en vecka. Chipsen i den är mjuka och låter inte alls. – Usch, säger Leo. Nu har de inga ljud kvar.",
+   "Aiko tar fram ett kex och lite ost. Kexet är tunt och sprött och går sönder direkt. Erik knaprar på rostade nötter, som är knapriga och salta.",
+   "Till sist kommer Aiko med en paj från i går. Den hade en frasig botten när den var ny, men i kylskåpet har den förlorat sin frasighet. – Vi värmer den i ugnen, säger hon. Efter tio minuter är den frasig igen, och alla vill ha en bit."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad tycker Aiko om ljudet av mat?",
+    "promptSv": "Vad står på bordet framför soffan?",
     "options": [
-     "Det är en viktig del av smaken.",
-     "Det är oviktigt.",
-     "Det är jobbigt.",
-     "Det är bara viktigt för barn."
+     "En paj",
+     "En stor skål med chips",
+     "Ett kex med ost",
+     "En skål med nötter"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Aiko säger att ljudet är en viktig del av smaken.",
-    "explanationJa": "{音|おと}は{味|あじ}の{大切|たいせつ}な{一部|いちぶ}だと{言|い}っています。"
+    "correctIndex": 1,
+    "explanationSv": "På bordet står en stor skål med chips.",
+    "explanationJa": "テーブルにはポテトチップスの{大|おお}きなボウルがあります。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför är de gamla chipsen dåliga?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att det ”krasar” när Leo tuggar?",
     "options": [
-     "Påsen har stått öppen, så de har blivit mjuka.",
-     "De är svarta.",
-     "De är för salta.",
-     "De är för hårda."
+     "Det smakar salt.",
+     "Det är mjukt.",
+     "Det låter högt.",
+     "Det är varmt."
     ],
-    "correctIndex": 0,
-    "explanationSv": "Påsen har stått öppen i en vecka, och chipsen har blivit mjuka.",
-    "explanationJa": "{袋|ふくろ}が1{週間|しゅうかん}{開|あ}いていたので、しけってしまいました。"
+    "correctIndex": 2,
+    "explanationSv": "Det krasar högt när han tuggar.",
+    "explanationJa": "「krasa」は、{固|かた}いものが{割|わ}れて{大|おお}きな{音|おと}がすることです。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "Aiko friterar grönsaker som tempura.",
-    "correct": true,
-    "explanationSv": "Hon friterar grönsaker som tempura.",
-    "explanationJa": "{野菜|やさい}を{天|てん}ぷらにして{揚|あ}げます。"
+    "statementSv": "Chipsen i den gamla påsen är fortfarande krispiga.",
+    "correct": false,
+    "explanationSv": "Chipsen i den är mjuka och låter inte alls.",
+    "explanationJa": "{古|ふる}い{袋|ふくろ}のポテトチップスはやわらかく、{音|おと}がしません。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "usage",
-    "promptSv": "Pajen har ”förlorat sin frasighet”. Hur är den nu?",
+    "focus": "inference",
+    "promptSv": "Varför värmer Aiko pajen i ugnen?",
     "options": [
-     "Den är mer frasig.",
-     "Den är borta.",
-     "Den är inte frasig längre.",
-     "Den har blivit varm."
+     "Så att den blir mjuk.",
+     "Så att den blir frasig igen.",
+     "Den är frusen.",
+     "Leo vill ha den varm."
     ],
-    "correctIndex": 2,
-    "explanationSv": "Pajen är inte frasig längre efter en natt i kylskåpet.",
-    "explanationJa": "パイはもうサクサクしていません。"
+    "correctIndex": 1,
+    "explanationSv": "Den hade en frasig botten när den var ny, men i kylskåpet har den förlorat sin frasighet.",
+    "explanationJa": "{冷蔵庫|れいぞうこ}でサクサク{感|かん}がなくなったので、オーブンで{温|あたた}めてまたサクサクにします。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Krispig mat gör ofta smulor.",
+    "statementSv": "Erik håller med Leo om ljudet.",
     "correct": true,
-    "explanationSv": "Det är smulor överallt efter middagen, och Aiko säger att det är priset för krispig mat.",
-    "explanationJa": "パリパリした{食|た}べ{物|もの}はくずがたくさん{出|で}ます。"
+    "explanationSv": "– Han har rätt.",
+    "explanationJa": "エリックは「{彼|かれ}の{言|い}うとおりだ」と{言|い}っているので、レオに{賛成|さんせい}しています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om konsistens och ljud i mat: krispigt, knaprigt och frasigt, friterad mat som tempura, och vad du helst äter.",
+  "scenarioSv": "Ni pratar om mat som är krispig, knaprig eller frasig.",
   "discussionPoints": [
    "Vilken krispig mat tycker du bäst om?",
-   "Hur gör man tempura frasig?",
-   "Doppar man något i kaffe eller te i Japan?",
-   "Är ljudet viktigt när du äter?"
+   "Äter du något särskilt på fredagskvällen?",
+   "Finns det japanska ord för hur mat låter när man äter den? Ge exempel.",
+   "Vad gör du med bröd eller kex som har blivit mjukt?"
   ]
  },
  "standard": 2

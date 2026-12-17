@@ -1,7 +1,7 @@
 {
  "id": "m.svampens-byggnad",
- "contentVersion": 13,
- "updatedAt": "2026-12-13",
+ "contentVersion": 14,
+ "updatedAt": "2026-12-17",
  "titleSv": "Svampens byggnad",
  "titleJa": "きのこの{体|からだ}のつくり",
  "descriptionSv": "Lär dig vad de olika delarna av en svamp heter och vilka kännetecken man tittar på när man vill ta reda på vilken svamp man har hittat.",
@@ -13,10 +13,10 @@
  ],
  "level": "B1",
  "prerequisites": [
-  "m.giftsvampar"
+  "m.svampodling"
  ],
  "related": [],
- "recommendedOrder": 2833,
+ "recommendedOrder": 2800.7088,
  "words": [
   {
    "senseId": "s.fruktkropp.1",
@@ -36,14 +36,10 @@
   },
   {
    "senseId": "s.skivling.1",
-   "active": false
-  },
-  {
-   "senseId": "s.rör.2",
    "active": true
   },
   {
-   "senseId": "s.tagg.1",
+   "senseId": "s.rör.2",
    "active": true
   },
   {
@@ -59,27 +55,7 @@
    "active": true
   },
   {
-   "senseId": "s.trattformad.1",
-   "active": true
-  },
-  {
-   "senseId": "s.slemmig.1",
-   "active": true
-  },
-  {
    "senseId": "s.mjölksaft.1",
-   "active": false
-  },
-  {
-   "senseId": "s.genomskärning.1",
-   "active": false
-  },
-  {
-   "senseId": "s.blåna.1",
-   "active": false
-  },
-  {
-   "senseId": "s.kännetecken.1",
    "active": true
   }
  ],
@@ -90,7 +66,7 @@
    "Först tittar de på hatten. Hos unga svampar är hatten ofta välvd, men kantarellen är trattformad. Vissa svampar har en slemmig hatt när det har regnat.",
    "Sedan vänder de på svampen och tittar på hattens undersida. En skivling har tunna lameller där. En sopp har i stället rör, som ser ut som små hål. Och den bleka taggsvampen har små taggar.",
    "På foten kan det sitta en ring. Längst ner på foten har många flugsvampar en strumpa. – Därför ska man alltid ta upp hela svampen, säger läraren. Annars ser man inte strumpan.",
-   "Till sist skär läraren en sopp i genomskärning. Efter några sekunder börjar köttet blåna. Hanna bryter en riska, och vit mjölksaft kommer ut. – Nu förstår jag varför man måste titta så noga, säger hon."
+   "Till sist skär läraren en sopp mitt itu. Efter några sekunder börjar köttet blåna. Hanna bryter en riska, och vit mjölksaft kommer ut. – Nu förstår jag varför man måste titta så noga, säger hon."
   ],
   "questions": [
    {
@@ -126,7 +102,7 @@
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför ska man ta upp hela svampen?",
     "options": [
      "För att se om den har en strumpa",
@@ -141,7 +117,7 @@
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
+    "focus": "usage",
     "statementSv": "Kantarellens hatt är välvd som en boll.",
     "correct": false,
     "explanationSv": "Hos unga svampar är hatten ofta välvd, men kantarellen är trattformad.",
@@ -161,19 +137,19 @@
    {
     "text": "Skivlingar har lameller under hatten, soppar har rör och taggsvampar har taggar.",
     "source": "Nationalencyklopedin, ”svampar”",
-    "checked": "2026-12-03",
+    "checked": "2026-12-17",
     "recheck": "aldrig"
    },
    {
     "text": "Flugsvampar (Amanita) har ofta ring och strumpa (volva) på foten; strumpan sitter ofta dold i marken.",
     "source": "Nationalencyklopedin, ”flugsvampar”; Giftinformationscentralen, ”Svampar – giftiga och ätliga” (broschyr)",
-    "checked": "2026-12-03",
+    "checked": "2026-12-17",
     "recheck": "aldrig"
    },
    {
     "text": "Flera soppar blånar när köttet skärs eller trycks; riskor (Lactarius) avger mjölksaft.",
     "source": "Nationalencyklopedin, ”soppar”, ”riskor”",
-    "checked": "2026-12-03",
+    "checked": "2026-12-17",
     "recheck": "aldrig"
    }
   ]

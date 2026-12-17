@@ -1,25 +1,34 @@
 {
  "id": "m.resonans",
- "contentVersion": 12,
- "updatedAt": "2026-12-13",
- "titleSv": "Resonans",
- "titleJa": "{共振|きょうしん}と{共鳴|きょうめい}",
- "descriptionSv": "Lär dig vad resonans är och varför små knuffar i rätt takt kan ge stora svängningar. Du ser hur det fungerar i en gunga, ett piano och en tvättmaskin, och varför man måste tänka på resonans när man bygger broar.",
- "descriptionJa": "{共振|きょうしん}とは{何|なに}か、ちょうどよいリズムの{小|ちい}さな{力|ちから}が{大|おお}きな{揺|ゆ}れを{生|う}む{理由|りゆう}を{学|まな}びます。ブランコ、ピアノ、{洗濯機|せんたくき}でのしくみと、{橋|はし}を{造|つく}るときに{共振|きょうしん}を{考|かんが}えなければならない{理由|りゆう}がわかります。",
+ "contentVersion": 13,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Ljud och resonans",
+ "titleJa": "{音|おと}と{共振|きょうしん}",
+ "descriptionSv": "Lär dig förklara vad egenfrekvens och resonans är, hur resonans kan göra ett ljud starkare och varför man ibland vill stoppa svängningar.",
+ "descriptionJa": "{固有振動数|こゆうしんどうすう}と{共振|きょうしん}とは{何|なに}か、{共振|きょうしん}で{音|おと}がどう{大|おお}きくなるか、そしてなぜ{振動|しんどう}を{止|と}めたい{場合|ばあい}があるのかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A03-T02",
  "tags": [
+  "natur",
   "fysik",
-  "vågor",
   "ljud"
  ],
- "level": "B2",
- "prerequisites": [
-  "m.ljudets-utbredning",
-  "m.algoritmisk-komplexitet"
- ],
+ "level": "C1",
+ "prerequisites": [],
  "related": [],
- "recommendedOrder": 3325,
+ "recommendedOrder": 3310.5017,
  "words": [
+  {
+   "senseId": "s.ultraljud.2",
+   "active": true
+  },
+  {
+   "senseId": "s.infraljud.1",
+   "active": true
+  },
+  {
+   "senseId": "s.ljudisolering.1",
+   "active": true
+  },
   {
    "senseId": "s.egenfrekvens.1",
    "active": true
@@ -42,151 +51,95 @@
   },
   {
    "senseId": "s.resonanslåda.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.sträng-noun.1",
    "active": true
-  },
-  {
-   "senseId": "s.stämma.2",
-   "active": true
-  },
-  {
-   "senseId": "s.stående-våg.1",
-   "active": false
-  },
-  {
-   "senseId": "s.nod.2",
-   "active": false
-  },
-  {
-   "senseId": "s.buk.2",
-   "active": false
-  },
-  {
-   "senseId": "s.vinglas.1",
-   "active": true
-  },
-  {
-   "senseId": "s.spricka-verb.1",
-   "active": true
-  },
-  {
-   "senseId": "s.tvättmaskin.1",
-   "active": true
-  },
-  {
-   "senseId": "s.hängbro.1",
-   "active": true
-  },
-  {
-   "senseId": "s.rasa.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "När små knuffar blir stora",
+  "titleSv": "Svängningar som växer",
   "paragraphs": [
-   "Det är lördag, och Takeshi vill gunga. Hans pappa Hiroshi knuffar bara lite, men han gör det i takt med gungan, precis när den vänder. Snart åker Takeshi riktigt högt. – Det här kallas resonans, säger Hiroshi. Gungan har en egenfrekvens, och små knuffar i samma takt förstärker svängningen.",
-   "På eftermiddagen kommer en man för att stämma deras gamla piano. Han slår på en stämgaffel och ställer den på en resonanslåda. Ljudet blir mycket starkare. Sedan spänner han varje sträng lite mer eller lite mindre, tills den låter exakt rätt.",
-   "– Om man knäpper på en sträng bildas en stående våg, förklarar han. Vid noderna står strängen helt still, och vid bukarna svänger den mest. Han berättar också att en skicklig sångare kan få ett vinglas att spricka, om hon sjunger precis på glasets egenfrekvens.",
-   "På kvällen centrifugerar tvättmaskinen. Vid ett visst varvtal börjar den skaka kraftigt och flytta sig på golvet, men sedan blir den lugn igen. – Resonans igen, skrattar Hiroshi.",
-   "Resonans kan också vara farligt. Därför brukar soldater inte gå i takt över en hängbro. År 1831 rasade en hängbro i England när soldater marscherade i takt över den. I dag bygger man broar så att de inte svänger med för mycket."
+   "Ljud är svängningar som går genom luften. Antalet svängningar per sekund kallas frekvens. Människor hör ljud från ungefär 20 till 20 000 hertz. Ljud med högre frekvens kallas ultraljud, och ljud med lägre frekvens kallas infraljud. Hundar kan höra ultraljud, och stora valar använder infraljud.",
+   "Allt som kan svänga har en egenfrekvens, alltså en takt som det helst svänger i. Det gäller en gunga, en bro och en sträng i ett piano. En stämgaffel är gjord för att svänga med en enda bestämd frekvens, ofta 440 hertz.",
+   "Om något får små knuffar i samma takt som sin egenfrekvens, blir svängningen större och större. Det kallas resonans. Ett barn på en gunga kommer högre och högre om man knuffar i rätt ögonblick. Om man slår på en stämgaffel kan en annan stämgaffel med samma frekvens börja låta av sig själv.",
+   "Resonans kan förstärka ljud. En stämgaffel ensam hörs nästan inte. Men om man ställer den på en resonanslåda av trä, svänger lådan med och sätter mer luft i rörelse. Då hör alla i rummet tonen.",
+   "Resonans kan också vara farligt. Därför går soldater inte i takt över en bro. I hus vill man i stället stoppa ljud. Med god ljudisolering i väggar och golv hör man inte grannarna. Tunga och tjocka material fungerar bäst, eftersom de inte börjar svänga så lätt."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför åker Takeshi högt fast pappa bara knuffar lite?",
+    "focus": "detail",
+    "promptSv": "Vad kallas ljud med så låg frekvens att människor inte hör det?",
     "options": [
-     "Han knuffar mycket hårt",
-     "Det blåser mycket",
-     "Gungan är ny",
-     "Han knuffar i takt med gungan"
+     "Ultraljud",
+     "Resonans",
+     "Infraljud",
+     "Egenfrekvens"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Hans pappa Hiroshi knuffar bara lite, men han gör det i takt med gungan, precis när den vänder.",
-    "explanationJa": "ブランコのリズムに{合|あ}わせて{押|お}しているからです。"
+    "correctIndex": 2,
+    "explanationSv": "Ljud med högre frekvens kallas ultraljud, och ljud med lägre frekvens kallas infraljud.",
+    "explanationJa": "{人|ひと}に{聞|き}こえないほど{低|ひく}い{音|おと}は「infraljud（{超低周波音|ちょうていしゅうはおん}）」です。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad händer när mannen ställer stämgaffeln på resonanslådan?",
-    "options": [
-     "Ljudet försvinner",
-     "Ljudet blir mycket starkare",
-     "Stämgaffeln går sönder",
-     "Pianot börjar spela"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Han slår på en stämgaffel och ställer den på en resonanslåda. Ljudet blir mycket starkare.",
-    "explanationJa": "{共鳴箱|きょうめいばこ}に{立|た}てると、{音|おと}がずっと{大|おお}きくなります。"
+    "statementSv": "En stämgaffel låter starkare när den står på en resonanslåda.",
+    "correct": true,
+    "explanationSv": "Men om man ställer den på en resonanslåda av trä, svänger lådan med och sätter mer luft i rörelse.",
+    "explanationJa": "{共鳴箱|きょうめいばこ}がいっしょに{振動|しんどう}して、より{多|おお}くの{空気|くうき}を{動|うご}かすからです。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "usage",
-    "promptSv": "Var svänger strängen mest?",
+    "focus": "inference",
+    "promptSv": "Varför kommer barnet på gungan högre och högre?",
     "options": [
-     "Vid noderna",
-     "Vid ändarna",
-     "Ingenstans",
-     "Vid bukarna"
+     "Man knuffar i samma takt som gungans egenfrekvens",
+     "Gungan blir lättare",
+     "Barnet blir tyngre",
+     "Gungan har en resonanslåda"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Vid noderna står strängen helt still, och vid bukarna svänger den mest.",
-    "explanationJa": "{弦|げん}は{腹|はら}でいちばん{大|おお}きく{振動|しんどう}します。"
+    "correctIndex": 0,
+    "explanationSv": "Om något får små knuffar i samma takt som sin egenfrekvens, blir svängningen större och större.",
+    "explanationJa": "ぶらんこの{固有振動数|こゆうしんどうすう}と{同|おな}じリズムで{押|お}すので、{共振|きょうしん}が{起|お}こり、{揺|ゆ}れが{大|おお}きくなります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Tvättmaskinen skakade vid alla varvtal.",
-    "correct": false,
-    "explanationSv": "Vid ett visst varvtal börjar den skaka kraftigt … men sedan blir den lugn igen.",
-    "explanationJa": "ある{回転数|かいてんすう}のときだけ{激|はげ}しく{揺|ゆ}れました。"
+    "focus": "usage",
+    "promptSv": "Vilket uttryck betyder att alla rör sig samtidigt efter samma rytm?",
+    "options": [
+     "I rörelse",
+     "Av sig själv",
+     "I rätt ögonblick",
+     "I takt"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Därför går soldater inte i takt över en bro.",
+    "explanationJa": "「i takt」は、{全員|ぜんいん}が{同|おな}じリズムで{同時|どうじ}に{動|うご}くことです。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Soldater brukar undvika att gå i takt över hängbroar.",
-    "correct": true,
-    "explanationSv": "Därför brukar soldater inte gå i takt över en hängbro.",
-    "explanationJa": "{共振|きょうしん}が{危険|きけん}なので、{歩調|ほちょう}を{合|あ}わせないようにします。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Broughton Suspension Bridge i Salford i England rasade år 1831 när soldater marscherade i takt över den. Sedan dess bryter soldater takten på broar.",
-    "source": "Encyclopædia Britannica, ”Broughton Suspension Bridge”; Nationalencyklopedin, uppslaget ”resonans”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Ett vinglas kan spricka av en ton på glasets egenfrekvens, om ljudet är tillräckligt starkt.",
-    "source": "Nationalencyklopedin, uppslaget ”resonans”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Tonen A med frekvensen 440 Hz är standardton för stämning, och stämgafflar med 440 Hz är vanliga.",
-    "source": "ISO 16 (standardton för stämning); Nationalencyklopedin, uppslaget ”stämgaffel”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "statementSv": "Lätta och tunna väggar ger den bästa ljudisoleringen.",
+    "correct": false,
+    "explanationSv": "Tunga och tjocka material fungerar bäst, eftersom de inte börjar svänga så lätt.",
+    "explanationJa": "{防音|ぼうおん}には、{重|おも}くて{厚|あつ}い{材料|ざいりょう}がいちばん{効果的|こうかてき}です。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om resonans i vardagen och i musik.",
+  "scenarioSv": "Ni pratar om ljud, svängningar och resonans i vardagen.",
   "discussionPoints": [
-   "Hur får man en gunga att åka högt utan att knuffa hårt?",
-   "Har du sett en tvättmaskin, en bil eller en buss skaka vid en viss fart?",
-   "Tror du att man verkligen kan sjunga sönder ett glas?",
-   "Varför är det viktigt att tänka på resonans när man bygger broar?"
+   "Har du hört något börja skaka eller låta av sig själv, till exempel ett fönster när en lastbil kör förbi?",
+   "Hur bra är ljudisoleringen där du bor?",
+   "Spelar du något instrument med strängar? Hur ändrar man tonen?",
+   "Varför tror du att det är farligt om en bro börjar svänga mycket?"
   ]
  },
  "standard": 2

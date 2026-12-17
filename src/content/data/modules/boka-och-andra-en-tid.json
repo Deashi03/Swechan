@@ -1,21 +1,23 @@
 {
  "id": "m.boka-och-andra-en-tid",
- "contentVersion": 6,
- "updatedAt": "2026-12-12",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-17",
  "titleSv": "Boka och ändra en tid",
- "titleJa": "{時間|じかん}の{予約|よやく}と{変更|へんこう}",
- "descriptionSv": "Lär dig boka, ändra och bekräfta en tid i telefon, till exempel hos tandläkaren.",
- "descriptionJa": "{歯医者|はいしゃ}などで、{電話|でんわ}で{予約|よやく}を{取|と}ったり、{変更|へんこう}したり、{確認|かくにん}したりできるようになります。",
+ "titleJa": "{予約|よやく}をする・{変更|へんこう}する",
+ "descriptionSv": "Lär dig boka om en tid i telefon: förklara varför, ge ditt bokningsnummer och komma överens om en ny tid.",
+ "descriptionJa": "{電話|でんわ}で{予約|よやく}を{変更|へんこう}できるようになります。{理由|りゆう}を{説明|せつめい}し、{予約番号|よやくばんごう}を{伝|つた}え、{新|あたら}しい{時間|じかん}を{決|き}めます。",
  "categoryId": "R01-A04-T01",
  "tags": [
-  "tid"
+  "vardag",
+  "tid",
+  "telefon"
  ],
  "level": "B1",
  "prerequisites": [
-  "m.tidsfrister-och-deadlines"
+  "m.lagga-sig-och-somna-pa-kvallen"
  ],
  "related": [],
- "recommendedOrder": 407,
+ "recommendedOrder": 400.5151,
  "words": [
   {
    "senseId": "s.tandläkare.1",
@@ -23,18 +25,6 @@
   },
   {
    "senseId": "s.tidsbokning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.telefontid.1",
-   "active": false
-  },
-  {
-   "senseId": "s.ledig-tid.1",
-   "active": true
-  },
-  {
-   "senseId": "s.sms.1",
    "active": true
   },
   {
@@ -50,117 +40,115 @@
    "active": true
   },
   {
-   "senseId": "s.alternativ.1",
-   "active": true
-  },
-  {
-   "senseId": "s.boka-om.1",
-   "active": true
-  },
-  {
    "senseId": "s.ombokning.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.bokningsnummer.1",
-   "active": false
-  },
-  {
-   "senseId": "s.bekräfta.1",
    "active": true
   },
   {
-   "senseId": "s.bekräftelse.1",
+   "senseId": "s.analog.1",
    "active": true
   },
   {
-   "senseId": "s.återkomma.1",
-   "active": false
+   "senseId": "s.digital.1",
+   "active": true
+  },
+  {
+   "senseId": "s.ostskiva.1",
+   "active": true
   }
  ],
  "reading": {
   "titleSv": "En ny tid hos tandläkaren",
   "paragraphs": [
-   "Aiko har en tid hos tandläkaren på onsdag, men då har hon ett viktigt möte. Hon måste boka om tiden.",
-   "Telefontiden är mellan åtta och tio. Hon ringer klockan åtta, men det är upptaget. Till slut kommer hon fram.",
-   "”Har ni någon ledig tid nästa vecka?” frågar hon. ”Tyvärr är vi fullbokade nästa vecka. Tidigast om två veckor”, säger kvinnan i telefonen. ”Jag kan föreslå två alternativ: tisdag klockan nio eller torsdag klockan tre.”",
-   "”Jag återkommer”, säger Aiko. Hon kollar sin kalender och ringer igen. ”Torsdag passar bra.”",
-   "”Har du ditt bokningsnummer?” Aiko läser upp det. ”Kan du bekräfta tiden?” ”Ja, torsdag klockan tre. Ombokningen är klar. Du får en bekräftelse på sms.”",
-   "Nästa gång ska hon använda tidsbokningen på nätet. ”Det går snabbare”, säger Erik."
+   "Det är tisdag morgon. Hiroshi sitter vid köksbordet och äter en smörgås med två ostskivor. På väggen hänger en gammal analog klocka, men han tittar på den digitala klockan i mobilen. Den är tio i åtta.",
+   "Han ser ett sms: ”Påminnelse: Du har en tid hos tandläkaren på torsdag klockan 10.00.” Men på torsdag har han ett viktigt möte på jobbet. Han måste boka om.",
+   "Han ringer tandläkarens tidsbokning. – Hej, jag behöver en ombokning, säger han. – Har du ditt bokningsnummer? frågar kvinnan. Hiroshi läser upp numret från meddelandet.",
+   "– Tyvärr är vi fullbokade resten av veckan, säger hon. Tidigast kan du komma på måndag. Kan jag föreslå måndag klockan åtta?",
+   "– Klockan åtta passar bra, säger Hiroshi. Då hinner jag till jobbet efteråt. – Bra. Ombokningen är gratis, eftersom du ringer mer än en dag innan.",
+   "Hiroshi skriver in den nya tiden i mobilen. Sedan tittar han på den gamla klockan på väggen igen och springer till bussen."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför måste Aiko boka om tiden?",
+    "focus": "detail",
+    "promptSv": "Vad äter Hiroshi till frukost?",
     "options": [
-     "Hon är sjuk.",
-     "Tandläkaren är sjuk.",
-     "Hon ska resa.",
-     "Hon har ett viktigt möte."
+     "Fil med flingor",
+     "En smörgås med två ostskivor",
+     "Rostat bröd med sylt",
+     "Ingenting"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Då har hon ett viktigt möte.",
-    "explanationJa": "{大事|だいじ}な{会議|かいぎ}があるからです。"
+    "correctIndex": 1,
+    "explanationSv": "Hiroshi sitter vid köksbordet och äter en smörgås med två ostskivor.",
+    "explanationJa": "ヒロシはスライスチーズを2{枚|まい}のせたパンを{食|た}べています。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "När är telefontiden?",
+    "focus": "inference",
+    "promptSv": "Varför måste Hiroshi boka om?",
     "options": [
-     "Mellan nio och tolv",
-     "Hela dagen",
-     "Mellan åtta och tio",
-     "På kvällen"
+     "Han är sjuk.",
+     "Tandläkaren är fullbokad.",
+     "Han har glömt tiden.",
+     "Han har ett viktigt möte på torsdag."
     ],
-    "correctIndex": 2,
-    "explanationSv": "Telefontiden är mellan åtta och tio.",
-    "explanationJa": "8{時|じ}から10{時|じ}です。"
+    "correctIndex": 3,
+    "explanationSv": "Men på torsdag har han ett viktigt möte på jobbet.",
+    "explanationJa": "{木曜日|もくようび}に{仕事|しごと}で{大切|たいせつ}な{会議|かいぎ}があるからです。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "Tandläkaren har lediga tider nästa vecka.",
-    "correct": false,
-    "explanationSv": "”Tyvärr är vi fullbokade nästa vecka.”",
-    "explanationJa": "{来週|らいしゅう}はいっぱいです。"
+    "promptSv": "Vad frågar kvinnan efter?",
+    "options": [
+     "Hans adress",
+     "Hans ålder",
+     "Hans bokningsnummer",
+     "Hans mejl"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "– Har du ditt bokningsnummer? frågar kvinnan.",
+    "explanationJa": "{受付|うけつけ}の{女性|じょせい}は{予約番号|よやくばんごう}を{尋|たず}ねます。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vilket alternativ väljer Aiko?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att Hiroshi kan komma tidigast på måndag?",
     "options": [
-     "Tisdag klockan nio",
-     "Onsdag",
-     "Torsdag klockan tre",
-     "Om en månad"
+     "Han måste komma före måndag.",
+     "Han kan inte komma före måndag.",
+     "Han kan komma när han vill.",
+     "Han kan komma på söndag."
     ],
-    "correctIndex": 2,
-    "explanationSv": "”Torsdag passar bra.”",
-    "explanationJa": "{木曜日|もくようび}の3{時|じ}です。"
+    "correctIndex": 1,
+    "explanationSv": "Tidigast kan du komma på måndag.",
+    "explanationJa": "「tidigast」は「{早|はや}くても」という{意味|いみ}で、{月曜日|げつようび}より{前|まえ}には{行|い}けません。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Erik tycker att det är lättare att boka på nätet.",
-    "correct": true,
-    "explanationSv": "”Det går snabbare”, säger Erik.",
-    "explanationJa": "ネットのほうが{早|はや}いと{言|い}っています。"
+    "focus": "detail",
+    "statementSv": "Hiroshi måste betala för ombokningen.",
+    "correct": false,
+    "explanationSv": "Ombokningen är gratis, eftersom du ringer mer än en dag innan.",
+    "explanationJa": "{前日|ぜんじつ}より{前|まえ}に{電話|でんわ}したので、{予約変更|よやくへんこう}は{無料|むりょう}です。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att boka och ändra tider hos tandläkare, frisör och andra, i Sverige och i Japan.",
+  "scenarioSv": "Ni pratar om att boka och ändra tider, till exempel hos tandläkaren.",
   "discussionPoints": [
-   "Hur brukar du boka tider: på nätet eller per telefon?",
-   "Har du behövt boka om en tid?",
-   "Får du bekräftelse på sms eller mejl?",
-   "Är det lätt att få en tid hos tandläkaren där du bor?"
+   "Bokar du tider på nätet eller per telefon?",
+   "Har du behövt boka om en tid? Varför?",
+   "Har du en analog eller en digital klocka hemma?",
+   "Hur ofta går man till tandläkaren i Japan?"
   ]
  },
  "standard": 2

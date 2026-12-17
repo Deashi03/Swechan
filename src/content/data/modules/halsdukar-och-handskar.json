@@ -1,21 +1,21 @@
 {
  "id": "m.halsdukar-och-handskar",
- "contentVersion": 4,
- "updatedAt": "2026-11-28",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-17",
  "titleSv": "Halsdukar och handskar",
  "titleJa": "マフラーと{手袋|てぶくろ}",
- "descriptionSv": "Lär dig vad du har runt halsen och på händerna när det är kallt, och vad du gör när du har tappat bort något.",
- "descriptionJa": "{寒|さむ}いときに{首|くび}や{手|て}に{身|み}につけるものの{名前|なまえ}と、{何|なに}かをなくしたときにどうするかを{学|まな}びます。",
+ "descriptionSv": "Lär dig berätta vad du har runt halsen och på händerna när det är kallt, och vad du gör när du har tappat bort något.",
+ "descriptionJa": "{寒|さむ}いときに{首|くび}や{手|て}に{何|なに}を{身|み}につけるか、そして{何|なに}かをなくしたときにどうするかを{話|はな}せるようになります。",
  "categoryId": "R01-A03-T02",
  "tags": [
   "kläder"
  ],
- "level": "A2",
+ "level": "B1",
  "prerequisites": [
-  "m.mossor-och-hattar"
+  "m.nagelvard-och-rakning"
  ],
  "related": [],
- "recommendedOrder": 311,
+ "recommendedOrder": 300.7205,
  "words": [
   {
    "senseId": "s.halsduk.1",
@@ -23,7 +23,7 @@
   },
   {
    "senseId": "s.halsvärmare.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.sjal.1",
@@ -34,15 +34,7 @@
    "active": true
   },
   {
-   "senseId": "s.varv.1",
-   "active": true
-  },
-  {
    "senseId": "s.frusen.1",
-   "active": true
-  },
-  {
-   "senseId": "s.linda.1",
    "active": true
   },
   {
@@ -59,22 +51,10 @@
   },
   {
    "senseId": "s.lovikkavante.1",
-   "active": false
-  },
-  {
-   "senseId": "s.muff.1",
-   "active": false
-  },
-  {
-   "senseId": "s.pulsvärmare.1",
-   "active": false
-  },
-  {
-   "senseId": "s.borttappad.1",
    "active": true
   },
   {
-   "senseId": "s.hittegods.1",
+   "senseId": "s.muff.1",
    "active": true
   }
  ],
@@ -83,7 +63,7 @@
   "paragraphs": [
    "Det är januari och tjugo grader kallt. Innan Leo går till skolan lindar Aiko en tjock halsduk två varv runt hans hals. ”Jag vill inte komma hem frusen”, säger Leo.",
    "Leo har tumvantar, men han vill ha fingervantar som Mia. ”Med fingervantar kan jag använda mobilen”, säger Mia.",
-   "Erik har lovikkavantar från norra Sverige. ”De är de varmaste vantarna i världen”, säger han. Farfar Lars har en halsvärmare i stället för halsduk.",
+   "Erik har lovikkavantar från norra Sverige. ”De är de varmaste vantarna i världen”, säger han. Farfar har en halsvärmare i stället för halsduk.",
    "Aiko har en tunn sjal på jobbet och en röd scarf när hon går ut. När hon skriver på datorn ute har hon pulsvärmare.",
    "På eftermiddagen kommer Leo hem med bara en vante. ”Var är den andra?” frågar Aiko. Leo vet inte.",
    "Nästa dag går de till hittegodset på skolan. Där finns en stor låda med borttappade vantar. ”Här är den!” säger Leo. Farmor skrattar: ”När jag var liten hade vi muff. Den tappade man aldrig.”"
@@ -92,22 +72,22 @@
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "detail",
-    "promptSv": "Hur kallt är det?",
+    "focus": "usage",
+    "promptSv": "Vad menar Leo när han inte vill komma hem frusen?",
     "options": [
-     "Tjugo grader kallt",
-     "Tio grader varmt",
-     "Noll grader",
-     "Fem grader kallt"
+     "Han vill inte frysa mycket när han kommer hem.",
+     "Han vill inte komma hem för sent.",
+     "Han vill inte ha snö på sig.",
+     "Han vill inte tappa vantarna."
     ],
     "correctIndex": 0,
-    "explanationSv": "Det är januari och tjugo grader kallt.",
-    "explanationJa": "マイナス20{度|ど}です。"
+    "explanationSv": "”Jag vill inte komma hem frusen”, säger Leo.",
+    "explanationJa": "「frusen」は{寒|さむ}さで{体|からだ}が{冷|ひ}えきった{状態|じょうたい}です。マイナス20{度|ど}なので、レオは{凍|こご}えて{帰|かえ}りたくないと{言|い}っています。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
+    "focus": "detail",
     "promptSv": "Varför vill Mia ha fingervantar?",
     "options": [
      "De är varmare.",
@@ -116,8 +96,8 @@
      "Leo har sådana."
     ],
     "correctIndex": 2,
-    "explanationSv": "”Med fingervantar kan jag använda mobilen.”",
-    "explanationJa": "{携帯|けいたい}が{使|つか}えるからです。"
+    "explanationSv": "”Med fingervantar kan jag använda mobilen”, säger Mia.",
+    "explanationJa": "{指|ゆび}が{分|わ}かれた{手袋|てぶくろ}なら、はめたまま{携帯|けいたい}が{使|つか}えるからです。"
    },
    {
     "kind": "truefalse",
@@ -126,7 +106,7 @@
     "statementSv": "Erik tycker att lovikkavantar är mycket varma.",
     "correct": true,
     "explanationSv": "”De är de varmaste vantarna i världen”, säger han.",
-    "explanationJa": "{世界一暖|せかいいちあたた}かいと{言|い}っています。"
+    "explanationJa": "エリックは、ロビッカ{手袋|てぶくろ}は{世界一暖|せかいいちあたた}かい{手袋|てぶくろ}だと{言|い}っています。"
    },
    {
     "kind": "choice",
@@ -141,7 +121,7 @@
     ],
     "correctIndex": 1,
     "explanationSv": "Nästa dag går de till hittegodset på skolan.",
-    "explanationJa": "{学校|がっこう}の{落|お}とし{物|もの}{入|い}れで{見|み}つけます。"
+    "explanationJa": "{次|つぎ}の{日|ひ}、{学校|がっこう}の{落|お}とし{物|もの}コーナーに{行|い}って、{手袋|てぶくろ}を{見|み}つけます。"
    },
    {
     "kind": "truefalse",
@@ -150,7 +130,7 @@
     "statementSv": "Farmor tycker att en muff var praktisk.",
     "correct": true,
     "explanationSv": "”Den tappade man aldrig.”",
-    "explanationJa": "なくさないと{言|い}っています。"
+    "explanationJa": "おばあさんは、マフならなくすことはなかったと{言|い}っています。"
    }
   ],
   "factSources": [

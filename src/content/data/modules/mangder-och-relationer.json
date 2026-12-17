@@ -1,23 +1,27 @@
 {
  "id": "m.mangder-och-relationer",
- "contentVersion": 13,
- "updatedAt": "2026-12-13",
+ "contentVersion": 14,
+ "updatedAt": "2026-12-17",
  "titleSv": "Mängder och relationer",
  "titleJa": "{集合|しゅうごう}と{関係|かんけい}",
- "descriptionSv": "Lär dig hur man skriver mängder med klammerparenteser, hur man hittar snittet, unionen och komplementet av två mängder och vad relationer och ordnade par är.",
- "descriptionJa": "{集合|しゅうごう}を{波|なみ}かっこで{書|か}く{方法|ほうほう}、{二|ふた}つの{集合|しゅうごう}の{共通部分|きょうつうぶぶん}・{和集合|わしゅうごう}・{補集合|ほしゅうごう}の{求|もと}め{方|かた}、そして{関係|かんけい}と{順序対|じゅんじょつい}とは{何|なに}かを{学|まな}びます。",
+ "descriptionSv": "Lär dig beskriva grupper som mängder, räkna ut vad två mängder har gemensamt och vad de har tillsammans, och förklara vad en relation mellan element är.",
+ "descriptionJa": "グループを{集合|しゅうごう}として{表|あらわ}し、2つの{集合|しゅうごう}の{共通部分|きょうつうぶぶん}や{和集合|わしゅうごう}を{求|もと}め、{要素|ようそ}どうしの{関係|かんけい}とは{何|なに}かを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A02-T05",
  "tags": [
   "matematik",
-  "diskret matematik"
+  "logik"
  ],
- "level": "B2",
+ "level": "C1",
  "prerequisites": [
   "m.vantevarde-och-varians"
  ],
  "related": [],
- "recommendedOrder": 3251,
+ "recommendedOrder": 3210.5117,
  "words": [
+  {
+   "senseId": "s.standardavvikelse.1",
+   "active": true
+  },
   {
    "senseId": "s.mängd.1",
    "active": true
@@ -32,26 +36,10 @@
   },
   {
    "senseId": "s.klammerparentes.1",
-   "active": false
-  },
-  {
-   "senseId": "s.ändlig.1",
-   "active": true
-  },
-  {
-   "senseId": "s.oändlig.1",
    "active": true
   },
   {
    "senseId": "s.delmängd.1",
-   "active": true
-  },
-  {
-   "senseId": "s.överlappa.1",
-   "active": true
-  },
-  {
-   "senseId": "s.gemensam.1",
    "active": true
   },
   {
@@ -67,118 +55,92 @@
    "active": true
   },
   {
-   "senseId": "s.sortera.1",
-   "active": false
-  },
-  {
-   "senseId": "s.kategori.1",
-   "active": false
-  },
-  {
    "senseId": "s.relation.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ordnat-par.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Kaffe, te eller både och?",
+  "titleSv": "Grupper i matematiken",
   "paragraphs": [
-   "På en kurs i diskret matematik börjar läraren Lena med en enkel fråga: vem i gruppen tycker om kaffe, och vem tycker om te? Hon skriver namnen på tavlan och sätter klammerparenteser runt dem: K = {Aiko, Erik, Sara} och T = {Erik, Jonas}. – Varje namn är ett element i en mängd, säger hon. Vi kan räkna upp elementen, eller beskriva dem med en regel.",
-   "Sedan ritar Lena två cirklar som överlappar varandra. Erik hamnar i mitten, eftersom han hör till båda mängderna. – Det som är gemensamt för K och T kallas snittet, förklarar hon. Snittet är {Erik}. Unionen är alla som tycker om kaffe eller te, alltså {Aiko, Erik, Sara, Jonas}.",
-   "– Om hela gruppen är de här fyra personerna, vad är då komplementet till K? frågar Lena. Aiko svarar att det är de som inte tycker om kaffe, alltså Jonas. En mängd som ligger helt inuti en annan mängd är en delmängd. {Erik} är till exempel en delmängd av K.",
-   "Mängderna på tavlan är ändliga, eftersom de har ett bestämt antal element. Mängden av alla heltal är däremot oändlig. – Matematiker sorterar saker i mängder, ungefär som en butik sorterar varor i olika kategorier, säger Lena.",
-   "Till sist pratar de om relationer. En relation kopplar ihop element två och två, till exempel ”är äldre än”. Ett ordnat par skrivs med vanliga parenteser, och där spelar ordningen roll: (Aiko, Erik) betyder inte samma sak som (Erik, Aiko)."
+   "Inom statistik beskriver man ofta en grupp med ett medelvärde och en standardavvikelse. Om studenterna i en grupp i genomsnitt är 172 centimeter långa och standardavvikelsen är 7 centimeter, ligger de flesta mellan 165 och 179 centimeter. Men först måste man veta exakt vilka som hör till gruppen. Då behöver man mängder.",
+   "En mängd är en samling saker som man räknar som en helhet. Sakerna kallas element. Man kan räkna upp elementen inom klammerparenteser: {Ali, Elsa, Nils}. Ordningen spelar ingen roll, och varje element räknas bara en gång.",
+   "Anta att A är de studenter på en kurs som dricker kaffe, och B de som dricker te. Eftersom alla i A går på kursen, är A en delmängd av mängden av alla studenter på kursen. Snittet av A och B är de som dricker både kaffe och te. Unionen av A och B är alla som dricker minst en av dem.",
+   "Komplementet till A är de studenter på kursen som inte dricker kaffe. Man måste alltså alltid veta vilken helhet man talar om.",
+   "Mellan elementen kan det också finnas en relation, en regel som säger vilka som hör ihop två och två. ”Är äldre än” är en relation mellan människor, och ”är mindre än” är en relation mellan tal."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför hamnar Erik i mitten av de två cirklarna?",
+    "focus": "detail",
+    "promptSv": "Mellan vilka längder ligger de flesta studenterna i gruppen?",
     "options": [
-     "Han tycker inte om kaffe",
-     "Han är läraren",
-     "Han kom sist till kursen",
-     "Han hör till båda mängderna"
+     "170 och 174 centimeter",
+     "158 och 186 centimeter",
+     "172 och 179 centimeter",
+     "165 och 179 centimeter"
     ],
     "correctIndex": 3,
-    "explanationSv": "Erik hamnar i mitten, eftersom han hör till båda mängderna.",
-    "explanationJa": "{両方|りょうほう}の{集合|しゅうごう}に{入|はい}っているからです。"
+    "explanationSv": "Om studenterna i en grupp i genomsnitt är 172 centimeter långa och standardavvikelsen är 7 centimeter, ligger de flesta mellan 165 och 179 centimeter.",
+    "explanationJa": "{平均|へいきん}172センチ、{標準偏差|ひょうじゅんへんさ}7センチなら、ほとんどの{人|ひと}は165〜179センチです。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "usage",
-    "promptSv": "Vad är snittet av K och T?",
-    "options": [
-     "{Erik}",
-     "{Aiko, Erik, Sara, Jonas}",
-     "{Jonas}",
-     "{Aiko, Sara}"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Snittet är {Erik}.",
-    "explanationJa": "{共通部分|きょうつうぶぶん}は｛Erik｝です。"
+    "focus": "detail",
+    "statementSv": "I en mängd spelar ordningen mellan elementen roll.",
+    "correct": false,
+    "explanationSv": "Ordningen spelar ingen roll, och varje element räknas bara en gång.",
+    "explanationJa": "{集合|しゅうごう}では{要素|ようそ}の{順番|じゅんばん}は{関係|かんけい}ありません。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vilka tecken sätter Lena runt namnen?",
+    "focus": "usage",
+    "promptSv": "Vad kallas de studenter som dricker både kaffe och te?",
     "options": [
-     "Vanliga parenteser",
-     "Hakparenteser",
-     "Klammerparenteser",
-     "Citattecken"
+     "Unionen av A och B",
+     "Komplementet till A",
+     "En relation",
+     "Snittet av A och B"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Hon skriver namnen på tavlan och sätter klammerparenteser runt dem.",
-    "explanationJa": "{波|なみ}かっこを{使|つか}います。"
+    "correctIndex": 3,
+    "explanationSv": "Snittet av A och B är de som dricker både kaffe och te.",
+    "explanationJa": "コーヒーも{紅茶|こうちゃ}も{飲|の}む{学生|がくせい}は、AとBの{共通部分|きょうつうぶぶん}です。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Mängden av alla heltal är ändlig.",
-    "correct": false,
-    "explanationSv": "Mängden av alla heltal är däremot oändlig.",
-    "explanationJa": "すべての{整数|せいすう}の{集合|しゅうごう}は{無限|むげん}です。"
+    "promptSv": "Vilka studenter finns i komplementet till A?",
+    "options": [
+     "De som inte dricker kaffe",
+     "De som dricker kaffe",
+     "De som dricker te",
+     "Alla studenter på kursen"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Komplementet till A är de studenter på kursen som inte dricker kaffe.",
+    "explanationJa": "Aの{補集合|ほしゅうごう}は、コーヒーを{飲|の}まない{学生|がくせい}です。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "(Aiko, Erik) och (Erik, Aiko) är samma ordnade par.",
-    "correct": false,
-    "explanationSv": "… där spelar ordningen roll: (Aiko, Erik) betyder inte samma sak som (Erik, Aiko).",
-    "explanationJa": "{順序対|じゅんじょつい}では{順番|じゅんばん}が{大切|たいせつ}なので、{別|べつ}の{組|くみ}です。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "En mängd skrivs med klammerparenteser, och ordningen mellan elementen spelar ingen roll. I ett ordnat par (a, b) spelar ordningen roll.",
-    "source": "Nationalencyklopedin, uppslagen ”mängd” och ”ordnat par”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Mängden av alla heltal är oändlig.",
-    "source": "Nationalencyklopedin, uppslaget ”mängd”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "statementSv": "”Är mindre än” är ett exempel på en relation.",
+    "correct": true,
+    "explanationSv": "”Är äldre än” är en relation mellan människor, och ”är mindre än” är en relation mellan tal.",
+    "explanationJa": "「〜より{小|ちい}さい」は{数|かず}どうしの{関係|かんけい}です。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur man delar in saker i grupper och mängder i vardagen.",
+  "scenarioSv": "Ni pratar om grupper och mängder i vardagen.",
   "discussionPoints": [
-   "Vilka mängder hör du själv till, till exempel på jobbet eller i familjen?",
-   "Vad har du gemensamt med en vän, och vad är olika?",
-   "Hur sorterar du saker hemma, till exempel kläder eller böcker?",
-   "Kan du komma på en relation mellan människor där ordningen spelar roll?"
+   "Vilka mängder tillhör du, till exempel i skolan, på jobbet eller på fritiden?",
+   "Vad är snittet av dina intressen och en väns intressen?",
+   "Kan du räkna upp fem saker som är element i mängden ”svensk mat”?",
+   "Vilka relationer mellan människor finns det i en familj?"
   ]
  },
  "standard": 2

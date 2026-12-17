@@ -1,19 +1,21 @@
 {
  "id": "m.farger-och-inredningsstilar",
- "contentVersion": 5,
- "updatedAt": "2026-12-13",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-17",
  "titleSv": "Färger och inredningsstilar",
  "titleJa": "{色|いろ}とインテリアスタイル",
- "descriptionSv": "Lär dig beskriva färger, mönster och olika sätt att inreda, och säga vilken stil du tycker om.",
- "descriptionJa": "{色|いろ}や{柄|がら}、いろいろなインテリアの{形|かたち}を{説明|せつめい}し、どんなスタイルが{好|す}きかを{言|い}えるようになります。",
+ "descriptionSv": "Lär dig beskriva färger, mönster, möbler och olika sätt att inreda, och säga vilken stil du tycker om.",
+ "descriptionJa": "{色|いろ}や{柄|がら}、{家具|かぐ}、いろいろなインテリアの{形|かたち}を{説明|せつめい}し、どんなスタイルが{好|す}きかを{言|い}えるようになります。",
  "categoryId": "R01-A01-T02",
  "tags": [
   "hemmet"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.redskap-for-matlagning"
+ ],
  "related": [],
- "recommendedOrder": 213,
+ "recommendedOrder": 200.6069,
  "words": [
   {
    "senseId": "s.inredning.1",
@@ -24,16 +26,12 @@
    "active": true
   },
   {
-   "senseId": "s.skandinavisk.1",
+   "senseId": "s.minimalistisk.1",
    "active": true
   },
   {
-   "senseId": "s.minimalistisk.1",
-   "active": false
-  },
-  {
    "senseId": "s.lantlig.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.tapet.1",
@@ -45,46 +43,30 @@
   },
   {
    "senseId": "s.enfärgad.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.mönstrad.1",
    "active": true
   },
   {
-   "senseId": "s.randig.1",
+   "senseId": "s.vinglig.1",
    "active": true
   },
   {
-   "senseId": "s.rutig.1",
+   "senseId": "s.utdragbar.1",
    "active": true
-  },
-  {
-   "senseId": "s.beige.1",
-   "active": true
-  },
-  {
-   "senseId": "s.turkos.1",
-   "active": false
-  },
-  {
-   "senseId": "s.lila.1",
-   "active": true
-  },
-  {
-   "senseId": "s.pastell.1",
-   "active": false
   }
  ],
  "reading": {
   "titleSv": "Vilken stil?",
   "paragraphs": [
-   "Nu ska Aiko och Erik bestämma inredningen. De har olika smak.",
-   "Erik gillar skandinavisk inredningsstil: vita väggar, ljust trä och enfärgade möbler i grått och beige. Aiko tycker också om det, men hon vill ha lite mer färg.",
-   "”I Japan är många minimalistiska”, säger hon. ”Men jag tycker om färg.” Hon vill tapetsera sovrummet med en mönstrad tapet med blommor.",
-   "Till köket vill Erik ha en lantlig stil med gamla möbler. Aiko lägger en rutig duk på bordet och en randig matta på golvet.",
-   "Barnrummet målar de i pastell, och badrummet blir turkost. Eriks syster säger att den lila soffan är för mycket. ”Den är ju fin!” säger Aiko.",
-   "Till slut blir det en blandning av stilar. ”Det viktigaste är att det känns som vårt hem”, säger Erik."
+   "Aiko och Erik ska göra om inredningen hemma. De har olika smak.",
+   "Erik gillar skandinavisk inredningsstil: vita väggar, ljust trä och enfärgade möbler i grått och vitt. Aiko tycker också om det, men hon vill ha lite mer färg.",
+   "– Många i Japan har det minimalistiskt hemma, säger hon. Men jag tycker om färg. Hon vill tapetsera sovrummet med en mönstrad tapet med blommor.",
+   "Till köket vill Erik ha en lantlig stil med gamla möbler i trä. På en loppis hittar de ett gammalt köksbord. Men det är vingligt, så Erik måste laga ett ben först.",
+   "Till vardagsrummet köper de ett nytt matbord. Det är utdragbart, så att åtta personer får plats när de har gäster.",
+   "Till slut blir det en blandning av stilar. – Det viktigaste är att det känns som vårt hem, säger Erik."
   ],
   "questions": [
    {
@@ -93,14 +75,14 @@
     "focus": "detail",
     "promptSv": "Vilken inredningsstil gillar Erik?",
     "options": [
-     "Lantlig överallt",
-     "Skandinavisk",
      "Japansk",
+     "Skandinavisk",
+     "Lantlig överallt",
      "Minimalistisk"
     ],
     "correctIndex": 1,
-    "explanationSv": "Erik gillar skandinavisk inredningsstil.",
-    "explanationJa": "エリックは{北欧|ほくおう}スタイルが{好|す}きです。"
+    "explanationSv": "Erik gillar skandinavisk inredningsstil: vita väggar, ljust trä och enfärgade möbler i grått och vitt.",
+    "explanationJa": "エリックは{北欧|ほくおう}のインテリアスタイルが{好|す}きです。"
    },
    {
     "kind": "choice",
@@ -111,44 +93,44 @@
      "Måla det vitt",
      "Tapetsera med en mönstrad tapet",
      "Ha det minimalistiskt",
-     "Ha en lila soffa där"
+     "Ställa matbordet där"
     ],
     "correctIndex": 1,
     "explanationSv": "Hon vill tapetsera sovrummet med en mönstrad tapet med blommor.",
-    "explanationJa": "{花柄|はながら}の{壁紙|かべがみ}を{貼|は}りたいと{思|おも}っています。"
+    "explanationJa": "アイコは{寝室|しんしつ}に{花柄|はながら}の{壁紙|かべがみ}を{貼|は}りたいと{思|おも}っています。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "Badrummet blir turkost.",
-    "correct": true,
-    "explanationSv": "Texten säger att badrummet blir turkost.",
-    "explanationJa": "バスルームはターコイズブルーになります。"
+    "statementSv": "Köksbordet från loppisen står stadigt.",
+    "correct": false,
+    "explanationSv": "Men det är vingligt, så Erik måste laga ett ben först.",
+    "explanationJa": "のみの{市|いち}で{買|か}ったテーブルはぐらぐらするので、エリックが{脚|あし}を{直|なお}します。"
    },
    {
     "kind": "choice",
     "id": "q4",
     "focus": "usage",
-    "promptSv": "Erik vill ha ”enfärgade” möbler. Hur ser de ut?",
+    "promptSv": "Varför är det bra att matbordet är utdragbart?",
     "options": [
-     "De har ränder.",
-     "De har många färger.",
-     "De är rutiga.",
-     "De har bara en färg och inget mönster."
+     "Det har bara en färg.",
+     "Det är gammalt och lantligt.",
+     "Man kan göra det längre när det kommer gäster.",
+     "Det står inte stadigt."
     ],
-    "correctIndex": 3,
-    "explanationSv": "Enfärgad betyder med bara en färg och utan mönster.",
-    "explanationJa": "enfärgad は{無地|むじ}という{意味|いみ}です。"
+    "correctIndex": 2,
+    "explanationSv": "Det är utdragbart, så att åtta personer får plats när de har gäster.",
+    "explanationJa": "{伸長式|しんちょうしき}のテーブルは、お{客|きゃく}さんが{来|く}たときに{長|なが}くできます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Aiko och Erik väljer bara en stil i hela huset.",
+    "statementSv": "Aiko och Erik väljer bara en stil i hela hemmet.",
     "correct": false,
-    "explanationSv": "Det blir en blandning av stilar.",
-    "explanationJa": "いろいろなスタイルの{組|く}み{合|あ}わせになりました。"
+    "explanationSv": "Till slut blir det en blandning av stilar.",
+    "explanationJa": "{結局|けっきょく}、いろいろなスタイルを{組|く}み{合|あ}わせることになりました。"
    }
   ]
  },
@@ -158,7 +140,7 @@
    "Vilken inredningsstil gillar du?",
    "Varför tror du att skandinavisk stil är populär i Japan?",
    "Vilka färger har du på väggarna hemma?",
-   "Tycker du om mönster eller enfärgat?"
+   "Tycker du om mönstrade eller enfärgade saker?"
   ]
  },
  "standard": 2

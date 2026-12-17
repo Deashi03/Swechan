@@ -1,10 +1,10 @@
 {
  "id": "m.skridskoakning",
- "contentVersion": 4,
- "updatedAt": "2026-12-03",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-17",
  "titleSv": "Skridskoåkning",
  "titleJa": "スケート",
- "descriptionSv": "Att tala om skridskoåkning, från isbanan i parken till långfärd på sjöar: vilken is som är bra att åka på, hur man kontrollerar att isen håller, vilken säkerhetsutrustning man behöver och vad man gör om någon går igenom isen.",
+ "descriptionSv": "Lär dig tala om skridskoåkning, från isbanan i parken till långfärd på sjöar: vilken is som är bra att åka på, hur man kontrollerar att isen håller, vilken säkerhetsutrustning man behöver och vad man gör om någon går igenom isen.",
  "descriptionJa": "スケートについて{話|はな}せるようになります。{公園|こうえん}のリンクから{湖|みずうみ}での{長距離|ちょうきょり}スケートまで、{滑|すべ}るのによい{氷|こおり}、{氷|こおり}がもつかの{確|たし}かめ{方|かた}、{必要|ひつよう}な{安全|あんぜん}{用具|ようぐ}、そして{誰|だれ}かが{氷|こおり}を{踏|ふ}み{抜|ぬ}いたときにすることを{学|まな}びます。",
  "categoryId": "R08-A04-T05",
  "tags": [
@@ -17,7 +17,7 @@
   "m.konstakning"
  ],
  "related": [],
- "recommendedOrder": 4656,
+ "recommendedOrder": 4610.6071,
  "words": [
   {
    "senseId": "s.åka-skridskor.1",
@@ -28,14 +28,6 @@
    "active": true
   },
   {
-   "senseId": "s.skridsko.1",
-   "active": true
-  },
-  {
-   "senseId": "s.slipa.1",
-   "active": false
-  },
-  {
    "senseId": "s.isbana.1",
    "active": true
   },
@@ -44,19 +36,11 @@
    "active": true
   },
   {
-   "senseId": "s.frysa.2",
+   "senseId": "s.svartis.1",
    "active": true
   },
   {
-   "senseId": "s.svartis.1",
-   "active": false
-  },
-  {
    "senseId": "s.bärig.1",
-   "active": false
-  },
-  {
-   "senseId": "s.spricka.1",
    "active": true
   },
   {
@@ -74,14 +58,6 @@
   {
    "senseId": "s.isdubb.1",
    "active": true
-  },
-  {
-   "senseId": "s.kastlina.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ombyte.1",
-   "active": true
   }
  ],
  "reading": {
@@ -89,9 +65,9 @@
   "paragraphs": [
    "Kenji har åkt skridskor på isbanan i parken hela vintern. Nu vill han prova långfärdsskridskor. – Skridskoåkning på en sjö är något helt annat, säger Lars. En lördag i januari följer han med Lars och några andra ut på en stor sjö utanför Västerås. Sjön frös för en vecka sedan, och det har inte snöat.",
    "På morgonen ligger svartisen blank och mörk. Men innan de går ut frågar Lars: – Är isen bärig? Svenska Livräddningssällskapet säger att isen bör vara minst tio centimeter tjock. Lars borrar små hål på flera ställen och mäter. Isen är tolv centimeter överallt.",
-   "Alla har isdubbar runt halsen och en ryggsäck med ombyte i en vattentät påse. Lars åker först och slår med ispiken hela tiden. Där en bäck rinner ut ser de en öppen vak. – Där strömmar vattnet, och då blir isen tunnare, säger Lars. De åker runt den med god marginal.",
+   "Alla har isdubbar runt halsen och en ryggsäck med extra kläder i en vattentät påse. Lars åker först och slår med ispiken hela tiden. På ett ställe där vattnet strömmar ser de en öppen vak. – Där är isen tunnare, säger Lars. De åker runt den med god marginal.",
    "Efter två timmar hör Kenji ett högt ljud, och en lång spricka går genom isen framför honom. Han blir rädd. Lars stannar och slår med ispiken i isen framför sig. De åker vidare försiktigt, och ingen går igenom isen den dagen.",
-   "Vid lunch sitter de på en ö och dricker varm choklad. Lars visar kastlinan i ryggsäcken. – Man ska aldrig åka ensam, och alla ska ha ispik, isdubbar och kastlina, säger han. – Om någon går igenom isen ska man ringa 112 och kasta linan. Gå inte själv ut till vaken. På kvällen har Kenji åkt nästan fyra mil. Han måste slipa skridskorna, men han är glad."
+   "Vid lunch sitter de på en ö och dricker varm choklad. Lars visar kastlinan i ryggsäcken. – Man ska aldrig åka ensam, och alla ska ha ispik, isdubbar och kastlina, säger han. – Om någon går igenom isen ska man ringa 112 och kasta kastlinan. Gå inte själv ut till vaken. På kvällen har Kenji åkt nästan fyra mil. Han måste slipa skridskorna, men han är glad."
   ],
   "questions": [
    {
@@ -112,17 +88,17 @@
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför håller de avstånd till vaken?",
+    "focus": "inference",
+    "promptSv": "Varför åker de runt vaken?",
     "options": [
+     "Där är isen tunnare",
      "Där är det för mycket snö",
      "Där fiskar någon",
-     "Där strömmar vattnet och isen blir tunnare",
      "Där är isen för hård"
     ],
-    "correctIndex": 2,
-    "explanationSv": "– Där strömmar vattnet, och då blir isen tunnare, säger Lars.",
-    "explanationJa": "{水|みず}が{流|なが}れていて{氷|こおり}が{薄|うす}くなるからです。"
+    "correctIndex": 0,
+    "explanationSv": "– Där är isen tunnare, säger Lars.",
+    "explanationJa": "{水|みず}が{流|なが}れている{所|ところ}は{氷|こおり}が{薄|うす}いからです。"
    },
    {
     "kind": "choice",
@@ -133,7 +109,7 @@
      "En kastlina",
      "En ispik",
      "Isdubbar",
-     "Ett ombyte"
+     "Extra kläder"
     ],
     "correctIndex": 2,
     "explanationSv": "Alla har isdubbar runt halsen …",

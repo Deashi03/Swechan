@@ -1,42 +1,29 @@
 {
  "id": "m.kommunikation-mellan-djur",
- "contentVersion": 7,
- "updatedAt": "2026-12-03",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-17",
  "titleSv": "Kommunikation mellan djur",
- "titleJa": "{動物|どうぶつ}どうしのコミュニケーション",
- "descriptionSv": "Du lär dig hur djur kommunicerar med läten, lukt och kroppsspråk och kan tolka vanliga signaler hos hundar, katter, vargar, fåglar, bin och fladdermöss.",
- "descriptionJa": "{動物|どうぶつ}が{鳴|な}き{声|ごえ}、におい、ボディーランゲージでどのようにコミュニケーションをとるかを{学|まな}び、{犬|いぬ}、{猫|ねこ}、オオカミ、{鳥|とり}、ミツバチ、コウモリのよくある{合図|あいず}を{読|よ}み{取|と}れるようになります。",
+ "titleJa": "{動物|どうぶつ}のコミュニケーション",
+ "descriptionSv": "Lär dig beskriva hur djur kommunicerar med ljud, kroppsspråk och lukt, och tolka vanliga signaler från hundar, vargar och katter.",
+ "descriptionJa": "{動物|どうぶつ}が{声|こえ}や{体|からだ}の{動|うご}き、においでどのようにコミュニケーションをとるかを{説明|せつめい}し、{犬|いぬ}やオオカミ、ネコのよくあるサインを{読|よ}み{取|と}れるようになります。",
  "categoryId": "R05-A03-T06",
  "tags": [
-  "natur",
-  "djur",
-  "beteende"
+  "biologi",
+  "djur"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
-  "m.migration-och-vandring"
+  "m.sociala-flockar"
  ],
  "related": [],
- "recommendedOrder": 2767,
+ "recommendedOrder": 2700.6539,
  "words": [
   {
+   "senseId": "s.instinkt.1",
+   "active": true
+  },
+  {
    "senseId": "s.kommunicera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.läte.1",
-   "active": true
-  },
-  {
-   "senseId": "s.signalera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kroppsspråk.1",
-   "active": true
-  },
-  {
-   "senseId": "s.skälla.1",
    "active": true
   },
   {
@@ -53,18 +40,14 @@
   },
   {
    "senseId": "s.resa-ragg.1",
-   "active": false
-  },
-  {
-   "senseId": "s.underkastelse.1",
-   "active": false
-  },
-  {
-   "senseId": "s.spinna.3",
    "active": true
   },
   {
-   "senseId": "s.väsa.1",
+   "senseId": "s.underkastelse.1",
+   "active": true
+  },
+  {
+   "senseId": "s.spinna.3",
    "active": true
   },
   {
@@ -72,137 +55,92 @@
    "active": true
   },
   {
-   "senseId": "s.varningsläte.1",
+   "senseId": "s.urin.1",
    "active": true
-  },
-  {
-   "senseId": "s.ultraljud.2",
-   "active": false
-  },
-  {
-   "senseId": "s.ekolokalisering.1",
-   "active": false
   }
  ],
  "reading": {
-  "titleSv": "Hur djur pratar",
+  "titleSv": "Språk utan ord",
   "paragraphs": [
-   "En sommarkväll sitter Yuki och hennes vän Oskar i trädgården. Yukis hund ligger vid deras fötter, och katten sover i Yukis knä. – Djur kan inte prata, säger Yuki. – Nej, men de kommunicerar hela tiden, svarar Oskar. De använder läten, lukt och kroppsspråk.",
-   "– Titta på din hund, fortsätter Oskar. Den skäller när någon kommer, och den viftar på svansen när du kommer hem. En arg hund morrar och visar tänderna. Den kan också resa ragg. En rädd hund visar underkastelse: den sänker huvudet och lägger sig ibland på rygg.",
-   "Katten vaknar och spinner när Yuki klappar den. Men när grannens hund kommer in i trädgården, väser den. Långt borta ylar en hund. – Vargar ylar för att hålla kontakt med flocken, säger Oskar. Och talgoxen har ett särskilt varningsläte när den ser en hök.",
-   "Det börjar bli mörkt, och fladdermöss flyger över trädgården. De skickar ut ultraljud och lyssnar på ekot. Det kallas ekolokalisering. – Bina dansar för att signalera var det finns mat, säger Oskar. Djur pratar på fler sätt än vi tror."
+   "Djur har inget språk med ord, men de kommunicerar hela tiden. De använder ljud, rörelser, färger och lukter för att visa vad de vill och hur de mår. Mycket av det är instinkt, alltså sådant som djuret gör utan att ha lärt sig det. En valp som aldrig har träffat en annan hund vet ändå hur den ska visa att den vill leka.",
+   "Hunden är ett bra exempel, eftersom den har ärvt mycket av sitt språk från vargen. En hund som viftar på svansen är ofta glad, men man måste se på hela kroppen. En hund som morrar och visar tänderna säger tydligt: kom inte närmare. Om hunden reser ragg, står håren på ryggen upp, och den ser större och farligare ut.",
+   "Lika viktigt är att kunna visa underkastelse. En hund som lägger sig på rygg eller håller svansen mellan benen visar att den ger sig och inte vill slåss. På så sätt kan djur i en grupp lösa konflikter utan att någon blir skadad.",
+   "Vargar ylar för att hålla kontakten med flocken, ibland över flera kilometer. När de ylar, visar de också andra vargar att området redan är upptaget. Både vargar och hundar markerar sitt revir med urin. Lukten berättar för andra vem som har varit där och när.",
+   "Katten har sina egna signaler. När en katt spinner, är den oftast lugn och nöjd, till exempel när den ligger i någons knä. Men forskarna har sett att katter också kan spinna när de har ont eller är rädda. Kanske hjälper ljudet katten att lugna sig själv."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "detail",
-    "promptSv": "Vad gör en arg hund enligt Oskar?",
+    "focus": "usage",
+    "promptSv": "Vad är en instinkt?",
     "options": [
-     "Den morrar och visar tänderna",
-     "Den spinner",
-     "Den lägger sig på rygg",
-     "Den viftar på svansen"
+     "Ett ljud som vargar gör",
+     "Ett sätt att markera revir",
+     "Något som ett djur gör utan att ha lärt sig det",
+     "Något som ett djur lär sig av människor"
     ],
-    "correctIndex": 0,
-    "explanationSv": "En arg hund morrar och visar tänderna.",
-    "explanationJa": "{怒|おこ}った{犬|いぬ}はうなって{歯|は}をむき{出|だ}します。"
+    "correctIndex": 2,
+    "explanationSv": "Mycket av det är instinkt, alltså sådant som djuret gör utan att ha lärt sig det.",
+    "explanationJa": "{本能|ほんのう}とは、{動物|どうぶつ}が{習|なら}わなくてもすることです。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Varför ylar vargar?",
-    "options": [
-     "För att de är hungriga",
-     "För att hålla kontakt med flocken",
-     "För att de är rädda för mörkret",
-     "För att skrämma bina"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "– Vargar ylar för att hålla kontakt med flocken …",
-    "explanationJa": "{群|む}れと{連絡|れんらく}を{取|と}り{合|あ}うためです。"
+    "statementSv": "En hund som morrar och visar tänderna vill att man kommer närmare.",
+    "correct": false,
+    "explanationSv": "En hund som morrar och visar tänderna säger tydligt: kom inte närmare.",
+    "explanationJa": "うなって{歯|は}を{見|み}せる{犬|いぬ}は、「{近|ちか}づくな」とはっきり{言|い}っています。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "usage",
-    "promptSv": "Hur hittar fladdermössen i mörkret?",
+    "focus": "detail",
+    "promptSv": "Hur kan en hund visa underkastelse?",
     "options": [
-     "Med ultraljud och eko",
-     "Med lukt",
-     "Genom att dansa",
-     "Med ljus"
+     "Den lägger sig på rygg",
+     "Den reser ragg",
+     "Den visar tänderna",
+     "Den morrar högt"
     ],
     "correctIndex": 0,
-    "explanationSv": "De skickar ut ultraljud och lyssnar på ekot.",
-    "explanationJa": "{超音波|ちょうおんぱ}を{出|だ}して、{反響|はんきょう}を{聞|き}きます。"
+    "explanationSv": "En hund som lägger sig på rygg eller håller svansen mellan benen visar att den ger sig och inte vill slåss.",
+    "explanationJa": "あおむけになったり、しっぽを{足|あし}の{間|あいだ}に{入|い}れたりする{犬|いぬ}は、{降参|こうさん}して{争|あらそ}いたくないことを{示|しめ}しています。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Katten väser när grannens hund kommer.",
+    "statementSv": "Vargar ylar bland annat för att hålla kontakten med flocken.",
     "correct": true,
-    "explanationSv": "Men när grannens hund kommer in i trädgården, väser den.",
-    "explanationJa": "{猫|ねこ}はシャーッと{威嚇|いかく}します。"
+    "explanationSv": "Vargar ylar för att hålla kontakten med flocken, ibland över flera kilometer.",
+    "explanationJa": "オオカミは、ときには{何|なん}キロメートルも{離|はな}れた{群|む}れの{仲間|なかま}と{連絡|れんらく}をとるために{遠吠|とおぼ}えをします。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Oskar tycker att djur inte kan kommunicera.",
-    "correct": false,
-    "explanationSv": "– Nej, men de kommunicerar hela tiden …",
-    "explanationJa": "{動物|どうぶつ}はいつもコミュニケーションをとっている、とオスカルは{言|い}います。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Vargar ylar bland annat för att hålla kontakt med andra i flocken och för att visa var flocken finns; ylandet kan höras på flera kilometers avstånd.",
-    "source": "Skandinaviska vargforskningsprojektet (SKANDULV)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Hundar och vargar visar underkastelse med sänkt huvud, bakåtlagda öron, indragen svans och ibland genom att lägga sig på rygg. Morrande, blottade tänder och rest ragg är hotsignaler.",
-    "source": "Svenska Kennelklubben (hundens språk)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Katter spinner oftast när de är avslappnade, men kan också spinna när de har ont eller är stressade. Katter väser när de känner sig hotade.",
-    "source": "Sveriges lantbruksuniversitet (kattens beteende)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Talgoxar och andra mesar har särskilda varningsläten för rovfåglar.",
-    "source": "Artdatabanken, SLU (talgoxe)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Honungsbin visar riktning och avstånd till föda med en dans (svänsdansen). Karl von Frisch beskrev den och fick Nobelpriset i fysiologi eller medicin 1973.",
-    "source": "Nobelprize.org (fysiologi eller medicin 1973)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Alla svenska fladdermöss äter insekter och använder ultraljud för ekolokalisering.",
-    "source": "Artdatabanken, SLU (fladdermöss)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "promptSv": "Vad kan det betyda när en katt spinner?",
+    "options": [
+     "Den vill alltid ha mat",
+     "Den är alltid arg",
+     "Den kan vara nöjd, men också ha ont",
+     "Den markerar sitt revir"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Men forskarna har sett att katter också kan spinna när de har ont eller är rädda.",
+    "explanationJa": "ネコは{痛|いた}いときや{怖|こわ}いときにも、のどを{鳴|な}らすことがあると{研究者|けんきゅうしゃ}は{気|き}づきました。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur djur kommunicerar med varandra och med oss.",
+  "scenarioSv": "Ni pratar om hur djur visar vad de känner och vill.",
   "discussionPoints": [
-   "Hur visar ett husdjur som du känner att det är glad eller arg?",
-   "Vilket av djurens sätt att kommunicera i texten tycker du är mest intressant?",
-   "Kan människor och djur förstå varandra? Ge exempel.",
-   "Vilka djurläten tycker du om, och vilka tycker du inte om?"
+   "Har du haft ett husdjur? Hur visade det att det var glatt eller argt?",
+   "Vilka signaler från djur tycker du är lättast att förstå?",
+   "Låter djur likadant på japanska och svenska? Vad säger en hund på japanska?",
+   "Tror du att människor har instinkter också? Ge ett exempel."
   ]
  },
  "standard": 2

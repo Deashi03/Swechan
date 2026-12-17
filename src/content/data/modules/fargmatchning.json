@@ -1,10 +1,10 @@
 {
  "id": "m.fargmatchning",
- "contentVersion": 5,
- "updatedAt": "2026-12-09",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-17",
  "titleSv": "Färgmatchning",
  "titleJa": "{色|いろ}の{組|く}み{合|あ}わせ",
- "descriptionSv": "Att välja färger som passar ihop och passar en själv, och att beskriva färger mer exakt än med de vanliga färgorden.",
+ "descriptionSv": "Lär dig välja färger som passar ihop och passar dig, och beskriva färger mer exakt än med de vanliga färgorden.",
  "descriptionJa": "{互|たが}いに{合|あ}い、{自分|じぶん}にも{似合|にあ}う{色|いろ}を{選|えら}び、{基本|きほん}の{色|いろ}の{名前|なまえ}よりも{細|こま}かく{色|いろ}を{説明|せつめい}できるようになります。",
  "categoryId": "R01-A03-T04",
  "tags": [
@@ -13,10 +13,10 @@
  ],
  "level": "B1",
  "prerequisites": [
-  "m.andra-och-laga-plagg"
+  "m.frisyrer-forr-och-nu"
  ],
  "related": [],
- "recommendedOrder": 327,
+ "recommendedOrder": 300.7196,
  "words": [
   {
    "senseId": "s.matcha.1",
@@ -27,36 +27,16 @@
    "active": true
   },
   {
-   "senseId": "s.nyans.1",
-   "active": true
-  },
-  {
-   "senseId": "s.färgskala.1",
-   "active": false
-  },
-  {
    "senseId": "s.ton-i-ton.1",
-   "active": false
-  },
-  {
-   "senseId": "s.kontrast.1",
    "active": true
   },
   {
    "senseId": "s.accentfärg.1",
-   "active": false
-  },
-  {
-   "senseId": "s.färgglad.1",
-   "active": true
-  },
-  {
-   "senseId": "s.dämpad.1",
    "active": true
   },
   {
    "senseId": "s.gäll.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.marinblå.1",
@@ -68,15 +48,15 @@
   },
   {
    "senseId": "s.senapsgul.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.olivgrön.1",
-   "active": false
+   "active": true
   },
   {
-   "senseId": "s.hudton.1",
-   "active": false
+   "senseId": "s.spets.1",
+   "active": true
   }
  ],
  "reading": {
@@ -84,8 +64,8 @@
   "paragraphs": [
    "Mia och Aiko pratar om färger. Mia vill gärna ha färgglada kläder, men hon vet inte vilka färger som går ihop.",
    "”Svart och vitt ger en stark kontrast”, säger Aiko. ”Om du vill ha något lugnare kan du klä dig ton i ton, i olika nyanser av samma färg.”",
-   "Aiko själv gillar dämpade färger: beige, grått och olivgrönt. Hon har ofta en marinblå kavaj och en röd scarf som accentfärg.",
-   "Mia provar en gäll grön tröja. ”Den matchar inte dina byxor”, säger Aiko. ”Prova den vinröda i stället.”",
+   "Aiko själv gillar dämpade färger: beige, grått och olivgrönt. Hon har ofta en marinblå kavaj och en röd halsduk som accentfärg.",
+   "Mia provar en gäll grön tröja. ”Den matchar inte dina byxor”, säger Aiko. ”Prova den vinröda blusen med en krage av spets i stället.”",
    "Farmor säger att man ska välja färger efter sin hudton. ”Till dig passar senapsgult och varma färger.”",
    "Till sist gör Mia en egen färgskala: tre färger som hon tycker om och som går ihop."
   ],
@@ -102,23 +82,23 @@
      "En accentfärg"
     ],
     "correctIndex": 2,
-    "explanationSv": "”Svart och vitt ger en stark kontrast.”",
-    "explanationJa": "{強|つよ}いコントラストです。"
+    "explanationSv": "”Svart och vitt ger en stark kontrast”, säger Aiko.",
+    "explanationJa": "アイコによると、{黒|くろ}と{白|しろ}は{強|つよ}いコントラストになります。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vilka färger gillar Aiko?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att klä sig ton i ton?",
     "options": [
-     "Gälla färger",
-     "Färgglada färger",
-     "Bara svart",
-     "Dämpade färger"
+     "Att ha olika nyanser av samma färg",
+     "Att ha svart och vitt",
+     "Att ha en stark färg på en liten detalj",
+     "Att ha många olika färger"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Aiko själv gillar dämpade färger.",
-    "explanationJa": "{落|お}ち{着|つ}いた{色|いろ}です。"
+    "correctIndex": 0,
+    "explanationSv": "”Om du vill ha något lugnare kan du klä dig ton i ton, i olika nyanser av samma färg.”",
+    "explanationJa": "「ton i ton」は、{同|おな}じ{色|いろ}のいろいろな{色合|いろあ}いでまとめる{同系色|どうけいしょく}のコーディネートのことです。"
    },
    {
     "kind": "truefalse",
@@ -126,8 +106,8 @@
     "focus": "detail",
     "statementSv": "Den gröna tröjan matchar Mias byxor.",
     "correct": false,
-    "explanationSv": "”Den matchar inte dina byxor.”",
-    "explanationJa": "{合|あ}っていません。"
+    "explanationSv": "”Den matchar inte dina byxor”, säger Aiko.",
+    "explanationJa": "どぎつい{緑|みどり}のセーターはミアのズボンに{合|あ}っていないと、アイコは{言|い}います。"
    },
    {
     "kind": "choice",
@@ -142,7 +122,7 @@
     ],
     "correctIndex": 1,
     "explanationSv": "Farmor säger att man ska välja färger efter sin hudton.",
-    "explanationJa": "{肌|はだ}の{色|いろ}です。"
+    "explanationJa": "おばあさんは、{肌|はだ}の{色|いろ}に{合|あ}わせて{色|いろ}を{選|えら}ぶべきだと{言|い}っています。"
    },
    {
     "kind": "truefalse",
@@ -150,8 +130,8 @@
     "focus": "inference",
     "statementSv": "Mia lär sig att kombinera färger.",
     "correct": true,
-    "explanationSv": "Till sist gör Mia en egen färgskala.",
-    "explanationJa": "{自分|じぶん}の{色|いろ}の{組|く}み{合|あ}わせを{作|つく}ります。"
+    "explanationSv": "Till sist gör Mia en egen färgskala: tre färger som hon tycker om och som går ihop.",
+    "explanationJa": "ミアは{最後|さいご}に、{好|す}きで{互|たが}いに{合|あ}う3つの{色|いろ}を{選|えら}んで、{自分|じぶん}だけの{色|いろ}の{組|く}み{合|あ}わせを{作|つく}ります。"
    }
   ]
  },

@@ -1,69 +1,24 @@
 {
- "standard": 2,
  "id": "m.beskriva-symtom-for-varden",
- "contentVersion": 7,
- "updatedAt": "2026-12-13",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-17",
  "titleSv": "Beskriva symtom för vården",
  "titleJa": "{医療機関|いりょうきかん}に{症状|しょうじょう}を{説明|せつめい}する",
- "descriptionSv": "Lär dig beskriva dina symtom när du ringer vården: när de började, hur de har ändrats och hur ont det gör.",
- "descriptionJa": "{医療機関|いりょうきかん}に{電話|でんわ}するときに、{症状|しょうじょう}がいつ{始|はじ}まったか、どう{変|か}わったか、どのくらい{痛|いた}いかを{説明|せつめい}できるようになります。",
+ "descriptionSv": "Lär dig beskriva hur du mår när du ringer 1177 eller träffar en läkare, och förstå vad vården frågar om.",
+ "descriptionJa": "1177に{電話|でんわ}したり{医者|いしゃ}に{会|あ}ったりするときに{体調|たいちょう}を{説明|せつめい}し、{医療機関|いりょうきかん}に{何|なに}を{聞|き}かれるかがわかるようになります。",
  "categoryId": "R02-A02-T01",
  "tags": [
   "hälsa",
-  "symtom",
-  "vård"
+  "vård",
+  "symtom"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
-  "m.hudutslag-och-klada"
+  "m.ringa-112-vid-en-olycka"
  ],
  "related": [],
- "recommendedOrder": 807,
+ "recommendedOrder": 800.5255,
  "words": [
-  {
-   "senseId": "s.symtom.1",
-   "active": true
-  },
-  {
-   "senseId": "s.besvär.1",
-   "active": true
-  },
-  {
-   "senseId": "s.uppstå.1",
-   "active": true
-  },
-  {
-   "senseId": "s.gradvis.1",
-   "active": true
-  },
-  {
-   "senseId": "s.smyga-sig-på.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ihållande.1",
-   "active": true
-  },
-  {
-   "senseId": "s.komma-och-gå.1",
-   "active": true
-  },
-  {
-   "senseId": "s.avta.1",
-   "active": true
-  },
-  {
-   "senseId": "s.förvärras.1",
-   "active": true
-  },
-  {
-   "senseId": "s.utstrålande.1",
-   "active": true
-  },
-  {
-   "senseId": "s.intensitet.1",
-   "active": true
-  },
   {
    "senseId": "s.smärtskala.1",
    "active": true
@@ -73,105 +28,121 @@
    "active": true
   },
   {
-   "senseId": "s.Vårdguiden.1",
+   "senseId": "s.järnbrist.1",
    "active": true
   },
   {
-   "senseId": "s.egenvård.1",
+   "senseId": "s.piggna-till.1",
+   "active": true
+  },
+  {
+   "senseId": "s.förstoppad.1",
+   "active": true
+  },
+  {
+   "senseId": "s.aptitlös.1",
+   "active": true
+  },
+  {
+   "senseId": "s.vimmelkantig.1",
+   "active": true
+  },
+  {
+   "senseId": "s.svimfärdig.1",
+   "active": true
+  },
+  {
+   "senseId": "s.sjukdomshistoria.1",
+   "active": true
+  },
+  {
+   "senseId": "s.journal.1",
    "active": true
   }
  ],
  "reading": {
   "titleSv": "Ett samtal till 1177",
   "paragraphs": [
-   "Meis pappa har haft ont i ryggen i en vecka. En kväll ringer han sjukvårdsrådgivningen på 1177. Mei sitter bredvid och lyssnar.",
-   "– Hej, du har kommit till Vårdguiden. Vilka symtom har du? frågar sjuksköterskan. – Jag har besvär med ryggen, säger pappa.",
-   "– När uppstod smärtan? – Den kom inte plötsligt. Den smög sig på, och den har gradvis blivit värre. Nu är den ihållande.",
-   "– Kommer och går smärtan, eller är den där hela tiden? – Den är där hela tiden. Det är en utstrålande smärta från ryggen ner i vänster ben.",
-   "– Hur hög är intensiteten på en smärtskala från noll till tio? – Ungefär en sexa. Den avtar lite när jag ligger ner.",
-   "– Prova egenvård några dagar till: vila, gå korta promenader och använd värme. Om symtomen förvärras ska du ringa igen eller kontakta en läkare."
+   "Kenji har känt sig dålig i två veckor. Han är trött hela tiden och aptitlös, och han är lite förstoppad. En kväll ringer han sjukvårdsrådgivningen på 1177.",
+   "Sjuksköterskan frågar om han har ont. – Lite i magen, säger Kenji. – Hur ont gör det på en smärtskala från noll till tio? – Ungefär en trea. Men ibland blir jag vimmelkantig, och i går kände jag mig nästan svimfärdig i duschen.",
+   "Sjuksköterskan tycker att han ska träffa en läkare. Nästa dag går han till vårdcentralen. Läkaren frågar om hans sjukdomshistoria. Kenji har aldrig varit sjuk förut, men hans mamma hade samma problem när hon var ung.",
+   "Läkaren tar ett blodprov. Två dagar senare kan Kenji läsa svaret i sin journal på 1177.se. Han har järnbrist.",
+   "Han får järntabletter och äter mer kött och bönor. Efter några veckor börjar han piggna till. Han är hungrig igen och orkar gå till jobbet utan att vara trött."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vilket telefonnummer ringer pappa?",
+    "promptSv": "Vilka besvär har Kenji?",
     "options": [
-     "112",
-     "1177",
-     "118 118",
-     "90 000"
+     "Han har ont i ryggen",
+     "Han har hög feber",
+     "Han är trött och aptitlös",
+     "Han hostar mycket"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Ett samtal till 1177",
-    "explanationJa": "1177です。"
+    "correctIndex": 2,
+    "explanationSv": "Han är trött hela tiden och aptitlös, och han är lite förstoppad.",
+    "explanationJa": "いつも{疲|つか}れていて{食欲|しょくよく}がなく、{少|すこ}し{便秘|べんぴ}もしています。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Hur började smärtan?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att Kenji kände sig svimfärdig?",
     "options": [
-     "Den kom plötsligt",
-     "Efter en olycka",
-     "Den smög sig på",
-     "I sömnen"
+     "Han var mycket hungrig",
+     "Han kände sig så svag att han nästan föll ihop",
+     "Han var glad",
+     "Han var arg"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Den smög sig på …",
-    "explanationJa": "じわじわ{始|はじ}まりました。"
+    "correctIndex": 1,
+    "explanationSv": "Men ibland blir jag vimmelkantig, och i går kände jag mig nästan svimfärdig i duschen.",
+    "explanationJa": "「svimfärdig」は、{力|ちから}が{抜|ぬ}けて{倒|たお}れそうに{感|かん}じることです。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "Smärtan kommer och går.",
+    "statementSv": "Kenji har varit sjuk många gånger förut.",
     "correct": false,
-    "explanationSv": "Den är där hela tiden.",
-    "explanationJa": "ずっと{痛|いた}みがあります。"
+    "explanationSv": "Kenji har aldrig varit sjuk förut, men hans mamma hade samma problem när hon var ung.",
+    "explanationJa": "ケンジはこれまで{病気|びょうき}をしたことがありません。"
    },
    {
     "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "promptSv": "Hur ont gör det på smärtskalan?",
+    "promptSv": "Var läser Kenji svaret på blodprovet?",
     "options": [
-     "Två",
-     "Tio",
-     "Noll",
-     "Ungefär sex"
+     "I ett brev från sjukhuset",
+     "I sin journal på 1177.se",
+     "I tidningen",
+     "På en lapp i brevlådan"
     ],
-    "correctIndex": 3,
-    "explanationSv": "– Ungefär en sexa.",
-    "explanationJa": "6くらいです。"
+    "correctIndex": 1,
+    "explanationSv": "Två dagar senare kan Kenji läsa svaret i sin journal på 1177.se.",
+    "explanationJa": "2{日後|ふつかご}に、1177.seの{自分|じぶん}のカルテで{結果|けっか}を{読|よ}めます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Pappa behöver inte åka till sjukhuset i kväll.",
+    "statementSv": "Järntabletterna hjälper Kenji.",
     "correct": true,
-    "explanationSv": "– Prova egenvård några dagar till …",
-    "explanationJa": "まずは{家|いえ}でのセルフケアをすすめられました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "På telefonnumret 1177 kan man få sjukvårdsrådgivning dygnet runt. Det är sjuksköterskor som svarar och bedömer om man behöver söka vård.",
-    "source": "1177.se: Sjukvårdsrådgivning på telefon 1177",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "explanationSv": "Efter några veckor börjar han piggna till.",
+    "explanationJa": "{数週間後|すうしゅうかんご}、ケンジは{元気|げんき}を{取|と}り{戻|もど}し{始|はじ}めます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni övar på att beskriva symtom.",
+  "scenarioSv": "Ni pratar om hur man beskriver symtom för vården.",
   "discussionPoints": [
-   "Hur skulle du beskriva en huvudvärk för en sköterska?",
-   "När är egenvård nog, och när behöver man en läkare?",
-   "Finns det något som liknar 1177 i Japan?",
-   "Vilket nummer är en sexa på smärtskalan för dig?"
+   "Har du ringt 1177 någon gång? Vad hände?",
+   "Hur skulle du beskriva din smärta på en smärtskala?",
+   "Vad brukar du göra när du är aptitlös?",
+   "Hur får man råd om vård i Japan?"
   ]
- }
+ },
+ "standard": 2
 }

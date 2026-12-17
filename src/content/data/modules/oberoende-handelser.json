@@ -1,53 +1,41 @@
 {
  "id": "m.oberoende-handelser",
- "contentVersion": 13,
- "updatedAt": "2026-12-13",
+ "contentVersion": 14,
+ "updatedAt": "2026-12-17",
  "titleSv": "Oberoende händelser",
  "titleJa": "{独立|どくりつ}な{事象|じしょう}",
- "descriptionSv": "Lär dig när händelser är oberoende, hur man räknar ut sannolikheten att två oberoende händelser båda inträffar och varför sannolikheten ändras när man drar utan återläggning.",
- "descriptionJa": "{事象|じしょう}が{独立|どくりつ}なのはどんなときか、{独立|どくりつ}な2つの{事象|じしょう}が{両方|りょうほう}{起|お}こる{確率|かくりつ}をどう{計算|けいさん}するか、そして{取|と}り{出|だ}したものを{戻|もど}さないと{確率|かくりつ}が{変|か}わる{理由|りゆう}を{学|まな}びます。",
+ "descriptionSv": "Lär dig avgöra om händelser påverkar varandra, räkna ut sannolikheten att två saker händer och räkna på hur många sätt man kan ställa saker i ordning.",
+ "descriptionJa": "{事象|じしょう}が{互|たが}いに{影響|えいきょう}し{合|あ}うかどうかを{判断|はんだん}し、2つのことが{起|お}こる{確率|かくりつ}や、ものを{並|なら}べる{方法|ほうほう}が{何通|なんとお}りあるかを{計算|けいさん}できるようになります。",
  "categoryId": "R06-A02-T04",
  "tags": [
   "matematik",
   "sannolikhet"
  ],
- "level": "B2",
+ "level": "C1",
  "prerequisites": [
-  "m.betingad-sannolikhet"
+  "m.handelser-och-sannolikheter"
  ],
  "related": [],
- "recommendedOrder": 3244,
+ "recommendedOrder": 3210.5105,
  "words": [
+  {
+   "senseId": "s.snabbtest.1",
+   "active": true
+  },
+  {
+   "senseId": "s.fyrfältstabell.1",
+   "active": true
+  },
   {
    "senseId": "s.oberoende.2",
    "active": true
   },
   {
-   "senseId": "s.sannolikhet.1",
-   "active": true
-  },
-  {
-   "senseId": "s.händelse.2",
-   "active": true
-  },
-  {
-   "senseId": "s.multiplikation.1",
-   "active": true
-  },
-  {
-   "senseId": "s.samtidigt.1",
-   "active": true
-  },
-  {
    "senseId": "s.urna.2",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.utan-återläggning.1",
-   "active": false
-  },
-  {
-   "senseId": "s.lägga-tillbaka.1",
    "active": true
   },
   {
@@ -56,135 +44,103 @@
   },
   {
    "senseId": "s.rulett.1",
-   "active": false
-  },
-  {
-   "senseId": "s.otur.1",
    "active": true
   },
   {
-   "senseId": "s.slump.1",
+   "senseId": "s.kombinatorik.1",
    "active": true
   },
   {
-   "senseId": "s.tärning.2",
+   "senseId": "s.permutation.1",
    "active": true
   },
   {
-   "senseId": "s.singla-slant.1",
+   "senseId": "s.fakultet.2",
    "active": true
-  },
-  {
-   "senseId": "s.kortlek.1",
-   "active": true
-  },
-  {
-   "senseId": "s.strömavbrott.1",
-   "active": false
   }
  ],
  "reading": {
-  "titleSv": "Har tärningen ett minne?",
+  "titleSv": "När chansen inte ändras",
   "paragraphs": [
-   "Emil spelar ett brädspel med sin syster Ida. Han har kastat tärningen fem gånger i rad utan att få en sexa. – Nu måste det bli en sexa, säger han. – Nej, säger Ida. Tärningen kommer inte ihåg vad som har hänt. Varje kast är oberoende av det förra.",
-   "Ida förklarar att sannolikheten för en sexa alltid är en sjättedel. Fem kast utan sexa är bara otur och slump. Samma sak gäller när man singlar slant, eller när kulan stannar i ruletten: hjulet har inget minne.",
-   "Om två händelser är oberoende får man sannolikheten att båda inträffar genom multiplikation. Chansen att få krona på två mynt samtidigt är en halv gånger en halv, alltså en fjärdedel.",
-   "Men det är annorlunda om man drar kort ur en kortlek utan återläggning. Om man drar en kung och inte lägger tillbaka den, finns det bara tre kungar kvar. Då ändras sannolikheten för nästa kort. Samma sak gäller kulor i en urna.",
-   "Ida arbetar med datorer på ett sjukhus. Där har man två system för el som är oberoende av varandra. Om risken för strömavbrott är en på hundra för varje system, är risken att båda slutar fungera samtidigt bara en på tiotusen. Emil kastar igen. Det blir en etta."
+   "Två händelser är oberoende om den ena inte påverkar chansen för den andra. En tärning har inget minne. Om man har fått fem ettor i rad, är chansen för en sexa i nästa kast ändå en sjättedel. Samma sak gäller rulett: varje snurr är oberoende av det förra, hur många gånger det än har blivit rött i rad.",
+   "För oberoende händelser tar man sannolikheterna gånger varandra. Chansen att få två sexor med två tärningar är 1/6 · 1/6 = 1/36.",
+   "Det blir annorlunda om man drar kulor ur en urna utan återläggning. I urnan finns tre röda och två blå kulor. Om man först drar en röd kula och inte lägger tillbaka den, finns bara två röda kvar av fyra. Chansen för röd har alltså ändrats, och försöken är inte oberoende.",
+   "Kombinatorik hjälper oss att räkna möjligheter. En permutation är ett sätt att ställa saker i ordning. Tre böcker kan ställas på en hylla på 3! = 3 · 2 · 1 = 6 sätt. Talet 3! läses tre fakultet.",
+   "Även i vården räknar man med sannolikheter. Ett snabbtest kan ibland visa fel. För att se hur ofta det händer kan man ställa upp resultaten i en fyrfältstabell, med sjuka och friska personer på raderna och positiva och negativa test i kolumnerna."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur många gånger i rad har Emil kastat utan att få en sexa?",
+    "promptSv": "Hur stor är chansen för en sexa efter fem ettor i rad?",
     "options": [
-     "Två gånger",
-     "Sex gånger",
-     "Fem gånger",
-     "Tio gånger"
+     "Större än en sjättedel",
+     "En sjättedel",
+     "Mindre än en sjättedel",
+     "Noll"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Han har kastat tärningen fem gånger i rad utan att få en sexa.",
-    "explanationJa": "5{回|かい}{続|つづ}けてです。"
+    "correctIndex": 1,
+    "explanationSv": "Om man har fått fem ettor i rad, är chansen för en sexa i nästa kast ändå en sjättedel.",
+    "explanationJa": "サイコロには{記憶|きおく}がないので、6が{出|で}る{確率|かくりつ}は6{分|ぶん}の1のままです。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "usage",
-    "promptSv": "Hur får man sannolikheten att två oberoende händelser båda inträffar?",
+    "focus": "detail",
+    "promptSv": "Hur stor är chansen att få två sexor med två tärningar?",
     "options": [
-     "Man lägger ihop sannolikheterna",
-     "Man delar med två",
-     "Man drar bort den minsta",
-     "Man tar sannolikheterna gånger varandra"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "… får man sannolikheten att båda inträffar genom multiplikation.",
-    "explanationJa": "{確率|かくりつ}を{掛|か}け{合|あ}わせます。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför ändras sannolikheten när man drar kort utan återläggning?",
-    "options": [
-     "Korten blandas igen",
-     "Det finns färre kort kvar",
-     "Kortleken blir större",
-     "Kungen kommer tillbaka"
+     "1/6",
+     "1/36",
+     "2/6",
+     "1/12"
     ],
     "correctIndex": 1,
-    "explanationSv": "Om man drar en kung och inte lägger tillbaka den, finns det bara tre kungar kvar.",
-    "explanationJa": "{残|のこ}りのカードが{少|すく}なくなるからです。"
+    "explanationSv": "Chansen att få två sexor med två tärningar är 1/6 · 1/6 = 1/36.",
+    "explanationJa": "1/6 × 1/6 ＝ 1/36 です。"
    },
    {
     "kind": "truefalse",
-    "id": "q4",
+    "id": "q3",
     "focus": "inference",
-    "statementSv": "Efter fem kast utan sexa är chansen för en sexa större än en sjättedel.",
-    "correct": false,
-    "explanationSv": "Ida förklarar att sannolikheten för en sexa alltid är en sjättedel.",
-    "explanationJa": "{確率|かくりつ}はいつも6{分|ぶん}の1のままです。"
+    "statementSv": "När man drar kulor utan återläggning ändras chansen för nästa kula.",
+    "correct": true,
+    "explanationSv": "Chansen för röd har alltså ändrats, och försöken är inte oberoende.",
+    "explanationJa": "{戻|もど}さずに{取|と}り{出|だ}すと{残|のこ}りの{玉|たま}が{変|か}わるので、{確率|かくりつ}も{変|か}わります。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "usage",
+    "promptSv": "På hur många sätt kan tre böcker ställas i ordning på en hylla?",
+    "options": [
+     "3",
+     "9",
+     "27",
+     "6"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Tre böcker kan ställas på en hylla på 3! = 3 · 2 · 1 = 6 sätt.",
+    "explanationJa": "3! ＝ 3 · 2 · 1 ＝ 6{通|とお}りです。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "detail",
-    "statementSv": "Emil får en sexa på det sista kastet.",
+    "statementSv": "I fyrfältstabellen står sjuka och friska personer i kolumnerna.",
     "correct": false,
-    "explanationSv": "Emil kastar igen. Det blir en etta.",
-    "explanationJa": "{最後|さいご}は1でした。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Sannolikheten att få krona på två mynt är 1/2 · 1/2 = 1/4, och två oberoende system med risken 1/100 var slutar båda fungera med sannolikheten 1/10 000.",
-    "source": "Kontrollräkning (ren matematik)",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "En vanlig kortlek har 52 kort med fyra kungar.",
-    "source": "Nationalencyklopedin, uppslaget ”kortlek”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "En europeisk rulett har 37 fack: 18 röda, 18 svarta och ett grönt (nollan).",
-    "source": "Nationalencyklopedin, uppslaget ”roulette”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "explanationSv": "För att se hur ofta det händer kan man ställa upp resultaten i en fyrfältstabell, med sjuka och friska personer på raderna och positiva och negativa test i kolumnerna.",
+    "explanationJa": "{病気|びょうき}の{人|ひと}と{健康|けんこう}な{人|ひと}は{行|ぎょう}に、{陽性|ようせい}と{陰性|いんせい}は{列|れつ}に{書|か}きます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om tur, otur och om slumpen har ett minne.",
+  "scenarioSv": "Ni pratar om tur, otur och sannolikhet.",
   "discussionPoints": [
-   "Har du någon gång trott att ”nu måste det bli min tur”?",
-   "Vilka saker i vardagen är oberoende av varandra?",
-   "Varför har sjukhus ofta två elsystem?",
-   "Spelar du något spel där man drar kort utan att lägga tillbaka dem?"
+   "Har du någon gång trott att du ”borde” vinna efter många förluster i rad?",
+   "Varför tror du att många tror att en tärning eller ett hjul har ett minne?",
+   "Hur många olika sätt kan din familj eller dina vänner sitta runt ett bord?",
+   "Har du gjort ett snabbtest? Litade du på svaret?"
   ]
  },
  "standard": 2

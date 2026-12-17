@@ -1,7 +1,7 @@
 {
  "id": "m.ungefarliga-mangder",
- "contentVersion": 4,
- "updatedAt": "2026-12-02",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-17",
  "titleSv": "Ungefärliga mängder",
  "titleJa": "おおよその{量|りょう}",
  "descriptionSv": "Lär dig säga ungefär hur mycket eller hur många det är, både i recept och när du räknar och uppskattar.",
@@ -12,23 +12,11 @@
  ],
  "level": "B1",
  "prerequisites": [
-  "m.hastighet-och-temperatur"
+  "m.rutiner-och-saker-som-gar-sonder"
  ],
  "related": [],
- "recommendedOrder": 433,
+ "recommendedOrder": 400.60080000000005,
  "words": [
-  {
-   "senseId": "s.knappt.1",
-   "active": true
-  },
-  {
-   "senseId": "s.drygt.1",
-   "active": true
-  },
-  {
-   "senseId": "s.i-runda-tal.1",
-   "active": true
-  },
   {
    "senseId": "s.ett-par.1",
    "active": true
@@ -51,7 +39,7 @@
   },
   {
    "senseId": "s.en-skvätt.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.en-nypa.1",
@@ -59,34 +47,26 @@
   },
   {
    "senseId": "s.en-klick.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.en-gnutta.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.styck.1",
-   "active": true
-  },
-  {
-   "senseId": "s.uppskatta.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ungefärlig.1",
    "active": true
   }
  ],
  "reading": {
   "titleSv": "Farmors recept",
   "paragraphs": [
-   "Farmor skriver aldrig exakta mått i sina recept. ”En nypa salt, en skvätt mjölk och en klick smör”, säger hon.",
-   "Aiko vill ha ett ungefärligt mått. ”Hur mycket mjöl?” ”En hel del”, säger farmor. ”Uppskatta själv!”",
-   "Soppan blir en aning för salt. ”Det fanns inte en gnutta socker kvar”, säger farmor, ”men den är god ändå.”",
-   "Till fikat köper Erik bullar. De kostar tolv kronor styck. Han köper drygt tjugo. Ett par grannar har redan sagt ja.",
-   "Aiko har bjudit i runda tal trettio grannar. Leo tar en handfull kakor innan någon ser det.",
-   "Till slut kommer bara ett fåtal grannar, och de äter knappt hälften. ”Nu har vi bullar i en vecka”, skrattar Aiko."
+   "Farmor skriver aldrig exakta mått i sina recept. – En nypa salt, en skvätt mjölk och en klick smör, säger hon när Aiko frågar hur hon lagar sin potatissoppa.",
+   "– Men hur mycket potatis ska jag ha? frågar Aiko. – En hel del, svarar farmor. Det beror på hur många som ska äta. Du får känna efter själv.",
+   "Aiko lagar soppan, och den blir en aning för salt. Farmor smakar och skrattar. – Den är god ändå. Lägg i en gnutta peppar till, så blir den perfekt.",
+   "På lördagen har familjen fika för grannarna. Erik köper bullar i affären. De kostar tolv kronor styck, och han köper trettio. Ett par grannar har redan sagt att de kommer.",
+   "Medan Erik dukar tar Leo en handfull kakor från tallriken innan någon ser det.",
+   "Till slut kommer bara ett fåtal grannar, och de äter inte ens hälften av bullarna. – Nu har vi bullar i en vecka, skrattar Aiko."
   ],
   "questions": [
    {
@@ -102,46 +82,46 @@
     ],
     "correctIndex": 2,
     "explanationSv": "Farmor skriver aldrig exakta mått i sina recept.",
-    "explanationJa": "{正確|せいかく}な{分量|ぶんりょう}は{書|か}きません。"
+    "explanationJa": "おばあさんはレシピに{正確|せいかく}な{分量|ぶんりょう}を{書|か}きません。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Hur är soppan?",
+    "focus": "usage",
+    "promptSv": "Vad lägger man oftast i ”en klick” av?",
     "options": [
-     "En aning för salt",
-     "För söt",
-     "Kall",
-     "Perfekt"
+     "Något mjukt, som smör",
+     "Något flytande, som mjölk",
+     "Salt",
+     "Bullar"
     ],
     "correctIndex": 0,
-    "explanationSv": "Soppan blir en aning för salt.",
-    "explanationJa": "ちょっと{塩辛|しおから}すぎます。"
+    "explanationSv": "– En nypa salt, en skvätt mjölk och en klick smör, säger hon när Aiko frågar hur hon lagar sin potatissoppa.",
+    "explanationJa": "「en klick」はバターのような{柔|やわ}らかいもの、「en skvätt」は{牛乳|ぎゅうにゅう}のような{液体|えきたい}、「en nypa」は{塩|しお}に{使|つか}います。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "Bullarna kostar tolv kronor styck.",
-    "correct": true,
-    "explanationSv": "De kostar tolv kronor styck.",
-    "explanationJa": "{一個|いっこ}12クローナです。"
+    "statementSv": "Soppan blir alldeles för söt.",
+    "correct": false,
+    "explanationSv": "Aiko lagar soppan, och den blir en aning för salt.",
+    "explanationJa": "スープは{甘|あま}すぎるのではなく、ちょっと{塩辛|しおから}すぎます。"
    },
    {
     "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "promptSv": "Vad gör Leo?",
+    "promptSv": "Vad gör Leo när Erik dukar?",
     "options": [
-     "Tar en handfull kakor",
      "Bakar bullar",
      "Lagar soppa",
-     "Köper bullar"
+     "Köper bullar",
+     "Tar en handfull kakor"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Leo tar en handfull kakor innan någon ser det.",
-    "explanationJa": "クッキーをひとつかみ{取|と}ります。"
+    "correctIndex": 3,
+    "explanationSv": "Medan Erik dukar tar Leo en handfull kakor från tallriken innan någon ser det.",
+    "explanationJa": "レオは、{誰|だれ}にも{見|み}られないうちにクッキーをひとつかみ{取|と}ります。"
    },
    {
     "kind": "truefalse",
@@ -149,8 +129,8 @@
     "focus": "inference",
     "statementSv": "Erik köpte för många bullar.",
     "correct": true,
-    "explanationSv": "De äter knappt hälften. ”Nu har vi bullar i en vecka.”",
-    "explanationJa": "{多|おお}すぎました。"
+    "explanationSv": "Till slut kommer bara ett fåtal grannar, och de äter inte ens hälften av bullarna.",
+    "explanationJa": "{来|き}た{近所|きんじょ}の{人|ひと}はわずかで、パンを{半分|はんぶん}も{食|た}べなかったので、{買|か}いすぎでした。"
    }
   ]
  },
@@ -159,7 +139,7 @@
   "discussionPoints": [
    "Följer du recept exakt eller tar du ungefär?",
    "Hur säger man ”en nypa salt” på japanska?",
-   "Är du bra på att uppskatta hur mycket något kostar?",
+   "Tar du en skvätt mjölk i kaffet?",
    "Har du köpt för mycket mat någon gång?"
   ]
  },

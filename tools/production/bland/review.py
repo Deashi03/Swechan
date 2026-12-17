@@ -48,10 +48,23 @@ FALSE = [
     ('stiga', None, 'spåret lär ut stiga om priser; texterna menar mest kurvor och vattennivåer'),
     ('belägga', None, 'sekretessbelagd hör inte till belägga (bevisa)'),
     ('döma', r'^döma$', 'träffen kan vara fördöma'),
+    ('glöd', r'glödlamp', 'en glödlampa är inte glöd'),
+    ('mål', r'ändamål', 'ändamål är ett annat ord än mål'),
+    ('mod', r'moderat', 'moderat har inget med mod att göra'),
+    ('ting', r'någonting|ingenting|allting', 'någonting är inte ett ting (tingsrätt, forntida ting)'),
+    ('gran', r'gransk', 'granska är inte en gran'),
+    ('agera', r'passager', 'passagerare är inte agera'),
+    ('givare', r'rådgivar', 'rådgivare är inte en givare'),
+    ('med flit', None, 'flit (att arbeta hårt) är inte uttrycket med flit'),
+    ('brott', r'genombrott', 'genombrott är inte ett brott'),
+    ('skatt', r'skattkist', 'en skattkista är inte skatt till staten'),
+    ('lokal', r'lokaltidning', 'lokaltidningen är adjektivet lokal, inte en lokal (rum)'),
 ]
 # Enstaka moduler där ett ord betyder något annat just där.
 LOCAL = {
     ('m.vikingatida-samhallen', 'skatt'): 'skatten är en silverskatt, inte skatt till staten',
+    ('m.formsprutning', 'sträng'): 'plaststrängen till skrivaren är inte ett instruments sträng',
+    ('m.skyddade-omraden', 'block'): 'blocken är stenblock, inte politiska block',
 }
 
 # Enstaka moduler där ordet används i spårets betydelse trots regeln ovan.

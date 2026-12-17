@@ -1,38 +1,30 @@
 {
  "id": "m.planlosning-och-boyta",
- "contentVersion": 6,
- "updatedAt": "2026-12-13",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-17",
  "titleSv": "Planlösning och boyta",
  "titleJa": "{間取|まど}りと{居住面積|きょじゅうめんせき}",
- "descriptionSv": "Lär dig läsa en bostadsannons och en ritning, och förstå hur stor en lägenhet är och hur rummen ligger.",
- "descriptionJa": "{住宅広告|じゅうたくこうこく}や{図面|ずめん}を{読|よ}んで、アパートの{広|ひろ}さと{部屋|へや}の{配置|はいち}がわかるようになります。",
+ "descriptionSv": "Lär dig beskriva en lägenhet med antal rum, storlek och planlösning, och prata om vad du behöver när du letar bostad och flyttar.",
+ "descriptionJa": "{部屋|へや}の{数|かず}や{広|ひろ}さ、{間取|まど}りでアパートを{説明|せつめい}し、{住|す}まいを{探|さが}すときや{引|ひ}っ{越|こ}すときに{必要|ひつよう}なことについて{話|はな}せるようになります。",
  "categoryId": "R01-A01-T01",
  "tags": [
-  "hemmet"
+  "vardag",
+  "hemmet",
+  "boende"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.boendeformer-i-sverige"
+ ],
  "related": [],
- "recommendedOrder": 205,
+ "recommendedOrder": 200.6102,
  "words": [
-  {
-   "senseId": "s.i-förhållande-till.1",
-   "active": false
-  },
   {
    "senseId": "s.planlösning.1",
    "active": true
   },
   {
    "senseId": "s.öppen-planlösning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ritning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.mått.2",
    "active": true
   },
   {
@@ -56,109 +48,100 @@
    "active": true
   },
   {
-   "senseId": "s.takhöjd.1",
-   "active": false
-  },
-  {
-   "senseId": "s.söderläge.1",
-   "active": false
-  },
-  {
-   "senseId": "s.hörna.1",
+   "senseId": "s.tät.1",
    "active": true
   },
   {
-   "senseId": "s.riva.2",
+   "senseId": "s.fryspåse.1",
    "active": true
   },
   {
-   "senseId": "s.vind.1",
-   "active": false
+   "senseId": "s.gummisnodd.1",
+   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Ritningen",
+  "titleSv": "Kenji letar ny lägenhet",
   "paragraphs": [
-   "Aiko och Erik har fått ritningen över radhuset. De sitter vid köksbordet och tittar på planlösningen, alltså hur rummen ligger i förhållande till varandra.",
-   "Boytan är 110 kvadratmeter. ”Det är nästan dubbelt så stort som vår trea”, säger Aiko. ”När jag kom till Sverige bodde jag i en etta. Sedan hade vi en tvåa.”",
-   "Köket och vardagsrummet är två rum med en vägg emellan. ”Vi kan riva väggen och få öppen planlösning”, säger Erik. ”Det är modernt.”",
-   "Aiko mäter rummen och skriver upp alla mått. Sovrummet är tre gånger fyra meter, alltså tolv kvadratmeter. Takhöjden är två och en halv meter.",
-   "Uteplatsen har söderläge och får sol hela dagen. ”I den hörnan kan vi ha bordet”, säger Aiko och pekar på ritningen.",
-   "På vinden finns det också plats. ”Där kan vi göra ett arbetsrum en dag”, säger Erik."
+   "Kenji bor i en etta på 32 kvadratmeter. Nu ska hans syster Yuki flytta till Sverige, och de vill bo tillsammans. De behöver en tvåa eller en trea.",
+   "På lördagen går de på visning. Lägenheten är en tvåa med en boyta på 58 kvadratmeter. Den har öppen planlösning: kök och vardagsrum är ett stort ljust rum. – Fint, säger Yuki, men var ska man laga mat när någon sover?",
+   "Nästa lägenhet är en trea. Den är lite mindre, men planlösningen är bättre för dem. Där finns två små sovrum, så att var och en får ett eget rum. Fönstren är nya och täta, så det blir inte kallt på vintern.",
+   "Kenji och Yuki väljer trean. Sedan börjar de packa i Kenjis etta. Frysen måste vara tom innan de flyttar.",
+   "Yuki lägger bär och bröd i fryspåsar och stänger dem med gummisnoddar. – Ta en tät väska till påsarna, säger Kenji, annars blir allt blött i bilen. Hon skrattar: – Det är bara tio minuter till den nya lägenheten!"
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur stor är boytan i radhuset?",
+    "promptSv": "Hur stor är Kenjis etta?",
     "options": [
-     "60 kvadratmeter",
-     "110 kvadratmeter",
+     "58 kvadratmeter",
+     "85 kvadratmeter",
      "12 kvadratmeter",
-     "85 kvadratmeter"
+     "32 kvadratmeter"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Boytan är 110 kvadratmeter.",
-    "explanationJa": "{居住面積|きょじゅうめんせき}は110{平方|へいほう}メートルです。"
+    "correctIndex": 3,
+    "explanationSv": "Kenji bor i en etta på 32 kvadratmeter.",
+    "explanationJa": "ケンジのワンルームは32{平方|へいほう}メートルです。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Var bodde Aiko när hon kom till Sverige?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att lägenheten har öppen planlösning?",
     "options": [
-     "I en trea",
-     "I en villa",
-     "I en etta",
-     "I ett radhus"
+     "Alla fönster kan öppnas.",
+     "Den har många små rum.",
+     "Man kan flytta in i dag.",
+     "Kök och vardagsrum är ett rum."
     ],
-    "correctIndex": 2,
-    "explanationSv": "Hon bodde i en etta när hon kom till Sverige.",
-    "explanationJa": "スウェーデンに{来|き}たときはワンルームに{住|す}んでいました。"
+    "correctIndex": 3,
+    "explanationSv": "Den har öppen planlösning: kök och vardagsrum är ett stort ljust rum.",
+    "explanationJa": "「öppen planlösning」は、{台所|だいどころ}とリビングが1つの{部屋|へや}になっていることです。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "Erik vill ha en vägg mellan köket och vardagsrummet.",
+    "statementSv": "Trean har större boyta än tvåan.",
     "correct": false,
-    "explanationSv": "Erik vill riva väggen och få öppen planlösning.",
-    "explanationJa": "{壁|かべ}を{取|と}り{壊|こわ}してオープンな{間取|まど}りにしたいと{思|おも}っています。"
+    "explanationSv": "Den är lite mindre, men planlösningen är bättre för dem.",
+    "explanationJa": "3{部屋|へや}のアパートのほうが{少|すこ}し{狭|せま}いですが、{間取|まど}りが{二人|ふたり}に{合|あ}っています。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "promptSv": "Hur stort är sovrummet?",
+    "focus": "inference",
+    "promptSv": "Varför väljer de trean?",
     "options": [
-     "Tre kvadratmeter",
-     "Fyra kvadratmeter",
-     "Tjugo kvadratmeter",
-     "Tolv kvadratmeter"
+     "Den är störst.",
+     "Den har öppen planlösning.",
+     "Den ligger nära Yukis skola.",
+     "Var och en kan få ett eget rum."
     ],
     "correctIndex": 3,
-    "explanationSv": "Sovrummet är tre gånger fyra meter, alltså tolv kvadratmeter.",
-    "explanationJa": "{寝室|しんしつ}は3×4メートルで、12{平方|へいほう}メートルです。"
+    "explanationSv": "Där finns två små sovrum, så att var och en får ett eget rum.",
+    "explanationJa": "{寝室|しんしつ}が2つあり、それぞれが{自分|じぶん}の{部屋|へや}を{持|も}てるからです。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Uteplatsen får mycket sol.",
+    "statementSv": "Yuki tycker att det inte är så viktigt med en tät väska.",
     "correct": true,
-    "explanationSv": "Uteplatsen har söderläge och får sol hela dagen.",
-    "explanationJa": "{南向|みなみむ}きで、{一日中|いちにちじゅう}{日|ひ}が{当|あ}たります。"
+    "explanationSv": "Hon skrattar: – Det är bara tio minuter till den nya lägenheten!",
+    "explanationJa": "ユキは「{新|あたら}しいアパートまで10{分|ぷん}だけ」と{笑|わら}っているので、あまり{心配|しんぱい}していません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om planlösningar och storlekar: hur man räknar rum i Sverige och i Japan, öppen planlösning, och hur stor bostad man behöver.",
+  "scenarioSv": "Ni pratar om lägenheter och om hur man vill bo.",
   "discussionPoints": [
-   "Hur många rum har din bostad, räknat på svenskt sätt?",
-   "Hur anger man storlek på bostäder i Japan, till exempel med tatami eller 1LDK?",
+   "Hur stor är din bostad, och hur många rum har den?",
    "Tycker du om öppen planlösning? Varför eller varför inte?",
-   "Hur många kvadratmeter behöver en person, tycker du?"
+   "Hur beskriver man storleken på en lägenhet i Japan? Jämför med etta, tvåa och trea.",
+   "Vad är viktigast för dig när du letar bostad?"
   ]
  },
  "standard": 2

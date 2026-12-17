@@ -1,65 +1,53 @@
 {
  "id": "m.kvantmekanikens-grundideer",
- "contentVersion": 7,
- "updatedAt": "2026-12-09",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-17",
  "titleSv": "Kvantmekanikens grundidéer",
  "titleJa": "{量子力学|りょうしりきがく}の{基本的|きほんてき}な{考|かんが}え{方|かた}",
- "descriptionSv": "Lär dig kvantmekanikens viktigaste idéer, som att partiklar kan bete sig som vågor och vara i flera lägen på en gång, och hur de används i elektronik och kvantdatorer.",
- "descriptionJa": "{粒子|りゅうし}が{波|なみ}のようにふるまったり、いくつもの{状態|じょうたい}に{同時|どうじ}にあったりするといった{量子力学|りょうしりきがく}のいちばん{大切|たいせつ}な{考|かんが}え{方|かた}と、それが{電子機器|でんしきき}や{量子|りょうし}コンピューターにどう{使|つか}われているかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara några grundidéer i kvantmekaniken och relativitetsteorin och beskriva experiment som visar hur konstig naturen kan vara.",
+ "descriptionJa": "{量子力学|りょうしりきがく}と{相対性理論|そうたいせいりろん}の{基本的|きほんてき}な{考|かんが}え{方|かた}を{説明|せつめい}し、{自然|しぜん}がどれほど{不思議|ふしぎ}かを{示|しめ}す{実験|じっけん}を{説明|せつめい}できるようになります。",
  "categoryId": "R06-A03-T06",
  "tags": [
   "fysik",
-  "modern fysik"
+  "kvantmekanik"
  ],
  "level": "C1",
  "prerequisites": [
-  "m.relativitetsteori"
+  "m.radioaktivitet-och-karnreaktioner"
  ],
  "related": [],
- "recommendedOrder": 3366,
+ "recommendedOrder": 3310.6385,
  "words": [
+  {
+   "senseId": "s.tvillingparadox.1",
+   "active": true
+  },
+  {
+   "senseId": "s.atomur.1",
+   "active": true
+  },
+  {
+   "senseId": "s.svart-hål.1",
+   "active": true
+  },
   {
    "senseId": "s.kvantmekanik.1",
    "active": true
   },
   {
    "senseId": "s.våg-partikeldualitet.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.dubbelspalt.1",
    "active": true
   },
   {
-   "senseId": "s.interferens.1",
-   "active": true
-  },
-  {
-   "senseId": "s.sannolikhet.1",
-   "active": true
-  },
-  {
-   "senseId": "s.slump.1",
-   "active": true
-  },
-  {
-   "senseId": "s.förutsäga.1",
-   "active": true
-  },
-  {
    "senseId": "s.osäkerhetsprincip.1",
-   "active": false
-  },
-  {
-   "senseId": "s.suddig.1",
    "active": true
   },
   {
    "senseId": "s.superposition.1",
-   "active": true
-  },
-  {
-   "senseId": "s.mätning.1",
    "active": true
   },
   {
@@ -68,135 +56,91 @@
   },
   {
    "senseId": "s.tunneleffekt.1",
-   "active": false
-  },
-  {
-   "senseId": "s.sammanflätning.1",
-   "active": false
-  },
-  {
-   "senseId": "s.kvantdator.1",
-   "active": true
-  },
-  {
-   "senseId": "s.elektronmikroskop.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "En konstig värld",
+  "titleSv": "Fysikens två stora teorier",
   "paragraphs": [
-   "Yuki och Markus sitter på en restaurang i Göteborg. Markus forskar i fysik, och Yuki undrar vad han egentligen gör. – Jag arbetar med kvantmekanik, säger Markus. Det är fysiken för de allra minsta sakerna, som elektroner och fotoner. Där gäller helt andra regler än i vardagen.",
-   "– Ta experimentet med dubbelspalten, fortsätter han. Om man skickar ljus genom två smala spalter, får man ljusa och mörka streck på väggen. Det är interferens, alltså vågor som möts. Men om man skickar en elektron i taget, får man samma mönster! Elektronen beter sig både som en partikel och som en våg. Det kallas våg-partikeldualitet.",
-   "– Vart den enskilda elektronen tar vägen är ren slump, säger Markus. Vi kan inte förutsäga det, bara räkna ut sannolikheten. Och enligt osäkerhetsprincipen kan vi aldrig veta exakt både var en elektron är och hur den rör sig. Bilden blir alltid lite suddig.",
-   "Yuki tar fram ett mynt och snurrar det på bordet. – Medan myntet snurrar är det varken krona eller klave, säger Markus. En elektron kan vara i en sådan superposition. Först vid en mätning blir det det ena eller det andra. Har du hört talas om Schrödingers katt? Yuki skrattar. – Katten i lådan som både lever och är död?",
-   "Markus berättar om fler konstiga saker: om tunneleffekten, där en elektron kan ta sig igenom en vägg, och om sammanflätning, där två partiklar hänger ihop över långa avstånd. – Men det är inte bara teori, säger han. Elektronmikroskop och minnet i din mobil bygger på kvantmekanik. Och här i Göteborg bygger man en kvantdator."
+   "Den moderna fysiken bygger på två stora teorier. Relativitetsteorin beskriver det mycket stora och det mycket snabba. Kvantmekaniken beskriver det mycket lilla. Båda teorierna ger resultat som verkar konstiga, men de stämmer mycket bra med experiment.",
+   "Ett känt exempel från relativitetsteorin är tvillingparadoxen. En tvilling reser ut i rymden nästan lika fort som ljuset, medan den andra stannar hemma. När resenären kommer tillbaka, har det gått mindre tid för henne, och hon är yngre än sin syster. Det låter som fantasi, men med atomur, som är världens mest noggranna klockor, har man mätt att tiden verkligen går olika fort. Tiden går också långsammare nära något mycket tungt. Nära ett svart hål, där inte ens ljus kan komma ut, går den nästan inte alls.",
+   "Kvantmekaniken är fysiken för atomer, elektroner och fotoner. Där gäller andra regler än i vardagen. Ljus och elektroner har en våg-partikeldualitet: ibland beter de sig som vågor och ibland som små partiklar. Det syns tydligt i experimentet med en dubbelspalt, en skiva med två smala öppningar. När man skickar elektroner genom den, en i taget, bildas ett mönster av ljusa och mörka streck, som om varje elektron gick genom båda öppningarna på en gång.",
+   "En annan grundidé är osäkerhetsprincipen. Den säger att man inte samtidigt kan veta exakt var en partikel är och exakt hur den rör sig. Det beror inte på dåliga apparater, utan på naturen själv. En partikel kan också vara i superposition, alltså i flera lägen på en gång, tills man mäter den. För att visa hur konstigt det blir om man använder de reglerna på stora saker, hittade en forskare 1935 på Schrödingers katt, en katt som både lever och är död tills någon öppnar lådan.",
+   "Kvantmekaniken är inte bara teori. Tunneleffekten, där en elektron kan ta sig igenom en vägg som den egentligen inte kommer över, används i minnet i våra mobiler och datorer."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad handlar kvantmekaniken om enligt Markus?",
+    "promptSv": "Vad beskriver kvantmekaniken?",
     "options": [
-     "Stjärnor och planeter",
-     "De allra minsta sakerna, som elektroner och fotoner",
-     "Hur man bygger hus",
-     "Väder och klimat"
+     "Det mycket lilla",
+     "Det mycket stora",
+     "Det mycket snabba",
+     "Svarta hål"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Det är fysiken för de allra minsta sakerna, som elektroner och fotoner.",
-    "explanationJa": "{電子|でんし}や{光子|こうし}のような、いちばん{小|ちい}さなものです。"
+    "correctIndex": 0,
+    "explanationSv": "Kvantmekaniken beskriver det mycket lilla.",
+    "explanationJa": "{量子力学|りょうしりきがく}は、とても{小|ちい}さなものを{説明|せつめい}します。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad händer när man skickar en elektron i taget genom dubbelspalten?",
-    "options": [
-     "Ingenting syns på väggen",
-     "Man får samma mönster av streck",
-     "Elektronerna studsar tillbaka",
-     "Väggen blir helt ljus"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Men om man skickar en elektron i taget, får man samma mönster!",
-    "explanationJa": "{同|おな}じ{線|せん}の{模様|もよう}ができます。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
     "focus": "usage",
-    "promptSv": "Varför snurrar Yuki ett mynt på bordet?",
+    "promptSv": "Vad har man använt atomur till, enligt texten?",
     "options": [
-     "För att visa vad en superposition är",
-     "För att betala kaffet",
-     "För att bestämma vem som ska börja",
-     "För att hon har tråkigt"
+     "Att mäta att tiden går olika fort",
+     "Att skicka elektroner genom en dubbelspalt",
+     "Att se ett svart hål",
+     "Att resa ut i rymden"
     ],
     "correctIndex": 0,
-    "explanationSv": "– Medan myntet snurrar är det varken krona eller klave, säger Markus. En elektron kan vara i en sådan superposition.",
-    "explanationJa": "{重|かさ}ね{合|あ}わせのたとえにするためです。"
+    "explanationSv": "Det låter som fantasi, men med atomur, som är världens mest noggranna klockor, har man mätt att tiden verkligen går olika fort.",
+    "explanationJa": "{原子時計|げんしどけい}を{使|つか}って、{時間|じかん}が{本当|ほんとう}に{違|ちが}う{速|はや}さで{進|すす}むことが{測|はか}られました。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "inference",
+    "statementSv": "Elektroner beter sig alltid som små partiklar.",
+    "correct": false,
+    "explanationSv": "Ljus och elektroner har en våg-partikeldualitet: ibland beter de sig som vågor och ibland som små partiklar.",
+    "explanationJa": "{電子|でんし}は、ときには{波|なみ}のように、ときには{粒|つぶ}のようにふるまいます。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Markus säger att man kan förutsäga exakt vart en elektron tar vägen.",
+    "statementSv": "Osäkerhetsprincipen beror på att apparaterna är dåliga.",
     "correct": false,
-    "explanationSv": "Vi kan inte förutsäga det, bara räkna ut sannolikheten.",
-    "explanationJa": "{確率|かくりつ}しか{計算|けいさん}できません。"
+    "explanationSv": "Det beror inte på dåliga apparater, utan på naturen själv.",
+    "explanationJa": "{不確定性原理|ふかくていせいげんり}は、{装置|そうち}が{悪|わる}いからではなく、{自然|しぜん}そのものの{性質|せいしつ}によるものです。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "detail",
-    "statementSv": "Minnet i en mobil bygger på kvantmekanik.",
-    "correct": true,
-    "explanationSv": "Elektronmikroskop och minnet i din mobil bygger på kvantmekanik.",
-    "explanationJa": "{携帯電話|けいたいでんわ}のメモリーは{量子力学|りょうしりきがく}にもとづいています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Dubbelspaltexperimentet ger ett interferensmönster även när elektroner skickas en i taget.",
-    "source": "Nationalencyklopedin, uppslaget ”dubbelspaltexperiment”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Heisenberg formulerade osäkerhetsprincipen år 1927. Schrödingers katt är ett tankeexperiment från 1935.",
-    "source": "Nationalencyklopedin, uppslagen ”osäkerhetsrelation” och ”Erwin Schrödinger”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Flashminnen, som i mobiler och USB-minnen, använder tunneleffekten för att skriva data. Tunneleffekten gör också fusionen i solens kärna möjlig.",
-    "source": "Nationalencyklopedin, uppslaget ”tunneleffekt”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Chalmers tekniska högskola i Göteborg bygger en svensk kvantdator inom Wallenberg Centre for Quantum Technology. De flesta kvantdatorer kyls till nära absoluta nollpunkten.",
-    "source": "Chalmers tekniska högskola, Wallenberg Centre for Quantum Technology",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Einstein kallade sammanflätning ”spooky action at a distance”, på svenska ofta ”spöklik verkan på avstånd”.",
-    "source": "Nationalencyklopedin, uppslaget ”sammanflätning”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "promptSv": "Var används tunneleffekten i vardagen?",
+    "options": [
+     "I atomur",
+     "I minnet i mobiler och datorer",
+     "I kärnkraftverk",
+     "I rymdskepp"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Tunneleffekten, där en elektron kan ta sig igenom en vägg som den egentligen inte kommer över, används i minnet i våra mobiler och datorer.",
+    "explanationJa": "トンネル{効果|こうか}は、{携帯電話|けいたいでんわ}やコンピューターのメモリに{使|つか}われています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om kvantmekanikens konstiga idéer.",
+  "scenarioSv": "Ni pratar om modern fysik och om idéer som verkar konstiga.",
   "discussionPoints": [
-   "Vilken idé i kvantmekaniken tycker du är konstigast?",
-   "Tror du att allt i naturen kan förutsägas, eller finns det slump?",
-   "Har du hört talas om Schrödingers katt förut? Vad tänker du om den?",
-   "Vad skulle du vilja använda en kvantdator till?"
+   "Vilken av idéerna i texten tycker du är konstigast?",
+   "Om du hade en tvilling, skulle du vilja vara den som reser eller den som stannar hemma?",
+   "Har du hört talas om Schrödingers katt förut? I vilket sammanhang?",
+   "Tror du att man någon gång kommer att förstå kvantmekaniken helt?"
   ]
  },
  "standard": 2

@@ -1,35 +1,24 @@
 {
  "id": "m.hallning-och-balans",
- "contentVersion": 4,
- "updatedAt": "2026-12-03",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-17",
  "titleSv": "Hållning och balans",
  "titleJa": "{姿勢|しせい}とバランス",
- "descriptionSv": "Lär dig beskriva hur någon sitter och står, och hur man pratar om att hålla balansen eller ramla.",
- "descriptionJa": "{人|ひと}の{座|すわ}り{方|かた}や{立|た}ち{方|かた}の{描写|びょうしゃ}と、バランスを{保|たも}つことや{転|ころ}ぶことについての{話|はな}し{方|かた}を{学|まな}びます。",
+ "descriptionSv": "Lär dig beskriva hur någon sitter, står och går, och prata om att hålla balansen och om hur man kan undvika att ramla.",
+ "descriptionJa": "{座|すわ}り{方|かた}・{立|た}ち{方|かた}・{歩|ある}き{方|かた}を{説明|せつめい}し、バランスを{保|たも}つことや{転|ころ}ばないようにする{方法|ほうほう}について{話|はな}せるようになります。",
  "categoryId": "R02-A01-T02",
  "tags": [
-  "kropp",
-  "hållning"
+  "kroppen",
+  "hälsa",
+  "äldre"
  ],
- "level": "A2",
+ "level": "B1",
  "prerequisites": [
-  "m.senor-och-fasten"
+  "m.blickar-miner-och-hander"
  ],
  "related": [],
- "recommendedOrder": 715,
+ "recommendedOrder": 700.6245,
  "words": [
-  {
-   "senseId": "s.hållning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.rak-i-ryggen.1",
-   "active": true
-  },
-  {
-   "senseId": "s.sjunka-ihop.1",
-   "active": true
-  },
   {
    "senseId": "s.framåtlutad.1",
    "active": true
@@ -40,14 +29,6 @@
   },
   {
    "senseId": "s.sittställning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ergonomisk.1",
-   "active": true
-  },
-  {
-   "senseId": "s.balans.1",
    "active": true
   },
   {
@@ -63,10 +44,6 @@
    "active": true
   },
   {
-   "senseId": "s.tyngdpunkt.1",
-   "active": true
-  },
-  {
    "senseId": "s.ostadig.1",
    "active": true
   },
@@ -77,91 +54,94 @@
   {
    "senseId": "s.luta-sig.1",
    "active": true
+  },
+  {
+   "senseId": "s.lårben.1",
+   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Hållning och balans",
+  "titleSv": "Daniel och mormor tränar",
   "paragraphs": [
-   "Leos mormor tittar på honom när han spelar på mobilen. Han sitter framåtlutad och sjunker ihop i soffan.",
-   "– Sitt rak i ryggen, säger hon. Annars blir du kutryggig som morfar. Din hållning är viktig.",
-   "Leo säger inget, men han vet att hon har rätt. På jobbet har han en ergonomisk stol och försöker byta sittställning ofta.",
-   "Mormor själv tränar balans. Hon har snubblat två gånger i år och är lite ostadig. Varje morgon balanserar hon på ett ben vid köksbänken.",
-   "– Det är viktigt att hålla balansen. Om jag tappar balansen kan jag hålla i bänken, säger hon. Hennes läkare säger att hon ska böja knäna lite, så att tyngdpunkten kommer längre ner.",
-   "Leo försöker också stå på ett ben. Efter fem sekunder måste han luta sig mot väggen. – Du behöver träna mer än jag, skrattar mormor."
+   "Daniel jobbar vid en dator hela dagarna. Han sitter ofta framåtlutad över tangentbordet, och på kvällen har han ont i nacken. – Du börjar bli kutryggig, säger hans sambo. Du måste byta sittställning oftare.",
+   "Daniels mormor Elsa är 82 år. Förra vintern snubblade hon på en matta hemma. Hon tappade balansen och ramlade, och lårbenet gick av. Hon blev opererad och fick ligga på sjukhuset i två veckor.",
+   "Efter operationen var hon ostadig på benen och rädd för att ramla igen. Nu går hon till en fysioterapeut två gånger i veckan. Där övar hon på att hålla balansen. Hon balanserar på ett ben och lutar sig mot en stol om det behövs.",
+   "En dag följer Daniel med. Fysioterapeuten ber honom också stå på ett ben. Efter tio sekunder börjar han vingla. Mormor skrattar. – Du behöver träna mer än jag!",
+   "Nu tränar de tillsammans en gång i veckan. Daniel har köpt en ny stol till jobbet, och mormor har tagit bort mattorna hemma. – Det är aldrig för sent att börja, säger hon."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur sitter Leo?",
+    "promptSv": "Hur sitter Daniel ofta vid datorn?",
     "options": [
      "Rak i ryggen",
-     "På golvet",
      "Framåtlutad",
-     "Stilla"
+     "Med benen på bordet",
+     "Liggande på soffan"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Han sitter framåtlutad.",
-    "explanationJa": "{前|まえ}かがみです。"
+    "correctIndex": 1,
+    "explanationSv": "Han sitter ofta framåtlutad över tangentbordet, och på kvällen har han ont i nacken.",
+    "explanationJa": "キーボードの{上|うえ}に{前|まえ}かがみで{座|すわ}っています。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad har Leo på jobbet?",
+    "promptSv": "Varför ramlade mormor Elsa?",
     "options": [
-     "En ergonomisk stol",
-     "En soffa",
-     "Ett nytt bord",
-     "En ny mobil"
+     "Hon halkade på isen.",
+     "Hon snubblade på en matta.",
+     "Hon blev yr.",
+     "Hon föll från en stol."
     ],
-    "correctIndex": 0,
-    "explanationSv": "På jobbet har han en ergonomisk stol.",
-    "explanationJa": "{体|からだ}にやさしい{椅子|いす}です。"
+    "correctIndex": 1,
+    "explanationSv": "Förra vintern snubblade hon på en matta hemma.",
+    "explanationJa": "{家|いえ}でマットにつまずきました。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "Mormor har snubblat i år.",
-    "correct": true,
-    "explanationSv": "Hon har snubblat två gånger i år.",
-    "explanationJa": "そうです。"
+    "statementSv": "Elsa bröt armen när hon ramlade.",
+    "correct": false,
+    "explanationSv": "Hon tappade balansen och ramlade, och lårbenet gick av.",
+    "explanationJa": "{折|お}れたのは{腕|うで}ではなく{大腿骨|だいたいこつ}です。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "promptSv": "Varför ska mormor böja knäna?",
+    "focus": "usage",
+    "promptSv": "Vad övar Elsa på hos fysioterapeuten?",
     "options": [
-     "För att det är skönt",
-     "Så att tyngdpunkten kommer längre ner",
-     "För att hålla värmen",
-     "För att se bättre"
+     "Att springa fort",
+     "Att hålla balansen",
+     "Att simma",
+     "Att lyfta tungt"
     ],
     "correctIndex": 1,
-    "explanationSv": "… så att tyngdpunkten kommer längre ner.",
-    "explanationJa": "{重心|じゅうしん}を{下|さ}げるためです。"
+    "explanationSv": "Där övar hon på att hålla balansen.",
+    "explanationJa": "バランスを{保|たも}つ{練習|れんしゅう}をしています。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Leo har bättre balans än mormor.",
-    "correct": false,
-    "explanationSv": "Du behöver träna mer än jag.",
-    "explanationJa": "おばあちゃんのほうがバランスがいいです。"
+    "statementSv": "Elsa har ändrat något hemma för att inte ramla igen.",
+    "correct": true,
+    "explanationSv": "Daniel har köpt en ny stol till jobbet, och mormor har tagit bort mattorna hemma.",
+    "explanationJa": "つまずかないように、{家|いえ}のマットを{片|かた}づけました。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hållning och balans.",
+  "scenarioSv": "Ni pratar om hållning, balans och om att inte ramla.",
   "discussionPoints": [
-   "Hur sitter du när du använder mobilen?",
-   "Kan du stå på ett ben länge?",
-   "Har du en ergonomisk stol?",
-   "Har du snubblat eller tappat balansen nyligen?"
+   "Hur sitter du när du jobbar eller pluggar?",
+   "Hur länge kan du stå på ett ben?",
+   "Har du någon gång snubblat och ramlat? Vad hände?",
+   "Vad gör äldre i Japan för att träna balansen?"
   ]
  },
  "standard": 2

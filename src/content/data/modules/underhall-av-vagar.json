@@ -1,26 +1,29 @@
 {
  "id": "m.underhall-av-vagar",
- "contentVersion": 6,
- "updatedAt": "2026-12-09",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-17",
  "titleSv": "Underhåll av vägar",
  "titleJa": "{道路|どうろ}の{維持管理|いじかんり}",
- "descriptionSv": "Du lär dig att prata om hur vägar sköts året runt: vilka skador som kommer efter vintern, vem som ansvarar för en väg och hur man anmäler ett fel, och varför uppskjutet underhåll blir en fråga i politiken.",
- "descriptionJa": "{一年|いちねん}を{通|とお}して{道路|どうろ}がどのように{管理|かんり}されているかを{話|はな}せるようになります。{冬|ふゆ}のあとにどんな{傷|いた}みが{出|で}るのか、だれが{道路|どうろ}に{責任|せきにん}をもつのか、{不具合|ふぐあい}をどう{通報|つうほう}するのか、そして{先送|さきおく}りされた{維持管理|いじかんり}がなぜ{政治|せいじ}の{問題|もんだい}になるのかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara vem som sköter vägarna, vilka skador som uppstår under året och vad som händer när underhållet skjuts upp.",
+ "descriptionJa": "{誰|だれ}が{道路|どうろ}を{管理|かんり}しているか、{一年|いちねん}の{間|あいだ}にどんな{傷|いた}みが{起|お}こるか、そして{維持管理|いじかんり}を{先送|さきおく}りするとどうなるかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A05-T04",
  "tags": [
-  "vägar",
-  "underhåll",
-  "infrastruktur"
+  "väg",
+  "underhåll"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
   "m.vagarbeten"
  ],
  "related": [],
- "recommendedOrder": 4147,
+ "recommendedOrder": 4110.636600000001,
  "words": [
   {
-   "senseId": "s.underhåll.1",
+   "senseId": "s.leda-om.1",
+   "active": true
+  },
+  {
+   "senseId": "s.körplåt.1",
    "active": true
   },
   {
@@ -28,15 +31,7 @@
    "active": true
   },
   {
-   "senseId": "s.inspektera.1",
-   "active": false
-  },
-  {
    "senseId": "s.tjälskada.1",
-   "active": true
-  },
-  {
-   "senseId": "s.spricka.1",
    "active": true
   },
   {
@@ -44,19 +39,7 @@
    "active": true
   },
   {
-   "senseId": "s.slitage.1",
-   "active": true
-  },
-  {
-   "senseId": "s.felanmäla.1",
-   "active": true
-  },
-  {
    "senseId": "s.lappa.2",
-   "active": true
-  },
-  {
-   "senseId": "s.laga.2",
    "active": true
   },
   {
@@ -64,16 +47,8 @@
    "active": true
   },
   {
-   "senseId": "s.salta.2",
-   "active": true
-  },
-  {
    "senseId": "s.vägkant.1",
    "active": true
-  },
-  {
-   "senseId": "s.röja.2",
-   "active": false
   },
   {
    "senseId": "s.dikesrensning.1",
@@ -85,101 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Hål i vägen",
+  "titleSv": "Vägar som behöver vård",
   "paragraphs": [
-   "Efter en kall vinter är vägarna i kommunen i dåligt skick. När tjälen går ur marken kommer tjälskador: sprickor, gropar och stora potthål. Yuki cyklar till jobbet och måste cykla runt flera hål varje morgon.",
-   "En dag cyklar hon ner i ett potthål och ramlar nästan. Hon tar en bild och felanmäler hålet i kommunens app. Redan dagen efter kommer två vägarbetare och lappar hålet med ny asfalt.",
-   "Lars arbetar med underhåll på kommunen. – Kommunen är väghållare för gatorna i stan, men för de stora vägarna är det Trafikverket, förklarar han. På vintern ansvarar vi för halkbekämpningen: vi saltar gatorna och sandar gång- och cykelvägarna.",
-   "På sommaren inspekterar han broar och gator och bestämmer vilka gator de ska laga först. Längs landsvägarna röjer man sly och klipper gräset vid vägkanten, så att de som kör bil ser djur som vill gå över vägen. Dikesrensning är också viktigt: om diket är igenväxt blir vägen blöt och slitaget blir större.",
-   "Men pengarna räcker inte till allt. – Vi har en stor underhållsskuld, säger Lars. Om vi inte lägger ny asfalt nu blir det mycket dyrare om tio år. I lokaltidningen kräver många invånare att politikerna satsar mer på vägarna."
+   "En väg är aldrig färdig. Någon måste ta hand om den hela året, och det är väghållarens ansvar. Väghållaren är den som ansvarar för vägen: Trafikverket för de stora vägarna, kommunen för gatorna i staden och ofta en vägförening för små vägar på landet.",
+   "Vintern är svår för vägarna. När vattnet i marken fryser tar det mer plats, och vägen lyfts lite. På våren tinar marken och blir mjuk, och då spricker asfalten. Sådana tjälskador kan bli till potthål, djupa hål i asfalten som kan skada bilarna. Kommunerna lappar många hål varje vår, men ett lappat hål håller sällan lika länge som en ny beläggning.",
+   "På vintern pågår också halkbekämpning. Bilvägar saltas, och på gångvägar och cykelvägar sprider man sand eller grus. Arbetet börjar ofta mitt i natten, så att vägarna är klara när folk ska till jobbet.",
+   "På sommaren handlar arbetet mer om vatten. Om vattnet inte kan rinna bort från vägen blir den blöt och får lättare skador. Därför gör man dikesrensning: en grävmaskin tar bort jord och växter som har samlats i groparna längs vägen. Man klipper också gräset vid vägkanten, så att man ser djur som vill gå över vägen.",
+   "När en gata ska grävas upp för nya rör eller kablar måste man leda om trafiken en annan väg. Om trafiken måste kunna köra där på natten, lägger man körplåtar, tunga stålplåtar, över hålet. Allt detta kostar pengar. Många kommuner har skjutit upp arbetet i flera år och har nu en stor underhållsskuld. Ju längre man väntar, desto dyrare blir det till slut att laga vägarna."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför finns det många hål i vägarna på våren?",
+    "focus": "detail",
+    "promptSv": "Vem är väghållare för gatorna i staden?",
     "options": [
-     "Det har varit för mycket trafik på sommaren",
-     "Tjälen går ur marken och ger tjälskador",
-     "Vägarbetarna har grävt upp gatorna",
-     "Snöplogen har skadat asfalten"
+     "Trafikverket",
+     "En vägförening",
+     "Kommunen",
+     "Polisen"
     ],
-    "correctIndex": 1,
-    "explanationSv": "När tjälen går ur marken kommer tjälskador: sprickor, gropar och stora potthål.",
-    "explanationJa": "{地面|じめん}の{凍結|とうけつ}が{解|と}けると、{凍上被害|とうじょうひがい}が{出|で}るからです。"
+    "correctIndex": 2,
+    "explanationSv": "Väghållaren är den som ansvarar för vägen: Trafikverket för de stora vägarna, kommunen för gatorna i staden och ofta en vägförening för små vägar på landet.",
+    "explanationJa": "{町|まち}の{通|とお}りの{道路管理者|どうろかんりしゃ}は{自治体|じちたい}です。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad gör Yuki efter att hon har cyklat ner i hålet?",
-    "options": [
-     "Hon felanmäler hålet i kommunens app",
-     "Hon lagar hålet själv",
-     "Hon ringer polisen",
-     "Hon slutar cykla"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Hon tar en bild och felanmäler hålet i kommunens app.",
-    "explanationJa": "{市|し}のアプリで{穴|あな}を{通報|つうほう}します。"
+    "statementSv": "Tjälskador uppstår när marken tinar på våren.",
+    "correct": true,
+    "explanationSv": "På våren tinar marken och blir mjuk, och då spricker asfalten.",
+    "explanationJa": "{春|はる}に{地面|じめん}が{解|と}けてやわらかくなると、アスファルトにひびが{入|はい}ります。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vem är väghållare för de stora vägarna?",
+    "focus": "usage",
+    "promptSv": "Vad gör man vid halkbekämpning?",
     "options": [
-     "Trafikverket",
-     "Kommunen",
-     "En vägförening",
-     "Lokaltidningen"
+     "Saltar eller sandar vägen",
+     "Tar bort gräs vid vägkanten",
+     "Lägger körplåtar",
+     "Leder om trafiken"
     ],
     "correctIndex": 0,
-    "explanationSv": "– Kommunen är väghållare för gatorna i stan, men för de stora vägarna är det Trafikverket, förklarar han.",
-    "explanationJa": "{大|おお}きな{道路|どうろ}の{管理者|かんりしゃ}は{交通庁|こうつうちょう}です。"
+    "explanationSv": "Bilvägar saltas, och på gångvägar och cykelvägar sprider man sand eller grus.",
+    "explanationJa": "{凍結防止作業|とうけつぼうしさぎょう}では、{道路|どうろ}に{塩|しお}や{砂|すな}をまきます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Kommunen saltar gång- och cykelvägarna.",
-    "correct": false,
-    "explanationSv": "På vintern ansvarar vi för halkbekämpningen: vi saltar gatorna och sandar gång- och cykelvägarna.",
-    "explanationJa": "{歩道|ほどう}と{自転車道|じてんしゃどう}には、{塩|しお}ではなく{砂|すな}をまきます。"
+    "focus": "inference",
+    "promptSv": "Varför lägger man körplåtar över ett hål i gatan?",
+    "options": [
+     "För att vattnet ska rinna bort",
+     "För att bilarna ska kunna köra där",
+     "För att leda om trafiken",
+     "För att laga potthål"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Om trafiken måste kunna köra där på natten, lägger man körplåtar, tunga stålplåtar, över hålet.",
+    "explanationJa": "{夜|よる}も{車|くるま}が{通|とお}れるように、{穴|あな}の{上|うえ}に{覆工板|ふっこうばん}を{置|お}きます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Lars tycker att det blir dyrt att vänta med underhållet.",
-    "correct": true,
-    "explanationSv": "Om vi inte lägger ny asfalt nu blir det mycket dyrare om tio år.",
-    "explanationJa": "{今|いま}{舗装|ほそう}しないと、10{年後|ねんご}にはもっと{高|たか}くつくと{言|い}っています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Trafikverket är väghållare för de statliga vägarna, kommunerna för de kommunala gatorna, och många små vägar sköts av enskilda väghållare som vägföreningar.",
-    "source": "Trafikverket, om väghållare och vägnätet",
-    "checked": "2026-11-22",
-    "recheck": "årligen"
-   },
-   {
-    "text": "När tjälen går ur marken på våren uppstår ofta tjälskador som sprickor och potthål i vägarna.",
-    "source": "VTI (Statens väg- och transportforskningsinstitut), om tjälskador på vägar",
-    "checked": "2026-11-22",
-    "recheck": "aldrig"
+    "statementSv": "Att skjuta upp underhållet sparar pengar i längden.",
+    "correct": false,
+    "explanationSv": "Ju längre man väntar, desto dyrare blir det till slut att laga vägarna.",
+    "explanationJa": "{修理|しゅうり}を{先送|さきおく}りすればするほど、{最後|さいご}には{高|たか}くつきます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur vägarna sköts där ni bor.",
+  "scenarioSv": "Ni pratar om vägarna där ni bor och om vem som ska betala för dem.",
   "discussionPoints": [
-   "Hur är vägarna där du bor på våren?",
-   "Har du någon gång felanmält något till kommunen? Vad hände?",
-   "Vad tycker du är viktigast: snöröjning, halkbekämpning eller att laga potthål?",
-   "Ska kommunen hellre satsa på nya vägar eller på att sköta de gamla?"
+   "Finns det många potthål där du bor? Vad gör man åt dem?",
+   "Hur sköts vägarna på vintern i Japan jämfört med i Sverige?",
+   "Vad tycker du är viktigast: att bygga nya vägar eller att laga de gamla?",
+   "Har du någon gång fått köra en annan väg för att gatan var avstängd?"
   ]
  },
  "standard": 2

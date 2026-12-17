@@ -1,0 +1,149 @@
+{
+ "id": "m.fraga-efter-ratt-buss",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-16",
+ "titleSv": "Fråga efter rätt buss",
+ "titleJa": "{正|ただ}しいバスを{尋|たず}ねる",
+ "descriptionSv": "Lär dig fråga var och åt vilket håll en buss går, förstå svaret och hitta rätt hållplats i en ny stad.",
+ "descriptionJa": "バスがどこからどちらへ{行|い}くかを{尋|たず}ね、{答|こた}えを{理解|りかい}して、{知|し}らない{町|まち}で{正|ただ}しい{停留所|ていりゅうじょ}を{見|み}つけられるようになります。",
+ "categoryId": "R01-A06-T01",
+ "tags": [
+  "resor",
+  "kollektivtrafik",
+  "stad"
+ ],
+ "level": "B1",
+ "prerequisites": [
+  "m.tunnelbana-och-pendeltag"
+ ],
+ "related": [],
+ "recommendedOrder": 600.5134,
+ "words": [
+  {
+   "senseId": "s.åt-vilket-håll.1",
+   "active": true
+  },
+  {
+   "senseId": "s.åt-andra-hållet.1",
+   "active": true
+  },
+  {
+   "senseId": "s.mittemot.1",
+   "active": true
+  },
+  {
+   "senseId": "s.på-andra-sidan.1",
+   "active": true
+  },
+  {
+   "senseId": "s.varifrån.1",
+   "active": true
+  },
+  {
+   "senseId": "s.linjenummer.1",
+   "active": true
+  },
+  {
+   "senseId": "s.via.1",
+   "active": true
+  },
+  {
+   "senseId": "s.ändstation.1",
+   "active": true
+  },
+  {
+   "senseId": "s.hållplatsläge.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kliva-på.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Vilken buss ska jag ta?",
+  "paragraphs": [
+   "Yuki har just flyttat till Göteborg. I dag ska hon till en ny vän, Lena, som bor i en annan del av stan. Lena har skickat ett sms: ”Ta buss 16 och kliv av vid Kungsparken.”",
+   "Vid stationen finns en stor hållplats med många hållplatslägen: A, B, C och flera till. Yuki vet inte varifrån bussen går. Hon frågar en äldre man.",
+   "– Ursäkta, åt vilket håll går buss 16 härifrån? Mannen tittar på skylten. – Den går från läge F, säger han. Men vänta, du vill till Kungsparken? Då står du fel. Därifrån går bussen åt andra hållet.",
+   "Han pekar på andra sidan gatan. – Du ska stå där, mittemot banken. Bussen går via centrum.",
+   "Yuki går över gatan och väntar. Snart kommer en buss med rätt linjenummer längst fram. Hon kliver på och sätter sig vid fönstret.",
+   "Hon tittar på skärmen i bussen och räknar hållplatserna. Kungsparken är inte ändstationen, så hon måste själv hålla koll på när hon ska kliva av. När hon kommer fram står Lena och vinkar vid hållplatsen."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Vilken buss ska Yuki ta?",
+    "options": [
+     "Buss 6",
+     "Buss 61",
+     "Buss 4",
+     "Buss 16"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Lena har skickat ett sms: ”Ta buss 16 och kliv av vid Kungsparken.”",
+    "explanationJa": "レーナは「16{番|ばん}のバスに{乗|の}って」と{連絡|れんらく}しました。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Yuki vet direkt varifrån bussen går.",
+    "correct": false,
+    "explanationSv": "Yuki vet inte varifrån bussen går.",
+    "explanationJa": "ユキはバスがどこから{出|で}るのかわかりません。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att bussen går åt andra hållet från läge F?",
+    "options": [
+     "Den kör i fel riktning för Yuki.",
+     "Den är försenad.",
+     "Den går inte i dag.",
+     "Den är full."
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Därifrån går bussen åt andra hållet.",
+    "explanationJa": "「åt andra hållet」は{反対|はんたい}{方向|ほうこう}という{意味|いみ}です。ユキが{行|い}きたい{方向|ほうこう}とは{逆|ぎゃく}に{走|はし}ります。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "detail",
+    "promptSv": "Var ska Yuki stå?",
+    "options": [
+     "Vid läge F",
+     "Mittemot banken, på andra sidan gatan",
+     "Vid ändstationen",
+     "Inne på stationen"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "– Du ska stå där, mittemot banken.",
+    "explanationJa": "ユキは{道|みち}の{向|む}こう{側|がわ}、{銀行|ぎんこう}の{向|む}かいに{立|た}つべきです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "inference",
+    "statementSv": "Yuki måste själv hålla koll på när hon ska kliva av.",
+    "correct": true,
+    "explanationSv": "Kungsparken är inte ändstationen, så hon måste själv hålla koll på när hon ska kliva av.",
+    "explanationJa": "クングスパルケンは{終点|しゅうてん}ではないので、{自分|じぶん}で{降|お}りる{場所|ばしょ}に{気|き}をつける{必要|ひつよう}があります。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om att hitta rätt buss eller tåg i en ny stad.",
+  "discussionPoints": [
+   "Har du stått vid fel hållplats någon gång?",
+   "Frågar du människor om vägen, eller använder du en app?",
+   "Hur vet man åt vilket håll ett tåg går i Japan?",
+   "Vad är svårast när man åker buss i en ny stad?"
+  ]
+ },
+ "standard": 2
+}

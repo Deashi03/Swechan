@@ -1,29 +1,24 @@
 {
- "standard": 2,
  "id": "m.recept-och-apotek",
- "contentVersion": 7,
- "updatedAt": "2026-12-13",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-17",
  "titleSv": "Recept och apotek",
  "titleJa": "{処方箋|しょほうせん}と{薬局|やっきょく}",
- "descriptionSv": "Lär dig hämta ut medicin på apoteket, förstå vad farmaceuten säger om recept och billigare läkemedel och veta hur högkostnadsskyddet fungerar.",
- "descriptionJa": "{薬局|やっきょく}で{薬|くすり}を{受|う}け{取|と}り、{処方箋|しょほうせん}や{安|やす}い{薬|くすり}についての{薬剤師|やくざいし}の{説明|せつめい}を{理解|りかい}し、{高額療養費|こうがくりょうようひ}{制度|せいど}のしくみがわかるようになります。",
+ "descriptionSv": "Lär dig hämta ut medicin på recept, förstå vad farmaceuten säger om billigare läkemedel och veta hur skyddet mot höga kostnader fungerar.",
+ "descriptionJa": "{処方箋|しょほうせん}の{薬|くすり}を{受|う}け{取|と}り、{安|やす}い{薬|くすり}についての{薬剤師|やくざいし}の{説明|せつめい}を{理解|りかい}し、{高|たか}い{医療費|いりょうひ}から{守|まも}る{制度|せいど}のしくみがわかるようになります。",
  "categoryId": "R02-A02-T04",
  "tags": [
   "hälsa",
   "läkemedel",
   "apotek"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
-  "m.tabletter-och-kapslar"
+  "m.remiss-och-specialist"
  ],
  "related": [],
- "recommendedOrder": 832,
+ "recommendedOrder": 800.6126,
  "words": [
-  {
-   "senseId": "s.skriva-ut.1",
-   "active": true
-  },
   {
    "senseId": "s.förskriva.1",
    "active": true
@@ -63,33 +58,17 @@
   {
    "senseId": "s.verksam-substans.1",
    "active": true
-  },
-  {
-   "senseId": "s.likvärdig.1",
-   "active": true
-  },
-  {
-   "senseId": "s.generika.1",
-   "active": true
-  },
-  {
-   "senseId": "s.högkostnadsskydd.1",
-   "active": true
-  },
-  {
-   "senseId": "s.läkemedelsförmån.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "På apoteket",
+  "titleSv": "Medicin på recept",
   "paragraphs": [
-   "Läkaren har skrivit ut en medicin mot Meis eksem. Den är receptbelagd, och läkaren skickar ett e-recept. Mei kan hämta den på vilket apotek som helst.",
-   "Mormor följer med, för hon behöver förnya ett recept på sin blodtrycksmedicin. Det kan bara en läkare göra, så hon får ringa vårdcentralen. Bara läkare får förskriva den sortens medicin.",
-   "På apoteket möter de en apotekare. Hon är farmaceut och förklarar hur krämen ska användas. Det tar bara fem minuter att expediera receptet.",
-   "– Här har vi ett billigare men likvärdigt läkemedel, säger hon. Den verksamma substansen är densamma. Det kallas generika. Är det okej att vi byter?",
-   "Mormor visar sin läkemedelslista. Apotekaren kontrollerar att medicinerna inte passar dåligt ihop. Mei läser mer om sin medicin på Fass i mobilen.",
-   "Mormors medicin ingår i läkemedelsförmånen. Hon har redan betalat mycket i år, så tack vare högkostnadsskyddet blir den nästan gratis."
+   "Läkaren har skrivit ut en kräm mot Meis torra, röda hud. Krämen är receptbelagd, och läkaren skickar ett e-recept. Mei kan hämta ut den var hon vill i hela landet.",
+   "Mormor följer med, för hon behöver förnya ett recept på sin medicin mot högt blodtryck. Det kan bara en läkare göra, så hon får ringa vårdcentralen. Bara läkare får förskriva den sortens medicin.",
+   "Bakom disken står en apotekare. Hon är farmaceut och förklarar hur krämen ska användas. Det tar bara fem minuter att expediera receptet.",
+   "– Här har vi ett billigare läkemedel som fungerar lika bra, säger hon. Den verksamma substansen är densamma, bara namnet och priset är annorlunda. Är det okej att vi byter?",
+   "Mormor visar sin läkemedelslista. Apotekaren kontrollerar att medicinerna inte passar dåligt ihop. Mei läser mer om sin kräm på Fass i mobilen.",
+   "Mormor har redan köpt mycket medicin i år. Tack vare högkostnadsskyddet behöver hon därför inte betala så mycket mer."
   ],
   "questions": [
    {
@@ -104,32 +83,32 @@
      "Med ett brev"
     ],
     "correctIndex": 0,
-    "explanationSv": "… läkaren skickar ett e-recept.",
-    "explanationJa": "{電子処方箋|でんししょほうせん}で{送|おく}ります。"
+    "explanationSv": "Krämen är receptbelagd, och läkaren skickar ett e-recept.",
+    "explanationJa": "{医者|いしゃ}は{電子処方箋|でんししょほうせん}を{送|おく}ります。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad behöver mormor göra?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att förnya ett recept?",
     "options": [
-     "Köpa värktabletter",
-     "Boka en röntgen",
-     "Förnya ett recept",
-     "Ta ett blodprov"
+     "Få ett nytt recept på samma medicin",
+     "Köpa en ny sorts medicin",
+     "Slänga gammal medicin",
+     "Byta läkare"
     ],
-    "correctIndex": 2,
-    "explanationSv": "… hon behöver förnya ett recept på sin blodtrycksmedicin.",
-    "explanationJa": "{処方箋|しょほうせん}を{更新|こうしん}します。"
+    "correctIndex": 0,
+    "explanationSv": "Mormor följer med, för hon behöver förnya ett recept på sin medicin mot högt blodtryck.",
+    "explanationJa": "「förnya ett recept」は、{古|ふる}い{処方箋|しょほうせん}が{終|お}わったときに、{同|おな}じ{薬|くすり}の{新|あたら}しい{処方箋|しょほうせん}をもらうことです。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "Generika har en annan verksam substans.",
+    "statementSv": "Det billigare läkemedlet har en annan verksam substans.",
     "correct": false,
-    "explanationSv": "Den verksamma substansen är densamma. Det kallas generika.",
-    "explanationJa": "{同|おな}じ{有効成分|ゆうこうせいぶん}です。"
+    "explanationSv": "Den verksamma substansen är densamma, bara namnet och priset är annorlunda.",
+    "explanationJa": "{有効成分|ゆうこうせいぶん}は{同|おな}じで、{名前|なまえ}と{値段|ねだん}が{違|ちが}うだけです。"
    },
    {
     "kind": "choice",
@@ -144,46 +123,35 @@
     ],
     "correctIndex": 3,
     "explanationSv": "Apotekaren kontrollerar att medicinerna inte passar dåligt ihop.",
-    "explanationJa": "{薬|くすり}の{飲|の}み{合|あ}わせを{確|たし}かめるためです。"
+    "explanationJa": "{薬|くすり}の{飲|の}み{合|あ}わせが{悪|わる}くないかを{確|たし}かめるためです。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Mormor har tagit mycket medicin i år.",
+    "statementSv": "Mormor tar mycket medicin.",
     "correct": true,
-    "explanationSv": "Hon har redan betalat mycket i år …",
-    "explanationJa": "{今年|ことし}はすでにたくさん{払|はら}っています。"
+    "explanationSv": "Mormor har redan köpt mycket medicin i år.",
+    "explanationJa": "おばあさんは{今年|ことし}すでにたくさんの{薬|くすり}を{買|か}っているので、{多|おお}くの{薬|くすり}を{飲|の}んでいると{考|かんが}えられます。"
    }
   ],
   "factSources": [
    {
-    "text": "Apoteket ska erbjuda byte till det billigaste likvärdiga läkemedlet med samma verksamma substans; den som vill ha ett annat läkemedel får betala mellanskillnaden.",
-    "source": "Tandvårds- och läkemedelsförmånsverket (TLV): utbyte av läkemedel på apotek",
-    "checked": "2026-12-02",
+    "text": "Högkostnadsskyddet för läkemedel gör att man under tolv månader betalar högst ett visst belopp för receptbelagda läkemedel",
+    "source": "TLV, tlv.se",
+    "checked": "2026-12-17",
     "recheck": "årligen"
-   },
-   {
-    "text": "Högkostnadsskyddet sätter ett tak för hur mycket man betalar för läkemedel i förmånen under en tolvmånadersperiod.",
-    "source": "1177: Högkostnadsskydd och frikort; TLV",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Fass.se har information om läkemedel för allmänheten.",
-    "source": "Fass.se (Läkemedelsindustriföreningen)",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om recept och apotek.",
+  "scenarioSv": "Ni pratar om recept och om att hämta ut medicin.",
   "discussionPoints": [
-   "Hur hämtar man medicin på recept i Japan?",
-   "Skulle du välja generika eller originalet?",
+   "Hur hämtar man ut medicin på recept i Japan?",
+   "Skulle du välja ett billigare läkemedel med samma verksamma substans?",
    "Har du frågat en apotekare om råd?",
    "Varför är vissa läkemedel receptbelagda?"
   ]
- }
+ },
+ "standard": 2
 }

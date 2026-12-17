@@ -1,36 +1,23 @@
 {
  "id": "m.tagtrafikledning",
- "contentVersion": 5,
- "updatedAt": "2026-12-03",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-17",
  "titleSv": "Tågtrafikledning",
  "titleJa": "{列車|れっしゃ}の{運行管理|うんこうかんり}",
- "descriptionSv": "Du lär dig att förstå hur personalen på tåget samarbetar med trafikledningen, och att förstå utrop och trafikinformation när ett tåg blir försenat eller inställt.",
- "descriptionJa": "{列車|れっしゃ}の{乗務員|じょうむいん}が{運行指令|うんこうしれい}とどのように{協力|きょうりょく}しているかがわかるようになります。{列車|れっしゃ}が{遅|おく}れたり{運休|うんきゅう}になったりしたときのアナウンスや{運行情報|うんこうじょうほう}もわかるようになります。",
+ "descriptionSv": "Lär dig förklara hur tågtrafiken leds och hur järnvägen underhålls.",
+ "descriptionJa": "{列車|れっしゃ}の{運行|うんこう}がどのように{管理|かんり}され、{鉄道|てつどう}がどのように{整備|せいび}されているかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A06-T03",
  "tags": [
-  "järnväg",
-  "trafik",
-  "arbete"
+  "teknik",
+  "järnväg"
  ],
  "level": "B2",
  "prerequisites": [
   "m.signalsystem"
  ],
  "related": [],
- "recommendedOrder": 4235,
+ "recommendedOrder": 4210.6264,
  "words": [
-  {
-   "senseId": "s.tidtabell.1",
-   "active": true
-  },
-  {
-   "senseId": "s.tågnummer.1",
-   "active": true
-  },
-  {
-   "senseId": "s.tågvärd.1",
-   "active": true
-  },
   {
    "senseId": "s.avgångssignal.1",
    "active": true
@@ -44,24 +31,8 @@
    "active": true
   },
   {
-   "senseId": "s.fordonsfel.1",
-   "active": false
-  },
-  {
    "senseId": "s.tågmöte.1",
    "active": true
-  },
-  {
-   "senseId": "s.invänta.1",
-   "active": true
-  },
-  {
-   "senseId": "s.försening.1",
-   "active": false
-  },
-  {
-   "senseId": "s.trafikinformation.1",
-   "active": false
   },
   {
    "senseId": "s.klartecken.1",
@@ -72,104 +43,104 @@
    "active": true
   },
   {
-   "senseId": "s.inställd.1",
+   "senseId": "s.avstängning.1",
    "active": true
   },
   {
-   "senseId": "s.ersättningsbuss.1",
+   "senseId": "s.mättåg.1",
+   "active": true
+  },
+  {
+   "senseId": "s.rälsslipning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.översyn.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "En dag som tågvärd",
+  "titleSv": "Vem bestämmer över tågen?",
   "paragraphs": [
-   "Anna är tågvärd på ett regionaltåg. Klockan sex på morgonen kommer hon till stationen och läser om dagens tåg. Hennes första tåg har tågnummer 8712 och ska gå enligt tidtabellen klockan 6.15.",
-   "På perrongen kontrollerar hon att alla resenärer har gått på. Sedan ger hon avgångssignal, och tåget kan åka. Föraren har radiokontakt med trafikledaren, som ser alla tåg på stora skärmar.",
-   "Efter en halvtimme ropar trafikledaren upp föraren i radion. Ett annat tåg har fått fordonsfel, och de måste invänta det vid ett tågmöte. Anna berättar om förseningen i högtalaren. Resenärerna kan också läsa trafikinformation i appen.",
-   "Efter tio minuter får föraren klartecken, och tåget kan köra vidare. I Linköping hör Anna att flera av eftermiddagens tåg är inställda på grund av personalbrist. Det finns inte tillräckligt många lokförare.",
-   "I stället för tågen kör ersättningsbussar. – Det är aldrig roligt att säga att ett tåg är inställt, säger Anna. Men det viktigaste är att alla kommer fram."
+   "En vanlig dag kör flera tusen tåg på de svenska spåren. För att de inte ska krocka eller stå i vägen för varandra behövs en trafikledning. Där sitter trafikledare framför många skärmar och följer varje tåg.",
+   "Trafikledaren har radiokontakt med förarna och bestämmer i vilken ordning tågen ska köra. På många sträckor finns bara ett spår. Där måste tåg som kör mot varandra mötas vid en station med två spår. Ett sådant tågmöte planeras i tidtabellen. Om det ena tåget är sent kan trafikledaren flytta tågmötet till en annan station, så att inte båda tågen blir sena.",
+   "Ett tåg får inte lämna en station hur som helst. Först måste föraren ha klartecken från trafikledningen. Sedan kontrollerar tågvärden på perrongen att alla har gått på, och ger avgångssignal till föraren.",
+   "Järnvägen måste också underhållas. Ett mättåg kör över hela landet och mäter om spåret ligger rätt och om kontaktledningen hänger på rätt höjd. Vid rälsslipning kör en maskin på spåret och slipar bort små sprickor, så att spåret håller längre. Tågen själva måste ibland in på översyn, där man går igenom hjul, bromsar och motorer.",
+   "Större arbeten kräver ofta en avstängning av spåret. Då kör inga tåg på sträckan under en tid, och resenärerna får åka buss i stället. Avstängningar planeras långt i förväg och läggs gärna på helger. Ibland blir det ändå problem som inte är planerade, till exempel när tåg måste ställas in på grund av personalbrist."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vilket tågnummer har Annas första tåg?",
+    "promptSv": "Vad kan trafikledaren göra om ett tåg är sent före ett tågmöte?",
     "options": [
-     "6150",
-     "8712",
-     "537",
-     "4"
+     "Ge avgångssignal",
+     "Göra rälsslipning",
+     "Flytta tågmötet till en annan station",
+     "Skicka ett mättåg"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Hennes första tåg har tågnummer 8712.",
-    "explanationJa": "{最初|さいしょ}の{列車|れっしゃ}は8712{号|ごう}です。"
+    "correctIndex": 2,
+    "explanationSv": "Om det ena tåget är sent kan trafikledaren flytta tågmötet till en annan station, så att inte båda tågen blir sena.",
+    "explanationJa": "{一方|いっぽう}の{列車|れっしゃ}が{遅|おく}れているときは、{両方|りょうほう}が{遅|おく}れないように、{指令員|しれいいん}が{行|ゆ}き{違|ちが}いの{駅|えき}を{変|か}えることができます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad gör Anna innan tåget åker från stationen?",
-    "options": [
-     "Hon kör tåget ut från stationen",
-     "Hon ringer till trafikledaren",
-     "Hon säljer biljetter på perrongen",
-     "Hon kontrollerar att alla har gått på och ger avgångssignal"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Hon kontrollerar att alla resenärer har gått på och ger sedan avgångssignal.",
-    "explanationJa": "{全員|ぜんいん}が{乗|の}ったことを{確|たし}かめて、{出発合図|しゅっぱつあいず}を{出|だ}します。"
+    "statementSv": "Tågvärden ger avgångssignal innan föraren har fått klartecken.",
+    "correct": false,
+    "explanationSv": "Först måste föraren ha klartecken från trafikledningen.",
+    "explanationJa": "まず、{運転士|うんてんし}は{指令|しれい}からゴーサインをもらわなければなりません。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför måste tåget vänta vid ett tågmöte?",
+    "focus": "usage",
+    "promptSv": "Vad mäter ett mättåg?",
     "options": [
-     "Det är fel på signalerna",
-     "En resenär har blivit sjuk",
-     "Ett annat tåg har fått fordonsfel",
-     "Det ligger snö på spåret"
+     "Hur många resenärer som åker",
+     "Hur sent tågen är",
+     "Om spåret och kontaktledningen ligger rätt",
+     "Hur mycket personal som finns"
     ],
     "correctIndex": 2,
-    "explanationSv": "Ett annat tåg har fått fordonsfel, och de måste invänta det.",
-    "explanationJa": "{別|べつ}の{列車|れっしゃ}が{車両故障|しゃりょうこしょう}を{起|お}こしたからです。"
+    "explanationSv": "Ett mättåg kör över hela landet och mäter om spåret ligger rätt och om kontaktledningen hänger på rätt höjd.",
+    "explanationJa": "{検測車|けんそくしゃ}は{全国|ぜんこく}を{走|はし}り、{線路|せんろ}が{正|ただ}しい{位置|いち}にあるか、{架線|かせん}が{正|ただ}しい{高|たか}さにあるかを{測|はか}ります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Eftermiddagens tåg ställs in för att det saknas lokförare.",
-    "correct": true,
-    "explanationSv": "Flera tåg är inställda på grund av personalbrist, och det finns inte tillräckligt många lokförare.",
-    "explanationJa": "{運転士|うんてんし}が{足|た}りないので、{運休|うんきゅう}になります。"
+    "focus": "inference",
+    "promptSv": "Varför läggs avstängningar gärna på helger?",
+    "options": [
+     "Då är det mer personal",
+     "Då är spåret varmare",
+     "Då kör mättågen",
+     "Då påverkas färre resenärer"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Avstängningar planeras långt i förväg och läggs gärna på helger.",
+    "explanationJa": "{線路|せんろ}の{閉鎖|へいさ}はずっと{前|まえ}から{計画|けいかく}され、できるだけ{週末|しゅうまつ}に{行|おこな}われます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Resenärerna får vänta på nästa dag för att komma fram.",
+    "statementSv": "Alla problem i tågtrafiken går att planera i förväg.",
     "correct": false,
-    "explanationSv": "I stället för tågen kör ersättningsbussar.",
-    "explanationJa": "{列車|れっしゃ}の{代|か}わりに{代行|だいこう}バスが{走|はし}ります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Trafikverket leder tågtrafiken på de statliga järnvägarna, och tågföretagen ansvarar för personalen ombord på tågen.",
-    "source": "Trafikverket, ”Så fungerar tågtrafiken”",
-    "checked": "2026-11-23",
-    "recheck": "årligen"
+    "explanationSv": "Ibland blir det ändå problem som inte är planerade, till exempel när tåg måste ställas in på grund av personalbrist.",
+    "explanationJa": "それでも、たとえば{人手不足|ひとでぶそく}で{列車|れっしゃ}を{運休|うんきゅう}にしなければならないときのように、{計画|けいかく}していない{問題|もんだい}が{起|お}こることもあります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om arbetet på tåget och om vad som händer när tågen blir sena eller inställda.",
+  "scenarioSv": "Ni pratar om hur tågtrafiken fungerar och vad som händer när den inte gör det.",
   "discussionPoints": [
-   "Skulle du vilja arbeta som tågvärd? Vad verkar roligt eller svårt?",
-   "Hur får du trafikinformation när du reser?",
-   "Har du åkt ersättningsbuss någon gång? Hur var det?",
-   "Vilka yrken har personalbrist i ditt land just nu?"
+   "Har du fått åka buss i stället för tåg? Hur var det?",
+   "Skulle du vilja arbeta som trafikledare? Varför?",
+   "Vad tycker du är det bästa sättet att informera resenärer om förseningar?",
+   "Varför tror du att det är personalbrist på vissa yrken?"
   ]
  },
  "standard": 2

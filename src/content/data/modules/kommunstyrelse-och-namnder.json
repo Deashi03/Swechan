@@ -1,11 +1,11 @@
 {
  "id": "m.kommunstyrelse-och-namnder",
- "contentVersion": 6,
- "updatedAt": "2026-12-13",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-17",
  "titleSv": "Kommunstyrelse och nämnder",
- "titleJa": "{執行|しっこう}{委員会|いいんかい}と{各|かく}{委員会|いいんかい}",
- "descriptionSv": "Du lär dig hur arbetet i en kommun är organiserat, vad kommunstyrelsen och nämnderna gör och hur ansvaret delas mellan politiker och tjänstemän.",
- "descriptionJa": "{市町村|しちょうそん}の{仕事|しごと}がどのように{組織|そしき}されているか、{執行委員会|しっこういいんかい}と{各委員会|かくいいんかい}が{何|なに}をするか、そして{政治家|せいじか}と{職員|しょくいん}の{間|あいだ}で{責任|せきにん}がどう{分|わ}けられているかを{学|まな}びます。",
+ "titleJa": "{執行委員会|しっこういいんかい}と{各種委員会|かくしゅいいんかい}",
+ "descriptionSv": "Lär dig förklara vem som fattar besluten i en kommun och vem som gör arbetet.",
+ "descriptionJa": "{自治体|じちたい}でだれが{決定|けってい}をし、だれが{仕事|しごと}をしているかを{説明|せつめい}できるようになります。",
  "categoryId": "R03-A01-T04",
  "tags": [
   "politik",
@@ -16,19 +16,15 @@
   "m.kommunfullmaktige"
  ],
  "related": [],
- "recommendedOrder": 1332,
+ "recommendedOrder": 1300.5173,
  "words": [
-  {
-   "senseId": "s.kommunstyrelse.1",
-   "active": true
-  },
   {
    "senseId": "s.kommunalråd.1",
    "active": true
   },
   {
    "senseId": "s.oppositionsråd.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.nämnd.1",
@@ -43,35 +39,11 @@
    "active": true
   },
   {
-   "senseId": "s.byggnadsnämnd.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ansvarsområde.1",
-   "active": true
-  },
-  {
    "senseId": "s.förvaltning.1",
    "active": true
   },
   {
    "senseId": "s.kommundirektör.1",
-   "active": false
-  },
-  {
-   "senseId": "s.tjänsteman.1",
-   "active": true
-  },
-  {
-   "senseId": "s.handläggare.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ärende.1",
-   "active": true
-  },
-  {
-   "senseId": "s.bereda.1",
    "active": true
   },
   {
@@ -79,122 +51,96 @@
    "active": true
   },
   {
-   "senseId": "s.protokoll.1",
-   "active": false
+   "senseId": "s.län.1",
+   "active": true
   },
   {
-   "senseId": "s.verkställa.1",
+   "senseId": "s.landsting.1",
    "active": true
   }
  ],
  "reading": {
   "titleSv": "Vem gör vad i kommunen?",
   "paragraphs": [
-   "Kommunfullmäktige fattar de stora besluten, men arbetet varje dag leds av kommunstyrelsen. Kommunstyrelsen väljs av kommunfullmäktige och kan liknas vid kommunens regering. Ordföranden i kommunstyrelsen är oftast ett kommunalråd, alltså en politiker som har politiken som sitt arbete. I många kommuner har också oppositionen ett eller flera oppositionsråd.",
-   "Kommunen har också flera nämnder. Varje nämnd har sitt eget ansvarsområde. Socialnämnden ansvarar för stöd till människor som behöver hjälp, utbildningsnämnden för skolorna och byggnadsnämnden för frågor om vad man får bygga. Namnen på nämnderna kan vara olika i olika kommuner.",
-   "Till varje nämnd hör oftast en förvaltning, där tjänstemän arbetar. Den högsta chefen för tjänstemännen är kommundirektören. Politikerna bestämmer vad kommunen ska göra, och tjänstemännen ser till att det blir gjort.",
-   "Ta ett exempel. Familjen Berg vill bygga ett garage. Ärendet hamnar hos en handläggare på förvaltningen, som bereder det och skriver ett förslag. Eftersom nämnden har delegerat enkla ärenden till tjänstemännen, kan handläggaren själv fatta beslutet.",
-   "Svårare ärenden går till nämnden. Efter mötet skrivs ett protokoll där besluten står. Sedan är det förvaltningens uppgift att verkställa dem."
+   "I en svensk kommun fattar kommunfullmäktige de stora besluten. Men kommunen har många olika uppgifter, och därför finns det flera nämnder. Varje nämnd är en grupp politiker som ansvarar för ett visst område.",
+   "Utbildningsnämnden bestämmer till exempel om kommunens skolor, och socialnämnden ansvarar för stöd till människor som behöver hjälp, till exempel familjer som har det svårt. Namnen kan vara olika i olika kommuner.",
+   "De flesta politiker i nämnderna är fritidspolitiker. Men några har politiken som sitt arbete. Ett kommunalråd tillhör de partier som styr kommunen. Ett oppositionsråd tillhör oppositionen och granskar majoritetens beslut.",
+   "Bakom varje nämnd finns en förvaltning med tjänstemän. Politikerna bestämmer, och förvaltningen gör det praktiska arbetet. Den högsta chefen för tjänstemännen är kommundirektören, som inte är politiker. En nämnd kan också delegera enkla beslut till tjänstemännen, så att politikerna kan ägna sig åt de stora frågorna.",
+   "Över kommunerna finns regionerna. Sverige är delat i 21 län, och i varje län finns en region som framför allt ansvarar för sjukvården. Före 2019 hette regionerna landsting, och många äldre använder fortfarande det ordet."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vem väljer kommunstyrelsen?",
-    "options": [
-     "Regeringen",
-     "Invånarna direkt",
-     "Kommunfullmäktige",
-     "Kommundirektören"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Kommunstyrelsen väljs av kommunfullmäktige …",
-    "explanationJa": "{市町村議会|しちょうそんぎかい}が{選|えら}びます。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vilken nämnd ansvarar för skolorna?",
+    "promptSv": "Vilken nämnd ansvarar för kommunens skolor?",
     "options": [
      "Socialnämnden",
+     "Kommunstyrelsen",
      "Utbildningsnämnden",
-     "Byggnadsnämnden",
-     "Kommunstyrelsen"
+     "Landstinget"
     ],
-    "correctIndex": 1,
-    "explanationSv": "… utbildningsnämnden för skolorna …",
-    "explanationJa": "{教育|きょういく}{委員会|いいんかい}です。"
+    "correctIndex": 2,
+    "explanationSv": "Utbildningsnämnden bestämmer till exempel om kommunens skolor, och socialnämnden ansvarar för stöd till människor som behöver hjälp, till exempel familjer som har det svårt.",
+    "explanationJa": "{学校|がっこう}について{決|き}めるのは{教育委員会|きょういくいいんかい}です。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Kommundirektören är en politiker.",
+    "correct": false,
+    "explanationSv": "Den högsta chefen för tjänstemännen är kommundirektören, som inte är politiker.",
+    "explanationJa": "{事務方|じむかた}のトップは{政治家|せいじか}ではなく、{職員|しょくいん}です。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför kan handläggaren själv besluta om garaget?",
+    "focus": "usage",
+    "promptSv": "Vad gör en nämnd som delegerar ett beslut?",
     "options": [
-     "Handläggaren är politiker",
-     "Familjen Berg sitter i nämnden",
-     "Nämnden har delegerat enkla ärenden till tjänstemännen",
-     "Ärendet är mycket svårt"
+     "Tar beslutet själv",
+     "Skickar beslutet till regionen",
+     "Låter oppositionen bestämma",
+     "Låter tjänstemännen fatta beslutet"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Eftersom nämnden har delegerat enkla ärenden till tjänstemännen, kan handläggaren själv fatta beslutet.",
-    "explanationJa": "{委員会|いいんかい}が{簡単|かんたん}な{案件|あんけん}を{職員|しょくいん}に{委任|いにん}しているからです。"
+    "correctIndex": 3,
+    "explanationSv": "En nämnd kan också delegera enkla beslut till tjänstemännen, så att politikerna kan ägna sig åt de stora frågorna.",
+    "explanationJa": "「delegera」とは、{決定|けってい}を{職員|しょくいん}に{任|まか}せることです。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Kommundirektören är chef för tjänstemännen.",
-    "correct": true,
-    "explanationSv": "Den högsta chefen för tjänstemännen är kommundirektören.",
-    "explanationJa": "{事務方|じむかた}トップは{職員|しょくいん}の{責任者|せきにんしゃ}です。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q5",
     "focus": "inference",
-    "statementSv": "Det är tjänstemännen som bestämmer vad kommunen ska göra.",
-    "correct": false,
-    "explanationSv": "Politikerna bestämmer vad kommunen ska göra, och tjänstemännen ser till att det blir gjort.",
-    "explanationJa": "{何|なに}をするかを{決|き}めるのは{政治家|せいじか}で、{職員|しょくいん}はそれを{実行|じっこう}します。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Varje kommun ska ha en kommunstyrelse som väljs av fullmäktige. Den leder och samordnar kommunens arbete och har uppsikt över nämnderna.",
-    "source": "Kommunallag (2017:725) 6 kap.; skr.se (Sveriges Kommuner och Regioner)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "statementSv": "Ett oppositionsråd tillhör inte de partier som styr kommunen.",
+    "correct": true,
+    "explanationSv": "Ett oppositionsråd tillhör oppositionen och granskar majoritetens beslut.",
+    "explanationJa": "{野党側|やとうがわ}の{常勤|じょうきん}{政治家|せいじか}は、{与党|よとう}には{属|ぞく}していません。"
    },
    {
-    "text": "Fullmäktige tillsätter de nämnder som behövs, och nämnderna kan delegera beslut till anställda.",
-    "source": "Kommunallag (2017:725) 3, 6 och 7 kap.",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Kommunstyrelsen ska anställa en direktör som leder förvaltningen.",
-    "source": "Kommunallag (2017:725) 7 kap. 1 §",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Titlarna kommunalråd och oppositionsråd används i många kommuner för politiker som har sitt uppdrag på heltid eller deltid.",
-    "source": "skr.se (Sveriges Kommuner och Regioner)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "kind": "choice",
+    "id": "q5",
+    "focus": "detail",
+    "promptSv": "Vad hette regionerna före 2019?",
+    "options": [
+     "Län",
+     "Nämnder",
+     "Landsting",
+     "Förvaltningar"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Före 2019 hette regionerna landsting, och många äldre använder fortfarande det ordet.",
+    "explanationJa": "2019{年|ねん}より{前|まえ}、regionは「landsting」と{呼|よ}ばれていました。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur arbetet i en kommun är ordnat.",
+  "scenarioSv": "Du har en fråga om skolan i din kommun och vill veta vem du ska vända dig till.",
   "discussionPoints": [
-   "Vilken nämnd tror du har det svåraste ansvarsområdet?",
-   "Har du haft kontakt med en handläggare på kommunen?",
-   "Är det bra att tjänstemän kan fatta vissa beslut själva?",
-   "Hur är arbetet ordnat i en japansk kommun?"
+   "Vilken nämnd skulle du kontakta? Varför?",
+   "Är det bra att tjänstemän får fatta vissa beslut i stället för politiker?",
+   "Vad tycker du är viktigast för en kommun att lägga pengar på?",
+   "Hur är kommuner och regioner organiserade i ditt land?"
   ]
  },
  "standard": 2

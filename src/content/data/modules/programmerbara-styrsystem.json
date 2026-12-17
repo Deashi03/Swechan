@@ -1,36 +1,23 @@
 {
  "id": "m.programmerbara-styrsystem",
- "contentVersion": 10,
- "updatedAt": "2026-12-13",
- "titleSv": "Programmerbara styrsystem",
- "titleJa": "プログラム{可能|かのう}な{制御|せいぎょ}システム",
- "descriptionSv": "Du lär dig att beskriva hur datorer styr pumpar, motorer och ljus i en anläggning: hur signaler kommer in och order går ut, hur man bestämmer vad som ska hända och när, och vad personalen gör när något stannar.",
- "descriptionJa": "コンピューターが{施設|しせつ}のポンプ、モーター、{明|あ}かりをどう{制御|せいぎょ}しているかを{説明|せつめい}できるようになります。{信号|しんごう}が{入|はい}り{命令|めいれい}が{出|で}ていくしくみ、{何|なに}をいつ{起|お}こすかの{決|き}め{方|かた}、そして{何|なに}かが{止|と}まったときに{働|はたら}く{人|ひと}たちが{何|なに}をするかを{学|まな}びます。",
+ "contentVersion": 11,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Styrsystem och industrirobotar",
+ "titleJa": "{制御|せいぎょ}システムと{産業用|さんぎょうよう}ロボット",
+ "descriptionSv": "Lär dig förklara hur ett styrsystem och robotar arbetar i en fabrik och vad som händer när något går sönder.",
+ "descriptionJa": "{工場|こうじょう}で{制御|せいぎょ}システムやロボットがどう{働|はたら}いているか、そして{何|なに}かが{壊|こわ}れたときに{何|なに}が{起|お}こるかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A03-T06",
  "tags": [
-  "el",
   "teknik",
-  "automation"
+  "industri"
  ],
  "level": "B2",
  "prerequisites": [
   "m.termostater"
  ],
  "related": [],
- "recommendedOrder": 3964,
+ "recommendedOrder": 3910.6273,
  "words": [
-  {
-   "senseId": "s.styrsystem.1",
-   "active": true
-  },
-  {
-   "senseId": "s.programmerbar.1",
-   "active": true
-  },
-  {
-   "senseId": "s.programmera.1",
-   "active": true
-  },
   {
    "senseId": "s.styrskåp.1",
    "active": true
@@ -44,35 +31,7 @@
    "active": true
   },
   {
-   "senseId": "s.pump.2",
-   "active": true
-  },
-  {
-   "senseId": "s.villkor.1",
-   "active": false
-  },
-  {
-   "senseId": "s.automatisera.1",
-   "active": false
-  },
-  {
    "senseId": "s.tidsstyrd.1",
-   "active": true
-  },
-  {
-   "senseId": "s.övervaka.1",
-   "active": true
-  },
-  {
-   "senseId": "s.operatör.2",
-   "active": true
-  },
-  {
-   "senseId": "s.kontrollrum.1",
-   "active": false
-  },
-  {
-   "senseId": "s.larm.1",
    "active": true
   },
   {
@@ -80,92 +39,108 @@
    "active": true
   },
   {
-   "senseId": "s.underhåll.1",
+   "senseId": "s.industrirobot.1",
+   "active": true
+  },
+  {
+   "senseId": "s.gripdon.1",
+   "active": true
+  },
+  {
+   "senseId": "s.skyddsstängsel.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kollaborativ-robot.1",
+   "active": true
+  },
+  {
+   "senseId": "s.automationstekniker.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Vatten dygnet runt",
+  "titleSv": "Fabriken som sköter sig själv",
   "paragraphs": [
-   "Ali gör praktik på ett vattenverk som ger dricksvatten till 60 000 människor. Hans handledare heter Elin. – Här får ingenting stanna, säger hon. Folk vill ha vatten i kranen dygnet runt.",
-   "Elin öppnar ett grått styrskåp. Inne i skåpet sitter styrsystemet, en liten dator med många sladdar. – Det här är ett programmerbart styrsystem, säger hon. Vi kan programmera det själva från en vanlig dator.",
-   "Till varje ingång är en mätgivare kopplad. Den mäter till exempel hur mycket vatten som finns kvar. Varje utgång går till en motor eller en pump. Programmet består av villkor: om det finns för lite vatten, starta pump ett. På så sätt har vattenverket kunnat automatisera nästan allt.",
-   "En del är också tidsstyrt. Varje natt klockan tre rengörs filtren, eftersom det går åt lite vatten då. Ali sitter en stund med Sofia, som är operatör, i kontrollrummet. På stora skärmar kan hon övervaka hela vattenverket.",
-   "Mitt i natten kommer ett larm. En pump har stannat. – Ett driftstopp här kan bli allvarligt, säger Sofia. Men vi har alltid en extra pump som startar automatiskt. På morgonen byter de en del i pumpen. – Bra underhåll är det bästa sättet att undvika problem, säger Elin."
+   "I en modern fabrik görs mycket av arbetet av maskiner som styrs av datorer. Hjärnan i systemet sitter ofta i ett styrskåp, ett grått skåp av metall där styrsystemet, säkringar och kablar finns samlade.",
+   "Styrsystemet har ingångar och utgångar. Till ingångarna kopplar man mätgivare, som berättar till exempel hur varmt det är eller om en låda har kommit fram på bandet. Till utgångarna kopplar man motorer, ventiler och lampor. Programmet bestämmer vad som ska hända med utgångarna när något ändras på ingångarna. En del saker är bara tidsstyrda, till exempel belysning som tänds och släcks vid bestämda tider.",
+   "Många av maskinerna är industrirobotar. En industrirobot är oftast en stark arm som sitter fast i golvet. Längst ut sitter ett gripdon, robotens hand, som kan ta tag i saker och flytta dem. Stora robotar är så snabba och starka att de står bakom ett skyddsstängsel. Om någon öppnar grinden stannar roboten direkt.",
+   "En nyare sort är den kollaborativa roboten. Den är mindre och långsammare, och den känner när den stöter emot något. Därför kan den arbeta tätt bredvid människor, till exempel hålla en kartong medan en människa tejpar den.",
+   "När en maskin slutar fungera blir det driftstopp, och då står kanske hela fabriken stilla. Varje timme kostar mycket pengar. Därför är en automationstekniker viktig. Hon installerar och programmerar robotar och styrsystem och letar fel när något går sönder. Det är brist på automationstekniker i många delar av Sverige."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Var sitter styrsystemet?",
+    "promptSv": "Vad kopplar man till styrsystemets utgångar?",
     "options": [
-     "I kontrollrummets skärmar",
-     "I Alis dator",
-     "Inne i pumpen",
-     "I ett grått styrskåp"
+     "Mätgivare",
+     "Kartonger",
+     "Skyddsstängsel",
+     "Motorer, ventiler och lampor"
     ],
     "correctIndex": 3,
-    "explanationSv": "Elin öppnar ett grått styrskåp. Inne i skåpet sitter styrsystemet …",
-    "explanationJa": "{灰色|はいいろ}の{制御盤|せいぎょばん}の{中|なか}にあります。"
+    "explanationSv": "Till utgångarna kopplar man motorer, ventiler och lampor.",
+    "explanationJa": "{出力|しゅつりょく}{端子|たんし}には、モーター、{弁|べん}、ランプをつなぎます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "usage",
-    "promptSv": "Vad är kopplat till styrsystemets ingångar?",
-    "options": [
-     "Pumpar",
-     "Mätgivare",
-     "Skärmar",
-     "Filter"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Till varje ingång är en mätgivare kopplad.",
-    "explanationJa": "{入力|にゅうりょく}{端子|たんし}には{測定|そくてい}センサーがつながっています。"
+    "focus": "detail",
+    "statementSv": "En stor industrirobot stannar om någon öppnar grinden i skyddsstängslet.",
+    "correct": true,
+    "explanationSv": "Om någon öppnar grinden stannar roboten direkt.",
+    "explanationJa": "だれかが{扉|とびら}を{開|あ}けると、ロボットはすぐに{止|と}まります。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför rengörs filtren klockan tre på natten?",
+    "focus": "usage",
+    "promptSv": "Vilken del av roboten tar tag i saker?",
     "options": [
-     "Operatören har tid då",
-     "Pumparna är kalla då",
-     "Det går åt lite vatten då",
-     "Elen är billigast då"
+     "Styrskåpet",
+     "Ingången",
+     "Skyddsstängslet",
+     "Gripdonet"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Varje natt klockan tre rengörs filtren, eftersom det går åt lite vatten då.",
-    "explanationJa": "その{時間|じかん}は{水|みず}があまり{使|つか}われないからです。"
+    "correctIndex": 3,
+    "explanationSv": "Längst ut sitter ett gripdon, robotens hand, som kan ta tag i saker och flytta dem.",
+    "explanationJa": "いちばん{先|さき}にはロボットの{手|て}であるグリッパーがあり、{物|もの}をつかんで{動|うご}かすことができます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Operatören kan se hela vattenverket på skärmar i kontrollrummet.",
-    "correct": true,
-    "explanationSv": "På stora skärmar kan hon övervaka hela vattenverket.",
-    "explanationJa": "{大|おお}きな{画面|がめん}で{浄水場|じょうすいじょう}{全体|ぜんたい}を{監視|かんし}できます。"
+    "focus": "inference",
+    "promptSv": "Varför behöver en kollaborativ robot inget skyddsstängsel?",
+    "options": [
+     "Den är starkare än andra robotar",
+     "Den arbetar bara på natten",
+     "Den känner när den stöter emot något",
+     "Den sitter i styrskåpet"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Den är mindre och långsammare, och den känner när den stöter emot något.",
+    "explanationJa": "{協働|きょうどう}ロボットは{小|ちい}さくて{動|うご}きが{遅|おそ}く、{何|なに}かにぶつかるとそれを{感|かん}じ{取|と}ります。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "När pumpen stannade blev det inget vatten i stadens kranar.",
-    "correct": false,
-    "explanationSv": "Men vi har alltid en extra pump som startar automatiskt.",
-    "explanationJa": "{予備|よび}のポンプが{自動的|じどうてき}に{動|うご}き{出|だ}すので、{水|みず}は{止|と}まりません。"
+    "statementSv": "Ett driftstopp kan bli dyrt för en fabrik.",
+    "correct": true,
+    "explanationSv": "Varje timme kostar mycket pengar.",
+    "explanationJa": "1{時間|じかん}ごとに{多|おお}くのお{金|かね}がかかります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om automatik i samhället och om jobb där man styr och övervakar maskiner.",
+  "scenarioSv": "Ni pratar om robotar och automatiska maskiner i arbetslivet.",
   "discussionPoints": [
-   "Vilka saker omkring dig är tidsstyrda, till exempel ljus eller värme?",
-   "Skulle du vilja arbeta som operatör i ett kontrollrum? Varför eller varför inte?",
-   "Har du varit med om ett driftstopp, till exempel i tåget, banken eller på jobbet?",
-   "Vad tycker du att man inte borde automatisera?"
+   "Har du sett en industrirobot? Vad gjorde den?",
+   "Vilka jobb tror du att robotar kommer att ta över?",
+   "Skulle du vilja arbeta tätt bredvid en robot? Varför?",
+   "Vilka saker hemma hos dig är tidsstyrda?"
   ]
  },
  "standard": 2

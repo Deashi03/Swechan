@@ -1,0 +1,148 @@
+{
+ "id": "m.beratta-om-en-olycka",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-16",
+ "titleSv": "Berätta om en olycka",
+ "titleJa": "{事故|じこ}について{説明|せつめい}する",
+ "descriptionSv": "Lär dig beskriva en olycka när du ringer efter hjälp: vad som har hänt, vilka som är med och hur svåra skadorna är.",
+ "descriptionJa": "{助|たす}けを{呼|よ}ぶ{電話|でんわ}で、{何|なに}が{起|お}きたか、{誰|だれ}が{関|かか}わっているか、けががどのくらいひどいかを{説明|せつめい}できるようになります。",
+ "categoryId": "R02-A02-T05",
+ "tags": [
+  "vardag",
+  "olyckor",
+  "hälsa"
+ ],
+ "level": "B2",
+ "prerequisites": [
+  "m.hur-mycket-medicin-och-hur-ofta"
+ ],
+ "related": [],
+ "recommendedOrder": 800.5133,
+ "words": [
+  {
+   "senseId": "s.trafikolycka.1",
+   "active": true
+  },
+  {
+   "senseId": "s.singelolycka.1",
+   "active": true
+  },
+  {
+   "senseId": "s.fallolycka.1",
+   "active": true
+  },
+  {
+   "senseId": "s.inblandad.1",
+   "active": true
+  },
+  {
+   "senseId": "s.påkörd.1",
+   "active": true
+  },
+  {
+   "senseId": "s.fastklämd.1",
+   "active": true
+  },
+  {
+   "senseId": "s.klämskada.1",
+   "active": true
+  },
+  {
+   "senseId": "s.allvarligt-skadad.1",
+   "active": true
+  },
+  {
+   "senseId": "s.lindrigt-skadad.1",
+   "active": true
+  },
+  {
+   "senseId": "s.livshotande.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Ett samtal till 112",
+  "paragraphs": [
+   "Det är en mörk kväll i november. Oskar kör hem från jobbet när han ser en bil som har kört av vägen. Det har varit en trafikolycka. Ingen annan bil verkar vara med, så det är nog en singelolycka.",
+   "Oskar stannar och ringer 112. Han försöker vara lugn. – Hur många är inblandade? frågar kvinnan i telefonen. – En bil och en förare, säger Oskar.",
+   "Han går fram till bilen. Föraren, en äldre man, sitter fastklämd, för dörren går inte att öppna. Mannen har ont i benet och kan ha en klämskada. Men han kan prata och svarar på frågor.",
+   "En cyklist som har stannat säger att hon såg en man bli påkörd här förra vintern. – Då var han allvarligt skadad, säger hon. Kvinnan i telefonen säger att ambulansen kommer om tio minuter.",
+   "Ambulansen och räddningstjänsten kommer snabbt. De får ut mannen ur bilen. Dagen efter läser Oskar i tidningen att föraren bara är lindrigt skadad och att skadorna inte är livshotande. Samma dag hör han att hans egen mamma har haft en fallolycka i trappan, men hon mår bra."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Vad ser Oskar på vägen hem?",
+    "options": [
+     "En brand",
+     "En katt på vägen",
+     "En bil som har kört av vägen",
+     "Ett tåg som har stannat"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Oskar kör hem från jobbet när han ser en bil som har kört av vägen.",
+    "explanationJa": "オスカルは{帰|かえ}り{道|みち}で、{道|みち}から{外|はず}れた{車|くるま}を{見|み}ます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "usage",
+    "promptSv": "Varför tror Oskar att det är en singelolycka?",
+    "options": [
+     "Föraren säger det.",
+     "Det är mörkt.",
+     "Bilen är ny.",
+     "Ingen annan bil verkar vara med."
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Ingen annan bil verkar vara med, så det är nog en singelolycka.",
+    "explanationJa": "ほかの{車|くるま}が{関|かか}わっていないようなので、{単独事故|たんどくじこ}だと{思|おも}います。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Föraren kan ta sig ut ur bilen själv.",
+    "correct": false,
+    "explanationSv": "Föraren, en äldre man, sitter fastklämd, för dörren går inte att öppna.",
+    "explanationJa": "ドアが{開|あ}かないので、{運転手|うんてんしゅ}は{挟|はさ}まれて{出|で}られません。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "detail",
+    "promptSv": "När kommer ambulansen, enligt kvinnan i telefonen?",
+    "options": [
+     "Om en timme",
+     "Nästa dag",
+     "Om tio minuter",
+     "Om två minuter"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Kvinnan i telefonen säger att ambulansen kommer om tio minuter.",
+    "explanationJa": "{救急車|きゅうきゅうしゃ}は10{分|ぷん}で{来|き}ます。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "inference",
+    "statementSv": "Föraren kommer troligen att bli frisk igen.",
+    "correct": true,
+    "explanationSv": "Dagen efter läser Oskar i tidningen att föraren bara är lindrigt skadad och att skadorna inte är livshotande.",
+    "explanationJa": "{運転手|うんてんしゅ}のけがは{軽|かる}く、{命|いのち}にかかわるものではありません。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om olyckor och om vad man gör om man ser en.",
+  "discussionPoints": [
+   "Vad gör du först om du ser en olycka?",
+   "Vilket nummer ringer man i Sverige och i Japan när det har hänt en olycka?",
+   "Vad är viktigt att berätta när man ringer?",
+   "Hur kan man undvika fallolyckor hemma?"
+  ]
+ },
+ "standard": 2
+}

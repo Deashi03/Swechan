@@ -1,36 +1,30 @@
 {
  "id": "m.prova-klader",
- "contentVersion": 5,
- "updatedAt": "2026-12-13",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-17",
  "titleSv": "Prova kläder",
  "titleJa": "{服|ふく}の{試着|しちゃく}",
- "descriptionSv": "Att klara sig i provhytten: be om en annan storlek, titta på sig själv i spegeln, fråga någon vad den tycker och bestämma sig.",
- "descriptionJa": "{試着室|しちゃくしつ}で{困|こま}らないように、{別|べつ}のサイズを{頼|たの}む、{鏡|かがみ}で{自分|じぶん}を{見|み}る、{人|ひと}の{意見|いけん}を{聞|き}く、そして{決|き}めるための{表現|ひょうげん}を{学|まな}びます。",
+ "descriptionSv": "Lär dig prova kläder i en butik, be om en annan storlek och säga vad du tycker om hur något sitter.",
+ "descriptionJa": "{店|みせ}で{服|ふく}を{試着|しちゃく}し、{別|べつ}のサイズを{頼|たの}んだり、{着|き}たときの{感|かん}じについて{意見|いけん}を{言|い}ったりできるようになります。",
  "categoryId": "R01-A03-T04",
  "tags": [
-  "kläder"
+  "vardag",
+  "kläder",
+  "handla"
  ],
  "level": "B1",
  "prerequisites": [
-  "m.plagg-som-sitter-lost-eller-tajt"
+  "m.jackor-och-ytterplagg"
  ],
  "related": [],
- "recommendedOrder": 324,
+ "recommendedOrder": 300.6231,
  "words": [
   {
    "senseId": "s.plocka-med-sig.1",
    "active": true
   },
   {
-   "senseId": "s.provhytt.1",
-   "active": true
-  },
-  {
    "senseId": "s.draperi.1",
-   "active": false
-  },
-  {
-   "senseId": "s.testa.1",
    "active": true
   },
   {
@@ -40,10 +34,6 @@
   {
    "senseId": "s.en-storlek-större.1",
    "active": true
-  },
-  {
-   "senseId": "s.spegelbild.1",
-   "active": false
   },
   {
    "senseId": "s.vända-sig-om.1",
@@ -59,14 +49,6 @@
   },
   {
    "senseId": "s.smickrande.1",
-   "active": false
-  },
-  {
-   "senseId": "s.åsikt.1",
-   "active": true
-  },
-  {
-   "senseId": "s.tveka.1",
    "active": true
   },
   {
@@ -74,93 +56,92 @@
    "active": true
   },
   {
-   "senseId": "s.ångra.1",
+   "senseId": "s.träningsbyxor.1",
    "active": true
   }
  ],
  "reading": {
   "titleSv": "I provhytten",
   "paragraphs": [
-   "Mia och Aiko är i en affär med kläder. Mia plockar med sig fyra byxor och två tröjor och går till provhytterna.",
-   "Hon drar för draperiet och provar de första byxorna. De är för små. ”Kan du hämta en storlek större?” säger hon högt.",
-   "Aiko kommer med nya byxor. Mia tittar på sin spegelbild. Framifrån ser byxorna bra ut. ”Vänd dig om”, säger Aiko. Bakifrån är de lite långa.",
-   "”Vad är din åsikt?” frågar Mia. ”Den gröna tröjan är smickrande för dig”, säger Aiko. ”Testa den i en storlek mindre också.”",
-   "Mia tvekar länge. Hon gillar båda tröjorna. Till slut kan hon bestämma sig: hon tar den gröna.",
-   "”Jag tror inte att jag kommer att ångra det här köpet”, säger hon nöjd."
+   "Lena ska börja träna på gym och behöver nya kläder. En lördag går hon till en sportbutik med sin vän Maja. Lena plockar med sig två par träningsbyxor och en tröja och går till provhytterna.",
+   "Hon drar för draperiet och provar de svarta byxorna först. De är för stora i midjan. – Kan du hämta dem en storlek mindre? frågar hon Maja genom draperiet.",
+   "Maja kommer tillbaka med ett par i storlek S. De sitter bättre. Lena går ut ur provhytten och visar dem. – Framifrån ser de bra ut, säger Maja. Vänd dig om! Lena vänder sig om. – Bakifrån också, säger Maja.",
+   "Sedan provar Lena tröjan. Den är för trång över axlarna, så hon tar den en storlek större. Den är röd, och Maja tycker att färgen är smickrande för henne. – Du ser pigg ut i den, säger hon.",
+   "Lena står länge framför spegeln. Till sist har hon bestämt sig för de svarta byxorna och den röda tröjan. – Nu har jag ingen ursäkt längre, skrattar hon. På måndag börjar jag."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur många plagg tar Mia med till provhytten?",
+    "promptSv": "Vad plockar Lena med sig till provhytten?",
     "options": [
-     "Fyra",
-     "Två",
-     "Tre",
-     "Sex"
+     "Två par träningsbyxor och en tröja",
+     "En klänning och en jacka",
+     "Tre tröjor",
+     "Ett par skor"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Mia plockar med sig fyra byxor och två tröjor.",
-    "explanationJa": "6{着|ちゃく}です。"
+    "correctIndex": 0,
+    "explanationSv": "Lena plockar med sig två par träningsbyxor och en tröja och går till provhytterna.",
+    "explanationJa": "レーナはトレーニングパンツ2{本|ほん}とシャツ1{枚|まい}を{持|も}って{試着室|しちゃくしつ}に{行|い}きます。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad är fel med de första byxorna?",
+    "focus": "inference",
+    "promptSv": "Varför vill Lena ha byxorna en storlek mindre?",
     "options": [
-     "De är för stora.",
-     "De har fel färg.",
-     "De är för dyra.",
-     "De är för små."
+     "De är för stora i midjan.",
+     "De är för korta.",
+     "Hon tycker inte om färgen.",
+     "De är för dyra."
     ],
-    "correctIndex": 3,
-    "explanationSv": "De är för små.",
-    "explanationJa": "{小|ちい}さすぎます。"
+    "correctIndex": 0,
+    "explanationSv": "De är för stora i midjan.",
+    "explanationJa": "{黒|くろ}いパンツはウエストが{大|おお}きすぎるからです。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "Byxorna är lite långa bakifrån.",
+    "statementSv": "Maja vill se hur byxorna ser ut bakifrån.",
     "correct": true,
-    "explanationSv": "Bakifrån är de lite långa.",
-    "explanationJa": "{後|うし}ろから{見|み}ると{少|すこ}し{長|なが}いです。"
+    "explanationSv": "Vänd dig om! Lena vänder sig om.",
+    "explanationJa": "マヤは{後|うし}ろからも{見|み}たいので、レーナに{後|うし}ろを{向|む}いてと{言|い}います。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vilken tröja väljer Mia?",
+    "focus": "usage",
+    "promptSv": "Vad menar Maja när hon säger att färgen är smickrande?",
     "options": [
-     "Den gröna",
-     "Den blå",
-     "Båda",
-     "Ingen"
+     "Färgen är för stark.",
+     "Färgen är billig.",
+     "Lena ser bra ut i den.",
+     "Lena ser trött ut i den."
     ],
-    "correctIndex": 0,
-    "explanationSv": "Till slut kan hon bestämma sig: hon tar den gröna.",
-    "explanationJa": "{緑|みどり}のです。"
+    "correctIndex": 2,
+    "explanationSv": "– Du ser pigg ut i den, säger hon.",
+    "explanationJa": "「smickrande」は、その{色|いろ}がレーナをすてきに{見|み}せるという{意味|いみ}です。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Mia är glad över köpet.",
-    "correct": true,
-    "explanationSv": "”Jag tror inte att jag kommer att ångra det här köpet”, säger hon.",
-    "explanationJa": "{後悔|こうかい}しないと{思|おも}っています。"
+    "focus": "detail",
+    "statementSv": "Lena köper tröjan i den storlek som hon provade först.",
+    "correct": false,
+    "explanationSv": "Den är för trång över axlarna, så hon tar den en storlek större.",
+    "explanationJa": "{最初|さいしょ}のシャツは{肩|かた}がきつかったので、ワンサイズ{大|おお}きいものにしました。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att prova kläder: i provhytten, att fråga om andras åsikt och att bestämma sig.",
+  "scenarioSv": "Ni pratar om att prova och köpa kläder.",
   "discussionPoints": [
    "Provar du alltid kläder innan du köper dem?",
-   "Vem frågar du om åsikt när du köper kläder?",
-   "Har du ångrat ett klädköp?",
-   "Är det lätt eller svårt för dig att bestämma dig?"
+   "Vem frågar du om råd när du köper kläder?",
+   "Vilken färg tycker du är smickrande för dig?",
+   "Har du svårt att bestämma dig när du handlar?"
   ]
  },
  "standard": 2

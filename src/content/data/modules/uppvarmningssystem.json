@@ -1,42 +1,45 @@
 {
  "id": "m.uppvarmningssystem",
- "contentVersion": 6,
- "updatedAt": "2026-12-09",
- "titleSv": "Uppvärmningssystem",
- "titleJa": "{暖房|だんぼう}システム",
- "descriptionSv": "Hur ett hus värms upp: vilka uppvärmningssystem som finns i svenska hem, hur värmen kommer ut i rummen och vad man kan göra själv när det blir kallt inne.",
- "descriptionJa": "{家|いえ}の{暖|あたた}め{方|かた}：スウェーデンの{家|いえ}にはどんな{暖房|だんぼう}システムがあるか、{熱|ねつ}がどのように{部屋|へや}に{届|とど}くか、そして{家|いえ}の{中|なか}が{寒|さむ}くなったときに{自分|じぶん}で{何|なに}ができるかを{学|まな}びます。",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Värme och strömavbrott i hemmet",
+ "titleJa": "{家|いえ}の{暖房|だんぼう}と{停電|ていでん}",
+ "descriptionSv": "Lär dig beskriva olika sätt att värma ett hus och förklara vad som händer med värmen och dina rättigheter vid ett långt strömavbrott.",
+ "descriptionJa": "{家|いえ}を{暖|あたた}めるいろいろな{方法|ほうほう}を{説明|せつめい}し、{長|なが}い{停電|ていでん}のときに{暖房|だんぼう}がどうなるか、そしてどんな{権利|けんり}があるかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A03-T05",
  "tags": [
-  "energi",
-  "boende",
-  "teknik"
+  "teknik",
+  "uppvärmning"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
-  "m.stromavbrott"
+  "m.elstationer"
  ],
  "related": [],
- "recommendedOrder": 3951,
+ "recommendedOrder": 3910.6186,
  "words": [
+  {
+   "senseId": "s.hushåll.1",
+   "active": true
+  },
+  {
+   "senseId": "s.mörklagd.1",
+   "active": true
+  },
+  {
+   "senseId": "s.återställa.1",
+   "active": true
+  },
+  {
+   "senseId": "s.avbrottsersättning.1",
+   "active": true
+  },
   {
    "senseId": "s.uppvärmningssystem.1",
    "active": true
   },
   {
-   "senseId": "s.uppvärmning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.värmekälla.1",
-   "active": true
-  },
-  {
    "senseId": "s.panna.3",
-   "active": true
-  },
-  {
-   "senseId": "s.element.1",
    "active": true
   },
   {
@@ -45,139 +48,107 @@
   },
   {
    "senseId": "s.vattenburen.1",
-   "active": false
-  },
-  {
-   "senseId": "s.golvvärme.1",
    "active": true
-  },
-  {
-   "senseId": "s.varmvattenberedare.1",
-   "active": false
   },
   {
    "senseId": "s.kamin.1",
    "active": true
   },
   {
-   "senseId": "s.elda.1",
-   "active": true
-  },
-  {
    "senseId": "s.kakelugn.1",
-   "active": false
-  },
-  {
-   "senseId": "s.värma-upp.2",
-   "active": true
-  },
-  {
-   "senseId": "s.skruva-upp.1",
-   "active": true
-  },
-  {
-   "senseId": "s.lufta.2",
-   "active": true
-  },
-  {
-   "senseId": "s.inomhustemperatur.1",
-   "active": true
-  },
-  {
-   "senseId": "s.frysa.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Ett kallt hus i januari",
+  "titleSv": "Värmen i huset när elen försvinner",
   "paragraphs": [
-   "Kenji och Sara har köpt en gammal villa utanför Västerås. En kväll i januari blir det strömavbrott i flera timmar, och efteråt är det kallt i huset. Inomhustemperaturen har sjunkit till 16 grader, och Sara fryser trots att hon har två tröjor på sig.",
-   "– Vilket uppvärmningssystem har vi egentligen? frågar Kenji. De går ner i källaren. Där står en gammal panna som är husets viktigaste värmekälla. Den värmer vatten som går i rör till elementen i alla rum. Det är alltså ett vattenburet system. Bredvid pannan står en varmvattenberedare.",
-   "Grannen Per kommer över och tittar. – Ni behöver lufta elementen, säger han. Det har kommit in luft i dem, och därför blir de bara varma längst ner. När de har luftat alla element och skruvat upp värmen, blir det långsamt varmare.",
-   "I badrummet finns golvvärme, och i garaget har förra ägaren haft elvärme. – Elvärme är enkelt, men det blir dyrt när elen är dyr, säger Per. I många svenska villor finns en värmepump i dag, och de flesta lägenheter värms med fjärrvärme.",
-   "I vardagsrummet står en gammal kakelugn och i köket en kamin. På kvällen eldar Kenji med ved i kaminen. Det tar några timmar att värma upp hela huset, men till slut är det 21 grader inne. – Nästa år byter vi uppvärmning, säger Sara. Men vilken uppvärmning är bäst för oss?"
+   "De flesta hushåll i Sverige behöver värme mer än halva året. Hur ett hus värms upp beror på dess uppvärmningssystem. Ett system består av något som gör värme och något som för ut den i rummen.",
+   "I många äldre villor står en panna i källaren. Den värms med olja, trä eller el och värmer vatten som går i rör till element i varje rum. En sådan vattenburen värme gör det lätt att byta värmekälla, till exempel till en värmepump. Andra hus har elvärme, där varje element värms med el för sig. Det är enkelt och billigt att bygga, men elräkningen kan bli hög på vintern.",
+   "I gamla hus finns ofta en kakelugn. Den är hög, täckt med kakel och värmer rummet i många timmar efter att elden har slocknat. En kamin är mindre och blir snabbt varm, men den svalnar också snabbt.",
+   "Nästan alla moderna uppvärmningssystem behöver el. Även en panna som eldas med olja har en pump och andra delar som går på el. När en kraftig vind slår ut elnätet kan därför stora områden bli både mörklagda och kalla på några timmar. Den som har en kakelugn eller en kamin kan då ändå hålla värmen i åtminstone ett rum.",
+   "Efter ett långt strömavbrott arbetar nätföretaget med att återställa elen så snabbt som möjligt. Om strömmen har varit borta i minst tolv timmar i sträck har kunderna enligt lagen rätt till avbrottsersättning. Ju längre avbrottet har varat, desto mer pengar får man. Det är nätföretaget som ska betala, och man behöver oftast inte själv ansöka."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför är det kallt i huset?",
+    "focus": "detail",
+    "promptSv": "Vad är en fördel med vattenburen värme?",
     "options": [
-     "Pannan har gått sönder",
-     "Fönstren har stått öppna",
-     "Sara har stängt av värmen",
-     "Det har varit strömavbrott i flera timmar"
+     "Den behöver ingen el alls",
+     "Den är billigast att bygga",
+     "Det är lätt att byta värmekälla",
+     "Den finns bara i gamla hus"
     ],
-    "correctIndex": 3,
-    "explanationSv": "En kväll i januari blir det strömavbrott i flera timmar, och efteråt är det kallt i huset.",
-    "explanationJa": "{何時間|なんじかん}も{停電|ていでん}したからです。"
+    "correctIndex": 2,
+    "explanationSv": "En sådan vattenburen värme gör det lätt att byta värmekälla, till exempel till en värmepump.",
+    "explanationJa": "{温水式|おんすいしき}の{暖房|だんぼう}なら、たとえばヒートポンプへのように、{熱源|ねつげん}を{簡単|かんたん}に{変|か}えられます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad gör pannan i källaren?",
-    "options": [
-     "Den värmer vatten till elementen",
-     "Den tvättar kläder",
-     "Den kyler maten",
-     "Den ger huset el"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Den värmer vatten som går i rör till elementen i alla rum.",
-    "explanationJa": "{配管|はいかん}を{通|とお}ってラジエーターに{行|い}く{水|みず}を{温|あたた}めます。"
+    "statementSv": "En kamin håller värmen längre än en kakelugn.",
+    "correct": false,
+    "explanationSv": "En kamin är mindre och blir snabbt varm, men den svalnar också snabbt.",
+    "explanationJa": "ストーブは{小|ちい}さくてすぐに{暖|あたた}まりますが、すぐに{冷|さ}めてしまいます。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför blir elementen bara varma längst ner?",
+    "focus": "usage",
+    "promptSv": "Hur kan ett område beskrivas när elnätet har slagits ut?",
     "options": [
-     "De är för små",
-     "Det har kommit in luft i dem",
-     "Pannan är avstängd",
-     "Golvvärmen är på"
+     "Vattenburet",
+     "Mörklagt",
+     "Återställt",
+     "Avbrottsersatt"
     ],
     "correctIndex": 1,
-    "explanationSv": "Det har kommit in luft i dem, och därför blir de bara varma längst ner.",
-    "explanationJa": "ラジエーターに{空気|くうき}が{入|はい}ったからです。"
+    "explanationSv": "När en kraftig vind slår ut elnätet kan därför stora områden bli både mörklagda och kalla på några timmar.",
+    "explanationJa": "{強|つよ}い{風|かぜ}で{電力網|でんりょくもう}が{止|と}まると、{広|ひろ}い{地域|ちいき}が{数時間|すうじかん}で{真|ま}っ{暗|くら}になり、{寒|さむ}くなります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Kenji eldar med ved i kaminen.",
-    "correct": true,
-    "explanationSv": "På kvällen eldar Kenji med ved i kaminen.",
-    "explanationJa": "ケンジは{夜|よる}にストーブで{薪|まき}を{燃|も}やします。"
+    "focus": "inference",
+    "promptSv": "Varför kan en panna som eldas med olja sluta värma vid ett strömavbrott?",
+    "options": [
+     "Den har en pump som går på el",
+     "Oljan fryser",
+     "Elementen värms med el för sig",
+     "Kakelugnen tar all värme"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Även en panna som eldas med olja har en pump och andra delar som går på el.",
+    "explanationJa": "{灯油|とうゆ}で{燃|も}やすボイラーでも、ポンプなどの{部品|ぶひん}は{電気|でんき}で{動|うご}きます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Huset blir varmt på några minuter.",
+    "statementSv": "Ett hushåll som var utan el i sex timmar har enligt lagen rätt till avbrottsersättning.",
     "correct": false,
-    "explanationSv": "Det tar några timmar att värma upp hela huset …",
-    "explanationJa": "{家|いえ}{全体|ぜんたい}が{暖|あたた}まるまで{数時間|すうじかん}かかります。"
+    "explanationSv": "Om strömmen har varit borta i minst tolv timmar i sträck har kunderna enligt lagen rätt till avbrottsersättning.",
+    "explanationJa": "{電気|でんき}が{続|つづ}けて12{時間|じかん}{以上|いじょう}{止|と}まったとき、{客|きゃく}は{法律|ほうりつ}により{停電補償|ていでんほしょう}を{受|う}ける{権利|けんり}があります。"
    }
   ],
   "factSources": [
    {
-    "text": "I många svenska villor finns en värmepump, och de flesta lägenheter (flerbostadshus) värms med fjärrvärme.",
-    "source": "Energimyndigheten, Energistatistik för småhus och flerbostadshus",
-    "checked": "2026-11-21",
+    "text": "Rätt till avbrottsersättning efter minst tolv timmars sammanhängande avbrott",
+    "source": "Ellagen (1997:857) 10 kap. 10 §; Energimarknadsinspektionen",
+    "checked": "2026-12-16",
     "recheck": "årligen"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur man värmer upp ett hus eller en lägenhet.",
+  "scenarioSv": "Ni pratar om hur man håller värmen hemma, även när elen försvinner.",
   "discussionPoints": [
-   "Hur värms ditt hem upp: med el, fjärrvärme, en värmepump eller något annat?",
-   "Vilken inomhustemperatur tycker du är lagom?",
-   "Hur värmde man upp husen där du växte upp?",
-   "Skulle du vilja ha en kamin eller en kakelugn hemma? Varför?"
+   "Hur värms bostaden där du bor?",
+   "Har du varit med om ett långt strömavbrott? Vad gjorde du?",
+   "Vad skulle du behöva hemma för att klara några dagar utan el på vintern?",
+   "Hur värmer man hus i Japan jämfört med i Sverige?"
   ]
  },
  "standard": 2

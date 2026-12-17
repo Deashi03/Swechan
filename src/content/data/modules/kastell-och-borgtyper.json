@@ -1,44 +1,43 @@
 {
  "id": "m.kastell-och-borgtyper",
- "contentVersion": 6,
- "updatedAt": "2026-12-13",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-17",
  "titleSv": "Kastell och borgtyper",
  "titleJa": "{要塞|ようさい}と{城|しろ}の{種類|しゅるい}",
- "descriptionSv": "Lär dig att skilja på olika sorters borgar och fästningar – från fornborgar och ringborgar till höjdborgar, vattenborgar, kastell och citadell – och varför läget var så viktigt.",
- "descriptionJa": "{古代|こだい}の{砦|とりで}や{環状|かんじょう}の{城|しろ}から、{山城|やまじろ}、{水城|みずじろ}、{城塞|じょうさい}まで、いろいろな{種類|しゅるい}の{城|しろ}や{要塞|ようさい}を{区別|くべつ}できるようになり、なぜ{立地|りっち}がそれほど{大切|たいせつ}だったのかを{学|まな}びます。",
+ "descriptionSv": "Lär dig beskriva olika sorters medeltida borgar och hur de försvarades. Du kan också förklara på svenska varför de flesta borgar blev ruiner när kanonerna blev bättre.",
+ "descriptionJa": "さまざまな{種類|しゅるい}の{中世|ちゅうせい}の{城|しろ}と、それらがどう{守|まも}られたかを{説明|せつめい}できるようになります。また、{大砲|たいほう}が{進歩|しんぽ}したとき、ほとんどの{城|しろ}が{廃墟|はいきょ}になった{理由|りゆう}を、スウェーデン{語|ご}で{話|はな}せるようになります。",
  "categoryId": "R04-A02-T02",
  "tags": [
   "historia",
-  "medeltiden",
-  "byggnader"
+  "medeltid",
+  "borgar"
  ],
- "level": "B1",
+ "level": "C1",
  "prerequisites": [
-  "m.fastningens-forsvar",
-  "m.medeltida-borgar"
+  "m.borggard-och-karntorn"
  ],
  "related": [],
- "recommendedOrder": 2016,
+ "recommendedOrder": 2000.6310999999998,
  "words": [
+  {
+   "senseId": "s.armborst.1",
+   "active": true
+  },
+  {
+   "senseId": "s.försvarsverk.1",
+   "active": true
+  },
+  {
+   "senseId": "s.hålla-stånd.1",
+   "active": true
+  },
+  {
+   "senseId": "s.slå-tillbaka.1",
+   "active": true
+  },
   {
    "senseId": "s.kastell.1",
    "active": true
-  },
-  {
-   "senseId": "s.fästning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.citadell.1",
-   "active": false
-  },
-  {
-   "senseId": "s.fornborg.1",
-   "active": false
-  },
-  {
-   "senseId": "s.ringborg.1",
-   "active": false
   },
   {
    "senseId": "s.borgkulle.1",
@@ -53,144 +52,96 @@
    "active": true
   },
   {
-   "senseId": "s.kärntorn.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ruin.1",
-   "active": true
-  },
-  {
    "senseId": "s.borgruin.1",
-   "active": false
-  },
-  {
-   "senseId": "s.ointaglig.1",
    "active": true
   },
   {
    "senseId": "s.befästa.1",
    "active": true
-  },
-  {
-   "senseId": "s.belägen.1",
-   "active": false
-  },
-  {
-   "senseId": "s.anlägga.1",
-   "active": true
-  },
-  {
-   "senseId": "s.höjd.2",
-   "active": true
-  },
-  {
-   "senseId": "s.medeltida.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Borgar av många slag",
+  "titleSv": "Olika sorters borgar",
   "paragraphs": [
-   "Alla borgar såg inte likadana ut. En borg kunde vara liten eller stor, byggd av trä eller sten, och den kunde ligga på många olika ställen. Hur borgen såg ut berodde på var den låg, vem som anlade den och vad den skulle skydda.",
-   "De äldsta försvarsplatserna i Norden är mycket gamla. En fornborg från järnåldern var ofta bara en mur av sten runt toppen av ett berg. Lite senare byggde man runda ringborgar, där husen stod i rader inne i en hög, rund vall.",
-   "De första medeltida borgarna var enkla och stod ofta på en borgkulle: en hög backe av jord med ett torn av trä på toppen och en vallgrav runt om. Senare byggde man i sten. En höjdborg på en höjd i bergen var mycket svår att nå, och en vattenborg skyddades av en sjö eller en bred vallgrav. Mitt i många stenborgar stod ett högt kärntorn.",
-   "En borg som låg bra och var väl befäst var nästan omöjlig att erövra. Man sa att den var ointaglig. Senare byggde man ännu större fästningar med flera murar och vallar. Inne i en stad kunde den starkaste delen kallas ett citadell, och vid en hamn eller en bro byggde man ett litet men starkt kastell.",
-   "Många borgar står kvar än i dag, men ofta bara som en borgruin. Murarna har fallit och tornet är halvt borta, så det som finns kvar är en ruin. Ändå kan man se hur stark borgen en gång var, och förstå varför den byggdes just där den är belägen."
+   "Alla borgar såg inte likadana ut. Hur en borg var byggd berodde på var den låg och vad den skulle skydda. Men alla hade samma mål: att vara så svåra att ta som möjligt. Därför försökte man befästa dem på olika sätt.",
+   "En av de äldsta borgtyperna i Europa är borgkullen. Man byggde upp en hög backe av jord, grävde en vallgrav runt den och satte ett torn av trä på toppen. En höjdborg ligger i stället högt uppe på ett berg, där fienden måste gå uppför för att nå den. En vattenborg är omgiven av en sjö eller en bred vallgrav, så att man bara kan komma dit över en bro eller med båt. I Skåne finns flera sådana borgar.",
+   "Ett kastell är en liten men mycket stark borg. Den byggdes ofta för att skydda en viktig plats, till exempel en hamn eller vägen in till en stad. Kastellet behövde inte vara stort. Det viktiga var att det kunde stoppa fienden på rätt plats.",
+   "Under en belägring visade det sig hur bra försvarsverken var. Försvararna sköt från tornen och murarna, ofta med armborst, som kunde skjuta genom en rustning. En stark borg kunde hålla stånd i flera månader och slå tillbaka anfall efter anfall, även om fienden var många fler.",
+   "När kanonerna blev bättre på 1500-talet kunde de flesta gamla borgar inte längre stå emot. Många revs eller fick förfalla. I dag är en borgruin ofta allt som finns kvar: några murar och kanske ett torn. Men ruinerna visar fortfarande hur människor en gång försökte skydda sig."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Vad berodde det på hur en borg såg ut?",
+    "focus": "detail",
+    "promptSv": "Hur byggde man en borgkulle?",
     "options": [
-     "Hur många kungar som fanns",
-     "Var den låg och vad den skulle skydda",
-     "Vilken årstid det var",
-     "Hur många böcker man hade"
+     "Man byggde borgen på en ö",
+     "Man byggde den högt uppe på ett berg",
+     "Man byggde den i en hamn",
+     "Man byggde upp en hög backe av jord med ett torn på toppen"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Hur borgen såg ut berodde på var den låg, vem som anlade den och vad den skulle skydda.",
-    "explanationJa": "どこにあり、{何|なに}を{守|まも}るかによって{決|き}まりました。"
+    "correctIndex": 3,
+    "explanationSv": "Man byggde upp en hög backe av jord, grävde en vallgrav runt den och satte ett torn av trä på toppen.",
+    "explanationJa": "{土|つち}で{高|たか}い{丘|おか}を{築|きず}き、まわりに{堀|ほり}を{掘|ほ}って、{頂上|ちょうじょう}に{木|き}の{塔|とう}を{建|た}てました。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad är en fornborg?",
+    "focus": "usage",
+    "promptSv": "Hur kom man till en vattenborg?",
     "options": [
-     "En borg byggd på 1800-talet",
-     "En mycket gammal borg från tiden före medeltiden",
-     "En borg av glas",
-     "En borg under vatten"
+     "Uppför ett berg",
+     "Över en bro eller med båt",
+     "Genom en tunnel",
+     "Med häst över fälten"
     ],
     "correctIndex": 1,
-    "explanationSv": "En fornborg från järnåldern var ofta bara en mur av sten runt toppen av ett berg.",
-    "explanationJa": "{中世|ちゅうせい}より{前|まえ}の、とても{古|ふる}い{城|しろ}です。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad skyddade en vattenborg?",
-    "options": [
-     "En sjö eller en bred vallgrav",
-     "En hög mur av glas",
-     "Ett tak av järn",
-     "En stor skog"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "En vattenborg skyddades av en sjö eller en bred vallgrav.",
-    "explanationJa": "{湖|みずうみ}や{幅広|はばひろ}い{堀|ほり}が{守|まも}っていました。"
+    "explanationSv": "En vattenborg är omgiven av en sjö eller en bred vallgrav, så att man bara kan komma dit över en bro eller med båt.",
+    "explanationJa": "{水城|みずじろ}は{湖|みずうみ}や{幅広|はばひろ}い{堀|ほり}に{囲|かこ}まれているので、{橋|はし}か{船|ふね}でしか{行|い}けません。"
    },
    {
     "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Ett kastell var alltid en mycket stor borg.",
+    "correct": false,
+    "explanationSv": "Kastellet behövde inte vara stort.",
+    "explanationJa": "「kastell」は{大|おお}きい{必要|ひつよう}はありませんでした。"
+   },
+   {
+    "kind": "choice",
     "id": "q4",
-    "focus": "usage",
-    "statementSv": "En borg som nästan var omöjlig att erövra kallades ointaglig.",
-    "correct": true,
-    "explanationSv": "Man sa att den var ointaglig.",
-    "explanationJa": "{攻|せ}め{落|お}とすのがほぼ{不可能|ふかのう}な{城|しろ}は「ointaglig」と{呼|よ}ばれました。"
+    "focus": "detail",
+    "promptSv": "Vad kunde ett armborst göra enligt texten?",
+    "options": [
+     "Slå sönder en mur",
+     "Skjuta över ett berg",
+     "Skjuta genom en rustning",
+     "Bygga en bro"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Försvararna sköt från tornen och murarna, ofta med armborst, som kunde skjuta genom en rustning.",
+    "explanationJa": "{守|まも}る{側|がわ}は、{鎧|よろい}を{貫|つらぬ}くことのできる{弩|いしゆみ}で、{塔|とう}や{城壁|じょうへき}から{射|い}ました。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "detail",
-    "statementSv": "En borgruin är en borg som är helt hel och ny.",
-    "correct": false,
-    "explanationSv": "Många borgar står kvar än i dag, men ofta bara som en borgruin. Murarna har fallit och tornet är halvt borta.",
-    "explanationJa": "{城跡|じょうせき}は{壊|こわ}れた{城|しろ}の{名残|なごり}です。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Fornborgar är förhistoriska försvarsanläggningar på höjder, de flesta från järnåldern. I Sverige finns mer än tusen kända fornborgar.",
-    "source": "Riksantikvarieämbetet, ”Fornborgar”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Vikingatida ringborgar som Trelleborg i Danmark byggdes omkring år 980. Borgkullar (motte) var vanliga i Europa under tidig medeltid.",
-    "source": "Nationalencyklopedin, ”ringborg” och ”motte”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Höjdborg, vattenborg, kastell och citadell är olika borg- och fästningstyper som skiljer sig åt genom läge och uppgift.",
-    "source": "Nationalencyklopedin, ”borg” och ”citadell”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "focus": "inference",
+    "statementSv": "Bättre kanoner var en orsak till att många borgar blev ruiner.",
+    "correct": true,
+    "explanationSv": "När kanonerna blev bättre på 1500-talet kunde de flesta gamla borgar inte längre stå emot.",
+    "explanationJa": "1500{年代|ねんだい}に{大砲|たいほう}が{進歩|しんぽ}すると、ほとんどの{古|ふる}い{城|しろ}はもう{持|も}ちこたえられなくなりました。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om olika sorters borgar och om att besöka dem.",
+  "scenarioSv": "Ni jämför olika sorters borgar och slott.",
   "discussionPoints": [
-   "Vilken sorts borg skulle du helst vilja besöka: en höjdborg, en vattenborg eller en borgruin? Varför?",
-   "Varför tror du att man byggde borgar på så olika platser?",
-   "Finns det en borg, en fornborg eller en borgruin där du bor eller i ditt hemland?",
-   "Vad kan en borgruin berätta för oss om hur människor levde förr?"
+   "Vilken borgtyp tycker du verkar svårast att ta? Varför?",
+   "Finns det japanska slott som är byggda på berg eller omgivna av vatten?",
+   "Har du besökt en borgruin? Vad kändes det som att vara där?",
+   "Varför tror du att människor tycker om att besöka gamla ruiner?"
   ]
  },
  "standard": 2

@@ -1,32 +1,46 @@
 {
  "id": "m.gator-och-kvarter",
- "contentVersion": 4,
- "updatedAt": "2026-12-13",
- "titleSv": "Gator och kvarter",
- "titleJa": "{通|とお}りと{街区|がいく}",
- "descriptionSv": "Lär dig beskriva hur en stad är byggd, från gatornas mönster och kvarterens form till trottoarer, belysning och gångvägar.",
- "descriptionJa": "{町|まち}がどのように{作|つく}られているかを、{通|とお}りの{形|かたち}や{街区|がいく}の{形|かたち}から、{歩道|ほどう}、{街灯|がいとう}、{歩行者|ほこうしゃ}の{道|みち}まで{説明|せつめい}できるようになります。",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Byggregler och stadens gator",
+ "titleJa": "{建築|けんちく}の{決|き}まりと{町|まち}の{通|とお}り",
+ "descriptionSv": "Lär dig följa ett bygge från lov till inflyttning och beskriva hur gatorna i en stad är planerade.",
+ "descriptionJa": "{許可|きょか}から{入居|にゅうきょ}までの{建築|けんちく}の{流|なが}れを{理解|りかい}し、{町|まち}の{通|とお}りがどう{計画|けいかく}されているかを{説明|せつめい}できるようになります。",
  "categoryId": "R03-A05-T04",
  "tags": [
-  "samhälle",
-  "stad",
-  "stadsplanering"
+  "kommun",
+  "stad"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
-  "m.detaljplan-och-bygglov",
-  "m.konservatism"
+  "m.detaljplan-och-bygglov"
  ],
  "related": [],
- "recommendedOrder": 1732,
+ "recommendedOrder": 1700.5094,
  "words": [
   {
-   "senseId": "s.kvarter.1",
+   "senseId": "s.grannehörande.1",
+   "active": true
+  },
+  {
+   "senseId": "s.strandskydd.1",
+   "active": true
+  },
+  {
+   "senseId": "s.startbesked.1",
+   "active": true
+  },
+  {
+   "senseId": "s.slutbesked.1",
+   "active": true
+  },
+  {
+   "senseId": "s.svartbygge.1",
    "active": true
   },
   {
    "senseId": "s.gatunät.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.rutnät.1",
@@ -37,148 +51,96 @@
    "active": true
   },
   {
-   "senseId": "s.tvärgata.1",
-   "active": true
-  },
-  {
    "senseId": "s.bostadsgata.1",
    "active": true
   },
   {
    "senseId": "s.återvändsgränd.1",
    "active": true
-  },
-  {
-   "senseId": "s.gränd.1",
-   "active": true
-  },
-  {
-   "senseId": "s.allé.1",
-   "active": true
-  },
-  {
-   "senseId": "s.trottoar.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kantsten.1",
-   "active": true
-  },
-  {
-   "senseId": "s.gatubelysning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.gatunamn.1",
-   "active": true
-  },
-  {
-   "senseId": "s.slutet-kvarter.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kvartersstad.1",
-   "active": false
-  },
-  {
-   "senseId": "s.bebyggelse.1",
-   "active": false
-  },
-  {
-   "senseId": "s.gångstråk.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "En promenad genom staden",
+  "titleSv": "Från bygglov till gatunät",
   "paragraphs": [
-   "Sara arbetar på stadsbyggnadskontoret. En lördag visar hon sin kusin Johan stadens gamla delar. – Titta på kartan, säger hon. I centrum går gatorna i ett rutnät. Huvudgatan går från stationen till torget, och varje tvärgata korsar den rakt.",
-   "De går in i en smal gränd mellan två gamla hus. Den gamla bebyggelsen är låg och har små fönster. – Förr var gatunätet mycket rörigare här, säger Sara. Men efter en stor brand byggde man raka gator.",
-   "Längre bort ligger slutna kvarter. Husen står vägg i vägg, och genom en port kommer man in på en grön gård. – Det här kallas kvartersstad, förklarar Sara. Nu bygger vi nya områden på samma sätt.",
-   "De går längs en allé med höga träd. Trottoaren är bred, och vid övergångsstället är kantstenen låg, så att barnvagnar och rullstolar kommer fram lätt. På kvällen tänds gatubelysningen, och längs vattnet finns ett nytt gångstråk.",
-   "Till sist kommer de till Saras eget kvarter. Hon bor på en lugn bostadsgata som slutar i en återvändsgränd. Där kör nästan inga bilar. – Vet du varför gatunamnen här är namn på fåglar? frågar hon. Det bestämde kommunen när området byggdes."
+   "Att få bygglov är inte sista steget när man bygger. Om ett bygge inte riktigt följer detaljplanen blir det först ett grannehörande. Kommunen skickar ritningarna till grannarna och frågar vad de tycker, och sedan fattas beslutet.",
+   "Även med bygglov får man inte börja direkt. Man måste vänta på ett startbesked. När huset är klart kontrollerar kommunen att allt är gjort rätt och ger ett slutbesked. Först då får man flytta in. Den som bygger utan lov gör ett svartbygge och kan få betala en hög avgift eller riva det som har byggts.",
+   "Nära vatten gäller dessutom strandskyddet. Det gör att man i allmänhet inte får bygga närmare än 100 meter från en sjö eller ett hav, så att alla kan komma ner till vattnet.",
+   "Kommunen planerar inte bara enskilda hus, utan också hur hela gatunätet ska se ut. I många gamla svenska städer går gatorna i ett rutnät, med raka gator och fyrkantiga kvarter. Där är det lätt att hitta.",
+   "I ett nytt bostadsområde ser det ofta annorlunda ut. En huvudgata med butiker och bussar leder in i området, och från den går lugna bostadsgator. Många av dem slutar i en återvändsgränd. Där kör inga bilar igenom, och därför kan barnen leka i lugn och ro."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur går gatorna i centrum?",
+    "promptSv": "När får man flytta in i ett nytt hus?",
     "options": [
-     "I en stor ring",
-     "I ett rutnät",
-     "Längs vattnet",
-     "Utan någon ordning"
+     "När man har fått slutbesked",
+     "När man har sökt bygglov",
+     "När grannarna har fått ritningarna",
+     "När man har fått startbesked"
     ],
-    "correctIndex": 1,
-    "explanationSv": "I centrum går gatorna i ett rutnät.",
-    "explanationJa": "{中心部|ちゅうしんぶ}の{通|とお}りは{碁盤|ごばん}の{目|め}のようになっています。"
+    "correctIndex": 0,
+    "explanationSv": "Först då får man flytta in.",
+    "explanationJa": "{完了検査|かんりょうけんさ}の{合格通知|ごうかくつうち}をもらってから{入居|にゅうきょ}できます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför byggde man raka gator?",
-    "options": [
-     "För att få fler bilar",
-     "För att det blev billigare",
-     "För att kungen ville det",
-     "Efter en stor brand"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Men efter en stor brand byggde man raka gator.",
-    "explanationJa": "{大火事|おおかじ}の{後|あと}だったからです。"
+    "focus": "detail",
+    "statementSv": "Med bygglov får man börja bygga direkt.",
+    "correct": false,
+    "explanationSv": "Även med bygglov får man inte börja direkt.",
+    "explanationJa": "{建築許可|けんちくきょか}があっても、{着工許可|ちゃっこうきょか}を{待|ま}たなければなりません。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad finns mitt i ett slutet kvarter?",
+    "promptSv": "Vad kallas något som någon har byggt utan lov?",
     "options": [
-     "En huvudgata",
-     "En gård",
-     "En station",
-     "En återvändsgränd"
+     "Ett startbesked",
+     "Ett grannehörande",
+     "Ett rutnät",
+     "Ett svartbygge"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Husen står vägg i vägg, och genom en port kommer man in på en grön gård.",
-    "explanationJa": "{真|ま}ん{中|なか}には{中庭|なかにわ}があります。"
+    "correctIndex": 3,
+    "explanationSv": "Den som bygger utan lov gör ett svartbygge och kan få betala en hög avgift eller riva det som har byggts.",
+    "explanationJa": "{許可|きょか}なしに{建|た}てたものは「svartbygge」と{言|い}います。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Kantstenen vid övergångsstället är hög.",
+    "focus": "usage",
+    "statementSv": "En återvändsgränd är en gata där bilar kan köra igenom.",
     "correct": false,
-    "explanationSv": "… vid övergångsstället är kantstenen låg, så att barnvagnar och rullstolar kommer fram lätt.",
-    "explanationJa": "{横断歩道|おうだんほどう}のところの{縁石|えんせき}は{低|ひく}くなっています。"
+    "explanationSv": "Där kör inga bilar igenom, och därför kan barnen leka i lugn och ro.",
+    "explanationJa": "{行|い}き{止|ど}まりの{道|みち}なので、{車|くるま}は{通|とお}り{抜|ぬ}けられません。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Det är lugnt på gatan där Sara bor.",
-    "correct": true,
-    "explanationSv": "Hon bor på en lugn bostadsgata som slutar i en återvändsgränd. Där kör nästan inga bilar.",
-    "explanationJa": "{行|い}き{止|ど}まりの{道|みち}なので、{車|くるま}はほとんど{通|とお}りません。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Många svenska städer fick gator i rutnät på 1600-talet, och flera städer byggdes om med raka och breda gator efter stora bränder på 1800-talet.",
-    "source": "Nationalencyklopedin, stadsplanering",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "promptSv": "Varför är det lätt att hitta i en stad med rutnät?",
+    "options": [
+     "Alla gator slutar i en återvändsgränd",
+     "Gatorna är raka och kvarteren fyrkantiga",
+     "Det finns bara en huvudgata",
+     "Husen ligger nära vattnet"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "I många gamla svenska städer går gatorna i ett rutnät, med raka gator och fyrkantiga kvarter.",
+    "explanationJa": "まっすぐな{通|とお}りと{四角|しかく}い{街区|がいく}なので、{道|みち}がわかりやすいのです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om gatorna och kvarteren där ni bor.",
+  "scenarioSv": "Du och en vän går runt i ett nytt bostadsområde och pratar om hur det är planerat.",
   "discussionPoints": [
-   "Bor du på en huvudgata eller på en lugn bostadsgata?",
-   "Går gatorna i din stad i ett rutnät, eller slingrar de sig?",
-   "Vilka gångstråk tycker du om att gå på?",
-   "Varför tror du att många vill bo i en kvartersstad?"
+   "Vill du hellre bo på en huvudgata eller på en lugn bostadsgata? Varför?",
+   "Vad tycker du om strandskyddet? Ska alla kunna komma ner till vattnet?",
+   "Hur ser gatunätet ut i staden där du kommer ifrån?",
+   "Vad borde hända med den som gör ett svartbygge?"
   ]
  },
  "standard": 2

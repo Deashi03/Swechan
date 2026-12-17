@@ -1,11 +1,11 @@
 {
  "id": "m.franska-och-engelska-lanord",
- "contentVersion": 9,
- "updatedAt": "2026-12-13",
+ "contentVersion": 10,
+ "updatedAt": "2026-12-17",
  "titleSv": "Franska och engelska lånord",
  "titleJa": "フランス{語|ご}と{英語|えいご}からの{外来語|がいらいご}",
- "descriptionSv": "Varför svenskan har fått många ord från franskan under 1700-talet och från engelskan i dag, hur lånord får svensk stavning och hur man talar om anglicismer och svengelska.",
- "descriptionJa": "なぜスウェーデン{語|ご}が1700{年代|ねんだい}にフランス{語|ご}から、そして{今日|こんにち}{英語|えいご}から{多|おお}くの{言葉|ことば}を{取|と}り{入|い}れたのか、{外来語|がいらいご}がどのようにスウェーデン{語|ご}のつづりになるのか、そして{英語|えいご}からの{借用語|しゃくようご}や{英語|えいご}{混|ま}じりのスウェーデン{語|ご}について{話|はな}す{方法|ほうほう}を{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara varför svenskan har fått många ord från franskan och engelskan och hur lånorden får svensk stavning.",
+ "descriptionJa": "なぜスウェーデン{語|ご}がフランス{語|ご}と{英語|えいご}から{多|おお}くの{言葉|ことば}を{取|と}り{入|い}れたのか、そして{外来語|がいらいご}がどのようにスウェーデン{語|ご}のつづりになるのかを{説明|せつめい}できるようになります。",
  "categoryId": "R08-A01-T06",
  "tags": [
   "språk",
@@ -16,8 +16,12 @@
   "m.lagtyska-lanord"
  ],
  "related": [],
- "recommendedOrder": 4363,
+ "recommendedOrder": 4310.604,
  "words": [
+  {
+   "senseId": "s.etymologi.1",
+   "active": true
+  },
   {
    "senseId": "s.stavning.1",
    "active": true
@@ -27,40 +31,12 @@
    "active": true
   },
   {
-   "senseId": "s.adel.1",
-   "active": true
-  },
-  {
-   "senseId": "s.hov.1",
-   "active": true
-  },
-  {
    "senseId": "s.förnäm.1",
    "active": true
   },
   {
-   "senseId": "s.salong.1",
-   "active": false
-  },
-  {
-   "senseId": "s.fåtölj.1",
-   "active": true
-  },
-  {
-   "senseId": "s.trottoar.1",
-   "active": true
-  },
-  {
-   "senseId": "s.paraply.1",
-   "active": false
-  },
-  {
    "senseId": "s.engelska.1",
    "active": true
-  },
-  {
-   "senseId": "s.internationell.1",
-   "active": false
   },
   {
    "senseId": "s.mejl.1",
@@ -75,10 +51,6 @@
    "active": true
   },
   {
-   "senseId": "s.ersätta.1",
-   "active": true
-  },
-  {
    "senseId": "s.svengelska.1",
    "active": true
   },
@@ -90,7 +62,7 @@
  "reading": {
   "titleSv": "Fåtölj, trottoar och mejl",
   "paragraphs": [
-   "Yuki och hennes vän Anna besöker ett slott utanför Stockholm. Där kan man se hur adeln levde på 1700-talet. I ett rum står en fin fåtölj, en byrå och ett gammalt paraply. – Alla de här orden kommer från franskan, säger Anna.",
+   "Yuki och hennes vän Anna besöker ett slott utanför Stockholm. Där kan man se hur adeln levde på 1700-talet. I ett rum står en fin fåtölj, en byrå och ett gammalt paraply. – Alla de här orden kommer från franskan, säger Anna. Det ser man om man slår upp deras etymologi i en stor ordbok.",
    "På 1600- och 1700-talen var franska det fina språket i Europa. Vid hovet och bland adeln talade man gärna franska, eftersom det lät förnämt. Kung Gustav III älskade fransk kultur. Han och hans gäster samlades i salongen, och många franska ord för möbler, kläder och mat kom till svenskan.",
    "– Men på franska stavas orden på ett annat sätt, säger Yuki. – Ja, vi har försvenskat stavningen, förklarar Anna. Vi skriver fåtölj och trottoar som de låter på svenska. Därför ser orden svenska ut i dag.",
    "Efter andra världskriget blev engelska det viktigaste internationella språket. I dag lånar svenskan mest från engelskan, och ett sådant lån kallas anglicism. Vissa anglicismer, som jobb och mejl, har fått svensk stavning. Andra, som feedback, ersätter ibland svenska ord som återkoppling.",
@@ -115,7 +87,7 @@
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför talade man gärna franska vid hovet?",
     "options": [
      "Det lät förnämt",
@@ -159,32 +131,6 @@
     "correct": false,
     "explanationSv": "Och vissa modeord försvinner efter några år.",
     "explanationJa": "{流行語|りゅうこうご}の{中|なか}には、{数年|すうねん}で{消|き}えるものもあります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "På 1600- och 1700-talen kom många franska lånord till svenskan, särskilt genom hovet och adeln.",
-    "source": "Nationalencyklopedin, uppslagsordet svenska (lånord)",
-    "checked": "2026-11-26",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Gustav III, kung 1771–1792, var mycket intresserad av fransk kultur.",
-    "source": "Nationalencyklopedin, uppslagsordet Gustav III",
-    "checked": "2026-11-26",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Efter andra världskriget kommer de flesta nya lånorden i svenskan från engelskan.",
-    "source": "Språkrådet (Isof), Engelska i svenskan",
-    "checked": "2026-11-26",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Språkrådet rekommenderar stavningen mejl.",
-    "source": "Språkrådet, Språkriktighetsboken",
-    "checked": "2026-11-26",
-    "recheck": "årligen"
    }
   ]
  },

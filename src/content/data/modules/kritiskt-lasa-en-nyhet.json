@@ -1,55 +1,38 @@
 {
  "id": "m.kritiskt-lasa-en-nyhet",
- "contentVersion": 15,
- "updatedAt": "2026-12-13",
+ "contentVersion": 16,
+ "updatedAt": "2026-12-17",
  "titleSv": "Kritiskt läsa en nyhet",
  "titleJa": "ニュースを{批判的|ひはんてき}に{読|よ}む",
- "descriptionSv": "Lär dig läsa en nyhet med kritiska ögon: se vad som saknas, hur texten är vinklad och om bilden den ger är nyanserad.",
- "descriptionJa": "ニュースを{批判的|ひはんてき}な{目|め}で{読|よ}めるようになります。{何|なに}が{欠|か}けているか、{記事|きじ}がどんな{切|き}り{口|くち}で{書|か}かれているか、そしてその{内容|ないよう}がバランスのとれたものかを{見|み}ます。",
+ "descriptionSv": "Lär dig se vilken vinkel en nyhet har, upptäcka när en text eller en bild är vinklad eller falsk och läsa rubriker med kritiska ögon.",
+ "descriptionJa": "ニュースの{切|き}り{口|くち}を{見抜|みぬ}き、{文章|ぶんしょう}や{写真|しゃしん}が{偏|かたよ}っていたり{偽物|にせもの}だったりするときに{気|き}づき、{見出|みだ}しを{批判的|ひはんてき}に{読|よ}めるようになります。",
  "categoryId": "R03-A06-T02",
  "tags": [
   "medier",
-  "källkritik",
-  "nyheter"
+  "källkritik"
  ],
  "level": "B2",
  "prerequisites": [
   "m.manipulerade-bilder"
  ],
  "related": [],
- "recommendedOrder": 1817,
+ "recommendedOrder": 1800.5097,
  "words": [
   {
-   "senseId": "s.kritisk.1",
+   "senseId": "s.förfalskning.1",
    "active": true
   },
   {
-   "senseId": "s.skeptisk.1",
+   "senseId": "s.retuschera.1",
    "active": true
   },
   {
-   "senseId": "s.granska.1",
+   "senseId": "s.äkthet.1",
    "active": true
   },
   {
    "senseId": "s.sensationell.1",
    "active": true
-  },
-  {
-   "senseId": "s.överdriva.1",
-   "active": true
-  },
-  {
-   "senseId": "s.förenkla.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ifrågasätta.1",
-   "active": true
-  },
-  {
-   "senseId": "s.utelämna.1",
-   "active": false
   },
   {
    "senseId": "s.tendens.1",
@@ -73,111 +56,91 @@
   },
   {
    "senseId": "s.slagsida.1",
-   "active": false
-  },
-  {
-   "senseId": "s.nyanserad.1",
-   "active": true
-  },
-  {
-   "senseId": "s.helhetsbild.1",
-   "active": true
-  },
-  {
-   "senseId": "s.källkritisk.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Ger kaffe bättre minne?",
+  "titleSv": "Att läsa en nyhet kritiskt",
   "paragraphs": [
-   "Ida läser en nyhet på nätet: ”Ny studie: Kaffe ger dig bättre minne!” Hon blir glad, eftersom hon dricker mycket kaffe. Men hennes vän Kenji är skeptisk. – Vi läser den kritiskt, säger han.",
-   "De granskar texten tillsammans. Rubriken är sensationell, men i texten står det att bara trettio personer var med i studien. – De överdriver, säger Kenji. Och de förenklar. Studien visade bara att personerna kom ihåg lite fler ord en timme efter kaffet.",
-   "Kenji ifrågasätter också vem som har betalat studien. Det visar sig att ett företag som säljer kaffe står bakom den, men det har tidningen utelämnat. – Då har texten en tendens, säger han. Den framställer kaffe som bättre än det är.",
-   "Ida förstår att nyheten är vinklad. Journalisten har valt en vinkel som gör att många vill läsa, och artikeln blir ensidig. Det finns ingen expert som säger emot. Texten har en tydlig slagsida.",
-   "Sedan läser de en annan artikel om samma studie. Den är mer nyanserad och ger en bättre helhetsbild: den berättar vad studien visade, vad den inte visade och vem som betalade. – Att vara källkritisk betyder inte att man inte tror på något, säger Kenji. Det betyder att man ställer frågor. Ida dricker fortfarande kaffe, men nu vet hon mer om studien."
+   "En nyhet ger aldrig hela verkligheten. Journalisten väljer en vinkel, alltså från vilket håll hon ska berätta. En text om en ny väg kan handla om tiden som man sparar, om vad vägen kostar eller om naturen som försvinner. Att välja en vinkel är normalt, men läsaren bör veta vilken vinkel texten har.",
+   "Ibland vinklar en text nyheten så hårt att bilden blir ensidig. Den visar bara en sida av frågan och tar inte med andra perspektiv. Man säger då att texten har slagsida. Det kan vara svårt att se, särskilt om man själv redan håller med.",
+   "I källkritik talar man om tendens. En källa med tendens vill något: sälja, övertyga eller få någon att se bra ut. Därför bör man fråga sig hur texten framställer en grupp eller en person. Är bilden rättvis, eller ser vissa ut som goda människor och andra som dåliga?",
+   "Rubriker är ofta sensationella. De använder starka ord för att många ska klicka, men själva texten är ibland mycket lugnare. Läs därför alltid mer än rubriken innan du delar en nyhet.",
+   "Även bilderna ska granskas. Ett annat krav i källkritik är äkthet: är bilden verkligen tagen där och då? Bilder i reklam är ofta retuscherade, och det är oftast inget problem. Men en bild kan också vara en förfalskning, gjord för att lura den som tittar."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad stod det i rubriken?",
+    "promptSv": "Vad gör en källa med tendens?",
     "options": [
-     "Att kaffe är farligt",
-     "Att kaffe blir dyrare",
-     "Att man ska sluta dricka kaffe",
-     "Att kaffe ger bättre minne"
+     "Den vill något, till exempel övertyga",
+     "Den visar alltid alla sidor",
+     "Den har inga bilder",
+     "Den är alltid en förfalskning"
     ],
-    "correctIndex": 3,
-    "explanationSv": "”Ny studie: Kaffe ger dig bättre minne!”",
-    "explanationJa": "コーヒーで{記憶力|きおくりょく}がよくなる、と{書|か}いてありました。"
+    "correctIndex": 0,
+    "explanationSv": "En källa med tendens vill något: sälja, övertyga eller få någon att se bra ut.",
+    "explanationJa": "{偏|かたよ}りのある{情報源|じょうほうげん}には、{売|う}る、{説得|せっとく}する、{誰|だれ}かをよく{見|み}せるなどの{目的|もくてき}があります。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Hur många personer var med i studien?",
-    "options": [
-     "Tre",
-     "Tre hundra",
-     "Tre tusen",
-     "Trettio"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "… bara trettio personer var med i studien.",
-    "explanationJa": "30{人|にん}だけでした。"
+    "statementSv": "Själva texten är ibland lugnare än rubriken.",
+    "correct": true,
+    "explanationSv": "De använder starka ord för att många ska klicka, men själva texten är ibland mycket lugnare.",
+    "explanationJa": "{見出|みだ}しは{強|つよ}い{言葉|ことば}を{使|つか}いますが、{本文|ほんぶん}はずっと{落|お}ち{着|つ}いていることがあります。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför säger Kenji att texten har en tendens?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? En text som bara visar en sida av frågan är …",
     "options": [
-     "Texten är för kort",
-     "Studien gjordes i Japan",
-     "Ett företag som säljer kaffe betalade studien",
-     "Journalisten tycker inte om kaffe"
+     "sensationell",
+     "ensidig",
+     "äkta",
+     "retuscherad"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Det visar sig att ett företag som säljer kaffe står bakom den …",
-    "explanationJa": "コーヒーを{売|う}る{会社|かいしゃ}が{研究|けんきゅう}のお{金|かね}を{出|だ}していたからです。"
+    "correctIndex": 1,
+    "explanationSv": "Den visar bara en sida av frågan och tar inte med andra perspektiv.",
+    "explanationJa": "{問題|もんだい}の{一方|いっぽう}の{面|めん}しか{見|み}せない{文章|ぶんしょう}は「ensidig（{一方的|いっぽうてき}な）」です。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Den andra artikeln var mer nyanserad än den första.",
-    "correct": true,
-    "explanationSv": "Den är mer nyanserad och ger en bättre helhetsbild …",
-    "explanationJa": "そのとおりです。"
+    "focus": "inference",
+    "statementSv": "Det är alltid fel att välja en vinkel i en nyhet.",
+    "correct": false,
+    "explanationSv": "Att välja en vinkel är normalt, men läsaren bör veta vilken vinkel texten har.",
+    "explanationJa": "{切|き}り{口|くち}を{選|えら}ぶのはふつうのことです。ただ、{読者|どくしゃ}はそれを{知|し}っておくべきです。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Ida slutade dricka kaffe efter samtalet med Kenji.",
-    "correct": false,
-    "explanationSv": "Ida dricker fortfarande kaffe …",
-    "explanationJa": "イーダは{今|いま}もコーヒーを{飲|の}んでいます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "De klassiska källkritiska kriterierna är äkthet, tidsnärhet, oberoende och tendens.",
-    "source": "Nationalencyklopedin, uppslagsordet källkritik",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "promptSv": "Varför kan det vara svårt att se att en text har slagsida?",
+    "options": [
+     "Rubriken är för kort",
+     "Man håller kanske själv redan med",
+     "Bilden är retuscherad",
+     "Texten är äkta"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Det kan vara svårt att se, särskilt om man själv redan håller med.",
+    "explanationJa": "{自分|じぶん}がすでに{同|おな}じ{意見|いけん}だと、{偏|かたよ}りに{気|き}づきにくいのです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur man läser en nyhet kritiskt.",
+  "scenarioSv": "Ni läser en nyhet tillsammans och diskuterar hur den är skriven.",
   "discussionPoints": [
-   "Vilka frågor ställer du när du läser en nyhet?",
-   "Har du läst en nyhet som var mycket vinklad?",
-   "Varför är sensationella rubriker så vanliga på nätet?",
-   "Hur kan man få en helhetsbild av en svår fråga?"
+   "Vilken vinkel har en nyhet som du har läst i dag?",
+   "Klickar du ofta på sensationella rubriker? Varför?",
+   "Hur kan man se om en tidning har slagsida?",
+   "Är det okej att retuschera bilder i reklam?"
   ]
  },
  "standard": 2

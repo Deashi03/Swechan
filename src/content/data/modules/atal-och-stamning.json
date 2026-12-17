@@ -1,26 +1,30 @@
 {
  "id": "m.atal-och-stamning",
- "contentVersion": 7,
- "updatedAt": "2026-12-13",
- "titleSv": "Åtal och stämning",
- "titleJa": "{起訴|きそ}と{召喚|しょうかん}",
- "descriptionSv": "Här lär du dig vad som händer när förundersökningen är klar och åklagaren ska bestämma om det blir rättegång. Du får veta vad åtalsplikt betyder, hur ett åtal är uppbyggt och hur man kan bli straffad utan rättegång.",
- "descriptionJa": "ここでは、{予備捜査|よびそうさ}が{終|お}わり、{検察官|けんさつかん}が{裁判|さいばん}にするかどうかを{決|き}めるときに{何|なに}が{起|お}きるかを{学|まな}びます。{起訴義務|きそぎむ}の{意味|いみ}、{起訴|きそ}の{内容|ないよう}の{組|く}み{立|た}て、そして{裁判|さいばん}なしで{罰|ばっ}せられる{仕組|しく}みがわかります。",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Åklagaren väcker åtal",
+ "titleJa": "{検察官|けんさつかん}による{起訴|きそ}",
+ "descriptionSv": "Lär dig förstå hur en åklagare bestämmer om ett fall ska till domstol och hur ett åtal är uppbyggt, och följa vad som händer vid rättegången.",
+ "descriptionJa": "{検察官|けんさつかん}が{事件|じけん}を{裁判|さいばん}にかけるかどうかをどう{決|き}めるか、{起訴|きそ}がどのように{組|く}み{立|た}てられているかを{理解|りかい}し、{裁判|さいばん}で{何|なに}が{起|お}きるかを{追|お}えるようになります。",
  "categoryId": "R03-A02-T04",
  "tags": [
-  "juridik",
-  "domstol"
+  "samhälle",
+  "rättsväsende"
  ],
- "level": "B2",
+ "level": "C1",
  "prerequisites": [
   "m.malsagande-och-tilltalad"
  ],
  "related": [],
- "recommendedOrder": 1434,
+ "recommendedOrder": 1400.6143,
  "words": [
   {
-   "senseId": "s.förundersökning.1",
-   "active": false
+   "senseId": "s.utebli.1",
+   "active": true
+  },
+  {
+   "senseId": "s.videolänk.1",
+   "active": true
   },
   {
    "senseId": "s.åtal.1",
@@ -32,7 +36,7 @@
   },
   {
    "senseId": "s.väcka-åtal.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.åtalsplikt.1",
@@ -43,12 +47,8 @@
    "active": true
   },
   {
-   "senseId": "s.lägga-ner.1",
-   "active": true
-  },
-  {
    "senseId": "s.åtalsunderlåtelse.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.gärningsbeskrivning.1",
@@ -56,151 +56,91 @@
   },
   {
    "senseId": "s.åtalspunkt.1",
-   "active": false
-  },
-  {
-   "senseId": "s.stämning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.delge.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kallelse.1",
-   "active": true
-  },
-  {
-   "senseId": "s.frist.1",
-   "active": false
-  },
-  {
-   "senseId": "s.bestrida.1",
-   "active": true
-  },
-  {
-   "senseId": "s.strafföreläggande.1",
-   "active": true
-  },
-  {
-   "senseId": "s.godkänna.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Från utredning till åtal",
+  "titleSv": "Från utredning till rättegång",
   "paragraphs": [
-   "Nils är åklagare. Varje vecka läser han igenom förundersökningar från polisen. För varje fall måste han bestämma om det finns tillräckliga skäl för åtal, alltså om bevisen räcker för att domstolen ska döma den misstänkte.",
-   "– I Sverige har vi åtalsplikt, förklarar han. Om bevisen räcker måste jag åtala. Om de inte räcker måste jag lägga ner utredningen. Ibland ger jag åtalsunderlåtelse, till exempel om det är ett mycket litet brott och personen redan ska dömas för något annat.",
-   "I dag ska Nils väcka åtal mot en man som misstänks för att ha tagit tre bilar från andra. Han skriver en gärningsbeskrivning för varje bil, så åtalet får tre åtalspunkter. Tingsrätten skickar sedan en stämning till mannen, och polisen delger honom den.",
-   "Mannen får en frist på två veckor för att svara. Hans advokat skriver att han förnekar brott och bestrider kravet på ersättning. Några veckor senare får mannen en kallelse till rättegången.",
-   "Ett annat ärende är mycket enklare. En kvinna har tagit en mössa i en affär utan att betala. Hon har erkänt, och Nils skickar ett strafföreläggande. När hon godkänner det blir det ingen rättegång alls."
+   "När polisen har utrett ett brott går ärendet till en åklagare. Åklagaren ska bestämma om det finns tillräckliga skäl för åtal. Det betyder att bevisen är så starka att åklagaren tror att domstolen kommer att döma personen.",
+   "I Sverige har åklagare åtalsplikt. Om bevisen räcker, måste åklagaren åtala, även om fallet är svårt eller tar lång tid. I Japan är reglerna annorlunda, och där får åklagaren oftare välja. Men även i Sverige finns det undantag. Vid ett litet brott kan åklagaren besluta om åtalsunderlåtelse. Då står det klart att personen har gjort brottet, men det blir ingen rättegång.",
+   "Om åklagaren väcker åtal skickar hon eller han ett brev till tingsrätten. Den viktigaste delen är gärningsbeskrivningen. Där står vad den tilltalade ska ha gjort, när och var. Domstolen får bara döma för det som står i gärningsbeskrivningen, så den måste vara noga skriven.",
+   "Ofta gäller ett åtal flera brott. Då delas det upp i åtalspunkter, en för varje brott. Domstolen prövar varje åtalspunkt för sig. En person kan alltså bli dömd för stöld på den första punkten men friad på den andra.",
+   "Till rättegången kallas den tilltalade, målsäganden och vittnen. Om någon uteblir utan giltigt skäl kan rättegången behöva skjutas upp. Rätten kan då besluta att polisen ska hämta personen nästa gång. Ett vittne som bor långt bort kan i stället höras via videolänk. Det kan också hjälpa en målsägande som är rädd för att möta den tilltalade i rättssalen."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad måste Nils bestämma när han läser en förundersökning?",
+    "promptSv": "Vad står i gärningsbeskrivningen?",
     "options": [
-     "Om det finns tillräckliga skäl för åtal",
-     "Vilket straff personen ska få",
-     "Vem som ska vara domare",
-     "Om polisen har gjort fel"
+     "Vad den tilltalade ska ha gjort, när och var",
+     "Vilket straff den tilltalade ska få",
+     "Vilka vittnen som ska höras",
+     "Hur lång tid rättegången tar"
     ],
     "correctIndex": 0,
-    "explanationSv": "För varje fall måste han bestämma om det finns tillräckliga skäl för åtal …",
-    "explanationJa": "{起訴|きそ}に{十分|じゅうぶん}な{理由|りゆう}があるかどうかです。"
+    "explanationSv": "Där står vad den tilltalade ska ha gjort, när och var.",
+    "explanationJa": "そこには、{被告人|ひこくにん}が{何|なに}を、いつ、どこでしたとされるかが{書|か}かれています。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "usage",
-    "promptSv": "Varför får åtalet mot mannen tre åtalspunkter?",
-    "options": [
-     "Han misstänks för att ha tagit tre bilar",
-     "Han har tre advokater",
-     "Det finns tre vittnen",
-     "Tingsrätten har tre domare"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Han skriver en gärningsbeskrivning för varje bil, så åtalet får tre åtalspunkter.",
-    "explanationJa": "{三台|さんだい}の{車|くるま}を{取|と}った{疑|うたが}いがあるからです。"
+    "focus": "detail",
+    "statementSv": "En svensk åklagare får själv välja bort ett fall för att det är svårt.",
+    "correct": false,
+    "explanationSv": "Om bevisen räcker, måste åklagaren åtala, även om fallet är svårt eller tar lång tid.",
+    "explanationJa": "{証拠|しょうこ}が{十分|じゅうぶん}なら、{事件|じけん}が{難|むずか}しくても{時間|じかん}がかかっても、{検察官|けんさつかん}は{起訴|きそ}しなければなりません。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför blir det ingen rättegång mot kvinnan?",
+    "focus": "usage",
+    "promptSv": "Ett vittne kom inte till rättegången, fast hon var kallad. Vilket verb passar?",
     "options": [
-     "Hon får åtalsunderlåtelse",
-     "Hon godkänner strafföreläggandet",
-     "Hon förnekar brott",
-     "Hon har en frist"
+     "Åtala",
+     "Fria",
+     "Höras",
+     "Utebli"
     ],
-    "correctIndex": 1,
-    "explanationSv": "När hon godkänner det blir det ingen rättegång alls.",
-    "explanationJa": "{略式命令|りゃくしきめいれい}を{受|う}け{入|い}れるからです。"
+    "correctIndex": 3,
+    "explanationSv": "Om någon uteblir utan giltigt skäl kan rättegången behöva skjutas upp.",
+    "explanationJa": "{呼|よ}ばれたのに{来|こ}ないことを「utebli」と{言|い}います。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Det är tingsrätten som skickar stämningen till mannen.",
+    "focus": "inference",
+    "statementSv": "En person kan bli dömd för ett brott i ett åtal men inte för ett annat i samma åtal.",
     "correct": true,
-    "explanationSv": "Tingsrätten skickar sedan en stämning till mannen.",
-    "explanationJa": "{召喚状|しょうかんじょう}を{送|おく}るのは{地方裁判所|ちほうさいばんしょ}です。"
+    "explanationSv": "En person kan alltså bli dömd för stöld på den första punkten men friad på den andra.",
+    "explanationJa": "{一|ひと}つ{目|め}の{訴因|そいん}では{窃盗|せっとう}で{有罪|ゆうざい}、{二|ふた}つ{目|め}では{無罪|むざい}になることがあります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Mannen säger att han har tagit bilarna.",
-    "correct": false,
-    "explanationSv": "Hans advokat skriver att han förnekar brott …",
-    "explanationJa": "{彼|かれ}は{犯罪|はんざい}を{否認|ひにん}しています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Åklagaren är skyldig att väcka åtal för brott som hör under allmänt åtal om det finns tillräckliga skäl (åtalsplikt), med undantag för bland annat åtalsunderlåtelse.",
-    "source": "Rättegångsbalken 20 kap. 6–7 §§",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Åtal väcks genom att åklagaren ger in en stämningsansökan till tingsrätten med bland annat gärningsbeskrivning och bevis. Rätten utfärdar sedan stämning på den tilltalade, som delges och kan få en tid för att svara.",
-    "source": "Rättegångsbalken 45 kap. 1, 4 och 9 §§",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Rätten får inte döma över någon annan gärning än den som åtalet gäller.",
-    "source": "Rättegångsbalken 30 kap. 3 §",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Åklagaren kan utfärda strafföreläggande för brott där påföljden kan bli böter eller villkorlig dom. Ett godkänt strafföreläggande gäller som en dom som har vunnit laga kraft.",
-    "source": "Rättegångsbalken 48 kap. 1–4 §§",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "En åtalsunderlåtelse förs in i belastningsregistret.",
-    "source": "Lag (1998:620) om belastningsregister 3 §",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "promptSv": "Varför kan videolänk vara bra för en målsägande?",
+    "options": [
+     "Rättegången blir kortare",
+     "Hon slipper svara på frågor",
+     "Domstolen får fler bevis",
+     "Hon slipper sitta i samma rum som den tilltalade"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Det kan också hjälpa en målsägande som är rädd för att möta den tilltalade i rättssalen.",
+    "explanationJa": "{法廷|ほうてい}で{被告人|ひこくにん}と{顔|かお}を{合|あ}わせるのが{怖|こわ}い{被害者|ひがいしゃ}にも{役立|やくだ}ちます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur åklagaren bestämmer om det blir åtal.",
+  "scenarioSv": "Ni jämför hur åtal fungerar i Sverige och i Japan.",
   "discussionPoints": [
-   "Är det bra att åklagaren har åtalsplikt, eller borde hen få välja mer själv?",
+   "Är det bra att åklagare har åtalsplikt, eller bör de få välja själva?",
    "När tycker du att åtalsunderlåtelse är rimligt?",
-   "Vad är bra och dåligt med strafförelägganden utan rättegång?",
-   "Hur skiljer sig detta från Japan, tror du?"
+   "Skulle du vilja vittna via videolänk eller i rättssalen? Varför?",
+   "Vad vet du om hur en rättegång går till i Japan?"
   ]
  },
  "standard": 2

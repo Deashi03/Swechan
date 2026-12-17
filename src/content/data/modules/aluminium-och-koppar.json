@@ -1,30 +1,28 @@
 {
  "id": "m.aluminium-och-koppar",
- "contentVersion": 9,
- "updatedAt": "2026-12-13",
- "titleSv": "Aluminium och koppar",
- "titleJa": "アルミニウムと{銅|どう}",
- "descriptionSv": "Vad aluminium och koppar används till i hus, kablar och förpackningar, hur metallerna framställs och återvinns och hur man beskriver deras egenskaper, till exempel att de är lätta, formbara eller leder el bra. Texten följer en blivande rörmokare.",
- "descriptionJa": "アルミニウムと{銅|どう}が{家|いえ}や{電線|でんせん}、{容器|ようき}などに{何|なに}のために{使|つか}われるか、これらの{金属|きんぞく}がどのように{作|つく}られ、リサイクルされるか、そして{軽|かる}い、{加工|かこう}しやすい、{電気|でんき}をよく{通|とお}すなどの{性質|せいしつ}をどう{表|あらわ}すかを{学|まな}びます。{読|よ}み{物|もの}は{配管工|はいかんこう}をめざす{人|ひと}の{話|はなし}です。",
+ "contentVersion": 10,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Metaller och deras egenskaper",
+ "titleJa": "{金属|きんぞく}とその{性質|せいしつ}",
+ "descriptionSv": "Lär dig beskriva egenskaperna hos aluminium, koppar och stål, berätta hur metallerna tillverkas och förklara varför det lönar sig att återvinna dem.",
+ "descriptionJa": "アルミニウム、{銅|どう}、{鋼|はがね}の{性質|せいしつ}を{説明|せつめい}し、{金属|きんぞく}の{作|つく}り{方|かた}や、リサイクルする{意味|いみ}を{説明|せつめい}できるようになります。",
  "categoryId": "R07-A04-T03",
  "tags": [
-  "material",
-  "teknik",
-  "metaller"
+  "material"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
   "m.stal-och-legeringar"
  ],
  "related": [],
- "recommendedOrder": 4032,
+ "recommendedOrder": 4010.6166,
  "words": [
   {
-   "senseId": "s.aluminium.1",
+   "senseId": "s.härda.2",
    "active": true
   },
   {
-   "senseId": "s.lättmetall.1",
+   "senseId": "s.skrot.1",
    "active": true
   },
   {
@@ -33,14 +31,10 @@
   },
   {
    "senseId": "s.bauxit.1",
-   "active": false
-  },
-  {
-   "senseId": "s.smältverk.1",
    "active": true
   },
   {
-   "senseId": "s.aluminiumfolie.1",
+   "senseId": "s.smältverk.1",
    "active": true
   },
   {
@@ -52,19 +46,7 @@
    "active": true
   },
   {
-   "senseId": "s.koppar.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ledare.4",
-   "active": true
-  },
-  {
    "senseId": "s.ledningsförmåga.1",
-   "active": false
-  },
-  {
-   "senseId": "s.koppartråd.1",
    "active": true
   },
   {
@@ -72,134 +54,92 @@
    "active": true
   },
   {
-   "senseId": "s.formbar.1",
-   "active": false
-  },
-  {
    "senseId": "s.zink.1",
-   "active": true
-  },
-  {
-   "senseId": "s.mässing.1",
-   "active": true
-  },
-  {
-   "senseId": "s.brons.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ärga.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Metallerna i huset",
+  "titleSv": "Aluminium, koppar och stål",
   "paragraphs": [
-   "Kenji läser till rörmokare på en yrkesutbildning. I dag handlar lektionen om metaller. – Aluminium och koppar är två av de vanligaste metallerna i ett hus, säger läraren Per.",
-   "Aluminium är en lättmetall. Den är lätt men ändå stark, och därför används den i flygplan, cyklar och fönsterramar. Aluminium görs av bauxit, en röd bergart som bryts bland annat i Australien och Guinea. I flera steg blir den till ren metall, och det sista steget sker i ett smältverk som behöver mycket el. Ett sådant smältverk finns i Sundsvall.",
-   "Pantburkar och aluminiumfolie är också av aluminium. Metallen är återvinningsbar: när man pantar en burk kan den bli en ny burk, och det kräver mycket mindre energi än att göra ny aluminium av bauxit.",
-   "Koppar är en mycket god ledare. Ledningsförmågan är hög, så el och värme går lätt genom metallen. Därför finns koppartråd i sladdar och ledningar, och kopparrör används för varmvatten och element. Koppar är också formbar, så ett tunt kopparrör går att böja för hand.",
-   "Om man blandar koppar med zink får man mässing, och med tenn får man brons. På väg hem ser Kenji kyrkans gröna tak. Nu vet han varför det är grönt: koppar ärgar när den sitter ute i regn och luft i många år."
+   "Metaller finns överallt omkring oss: i bilar, hus, sladdar och burkar. Olika metaller har olika egenskaper, och därför används de till olika saker.",
+   "Aluminium är en lätt metall som inte rostar. Därför används den i flygplan, cyklar och burkar. Aluminium görs av bauxit, en röd bergart som bryts i stora gruvor, mest i varma länder. Sedan smälts den i ett smältverk, och det kräver väldigt mycket el. I Sundsvall finns ett stort smältverk för aluminium.",
+   "Det lönar sig mycket att återvinna aluminium. Att smälta om gammal aluminium kräver bara omkring fem procent av den energi som behövs för att göra ny. Metallen är återvinningsbar hur många gånger som helst. När man lämnar tillbaka en pantburk i affären blir den ofta en ny burk inom några månader.",
+   "Koppar har mycket hög ledningsförmåga, alltså leder ström och värme mycket bra. Därför finns koppar i nästan alla sladdar och ledningar. I många hus är vattenledningarna gjorda av kopparrör. Koppar kan också blandas med andra metaller. Med zink blir det mässing, som används i nycklar och kranar.",
+   "Stål är den metall som används mest. Det görs av järn, men i dag också av skrot, till exempel gamla bilar. Stål kan rosta, och därför täcker man det ofta med zink. Verktyg och knivar ska vara hårda, så man härdar stålet: man värmer det tills det glöder och kyler det sedan snabbt i vatten eller olja."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad är en lättmetall?",
-    "options": [
-     "Aluminium",
-     "Koppar",
-     "Mässing",
-     "Bauxit"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Aluminium är en lättmetall.",
-    "explanationJa": "アルミニウムは{軽金属|けいきんぞく}です。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "detail",
     "promptSv": "Vad görs aluminium av?",
     "options": [
+     "Skrot från bilar",
      "Bauxit",
-     "Järnmalm",
-     "Tenn",
-     "Zink"
+     "Koppar och zink",
+     "Mässing"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Aluminium görs av bauxit …",
-    "explanationJa": "アルミニウムはボーキサイトから{作|つく}られます。"
+    "correctIndex": 1,
+    "explanationSv": "Aluminium görs av bauxit, en röd bergart som bryts i stora gruvor, mest i varma länder.",
+    "explanationJa": "アルミニウムはボーキサイトという{赤|あか}っぽい{岩石|がんせき}から{作|つく}られます。"
    },
    {
     "kind": "truefalse",
-    "id": "q3",
-    "focus": "inference",
-    "statementSv": "Det kräver mer energi att återvinna en burk än att göra ny aluminium.",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Det kräver mer energi att återvinna aluminium än att göra ny.",
     "correct": false,
-    "explanationSv": "… det kräver mycket mindre energi än att göra ny aluminium av bauxit.",
-    "explanationJa": "リサイクルのほうがずっと{少|すく}ないエネルギーですみます。"
+    "explanationSv": "Att smälta om gammal aluminium kräver bara omkring fem procent av den energi som behövs för att göra ny.",
+    "explanationJa": "{古|ふる}いアルミニウムを{溶|と}かし{直|なお}すのに{必要|ひつよう}なエネルギーは、{新|あたら}しく{作|つく}る{場合|ばあい}の{約|やく}5パーセントだけです。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Hur härdar man stål?",
+    "options": [
+     "Man täcker det med zink",
+     "Man värmer det och kyler det sedan snabbt",
+     "Man blandar det med koppar",
+     "Man smälter det i ett smältverk"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Verktyg och knivar ska vara hårda, så man härdar stålet: man värmer det tills det glöder och kyler det sedan snabbt i vatten eller olja.",
+    "explanationJa": "{鋼|はがね}に{焼|や}き{入|い}れをするには、{赤|あか}くなるまで{熱|ねっ}してから、{水|みず}や{油|あぶら}で{急|きゅう}に{冷|ひ}やします。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "cause",
-    "promptSv": "Varför finns koppartråd i sladdar och ledningar?",
+    "focus": "inference",
+    "promptSv": "Varför finns koppar i nästan alla sladdar?",
     "options": [
-     "Koppar leder el mycket bra",
-     "Koppar är en lättmetall",
-     "Koppar ärgar",
-     "Koppar är billigare än plast"
+     "För att den är lätt",
+     "För att den inte kan återvinnas",
+     "För att den leder ström mycket bra",
+     "För att den är billigast av alla metaller"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Koppar är en mycket god ledare. Ledningsförmågan är hög …",
-    "explanationJa": "{銅|どう}は{電気|でんき}をとてもよく{通|とお}すからです。"
+    "correctIndex": 2,
+    "explanationSv": "Koppar har mycket hög ledningsförmåga, alltså leder ström och värme mycket bra.",
+    "explanationJa": "{銅|どう}は{伝導性|でんどうせい}がとても{高|たか}く、{電気|でんき}や{熱|ねつ}をよく{伝|つた}えます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q5",
-    "focus": "usage",
-    "promptSv": "Vad betyder det att koppar ärgar?",
-    "options": [
-     "Den blir grön på ytan",
-     "Den smälter",
-     "Den blir lättare",
-     "Den går sönder"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "… koppar ärgar när den sitter ute i regn och luft i många år.",
-    "explanationJa": "{表面|ひょうめん}が{緑色|みどりいろ}になることです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Aluminium framställs av bauxit i flera steg, och det sista steget sker i ett smältverk med mycket el. I Sundsvall finns ett aluminiumsmältverk.",
-    "source": "Nationalencyklopedin, uppslaget ”aluminium”; Kubikenborg Aluminium AB",
-    "checked": "2026-11-22",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Att göra en ny burk av återvunnen aluminium kräver mycket mindre energi än att göra den av ny råvara.",
-    "source": "Pantamera (Returpack), ”Därför pantar vi”",
-    "checked": "2026-11-22",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Koppar leder el och värme mycket bra, mässing är en legering av koppar och zink och brons en legering av koppar och tenn.",
-    "source": "Nationalencyklopedin, uppslagen ”koppar”, ”mässing” och ”brons”",
-    "checked": "2026-11-22",
-    "recheck": "aldrig"
+    "focus": "inference",
+    "statementSv": "Ett smältverk för aluminium passar bäst där elen är billig.",
+    "correct": true,
+    "explanationSv": "Sedan smälts den i ett smältverk, och det kräver väldigt mycket el.",
+    "explanationJa": "{製錬所|せいれんじょ}ではとてもたくさんの{電気|でんき}を{使|つか}うので、{電気|でんき}の{安|やす}い{場所|ばしょ}が{向|む}いています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om aluminium och koppar i vardagen.",
+  "scenarioSv": "Ni pratar om metaller, återvinning och pant.",
   "discussionPoints": [
-   "Vilka saker av aluminium har du hemma?",
-   "Pantar du burkar och flaskor? Hur gör man i Japan?",
-   "Har du sett gröna koppartak i Sverige eller i Japan?",
-   "Varför är det bra att återvinna metall?"
+   "Lämnar du tillbaka pantburkar? Finns det pant där du kommer ifrån?",
+   "Vilka saker av metall använder du varje dag?",
+   "Vad gör man med gamla bilar och cyklar där du bor?",
+   "Tycker du att det ska vara lättare att återvinna saker? Hur?"
   ]
  },
  "standard": 2

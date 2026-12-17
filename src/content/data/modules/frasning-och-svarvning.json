@@ -1,39 +1,26 @@
 {
  "id": "m.frasning-och-svarvning",
- "contentVersion": 6,
- "updatedAt": "2026-12-13",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-17",
  "titleSv": "Fräsning och svarvning",
- "titleJa": "フライス{加工|かこう}と{旋盤|せんばん}{加工|かこう}",
- "descriptionSv": "Hur man formar metall genom att skära bort material: skillnaden mellan att fräsa och att svarva, vad som händer vid en CNC-maskin och vilka ord man behöver på en yrkesutbildning eller i en verkstad där säkerhet och precision är viktiga.",
- "descriptionJa": "{材料|ざいりょう}を{削|けず}り{取|と}って{金属|きんぞく}の{形|かたち}を{作|つく}る{方法|ほうほう}：フライス{加工|かこう}と{旋盤|せんばん}{加工|かこう}の{違|ちが}い、CNCマシンでの{作業|さぎょう}、そして{安全|あんぜん}と{精度|せいど}が{大切|たいせつ}な{職業|しょくぎょう}{訓練|くんれん}や{工房|こうぼう}で{必要|ひつよう}な{言葉|ことば}を{学|まな}びます。",
+ "titleJa": "フライス{加工|かこう}と{旋盤加工|せんばんかこう}",
+ "descriptionSv": "Lär dig förklara hur man formar metall genom att svarva och fräsa och vilka yrken som arbetar med maskinerna.",
+ "descriptionJa": "{旋盤|せんばん}やフライスで{金属|きんぞく}の{形|かたち}をどう{作|つく}るか、そして{機械|きかい}を{扱|あつか}う{職業|しょくぎょう}について{説明|せつめい}できるようになります。",
  "categoryId": "R07-A04-T04",
  "tags": [
   "teknik",
-  "tillverkning",
-  "verkstad"
+  "industri"
  ],
  "level": "B2",
  "prerequisites": [
   "m.smidning-och-valsning"
  ],
  "related": [],
- "recommendedOrder": 4043,
+ "recommendedOrder": 4010.6257,
  "words": [
   {
    "senseId": "s.industritekniker.1",
    "active": true
-  },
-  {
-   "senseId": "s.slöjd.1",
-   "active": false
-  },
-  {
-   "senseId": "s.verkstad.1",
-   "active": false
-  },
-  {
-   "senseId": "s.manuell.1",
-   "active": false
   },
   {
    "senseId": "s.CNC-maskin.1",
@@ -60,20 +47,8 @@
    "active": true
   },
   {
-   "senseId": "s.varvtal.1",
-   "active": true
-  },
-  {
    "senseId": "s.skärvätska.1",
    "active": true
-  },
-  {
-   "senseId": "s.skyddsglasögon.1",
-   "active": false
-  },
-  {
-   "senseId": "s.programmera.1",
-   "active": false
   },
   {
    "senseId": "s.precision.1",
@@ -85,95 +60,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Ett yrke med precision",
+  "titleSv": "Att skära fram en form",
   "paragraphs": [
-   "Kenji är 34 år och kommer från Osaka. I Sverige läser han till industritekniker på en yrkesutbildning för vuxna. Han har alltid tyckt om att arbeta med händerna, och i skolan i Japan var slöjd hans bästa ämne.",
-   "I skolans verkstad finns både gamla manuella maskiner och moderna CNC-maskiner. Först lär sig Kenji att svarva för hand. Arbetsstycket snurrar, och han för skärverktyget längs metallen. Långa spån av stål faller ner på golvet.",
-   "Sedan lär han sig att fräsa. Då är det i stället verktyget som snurrar, och arbetsstycket ligger stilla. Läraren visar hur man väljer rätt varvtal. – Om verktyget snurrar för fort blir det för varmt, säger hon. Därför använder vi skärvätska.",
-   "Det viktigaste är säkerheten. Alla måste ha skyddsglasögon, och ingen får ha långt löst hår nära maskinerna.",
-   "På CNC-maskinen programmerar Kenji en del till en cykel. Maskinen arbetar med en precision på en hundradels millimeter. Efter utbildningen vill Kenji arbeta som operatör på en fabrik. – Det finns många jobb för den som kan maskinerna, säger läraren."
+   "Många delar i maskiner, bilar och cyklar börjar som ett block eller en stång av metall. Sedan tar man bort material tills bara den färdiga formen är kvar. De två vanligaste metoderna är att svarva och att fräsa.",
+   "När man svarvar sitter arbetsstycket fast i maskinen och snurrar snabbt. Ett skärverktyg förs längs med det och skär bort tunna lager. Så får man runda delar, till exempel axlar och skruvar. När man fräser är det i stället verktyget som snurrar, medan arbetsstycket flyttas långsamt mot det. Så kan man göra platta ytor, spår och hål med raka kanter.",
+   "I båda fallen lossnar mycket spån, alltså små tunna bitar av metall. Både verktyget och arbetsstycket blir varma. Därför sprutar maskinen skärvätska, som kyler, gör att verktyget glider lättare och spolar bort spånet.",
+   "Förr styrde man verktyget med händerna. I dag är de flesta maskiner i industrin CNC-maskiner, som följer ett program i en dator. De kan göra exakt samma rörelser tusentals gånger och arbeta hela natten utan paus. Det ger en precision på hundradels millimeter, vilket behövs när delar ska passa ihop i en motor.",
+   "Maskinerna sköter sig ändå inte själva. En industritekniker ställer in maskinen, skriver eller laddar in programmet och lagar fel. En operatör följer ofta produktionen på skärmar och ser till att allt går som det ska. Det finns ett stort behov av båda yrkena i svensk industri."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad var Kenjis bästa ämne i skolan i Japan?",
+    "promptSv": "Vad är det som snurrar när man svarvar?",
     "options": [
-     "Matematik",
-     "Engelska",
-     "Slöjd",
-     "Idrott"
+     "Skärverktyget",
+     "Skärvätskan",
+     "Arbetsstycket",
+     "Operatören"
     ],
     "correctIndex": 2,
-    "explanationSv": "… i skolan i Japan var slöjd hans bästa ämne.",
-    "explanationJa": "{日本|にほん}の{学校|がっこう}では、{工作|こうさく}がいちばん{得意|とくい}な{科目|かもく}でした。"
+    "explanationSv": "När man svarvar sitter arbetsstycket fast i maskinen och snurrar snabbt.",
+    "explanationJa": "{旋盤|せんばん}で{削|けず}るとき、{加工物|かこうぶつ}は{機械|きかい}に{固定|こてい}されて{速|はや}く{回転|かいてん}します。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad snurrar när Kenji svarvar?",
-    "options": [
-     "Arbetsstycket",
-     "Skärverktyget",
-     "Golvet",
-     "Skärvätskan"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Arbetsstycket snurrar, och han för skärverktyget längs metallen.",
-    "explanationJa": "{旋盤|せんばん}では{加工物|かこうぶつ}が{回|まわ}ります。"
+    "statementSv": "Skärvätskan används bara för att göra maskinen ren.",
+    "correct": false,
+    "explanationSv": "Därför sprutar maskinen skärvätska, som kyler, gör att verktyget glider lättare och spolar bort spånet.",
+    "explanationJa": "そのため{機械|きかい}は{切削油|せっさくゆ}を{吹|ふ}きつけます。{切削油|せっさくゆ}は{冷|ひ}やし、{工具|こうぐ}をすべりやすくし、{削|けず}りくずを{流|なが}します。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför använder de skärvätska?",
+    "focus": "usage",
+    "promptSv": "Vilken metod passar för att göra en platt yta med raka kanter?",
     "options": [
-     "Metallen blir finare",
-     "Maskinen låter mindre",
-     "Spånen blir längre",
-     "Verktyget kan bli för varmt"
+     "Att svarva",
+     "Att spruta",
+     "Att ladda",
+     "Att fräsa"
     ],
     "correctIndex": 3,
-    "explanationSv": "Om verktyget snurrar för fort blir det för varmt … Därför använder vi skärvätska.",
-    "explanationJa": "{工具|こうぐ}が{熱|あつ}くなりすぎないように{使|つか}います。"
+    "explanationSv": "Så kan man göra platta ytor, spår och hål med raka kanter.",
+    "explanationJa": "このようにして、{平|たい}らな{面|めん}や{溝|みぞ}、まっすぐな{縁|ふち}の{穴|あな}を{作|つく}ることができます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Man får ha långt löst hår nära maskinerna om man har skyddsglasögon.",
-    "correct": false,
-    "explanationSv": "Alla måste ha skyddsglasögon, och ingen får ha långt löst hår nära maskinerna.",
-    "explanationJa": "{保護|ほご}メガネをかけていても、{長|なが}い{髪|かみ}をたらしてはいけません。"
+    "focus": "inference",
+    "promptSv": "Varför passar CNC-maskiner när man behöver många likadana delar?",
+    "options": [
+     "De gör samma rörelser exakt likadant många gånger",
+     "De behöver inget program",
+     "De gör inga spån",
+     "De styrs med händerna"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "De kan göra exakt samma rörelser tusentals gånger och arbeta hela natten utan paus.",
+    "explanationJa": "CNCマシンはまったく{同|おな}じ{動|うご}きを{何千回|なんぜんかい}もくり{返|かえ}し、{一晩中|ひとばんじゅう}{休|やす}まずに{動|うご}くことができます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Läraren tror att Kenji kommer att få jobb efter utbildningen.",
+    "statementSv": "Även med CNC-maskiner behövs det människor i verkstaden.",
     "correct": true,
-    "explanationSv": "– Det finns många jobb för den som kan maskinerna, säger läraren.",
-    "explanationJa": "{機械|きかい}を{扱|あつか}える{人|ひと}には{仕事|しごと}がたくさんある、と{先生|せんせい}は{言|い}っています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Man kan utbilda sig till industritekniker på gymnasiets industritekniska program eller inom vuxenutbildningen.",
-    "source": "Skolverket, industritekniska programmet och yrkesutbildning inom komvux",
-    "checked": "2026-11-22",
-    "recheck": "årligen"
+    "explanationSv": "Maskinerna sköter sig ändå inte själva.",
+    "explanationJa": "それでも、{機械|きかい}がひとりでに{何|なん}でもするわけではありません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om yrken i industrin och om att arbeta med maskiner.",
+  "scenarioSv": "Ni pratar om arbete i verkstäder och fabriker.",
   "discussionPoints": [
-   "Har du haft slöjd eller teknik i skolan? Vad gjorde ni?",
-   "Vill du hellre arbeta med en manuell maskin eller en CNC-maskin? Varför?",
-   "Vilka yrken i industrin känner du till?",
-   "Vad är viktigt för säkerheten i en verkstad?"
+   "Har du någon gång arbetat med en maskin? Vad gjorde du?",
+   "Vad tror du är svårast i jobbet som industritekniker?",
+   "Skulle du hellre arbeta med händerna eller framför en skärm?",
+   "Vilka saker omkring dig tror du är svarvade eller frästa?"
   ]
  },
  "standard": 2

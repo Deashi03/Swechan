@@ -1,26 +1,37 @@
 {
  "id": "m.vaderfronter",
- "contentVersion": 5,
- "updatedAt": "2026-12-09",
- "titleSv": "Väderfronter",
- "titleJa": "{前線|ぜんせん}",
- "descriptionSv": "Lär dig läsa linjerna på en väderkarta och förklara vad som händer när en varmfront eller en kallfront passerar.",
- "descriptionJa": "{天気図|てんきず}の{線|せん}を{読|よ}めるようになり、{温暖前線|おんだんぜんせん}や{寒冷前線|かんれいぜんせん}が{通|とお}るときに{何|なに}が{起|お}こるかを{説明|せつめい}できるようになります。",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Väderfronter och nederbörd",
+ "titleJa": "{前線|ぜんせん}と{降水|こうすい}",
+ "descriptionSv": "Lär dig förklara vad som händer när varm och kall luft möts och varför det regnar mer i vissa delar av Sverige än i andra.",
+ "descriptionJa": "{暖|あたた}かい{空気|くうき}と{冷|つめ}たい{空気|くうき}が{出会|であ}うと{何|なに}が{起|お}こるか、そしてスウェーデンのある{地域|ちいき}でほかより{雨|あめ}が{多|おお}いのはなぜかを{説明|せつめい}できるようになります。",
  "categoryId": "R05-A02-T03",
  "tags": [
-  "natur",
-  "väder",
-  "fronter"
+  "geografi",
+  "väder"
  ],
  "level": "B2",
  "prerequisites": [
-  "m.nederbordsmatning"
+  "m.frost-och-rimfrost"
  ],
  "related": [],
- "recommendedOrder": 2627,
+ "recommendedOrder": 2600.6403,
  "words": [
   {
-   "senseId": "s.temperatur.1",
+   "senseId": "s.uppmäta.1",
+   "active": true
+  },
+  {
+   "senseId": "s.årsnederbörd.1",
+   "active": true
+  },
+  {
+   "senseId": "s.nederbördsrik.1",
+   "active": true
+  },
+  {
+   "senseId": "s.torrperiod.1",
    "active": true
   },
   {
@@ -36,10 +47,6 @@
    "active": true
   },
   {
-   "senseId": "s.luftfuktighet.1",
-   "active": false
-  },
-  {
    "senseId": "s.front.3",
    "active": true
   },
@@ -50,138 +57,90 @@
   {
    "senseId": "s.varmfront.1",
    "active": true
-  },
-  {
-   "senseId": "s.byig.1",
-   "active": false
-  },
-  {
-   "senseId": "s.kallfront.1",
-   "active": true
-  },
-  {
-   "senseId": "s.tränga-undan.1",
-   "active": false
-  },
-  {
-   "senseId": "s.temperaturfall.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ocklusion.1",
-   "active": false
-  },
-  {
-   "senseId": "s.meteorolog.1",
-   "active": true
-  },
-  {
-   "senseId": "s.väderomslag.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Linjerna på väderkartan",
+  "titleSv": "När luftmassor möts",
   "paragraphs": [
-   "Yuki är tillbaka på SMHI i Norrköping. Meteorologen Lena står framför en stor väderkarta med röda och blå linjer. – Det här är fronter, säger Lena. En front är gränsen mellan två luftmassor som har olika temperatur och luftfuktighet. Kalluft och varmluft blandas inte så lätt, så det blir en tydlig gräns.",
-   "– Den röda linjen är en varmfront, förklarar Lena. Där kommer varmluft och tar långsamt över efter den kalla luften. Varmluften är lättare, så den glider upp över kalluften. Först ser man fjädermoln högt uppe, sedan skiktmoln, och till slut kommer tjocka regnmoln med ihållande regn. Efter varmfronten blir det varmare.",
-   "– Den blå linjen är en kallfront. Där kommer kalluft, som är tyngre. Den tränger undan den varma luften och tvingar upp den snabbt. Då bildas bymoln. En kallfront ger ofta kraftiga skurar, byig vind och ibland åska. Efter fronten kommer ett temperaturfall, men luften blir klar och himlen blå.",
-   "Yuki ser också en lila linje. – Det är en ocklusion, säger Lena. Kallfronten rör sig oftast snabbare än varmfronten. Till slut når den fram till varmfronten, och då lyfts den varma luften upp från marken.",
-   "– I morgon passerar kallfronten Norrköping vid lunch, säger Lena. Det blir ett tydligt väderomslag. På förmiddagen är det tolv grader och regn, och på eftermiddagen blir det sol men bara fem grader. Yuki skriver ner allt. Nu förstår hon varför vädret i Sverige kan ändra sig så snabbt."
+   "Vädret i Sverige ändras ofta, och en viktig orsak är att olika luftmassor möts över landet. En luftmassa är en mycket stor mängd luft med ungefär samma temperatur och fuktighet. Kalluft kommer ofta från Arktis i norr, och varmluft kommer från söder eller från Atlanten i väster.",
+   "Gränsen mellan två luftmassor kallas en front. Luften blandas inte så lätt, och därför ändras vädret när en front passerar. På en väderkarta ritas fronterna som linjer. En varmfront är en röd linje med halvcirklar. Där glider varm luft långsamt upp över den kalla luften, och det blir ofta regn som håller på länge. Efter fronten blir det varmare.",
+   "En kallfront är en blå linje med trekanter. Den kalla luften är tyngre och tränger sig in under den varma luften. Då kan det bli kraftiga skurar och stark vind, men efter fronten blir det ofta klart och kallare.",
+   "Fronterna förklarar också varför nederbörden är olika i olika delar av landet. De flesta fronter kommer från väster, och när den fuktiga luften når fjällen tvingas den uppåt och ger regn och snö. Därför är västra Sverige och fjällen mer nederbördsrika än östra Sverige. Årsnederbörden är på många ställen mellan 500 och 800 millimeter, men på Öland och Gotland är den lägre.",
+   "Ibland kommer det inga fronter alls på flera veckor. Ett stort högtryck kan ligga kvar över landet, och då blir det en torrperiod. Under sådana somrar har SMHI uppmätt över 30 grader på många platser, och marken och gräset blir torra."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad är en front?",
+    "promptSv": "Hur ritas en varmfront på en väderkarta?",
     "options": [
-     "Ett mycket stort regnmoln",
-     "En linje där det alltid är åska",
-     "Den högsta delen av himlen",
-     "Gränsen mellan två luftmassor"
+     "Som en blå linje med trekanter",
+     "Som en grön linje",
+     "Som en blå linje med halvcirklar",
+     "Som en röd linje med halvcirklar"
     ],
     "correctIndex": 3,
-    "explanationSv": "En front är gränsen mellan två luftmassor som har olika temperatur och luftfuktighet.",
-    "explanationJa": "{前線|ぜんせん}は{二|ふた}つの{気団|きだん}の{境目|さかいめ}です。"
+    "explanationSv": "En varmfront är en röd linje med halvcirklar.",
+    "explanationJa": "{温暖前線|おんだんぜんせん}は、{半円|はんえん}のついた{赤|あか}い{線|せん}で{描|か}かれます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför glider varmluften upp över kalluften vid en varmfront?",
-    "options": [
-     "Varmluften är tyngre",
-     "Det blåser från norr",
-     "Molnen drar upp den",
-     "Varmluften är lättare"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Varmluften är lättare, så den glider upp över kalluften.",
-    "explanationJa": "{暖|あたた}かい{空気|くうき}は{軽|かる}いからです。"
+    "focus": "detail",
+    "statementSv": "Efter en varmfront blir det oftast kallare.",
+    "correct": false,
+    "explanationSv": "Efter fronten blir det varmare.",
+    "explanationJa": "{温暖前線|おんだんぜんせん}が{通|とお}ったあとは、{暖|あたた}かくなります。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vilket väder ger en kallfront ofta?",
+    "focus": "inference",
+    "promptSv": "Varför är västra Sverige mer nederbördsrikt än östra?",
     "options": [
-     "Kraftiga skurar och byig vind",
-     "Ihållande regn i flera dygn",
-     "Dimma och rimfrost",
-     "Ingen förändring alls"
+     "Det är varmare i väster",
+     "Det finns fler sjöar i väster",
+     "Fuktig luft från väster ger regn när den når fjällen",
+     "Kalluft från Arktis ger mest regn i väster"
     ],
-    "correctIndex": 0,
-    "explanationSv": "En kallfront ger ofta kraftiga skurar, byig vind och ibland åska.",
-    "explanationJa": "{寒冷前線|かんれいぜんせん}は{激|はげ}しいにわか{雨|あめ}と{突風|とっぷう}をもたらします。"
+    "correctIndex": 2,
+    "explanationSv": "De flesta fronter kommer från väster, och när den fuktiga luften når fjällen tvingas den uppåt och ger regn och snö.",
+    "explanationJa": "{前線|ぜんせん}の{多|おお}くは{西|にし}から{来|き}て、{湿|しめ}った{空気|くうき}が{山|やま}にぶつかって{上|のぼ}り、{雨|あめ}や{雪|ゆき}を{降|ふ}らせるからです。"
    },
    {
     "kind": "choice",
     "id": "q4",
     "focus": "usage",
-    "promptSv": "Hur bildas en ocklusion?",
+    "promptSv": "Vad kallas en tid med mycket lite regn?",
     "options": [
-     "En kallfront når fram till en varmfront",
-     "Två varmfronter möts över havet",
-     "En varmfront stannar över fjällen",
-     "Det blir minusgrader på natten"
+     "En årsnederbörd",
+     "En luftmassa",
+     "En varmfront",
+     "En torrperiod"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Kallfronten rör sig oftast snabbare än varmfronten. Till slut når den fram till varmfronten …",
-    "explanationJa": "{寒冷前線|かんれいぜんせん}が{温暖前線|おんだんぜんせん}に{追|お}いつくとできます。"
+    "correctIndex": 3,
+    "explanationSv": "Ett stort högtryck kan ligga kvar över landet, och då blir det en torrperiod.",
+    "explanationJa": "{大|おお}きな{高気圧|こうきあつ}がとどまると、{雨|あめ}の{少|すく}ない{乾燥期|かんそうき}になります。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Det blir varmare i Norrköping efter att kallfronten har passerat.",
-    "correct": false,
-    "explanationSv": "På förmiddagen är det tolv grader och regn, och på eftermiddagen blir det sol men bara fem grader.",
-    "explanationJa": "{寒冷前線|かんれいぜんせん}のあとは{気温|きおん}が{下|さ}がります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "En front är gränsen mellan två luftmassor med olika temperatur och fuktighet. Vid en varmfront glider varm luft långsamt upp över kall luft (fjädermoln, slöjmoln, skiktmoln och till sist regnmoln med utbredd, ihållande nederbörd); vid en kallfront tränger kall luft in under varm luft och lyfter den snabbt (bymoln, skurar, byig vind, temperaturfall och uppklarnande). En ocklusion bildas när kallfronten hinner ikapp varmfronten.",
-    "source": "SMHI Kunskapsbanken, ”Fronter”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Kartsymboler: varmfront som röd linje med halvcirklar, kallfront som blå linje med trekanter och ocklusion som lila linje med både halvcirklar och trekanter.",
-    "source": "WMO; SMHI Kunskapsbanken, ”Väderkartans symboler”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "focus": "detail",
+    "statementSv": "Kall luft är tyngre än varm luft.",
+    "correct": true,
+    "explanationSv": "Den kalla luften är tyngre och tränger sig in under den varma luften.",
+    "explanationJa": "{冷|つめ}たい{空気|くうき}は{重|おも}く、{暖|あたた}かい{空気|くうき}の{下|した}にもぐり{込|こ}みます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om väderprognoser och om hur vädret ändrar sig.",
+  "scenarioSv": "Ni pratar om väder och väderprognoser.",
   "discussionPoints": [
-   "Brukar du titta på väderkartan på tv eller i en app? Vad tittar du efter?",
-   "Har du märkt ett snabbt väderomslag någon gång? Hur var det?",
-   "Vilket väder tycker du bäst om: det före eller det efter en kallfront?",
-   "Varför tror du att det är svårt att säga exakt hur vädret blir om en vecka?"
+   "Brukar du titta på väderkartor? Vad tittar du mest på?",
+   "Hur skiljer sig vädret i Sverige från vädret där du kommer ifrån?",
+   "Har du varit med om en lång torrperiod eller en mycket regnig period?",
+   "Vilken årstid tycker du har det bästa vädret i Sverige?"
   ]
  },
  "standard": 2

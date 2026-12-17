@@ -272,8 +272,11 @@ Kontrollerat ordförråd med automatisk kontroll, inlärningskedjor med två gru
 ## v1.12 – Blandmoduler (klar)
 - Etapp 9 i `docs/TRACKS_PLAN.md`: 211 genomlästa blandmoduler i Universitetsord med krav i det andra ämnesspåret, lås utanför vägen, bricka i två färger och ett ark med kraven.
 
-## Nästa: två system, etapp 10 (`docs/TRACKS_PLAN.md`)
-- Resten av kurserna (och ett omsorgspass för den inriktning som väljs). Blandmodulerna räknas om när Fördjupningen skärs om.
+## v1.13 – Resten av kurserna (klar)
+- Etapp 10 i `docs/TRACKS_PLAN.md`: 1 576 tiomoduler i Fortsättning, Fördjupning och Vardag 2–4, noll okända ordformer på hela vägen, 559 gamla moduler som hänvisningar, 15 nya ämnesgrupper och blandmodulerna omräknade (136).
+
+## Nästa: etapp 11, Universitetsstigar med fokus (`docs/TRACKS_PLAN_ETAPP11.md`)
+- Planeras i en egen tråd. Ett omsorgspass för inriktningen görs när produktägaren har valt den.
 
 ## Senare: repetitionsmotorn, resten (hette tidigare 1.6, 1.5 och 1.4)
 - Repetitionsbördan: minnesmål och längre intervall (produktägaren 12 december: skjuts till en senare uppdatering).

@@ -1,22 +1,23 @@
 {
  "id": "m.varukorg-och-kassa",
- "contentVersion": 6,
- "updatedAt": "2026-12-13",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-17",
  "titleSv": "Varukorg och kassa",
  "titleJa": "カートと{会計|かいけい}",
- "descriptionSv": "Lär dig gå igenom kassan i en nätbutik: lägga varor i varukorgen, fylla i dina uppgifter och välja hur du vill betala.",
- "descriptionJa": "オンラインショップの{会計|かいけい}を{最後|さいご}まで{進|すす}められるようになります。カートに{商品|しょうひん}を{入|い}れ、{自分|じぶん}の{情報|じょうほう}を{記入|きにゅう}し、{支払|しはら}い{方法|ほうほう}を{選|えら}びます。",
+ "descriptionSv": "Lär dig förstå de vanligaste stegen när du handlar i en svensk nätbutik, från varukorgen till betalningen.",
+ "descriptionJa": "スウェーデンのネットショップで、カートから{支払|しはら}いまでのよくある{手順|てじゅん}を{理解|りかい}できるようになります。",
  "categoryId": "R01-A05-T04",
  "tags": [
-  "handel",
-  "internet"
+  "vardag",
+  "handla",
+  "nätet"
  ],
- "level": "A2",
+ "level": "B1",
  "prerequisites": [
-  "m.produktbeskrivningar-och-recensioner"
+  "m.bokhandlar-och-presentbutiker"
  ],
  "related": [],
- "recommendedOrder": 524,
+ "recommendedOrder": 500.62140000000005,
  "words": [
   {
    "senseId": "s.varukorg.1",
@@ -51,117 +52,96 @@
    "active": true
   },
   {
-   "senseId": "s.fylla-i.1",
-   "active": true
-  },
-  {
    "senseId": "s.kryssa-i.1",
-   "active": true
-  },
-  {
-   "senseId": "s.bekräfta.1",
    "active": true
   },
   {
    "senseId": "s.betalsätt.1",
    "active": true
-  },
-  {
-   "senseId": "s.delbetalning.1",
-   "active": false
-  },
-  {
-   "senseId": "s.orderbekräftelse.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ordernummer.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Köpet",
+  "titleSv": "Nya skor på nätet",
   "paragraphs": [
-   "Leo har bestämt sig för jackan. Han lägger den i varukorgen. Han har också en rabattkod från ett nyhetsbrev, som ger tio procent rabatt.",
-   "Frakten kostar 49 kronor, men det är fraktfritt över 500 kronor. Därför lägger Leo till ett par vantar. Nu blir totalsumman 612 kronor.",
-   "Han klickar för att gå till kassan. Där kan man skapa ett konto eller handla som gäst. Leo vill handla som gäst.",
-   "Han måste fylla i namn, adress och mobilnummer. Sedan ska han kryssa i en ruta och bekräfta att han har läst villkoren.",
-   "Han kan välja betalsätt: kort, Swish, faktura eller delbetalning. Aiko betalar med sitt kort.",
-   "Efter en minut kommer en orderbekräftelse i mejlen med ett ordernummer. ”Spara den”, säger Aiko."
+   "Yuki behöver nya vinterskor. Hon har inte tid att gå på stan, så en kväll sitter hon i soffan med datorn och letar i en nätbutik.",
+   "Hon hittar ett par varma skor och lägger dem i varukorgen. Hon tar också ett par tjocka strumpor. Det står att det är fraktfritt om man handlar för en viss summa, och med strumporna kommer hon över den. Då slipper hon betala frakt.",
+   "Hon klickar för att gå till kassan. Butiken vill att hon ska skapa ett konto, men hon tänker inte handla där igen. Hon väljer att handla som gäst och skriver bara in sin adress och sin mejl.",
+   "Sedan kommer en ruta där man kan skriva in en rabattkod. Yuki har fått en kod från en vän och skriver in den. Totalsumman blir lite lägre.",
+   "Till sist ska hon välja betalsätt. Hon väljer kort. Hon kryssar i rutan om att hon har läst villkoren och klickar på ”Köp”. Efter en minut får hon ett mejl om att skorna är på väg."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad ger rabattkoden?",
+    "promptSv": "Varför handlar Yuki på nätet?",
     "options": [
-     "Fri frakt",
-     "En present",
-     "Halva priset",
-     "Tio procent rabatt"
+     "Hon har inte tid att gå på stan.",
+     "Skorna är billigare där.",
+     "Butiken i stan är stängd.",
+     "Hennes vän säger det."
     ],
-    "correctIndex": 3,
-    "explanationSv": "Han har också en rabattkod som ger tio procent rabatt.",
-    "explanationJa": "10パーセント{割引|わりびき}です。"
+    "correctIndex": 0,
+    "explanationSv": "Hon har inte tid att gå på stan, så en kväll sitter hon i soffan med datorn och letar i en nätbutik.",
+    "explanationJa": "{街|まち}に{行|い}く{時間|じかん}がないので、ネットで{買|か}います。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför köper Leo också vantar?",
+    "focus": "inference",
+    "promptSv": "Varför köper hon också strumpor?",
     "options": [
-     "För att få fri frakt",
-     "För att det är kallt",
-     "För att Aiko vill det",
-     "För att de är på rea"
+     "Hon har inga strumpor.",
+     "De är gratis.",
+     "Då behöver hon inte betala frakt.",
+     "Hennes vän vill ha dem."
     ],
-    "correctIndex": 0,
-    "explanationSv": "Det är fraktfritt över 500 kronor. Därför lägger Leo till ett par vantar.",
-    "explanationJa": "{送料|そうりょう}{無料|むりょう}にするためです。"
+    "correctIndex": 2,
+    "explanationSv": "Det står att det är fraktfritt om man handlar för en viss summa, och med strumporna kommer hon över den.",
+    "explanationJa": "{靴下|くつした}も{買|か}うと{一定|いってい}の{金額|きんがく}を{超|こ}えて、{送料|そうりょう}が{無料|むりょう}になるからです。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "Leo skapar ett konto.",
+    "statementSv": "Yuki skapar ett konto i butiken.",
     "correct": false,
-    "explanationSv": "Leo vill handla som gäst.",
-    "explanationJa": "ゲストとして{購入|こうにゅう}します。"
-   },
-   {
-    "kind": "choice",
-    "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vem betalar?",
-    "options": [
-     "Aiko",
-     "Leo",
-     "Erik",
-     "Mia"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Aiko betalar med sitt kort.",
-    "explanationJa": "アイコです。"
+    "explanationSv": "Hon väljer att handla som gäst och skriver bara in sin adress och sin mejl.",
+    "explanationJa": "ユキはアカウントを{作|つく}らず、ゲストとして{購入|こうにゅう}します。"
    },
    {
     "kind": "truefalse",
-    "id": "q5",
-    "focus": "inference",
-    "statementSv": "Butiken har fått Leos beställning.",
+    "id": "q4",
+    "focus": "detail",
+    "statementSv": "Totalsumman blir lägre med rabattkoden.",
     "correct": true,
-    "explanationSv": "Efter en minut kommer en orderbekräftelse i mejlen med ett ordernummer.",
-    "explanationJa": "{注文|ちゅうもん}{確認|かくにん}のメールが{届|とど}きます。"
+    "explanationSv": "Totalsumman blir lite lägre.",
+    "explanationJa": "{割引|わりびき}コードを{入力|にゅうりょく}すると、{合計|ごうけい}{金額|きんがく}が{少|すこ}し{安|やす}くなります。"
+   },
+   {
+    "kind": "choice",
+    "id": "q5",
+    "focus": "usage",
+    "promptSv": "Vad gör Yuki precis innan hon klickar på ”Köp”?",
+    "options": [
+     "Hon skapar ett konto.",
+     "Hon skriver in en rabattkod.",
+     "Hon kryssar i en ruta.",
+     "Hon ringer butiken."
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Hon kryssar i rutan om att hon har läst villkoren och klickar på ”Köp”.",
+    "explanationJa": "「{購入|こうにゅう}」をクリックする{前|まえ}に、{規約|きやく}を{読|よ}んだという{枠|わく}にチェックを{入|い}れます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att betala på nätet: varukorg, frakt, rabattkoder och vilka betalsätt ni väljer.",
+  "scenarioSv": "Ni pratar om att handla på nätet.",
   "discussionPoints": [
-   "Handlar du som gäst eller skapar du ett konto?",
-   "Köper du något extra för att få fri frakt?",
-   "Vilket betalsätt väljer du oftast på nätet?",
-   "Sparar du orderbekräftelser?"
+   "Vad köper du oftast på nätet?",
+   "Skapar du ett konto, eller handlar du hellre som gäst? Varför?",
+   "Vilket betalsätt använder du helst?",
+   "Är det vanligt med fraktfri leverans i Japan?"
   ]
  },
  "standard": 2

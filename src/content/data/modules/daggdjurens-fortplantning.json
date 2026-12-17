@@ -1,11 +1,11 @@
 {
  "id": "m.daggdjurens-fortplantning",
- "contentVersion": 6,
- "updatedAt": "2026-12-03",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-17",
  "titleSv": "Däggdjurens fortplantning",
  "titleJa": "{哺乳類|ほにゅうるい}の{繁殖|はんしょく}",
- "descriptionSv": "Lär dig hur däggdjur parar sig, väntar ungar och tar hand om dem, och varför olika arter får ungar vid olika tider och i olika antal.",
- "descriptionJa": "{哺乳類|ほにゅうるい}がどのように{交尾|こうび}し、{子|こ}を{宿|やど}し、{育|そだ}てるのか、そしてなぜ{種|しゅ}によって{子|こ}を{産|う}む{時期|じき}や{数|かず}がちがうのかを{学|まな}びます。",
+ "descriptionSv": "Lär dig berätta hur däggdjur parar sig, väntar ungar och tar hand om dem, och förklara varför olika arter får ungar vid olika tider och i olika antal.",
+ "descriptionJa": "{哺乳類|ほにゅうるい}がどのように{交尾|こうび}し、{子|こ}を{宿|やど}し、{育|そだ}てるのかを{話|はな}し、なぜ{種|しゅ}によって{子|こ}を{産|う}む{時期|じき}や{数|かず}がちがうのかを{説明|せつめい}できるようになります。",
  "categoryId": "R05-A03-T01",
  "tags": [
   "natur",
@@ -14,33 +14,17 @@
  ],
  "level": "B2",
  "prerequisites": [
-  "m.havslevande-daggdjur"
+  "m.krokodildjur"
  ],
  "related": [],
- "recommendedOrder": 2706,
+ "recommendedOrder": 2700.6223,
  "words": [
   {
    "senseId": "s.fortplantning.1",
    "active": true
   },
   {
-   "senseId": "s.hane.1",
-   "active": true
-  },
-  {
-   "senseId": "s.hona.1",
-   "active": true
-  },
-  {
    "senseId": "s.unge.1",
-   "active": true
-  },
-  {
-   "senseId": "s.föröka-sig.1",
-   "active": true
-  },
-  {
-   "senseId": "s.para-sig.1",
    "active": true
   },
   {
@@ -49,18 +33,10 @@
   },
   {
    "senseId": "s.brunst.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.dräktig.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kull.1",
-   "active": true
-  },
-  {
-   "senseId": "s.valp.1",
    "active": true
   },
   {
@@ -72,20 +48,16 @@
    "active": true
   },
   {
-   "senseId": "s.dia.1",
+   "senseId": "s.spene.1",
    "active": true
   },
   {
-   "senseId": "s.spene.1",
-   "active": false
-  },
-  {
    "senseId": "s.lya.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.könsmogen.1",
-   "active": false
+   "active": true
   }
  ],
  "reading": {
@@ -101,7 +73,7 @@
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
+    "focus": "detail",
     "promptSv": "Varför föds de flesta ungar på våren?",
     "options": [
      "Då finns det gott om mat",
@@ -111,7 +83,7 @@
     ],
     "correctIndex": 0,
     "explanationSv": "Då finns det gott om mat, och ungarna hinner växa innan det blir vinter igen.",
-    "explanationJa": "{春|はる}は{食|た}べ{物|もの}が{豊富|ほうふ}だからです。"
+    "explanationJa": "{春|はる}は{食|た}べ{物|もの}が{豊富|ほうふ}で、{子|こ}どもが{冬|ふゆ}までに{大|おお}きくなれるからです。"
    },
    {
     "kind": "choice",
@@ -125,23 +97,23 @@
      "I maj eller juni"
     ],
     "correctIndex": 3,
-    "explanationSv": "… i maj eller juni föder hon en eller två kalvar.",
+    "explanationSv": "Honan är sedan dräktig i ungefär åtta månader, och i maj eller juni föder hon en eller två kalvar.",
     "explanationJa": "5{月|がつ}か6{月|がつ}に{産|う}みます。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Var föds vargens valpar?",
+    "focus": "usage",
+    "promptSv": "Vad är en lya?",
     "options": [
-     "I ett träd",
-     "I en lya",
-     "På isen",
-     "I vattnet"
+     "Ett högt träd i skogen",
+     "En liten sjö",
+     "En sorts mat för valpar",
+     "Ett gömt bo där till exempel vargen föder sina ungar"
     ],
-    "correctIndex": 1,
-    "explanationSv": "… i maj föds en kull på fyra till sex valpar i en lya.",
-    "explanationJa": "{巣穴|すあな}で{生|う}まれます。"
+    "correctIndex": 3,
+    "explanationSv": "Vargen parar sig i slutet av vintern, och i maj föds en kull på fyra till sex valpar i en lya.",
+    "explanationJa": "「lya」は、オオカミなどが{子|こ}を{産|う}む{隠|かく}れた{巣穴|すあな}です。"
    },
    {
     "kind": "truefalse",
@@ -159,39 +131,7 @@
     "statementSv": "Rådjurens kid föds många månader efter parningstiden.",
     "correct": true,
     "explanationSv": "Rådjuren parar sig redan i juli och augusti, men kiden föds inte förrän nästa vår.",
-    "explanationJa": "{交尾|こうび}から{出産|しゅっさん}まで{何|なん}か{月|げつ}もかかります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Älgens brunst är i september–oktober. Älgkon är dräktig i omkring 230 dygn (ungefär åtta månader) och föder oftast en eller två kalvar i maj–juni.",
-    "source": "Svenska Jägareförbundet, ”Älg”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Rådjur parar sig i juli–augusti, men ägget börjar växa först i december–januari. Kiden föds i maj–juni året efter.",
-    "source": "Svenska Jägareförbundet, ”Rådjur”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Vargen parar sig i februari–mars. Efter drygt två månader föds oftast 4–6 valpar i en lya i maj.",
-    "source": "Naturvårdsverket, ”Fakta om varg”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Björnungar föds i idet i januari–februari och väger då bara omkring 300–500 g. De diar under vintern.",
-    "source": "Naturvårdsverket, ”Fakta om björn”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Möss kan bli könsmogna redan vid omkring sex veckors ålder, är dräktiga i ungefär tre veckor och kan få flera kullar på ett år. Rävens parningstid är främst januari–februari.",
-    "source": "Nationalencyklopedin, ”husmus”, ”rödräv”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "explanationJa": "{交尾|こうび}は{夏|なつ}ですが、{子|こ}どもが{生|う}まれるのは{次|つぎ}の{春|はる}なので、{何|なん}か{月|げつ}もかかります。"
    }
   ]
  },

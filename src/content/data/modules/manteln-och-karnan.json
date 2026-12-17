@@ -1,54 +1,45 @@
 {
  "id": "m.manteln-och-karnan",
- "contentVersion": 16,
- "updatedAt": "2026-12-12",
+ "contentVersion": 17,
+ "updatedAt": "2026-12-17",
  "titleSv": "Manteln och kärnan",
  "titleJa": "マントルと{核|かく}",
- "descriptionSv": "Lär dig beskriva vad som finns under jordskorpan: hur manteln rör sig, varför den yttre kärnan är flytande och den inre fast, och hur jordens magnetfält uppstår.",
- "descriptionJa": "{地殻|ちかく}の{下|した}に{何|なに}があるかを{説明|せつめい}できるようになります。マントルがどう{動|うご}くか、なぜ{外核|がいかく}は{液体|えきたい}で{内核|ないかく}は{固体|こたい}なのか、{地球|ちきゅう}の{磁場|じば}がどうやってできるかを{学|まな}びます。",
+ "descriptionSv": "Lär dig beskriva hur jorden är byggd, från jordskorpan till kärnan, och förklara hur forskarna vet hur det ser ut därinne.",
+ "descriptionJa": "{地殻|ちかく}から{核|かく}まで、{地球|ちきゅう}がどのようにできているかを{説明|せつめい}し、{研究者|けんきゅうしゃ}が{内部|ないぶ}の{様子|ようす}をどうやって{知|し}ったかを{説明|せつめい}できるようになります。",
  "categoryId": "R05-A01-T03",
  "tags": [
-  "natur",
   "geologi",
-  "jordens inre"
+  "jorden"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
-  "m.jordskorpan"
+  "m.bergarters-kretslopp"
  ],
  "related": [],
- "recommendedOrder": 2522,
+ "recommendedOrder": 2500.6367,
  "words": [
+  {
+   "senseId": "s.kontinental.1",
+   "active": true
+  },
+  {
+   "senseId": "s.oceanisk.1",
+   "active": true
+  },
+  {
+   "senseId": "s.tvärsnitt.1",
+   "active": true
+  },
+  {
+   "senseId": "s.borrhål.1",
+   "active": true
+  },
   {
    "senseId": "s.jordens-inre.1",
    "active": true
   },
   {
    "senseId": "s.mantel.2",
-   "active": true
-  },
-  {
-   "senseId": "s.temperatur.1",
-   "active": true
-  },
-  {
-   "senseId": "s.grad.1",
-   "active": true
-  },
-  {
-   "senseId": "s.glödhet.1",
-   "active": true
-  },
-  {
-   "senseId": "s.järn.1",
-   "active": true
-  },
-  {
-   "senseId": "s.smälta.1",
-   "active": true
-  },
-  {
-   "senseId": "s.flytande.1",
    "active": true
   },
   {
@@ -64,128 +55,92 @@
    "active": true
   },
   {
-   "senseId": "s.tryck.2",
-   "active": true
-  },
-  {
-   "senseId": "s.trögflytande.1",
-   "active": false
-  },
-  {
    "senseId": "s.konvektionsström.1",
-   "active": false
-  },
-  {
-   "senseId": "s.kompass.1",
    "active": true
-  },
-  {
-   "senseId": "s.magnetfält.1",
-   "active": false
   }
  ],
  "reading": {
-  "titleSv": "En resa mot jordens mitt",
+  "titleSv": "En resa till jordens mitt",
   "paragraphs": [
-   "Under jordskorpan börjar jordens inre. Ingen människa har varit där, men forskarna vet ändå ganska mycket om det. Jordens inre består av två stora delar: manteln och kärnan.",
-   "Manteln är ungefär 2 900 kilometer tjock och är den största delen av jordklotet. Den består av het sten. Stenen i manteln är fast, men den är så het att den kan röra sig mycket långsamt, några centimeter om året. Man kan säga att den är trögflytande.",
-   "I manteln finns konvektionsströmmar. Het sten går långsamt uppåt, blir kallare och går sedan nedåt igen. Det fungerar ungefär som när man kokar soppa i en kastrull.",
-   "Kärnan består mest av järn. I den yttre kärnan är temperaturen över 4 000 grader, så järnet har smält och är flytande. När det flytande järnet rör sig skapas jordens magnetfält. Det är därför en kompass pekar mot norr.",
-   "Längst in finns den inre kärnan. Allt är glödhett där nere. Den inre kärnan är ungefär lika het som solens yta, omkring 5 000–6 000 grader. Ändå är den inre kärnan fast. Det beror på att trycket är så stort där, över tre miljoner gånger större än vid jordens yta."
+   "Om man skär rakt genom jordklotet, ser man att det består av flera skikt, ungefär som en lök. I skolböcker finns därför ofta ett tvärsnitt av jorden, där man ser alla skikten på en gång.",
+   "Längst ut ligger jordskorpan. Den är mycket tunn jämfört med resten av jorden, ungefär som skalet på ett äpple. Det finns två sorters jordskorpa. Den kontinentala jordskorpan finns under länderna och är oftast 30–50 kilometer tjock. Den oceaniska jordskorpan finns under haven. Den är bara 5–10 kilometer tjock men tyngre än den kontinentala.",
+   "Ingen människa har sett jordens inre. Det djupaste borrhålet som man har gjort finns på Kolahalvön i Ryssland. Det är drygt tolv kilometer djupt, men det har ändå inte gått igenom jordskorpan. Allt vi vet om jordens inre har vi fått veta på andra sätt, framför allt genom att studera hur vågor från jordbävningar rör sig genom jorden.",
+   "Under jordskorpan ligger manteln, som är ungefär 2 900 kilometer tjock. Den består av het sten. Stenen är fast, men den rör sig ändå mycket långsamt. I manteln finns konvektionsströmmar: het sten stiger uppåt, kyls av och sjunker sedan ner igen. Det är de strömmarna som får jordskorpans plattor att röra sig några centimeter varje år.",
+   "Längst in ligger jordens kärna, som mest består av järn. Den har två delar. I den yttre kärnan är det så hett att järnet har smält. När det flytande järnet rör sig, blir jorden en stor magnet. Den inre kärnan är omkring 5 000 grader varm, men den är ändå fast, eftersom trycket där är så enormt."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "detail",
-    "promptSv": "Vilken är den största delen av jordklotet?",
+    "focus": "usage",
+    "promptSv": "Vad visar ett tvärsnitt av jorden?",
     "options": [
-     "Jordskorpan",
-     "Manteln",
-     "Den yttre kärnan",
-     "Den inre kärnan"
+     "Hur jorden ser ut från rymden",
+     "Hur jorden ser ut inuti",
+     "Var länderna ligger",
+     "Hur djupt haven är"
     ],
     "correctIndex": 1,
-    "explanationSv": "Manteln är ungefär 2 900 kilometer tjock och är den största delen av jordklotet.",
-    "explanationJa": "マントルが{地球|ちきゅう}のいちばん{大|おお}きな{部分|ぶぶん}です。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad består kärnan mest av?",
-    "options": [
-     "Järn",
-     "Sten",
-     "Vatten",
-     "Guld"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Kärnan består mest av järn.",
-    "explanationJa": "{核|かく}はおもに{鉄|てつ}でできています。"
+    "explanationSv": "I skolböcker finns därför ofta ett tvärsnitt av jorden, där man ser alla skikten på en gång.",
+    "explanationJa": "{地球|ちきゅう}の{断面図|だんめんず}では、すべての{層|そう}を{一度|いちど}に{見|み}ることができます。"
    },
    {
     "kind": "truefalse",
-    "id": "q3",
+    "id": "q2",
     "focus": "detail",
-    "statementSv": "Järnet i den yttre kärnan är fast.",
+    "statementSv": "Den oceaniska jordskorpan är tjockare än den kontinentala.",
     "correct": false,
-    "explanationSv": "… så järnet har smält och är flytande.",
-    "explanationJa": "{外核|がいかく}の{鉄|てつ}は{溶|と}けて{液体|えきたい}になっています。"
+    "explanationSv": "Den är bara 5–10 kilometer tjock men tyngre än den kontinentala.",
+    "explanationJa": "{海洋地殻|かいようちかく}の{厚|あつ}さは5〜10キロメートルしかなく、{大陸地殻|たいりくちかく}より{薄|うす}いです。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "inference",
+    "promptSv": "Hur vet forskarna hur jordens inre ser ut?",
+    "options": [
+     "De har borrat ner till kärnan",
+     "De har rest dit",
+     "De har tagit prov på manteln i borrhål",
+     "De studerar vågor från jordbävningar"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Allt vi vet om jordens inre har vi fått veta på andra sätt, framför allt genom att studera hur vågor från jordbävningar rör sig genom jorden.",
+    "explanationJa": "{地震|じしん}の{波|なみ}が{地球|ちきゅう}の{中|なか}をどう{伝|つた}わるかを{調|しら}べてわかりました。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "cause",
-    "promptSv": "Varför är den inre kärnan fast, fast den är så het?",
+    "focus": "detail",
+    "promptSv": "Vad får jordskorpans plattor att röra sig?",
     "options": [
-     "Den består av is",
-     "Den är kallare än manteln",
-     "Den rör sig mycket snabbt",
-     "Trycket är mycket stort"
+     "Järnet i den inre kärnan",
+     "Vågor i haven",
+     "Konvektionsströmmar i manteln",
+     "Borrhål i jordskorpan"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Det beror på att trycket är så stort där …",
-    "explanationJa": "{圧力|あつりょく}がとても{大|おお}きいからです。"
+    "correctIndex": 2,
+    "explanationSv": "Det är de strömmarna som får jordskorpans plattor att röra sig några centimeter varje år.",
+    "explanationJa": "マントルの{対流|たいりゅう}が、{地殻|ちかく}のプレートを{毎年|まいとし}{数|すう}センチメートル{動|うご}かしています。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Utan den yttre kärnan skulle en kompass inte peka mot norr.",
+    "focus": "detail",
+    "statementSv": "Järnet i den yttre kärnan är flytande.",
     "correct": true,
-    "explanationSv": "När det flytande järnet rör sig skapas jordens magnetfält. Det är därför en kompass pekar mot norr.",
-    "explanationJa": "{磁場|じば}は{外核|がいかく}の{液体|えきたい}の{鉄|てつ}によって{作|つく}られます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Manteln sträcker sig från jordskorpan ned till cirka 2 900 km djup och utgör cirka 84 procent av jordens volym; den är i huvudsak fast men rör sig långsamt (några cm per år) genom konvektion.",
-    "source": "Encyclopaedia Britannica, ”mantle”; USGS, ”Inside the Earth”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Yttre kärnan (cirka 2 900–5 150 km djup) består av flytande järn och nickel med en temperatur på cirka 4 000–5 000 °C; rörelserna i den skapar jordens magnetfält.",
-    "source": "Encyclopaedia Britannica, ”core”, ”geomagnetic field”; British Geological Survey",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Inre kärnan har en radie på cirka 1 220 km och en temperatur på cirka 5 000–6 000 °C, ungefär som solens yta (cirka 5 500 °C). Den är fast på grund av trycket, cirka 330–360 GPa, vilket är över tre miljoner gånger lufttrycket vid jordytan.",
-    "source": "Encyclopaedia Britannica, ”core”; USGS",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "explanationSv": "I den yttre kärnan är det så hett att järnet har smält.",
+    "explanationJa": "{外核|がいかく}はとても{熱|あつ}いので、{鉄|てつ}が{溶|と}けています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om manteln och kärnan och om hur man kan veta vad som finns långt ner i jorden.",
+  "scenarioSv": "Ni pratar om hur jorden är byggd och om jordbävningar.",
   "discussionPoints": [
-   "Vad tycker du är mest förvånande med jordens inre?",
-   "Hur tror du att forskarna kan veta något om kärnan, fast ingen har varit där?",
-   "Har du använt en kompass? När då?",
-   "Kan du komma på något annat som är trögflytande?"
+   "Vad tror du att man skulle se om man kunde resa till jordens inre?",
+   "Japan har många jordbävningar. Varför är det så, tror du?",
+   "Har du sett en konvektionsström i köket, till exempel i en kastrull med soppa?",
+   "Vilket av jordens skikt tycker du är mest intressant? Varför?"
   ]
  },
  "standard": 2

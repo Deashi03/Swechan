@@ -1,7 +1,7 @@
 {
  "id": "m.streetdance",
- "contentVersion": 6,
- "updatedAt": "2026-12-13",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-17",
  "titleSv": "Streetdance",
  "titleJa": "ストリートダンス",
  "descriptionSv": "Hur man talar om streetdance och gatukultur: olika dansstilar, hur en battle går till med domare och publik i en ring, och vad tävling, respekt och självförtroende betyder för unga dansare.",
@@ -14,10 +14,10 @@
  ],
  "level": "B1",
  "prerequisites": [
-  "m.sallskapsdans"
+  "m.hip-hop-och-rap"
  ],
  "related": [],
- "recommendedOrder": 4464,
+ "recommendedOrder": 4410.7108,
  "words": [
   {
    "senseId": "s.streetdance.1",
@@ -33,18 +33,6 @@
   },
   {
    "senseId": "s.gatukultur.1",
-   "active": false
-  },
-  {
-   "senseId": "s.fritidsgård.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kreativ.1",
-   "active": true
-  },
-  {
-   "senseId": "s.tävling.1",
    "active": true
   },
   {
@@ -56,38 +44,30 @@
    "active": true
   },
   {
-   "senseId": "s.utmana.1",
-   "active": true
-  },
-  {
    "senseId": "s.domare.2",
    "active": true
   },
   {
    "senseId": "s.respekt.1",
-   "active": false
-  },
-  {
-   "senseId": "s.självförtroende.1",
    "active": true
   },
   {
-   "senseId": "s.uppvisning.1",
+   "senseId": "s.salsa.2",
    "active": true
   },
   {
-   "senseId": "s.publik.1",
+   "senseId": "s.trampa-på-tårna.1",
    "active": true
   }
  ],
  "reading": {
   "titleSv": "Battle på fritidsgården",
   "paragraphs": [
-   "Omar är femton år och dansar streetdance på fritidsgården i förorten varje kväll. Han började med breakdance när han var tolv, men nu provar han fler dansstilar. ”Det är det bästa med gatukultur”, säger han. ”Man får vara kreativ och hitta sin egen stil.”",
+   "Omar är femton år och dansar streetdance på fritidsgården i förorten varje kväll. Han började med breakdance när han var tolv, men nu provar han fler dansstilar. ”Det är det bästa med gatukultur”, säger han. ”Man får vara kreativ.”",
    "På lördag är det battle på fritidsgården. Publiken står i en ring, och mitt i ringen dansar två dansare mot varandra. De turas om: först dansar den ena i en minut, sedan utmanar den andra med sina bästa steg. Tre domare sitter vid ett bord och väljer vem som går vidare.",
-   "Omar är nervös. Hans motståndare snurrar på huvudet och står på en hand. Publiken skriker. Sedan är det Omars tur. Han snurrar inte på huvudet, men han dansar exakt i takt med musiken och lägger in små, roliga rörelser. Domarna ler.",
-   "Omar vinner inte tävlingen, men han kommer bland de fyra bästa. Efteråt tar de två dansarna i hand och kramas. ”I streetdance handlar det om respekt”, förklarar Omars ledare Daniel. ”Man dansar mot varandra, men man lär sig också av varandra.”",
-   "Battlen har gett Omar mer självförtroende. I juni ska hans grupp ha en uppvisning på stadens kulturfestival. ”Förr vågade jag inte dansa när någon tittade”, säger han. ”Nu vill jag ha så stor publik som möjligt.”"
+   "Omar är nervös. Hans motståndare snurrar på huvudet, och publiken skriker. Sedan är det Omars tur. Han snurrar inte på huvudet, men han dansar exakt i takt med musiken och lägger in små, roliga rörelser. Domarna ler.",
+   "Omar vinner inte tävlingen, men han kommer bland de fyra bästa. Efteråt tar de två dansarna i hand och kramas. ”I streetdance handlar det om respekt”, förklarar Omars ledare Daniel. ”Man dansar mot varandra, men man lär sig av varandra.”",
+   "Battlen har gett Omar mer självförtroende. ”Förr vågade jag inte dansa när någon tittade”, säger han. Nästa vecka följer han med sin storasyster på en kurs i salsa. Där är han inte lika säker: han trampar på tårna på henne flera gånger. ”Det här är svårare än breakdance”, skrattar han."
   ],
   "questions": [
    {
@@ -123,7 +103,7 @@
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför tycker domarna om Omars dans?",
     "options": [
      "Han snurrar på huvudet",
@@ -147,11 +127,11 @@
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Omar är mindre rädd för att dansa inför andra nu än förut.",
+    "focus": "detail",
+    "statementSv": "Omar har fått mer självförtroende efter battlen.",
     "correct": true,
-    "explanationSv": "”Förr vågade jag inte dansa när någon tittade”, säger han. ”Nu vill jag ha så stor publik som möjligt.”",
-    "explanationJa": "{以前|いぜん}は{人前|ひとまえ}で{踊|おど}れませんでしたが、{今|いま}は{大勢|おおぜい}に{見|み}てほしいと{思|おも}っています。"
+    "explanationSv": "Battlen har gett Omar mer självförtroende.",
+    "explanationJa": "バトルのおかげで、オマルは{前|まえ}より{自信|じしん}がつきました。"
    }
   ]
  },

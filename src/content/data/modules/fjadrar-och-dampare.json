@@ -1,11 +1,11 @@
 {
  "id": "m.fjadrar-och-dampare",
- "contentVersion": 11,
- "updatedAt": "2026-12-13",
+ "contentVersion": 12,
+ "updatedAt": "2026-12-17",
  "titleSv": "Fjädrar och dämpare",
  "titleJa": "ばねとダンパー",
- "descriptionSv": "Hur fjädrar och dämpare tar emot stötar och vibrationer i cyklar, bilar och vardagliga saker hemma, och hur man beskriver en skumpig resa på en gropig väg eller en cykel med bra fjädring.",
- "descriptionJa": "ばねとダンパーが{自転車|じてんしゃ}や{車|くるま}、{家|いえ}の{身近|みぢか}な{物|もの}の{中|なか}でどのように{衝撃|しょうげき}や{振動|しんどう}を{受|う}け{止|と}めるか、そしてでこぼこ{道|みち}でがたがた{揺|ゆ}れる{移動|いどう}や、サスペンションのよい{自転車|じてんしゃ}をどう{表現|ひょうげん}するかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur en fjäder fungerar, var fjädrar finns i vardagen och hur fjädring och stötdämpare gör en resa skönare.",
+ "descriptionJa": "ばねがどのように{働|はたら}くか、{日常|にちじょう}のどこにばねがあるか、サスペンションとショックアブソーバーが{乗|の}り{心地|ごこち}をどうよくするかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A04-T01",
  "tags": [
   "teknik",
@@ -14,33 +14,21 @@
  ],
  "level": "B1",
  "prerequisites": [
-  "m.remmar-och-kedjor"
+  "m.kedjan-pa-cykeln"
  ],
  "related": [],
- "recommendedOrder": 4014,
+ "recommendedOrder": 4010.5038,
  "words": [
-  {
-   "senseId": "s.fjäder.2",
-   "active": true
-  },
   {
    "senseId": "s.trycka-ihop.1",
    "active": true
   },
   {
    "senseId": "s.elastisk.1",
-   "active": false
-  },
-  {
-   "senseId": "s.studsa.1",
    "active": true
   },
   {
    "senseId": "s.fjädra.1",
-   "active": true
-  },
-  {
-   "senseId": "s.madrass.1",
    "active": true
   },
   {
@@ -49,11 +37,11 @@
   },
   {
    "senseId": "s.klädnypa.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.dörrstängare.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.stöt.1",
@@ -68,104 +56,91 @@
    "active": true
   },
   {
-   "senseId": "s.vibration.1",
-   "active": true
-  },
-  {
-   "senseId": "s.dämpa.1",
-   "active": true
-  },
-  {
-   "senseId": "s.stötdämpare.1",
-   "active": true
-  },
-  {
    "senseId": "s.fjädring.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "En begagnad cykel",
+  "titleSv": "Fjädrar överallt",
   "paragraphs": [
-   "Sara har flyttat till Östersund och vill cykla i skogen. Hon köper en begagnad cykel för skog och berg av en man som heter Nils. – Den har bra fjädring, säger Nils. Titta här: framme sitter en fjäder och en stötdämpare i gaffeln.",
-   "Nils trycker ihop gaffeln med händerna, och den fjädrar sedan tillbaka. – Fjädern tar emot stöten, och stötdämparen dämpar rörelsen, så att cykeln inte fortsätter att gunga, förklarar han.",
-   "På lördagen provar Sara cykeln på en gropig stig. Förut skumpade hennes gamla cykel så mycket att hon fick ont i händerna av vibrationerna. Nu känns det mycket bättre. När hon hoppar över en sten, landar hon mjukt och studsar inte.",
-   "På kvällen ligger Sara på sängen och tänker. Fjädrar finns överallt! Madrassen har resårer, klädnyporna har små fjädrar, och dörrstängaren på jobbet har en fjäder som stänger dörren. Till och med bollen som grannens hund leker med är elastisk.",
-   "Nästa vecka ska Sara cykla i fjällen med sin kollega Ida. – Kolla fjädringen innan vi åker, skriver Ida. Det är många stenar på stigen!"
+   "En fjäder är en del som ger efter när man trycker på den och sedan går tillbaka till sin form. Många fjädrar är gjorda av en lång tråd av metall som har böjts i ringar. När man trycker ihop en sådan fjäder, samlar den kraft. När man släpper den, trycker den tillbaka. Det som fjädrar måste alltså vara elastiskt.",
+   "Fjädrar finns i många saker hemma. En säng och en soffa har resårer som gör att man sjunker ner lite när man sätter sig. En klädnypa har en liten fjäder som gör att den håller fast tvätten. På dörrar i skolor och trapphus sitter ofta en dörrstängare. Inne i den finns en fjäder som drar igen dörren och olja som gör att den stängs långsamt och tyst.",
+   "Bilar och cyklar behöver fjädring. När man kör på en gropig väg, får hjulen en stöt varje gång de träffar ett hål eller en sten. Utan fjädring skulle stöten gå rakt in i hela bilen, och allt skulle skumpa och skaka.",
+   "Men en fjäder ensam räcker inte. Efter en stöt fortsätter den att gå upp och ner en stund, och då gungar bilen. Därför har fjädringen också stötdämpare. De bromsar rörelsen, så att bilen snabbt blir stilla igen. Mjuk fjädring gör resan skön, och hård fjädring gör att föraren känner vägen bättre."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Var sitter fjädern och stötdämparen på Saras cykel?",
+    "promptSv": "Vad finns inne i en dörrstängare?",
     "options": [
-     "Under sadeln",
-     "Vid pedalerna",
-     "I gaffeln framme",
-     "I bakhjulet"
+     "En fjäder och olja",
+     "En klädnypa",
+     "Ett lås",
+     "En resår av gummi"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Framme sitter en fjäder och en stötdämpare i gaffeln.",
-    "explanationJa": "{前|まえ}のフォークの{中|なか}にあります。"
+    "correctIndex": 0,
+    "explanationSv": "Inne i den finns en fjäder som drar igen dörren och olja som gör att den stängs långsamt och tyst.",
+    "explanationJa": "{中|なか}には、ドアを{引|ひ}き{戻|もど}すばねと、ゆっくり{静|しず}かに{閉|し}まるようにするオイルが{入|はい}っています。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad gör stötdämparen enligt Nils?",
-    "options": [
-     "Den gör cykeln snabbare",
-     "Den håller däcken hela",
-     "Den gör att cykeln studsar",
-     "Den dämpar rörelsen"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Fjädern tar emot stöten, och stötdämparen dämpar rörelsen, så att cykeln inte fortsätter att gunga.",
-    "explanationJa": "ショックアブソーバーは{動|うご}きをやわらげます。"
+    "statementSv": "En fjäder ensam gör att bilen blir stilla direkt efter en stöt.",
+    "correct": false,
+    "explanationSv": "Efter en stöt fortsätter den att gå upp och ner en stund, och då gungar bilen.",
+    "explanationJa": "ばねだけだと、{衝撃|しょうげき}のあとしばらく{上下|じょうげ}に{動|うご}き{続|つづ}け、{車|くるま}が{揺|ゆ}れます。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför fick Sara ont i händerna med den gamla cykeln?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Vägen var full av hål, så bussen ___ hela vägen.”",
     "options": [
-     "Den var för tung",
-     "Bromsarna var för hårda",
-     "Den skumpade och gav mycket vibrationer",
-     "Styret var för lågt"
+     "fjädrade",
+     "tryckte ihop",
+     "skumpade",
+     "stängde"
     ],
     "correctIndex": 2,
-    "explanationSv": "Förut skumpade hennes gamla cykel så mycket att hon fick ont i händerna av vibrationerna.",
-    "explanationJa": "{古|ふる}い{自転車|じてんしゃ}はがたがた{揺|ゆ}れて、{振動|しんどう}が{大|おお}きかったからです。"
+    "explanationSv": "Utan fjädring skulle stöten gå rakt in i hela bilen, och allt skulle skumpa och skaka.",
+    "explanationJa": "でこぼこ{道|みち}で{乗|の}り{物|もの}ががたがた{揺|ゆ}れることを「skumpa」と{言|い}います。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Sara tänker på att madrassen har resårer.",
+    "focus": "inference",
+    "statementSv": "En fjäder måste vara gjord av något som kan gå tillbaka till sin form.",
     "correct": true,
-    "explanationSv": "Madrassen har resårer, klädnyporna har små fjädrar …",
-    "explanationJa": "マットレスにはスプリングが{入|はい}っています。"
+    "explanationSv": "Det som fjädrar måste alltså vara elastiskt.",
+    "explanationJa": "しなって{戻|もど}るものは、{弾力|だんりょく}がなければなりません。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Ida tror att stigen i fjällen blir jämn och lätt.",
-    "correct": false,
-    "explanationSv": "– Kolla fjädringen innan vi åker, skriver Ida. Det är många stenar på stigen!",
-    "explanationJa": "イーダは{道|みち}に{石|いし}が{多|おお}いと{書|か}いています。"
+    "promptSv": "Vilken fjädring passar bäst för den som vill känna vägen?",
+    "options": [
+     "Hård fjädring",
+     "Mjuk fjädring",
+     "Ingen fjädring alls",
+     "Fjädring utan stötdämpare"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Mjuk fjädring gör resan skön, och hård fjädring gör att föraren känner vägen bättre.",
+    "explanationJa": "かたいサスペンションだと、{運転手|うんてんしゅ}は{道|みち}の{状態|じょうたい}をよく{感|かん}じられます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om fjädrar, stötar och skumpiga resor.",
+  "scenarioSv": "Ni pratar om saker med fjädrar och om att åka på dåliga vägar.",
   "discussionPoints": [
-   "Var i ditt hem finns det fjädrar? Vad gör de?",
-   "Vilken är den mest skumpiga resa du har gjort?",
-   "Tycker du om en mjuk eller en hård madrass?",
-   "Är vägarna i ditt land eller din stad jämna eller gropiga?"
+   "Vilka saker hemma hos dig har en fjäder eller resårer?",
+   "Har du åkt på en gropig väg? Hur kändes det?",
+   "Tycker du om en mjuk eller en hård säng? Varför?",
+   "Vad är viktigast för dig i en bil eller på en cykel: att det är skönt eller att man känner vägen?"
   ]
  },
  "standard": 2

@@ -1,38 +1,49 @@
 {
  "id": "m.tempererat-klimat",
- "contentVersion": 12,
- "updatedAt": "2026-12-13",
- "titleSv": "Tempererat klimat",
- "titleJa": "{温帯気候|おんたいきこう}",
- "descriptionSv": "Du lär dig hur havet och västvindarna ger södra Sverige milda vintrar, varför det är mildare här än i Kanada och hur växtsäsongen skiljer sig mellan söder och norr.",
- "descriptionJa": "{海|うみ}と{西風|にしかぜ}のおかげでスウェーデン{南部|なんぶ}の{冬|ふゆ}が{温暖|おんだん}になるしくみ、ここがカナダより{暖|あたた}かい{理由|りゆう}、そして{生育期間|せいいくきかん}が{南|みなみ}と{北|きた}でどう{違|ちが}うかを{学|まな}びます。",
+ "contentVersion": 13,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Klimatzoner och hemberedskap",
+ "titleJa": "{気候帯|きこうたい}と{家庭|かてい}の{防災|ぼうさい}",
+ "descriptionSv": "Lär dig förklara hur hav, vindar och berg ger olika klimat, och vad man bör ha hemma för att klara sig när vädret blir farligt.",
+ "descriptionJa": "{海|うみ}や{風|かぜ}や{山|やま}によって{気候|きこう}がどう{変|か}わるか、また{天気|てんき}が{危険|きけん}になったときのために{家|いえ}に{何|なに}を{用意|ようい}しておくべきかを{説明|せつめい}できるようになります。",
  "categoryId": "R05-A02-T05",
  "tags": [
-  "natur",
   "klimat",
-  "klimatzoner"
+  "geografi"
  ],
  "level": "B2",
  "prerequisites": [
-  "m.torrt-och-aridt-klimat"
+  "m.snoovader-och-halka"
  ],
  "related": [],
- "recommendedOrder": 2643,
+ "recommendedOrder": 2600.6483,
  "words": [
   {
+   "senseId": "s.hemberedskap.1",
+   "active": true
+  },
+  {
+   "senseId": "s.vattendunk.1",
+   "active": true
+  },
+  {
+   "senseId": "s.klimatzon.1",
+   "active": true
+  },
+  {
+   "senseId": "s.året-runt.1",
+   "active": true
+  },
+  {
+   "senseId": "s.arid.1",
+   "active": true
+  },
+  {
+   "senseId": "s.regnskugga.1",
+   "active": true
+  },
+  {
    "senseId": "s.tempererad.1",
-   "active": true
-  },
-  {
-   "senseId": "s.mild.2",
-   "active": true
-  },
-  {
-   "senseId": "s.måttlig.1",
-   "active": false
-  },
-  {
-   "senseId": "s.kust.1",
    "active": true
   },
   {
@@ -44,154 +55,92 @@
    "active": true
   },
   {
-   "senseId": "s.regnig.1",
-   "active": true
-  },
-  {
-   "senseId": "s.nederbördsrik.1",
-   "active": false
-  },
-  {
-   "senseId": "s.havsström.1",
-   "active": true
-  },
-  {
    "senseId": "s.isfri.1",
-   "active": false
-  },
-  {
-   "senseId": "s.lövskog.1",
-   "active": true
-  },
-  {
-   "senseId": "s.lövfällande.1",
-   "active": false
-  },
-  {
-   "senseId": "s.barrskog.1",
-   "active": true
-  },
-  {
-   "senseId": "s.växtsäsong.1",
-   "active": true
-  },
-  {
-   "senseId": "s.frost.1",
-   "active": true
-  },
-  {
-   "senseId": "s.plusgrader.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Mild vinter och fyra årstider",
+  "titleSv": "Sveriges klimat och vädrets risker",
   "paragraphs": [
-   "– Nu kommer vi till klimatet där många av oss bor, säger Erik. Södra Sverige, Danmark och stora delar av Europa har ett tempererat klimat. Det är varken tropiskt varmt eller riktigt kallt. Vädret är oftast måttligt, och man har fyra tydliga årstider.",
-   "Nära kusten är det ofta havsklimat. – Havet blir långsamt varmt på sommaren och långsamt kallt på vintern, förklarar Erik. Därför är vintern mild och sommaren sval på västkusten. Västvindar tar med sig fuktig luft från Atlanten, så vädret är ofta regnigt, och det är ganska nederbördsrikt hela året.",
-   "Golfströmmen är en havsström som för varmt vatten över Atlanten mot Europa. – Tack vare den och västvindarna är det mycket mildare här än på samma avstånd från ekvatorn i till exempel Kanada, säger Erik. Hamnarna i norra Norge är isfria hela vintern, fast de ligger långt i norr.",
-   "I det tempererade klimatet växer lövskog med lövfällande träd som ek, bok och björk. Längre norrut tar barrskogen över. Växtsäsongen, alltså tiden när växterna kan växa, är mer än sju månader i södra Skåne men bara fyra eller fem månader i norra Sverige.",
-   "Yuki tänker på Tokyo, där hon växte upp. Där är sommaren mycket varmare och fuktigare än i Sverige. – Japan har också ett tempererat klimat, men av ett annat slag, säger Erik. Köppen delade in den tempererade zonen i flera typer. Yuki ler. – Här kom första frosten redan i oktober, säger hon. Men nu har jag lärt mig att plusgrader i januari räknas som milt!"
+   "Jorden kan delas in i flera klimatzoner. Nära ekvatorn är det varmt året runt, och längst i norr och söder är det kallt. Mellan dem ligger den tempererade zonen. Ett tempererat klimat är varken mycket varmt eller mycket kallt: det är varmt på sommaren och svalt eller kallt på vintern. Det mesta av Europa, Japan och Sverige ligger i den zonen.",
+   "Nära havet får man ofta ett havsklimat. Havet blir långsamt varmt och långsamt kallt, och därför blir vintern mild och sommaren sval. I norra Europa kommer västvinden ofta från Atlanten och tar med sig fuktig och mild luft. Golfströmmen gör att vattnet utanför Norge är varmare än man kan tro. Därför är många hamnar i norra Norge isfria hela vintern, fast de ligger långt norr om polcirkeln.",
+   "Bergen påverkar också klimatet. När fuktig luft från väster möter fjällen, stiger den, blir kallare och släpper sitt regn på västra sidan. På östra sidan blir det en regnskugga, där det regnar mycket mindre. Det är en av orsakerna till att västra Norge är så blött, medan det är torrare i Sverige.",
+   "I andra delar av världen är klimatet aridt. Där faller det mindre regn än det vatten som försvinner genom avdunstning, och det blir öknar och torra slätter.",
+   "Även i ett tempererat klimat kan vädret bli farligt. En storm kan ge strömavbrott i flera dagar. Därför råder myndigheterna alla att ha hemberedskap. Man bör ha mat, ficklampa, radio och vatten hemma för minst en vecka. En vattendunk är bra att ha, eftersom vattnet kan sluta komma ur kranen om strömmen går."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur är vintern nära kusten där det är havsklimat?",
+    "promptSv": "Hur är vintern i ett havsklimat?",
     "options": [
-     "Mild",
      "Mycket kall",
      "Torr och het",
-     "Helt utan nederbörd"
+     "Lika varm som sommaren",
+     "Mild"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Därför är vintern mild och sommaren sval på västkusten.",
-    "explanationJa": "{冬|ふゆ}は{温暖|おんだん}です。"
+    "correctIndex": 3,
+    "explanationSv": "Havet blir långsamt varmt och långsamt kallt, och därför blir vintern mild och sommaren sval.",
+    "explanationJa": "{海|うみ}はゆっくり{温|あたた}まり、ゆっくり{冷|ひ}えるので、{冬|ふゆ}は{穏|おだ}やかで{夏|なつ}は{涼|すず}しくなります。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför är det mildare i Europa än i Kanada, på samma avstånd från ekvatorn?",
-    "options": [
-     "Bergen stoppar den kalla luften",
-     "På grund av Golfströmmen och västvindarna",
-     "Solen står högre i Europa",
-     "Det finns mer skog i Europa"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Tack vare den och västvindarna är det mycket mildare här …",
-    "explanationJa": "メキシコ{湾流|わんりゅう}と{西風|にしかぜ}のおかげです。"
+    "focus": "inference",
+    "statementSv": "Hamnar i norra Norge fryser ofta på vintern.",
+    "correct": false,
+    "explanationSv": "Därför är många hamnar i norra Norge isfria hela vintern, fast de ligger långt norr om polcirkeln.",
+    "explanationJa": "ノルウェー{北部|ほくぶ}の{多|おお}くの{港|みなと}は、{北極圏|ほっきょくけん}にあっても{冬|ふゆ}の{間|あいだ}ずっと{凍|こお}りません。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vilka träd i texten är lövfällande?",
+    "focus": "usage",
+    "promptSv": "Var uppstår en regnskugga?",
     "options": [
-     "Ek, bok och björk",
-     "Träd med barr",
-     "Träd i regnskogen",
-     "Kaktusar"
+     "Mitt i havet",
+     "Nära ekvatorn",
+     "På toppen av berget",
+     "På den sida av berget som vinden inte kommer ifrån"
     ],
-    "correctIndex": 0,
-    "explanationSv": "I det tempererade klimatet växer lövskog med lövfällande träd som ek, bok och björk.",
-    "explanationJa": "オーク、ブナ、シラカバです。"
+    "correctIndex": 3,
+    "explanationSv": "På östra sidan blir det en regnskugga, där det regnar mycket mindre.",
+    "explanationJa": "{風|かぜ}が{西|にし}から{来|く}る{場合|ばあい}、{山|やま}の{東側|ひがしがわ}が{雨|あめ}の{少|すく}ない{地域|ちいき}になります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Växtsäsongen är lika lång i hela Sverige.",
-    "correct": false,
-    "explanationSv": "Den är mer än sju månader i södra Skåne men bara fyra eller fem månader i norra Sverige.",
-    "explanationJa": "{南部|なんぶ}と{北部|ほくぶ}では{長|なが}さが{大|おお}きく{違|ちが}います。"
+    "promptSv": "Vad gör västvinden i norra Europa?",
+    "options": [
+     "Den gör vintern kallare",
+     "Den gör klimatet aridt",
+     "Den tar med sig fuktig och mild luft",
+     "Den stoppar regnet"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "I norra Europa kommer västvinden ofta från Atlanten och tar med sig fuktig och mild luft.",
+    "explanationJa": "{北|きた}ヨーロッパでは、{西風|にしかぜ}が{大西洋|たいせいよう}から{湿|しめ}った{穏|おだ}やかな{空気|くうき}を{運|はこ}んできます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Yuki är van vid en varmare vinter än i Sverige.",
+    "focus": "detail",
+    "statementSv": "Myndigheterna råder alla att ha vatten och mat hemma för minst en vecka.",
     "correct": true,
-    "explanationSv": "Men nu har jag lärt mig att plusgrader i januari räknas som milt!",
-    "explanationJa": "{日本|にほん}の{冬|ふゆ}のほうが{暖|あたた}かいと{感|かん}じていることがわかります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Köppens grupp C (tempererat klimat): den kallaste månaden har en medeltemperatur mellan −3 °C (i vissa versioner 0 °C) och 18 °C, och den varmaste över 10 °C. Skåne och västkusten har tempererat havsklimat (Cfb); Tokyo har fuktigt subtropiskt klimat (Cfa), som också hör till grupp C.",
-    "source": "Nationalencyklopedin (Köppens klimatklassifikation); Beck m.fl., Scientific Data 5 (2018)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Havsklimat: havet värms och kyls långsamt, vilket ger milda vintrar, svala somrar och nederbörd året runt; västvindarna för fuktig luft från Atlanten in över Nordeuropa.",
-    "source": "SMHI (Sveriges klimat); Nationalencyklopedin (havsklimat)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Golfströmmen och dess fortsättning, Nordatlantiska strömmen, för varmt vatten mot Nordeuropa; norska hamnar som Narvik och Hammerfest är isfria året runt.",
-    "source": "Nationalencyklopedin (Golfströmmen)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Vegetationsperioden (växtsäsongen) är enligt SMHI tiden då dygnsmedeltemperaturen ligger över +5 °C; den är drygt 220 dygn i södra Skåne och omkring 120–140 dygn i norra Norrlands inland.",
-    "source": "SMHI (vegetationsperiod)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "explanationSv": "Man bör ha mat, ficklampa, radio och vatten hemma för minst en vecka.",
+    "explanationJa": "{食|た}べ{物|もの}、{懐中電灯|かいちゅうでんとう}、ラジオ、{水|みず}を{少|すく}なくとも1{週間分|しゅうかんぶん}、{家|いえ}に{用意|ようい}しておくべきです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om vintern och om årstiderna.",
+  "scenarioSv": "Ni pratar om klimatet där ni bor och om hur man förbereder sig för dåligt väder.",
   "discussionPoints": [
-   "Hur är klimatet där du växte upp? Är det tempererat?",
-   "Tycker du om havsklimat med en mild och regnig vinter, eller vill du ha snö?",
-   "Vilken årstid tycker du bäst om i Sverige? Varför?",
-   "Vad odlar man där du kommer ifrån, och hur lång är växtsäsongen där?"
+   "Vilken klimatzon ligger din hemstad i?",
+   "Hur är klimatet på olika sidor av bergen i Japan?",
+   "Vad har du hemma om strömmen skulle gå i flera dagar?",
+   "Vilket klimat skulle du helst vilja bo i? Varför?"
   ]
  },
  "standard": 2

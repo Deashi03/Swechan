@@ -3,7 +3,7 @@
  * sling), injuries, blood, digestion, hormones, immune system, pain qualities. Builds on the
  * body kits (body.ts, limbs.ts, anatomy.ts, organs.ts, senses.ts).
  */
-import { C, all, circle, ellipse, g, line, path, rect, star, waGrow, waIn, waShake, waSway, type Svg } from './kit';
+import { C, all, circle, ellipse, g, line, path, rect, star, waGrow, waIn, waShake, waSway, waPulse, type Svg } from './kit';
 import { headFront, headProfile, skull } from './body';
 import { handPalm, legSide, pointAt } from './limbs';
 import { kneeJoint, tendon } from './anatomy';
@@ -118,7 +118,7 @@ export const breath = (kind: 'andetag' | 'in' | 'ut'): Svg => all(lungsShape(kin
   kind === 'in' ? all(line('M82 4 L66 18', HL, 3), path('M66 18 l1 -8 l6 5 Z', HL, HL, 1), line('M30 40 C36 50 36 60 32 66', HL, 2, '3 3'), line('M90 40 C84 50 84 60 88 66', HL, 2, '3 3')) : '',
   kind === 'ut' ? all(line('M66 18 L82 4', HL, 3), path('M82 4 l-8 1 l3 6 Z', HL, HL, 1)) : '');
 export const co2 = (): Svg => all(circle(60, 56, 16, C.dark, C.ink, 2), circle(30, 56, 13, C.red, C.ink, 2), circle(90, 56, 13, C.red, C.ink, 2), line('M43 52 L44 52 M43 60 L44 60 M76 52 L77 52 M76 60 L77 60', C.ink, 3), text(60, 104, 'CO₂', 22, C.navy));
-export const oxygenate = (): Svg => all(ellipse(70, 70, 26, 18, '#d64545', C.ink, 2.2), ellipse(70, 70, 10, 6, '#b03030', null), ...[[20, 30], [34, 22], [28, 44]].map(([x, y]) => all(circle(x!, y!, 7, C.white, C.navy, 1.6), text(x!, y! + 3, 'O', 8, C.navy))), line('M38 40 L50 54', HL, 2.4), path('M50 54 l-7 -1 l4 -5 Z', HL, HL, 1));
+export const oxygenate = (): Svg => all(ellipse(70, 70, 26, 18, '#d64545', C.ink, 2.2), ellipse(70, 70, 10, 6, '#b03030', null), waIn('kropp-syresatta', -8, -8, ...[[20, 30], [34, 22], [28, 44]].map(([x, y]) => all(circle(x!, y!, 7, C.white, C.navy, 1.6), text(x!, y! + 3, 'O', 8, C.navy)))), line('M38 40 L50 54', HL, 2.4), path('M50 54 l-7 -1 l4 -5 Z', HL, HL, 1));
 export const bpCuff = (high = false): Svg => all(path('M10 70 L80 64 L80 96 L10 100 Z', C.skin, C.ink, 2.2), rect(30, 62, 30, 38, C.navy, 4, C.ink, 2), line('M44 62 C44 40 70 30 80 36', C.ink, 2), circle(90, 34, 20, C.white, C.ink, 2.4), path('M76 40 A16 16 0 0 1 104 40', 'none', C.green, 4), path('M96 24 A16 16 0 0 1 104 40', 'none', C.red, 4), line(high ? 'M90 34 L102 28' : 'M90 34 L80 26', C.ink, 2.4), circle(90, 34, 2.4, C.ink, null), high ? all(line('M108 66 L108 50', HL, 3), path('M108 46 l-5 7 l10 0 Z', HL, HL, 1)) : '');
 export const restingPulse = (): Svg => all(path('M44 22 C44 12 58 10 60 22 C62 10 76 12 76 24 C76 38 60 48 60 56 C60 48 44 38 44 26 Z', C.red, C.ink, 2.2), rect(8, 70, 104, 36, C.dark, 6, C.ink, 2), line('M12 90 L36 90 L40 82 L44 98 L48 90 L84 90 L88 82 L92 98 L96 90 L108 90', C.mint, 2.4));
 export const bloodCells = (which: 'röd' | 'vit' | 'plätt'): Svg => all(rect(4, 4, 112, 112, '#fbe3dc', 14, null),
@@ -142,7 +142,7 @@ export const toilet = (): Svg => all(rect(70, 14, 30, 40, C.white, 4, C.ink, 2.4
 export const thermometer = (): Svg => all(rect(52, 10, 16, 80, C.white, 8, C.ink, 2.4), path('M56 50 L64 50 L64 90 L56 90 Z', C.red, null), circle(60, 96, 14, C.red, C.ink, 2.4), line('M68 30 L74 30 M68 40 L74 40 M68 50 L76 50 M68 60 L74 60 M68 70 L74 70', C.ink, 1.4), text(94, 54, '37°', 16, C.navy));
 export const bodyHeat = (): Svg => all(circle(60, 64, 52, 'rgba(239,138,60,0.16)', null), circle(60, 64, 40, 'rgba(239,138,60,0.22)', null), figure({ top: C.orange }));
 export const frostbite = (): Svg => all(handPalm([]), ...[[45, 31], [58, 26], [71, 30], [83, 39]].map(([x, y]) => circle(x!, y!, 5.4, '#b9d8f2', C.ink, 1.4)), star(104, 18, 8, '#d8eef8'));
-export const dehydration = (): Svg => all(path('M30 20 L70 20 L64 104 L36 104 Z', 'rgba(255,255,255,0.7)', C.ink, 2.4), path('M37 96 L63 96 L63 104 L37 104 Z', '#8cc7e8', null), path('M92 40 C102 56 102 66 92 70 C82 66 82 56 92 40 Z', '#d8eef8', C.ink, 2), line('M80 36 L104 74', C.red, 3.4));
+export const dehydration = (): Svg => all(path('M30 20 L70 20 L64 104 L36 104 Z', 'rgba(255,255,255,0.7)', C.ink, 2.4), path('M37 96 L63 96 L63 104 L37 104 Z', '#8cc7e8', null), waPulse('kropp-vatskebrist', path('M92 40 C102 56 102 66 92 70 C82 66 82 56 92 40 Z', '#d8eef8', C.ink, 2)), line('M80 36 L104 74', C.red, 3.4));
 export const dayRhythm = (): Svg => all(circle(60, 60, 46, C.white, C.ink, 2.4), path('M60 14 A46 46 0 0 1 60 106 Z', '#2f4a7a', null), circle(60, 60, 46, 'none', C.ink, 2.4), sun(38, 50, 9), moon(80, 50, 9), line('M60 60 L60 28 M60 60 L78 72', C.ink, 2.6), circle(60, 60, 3, C.ink, null));
 export const swapDay = (): Svg => all(sun(34, 34, 12), moon(88, 86, 13), path('M60 24 C86 24 96 40 96 58', 'none', HL, 3), path('M96 58 l-5 -7 l9 -1 Z', HL, HL, 1), path('M60 96 C34 96 24 80 24 62', 'none', HL, 3), path('M24 62 l5 7 l-9 1 Z', HL, HL, 1));
 export const sleepingPills = (): Svg => all(rect(20, 36, 44, 70, '#d8eef8', 6, C.ink, 2.4), rect(18, 24, 48, 14, C.white, 4, C.ink, 2.2), moon(42, 72, 10), pill(84, 90, 20, C.lilac, C.white), pill(96, 70, -30, C.lilac, C.white));

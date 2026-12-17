@@ -1,34 +1,24 @@
 {
  "id": "m.myror-och-kolonier",
- "contentVersion": 6,
- "updatedAt": "2026-12-13",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-17",
  "titleSv": "Myror och kolonier",
  "titleJa": "アリとコロニー",
- "descriptionSv": "Lär dig hur myror lever och arbetar tillsammans i en koloni, hur de hittar mat och försvarar sig, och vad som händer när de svärmar.",
- "descriptionJa": "アリがコロニーの{中|なか}でどのように{暮|く}らし、{協力|きょうりょく}して{働|はたら}くのか、どうやって{食|た}べ{物|もの}を{見|み}つけて{身|み}を{守|まも}るのか、{群|む}れになって{飛|と}ぶときに{何|なに}が{起|お}こるのかを{学|まな}びます。",
+ "descriptionSv": "Lär dig berätta hur myror lever och samarbetar i en koloni, och förstå en enkel naturguide på en skogsutflykt.",
+ "descriptionJa": "アリがコロニーの{中|なか}でどのように{暮|く}らし、{協力|きょうりょく}し{合|あ}うかを{話|はな}し、{森|もり}の{遠足|えんそく}での{簡単|かんたん}な{自然|しぜん}の{説明|せつめい}がわかるようになります。",
  "categoryId": "R05-A03-T04",
  "tags": [
+  "fritid",
   "natur",
-  "djur",
   "insekter"
  ],
  "level": "B1",
- "prerequisites": [
-  "m.bin-och-humlor"
- ],
+ "prerequisites": [],
  "related": [],
- "recommendedOrder": 2733,
+ "recommendedOrder": 2700.5013,
  "words": [
   {
    "senseId": "s.myra.1",
-   "active": true
-  },
-  {
-   "senseId": "s.barr.1",
-   "active": true
-  },
-  {
-   "senseId": "s.myrstack.1",
    "active": true
   },
   {
@@ -37,7 +27,7 @@
   },
   {
    "senseId": "s.hästmyra.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.koloni.2",
@@ -48,28 +38,12 @@
    "active": true
   },
   {
-   "senseId": "s.samarbeta.1",
-   "active": true
-  },
-  {
-   "senseId": "s.arbetsfördelning.1",
-   "active": true
-  },
-  {
    "senseId": "s.doftspår.1",
    "active": true
   },
   {
-   "senseId": "s.myrsyra.1",
-   "active": false
-  },
-  {
-   "senseId": "s.bladlus.1",
-   "active": true
-  },
-  {
    "senseId": "s.honungsdagg.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.svärma.1",
@@ -77,7 +51,7 @@
   },
   {
    "senseId": "s.bevingad.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.termit.1",
@@ -89,8 +63,8 @@
   "paragraphs": [
    "Klassen är på utflykt i skogen. Vid stigen ligger en stor myrstack av barr och små pinnar. – Här bor skogsmyror, säger läraren Karin. I en sådan stack kan det finnas flera hundra tusen myror. Skogsmyrornas kropp är rödbrun och svart.",
    "Myror lever i kolonier. Längst in i stacken finns en eller flera drottningar som lägger ägg. Nästan alla andra myror i stacken är arbetare. De samarbetar hela tiden, och det finns en tydlig arbetsfördelning: några hämtar mat, några tar hand om äggen och några försvarar stacken.",
-   "Omar ser en lång rad av myror på marken. – De följer ett doftspår, säger Karin. När en myra hittar mat lämnar den ett spår av lukt på vägen hem, så att de andra kan hitta dit. Myrorna bär hem små insekter, och de hämtar också honungsdagg från bladlöss. Bladlössen suger saft ur växterna, och myrorna skyddar dem.",
-   "Omar håller handen nära stacken. Snart luktar det surt. – Myrorna sprutar myrsyra när de försvarar sig, förklarar Karin. Det kan svida lite, men det är inte farligt. I gamla träd bor hästmyror. De är mörka och större än skogsmyrorna.",
+   "Omar ser en lång rad av myror på marken. – De följer ett doftspår, säger Karin. När en myra hittar mat lämnar den ett spår av lukt på vägen hem, så att de andra kan hitta dit. Myrorna bär hem små insekter, och de hämtar också honungsdagg från bladlöss. Bladlöss suger saft ur växterna, och myrorna skyddar dem.",
+   "Omar håller handen nära stacken. Snart luktar det surt. – Myrorna sprutar en sur vätska när de försvarar sig, förklarar Karin. Det kan göra lite ont, men det är inte farligt. I gamla träd bor hästmyror. De är mörka och större än skogsmyrorna.",
    "En varm dag på sommaren svärmar myrorna. Då kommer bevingade myror ut ur stacken. De nya drottningarna flyger iväg för att para sig och starta nya kolonier. – Termiterna i varma länder lever också i stora kolonier, säger Karin, men de är inte nära släkt med myrorna."
   ],
   "questions": [
@@ -107,7 +81,7 @@
     ],
     "correctIndex": 2,
     "explanationSv": "Vid stigen ligger en stor myrstack av barr och små pinnar.",
-    "explanationJa": "{針葉|しんよう}と{小枝|こえだ}です。"
+    "explanationJa": "アリ{塚|づか}は{針葉|しんよう}と{小|ちい}さな{枝|えだ}でできています。"
    },
    {
     "kind": "choice",
@@ -121,13 +95,13 @@
      "Drottningen gör allt arbete"
     ],
     "correctIndex": 2,
-    "explanationSv": "… några hämtar mat, några tar hand om äggen och några försvarar stacken.",
-    "explanationJa": "アリはそれぞれ{違|ちが}う{仕事|しごと}をしています。"
+    "explanationSv": "De samarbetar hela tiden, och det finns en tydlig arbetsfördelning: några hämtar mat, några tar hand om äggen och några försvarar stacken.",
+    "explanationJa": "{食|た}べ{物|もの}を{運|はこ}ぶアリ、{卵|たまご}の{世話|せわ}をするアリ、{巣|す}を{守|まも}るアリと、{役割|やくわり}が{分|わ}かれています。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
+    "focus": "detail",
     "promptSv": "Varför går myrorna i en lång rad?",
     "options": [
      "De letar efter drottningen",
@@ -136,74 +110,36 @@
      "De ska svärma"
     ],
     "correctIndex": 2,
-    "explanationSv": "De följer ett doftspår, säger Karin.",
-    "explanationJa": "においの{跡|あと}をたどっているからです。"
+    "explanationSv": "– De följer ett doftspår, säger Karin.",
+    "explanationJa": "アリはにおいの{跡|あと}をたどっています。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Myrorna skyddar bladlössen.",
+    "focus": "inference",
+    "statementSv": "Myrorna och bladlöss hjälper varandra.",
     "correct": true,
-    "explanationSv": "Bladlössen suger saft ur växterna, och myrorna skyddar dem.",
-    "explanationJa": "アリはアブラムシを{守|まも}ります。"
+    "explanationSv": "Bladlöss suger saft ur växterna, och myrorna skyddar dem.",
+    "explanationJa": "アリはアブラムシから{甘露|かんろ}をもらい、そのかわりにアブラムシを{守|まも}ります。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
+    "focus": "detail",
     "statementSv": "Hästmyrorna är mindre än skogsmyrorna.",
     "correct": false,
     "explanationSv": "De är mörka och större än skogsmyrorna.",
-    "explanationJa": "オオアリのほうがずっと{大|おお}きいです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Myror lever i kolonier med en eller flera drottningar som lägger ägg; arbetarna är honor som i regel inte lägger ägg och delar upp uppgifter som att hämta mat, sköta yngel och försvara boet.",
-    "source": "Nationalencyklopedin, ”myror”; Encyclopaedia Britannica, ”ant”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Skogsmyror (Formica rufa-gruppen) är rödbruna och svarta och bygger stackar av barr och kvistar; en stor stack kan rymma flera hundra tusen myror.",
-    "source": "SLU Artdatabanken; Nationalencyklopedin, ”skogsmyror”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Myror lägger doftspår (feromoner) som andra myror följer till födan. Många myror hämtar honungsdagg från bladlöss och skyddar dem.",
-    "source": "Encyclopaedia Britannica, ”ant”; Nationalencyklopedin, ”bladlöss”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Myror av släktet Formica sprutar myrsyra (metansyra) för att försvara sig; den luktar surt och kan svida i huden.",
-    "source": "Nationalencyklopedin, ”myrsyra”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Hästmyror (Camponotus) är Sveriges största myror och bor i träd och trä. Vid svärmningen lämnar bevingade hanar och unga drottningar boet för att para sig.",
-    "source": "Nationalencyklopedin, ”hästmyror”; SLU Artdatabanken",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Termiter lever i stora kolonier, främst i varma länder; de är inte nära släkt med myror utan med kackerlackor.",
-    "source": "Encyclopaedia Britannica, ”termite”; Nationalencyklopedin, ”termiter”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "explanationJa": "オオアリは{黒|くろ}っぽく、ヤマアリより{大|おお}きいです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om myror och andra djur som lever i kolonier.",
+  "scenarioSv": "Ni pratar om myror och andra insekter som lever tillsammans.",
   "discussionPoints": [
-   "Har du sett en myrstack? Var då?",
-   "Vad kan människor lära sig av myrornas arbetsfördelning?",
-   "Har du haft myror hemma? Vad gjorde du då?",
-   "Skulle du vilja leva i en koloni där alla har en bestämd uppgift?"
+   "Har du sett en stor myrstack? Var var det?",
+   "Vilka insekter är vanliga i Japan och i Sverige?",
+   "Vad tycker du är mest intressant med myror?",
+   "Har du haft problem med myror eller andra insekter hemma?"
   ]
  },
  "standard": 2

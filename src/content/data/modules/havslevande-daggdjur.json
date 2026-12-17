@@ -1,77 +1,24 @@
 {
  "id": "m.havslevande-daggdjur",
- "contentVersion": 7,
- "updatedAt": "2026-12-13",
- "titleSv": "Havslevande däggdjur",
- "titleJa": "{海|うみ}にすむ{哺乳類|ほにゅうるい}",
- "descriptionSv": "Lär dig om sälarna och valarna i svenska hav, hur de är anpassade till livet i vatten och vad som hotar dem i dag.",
- "descriptionJa": "スウェーデンの{海|うみ}にいるアザラシとクジラについて、{水中|すいちゅう}の{生活|せいかつ}にどう{適応|てきおう}しているか、そして{今|いま}どんなことにおびやかされているかを{学|まな}びます。",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Svamp i skogen och valar i havet",
+ "titleJa": "{森|もり}のきのこと{海|うみ}のクジラ",
+ "descriptionSv": "Lär dig berätta om en svamptur, förstå hur svampar och träd lever tillsammans och hur sporerna sprids, och prata om djur som lever i havet.",
+ "descriptionJa": "きのこ{狩|が}りについて{話|はな}し、きのこと{木|き}がどのように{一緒|いっしょ}に{生|い}きているか、{胞子|ほうし}がどう{広|ひろ}がるかを{理解|りかい}し、{海|うみ}にすむ{動物|どうぶつ}について{話|はな}せるようになります。",
  "categoryId": "R05-A03-T01",
  "tags": [
   "natur",
-  "djur",
-  "däggdjur",
-  "hav"
+  "svamp",
+  "djur"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
-  "m.gnagare-och-smadaggdjur"
+  "m.liv-i-korallrev"
  ],
  "related": [],
- "recommendedOrder": 2705,
+ "recommendedOrder": 2700.714,
  "words": [
-  {
-   "senseId": "s.säl.1",
-   "active": true
-  },
-  {
-   "senseId": "s.havslevande.1",
-   "active": true
-  },
-  {
-   "senseId": "s.dyka.1",
-   "active": true
-  },
-  {
-   "senseId": "s.simfot.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kut.1",
-   "active": false
-  },
-  {
-   "senseId": "s.gråsäl.1",
-   "active": true
-  },
-  {
-   "senseId": "s.knubbsäl.1",
-   "active": true
-  },
-  {
-   "senseId": "s.vikare.1",
-   "active": true
-  },
-  {
-   "senseId": "s.valross.1",
-   "active": false
-  },
-  {
-   "senseId": "s.val-djur.1",
-   "active": true
-  },
-  {
-   "senseId": "s.blåshål.1",
-   "active": false
-  },
-  {
-   "senseId": "s.blåval.1",
-   "active": true
-  },
-  {
-   "senseId": "s.tumlare.1",
-   "active": true
-  },
   {
    "senseId": "s.delfin.1",
    "active": true
@@ -81,132 +28,120 @@
    "active": true
   },
   {
-   "senseId": "s.späck.1",
+   "senseId": "s.sporspridning.1",
    "active": true
   },
   {
-   "senseId": "s.isbjörn.1",
+   "senseId": "s.sporavtryck.1",
    "active": true
   },
   {
-   "senseId": "s.bifångst.1",
-   "active": false
+   "senseId": "s.värdträd.1",
+   "active": true
+  },
+  {
+   "senseId": "s.utbyte.1",
+   "active": true
+  },
+  {
+   "senseId": "s.svamptur.1",
+   "active": true
+  },
+  {
+   "senseId": "s.svampstuvning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.jaktsäsong.1",
+   "active": true
+  },
+  {
+   "senseId": "s.genomskärning.1",
+   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Sälar på Västkusten",
+  "titleSv": "Svamp i skogen och valar på tv",
   "paragraphs": [
-   "Kenji och Sara åker båt för att titta på sälar på Västkusten. Båten går långsamt mellan skären, och snart ser de en grupp knubbsälar som ligger och vilar på klipporna. – Knubbsälen har ett runt huvud som liknar en hunds, säger guiden Per.",
-   "En av sälarna glider ner i vattnet och dyker. Den använder sina simfötter för att simma. – Sälar kan vara under vattnet i många minuter, berättar Per. Ett tjockt lager späck håller dem varma i det kalla havet.",
-   "I Sverige finns tre arter av sälar. Gråsälen är störst och lever främst i Östersjön. Vikaren är minst och lever på isen i Bottenviken, där den föder sin kut i snön. – För femtio år sedan fanns det mycket få sälar i Östersjön, säger Per. Men i dag har gråsälarna blivit många igen.",
-   "Sara frågar om det finns valar i Sverige. – Ja, tumlaren, säger Per. Den är en liten val och den enda som lever i svenska hav hela året. I Östersjön finns bara några hundra tumlare kvar. Många dör som bifångst i fiskarnas nät.",
-   "På vägen hem pratar de om andra havslevande däggdjur: delfinen, späckhuggaren och blåvalen, världens största djur. Alla valar andas luft genom ett eller två blåshål ovanpå huvudet. – Och isbjörnen och valrossen då? frågar Kenji. – De lever i Arktis, långt härifrån, svarar Per."
+   "En lördag i september gör Sara och Kenji en svamptur i skogen utanför staden. Det är jaktsäsong, så båda har jackor med stark orange färg. – Då ser jägarna att vi är människor och inte djur, säger Sara.",
+   "Under en stor björk hittar de flera gula svampar. – Björken är svampens värdträd, förklarar Sara. Svampen och trädet hjälper varandra. Det sker ett utbyte: trädet ger svampen socker, och svampen ger trädet vatten och näring från marken.",
+   "Hemma lägger Kenji en svamphatt på ett vitt papper. Nästa morgon har det blivit ett brunt sporavtryck. – Ungefär så går sporspridningen till i naturen också, säger Sara. Sporerna faller ner, och vinden tar dem till nya platser. I en svampbok tittar de på en bild av svampen i genomskärning, så att de ser hur den ser ut inuti.",
+   "Till middag lagar de svampstuvning och äter den på rostat bröd. Kenji tycker att det är det godaste han har ätit på länge.",
+   "På kvällen tittar de på ett program om livet i havet. De ser delfiner som hoppar ur vattnet och en grupp späckhuggare som jagar fisk tillsammans. – I morgon vill jag se havet i stället för skogen, skrattar Kenji."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vilka sälar ser Kenji och Sara på klipporna?",
+    "promptSv": "Varför har Sara och Kenji orange jackor?",
     "options": [
-     "Gråsälar",
-     "Vikare",
-     "Valrossar",
-     "Knubbsälar"
+     "Det regnar",
+     "Det är kallt i skogen",
+     "De vill synas på foton",
+     "Det är jaktsäsong"
     ],
     "correctIndex": 3,
-    "explanationSv": "… snart ser de en grupp knubbsälar som ligger och vilar på klipporna.",
-    "explanationJa": "ゼニガタアザラシを{見|み}ました。"
+    "explanationSv": "Det är jaktsäsong, så båda har jackor med stark orange färg.",
+    "explanationJa": "{狩猟|しゅりょう}シーズンなので、{二人|ふたり}とも{目立|めだ}つオレンジ{色|いろ}の{上着|うわぎ}を{着|き}ています。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Vad håller sälarna varma i det kalla havet?",
+    "focus": "usage",
+    "promptSv": "Vad betyder utbyte i texten?",
     "options": [
-     "Deras långa simfötter",
-     "Ett tjockt lager späck",
-     "Det varma vattnet",
-     "Solen på klipporna"
+     "Kenji och Sara byter jackor",
+     "Svampen tar allt från trädet",
+     "Trädet och svampen ger varandra något",
+     "De köper svamp i en affär"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Ett tjockt lager späck håller dem varma i det kalla havet.",
-    "explanationJa": "{厚|あつ}い{脂肪|しぼう}の{層|そう}のおかげです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "detail",
-    "promptSv": "Var föder vikaren sin kut?",
-    "options": [
-     "På klipporna",
-     "I vattnet",
-     "På stranden i södra Sverige",
-     "I snön på isen"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Vikaren … föder sin kut i snön.",
-    "explanationJa": "{氷|こおり}の{上|うえ}の{雪|ゆき}の{中|なか}で{産|う}みます。"
+    "correctIndex": 2,
+    "explanationSv": "Det sker ett utbyte: trädet ger svampen socker, och svampen ger trädet vatten och näring från marken.",
+    "explanationJa": "{木|き}はきのこに{糖|とう}を、きのこは{木|き}に{水|みず}と{栄養|えいよう}をあげます。お{互|たが}いに{与|あた}え{合|あ}うのが utbyte です。"
    },
    {
     "kind": "truefalse",
-    "id": "q4",
+    "id": "q3",
     "focus": "detail",
-    "statementSv": "Tumlaren är den enda val som lever i svenska hav hela året.",
-    "correct": true,
-    "explanationSv": "Den är en liten val och den enda som lever i svenska hav hela året.",
-    "explanationJa": "{一年中|いちねんじゅう}いるクジラはネズミイルカだけです。"
+    "statementSv": "Sporavtrycket på papperet är vitt.",
+    "correct": false,
+    "explanationSv": "Nästa morgon har det blivit ett brunt sporavtryck.",
+    "explanationJa": "{胞子紋|ほうしもん}は{茶色|ちゃいろ}です。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "inference",
+    "promptSv": "Vad vill Kenji göra nästa dag?",
+    "options": [
+     "Gå på en ny svamptur",
+     "Laga svampstuvning igen",
+     "Åka till havet",
+     "Läsa svampboken"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "– I morgon vill jag se havet i stället för skogen, skrattar Kenji.",
+    "explanationJa": "ケンジは{明日|あした}、{森|もり}ではなく{海|うみ}を{見|み}たいと{言|い}っています。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Det fanns fler sälar i Östersjön för femtio år sedan än i dag.",
-    "correct": false,
-    "explanationSv": "För femtio år sedan fanns det mycket få sälar … i dag har gråsälarna blivit många igen.",
-    "explanationJa": "{今|いま}のほうが{多|おお}いです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "I Sverige finns tre sälarter: gråsäl (störst, främst i Östersjön), knubbsäl (främst på Västkusten och i södra Kalmarsund) och vikare (minst, i Sverige främst i Bottenviken). Vikaren föder sin unge i en lya i snön på isen.",
-    "source": "Naturvårdsverket, ”Sälar”; SLU Artdatabanken, ”Vikare”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "På 1970-talet fanns mycket få sälar i Östersjön på grund av jakt och miljögifter som PCB och DDT. Sedan dess har gråsälen ökat kraftigt.",
-    "source": "Naturvårdsverket, ”Sälar”; Naturhistoriska riksmuseet, ”Sälar”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Tumlaren är den enda valart som lever i svenska vatten hela året. Tumlarna i egentliga Östersjön är några hundra och klassas som akut hotade. Bifångst i fiskenät är det största hotet.",
-    "source": "SLU Artdatabanken, ”Tumlare”; Havs- och vattenmyndigheten, ”Tumlare”",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Blåvalen är det största kända djuret och kan bli omkring 30 meter lång. Tandvalar har ett blåshål och bardvalar två. Späckhuggaren är den största arten i delfinfamiljen.",
-    "source": "Nationalencyklopedin, ”blåval”, ”valar”, ”späckhuggare”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Sälar kan dyka i många minuter, och ett tjockt späcklager isolerar valar och sälar mot kylan.",
-    "source": "Nationalencyklopedin, ”sälar”, ”späck”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "statementSv": "Kenji tyckte om maten.",
+    "correct": true,
+    "explanationSv": "Kenji tycker att det är det godaste han har ätit på länge.",
+    "explanationJa": "ケンジは、{久|ひさ}しぶりにいちばんおいしいものを{食|た}べたと{思|おも}っています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om havslevande däggdjur och om livet i havet.",
+  "scenarioSv": "Ni pratar om att plocka svamp och om djur i skogen och havet.",
   "discussionPoints": [
-   "Har du sett en säl, en val eller en delfin i verkligheten?",
-   "Vilka havslevande däggdjur finns nära ditt hemland?",
-   "Vad kan man göra för att minska bifångst?",
-   "Tycker du att man ska få jaga sälar och valar?"
+   "Har du plockat svamp någon gång? Var och med vem?",
+   "Vilken svamprätt tycker du bäst om?",
+   "Har du sett delfiner eller valar i verkligheten?",
+   "Vad ska man tänka på i skogen när det är jaktsäsong?"
   ]
  },
  "standard": 2

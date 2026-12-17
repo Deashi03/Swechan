@@ -1,24 +1,43 @@
 {
  "id": "m.svetsning",
- "contentVersion": 4,
- "updatedAt": "2026-12-03",
- "titleSv": "Svetsning",
- "titleJa": "{溶接|ようせつ}",
- "descriptionSv": "Hur man talar om svetsning i utbildning och arbete: vad som händer när metall svetsas, vad utrustningen heter, hur svetsaren skyddar sig och vad som skiljer svetsning från lödning.",
- "descriptionJa": "{職業訓練|しょくぎょうくんれん}や{仕事|しごと}の{場面|ばめん}で{溶接|ようせつ}について{話|はな}す{方法|ほうほう}を{学|まな}びます。{金属|きんぞく}を{溶接|ようせつ}するときに{何|なに}が{起|お}こるか、{機材|きざい}の{名前|なまえ}、{溶接工|ようせつこう}の{身|み}の{守|まも}り{方|かた}、そして{溶接|ようせつ}とはんだ{付|づ}けの{違|ちが}いを{学|まな}びます。",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Att svetsa och polera metall",
+ "titleJa": "{金属|きんぞく}の{溶接|ようせつ}と{研磨|けんま}",
+ "descriptionSv": "Lär dig förklara hur man svetsar ihop metall med el, hur man skyddar sig och hur man gör en svetsad yta slät och blank.",
+ "descriptionJa": "{電気|でんき}で{金属|きんぞく}を{溶接|ようせつ}する{方法|ほうほう}、{身|み}を{守|まも}る{方法|ほうほう}、そして{溶接|ようせつ}した{表面|ひょうめん}をなめらかでぴかぴかにする{方法|ほうほう}を{説明|せつめい}できるようになります。",
  "categoryId": "R07-A04-T02",
  "tags": [
-  "verkstad",
-  "metall",
-  "arbete"
+  "verktyg",
+  "metall"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
   "m.slipning-och-polering"
  ],
  "related": [],
- "recommendedOrder": 4026,
+ "recommendedOrder": 4010.6086,
  "words": [
+  {
+   "senseId": "s.gnista.3",
+   "active": true
+  },
+  {
+   "senseId": "s.stålull.1",
+   "active": true
+  },
+  {
+   "senseId": "s.polera.1",
+   "active": true
+  },
+  {
+   "senseId": "s.polermedel.1",
+   "active": true
+  },
+  {
+   "senseId": "s.blank.1",
+   "active": true
+  },
   {
    "senseId": "s.svetsa.1",
    "active": true
@@ -32,160 +51,96 @@
    "active": true
   },
   {
-   "senseId": "s.plåt.1",
-   "active": true
-  },
-  {
    "senseId": "s.elektrod.1",
    "active": true
   },
   {
    "senseId": "s.ljusbåge.1",
    "active": true
-  },
-  {
-   "senseId": "s.smälta.1",
-   "active": true
-  },
-  {
-   "senseId": "s.blända.1",
-   "active": true
-  },
-  {
-   "senseId": "s.svetshjälm.1",
-   "active": true
-  },
-  {
-   "senseId": "s.svetstråd.1",
-   "active": true
-  },
-  {
-   "senseId": "s.skyddsgas.1",
-   "active": false
-  },
-  {
-   "senseId": "s.svetsrök.1",
-   "active": true
-  },
-  {
-   "senseId": "s.svetsfog.1",
-   "active": true
-  },
-  {
-   "senseId": "s.löda.1",
-   "active": true
-  },
-  {
-   "senseId": "s.skärbrännare.1",
-   "active": false
-  },
-  {
-   "senseId": "s.certifikat.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Ali lär sig svetsa",
+  "titleSv": "Från svetsfog till blank yta",
   "paragraphs": [
-   "Ali läser till svetsare på vuxenutbildningen i Luleå. I svetshallen står tio svetsaggregat på rad, och det luktar metall. Läraren Per visar hur man svetsar ihop två bitar plåt.",
-   "– När man svetsar smälter man ihop metallen, säger Per. Mellan elektroden och plåten bildas en ljusbåge som är flera tusen grader varm. Ljuset är så starkt att det bländar, och därför har alla svetshjälm.",
-   "Ali svetsar med svetstråd som kommer ut ur ett handtag som han håller i. En skyddsgas strömmar ut runt ljusbågen och skyddar den smälta metallen mot luften. Svetsröken sugs bort av en fläkt ovanför bordet.",
-   "Efter en stund lyfter Ali hjälmen och tittar på svetsfogen. Den är jämn och fin. – Bra, säger Per. Han förklarar att svetsa inte är samma sak som att löda. När man löder smälter bara en mjuk metall, inte metalldelarna.",
-   "Nästa vecka ska Ali lära sig att skära tjock stålplåt med en skärbrännare. I vår gör han ett prov för att få ett certifikat. Med certifikatet vill han söka jobb inom stålindustrin i Norrbotten."
+   "Att svetsa betyder att man sätter ihop två bitar metall genom att smälta dem med mycket stark värme. När metallen svalnar har bitarna blivit en enda. Man svetsar nästan överallt där man arbetar med metall: på varv, i bilfabriker och när man bygger broar och räcken. I många fabriker svetsar robotar, men det behövs fortfarande många svetsare.",
+   "Den vanligaste metoden använder el. Strömmen kommer från ett svetsaggregat, en maskin där man ställer in hur stark strömmen ska vara. Strömmen går genom en elektrod, en stav eller tråd av metall, till de bitar som ska svetsas ihop. Mellan elektroden och metallen bildas en ljusbåge, ett mycket starkt och varmt ljus som smälter metallen på några sekunder.",
+   "Det kan vara farligt att svetsa. Ljusbågen ger ljus som skadar ögonen, så svetsaren måste alltid ha en hjälm med mörkt glas. Det sprutar också gnistor, som kan sätta eld på kläder och saker som brinner lätt. Därför har man kläder som tål värme och håller arbetsplatsen fri från papper och trä.",
+   "När man har svetsat är ytan ofta ojämn och mörk. Först slipar man bort det värsta. Sedan kan man använda stålull, en liten boll av mycket tunna ståltrådar, för att ta bort rost och smuts.",
+   "Ska ytan bli riktigt fin måste man polera den. Man gnider polermedel, en kräm med mycket fina korn, på ytan med en trasa eller en maskin. Kornen tar bort små repor, och till slut blir metallen blank och speglar ljuset."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Var läser Ali till svetsare?",
+    "promptSv": "Var bildas ljusbågen?",
     "options": [
-     "På universitetet i Uppsala",
-     "På en fabrik i Göteborg",
-     "På gymnasiet i Kiruna",
-     "På vuxenutbildningen i Luleå"
+     "Mellan elektroden och metallen",
+     "Inne i svetsaggregatet",
+     "I svetsarens hjälm",
+     "I polermedlet"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Ali läser till svetsare på vuxenutbildningen i Luleå.",
-    "explanationJa": "ルーレオの{成人教育|せいじんきょういく}で{学|まな}んでいます。"
+    "correctIndex": 0,
+    "explanationSv": "Mellan elektroden och metallen bildas en ljusbåge, ett mycket starkt och varmt ljus som smälter metallen på några sekunder.",
+    "explanationJa": "アークは{溶接棒|ようせつぼう}と{金属|きんぞく}の{間|あいだ}にでき、{数秒|すうびょう}で{金属|きんぞく}を{溶|と}かします。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför har alla svetshjälm?",
-    "options": [
-     "Det är kallt i svetshallen",
-     "Ljuset från ljusbågen är så starkt att det bländar",
-     "Läraren tycker att det ser bra ut",
-     "Svetsröken luktar illa"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Ljuset är så starkt att det bländar, och därför har alla svetshjälm.",
-    "explanationJa": "アークの{光|ひかり}がまぶしすぎるからです。"
+    "focus": "detail",
+    "statementSv": "Svetsaren behöver inte skydda ögonen.",
+    "correct": false,
+    "explanationSv": "Ljusbågen ger ljus som skadar ögonen, så svetsaren måste alltid ha en hjälm med mörkt glas.",
+    "explanationJa": "アークの{光|ひかり}は{目|め}を{傷|いた}めるので、{溶接工|ようせつこう}はいつも{暗|くら}いガラスのついたヘルメットをかぶります。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad gör skyddsgasen?",
+    "promptSv": "Vilket ord passar? Han … bilen tills den glänste.",
     "options": [
-     "Den kyler ner svetsaren",
-     "Den skyddar den smälta metallen mot luften",
-     "Den gör ljuset starkare",
-     "Den suger bort röken"
+     "svetsade",
+     "tippade",
+     "polerade",
+     "murade"
     ],
-    "correctIndex": 1,
-    "explanationSv": "En skyddsgas strömmar ut runt ljusbågen och skyddar den smälta metallen mot luften.",
-    "explanationJa": "{溶|と}けた{金属|きんぞく}を{空気|くうき}から{守|まも}ります。"
+    "correctIndex": 2,
+    "explanationSv": "Ska ytan bli riktigt fin måste man polera den.",
+    "explanationJa": "「polera」は、つやが{出|で}るまで{表面|ひょうめん}をこすることです。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "När man löder smälter metalldelarna.",
-    "correct": false,
-    "explanationSv": "När man löder smälter bara en mjuk metall, inte metalldelarna.",
-    "explanationJa": "はんだ{付|づ}けで{溶|と}けるのは、はんだだけです。"
+    "focus": "inference",
+    "statementSv": "Gnistorna som sprutar när man svetsar kan orsaka en brand.",
+    "correct": true,
+    "explanationSv": "Det sprutar också gnistor, som kan sätta eld på kläder och saker som brinner lätt.",
+    "explanationJa": "{溶接|ようせつ}の{火花|ひばな}は、{服|ふく}や{燃|も}えやすいものに{火|ひ}をつけることがあります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Ali behöver ett certifikat för att söka det jobb han vill ha.",
-    "correct": true,
-    "explanationSv": "Med certifikatet vill han söka jobb inom stålindustrin i Norrbotten.",
-    "explanationJa": "{資格証明書|しかくしょうめいしょ}を{取|と}ってから、{鉄鋼業|てっこうぎょう}の{仕事|しごと}に{応募|おうぼ}したいと{思|おも}っています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Ljusbågen vid elsvetsning är flera tusen grader varm och ger ultraviolett strålning som kan skada ögon och hud.",
-    "source": "Arbetsmiljöverket, sidan om svetsning",
-    "checked": "2026-11-22",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Vid lödning smälter bara lodet och inte de metalldelar som fogas ihop, medan metallen själv smälter vid svetsning.",
-    "source": "Nationalencyklopedin, uppslagen ”lödning” och ”svetsning”",
-    "checked": "2026-11-22",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Svetsare kan pröva sin kompetens och få ett certifikat enligt standarden SS-EN ISO 9606.",
-    "source": "Svenska institutet för standarder (SIS), SS-EN ISO 9606-1",
-    "checked": "2026-11-22",
-    "recheck": "årligen"
+    "promptSv": "Varför använder man polermedel för att få en blank yta?",
+    "options": [
+     "Det gör metallen varmare",
+     "Det sätter ihop bitarna",
+     "Det tar bort små repor",
+     "Det leder ström"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Kornen tar bort små repor, och till slut blir metallen blank och speglar ljuset.",
+    "explanationJa": "つや{出|だ}し{剤|ざい}の{細|こま}かい{粒|つぶ}が{小|ちい}さな{傷|きず}を{取|と}り{除|のぞ}くので、{金属|きんぞく}がぴかぴかになります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om svetsning och om yrken inom industrin.",
+  "scenarioSv": "Ni pratar om att arbeta med metall och med händerna.",
   "discussionPoints": [
-   "Har du sett någon svetsa? Var var det?",
+   "Har du sett någon svetsa? Var?",
+   "Vilka saker av metall har du hemma som har svetsats?",
    "Skulle du vilja arbeta som svetsare? Varför eller varför inte?",
-   "Vilka industrier är viktiga i ditt hemland eller i din region?",
-   "Vad tror du är viktigast för säkerheten när man svetsar?"
+   "Vad polerar du hemma, och hur gör du det?"
   ]
  },
  "standard": 2

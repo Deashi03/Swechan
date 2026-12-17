@@ -1,26 +1,29 @@
 {
  "id": "m.lyftkraft-och-vingprofiler",
- "contentVersion": 7,
- "updatedAt": "2026-12-13",
- "titleSv": "Lyftkraft och vingprofiler",
- "titleJa": "{揚力|ようりょく}と{翼型|よくがた}",
- "descriptionSv": "Du lär dig förklara på svenska varför ett flygplan kan hålla sig uppe i luften, hur vingens form och vinkel påverkar flygningen och vad piloten gör med vingens rörliga delar.",
- "descriptionJa": "{飛行機|ひこうき}がなぜ{空|そら}に{浮|う}いていられるのか、{翼|つばさ}の{形|かたち}と{角度|かくど}が{飛行|ひこう}にどう{影響|えいきょう}するのか、パイロットが{翼|つばさ}の{動|うご}く{部分|ぶぶん}で{何|なに}をするのかを、スウェーデン{語|ご}で{説明|せつめい}できるようになります。",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Varför kan ett flygplan flyga?",
+ "titleJa": "{飛行機|ひこうき}はなぜ{飛|と}べるのか",
+ "descriptionSv": "Lär dig förklara hur vingens form ger lyftkraft och hur piloten styr planet med vingens rörliga delar.",
+ "descriptionJa": "{翼|つばさ}の{形|かたち}がどのように{揚力|ようりょく}を{生|う}むか、そしてパイロットが{翼|つばさ}の{動|うご}く{部分|ぶぶん}で{飛行機|ひこうき}をどう{操縦|そうじゅう}するかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A06-T04",
  "tags": [
-  "flyg",
   "teknik",
-  "fysik"
+  "transport"
  ],
  "level": "B2",
  "prerequisites": [
   "m.flygplanets-delar"
  ],
  "related": [],
- "recommendedOrder": 4242,
+ "recommendedOrder": 4210.630300000001,
  "words": [
   {
-   "senseId": "s.luftström.1",
+   "senseId": "s.hangar.1",
+   "active": true
+  },
+  {
+   "senseId": "s.flygtekniker.1",
    "active": true
   },
   {
@@ -29,14 +32,6 @@
   },
   {
    "senseId": "s.lyftkraft.1",
-   "active": true
-  },
-  {
-   "senseId": "s.tyngdkraft.1",
-   "active": false
-  },
-  {
-   "senseId": "s.luftmotstånd.1",
    "active": true
   },
   {
@@ -49,11 +44,11 @@
   },
   {
    "senseId": "s.anfallsvinkel.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.överstegring.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.klaff.3",
@@ -61,129 +56,91 @@
   },
   {
    "senseId": "s.skevroder.1",
-   "active": false
-  },
-  {
-   "senseId": "s.lyfta.2",
-   "active": true
-  },
-  {
-   "senseId": "s.stiga.2",
-   "active": true
-  },
-  {
-   "senseId": "s.glidflyga.1",
-   "active": true
-  },
-  {
-   "senseId": "s.segelflygplan.1",
-   "active": true
-  },
-  {
-   "senseId": "s.motvind.1",
-   "active": true
-  },
-  {
-   "senseId": "s.medvind.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "En lördag med segelflygplan",
+  "titleSv": "Varför kan ett flygplan flyga?",
   "paragraphs": [
-   "Yuki arbetar på ett kontor i Göteborg. En lördag i juni följer hon med sin kollega Lars till hans klubb för segelflygplan utanför stan.",
-   "Lars visar ett segelflygplan. Vingarna är mycket långa och smala, och flygkroppen är strömlinjeformad, så att luftmotståndet blir litet. – Titta på vingprofilen, säger Lars. Vingen är rund fram, tunn bak och mer böjd på ovansidan.",
-   "– När luften strömmar förbi vingen blir det ett undertryck ovanför den, förklarar Lars. Då får vingen lyftkraft, som håller planet uppe mot tyngdkraften. Men om anfallsvinkeln blir för stor släpper luftströmmen från vingen. Det kallas överstegring, och då sjunker planet.",
-   "Ett litet motorplan drar upp dem i luften. De lyfter i motvind, för då räcker en kortare sträcka. På 600 meters höjd släpper Lars linan, och sedan glidflyger de nästan tyst över fälten. Med skevrodren lutar Lars planet och svänger. Varm luft från marken får dem att stiga igen.",
-   "Före landningen fäller Lars ut klaffarna, så att planet kan flyga långsamt. Han landar mjukt på gräset. – I medvind hade vi rullat mycket längre, säger han. Yuki ler. Hon vill gärna komma tillbaka."
+   "I en hangar vid flygplatsen står ett litet plan som ska kontrolleras. Sara är flygtekniker och har en ny praktikant, Hiro. Han undrar hur något så tungt kan hålla sig uppe i luften.",
+   "Sara visar honom en ritning av vingen sedd från sidan. Vingprofilen är rund fram, tunn bak och mer böjd på ovansidan. När luften strömmar förbi går den fortare över vingen, och där uppstår ett undertryck. Trycket under vingen är högre, och skillnaden blir en lyftkraft som trycker vingen uppåt. Resten av planet är strömlinjeformat, så att luftmotståndet blir så litet som möjligt.",
+   "Lyftkraften beror också på anfallsvinkeln, alltså hur mycket vingen lutar mot luften. Om piloten höjer nosen lite, ökar lyftkraften. Men det finns en gräns. Blir vinkeln för stor slutar luften att följa vingens ovansida, och planet råkar ut för en överstegring. Då försvinner nästan all lyftkraft, och piloten måste sänka nosen direkt.",
+   "Sedan pekar Sara på de rörliga delarna. Längst bak, nära flygkroppen, sitter klaffarna. Vid start och landning fälls de ut, så att planet kan flyga långsamt utan att sjunka. Längre ut på vingarna sitter skevrodren. De rör sig åt olika håll på de två vingarna och får planet att luta och svänga.",
+   "Till sist får Hiro hjälpa till att kontrollera att alla delar rör sig fritt. Ett fel här kan bli farligt, och därför skriver Sara upp varje kontroll i planets journal."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Varför är flygkroppen strömlinjeformad?",
+    "promptSv": "Var uppstår undertrycket?",
     "options": [
-     "För att planet ska bli tyngre",
-     "För att det ska få plats fler personer",
-     "För att luftmotståndet ska bli litet",
-     "För att planet ska synas bättre"
+     "Ovanför vingen",
+     "Under vingen",
+     "I flygkroppen",
+     "Bakom klaffarna"
     ],
-    "correctIndex": 2,
-    "explanationSv": "… flygkroppen är strömlinjeformad, så att luftmotståndet blir litet.",
-    "explanationJa": "{空気抵抗|くうきていこう}を{小|ちい}さくするためです。"
+    "correctIndex": 0,
+    "explanationSv": "När luften strömmar förbi går den fortare över vingen, och där uppstår ett undertryck.",
+    "explanationJa": "{空気|くうき}が{流|なが}れるとき、{翼|つばさ}の{上|うえ}では{速|はや}くなり、そこに{負圧|ふあつ}が{生|う}まれます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Vad händer om anfallsvinkeln blir för stor?",
-    "options": [
-     "Planet flyger fortare",
-     "Vingen förlorar lyftkraften och planet sjunker",
-     "Klaffarna fälls ut av sig själva",
-     "Luftmotståndet försvinner"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Men om anfallsvinkeln blir för stor släpper luftströmmen från vingen. Det kallas överstegring, och då sjunker planet.",
-    "explanationJa": "{翼|つばさ}が{揚力|ようりょく}を{失|うしな}い、{飛行機|ひこうき}は{下|さ}がっていきます。"
+    "focus": "detail",
+    "statementSv": "Skevrodren går åt samma håll på båda vingarna.",
+    "correct": false,
+    "explanationSv": "De rör sig åt olika håll på de två vingarna och får planet att luta och svänga.",
+    "explanationJa": "{補助翼|ほじょよく}は{左右|さゆう}の{翼|つばさ}で{反対|はんたい}の{方向|ほうこう}に{動|うご}き、{飛行機|ひこうき}を{傾|かたむ}けて{曲|ま}がらせます。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför lyfter de i motvind?",
+    "focus": "usage",
+    "promptSv": "Vad kallas det när vingen plötsligt förlorar sin lyftkraft?",
     "options": [
-     "Då räcker en kortare sträcka",
-     "Då blir det varmare",
-     "Då behövs ingen lina",
-     "Då blir det tystare"
+     "Överstegring",
+     "Anfallsvinkel",
+     "Undertryck",
+     "Vingprofil"
     ],
     "correctIndex": 0,
-    "explanationSv": "De lyfter i motvind, för då räcker en kortare sträcka.",
-    "explanationJa": "{向|む}かい{風|かぜ}だと{短|みじか}い{距離|きょり}で{離陸|りりく}できるからです。"
+    "explanationSv": "Blir vinkeln för stor slutar luften att följa vingens ovansida, och planet råkar ut för en överstegring.",
+    "explanationJa": "{角度|かくど}が{大|おお}きくなりすぎると、{空気|くうき}が{翼|つばさ}の{上面|じょうめん}に{沿|そ}わなくなり、{飛行機|ひこうき}は{失速|しっそく}します。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Lars använder skevrodren när han svänger.",
-    "correct": true,
-    "explanationSv": "Med skevrodren lutar Lars planet och svänger.",
-    "explanationJa": "ラーシュは{補助翼|ほじょよく}で{飛行機|ひこうき}を{傾|かたむ}けて{曲|ま}がります。"
+    "focus": "inference",
+    "promptSv": "Varför fäller piloten ut klaffarna vid landning?",
+    "options": [
+     "Planet flyger långsamt och behöver mer lyftkraft",
+     "Planet ska svänga snabbare",
+     "Luftmotståndet ska bli mindre",
+     "Motorerna behöver mer luft"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Vid start och landning fälls de ut, så att planet kan flyga långsamt utan att sjunka.",
+    "explanationJa": "{離着陸|りちゃくりく}のときにはフラップを{出|だ}して、{飛行機|ひこうき}が{高度|こうど}を{下|さ}げずにゆっくり{飛|と}べるようにします。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Yuki tyckte inte om flygturen.",
-    "correct": false,
-    "explanationSv": "Yuki ler. Hon vill gärna komma tillbaka.",
-    "explanationJa": "ユキはほほえんで、また{来|き}たいと{思|おも}っています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Ovanför en vinge blir lufttrycket lägre än under den, och skillnaden ger vingen lyftkraft.",
-    "source": "Nationalencyklopedin, uppslaget ”lyftkraft”",
-    "checked": "2026-11-23",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Om anfallsvinkeln blir för stor släpper luftströmmen från vingens ovansida och lyftkraften minskar kraftigt (överstegring).",
-    "source": "Nationalencyklopedin, uppslaget ”överstegring”",
-    "checked": "2026-11-23",
-    "recheck": "aldrig"
+    "statementSv": "En lite större anfallsvinkel kan ge planet mer lyftkraft.",
+    "correct": true,
+    "explanationSv": "Om piloten höjer nosen lite, ökar lyftkraften.",
+    "explanationJa": "パイロットが{機首|きしゅ}を{少|すこ}し{上|あ}げると、{揚力|ようりょく}が{大|おお}きくなります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om varför flygplan kan flyga och om att flyga utan motor.",
+  "scenarioSv": "Ni sitter bredvid varandra på ett flygplan som snart ska landa, och du ser klaffarna glida ut.",
   "discussionPoints": [
-   "Kan du med egna ord förklara varför ett flygplan inte faller ner?",
-   "Skulle du våga flyga segelflygplan? Varför eller varför inte?",
-   "Har du någon gång cyklat eller gått i stark motvind? Hur kändes det?",
-   "Vilka saker i vardagen är strömlinjeformade, och varför?"
+   "Vet du varför vingen ändrar form just nu?",
+   "Är du nervös när du flyger, eller tycker du om det?",
+   "Har du någon gång funderat på hur ett flygplan kan hålla sig i luften?",
+   "Skulle du vilja lära dig att flyga ett litet plan?"
   ]
  },
  "standard": 2

@@ -1,22 +1,23 @@
 {
  "id": "m.hotellrum-och-reception",
- "contentVersion": 3,
- "updatedAt": "2026-12-03",
+ "contentVersion": 4,
+ "updatedAt": "2026-12-17",
  "titleSv": "Hotellrum och reception",
  "titleJa": "ホテルの{部屋|へや}とフロント",
- "descriptionSv": "Lär dig boka ett hotellrum som passar dig, prata med receptionen och förstå vad som finns i rummet.",
- "descriptionJa": "{自分|じぶん}に{合|あ}ったホテルの{部屋|へや}を{予約|よやく}し、フロントで{話|はな}し、{部屋|へや}に{何|なに}があるかが{分|わ}かるようになります。",
+ "descriptionSv": "Lär dig fråga efter ett ledigt rum, välja rätt slags hotellrum och be receptionen om hjälp när något inte fungerar.",
+ "descriptionJa": "{空室|くうしつ}を{尋|たず}ね、{合|あ}う{種類|しゅるい}のホテルの{部屋|へや}を{選|えら}んで、{何|なに}かがうまくいかないときにフロントに{助|たす}けを{頼|たの}めるようになります。",
  "categoryId": "R01-A06-T06",
  "tags": [
+  "vardag",
   "resor",
   "hotell"
  ],
  "level": "A2",
  "prerequisites": [
-  "m.ombord-pa-flyget"
+  "m.vinterresa-med-laddhybrid"
  ],
  "related": [],
- "recommendedOrder": 656,
+ "recommendedOrder": 600.6158,
  "words": [
   {
    "senseId": "s.hotellrum.1",
@@ -57,111 +58,90 @@
   {
    "senseId": "s.extrasäng.1",
    "active": true
-  },
-  {
-   "senseId": "s.minibar.1",
-   "active": true
-  },
-  {
-   "senseId": "s.rumsservice.1",
-   "active": true
-  },
-  {
-   "senseId": "s.stör-ej.1",
-   "active": true
-  },
-  {
-   "senseId": "s.havsutsikt.1",
-   "active": true
-  },
-  {
-   "senseId": "s.vandrarhem.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "En helg i Visby",
+  "titleSv": "En natt på hotell i Göteborg",
   "paragraphs": [
-   "Jonas och hans syster ska till Visby på helgen. Det första hotellet har inga lediga rum, men det andra har.",
-   "De vill inte dela säng, så de bokar ett tvåbäddsrum, inte ett dubbelrum. Två enkelrum blir för dyrt. En svit finns också, men den kostar 5 000 kronor natten. Ett vandrarhem är billigare, men där får man ofta dela rum med andra.",
-   "I receptionen får de två nyckelkort av en trevlig receptionist. Hotellrummet ligger på tredje våningen och har havsutsikt.",
-   "I rummet finns en minibar. – Rör den inte, den är dyr! säger Jonass syster.",
-   "På kvällen är de trötta och beställer pizza via rumsservice. Nästa morgon hänger de ”Stör ej” på dörren och sover länge.",
-   "Jonass syster tycker att rummet var för litet. – Nästa gång tar vi med mamma, och då behöver vi en extrasäng, säger hon och skrattar."
+   "Per och Lisa ska på en konsert i Göteborg med sin dotter Elsa, som är sju år. De har inte bokat något hotell, så de går in på ett hotell nära stationen.",
+   "– Hej! Har ni några lediga rum i natt? frågar Per i receptionen. Receptionisten tittar i datorn. – Vi har ett enkelrum och ett tvåbäddsrum kvar, säger hon. Alla dubbelrum är tyvärr bokade. Sedan har vi förstås sviten, men den är ganska dyr.",
+   "Per och Lisa skrattar. – Nej, sviten behöver vi inte, säger Lisa. Vi tar tvåbäddsrummet. Kan vi få en extrasäng till vår dotter? – Självklart, säger receptionisten. Jag ber någon ställa in den i rummet.",
+   "Hon ger dem två nyckelkort. Hotellrummet ligger på femte våningen. När Elsa försöker öppna dörren händer ingenting. Nyckelkortet fungerar inte.",
+   "Per går ner till receptionen igen. – Förlåt, säger receptionisten och gör i ordning ett nytt kort. Nu går dörren upp. Elsa springer in och hoppar på extrasängen. – Det här är bästa rummet i hela världen! säger hon."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför bor de inte på det första hotellet?",
+    "focus": "detail",
+    "promptSv": "Vilka rum har hotellet kvar?",
     "options": [
-     "Det är för dyrt",
-     "Det har inga lediga rum",
-     "Det är stängt",
-     "Det är långt bort"
+     "Bara dubbelrum",
+     "Bara sviten",
+     "Inga rum alls",
+     "Ett enkelrum, ett tvåbäddsrum och sviten"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Det första hotellet har inga lediga rum.",
-    "explanationJa": "{空室|くうしつ}がないからです。"
+    "correctIndex": 3,
+    "explanationSv": "– Vi har ett enkelrum och ett tvåbäddsrum kvar, säger hon.",
+    "explanationJa": "ホテルにはシングルルームとツインルーム、それにスイートルームが{残|のこ}っています。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vilket rum bokar de?",
+    "focus": "inference",
+    "promptSv": "Varför tar Per och Lisa inte sviten?",
     "options": [
-     "Ett dubbelrum",
-     "En svit",
-     "Ett tvåbäddsrum",
-     "Ett enkelrum"
+     "Den är redan bokad.",
+     "Den har ingen säng för Elsa.",
+     "Den är för dyr och de behöver den inte.",
+     "Den ligger för högt upp."
     ],
     "correctIndex": 2,
-    "explanationSv": "… så de bokar ett tvåbäddsrum.",
-    "explanationJa": "ツインルームです。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q3",
-    "focus": "detail",
-    "statementSv": "Rummet har havsutsikt.",
-    "correct": true,
-    "explanationSv": "Hotellrummet … har havsutsikt.",
-    "explanationJa": "あります。"
+    "explanationSv": "Sedan har vi förstås sviten, men den är ganska dyr.",
+    "explanationJa": "スイートルームは{高|たか}く、{家族|かぞく}には{必要|ひつよう}ないからです。"
    },
    {
     "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Varför ber Lisa om en extrasäng?",
+    "options": [
+     "Sängarna är för små.",
+     "Elsa behöver en egen säng.",
+     "Per vill sova ensam.",
+     "Rummet har inga sängar."
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Kan vi få en extrasäng till vår dotter?",
+    "explanationJa": "{娘|むすめ}のエルサのベッドが{必要|ひつよう}なので、エキストラベッドを{頼|たの}みます。"
+   },
+   {
+    "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "promptSv": "Vad gör de på kvällen?",
-    "options": [
-     "Äter på restaurang",
-     "Dricker från minibaren",
-     "Beställer pizza via rumsservice",
-     "Går till stranden"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "… beställer pizza via rumsservice.",
-    "explanationJa": "ルームサービスでピザを{頼|たの}みます。"
+    "statementSv": "Dörren går upp med det första nyckelkortet.",
+    "correct": false,
+    "explanationSv": "Nyckelkortet fungerar inte.",
+    "explanationJa": "{最初|さいしょ}のカードキーは{使|つか}えませんでした。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Jonass syster vill använda minibaren.",
-    "correct": false,
-    "explanationSv": "Rör den inte, den är dyr!",
-    "explanationJa": "{使|つか}いたくありません。"
+    "statementSv": "Elsa är mycket nöjd med rummet.",
+    "correct": true,
+    "explanationSv": "– Det här är bästa rummet i hela världen! säger hon.",
+    "explanationJa": "エルサは「{世界|せかい}でいちばんの{部屋|へや}」と{言|い}っているので、とても{満足|まんぞく}しています。"
    }
   ]
  },
  "conversation": {
   "scenarioSv": "Ni pratar om att bo på hotell.",
   "discussionPoints": [
-   "Vilket slags rum brukar du boka?",
-   "Har du bott på vandrarhem?",
-   "Använder du minibaren eller rumsservice?",
-   "Vad är viktigast för dig på ett hotell?"
+   "Vilket slags hotellrum brukar du boka?",
+   "Har du bott i en svit någon gång? Hur var det?",
+   "Vad gör du om något inte fungerar i hotellrummet?",
+   "Vad är skillnaden mellan hotell i Japan och i Sverige?"
   ]
  },
  "standard": 2

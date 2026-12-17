@@ -1,35 +1,38 @@
 {
  "id": "m.sanning-och-kunskap",
- "contentVersion": 10,
- "updatedAt": "2026-12-13",
- "titleSv": "Sanning och kunskap",
- "titleJa": "{真理|しんり}と{知識|ちしき}",
- "descriptionSv": "Lär dig vad det betyder att något är sant, skillnaden mellan objektiva fakta och subjektiva upplevelser och hur forskare prövar om en teori håller.",
- "descriptionJa": "{何|なに}かが{真|しん}であるとはどういうことか、{客観的|きゃっかんてき}な{事実|じじつ}と{主観的|しゅかんてき}な{感|かん}じ{方|かた}の{違|ちが}い、そして{研究者|けんきゅうしゃ}が{理論|りろん}が{正|ただ}しいかどうかをどう{確|たし}かめるかを{学|まな}びます。",
+ "contentVersion": 11,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Sanning och lydnad",
+ "titleJa": "{真実|しんじつ}と{服従|ふくじゅう}",
+ "descriptionSv": "Lär dig tala om vad som gör ett påstående sant, hur man upptäcker fel i ett resonemang och varför det ibland krävs mod att säga emot.",
+ "descriptionJa": "ある{主張|しゅちょう}が{何|なに}によって{本当|ほんとう}になるのか、{推論|すいろん}の{誤|あやま}りをどう{見|み}つけるか、そしてなぜ{反対|はんたい}の{意見|いけん}を{言|い}うのに{勇気|ゆうき}がいることがあるのかを{話|はな}せるようになります。",
  "categoryId": "R04-A04-T01",
  "tags": [
   "filosofi",
-  "tänkande",
-  "kunskap"
+  "kunskap",
+  "sanning"
  ],
  "level": "B2",
  "prerequisites": [
-  "m.logik-och-motsagelse",
-  "m.fakta-och-asikt"
+  "m.motsagelse-och-logik"
  ],
  "related": [],
- "recommendedOrder": 2205,
+ "recommendedOrder": 2200.5022,
  "words": [
   {
+   "senseId": "s.absurd.1",
+   "active": true
+  },
+  {
+   "senseId": "s.paradox.1",
+   "active": true
+  },
+  {
+   "senseId": "s.tankefel.1",
+   "active": true
+  },
+  {
    "senseId": "s.sanning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kunskap.1",
-   "active": true
-  },
-  {
-   "senseId": "s.faktum.1",
    "active": true
   },
   {
@@ -42,157 +45,103 @@
   },
   {
    "senseId": "s.sanningshalt.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.objektiv.1",
    "active": true
   },
   {
-   "senseId": "s.subjektiv.1",
+   "senseId": "s.underordnad.1",
    "active": true
   },
   {
-   "senseId": "s.relativ.1",
-   "active": true
-  },
-  {
-   "senseId": "s.allmängiltig.1",
-   "active": false
-  },
-  {
-   "senseId": "s.stämma-överens.1",
-   "active": true
-  },
-  {
-   "senseId": "s.verifiera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.falsifiera.1",
-   "active": false
-  },
-  {
-   "senseId": "s.missuppfattning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.villfarelse.1",
-   "active": false
-  },
-  {
-   "senseId": "s.insikt.1",
+   "senseId": "s.lydnad.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Vad är sanning?",
+  "titleSv": "Att söka sanningen",
   "paragraphs": [
-   "Vad betyder det att något är sant? Redan Aristoteles gav ett enkelt svar: att säga om det som är att det är, är sanning. Ett påstående är alltså sant om det stämmer överens med verkligheten. Meningen ”Det snöar i Kiruna” är sann om det faktiskt snöar där.",
-   "Sara undrar om all sanning är relativ. – Om jag säger att det är kallt och du säger att det är varmt, har vi båda rätt, säger hon. – Det beror på, svarar Karin. Att det är kallt är en subjektiv känsla. Att det är minus fem grader är ett faktum som vi kan mäta objektivt. Det är inte relativt.",
-   "Karin förklarar att kunskap är mer än en åsikt. Den måste vara sann, och vi måste ha goda skäl för den. Forskare försöker verifiera sina teorier med försök. En filosof på 1900-talet menade att det är ännu viktigare att försöka falsifiera dem, alltså att leta efter det som kan visa att de är fel.",
-   "Historien är full av villfarelser. Länge trodde de flesta att solen går runt jorden. När Galilei sa att jorden går runt solen var det en stor insikt, men många tyckte att han talade osanning. I dag vet vi att det var den gamla bilden som var en missuppfattning.",
-   "Kenji frågar om det finns allmängiltiga sanningar. – Kanske i matematiken, säger Karin. Men i vardagen måste vi ofta bara fråga hur stor sanningshalt något har, och om källan är sanningsenlig."
+   "Vad är sanning? Enkelt uttryckt är sanningen det som verkligen är så. Ett påstående är sanningsenligt om det stämmer med verkligheten, och en osanning är något som inte är sant. Men i vardagen är det ofta svårt att veta sanningshalten i det man hör, till exempel i ett rykte på nätet.",
+   "För att komma nära sanningen försöker forskare vara objektiva. De bygger på fakta och inte på egna känslor eller åsikter. De letar också efter tankefel, alltså fel i hur man tänker. Ett vanligt tankefel är att tro att något är vanligt bara för att man ofta ser det.",
+   "Logiken kan hjälpa till. Om ett påstående leder till en slutsats som är helt absurd, så måste påståendet vara fel. Ibland leder ett resonemang som verkar riktigt ändå till en motsägelse. Då talar man om en paradox. Meningen ”Jag ljuger nu” är ett känt exempel: om den är sann, så är den falsk.",
+   "Sanningen och makten vill inte alltid samma sak. I en grupp där alla är underordnade en ledare kan det vara svårt att säga emot. På 1960-talet gjorde forskaren Milgram ett känt försök i USA. Många vanliga människor fortsatte att göra något som de trodde skadade en annan människa, bara för att en ledare sa att de skulle göra det.",
+   "Försöket visar att lydnad kan vara farlig. Att följa regler är ofta bra, men den som vill veta sanningen måste ibland våga tänka själv och fråga varför."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "När är ett påstående sant enligt Aristoteles?",
+    "promptSv": "Vad är en osanning enligt texten?",
     "options": [
-     "När det stämmer överens med verkligheten",
-     "När många tror på det",
-     "När en lärare säger det",
-     "När det är en känsla"
+     "Något som inte är sant",
+     "Ett rykte på nätet",
+     "Ett fel i hur man tänker",
+     "Ett känt försök"
     ],
     "correctIndex": 0,
-    "explanationSv": "Ett påstående är alltså sant om det stämmer överens med verkligheten.",
-    "explanationJa": "{現実|げんじつ}と{一致|いっち}していれば{真|しん}です（{対応説|たいおうせつ}）。"
+    "explanationSv": "Ett påstående är sanningsenligt om det stämmer med verkligheten, och en osanning är något som inte är sant.",
+    "explanationJa": "「osanning」は{本当|ほんとう}ではないことです。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "usage",
-    "promptSv": "Varför är ”minus fem grader” inte relativt enligt Karin?",
+    "promptSv": "Ett resonemang verkar riktigt men leder ändå till en motsägelse. Vad kallas det?",
     "options": [
-     "Det är en subjektiv känsla",
-     "Sara tycker att det är kallt",
-     "Det är ett faktum som man kan mäta",
-     "Det snöar i Kiruna"
+     "Ett tankefel",
+     "En sanningshalt",
+     "En paradox",
+     "En lydnad"
     ],
     "correctIndex": 2,
-    "explanationSv": "Att det är minus fem grader är ett faktum som vi kan mäta objektivt.",
-    "explanationJa": "{測|はか}ることのできる{事実|じじつ}だからです。"
+    "explanationSv": "Ibland leder ett resonemang som verkar riktigt ändå till en motsägelse. Då talar man om en paradox.",
+    "explanationJa": "{正|ただ}しく{見|み}えるのに{矛盾|むじゅん}につながる{推論|すいろん}を「paradox（パラドックス）」と{言|い}います。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "Filosofen på 1900-talet tyckte att man inte ska försöka falsifiera teorier.",
+    "statementSv": "Forskare försöker bygga på sina egna känslor och åsikter.",
     "correct": false,
-    "explanationSv": "En filosof på 1900-talet menade att det är ännu viktigare att försöka falsifiera dem.",
-    "explanationJa": "その{哲学者|てつがくしゃ}は、{反証|はんしょう}を{試|こころ}みることがもっと{大切|たいせつ}だと{考|かんが}えました。"
-   },
-   {
-    "kind": "choice",
-    "id": "q4",
-    "focus": "inference",
-    "promptSv": "Vad var villfarelsen i texten?",
-    "options": [
-     "Att jorden går runt solen",
-     "Att Galilei var en forskare",
-     "Att solen går runt jorden",
-     "Att det snöar i Kiruna"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Länge trodde de flesta att solen går runt jorden.",
-    "explanationJa": "{太陽|たいよう}が{地球|ちきゅう}のまわりを{回|まわ}るという{考|かんが}えが{誤|あやま}りでした。"
+    "explanationSv": "De bygger på fakta och inte på egna känslor eller åsikter.",
+    "explanationJa": "{研究者|けんきゅうしゃ}は{感情|かんじょう}や{意見|いけん}ではなく、{事実|じじつ}にもとづこうとします。"
    },
    {
     "kind": "truefalse",
-    "id": "q5",
-    "focus": "detail",
-    "statementSv": "Karin tror att matematiken kanske har allmängiltiga sanningar.",
+    "id": "q4",
+    "focus": "inference",
+    "statementSv": "Milgrams försök visade att många gör som en ledare säger, även när de tror att det skadar någon.",
     "correct": true,
-    "explanationSv": "– Kanske i matematiken, säger Karin.",
-    "explanationJa": "{数学|すうがく}には{普遍的|ふへんてき}な{真理|しんり}があるかもしれない、と{言|い}っています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Aristoteles definition av sanning (”att säga om det som är att det är … är sant”) finns i Metafysiken, bok IV, och räknas som grunden för korrespondensteorin.",
-    "source": "Nationalencyklopedin, ”sanning”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "explanationSv": "Många vanliga människor fortsatte att göra något som de trodde skadade en annan människa, bara för att en ledare sa att de skulle göra det.",
+    "explanationJa": "{多|おお}くの{人|ひと}が、{他|ほか}の{人|ひと}を{傷|きず}つけていると{思|おも}いながら、{指示|しじ}に{従|したが}い{続|つづ}けました。"
    },
    {
-    "text": "Karl Popper (1902–1994) menade att vetenskapliga teorier måste vara falsifierbara.",
-    "source": "Nationalencyklopedin, ”falsifierbarhet”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Galileo Galilei försvarade på 1600-talet den heliocentriska världsbilden och dömdes av inkvisitionen 1633.",
-    "source": "Nationalencyklopedin, ”Galilei”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Föreställningen att människan bara använder tio procent av hjärnan är en känd myt utan stöd i forskningen.",
-    "source": "Scientific American, ”Do People Only Use 10 Percent of Their Brains?” (2008)",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "kind": "choice",
+    "id": "q5",
+    "focus": "inference",
+    "promptSv": "Vad vet man om ett påstående som leder till en helt absurd slutsats?",
+    "options": [
+     "Att det är en paradox",
+     "Att det är objektivt",
+     "Att det är sanningsenligt",
+     "Att det måste vara fel"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Om ett påstående leder till en slutsats som är helt absurd, så måste påståendet vara fel.",
+    "explanationJa": "ばかげた{結論|けつろん}につながる{主張|しゅちょう}は、{間違|まちが}っているはずです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni diskuterar vad sanning och kunskap är.",
+  "scenarioSv": "Ni pratar om sanning, rykten och om att säga emot.",
   "discussionPoints": [
-   "Är sanningen relativ, eller finns det allmängiltiga sanningar?",
-   "Vilken villfarelse trodde du på som barn?",
-   "Hur kan man kontrollera sanningshalten i en nyhet?",
-   "Vad är skillnaden mellan kunskap och åsikt?"
+   "Hur kontrollerar du sanningshalten i en nyhet du läser på nätet?",
+   "Kan en människa någonsin vara helt objektiv?",
+   "Har du varit i en situation där det var svårt att säga emot en chef eller lärare?",
+   "Är lydnad viktigare i Japan än i Sverige, tror du?"
   ]
  },
  "standard": 2

@@ -1,45 +1,34 @@
 {
  "id": "m.lokala-beslut",
- "contentVersion": 7,
- "updatedAt": "2026-12-13",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-17",
  "titleSv": "Lokala beslut",
- "titleJa": "{地域|ちいき}の{決定|けってい}",
- "descriptionSv": "Du lär dig hur kommunen fattar beslut om sådant som påverkar din närmiljö, som planer och bygglov, hur du kan säga din mening och hur ett beslut kan prövas i domstol.",
- "descriptionJa": "{身近|みぢか}な{環境|かんきょう}に{影響|えいきょう}する{計画|けいかく}や{建築許可|けんちくきょか}などについて{市町村|しちょうそん}がどう{決定|けってい}するか、{自分|じぶん}の{意見|いけん}をどう{伝|つた}えられるか、そして{決定|けってい}が{裁判所|さいばんしょ}でどのように{審査|しんさ}されるかを{学|まな}びます。",
+ "titleJa": "{地方|ちほう}の{決定|けってい}",
+ "descriptionSv": "Lär dig följa ett beslut i kommunen från förslag till laga kraft och förklara hur invånarna kan påverka och överklaga.",
+ "descriptionJa": "{自治体|じちたい}の{決定|けってい}が{提案|ていあん}から{確定|かくてい}まで{進|すす}む{流|なが}れを{理解|りかい}し、{住民|じゅうみん}がどう{影響|えいきょう}を{与|あた}え、{不服|ふふく}を{申|もう}し{立|た}てられるかを{説明|せつめい}できるようになります。",
  "categoryId": "R03-A01-T04",
  "tags": [
   "politik",
-  "kommun"
+  "kommun",
+  "juridik"
  ],
- "level": "B2",
+ "level": "C1",
  "prerequisites": [
   "m.skattefinansierad-service"
  ],
  "related": [],
- "recommendedOrder": 1335,
+ "recommendedOrder": 1300.5235,
  "words": [
   {
-   "senseId": "s.lokal.2",
+   "senseId": "s.socialtjänst.1",
    "active": true
   },
   {
-   "senseId": "s.fatta-beslut.1",
+   "senseId": "s.räddningstjänst.1",
    "active": true
   },
   {
-   "senseId": "s.översiktsplan.1",
-   "active": false
-  },
-  {
-   "senseId": "s.detaljplan.1",
-   "active": true
-  },
-  {
-   "senseId": "s.bygglov.1",
-   "active": true
-  },
-  {
-   "senseId": "s.samråd.1",
+   "senseId": "s.bibliotek.1",
    "active": true
   },
   {
@@ -47,31 +36,11 @@
    "active": true
   },
   {
-   "senseId": "s.synpunkt.1",
-   "active": true
-  },
-  {
-   "senseId": "s.invändning.1",
-   "active": true
-  },
-  {
    "senseId": "s.lägga-ned.1",
    "active": true
   },
   {
-   "senseId": "s.namninsamling.1",
-   "active": true
-  },
-  {
    "senseId": "s.justera.2",
-   "active": false
-  },
-  {
-   "senseId": "s.anslagstavla.1",
-   "active": true
-  },
-  {
-   "senseId": "s.överklaga.1",
    "active": true
   },
   {
@@ -80,121 +49,99 @@
   },
   {
    "senseId": "s.förvaltningsrätt.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.vinna-laga-kraft.1",
-   "active": false
+   "active": true
+  },
+  {
+   "senseId": "s.medborgarförslag.1",
+   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Skolan i byn",
+  "titleSv": "Ett beslut i kommunen",
   "paragraphs": [
-   "Många beslut som påverkar vardagen är lokala. Det är kommunen som fattar beslut om var det ska byggas nya bostäder. I översiktsplanen visar kommunen ungefär hur hela kommunen ska utvecklas, och i en detaljplan bestämmer den exakt vad som får byggas i ett visst område. Den som vill bygga ett hus behöver oftast bygglov.",
-   "I en liten by vill kommunen göra en ny detaljplan för tjugo nya hus. Kommunen bjuder in till samråd, och de berörda grannarna får lämna synpunkter. En del är positiva, men andra har invändningar mot att skogen försvinner.",
-   "Samtidigt föreslår kommunen att den lilla skolan i byn ska läggas ned, eftersom den har för få elever. Föräldrarna blir arga och startar en namninsamling. Trots det röstar en majoritet i kommunfullmäktige för förslaget.",
-   "Efter mötet justerar två ledamöter protokollet. Sedan skriver kommunen på sin anslagstavla, som i dag finns på webbplatsen, att protokollet är justerat. Därefter har invånarna tre veckor på sig att överklaga. En pappa begär laglighetsprövning hos förvaltningsrätten.",
-   "Förvaltningsrätten granskar inte om det är klokt att lägga ned skolan, bara om beslutet följer lagen. Domstolen kommer fram till att kommunen har gjort rätt. Beslutet vinner laga kraft, och skolan stänger till sommaren."
+   "Kommunen ansvarar för mycket av det som finns nära oss, till exempel socialtjänsten, räddningstjänsten och biblioteket. Därför påverkar kommunens beslut vardagen för många människor.",
+   "Ofta börjar ett ärende med att någon tar upp en fråga. I många kommuner kan alla invånare lämna ett medborgarförslag, även barn och personer som inte är svenska medborgare. Politikerna behandlar sedan förslaget och säger till slut ja eller nej.",
+   "Alla beslut är inte populära. Om kommunen vill lägga ned en skola eller ett bibliotek blir de berörda ofta arga. Innan ett stort beslut fattas brukar kommunen därför lyssna på dem som bor i området.",
+   "Efter ett möte i kommunfullmäktige läser två ledamöter protokollet och justerar det, alltså skriver under på att det är rätt. Sedan meddelar kommunen på sin webbplats att protokollet är justerat. Därefter har alla som bor i kommunen tre veckor på sig att begära laglighetsprövning.",
+   "Vid en laglighetsprövning granskar förvaltningsrätten om beslutet följer lagen. Domstolen bedömer inte om beslutet är klokt, bara om det har fattats på rätt sätt. Beslutet vinner laga kraft om ingen överklagar inom tre veckor, och då gäller det."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad bestämmer kommunen i en detaljplan?",
+    "promptSv": "Vem kan lämna ett medborgarförslag i många kommuner?",
     "options": [
-     "Hur höga skatterna ska vara",
-     "Vilka lärare som ska arbeta i skolan",
-     "Exakt vad som får byggas i ett visst område",
-     "Hur många som får bo i kommunen"
+     "Bara politiker",
+     "Bara svenska medborgare",
+     "Bara de som betalar skatt",
+     "Alla invånare, även barn"
     ],
-    "correctIndex": 2,
-    "explanationSv": "… i en detaljplan bestämmer den exakt vad som får byggas i ett visst område.",
-    "explanationJa": "ある{地区|ちく}で{何|なに}を{建|た}ててよいかを{正確|せいかく}に{決|き}めます。"
+    "correctIndex": 3,
+    "explanationSv": "I många kommuner kan alla invånare lämna ett medborgarförslag, även barn och personer som inte är svenska medborgare.",
+    "explanationJa": "{多|おお}くの{自治体|じちたい}では、{子|こ}どもも{含|ふく}めてすべての{住民|じゅうみん}が{住民提案|じゅうみんていあん}を{出|だ}せます。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför vill kommunen lägga ned skolan?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att justera ett protokoll?",
     "options": [
-     "Den har för få elever",
-     "Huset är för gammalt",
-     "Lärarna vill sluta",
-     "Grannarna klagar"
+     "Läsa det och skriva under på att det är rätt",
+     "Skriva ett nytt protokoll",
+     "Överklaga protokollet",
+     "Lägga ned mötet"
     ],
     "correctIndex": 0,
-    "explanationSv": "… eftersom den har för få elever.",
-    "explanationJa": "{生徒|せいと}が{少|すく}なすぎるからです。"
+    "explanationSv": "Efter ett möte i kommunfullmäktige läser två ledamöter protokollet och justerar det, alltså skriver under på att det är rätt.",
+    "explanationJa": "{議事録|ぎじろく}を「justera」するとは、{読|よ}んで{正|ただ}しいと{署名|しょめい}することです。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "promptSv": "Hur länge har invånarna på sig att överklaga?",
-    "options": [
-     "En dag",
-     "Ett år",
-     "Tre veckor",
-     "Tre månader"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Därefter har invånarna tre veckor på sig att överklaga.",
-    "explanationJa": "3{週間|しゅうかん}です。"
+    "statementSv": "Vid en laglighetsprövning bedömer domstolen om beslutet är klokt.",
+    "correct": false,
+    "explanationSv": "Domstolen bedömer inte om beslutet är klokt, bara om det har fattats på rätt sätt.",
+    "explanationJa": "{裁判所|さいばんしょ}は、{決定|けってい}が{賢明|けんめい}かどうかではなく、{法律|ほうりつ}に{従|したが}っているかだけを{審査|しんさ}します。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Förvaltningsrätten granskar om det är klokt att lägga ned skolan.",
-    "correct": false,
-    "explanationSv": "Förvaltningsrätten granskar inte om det är klokt att lägga ned skolan, bara om beslutet följer lagen.",
-    "explanationJa": "{法律|ほうりつ}に{従|したが}っているかだけを{審査|しんさ}します。"
+    "focus": "inference",
+    "statementSv": "Ett beslut som ingen överklagar gäller efter tre veckor.",
+    "correct": true,
+    "explanationSv": "Beslutet vinner laga kraft om ingen överklagar inom tre veckor, och då gäller det.",
+    "explanationJa": "3{週間|しゅうかん}{以内|いない}にだれも{不服|ふふく}を{申|もう}し{立|た}てなければ、{決定|けってい}は{確定|かくてい}します。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Namninsamlingen räckte inte för att stoppa beslutet.",
-    "correct": true,
-    "explanationSv": "Trots det röstar en majoritet i kommunfullmäktige för förslaget.",
-    "explanationJa": "{署名|しょめい}{活動|かつどう}があっても、{議会|ぎかい}は{案|あん}を{可決|かけつ}しました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Kommunen bestämmer genom detaljplaner hur mark och vatten får användas och bebyggas. Varje kommun ska ha en översiktsplan, som inte är bindande, och samråd hålls innan en detaljplan antas.",
-    "source": "Plan- och bygglag (2010:900); boverket.se",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Många åtgärder kräver bygglov från kommunens byggnadsnämnd.",
-    "source": "Plan- och bygglag (2010:900)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Varje kommunmedlem kan begära laglighetsprövning av ett beslut i fullmäktige hos förvaltningsrätten inom tre veckor från den dag då det på kommunens anslagstavla tillkännagavs att protokollet har justerats. Domstolen granskar bara om beslutet är lagligt.",
-    "source": "Kommunallag (2017:725) 13 kap.; skr.se (Sveriges Kommuner och Regioner)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Kommunens anslagstavla ska finnas på kommunens webbplats.",
-    "source": "Kommunallag (2017:725) 8 kap.",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "promptSv": "Varför lyssnar kommunen på dem som bor i ett område innan ett stort beslut?",
+    "options": [
+     "Domstolen kräver det alltid",
+     "De bestämmer över beslutet",
+     "De berörda blir ofta arga",
+     "Biblioteket måste vara öppet"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Om kommunen vill lägga ned en skola eller ett bibliotek blir de berörda ofta arga.",
+    "explanationJa": "{関係|かんけい}する{住民|じゅうみん}が{怒|おこ}ることが{多|おお}いので、{事前|じぜん}に{意見|いけん}を{聞|き}きます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om lokala beslut som påverkar er vardag.",
+  "scenarioSv": "Kommunen vill lägga ned biblioteket i ert område, och ni funderar på vad ni kan göra.",
   "discussionPoints": [
-   "Har du varit med på ett samråd eller skrivit under en namninsamling?",
-   "Vad skulle du göra om kommunen ville lägga ned skolan nära dig?",
-   "Är det bra att domstolen bara granskar om beslutet följer lagen?",
-   "Vilka lokala frågor diskuteras där du bor?"
+   "Hur skulle du påverka beslutet?",
+   "Skulle du skriva ett medborgarförslag? Om vad?",
+   "Är det bra att alla som bor i kommunen kan begära laglighetsprövning?",
+   "Vilken del av kommunens arbete är viktigast för dig?"
   ]
  },
  "standard": 2

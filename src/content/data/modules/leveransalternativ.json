@@ -1,7 +1,7 @@
 {
  "id": "m.leveransalternativ",
- "contentVersion": 7,
- "updatedAt": "2026-12-13",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-17",
  "titleSv": "Leveransalternativ",
  "titleJa": "{配送|はいそう}{方法|ほうほう}",
  "descriptionSv": "Lär dig jämföra olika sätt att få en vara levererad och välja det som passar dig bäst.",
@@ -12,31 +12,15 @@
   "internet",
   "post"
  ],
- "level": "A2",
+ "level": "B1",
  "prerequisites": [
-  "m.varukorg-och-kassa"
+  "m.paketstorlekar"
  ],
  "related": [],
- "recommendedOrder": 525,
+ "recommendedOrder": 500.7151,
  "words": [
   {
-   "senseId": "s.leverans.1",
-   "active": true
-  },
-  {
-   "senseId": "s.leverera.1",
-   "active": true
-  },
-  {
    "senseId": "s.leveransalternativ.1",
-   "active": true
-  },
-  {
-   "senseId": "s.leveranstid.1",
-   "active": true
-  },
-  {
-   "senseId": "s.arbetsdag.1",
    "active": true
   },
   {
@@ -57,15 +41,11 @@
   },
   {
    "senseId": "s.tidsfönster.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.budfirma.1",
    "active": true
-  },
-  {
-   "senseId": "s.kvittera.1",
-   "active": false
   },
   {
    "senseId": "s.utanför-dörren.1",
@@ -77,7 +57,7 @@
   },
   {
    "senseId": "s.beställningsvara.1",
-   "active": false
+   "active": true
   }
  ],
  "reading": {
@@ -104,22 +84,22 @@
     ],
     "correctIndex": 2,
     "explanationSv": "Det finns fyra leveransalternativ.",
-    "explanationJa": "4つです。"
+    "explanationJa": "{配送方法|はいそうほうほう}は4つあります。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad kostar expressleverans?",
+    "focus": "usage",
+    "promptSv": "Vad är det bästa med expressleverans?",
     "options": [
-     "Ingenting",
-     "99 kronor",
-     "49 kronor",
-     "79 kronor"
+     "Den är gratis.",
+     "Man hämtar varan själv.",
+     "Varan kommer alltid på kvällen.",
+     "Varan kommer snabbt."
     ],
-    "correctIndex": 1,
+    "correctIndex": 3,
     "explanationSv": "Med expressleverans kommer lamporna redan i morgon, men det kostar 99 kronor.",
-    "explanationJa": "99クローナです。"
+    "explanationJa": "{速達配送|そくたつはいそう}なら{明日|あした}にはもう{届|とど}きますが、99クローナかかります。"
    },
    {
     "kind": "truefalse",
@@ -128,12 +108,12 @@
     "statementSv": "Erik hämtar soffan i butik.",
     "correct": false,
     "explanationSv": "Därför väljer han hemleverans för soffan.",
-    "explanationJa": "{自宅|じたく}{配送|はいそう}を{選|えら}びます。"
+    "explanationJa": "ソファは{取|と}り{寄|よ}せ{品|ひん}で{店|みせ}も{遠|とお}いので、エリックは{自宅配送|じたくはいそう}を{選|えら}びます。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "cause",
+    "focus": "detail",
     "promptSv": "Varför väljer han kvällsleverans?",
     "options": [
      "Det är billigast",
@@ -143,7 +123,7 @@
     ],
     "correctIndex": 1,
     "explanationSv": "Han väljer kvällsleverans, eftersom han jobbar på dagen.",
-    "explanationJa": "{昼間|ひるま}は{働|はたら}いているからです。"
+    "explanationJa": "エリックは{昼間|ひるま}{働|はたら}いているので、{夜間配達|やかんはいたつ}を{選|えら}びます。"
    },
    {
     "kind": "truefalse",
@@ -152,7 +132,7 @@
     "statementSv": "Erik behövde inte kvittera lamporna.",
     "correct": true,
     "explanationSv": "När Erik kommer hem står paketet utanför dörren.",
-    "explanationJa": "{荷物|にもつ}は{玄関先|げんかんさき}に{置|お}いてありました。"
+    "explanationJa": "{電灯|でんとう}の{荷物|にもつ}は{玄関先|げんかんさき}に{置|お}いてあったので、サインする{必要|ひつよう}はありませんでした。"
    }
   ]
  },

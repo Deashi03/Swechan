@@ -1,38 +1,31 @@
 {
  "id": "m.kovalenta-bindningar",
- "contentVersion": 7,
- "updatedAt": "2026-12-13",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-17",
  "titleSv": "Kovalenta bindningar",
  "titleJa": "{共有結合|きょうゆうけつごう}",
- "descriptionSv": "Lär dig hur atomer delar på elektronpar i kovalenta bindningar och vad skillnaden är mellan enkel-, dubbel- och trippelbindningar.",
- "descriptionJa": "{原子|げんし}が{電子対|でんしつい}を{共有|きょうゆう}してできる{共有結合|きょうゆうけつごう}と、{単結合|たんけつごう}・{二重結合|にじゅうけつごう}・{三重結合|さんじゅうけつごう}の{違|ちが}いを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur atomer delar på elektroner och hur man ritar enkla, dubbla och tredubbla bindningar.",
+ "descriptionJa": "{原子|げんし}がどのように{電子|でんし}を{共有|きょうゆう}するかを{説明|せつめい}し、{単結合|たんけつごう}、{二重結合|にじゅうけつごう}、{三重結合|さんじゅうけつごう}の{書|か}き{方|かた}がわかるようになります。",
  "categoryId": "R06-A04-T02",
  "tags": [
+  "natur",
   "kemi",
-  "kemiska bindningar"
+  "bindningar"
  ],
  "level": "B2",
  "prerequisites": [
   "m.molekyler-och-kemiska-formler"
  ],
  "related": [],
- "recommendedOrder": 3422,
+ "recommendedOrder": 3410.5153,
  "words": [
+  {
+   "senseId": "s.ozon.1",
+   "active": true
+  },
   {
    "senseId": "s.kovalent-bindning.1",
    "active": true
-  },
-  {
-   "senseId": "s.elektron.1",
-   "active": true
-  },
-  {
-   "senseId": "s.valenselektron.1",
-   "active": true
-  },
-  {
-   "senseId": "s.elektronskal.1",
-   "active": false
   },
   {
    "senseId": "s.dela-på.1",
@@ -43,16 +36,12 @@
    "active": true
   },
   {
-   "senseId": "s.ädelgas.1",
-   "active": true
-  },
-  {
    "senseId": "s.ädelgasstruktur.1",
    "active": true
   },
   {
    "senseId": "s.elektronformel.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.enkelbindning.1",
@@ -64,127 +53,95 @@
   },
   {
    "senseId": "s.trippelbindning.1",
-   "active": false
-  },
-  {
-   "senseId": "s.väte.1",
-   "active": true
-  },
-  {
-   "senseId": "s.syre.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kväve.1",
    "active": true
   },
   {
    "senseId": "s.klorgas.1",
-   "active": false
+   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Atomer som delar",
+  "titleSv": "Atomer som delar på elektroner",
   "paragraphs": [
-   "På kvällskursen pratar läraren Karin om kovalenta bindningar. – Atomer vill ha fullt med elektroner i elektronskalet längst ut, säger hon. Ädelgaser har redan det, därför reagerar de nästan aldrig.",
-   "Karin ritar två väteatomer på tavlan. Var och en har bara en valenselektron, och väte behöver två för att skalet ska bli fullt. – Om de delar på sina elektroner får de ett gemensamt elektronpar. Då har båda ädelgasstruktur, och det har blivit en kovalent bindning.",
-   "Hon ritar elektronformeln och sedan strukturformeln H–H. – Ett streck är en enkelbindning. Syre behöver två elektroner till. I syrgas delar atomerna därför på två elektronpar. Det blir en dubbelbindning, O=O. Kvävet i luften har till och med en trippelbindning.",
-   "Yuki undrar varför kväve är så tråkigt och nästan inte reagerar. – Trippelbindningen är mycket stark, svarar Karin. Det krävs mycket energi för att bryta den.",
-   "Till sist varnar Karin för klorgas. Två kloratomer sitter ihop med en enkelbindning, och gasen är giftig. – Blanda aldrig olika rengöringsmedel hemma, säger hon. Yuki skriver upp det med stora bokstäver."
+   "Atomer vill gärna ha fullt med elektroner i skalet längst ut. Ädelgaserna har redan det, och därför reagerar de nästan aldrig. När en annan atom får lika många elektroner i skalet längst ut som en ädelgas, säger man att den har fått ädelgasstruktur. För de flesta atomer betyder det åtta elektroner, men för väte räcker det med två.",
+   "Ett sätt att få ädelgasstruktur är att dela på elektroner med en annan atom. Två väteatomer har var sin elektron. När de delar på dem, bildas ett gemensamt elektronpar mellan atomerna. Det kallas en kovalent bindning. Den är vanlig mellan atomer som inte är metaller, som väte, syre, kol och kväve.",
+   "För att visa bindningarna kan man rita en elektronformel, där valenselektronerna är prickar runt atomernas tecken. I en strukturformel ritar man i stället ett streck för varje gemensamt elektronpar. Ett streck är en enkelbindning, som i vätgas, H–H. Även klorgas, Cl₂, har en enkelbindning. Den gasen är giftig och mycket farlig att andas in.",
+   "Ibland delar atomerna på fler elektronpar. I syrgas, O₂, finns en dubbelbindning, O=O. Kvävet i luften, N₂, har en trippelbindning med tre elektronpar. Den är mycket stark, och därför reagerar kvävet nästan inte med andra ämnen.",
+   "Syre kan också bilda ozon, O₃, med tre atomer. Högt uppe i luften skyddar ozon oss mot farligt ljus från solen, men nere vid marken kan det göra det svårt att andas."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Varför reagerar ädelgaser nästan aldrig?",
+    "promptSv": "Hur många elektroner behöver väte i skalet längst ut för att få ädelgasstruktur?",
     "options": [
-     "De har inga elektroner",
-     "De är för tunga",
-     "De finns bara i luften",
-     "Deras skal längst ut är redan fullt"
+     "Åtta",
+     "En",
+     "Tre",
+     "Två"
     ],
     "correctIndex": 3,
-    "explanationSv": "Ädelgaser har redan det, därför reagerar de nästan aldrig.",
-    "explanationJa": "{一番外側|いちばんそとがわ}の{殻|かく}がすでに{満|み}たされているからです。"
+    "explanationSv": "För de flesta atomer betyder det åtta elektroner, men för väte räcker det med två.",
+    "explanationJa": "ほとんどの{原子|げんし}は8{個|こ}ですが、{水素|すいそ}は2{個|こ}で{十分|じゅうぶん}です。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Hur många valenselektroner har en väteatom?",
+    "focus": "usage",
+    "promptSv": "Vad visar ett streck i en strukturformel?",
     "options": [
-     "Två",
-     "En",
-     "Tre",
-     "Åtta"
+     "En enda elektron",
+     "En hel molekyl",
+     "En ädelgas",
+     "Ett gemensamt elektronpar"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Var och en har bara en valenselektron.",
-    "explanationJa": "{水素原子|すいそげんし}の{価電子|かでんし}は1つです。"
+    "correctIndex": 3,
+    "explanationSv": "I en strukturformel ritar man i stället ett streck för varje gemensamt elektronpar.",
+    "explanationJa": "{構造式|こうぞうしき}では、{共有|きょうゆう}された{電子対|でんしつい}1つにつき1{本|ぽん}の{線|せん}を{書|か}きます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
-    "focus": "usage",
-    "promptSv": "Vad ritar man som två streck?",
-    "options": [
-     "En enkelbindning",
-     "En ädelgas",
-     "En dubbelbindning",
-     "En valenselektron"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Det blir en dubbelbindning, O=O.",
-    "explanationJa": "{線|せん}2{本|ほん}は{二重結合|にじゅうけつごう}です。"
+    "focus": "detail",
+    "statementSv": "Kovalenta bindningar är vanliga mellan metaller.",
+    "correct": false,
+    "explanationSv": "Den är vanlig mellan atomer som inte är metaller, som väte, syre, kol och kväve.",
+    "explanationJa": "{共有結合|きょうゆうけつごう}は、{水素|すいそ}、{酸素|さんそ}、{炭素|たんそ}、{窒素|ちっそ}のような{非金属|ひきんぞく}の{原子|げんし}の{間|あいだ}によく{見|み}られます。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "cause",
-    "statementSv": "Kväve reagerar lätt, eftersom trippelbindningen är svag.",
-    "correct": false,
-    "explanationSv": "Trippelbindningen är mycket stark … Det krävs mycket energi för att bryta den.",
-    "explanationJa": "{三重結合|さんじゅうけつごう}はとても{強|つよ}いので、{窒素|ちっそ}は{反応|はんのう}しにくいのです。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q5",
     "focus": "inference",
-    "statementSv": "Karin tycker att det kan vara farligt att blanda rengöringsmedel.",
+    "statementSv": "En molekyl syrgas har fler gemensamma elektronpar än en molekyl vätgas.",
     "correct": true,
-    "explanationSv": "Blanda aldrig olika rengöringsmedel hemma, säger hon.",
-    "explanationJa": "{家|いえ}で{洗剤|せんざい}を{混|ま}ぜないように{注意|ちゅうい}しています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Väte har en valenselektron, och H₂ hålls ihop av en enkelbindning (ett gemensamt elektronpar). Syrgas (O=O) har en dubbelbindning och kvävgas (N≡N) en trippelbindning, som är mycket stark och gör kvävgas reaktionströg.",
-    "source": "Nationalencyklopedin, uppslaget ”kovalent bindning”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "explanationSv": "I syrgas, O₂, finns en dubbelbindning, O=O.",
+    "explanationJa": "{酸素|さんそ}ガスは{二重結合|にじゅうけつごう}で{電子対|でんしつい}が2つ、{水素|すいそ}ガスは{単結合|たんけつごう}で1つです。"
    },
    {
-    "text": "Ädelgasstruktur betyder fullt yttersta skal: för de flesta atomer åtta elektroner, för väte två.",
-    "source": "Skolverket, kursplan i kemi; Nationalencyklopedin, uppslaget ”oktettregeln”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Klorgas (Cl₂) är gulgrön, giftig och tyngre än luft. Om klorhaltiga rengöringsmedel blandas med sura medel kan klorgas bildas.",
-    "source": "Giftinformationscentralen; Nationalencyklopedin, uppslaget ”klor”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "kind": "choice",
+    "id": "q5",
+    "focus": "detail",
+    "promptSv": "Var är ozon bra för oss?",
+    "options": [
+     "Nere vid marken",
+     "Inne i huset",
+     "I vattnet",
+     "Högt uppe i luften"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Högt uppe i luften skyddar ozon oss mot farligt ljus från solen, men nere vid marken kan det göra det svårt att andas.",
+    "explanationJa": "{空|そら}の{高|たか}いところのオゾンは{太陽|たいよう}の{有害|ゆうがい}な{光|ひかり}から{守|まも}ってくれますが、{地面|じめん}の{近|ちか}くでは{息|いき}がしにくくなります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur atomer delar på elektroner.",
+  "scenarioSv": "Ni pratar om kemi och om ämnen som finns i luften och i hemmet.",
   "discussionPoints": [
-   "Hur skulle du förklara en kovalent bindning för ett barn?",
-   "Vilka molekyler har en dubbelbindning?",
-   "Vilka rengöringsmedel har du hemma, och hur använder du dem säkert?",
-   "Är det lättare att förstå kemi med bilder eller med formler?"
+   "Minns du hur man ritade molekyler i skolan?",
+   "Vilka gaser i luften kan du namnen på, på svenska och japanska?",
+   "Vad gör du för att städa säkert hemma?",
+   "Varför tror du att kväve är bra att ha i luften?"
   ]
  },
  "standard": 2

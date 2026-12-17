@@ -1,7 +1,7 @@
 {
  "id": "m.svampodling",
- "contentVersion": 8,
- "updatedAt": "2026-12-13",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-17",
  "titleSv": "Svampodling",
  "titleJa": "きのこ{栽培|さいばい}",
  "descriptionSv": "Lär dig hur man kan odla svamp hemma, vilka svampar som passar och vad svamparna behöver för att växa.",
@@ -13,17 +13,13 @@
  ],
  "level": "B1",
  "prerequisites": [
-  "m.nedbrytare-i-naturen"
+  "m.skogens-tradslag"
  ],
  "related": [],
- "recommendedOrder": 2836,
+ "recommendedOrder": 2800.7075,
  "words": [
   {
    "senseId": "s.svampodling.1",
-   "active": true
-  },
-  {
-   "senseId": "s.odla.1",
    "active": true
   },
   {
@@ -32,14 +28,6 @@
   },
   {
    "senseId": "s.kaffesump.1",
-   "active": true
-  },
-  {
-   "senseId": "s.sågspån.1",
-   "active": true
-  },
-  {
-   "senseId": "s.halm.1",
    "active": true
   },
   {
@@ -52,14 +40,10 @@
   },
   {
    "senseId": "s.substrat.1",
-   "active": false
-  },
-  {
-   "senseId": "s.trästock.1",
    "active": true
   },
   {
-   "senseId": "s.borra.1",
+   "senseId": "s.trästock.1",
    "active": true
   },
   {
@@ -68,22 +52,10 @@
   },
   {
    "senseId": "s.sterilisera.1",
-   "active": false
-  },
-  {
-   "senseId": "s.luftfuktighet.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.fukta.1",
-   "active": true
-  },
-  {
-   "senseId": "s.mögla.1",
-   "active": true
-  },
-  {
-   "senseId": "s.skörda.1",
    "active": true
   }
  ],
@@ -130,7 +102,7 @@
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
+    "focus": "usage",
     "promptSv": "Varför steriliserar man ofta substratet?",
     "options": [
      "För att svampen ska bli större",
@@ -154,30 +126,30 @@
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "detail",
-    "statementSv": "Shiitakesvampar på stock växer snabbare än ostronskivlingar.",
-    "correct": false,
+    "focus": "inference",
+    "statementSv": "Kenji får vänta längre på shiitakesvampen på stocken än på ostronskivlingarna.",
+    "correct": true,
     "explanationSv": "Shiitakesvampen på stocken tar mycket längre tid, ibland ett år.",
-    "explanationJa": "{丸太|まるた}のシイタケのほうがずっと{時間|じかん}がかかります。"
+    "explanationJa": "{丸太|まるた}のシイタケはヒラタケよりずっと{時間|じかん}がかかるので、{長|なが}く{待|ま}たなければなりません。"
    }
   ],
   "factSources": [
    {
     "text": "Champinjoner odlas kommersiellt på kompost, ofta baserad på halm och hästgödsel.",
     "source": "Nationalencyklopedin, ”champinjon”",
-    "checked": "2026-12-03",
+    "checked": "2026-12-17",
     "recheck": "aldrig"
    },
    {
     "text": "Ostronskivling kan odlas på halm, kaffesump och trä; de första fruktkropparna kommer ofta efter 2–4 veckor.",
     "source": "Nationalencyklopedin, ”ostronskivling”",
-    "checked": "2026-12-03",
+    "checked": "2026-12-17",
     "recheck": "aldrig"
    },
    {
     "text": "Shiitake odlas på stockar av lövträd, till exempel ek, eller på block av sågspån; på stock kan det ta 6–12 månader innan den första skörden.",
     "source": "Nationalencyklopedin, ”shiitake”",
-    "checked": "2026-12-03",
+    "checked": "2026-12-17",
     "recheck": "aldrig"
    }
   ]

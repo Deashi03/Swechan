@@ -1,183 +1,146 @@
 {
  "id": "m.pumpstationer",
- "contentVersion": 9,
- "updatedAt": "2026-12-13",
- "titleSv": "Pumpstationer",
- "titleJa": "ポンプ{場|じょう}",
- "descriptionSv": "Du lär dig hur vatten och avlopp kan flyttas dit det inte rinner av sig självt, hur pumpstationer övervakas och vad som händer när en pump stannar eller strömmen går.",
- "descriptionJa": "{自然|しぜん}には{流|なが}れない{場所|ばしょ}へ{上下水|じょうげすい}をどう{運|はこ}ぶのか、ポンプ{場|じょう}がどのように{監視|かんし}されているのか、そしてポンプが{止|と}まったり{停電|ていでん}したりしたときに{何|なに}が{起|お}こるのかを{学|まな}びます。",
+ "contentVersion": 10,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Pumpstationer och översvämningar",
+ "titleJa": "ポンプ{場|じょう}と{浸水|しんすい}",
+ "descriptionSv": "Lär dig förklara hur pumpstationer flyttar avloppsvatten och hur man skyddar staden och husen mot för mycket vatten.",
+ "descriptionJa": "ポンプ{場|じょう}が{下水|げすい}をどう{運|はこ}ぶか、そして{多|おお}すぎる{水|みず}から{町|まち}や{家|いえ}をどう{守|まも}るかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A05-T03",
  "tags": [
-  "avlopp",
-  "infrastruktur",
-  "arbete"
+  "teknik",
+  "vatten"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
   "m.dagvatten"
  ],
  "related": [],
- "recommendedOrder": 4136,
+ "recommendedOrder": 4110.628500000001,
  "words": [
+  {
+   "senseId": "s.dagvattendamm.1",
+   "active": true
+  },
+  {
+   "senseId": "s.fördröja.1",
+   "active": true
+  },
+  {
+   "senseId": "s.källaröversvämning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.backventil.1",
+   "active": true
+  },
   {
    "senseId": "s.pumpstation.1",
    "active": true
   },
   {
-   "senseId": "s.pump.2",
-   "active": true
-  },
-  {
-   "senseId": "s.pumpa-verb.1",
-   "active": true
-  },
-  {
    "senseId": "s.tryckledning.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.drifttekniker.1",
    "active": true
   },
   {
-   "senseId": "s.övervaka.1",
-   "active": true
-  },
-  {
-   "senseId": "s.jour.1",
-   "active": true
-  },
-  {
    "senseId": "s.flottör.1",
-   "active": false
-  },
-  {
-   "senseId": "s.larm.1",
    "active": true
-  },
-  {
-   "senseId": "s.larma.1",
-   "active": true
-  },
-  {
-   "senseId": "s.driftstörning.1",
-   "active": false
   },
   {
    "senseId": "s.igensatt.1",
    "active": true
   },
   {
-   "senseId": "s.våtservett.1",
-   "active": true
-  },
-  {
    "senseId": "s.haveri.1",
-   "active": false
-  },
-  {
-   "senseId": "s.brädda.1",
-   "active": true
-  },
-  {
-   "senseId": "s.strömavbrott.1",
-   "active": true
-  },
-  {
-   "senseId": "s.reservkraft.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "En natt med jour",
+  "titleSv": "När vattnet inte rinner av sig självt",
   "paragraphs": [
-   "Ali arbetar som drifttekniker på kommunen. Han övervakar mer än hundra pumpstationer från en dator. Den här veckan har han jour, så han har telefonen med sig även på natten.",
-   "Klockan två på natten larmar telefonen. En pumpstation vid sjön har en driftstörning. Vattnet i pumpstationen stiger, och flottören har skickat ett larm. Ali kör dit direkt.",
-   "Avloppet i området kan inte gå med självfall, eftersom marken är för platt. I stället pumpar två pumpar vattnet genom en tryckledning upp till en högre punkt. Nu står den ena pumpen still.",
-   "När Ali lyfter upp pumpen ser han problemet. Pumpen är igensatt av våtservetter. – Våtservetter löses inte upp i vatten, säger han. Det är det vanligaste skälet till haveri hos oss. Efter en timme går pumpen igen.",
-   "Om pumpen hade stått still länge hade pumpstationen kunnat brädda, och då hade avloppsvatten runnit ut i sjön. I somras var det ett långt strömavbrott efter en storm. Då klarade sig pumpstationerna tack vare reservkraft."
+   "Det mesta avloppsvattnet i en stad rinner med självfall, alltså nedåt i ledningar som lutar. Men där marken är platt, eller där vattnet måste uppför en backe, behövs en pumpstation. Det kan vara ett litet hus eller bara ett lock i gräset. Från pumpstationen trycker pumparna upp vattnet i en tryckledning, och från en högre punkt kan det sedan rinna vidare av sig självt.",
+   "I pumpstationen samlas vattnet i en brunn. En flottör flyter på vattenytan och följer med upp och ner. När vattnet når en viss nivå startar pumpen, och när nivån har sjunkit stängs den av.",
+   "Pumpar kan gå sönder. Det vanligaste problemet är att pumpen blir igensatt av våtservetter och annat som inte borde ha spolats ner. Ett haveri i en pump kan göra att avloppsvatten rinner ut i en sjö. Därför finns det en drifttekniker i tjänst även på natten, som åker ut när en pumpstation skickar ett larm.",
+   "Vid kraftiga regn blir det mycket vatten på kort tid. För att ledningarna inte ska bli fulla bygger många kommuner en dagvattendamm. Där samlas regnvattnet och rinner sedan långsamt vidare. Dammen fördröjer alltså vattnet.",
+   "Ändå kan ledningarna bli så fulla att vattnet trycks tillbaka in i husen. Då kan det bli källaröversvämning, och vatten kommer upp genom golvbrunnen. En backventil i avloppsledningen skyddar mot det. Den släpper bara igenom vatten åt ett håll och stänger sig själv om vattnet börjar rinna åt fel håll."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur övervakar Ali pumpstationerna?",
+    "promptSv": "Vad gör flottören i pumpstationen?",
     "options": [
-     "Genom att åka runt varje dag",
-     "Från en dator",
-     "Med hjälp av grannarna",
-     "Genom att titta på sjön"
+     "Den stoppar våtservetter",
+     "Den följer vattenytan och startar pumpen vid en viss nivå",
+     "Den gör vattnet rent",
+     "Den trycker vattnet uppför backen"
     ],
     "correctIndex": 1,
-    "explanationSv": "Han övervakar mer än hundra pumpstationer från en dator.",
-    "explanationJa": "コンピューターで{監視|かんし}しています。"
+    "explanationSv": "När vattnet når en viss nivå startar pumpen, och när nivån har sjunkit stängs den av.",
+    "explanationJa": "{水|みず}がある{高|たか}さに{達|たっ}するとポンプが{動|うご}き{出|だ}し、{水位|すいい}が{下|さ}がると{止|と}まります。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad skickade larmet?",
-    "options": [
-     "En granne",
-     "Reningsverket",
-     "Flottören",
-     "Telefonbolaget"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Vattnet i pumpstationen stiger, och flottören har skickat ett larm.",
-    "explanationJa": "フロートが{警報|けいほう}を{送|おく}りました。"
+    "statementSv": "En backventil släpper igenom vatten åt båda hållen.",
+    "correct": false,
+    "explanationSv": "Den släpper bara igenom vatten åt ett håll och stänger sig själv om vattnet börjar rinna åt fel håll.",
+    "explanationJa": "{逆止弁|ぎゃくしべん}は{水|みず}を{一方向|いちほうこう}にしか{通|とお}さず、{水|みず}が{逆|ぎゃく}に{流|なが}れ{始|はじ}めると{自分|じぶん}で{閉|し}まります。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför stod pumpen still?",
+    "focus": "usage",
+    "promptSv": "Vad gör en dagvattendamm med regnvattnet?",
     "options": [
-     "Det var strömavbrott",
-     "Tryckledningen hade gått sönder",
-     "Den var igensatt av våtservetter",
-     "Flottören var trasig"
+     "Den pumpar det uppför",
+     "Den gör det till avloppsvatten",
+     "Den fördröjer det",
+     "Den släpper in det i källaren"
     ],
     "correctIndex": 2,
-    "explanationSv": "Pumpen är igensatt av våtservetter.",
-    "explanationJa": "ウェットティッシュで{詰|つ}まっていたからです。"
+    "explanationSv": "Dammen fördröjer alltså vattnet.",
+    "explanationJa": "つまり、{池|いけ}は{水|みず}の{流|なが}れを{遅|おく}らせます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Avloppet i området rinner med självfall till reningsverket.",
-    "correct": false,
-    "explanationSv": "Avloppet i området kan inte gå med självfall, eftersom marken är för platt.",
-    "explanationJa": "{土地|とち}が{平|たい}らなので、{自然流下|しぜんりゅうか}では{流|なが}れません。"
+    "focus": "inference",
+    "promptSv": "Varför ska man inte spola ner våtservetter i toaletten?",
+    "options": [
+     "De fördröjer regnvattnet",
+     "De gör backventilen starkare",
+     "De behövs i dagvattendammen",
+     "De kan göra pumparna igensatta"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Det vanligaste problemet är att pumpen blir igensatt av våtservetter och annat som inte borde ha spolats ner.",
+    "explanationJa": "いちばんよくある{問題|もんだい}は、ウェットティッシュなど、{流|なが}すべきではなかったものでポンプが{詰|つ}まることです。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Pumpstationerna kan fungera en tid utan ström från elnätet.",
+    "statementSv": "En pumpstation kan behöva lagas mitt i natten.",
     "correct": true,
-    "explanationSv": "Då klarade sig pumpstationerna tack vare reservkraft.",
-    "explanationJa": "{予備電源|よびでんげん}があるので、{停電|ていでん}のときも{動|うご}きます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Våtservetter löses inte upp i vatten och är en vanlig orsak till stopp i avloppspumpar.",
-    "source": "Svenskt Vatten, ”Spola rätt”",
-    "checked": "2026-11-22",
-    "recheck": "aldrig"
+    "explanationSv": "Därför finns det en drifttekniker i tjänst även på natten, som åker ut när en pumpstation skickar ett larm.",
+    "explanationJa": "そのため、{夜|よる}も{運転管理|うんてんかんり}の{技術者|ぎじゅつしゃ}が{勤務|きんむ}していて、ポンプ{場|じょう}から{警報|けいほう}が{来|く}ると{現場|げんば}に{向|む}かいます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om arbeten där man har jour och om saker som man inte ska spola ner.",
+  "scenarioSv": "Ni pratar om pumpar, kraftiga regn och vatten i källaren.",
   "discussionPoints": [
-   "Skulle du vilja ha ett jobb där man har jour på natten? Varför eller varför inte?",
-   "Vilka saker tror du att folk spolar ner i toaletten fast de inte borde?",
-   "Har du varit med om ett långt strömavbrott? Vad slutade fungera?",
-   "Vet du var den närmaste pumpstationen finns där du bor?"
+   "Har du någon gång haft vatten i källaren eller i ett badrum? Vad hände?",
+   "Vad gör du hemma för att inte få stopp i avloppet?",
+   "Skulle du vilja arbeta som drifttekniker med jour på natten?",
+   "Hur skyddar man hus mot kraftiga regn där du kommer ifrån?"
   ]
  },
  "standard": 2

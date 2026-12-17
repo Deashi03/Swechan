@@ -1,74 +1,28 @@
 {
  "id": "m.lufttryck",
- "contentVersion": 16,
- "updatedAt": "2026-12-13",
- "titleSv": "Lufttryck",
- "titleJa": "{気圧|きあつ}",
- "descriptionSv": "Lär dig varför luften har en vikt, hur man mäter lufttrycket och hur högtryck och lågtryck påverkar vädret.",
- "descriptionJa": "{空気|くうき}になぜ{重|おも}さがあるのか、{気圧|きあつ}をどうやってはかるのか、そして{高気圧|こうきあつ}と{低気圧|ていきあつ}が{天気|てんき}にどう{影響|えいきょう}するのかを{学|まな}びます。",
+ "contentVersion": 17,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Lufttryck och luftfuktighet",
+ "titleJa": "{気圧|きあつ}と{湿度|しつど}",
+ "descriptionSv": "Lär dig förklara hur lufttryck och vatten i luften påverkar vädret och läsa enkla uppgifter på en väderkarta.",
+ "descriptionJa": "{気圧|きあつ}と{空気中|くうきちゅう}の{水分|すいぶん}が{天気|てんき}にどう{影響|えいきょう}するかを{説明|せつめい}し、{天気図|てんきず}の{簡単|かんたん}な{情報|じょうほう}を{読|よ}めるようになります。",
  "categoryId": "R05-A02-T02",
  "tags": [
   "natur",
-  "väder",
-  "atmosfären"
+  "meteorologi",
+  "väder"
  ],
  "level": "B2",
- "prerequisites": [
-  "m.luftens-sammansattning"
- ],
+ "prerequisites": [],
  "related": [],
- "recommendedOrder": 2612,
+ "recommendedOrder": 2600.5207,
  "words": [
-  {
-   "senseId": "s.lufttryck.2",
-   "active": true
-  },
-  {
-   "senseId": "s.tryck.2",
-   "active": true
-  },
-  {
-   "senseId": "s.väga.1",
-   "active": true
-  },
-  {
-   "senseId": "s.luftpelare.1",
-   "active": false
-  },
-  {
-   "senseId": "s.densitet.1",
-   "active": false
-  },
-  {
-   "senseId": "s.havsnivå.1",
-   "active": true
-  },
-  {
-   "senseId": "s.höjd.1",
-   "active": true
-  },
   {
    "senseId": "s.barometer.1",
    "active": true
   },
   {
-   "senseId": "s.kvicksilver.1",
-   "active": true
-  },
-  {
-   "senseId": "s.vakuum.1",
-   "active": false
-  },
-  {
    "senseId": "s.hektopascal.1",
-   "active": true
-  },
-  {
-   "senseId": "s.stiga.1",
-   "active": true
-  },
-  {
-   "senseId": "s.sjunka.2",
    "active": true
   },
   {
@@ -81,123 +35,111 @@
   },
   {
    "senseId": "s.isobar.1",
-   "active": false
+   "active": true
+  },
+  {
+   "senseId": "s.luftfuktighet.1",
+   "active": true
+  },
+  {
+   "senseId": "s.avdunstning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kondensation.1",
+   "active": true
+  },
+  {
+   "senseId": "s.mättad.1",
+   "active": true
+  },
+  {
+   "senseId": "s.relativ-luftfuktighet.1",
+   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Luften väger",
+  "titleSv": "Tryck och vatten i luften",
   "paragraphs": [
-   "Det känns som om luften inte väger något, men det gör den. Ovanför varje kvadratmeter av jordens yta finns det en lång luftpelare som väger ungefär tio ton. Den vikten trycker på allt som finns på marken. Det kallar vi lufttryck.",
-   "Vi märker inte trycket, eftersom det trycker lika mycket från alla håll, och eftersom det finns luft också inne i kroppen. Men när vi åker upp på ett högt berg är luftpelaren ovanför oss kortare. Då blir lufttrycket lägre och luften tunnare. Luftens densitet är lägre, och det blir svårare att andas. På 5 500 meters höjd är lufttrycket bara ungefär hälften så högt som vid havet.",
-   "År 1643 gjorde Evangelista Torricelli från Italien ett känt försök. Han fyllde ett långt glasrör med kvicksilver och ställde det upp och ner i en skål med kvicksilver. Kvicksilvret sjönk lite, men det stannade på 76 centimeters höjd. Ovanför kvicksilvret blev det ett vakuum. Det var luftens tryck på kvicksilvret i skålen som höll kvar kvicksilvret i röret. Torricelli hade gjort den första barometern.",
-   "I dag mäter man lufttrycket i hektopascal. Vid havsnivån är lufttrycket i genomsnitt 1013 hektopascal. Men det ändras hela tiden. När lufttrycket stiger, kommer det ofta ett högtryck med fint väder. När det sjunker, kommer det ofta ett lågtryck med moln, regn och blåst.",
-   "På SMHI:s väderkartor kan man se högtryck och lågtryck. Linjerna på kartan kallas isobarer. De går genom platser med samma lufttryck."
+   "Luften runt jorden väger, och den trycker på allt som finns på marken. Det kallas lufttryck. Man mäter lufttrycket med en barometer, och måttet heter hektopascal. Vid havet är lufttrycket i genomsnitt ungefär 1013 hektopascal.",
+   "Lufttrycket är inte lika överallt. Ett högtryck är ett område där trycket är högre än runt omkring. Där sjunker luften nedåt, och det bildas sällan moln. Ett lågtryck har lägre tryck. Där stiger luften, och det blir ofta moln, regn och blåst. På en väderkarta ritar man isobarer, linjer som går genom platser med samma lufttryck. När isobarerna ligger tätt blåser det mycket.",
+   "Luften innehåller också vatten i form av vattenånga. Hur mycket vatten det finns i luften kallas luftfuktighet. Vattnet kommer dit genom avdunstning från hav, sjöar och växter. Avdunstningen är störst när det är varmt, torrt och blåsigt.",
+   "Luft kan bara hålla en viss mängd vattenånga. När den inte kan ta upp mer, säger man att den är mättad. Varm luft kan hålla mer än kall luft. Därför visar man ofta den relativa luftfuktigheten: hur mycket vattenånga luften innehåller, i procent av det som den kan hålla.",
+   "När varm och fuktig luft blir kall, blir den mättad, och vattenångan blir till små droppar. Det kallas kondensation. Så bildas moln högt uppe i luften, och så blir spegeln våt när man har duschat."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Ungefär hur mycket väger luftpelaren ovanför en kvadratmeter?",
+    "promptSv": "Vad mäter man lufttrycket med?",
     "options": [
-     "Tio ton",
-     "Ett kilo",
-     "Hundra kilo",
-     "Tusen ton"
+     "En termometer",
+     "En barometer",
+     "En isobar",
+     "En våg"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Ovanför varje kvadratmeter … finns det en lång luftpelare som väger ungefär tio ton.",
-    "explanationJa": "{約|やく}10トンです。"
+    "correctIndex": 1,
+    "explanationSv": "Man mäter lufttrycket med en barometer, och måttet heter hektopascal.",
+    "explanationJa": "{気圧|きあつ}は{気圧計|きあつけい}で{測|はか}り、{単位|たんい}はヘクトパスカルです。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför blir lufttrycket lägre uppe på ett berg?",
+    "focus": "usage",
+    "promptSv": "Vad visar isobarer på en väderkarta?",
     "options": [
-     "Det är kallare där",
-     "Luftpelaren ovanför är kortare",
-     "Det finns mer kvicksilver där",
-     "Det blåser mer där"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "… när vi åker upp på ett högt berg är luftpelaren ovanför oss kortare.",
-    "explanationJa": "{上|うえ}にある{空気|くうき}の{柱|はしら}が{短|みじか}いからです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad använde Torricelli i sitt försök?",
-    "options": [
-     "Vatten i en flaska",
-     "En ballong med luft",
-     "Kvicksilver i ett glasrör",
-     "En termometer"
+     "Platser med samma temperatur",
+     "Var det regnar",
+     "Platser med samma lufttryck",
+     "Hur högt molnen är"
     ],
     "correctIndex": 2,
-    "explanationSv": "Han fyllde ett långt glasrör med kvicksilver …",
-    "explanationJa": "ガラス{管|かん}に{水銀|すいぎん}を{入|い}れました。"
+    "explanationSv": "På en väderkarta ritar man isobarer, linjer som går genom platser med samma lufttryck.",
+    "explanationJa": "{等圧線|とうあつせん}は、{気圧|きあつ}が{同|おな}じ{場所|ばしょ}を{結|むす}んだ{線|せん}です。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "I ett högtryck stiger luften uppåt, och det bildas många moln.",
+    "correct": false,
+    "explanationSv": "Där sjunker luften nedåt, och det bildas sällan moln.",
+    "explanationJa": "{高気圧|こうきあつ}では{空気|くうき}が{下|さ}がるので、{雲|くも}はほとんどできません。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Vid havsnivån är lufttrycket alltid exakt 1013 hektopascal.",
-    "correct": false,
-    "explanationSv": "Vid havsnivån är lufttrycket i genomsnitt 1013 hektopascal. Men det ändras hela tiden.",
-    "explanationJa": "1013は{平均|へいきん}で、{気圧|きあつ}はいつも{変|か}わります。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q5",
     "focus": "inference",
-    "statementSv": "Om barometern visar att lufttrycket sjunker, kan det bli regn.",
+    "statementSv": "Luft med en relativ luftfuktighet på 100 procent kan inte ta upp mer vattenånga.",
     "correct": true,
-    "explanationSv": "När det sjunker, kommer det ofta ett lågtryck med moln, regn och blåst.",
-    "explanationJa": "{気圧|きあつ}が{下|さ}がると、{雨|あめ}になることがよくあります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Normalt lufttryck vid havsytan är 1013,25 hPa. På ungefär 5,5 km höjd är lufttrycket hälften så högt.",
-    "source": "SMHI Kunskapsbanken, ”Lufttryck”; NOAA National Weather Service, ”Air Pressure”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "explanationSv": "När den inte kan ta upp mer, säger man att den är mättad.",
+    "explanationJa": "{相対湿度|そうたいしつど}100パーセントの{空気|くうき}は{飽和|ほうわ}していて、それ{以上|いじょう}{水蒸気|すいじょうき}をふくめません。"
    },
    {
-    "text": "Luftpelaren över en kvadratmeter väger omkring 10 ton (101 325 N/m² ÷ 9,81 m/s² ≈ 10 300 kg).",
-    "source": "Encyclopaedia Britannica, ”atmospheric pressure”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Evangelista Torricelli gjorde 1643 den första kvicksilverbarometern. Vid normalt lufttryck står kvicksilverpelaren omkring 760 mm (76 cm) hög, med ett vakuum ovanför.",
-    "source": "Encyclopaedia Britannica, ”Evangelista Torricelli”, ”barometer”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "I högtryck sjunker luften och det blir oftast uppehållsväder; i lågtryck stiger luften och det bildas moln och nederbörd. Isobarer förbinder platser med samma lufttryck.",
-    "source": "SMHI Kunskapsbanken, ”Högtryck och lågtryck”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "I Sverige blev det förbjudet att sälja kvicksilvertermometrar 1993, och sedan 2009 är kvicksilver i stort sett förbjudet att använda i varor.",
-    "source": "Förordning (1991:1290) om kvicksilverhaltiga produkter; Kemikalieinspektionen, ”Kvicksilver”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "kind": "choice",
+    "id": "q5",
+    "focus": "detail",
+    "promptSv": "När är avdunstningen störst?",
+    "options": [
+     "När det är kallt och stilla",
+     "När det regnar",
+     "När det är dimma",
+     "När det är varmt, torrt och blåsigt"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Avdunstningen är störst när det är varmt, torrt och blåsigt.",
+    "explanationJa": "{暖|あたた}かく、{乾燥|かんそう}していて、{風|かぜ}が{強|つよ}いときに{蒸発|じょうはつ}がいちばん{多|おお}くなります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om lufttryck och om hur det känns när trycket ändras.",
+  "scenarioSv": "Ni pratar om väder och om luften inomhus och utomhus.",
   "discussionPoints": [
-   "Har du känt att det tryckte i öronen på ett flygplan eller på ett berg?",
-   "Tittar du på barometern eller på väderkartan för att veta vad det blir för väder?",
-   "Tycker du om högtryck på vintern, när det är kallt och klart?",
-   "Tror du att människor kan känna i kroppen när lufttrycket ändras?"
+   "Tittar du på väderkartor? Vad brukar du titta efter?",
+   "Hur känns luften i Japan på sommaren jämfört med i Sverige?",
+   "Var ser du kondensation hemma på vintern?",
+   "Vad gör du när luften inomhus är för torr?"
   ]
  },
  "standard": 2

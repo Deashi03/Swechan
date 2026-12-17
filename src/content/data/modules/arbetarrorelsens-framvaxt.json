@@ -1,7 +1,7 @@
 {
  "id": "m.arbetarrorelsens-framvaxt",
- "contentVersion": 6,
- "updatedAt": "2026-12-13",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-17",
  "titleSv": "Arbetarrörelsens framväxt",
  "titleJa": "{労働運動|ろうどううんどう}の{誕生|たんじょう}",
  "descriptionSv": "Lär dig berätta om hur arbetarna i Sverige organiserade sig i fackföreningar och folkrörelser och kämpade för bättre villkor, kortare arbetsdagar och allmän rösträtt.",
@@ -13,11 +13,10 @@
  ],
  "level": "B2",
  "prerequisites": [
-  "m.industrialiseringens-fabriker",
-  "m.nagot-gar-sonder"
+  "m.industrialiseringens-fabriker"
  ],
  "related": [],
- "recommendedOrder": 1945,
+ "recommendedOrder": 1900.6046999999999,
  "words": [
   {
    "senseId": "s.arbetarklass.1",
@@ -41,7 +40,7 @@
   },
   {
    "senseId": "s.facklig.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.strejk.1",
@@ -49,50 +48,14 @@
   },
   {
    "senseId": "s.strejkbrytare.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.lockout.1",
-   "active": false
-  },
-  {
-   "senseId": "s.arbetsgivare.1",
    "active": true
   },
   {
    "senseId": "s.kollektivavtal.1",
-   "active": true
-  },
-  {
-   "senseId": "s.demonstration.1",
-   "active": true
-  },
-  {
-   "senseId": "s.första-maj.1",
-   "active": true
-  },
-  {
-   "senseId": "s.åttatimmarsdag.1",
-   "active": true
-  },
-  {
-   "senseId": "s.socialdemokrati.1",
-   "active": true
-  },
-  {
-   "senseId": "s.allmän-rösträtt.1",
-   "active": true
-  },
-  {
-   "senseId": "s.folkrörelse.1",
-   "active": true
-  },
-  {
-   "senseId": "s.nykterhetsrörelse.1",
-   "active": true
-  },
-  {
-   "senseId": "s.solidaritet.1",
    "active": true
   }
  ],
@@ -102,14 +65,14 @@
    "Med industrialiseringen växte en ny arbetarklass fram i Sverige. Arbetarna hade låga löner och långa arbetsdagar, och många familjer levde i fattigdom. En arbetare ensam kunde inte ändra något. Därför började arbetarna organisera sig.",
    "Så växte arbetarrörelsen fram. Arbetarna bildade fackföreningar, och 1898 bildades LO, som samlade de fackliga organisationerna. Ett vanligt sätt att ställa krav var att strejka. Arbetsgivarna svarade ibland med lockout, eller tog in strejkbrytare som gjorde arbetet i stället.",
    "År 1909 kom storstrejken, när omkring 300 000 arbetare slutade arbeta. Strejken gick inte bra för arbetarna, men rörelsen fortsatte att växa. Med tiden började fackföreningarna och arbetsgivarna skriva kollektivavtal om löner och arbetstider.",
-   "År 1890 gick tiotusentals människor i en stor demonstration i Stockholm på första maj. De krävde åttatimmarsdag. Socialdemokratin blev arbetarrörelsens politiska idé, och Socialdemokraterna bildades 1889. En av de första ledarna var Hjalmar Branting. Arbetarrörelsen arbetade också för allmän rösträtt.",
-   "Arbetarrörelsen var en av flera stora folkrörelser. En annan var nykterhetsrörelsen, som ville att folk skulle sluta dricka brännvin. I rörelserna lärde sig vanliga människor att hålla möten, läsa och diskutera. Känslan av solidaritet var stark: tillsammans var de starka."
+   "År 1890 gick tiotusentals människor i en stor demonstration i Stockholm på första maj. De krävde att en arbetsdag skulle vara högst åtta timmar. Socialdemokratin blev arbetarrörelsens politiska idé, och Socialdemokraterna bildades 1889. En av de första ledarna var Hjalmar Branting. Arbetarrörelsen arbetade också för allmän rösträtt.",
+   "Arbetarrörelsen var en av flera stora folkrörelser. En annan rörelse ville att folk skulle sluta dricka brännvin. I rörelserna lärde sig vanliga människor att hålla möten, läsa och diskutera. Känslan av gemenskap var stark: tillsammans var de starka."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför började arbetarna organisera sig?",
     "options": [
      "De ville bli fabriksägare",
@@ -133,7 +96,7 @@
      "De demonstrerade på första maj"
     ],
     "correctIndex": 2,
-    "explanationSv": "Arbetsgivarna svarade ibland med lockout …",
+    "explanationSv": "Arbetsgivarna svarade ibland med lockout, eller tog in strejkbrytare som gjorde arbetet i stället.",
     "explanationJa": "ロックアウトでは、{雇|やと}い{主|ぬし}が{労働者|ろうどうしゃ}を{働|はたら}かせませんでした。"
    },
    {
@@ -143,13 +106,13 @@
     "promptSv": "Vad krävde människorna i demonstrationen på första maj 1890?",
     "options": [
      "En ny kung",
-     "Åttatimmarsdag",
+     "Högst åtta timmars arbete om dagen",
      "Lägre skatter för fabriksägare",
      "Mer brännvin"
     ],
     "correctIndex": 1,
-    "explanationSv": "De krävde åttatimmarsdag.",
-    "explanationJa": "8{時間|じかん}{労働制|ろうどうせい}を{求|もと}めました。"
+    "explanationSv": "De krävde att en arbetsdag skulle vara högst åtta timmar.",
+    "explanationJa": "{一日|いちにち}の{労働|ろうどう}を{最大|さいだい}8{時間|じかん}にすることを{求|もと}めました。"
    },
    {
     "kind": "truefalse",
@@ -168,38 +131,6 @@
     "correct": true,
     "explanationSv": "I rörelserna lärde sig vanliga människor att hålla möten, läsa och diskutera.",
     "explanationJa": "{会議|かいぎ}の{開|ひら}き{方|かた}や、{読|よ}んで{議論|ぎろん}することを{学|まな}びました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Socialdemokraterna (Sveriges socialdemokratiska arbetareparti) grundades 1889. Hjalmar Branting blev partiets ledare och 1896 dess första ledamot i riksdagen.",
-    "source": "Nationalencyklopedin, uppslagsorden Sveriges socialdemokratiska arbetareparti och Hjalmar Branting",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Landsorganisationen i Sverige (LO) bildades 1898.",
-    "source": "Nationalencyklopedin, uppslagsordet Landsorganisationen i Sverige; LO, LO:s historia",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Storstrejken 1909 hade omkring 300 000 deltagare och slutade med nederlag för arbetarna.",
-    "source": "Nationalencyklopedin, uppslagsordet storstrejken",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Den första stora förstamajdemonstrationen i Stockholm hölls 1890 med krav på åtta timmars arbetsdag. Lagen om åtta timmars arbetsdag beslutades 1919.",
-    "source": "Nationalencyklopedin, uppslagsorden första maj och arbetstid",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Väckelserörelsen, nykterhetsrörelsen och arbetarrörelsen räknas som de klassiska svenska folkrörelserna.",
-    "source": "Nationalencyklopedin, uppslagsordet folkrörelser",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
    }
   ]
  },

@@ -1,37 +1,26 @@
 {
  "id": "m.lan-och-amortering",
- "contentVersion": 8,
- "updatedAt": "2026-12-13",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-17",
  "titleSv": "Lån och amortering",
  "titleJa": "ローンと{返済|へんさい}",
- "descriptionSv": "Här lär du dig vad som händer när man lånar pengar till en bostad eller en bil. Du förstår hur banken prövar om du har råd, kan välja mellan fast och rörlig ränta och förklara skillnaden mellan ränta och amortering.",
- "descriptionJa": "{住宅|じゅうたく}や{車|くるま}のためにお{金|かね}を{借|か}りるとき{何|なに}が{起|お}こるかを{学|まな}びます。{銀行|ぎんこう}が{返済能力|へんさいのうりょく}をどう{審査|しんさ}するかがわかり、{固定金利|こていきんり}と{変動金利|へんどうきんり}を{選|えら}んだり、{利息|りそく}と{元金返済|がんきんへんさい}の{違|ちが}いを{説明|せつめい}したりできるようになります。",
+ "descriptionSv": "Lär dig förstå vad banken frågar och föreslår när du vill låna pengar till en bostad.",
+ "descriptionJa": "{住宅|じゅうたく}を{買|か}うためにお{金|かね}を{借|か}りるとき、{銀行|ぎんこう}が{何|なに}を{聞|き}き、{何|なに}を{提案|ていあん}するかを{理解|りかい}できるようになります。",
  "categoryId": "R03-A03-T01",
  "tags": [
+  "vardag",
   "ekonomi",
-  "privatekonomi"
+  "bolån"
  ],
  "level": "B2",
  "prerequisites": [
-  "m.ranta-och-inflation-i-vardagen"
+  "m.arbetsplatskonflikter"
  ],
  "related": [],
- "recommendedOrder": 1504,
+ "recommendedOrder": 1500.7163,
  "words": [
   {
-   "senseId": "s.lån.1",
-   "active": true
-  },
-  {
-   "senseId": "s.låntagare.1",
-   "active": false
-  },
-  {
    "senseId": "s.långivare.1",
-   "active": false
-  },
-  {
-   "senseId": "s.bolån.1",
    "active": true
   },
   {
@@ -44,14 +33,10 @@
   },
   {
    "senseId": "s.kreditprövning.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.kreditupplysning.1",
-   "active": false
-  },
-  {
-   "senseId": "s.betalningsanmärkning.1",
    "active": true
   },
   {
@@ -67,128 +52,96 @@
    "active": true
   },
   {
-   "senseId": "s.amortering.1",
+   "senseId": "s.tjänstledighet.1",
    "active": true
   },
   {
-   "senseId": "s.amorteringskrav.1",
-   "active": false
-  },
-  {
-   "senseId": "s.skuld.2",
-   "active": true
-  },
-  {
-   "senseId": "s.betala-av.1",
-   "active": true
-  },
-  {
-   "senseId": "s.privatlån.1",
+   "senseId": "s.driven.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Första bostaden",
+  "titleSv": "Den första lägenheten",
   "paragraphs": [
-   "Emma och Oskar vill köpa sin första lägenhet. De har sparat ihop till en kontantinsats, men resten måste de låna. De pratar med två långivare och jämför vad de erbjuder.",
-   "Innan de får ett lånelöfte gör banken en kreditprövning. Banken tar en kreditupplysning för att se deras inkomster och skulder och om de har någon betalningsanmärkning. Några dagar senare får båda ett brev hem om att en kreditupplysning har tagits.",
-   "De får ett lånelöfte och köper en tvåa. Bolånet blir 2,4 miljoner kronor. Nu måste de välja mellan fast ränta och rörlig ränta. Med fast ränta vet de exakt vad lånet kostar de närmaste åren. De väljer fast ränta på halva lånet och rörlig ränta på resten.",
-   "Eftersom lånet är mer än hälften av lägenhetens värde gäller amorteringskravet. De måste amortera minst en procent av lånet varje år. Amorteringen är inte en kostnad på samma sätt som räntan: pengarna gör skulden mindre.",
-   "Emma har också ett gammalt privatlån för en bil, med hög ränta. – Vi vill betala av det först, säger hon. Som låntagare vill de ha så lite dyra skulder som möjligt."
+   "Emma och Simon vill köpa sin första lägenhet. De har sparat i flera år till kontantinsatsen, och nu ska de söka ett lånelöfte.",
+   "De jämför tre långivare på nätet. Varje bank gör en kreditprövning, och Emma och Simon får brev hem om att någon har tagit en kreditupplysning på dem. – Det är helt normalt, säger rådgivaren på banken.",
+   "Men det finns ett problem: Emma har ett års tjänstledighet, eftersom hon studerar. Banken vill veta när hon kommer tillbaka till jobbet. Emma visar ett papper från sin arbetsgivare. Hon har kvar sin anställning, så det går bra.",
+   "Sedan pratar de om räntan. – Med rörlig ränta blir det billigare om räntorna går ner, säger rådgivaren. Men med fast ränta vet ni vad det kostar de närmaste åren. De bestämmer sig för att ha hälften av lånet med fast ränta och hälften med rörlig.",
+   "De ska också amortera varje månad. – Ni verkar drivna, säger rådgivaren och ler. Ni har gjort en bra plan. En vecka senare får de lånelöftet."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad gör banken innan paret får ett lånelöfte?",
+    "promptSv": "Vad har Emma och Simon sparat till?",
     "options": [
-     "En kreditprövning",
-     "En visning",
-     "En amortering",
-     "En försäkring"
+     "En resa",
+     "Emmas studier",
+     "Kontantinsatsen",
+     "En ny bil"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Innan de får ett lånelöfte gör banken en kreditprövning.",
-    "explanationJa": "{融資|ゆうし}の{事前承認|じぜんしょうにん}の{前|まえ}に、{銀行|ぎんこう}は{与信審査|よしんしんさ}をします。"
+    "correctIndex": 2,
+    "explanationSv": "De har sparat i flera år till kontantinsatsen, och nu ska de söka ett lånelöfte.",
+    "explanationJa": "{二人|ふたり}は{何年|なんねん}も{頭金|あたまきん}のために{貯金|ちょきん}してきました。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Hur gör paret med räntan?",
-    "options": [
-     "Hela lånet har fast ränta",
-     "Hela lånet har rörlig ränta",
-     "De betalar ingen ränta",
-     "Halva lånet har fast ränta och resten rörlig"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "De väljer fast ränta på halva lånet och rörlig ränta på resten.",
-    "explanationJa": "ローンの{半分|はんぶん}を{固定金利|こていきんり}、{残|のこ}りを{変動金利|へんどうきんり}にしました。"
+    "focus": "inference",
+    "statementSv": "Emma och Simon blir oroliga när de får brev om kreditupplysningar.",
+    "correct": true,
+    "explanationSv": "– Det är helt normalt, säger rådgivaren på banken.",
+    "explanationJa": "アドバイザーが「まったく{普通|ふつう}のことです」と{言|い}っているので、{二人|ふたり}は{手紙|てがみ}を{見|み}て{心配|しんぱい}したのだとわかります。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför måste de amortera?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att Emma har tjänstledighet?",
     "options": [
-     "Emma har en betalningsanmärkning",
-     "Räntan är rörlig",
-     "Lånet är mer än hälften av lägenhetens värde",
-     "Lägenheten är en tvåa"
+     "Hon har slutat på jobbet.",
+     "Hon är ledig från jobbet men har kvar sin anställning.",
+     "Hon är sjuk.",
+     "Hon har semester i en vecka."
     ],
-    "correctIndex": 2,
-    "explanationSv": "Eftersom lånet är mer än hälften av lägenhetens värde gäller amorteringskravet.",
-    "explanationJa": "ローンが{住宅|じゅうたく}の{価値|かち}の{半分|はんぶん}を{超|こ}えるからです。"
+    "correctIndex": 1,
+    "explanationSv": "Hon har kvar sin anställning, så det går bra.",
+    "explanationJa": "エマは{休職中|きゅうしょくちゅう}ですが、{雇用|こよう}は{続|つづ}いています。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "usage",
-    "statementSv": "När man amorterar blir skulden mindre.",
-    "correct": true,
-    "explanationSv": "Amorteringen är inte en kostnad på samma sätt som räntan: pengarna gör skulden mindre.",
-    "explanationJa": "{元金|がんきん}を{返済|へんさい}すると{借金|しゃっきん}が{減|へ}ります。"
+    "focus": "detail",
+    "promptSv": "Hur gör de med räntan?",
+    "options": [
+     "Bara fast ränta",
+     "Bara rörlig ränta",
+     "Hälften fast och hälften rörlig",
+     "De väntar med att bestämma."
+    ],
+    "correctIndex": 2,
+    "explanationSv": "De bestämmer sig för att ha hälften av lånet med fast ränta och hälften med rörlig.",
+    "explanationJa": "ローンの{半分|はんぶん}を{固定金利|こていきんり}に、{半分|はんぶん}を{変動金利|へんどうきんり}にすることにしました。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Emma vill vänta med att betala privatlånet.",
+    "focus": "detail",
+    "statementSv": "Emma och Simon får inget lånelöfte.",
     "correct": false,
-    "explanationSv": "– Vi vill betala av det först, säger hon.",
-    "explanationJa": "{個人|こじん}ローンを{先|さき}に{返|かえ}すつもりです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Från den 1 april 2026 gäller nya regler för bolån: den som lånar mer än 50 procent av bostadens värde ska amortera minst 1 procent per år, och mer än 70 procent minst 2 procent. Det skärpta amorteringskravet för stora lån i förhållande till inkomsten är borttaget.",
-    "source": "Regeringens proposition 2025/26:119 Utveckling av makrotillsynsområdet; Konsumenternas: Nya amorteringsregler (2026-03-30)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Den som lånar ut pengar till en konsument måste först göra en kreditprövning.",
-    "source": "Konsumentkreditlagen (2010:1846)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Den som en kreditupplysning gäller får en kopia av uppgifterna.",
-    "source": "Kreditupplysningslagen (1973:1173)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "explanationSv": "En vecka senare får de lånelöftet.",
+    "explanationJa": "1{週間後|しゅうかんご}に、{二人|ふたり}は{融資|ゆうし}の{事前承認|じぜんしょうにん}をもらいます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om lån och om att köpa en bostad.",
+  "scenarioSv": "Du pratar med en vän som funderar på att köpa en bostad.",
   "discussionPoints": [
-   "Är det vanligt att låna för att köpa en bostad i ditt land?",
-   "Skulle du välja fast eller rörlig ränta? Varför?",
-   "Vad är bra och dåligt med amorteringskravet?",
-   "Vilka lån tycker du att man ska undvika?"
+   "Vad tycker du är bäst: fast eller rörlig ränta? Varför?",
+   "Hur sparar man till en kontantinsats?",
+   "Vad skulle du fråga banken innan du tar ett stort lån?",
+   "Är det vanligare att hyra eller att köpa en bostad i Japan?"
   ]
  },
  "standard": 2

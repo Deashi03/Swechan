@@ -1,30 +1,25 @@
 {
  "id": "m.kvalitetskontroll",
- "contentVersion": 10,
- "updatedAt": "2026-12-13",
- "titleSv": "Kvalitetskontroll",
- "titleJa": "{品質|ひんしつ}{検査|けんさ}",
- "descriptionSv": "Hur företag ser till att varor håller rätt kvalitet: hur man kontrollerar och inspekterar delar, vad som händer med defekta varor, varför standarder, certifiering och spårbarhet behövs och hur en vara återkallas när något har gått fel.",
- "descriptionJa": "{企業|きぎょう}が{商品|しょうひん}の{品質|ひんしつ}を{守|まも}るしくみ：{部品|ぶひん}の{確認|かくにん}と{検査|けんさ}、{不良品|ふりょうひん}の{扱|あつか}い、{規格|きかく}・{認証|にんしょう}・トレーサビリティが{必要|ひつよう}な{理由|りゆう}、そして{問題|もんだい}が{起|お}きたときのリコールについて{学|まな}びます。",
+ "contentVersion": 11,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Kontroll, certifiering och återkallelse",
+ "titleJa": "{検査|けんさ}、{認証|にんしょう}、リコール",
+ "descriptionSv": "Lär dig tala om hur företag hittar och förebygger fel och vad som händer när en farlig vara redan har sålts.",
+ "descriptionJa": "{企業|きぎょう}が{欠陥|けっかん}をどう{見|み}つけ、どう{防|ふせ}ぐか、そして{危険|きけん}な{商品|しょうひん}がすでに{売|う}られたときに{何|なに}が{起|お}こるかを{話|はな}せるようになります。",
  "categoryId": "R07-A04-T04",
  "tags": [
   "teknik",
-  "tillverkning",
-  "kvalitet"
+  "industri"
  ],
  "level": "B2",
  "prerequisites": [
-  "m.montering"
+  "m.3d-utskrift"
  ],
  "related": [],
- "recommendedOrder": 4047,
+ "recommendedOrder": 4010.6294,
  "words": [
   {
    "senseId": "s.kvalitetskontroll.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kontrollera.1",
    "active": true
   },
   {
@@ -32,27 +27,11 @@
    "active": true
   },
   {
-   "senseId": "s.stickprov.1",
-   "active": true
-  },
-  {
-   "senseId": "s.checklista.1",
-   "active": false
-  },
-  {
    "senseId": "s.defekt.1",
    "active": true
   },
   {
-   "senseId": "s.spricka.1",
-   "active": false
-  },
-  {
    "senseId": "s.felfri.1",
-   "active": true
-  },
-  {
-   "senseId": "s.avvikelse.1",
    "active": true
   },
   {
@@ -60,19 +39,7 @@
    "active": true
   },
   {
-   "senseId": "s.godkänd.1",
-   "active": true
-  },
-  {
-   "senseId": "s.underkänd.1",
-   "active": false
-  },
-  {
    "senseId": "s.kvalitetssäkring.1",
-   "active": true
-  },
-  {
-   "senseId": "s.standard.2",
    "active": true
   },
   {
@@ -88,92 +55,92 @@
    "active": true
   },
   {
-   "senseId": "s.reklamation.1",
-   "active": false
+   "senseId": "s.produktionslinje.1",
+   "active": true
   }
  ],
  "reading": {
-  "titleSv": "När något är fel",
+  "titleSv": "Från produktionslinje till kund",
   "paragraphs": [
-   "Sofia arbetar med kvalitetskontroll på en fabrik som tillverkar delar till bromsar. Varje morgon tar hon stickprov: hon plockar ut tjugo delar från det löpande bandet och kontrollerar dem enligt en checklista.",
-   "Hon mäter delarna och inspekterar ytan noga. En dag hittar hon en del med en liten spricka. – Den är defekt, säger hon. Vi måste kassera delen. Alla andra delar är felfria, men Sofia skriver ändå en rapport om avvikelsen.",
-   "Delar som är godkända får en grön lapp. En underkänd del får aldrig lämna fabriken. – Det är bättre att hitta felen här än att kunderna hittar dem, säger hennes chef. Men det bästa är god kvalitetssäkring, så att felen inte uppstår alls.",
-   "Fabriken följer en internationell standard och har en certifiering som kontrolleras varje år. Varje parti får ett nummer, så att man kan se när och var delarna tillverkades. Den spårbarheten är viktig.",
-   "För några år sedan hade en biltillverkare problem med bromsar från en annan fabrik. Tack vare numret på varje parti kunde man se exakt vilka bilar som hade fått de defekta delarna. Företaget återkallade bara de bilarna, och kunderna behövde inte göra någon reklamation själva."
+   "I en modern fabrik rör sig tusentals produkter varje dag längs en produktionslinje. Det är omöjligt att få alla helt felfria. Därför har varje seriöst företag en kvalitetskontroll, där man mäter, testar eller tittar på varorna innan de lämnar fabriken.",
+   "På vissa platser längs linjen står personer som inspekterar delarna noga. I dag tar kameror och mätinstrument ofta över en stor del av arbetet. Om en del är defekt tas den bort från linjen. Ibland kan den lagas, men ofta måste man kassera den.",
+   "Det är ändå dyrt att hitta felen först i slutet. Därför arbetar företagen också med kvalitetssäkring. Det betyder att man har tydliga rutiner, checklistor och utbildning i varje steg, så att felen inte uppstår från början.",
+   "Många kunder vill se bevis på att ett företag arbetar på rätt sätt. Då kan företaget ansöka om en certifiering. En oberoende organisation granskar hur man arbetar och visar att företaget följer en internationell standard för kvalitet.",
+   "Även med bra rutiner kan något gå fel. Om en farlig defekt upptäcks efter att varorna har sålts, måste företaget återkalla dem. Då är spårbarhet avgörande. Varje vara har ett nummer som visar när och var den tillverkades. Tack vare det behöver företaget bara återkalla ett visst parti, inte alla varor av samma modell."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad tillverkar fabriken där Sofia arbetar?",
+    "promptSv": "Vad händer ofta med en defekt del?",
     "options": [
-     "Leksaker",
-     "Delar till bromsar",
-     "Möbler",
-     "Telefoner"
+     "Den skickas till kunden",
+     "Den kasseras",
+     "Den får en certifiering",
+     "Den blir felfri av sig själv"
     ],
     "correctIndex": 1,
-    "explanationSv": "Sofia arbetar med kvalitetskontroll på en fabrik som tillverkar delar till bromsar.",
-    "explanationJa": "ブレーキの{部品|ぶひん}を{作|つく}っている{工場|こうじょう}です。"
+    "explanationSv": "Ibland kan den lagas, men ofta måste man kassera den.",
+    "explanationJa": "{修理|しゅうり}できることもありますが、{廃棄|はいき}しなければならないことも{多|おお}いです。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad hittar Sofia på en av delarna?",
-    "options": [
-     "En liten spricka",
-     "En fläck",
-     "Ett fel nummer",
-     "En skruv som fattas"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "En dag hittar hon en del med en liten spricka.",
-    "explanationJa": "{部品|ぶひん}のひとつに{小|ちい}さなひびを{見|み}つけました。"
+    "statementSv": "I dag gör kameror och mätinstrument en stor del av kontrollen.",
+    "correct": true,
+    "explanationSv": "I dag tar kameror och mätinstrument ofta över en stor del av arbetet.",
+    "explanationJa": "{今|いま}では、カメラや{計測器|けいそくき}が{作業|さぎょう}の{多|おお}くを{担|にな}うことがよくあります。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad är det bästa enligt chefen?",
+    "promptSv": "Vilket ord beskriver arbetet med att förebygga fel i varje steg?",
     "options": [
-     "God kvalitetssäkring, så att felen inte uppstår",
-     "Att kunderna hittar felen",
-     "Att kontrollera fler delar",
-     "Att tillverka snabbare"
+     "Kvalitetskontroll",
+     "Kvalitetssäkring",
+     "Spårbarhet",
+     "Certifiering"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Men det bästa är god kvalitetssäkring, så att felen inte uppstår alls.",
-    "explanationJa": "{欠陥|けっかん}がそもそも{起|お}きないようにする{品質|ひんしつ}{保証|ほしょう}がいちばんだと{言|い}っています。"
+    "correctIndex": 1,
+    "explanationSv": "Därför arbetar företagen också med kvalitetssäkring.",
+    "explanationJa": "そのため、{企業|きぎょう}は{品質|ひんしつ}{保証|ほしょう}にも{取|と}り{組|く}んでいます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Varje parti får ett nummer.",
-    "correct": true,
-    "explanationSv": "Varje parti får ett nummer, så att man kan se när och var delarna tillverkades.",
-    "explanationJa": "どのロットにも{番号|ばんごう}が{付|つ}けられます。"
+    "focus": "inference",
+    "promptSv": "Varför är spårbarhet bra när en vara måste återkallas?",
+    "options": [
+     "Varorna blir felfria",
+     "Företaget slipper kvalitetskontroll",
+     "Man kan återkalla bara de varor som har felet",
+     "Kunderna får en certifiering"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Tack vare det behöver företaget bara återkalla ett visst parti, inte alla varor av samma modell.",
+    "explanationJa": "そのおかげで、{同|おな}じモデルのすべての{商品|しょうひん}ではなく、{特定|とくてい}のロットだけを{回収|かいしゅう}すればよいのです。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Biltillverkaren återkallade alla sina bilar.",
+    "statementSv": "Enligt texten är det billigast att hitta felen i slutet av produktionen.",
     "correct": false,
-    "explanationSv": "Företaget återkallade bara de bilarna …",
-    "explanationJa": "{欠陥|けっかん}のある{部品|ぶひん}が{使|つか}われた{車|くるま}だけをリコールしました。"
+    "explanationSv": "Det är ändå dyrt att hitta felen först i slutet.",
+    "explanationJa": "それでも、{最後|さいご}になって{初|はじ}めて{欠陥|けっかん}を{見|み}つけるのは{費用|ひよう}がかかります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om kvalitet, fel och reklamationer.",
+  "scenarioSv": "Ni pratar om kvalitet på varor ni har köpt.",
   "discussionPoints": [
-   "Har du köpt en vara som var defekt? Vad gjorde du?",
-   "Har du hört om ett företag som återkallade en produkt?",
-   "Varför tror du att spårbarhet är viktigt för mat?",
-   "I vilka yrken är kvalitetskontroll särskilt viktig?"
+   "Har du någon gång köpt en defekt vara? Vad gjorde du då?",
+   "Har en vara som du äger blivit återkallad?",
+   "Litar du mer på ett företag som har en certifiering?",
+   "Vilka varor tycker du är viktigast att inspektera noga?"
   ]
  },
  "standard": 2

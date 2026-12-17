@@ -1,10 +1,10 @@
 {
  "id": "m.modellbygge",
- "contentVersion": 3,
- "updatedAt": "2026-12-09",
+ "contentVersion": 4,
+ "updatedAt": "2026-12-17",
  "titleSv": "Modellbygge",
  "titleJa": "{模型|もけい}{作|づく}り",
- "descriptionSv": "Du lär dig att beskriva hur man bygger en modell steg för steg, från byggsatsen i lådan till den färdiga modellen på hyllan, och att tala om verktygen och om vad som gör en modell lik verkligheten.",
+ "descriptionSv": "Lär dig beskriva hur man bygger en modell steg för steg, från byggsatsen i lådan till den färdiga modellen på hyllan, och att tala om verktygen och om vad som gör en modell lik verkligheten.",
  "descriptionJa": "キットの{箱|はこ}を{開|あ}けてから、{完成|かんせい}した{模型|もけい}を{棚|たな}に{飾|かざ}るまでの{手順|てじゅん}を{説明|せつめい}できるようになります。{使|つか}う{道具|どうぐ}や、{模型|もけい}を{本物|ほんもの}らしく{見|み}せるものについても{話|はな}せます。",
  "categoryId": "R08-A05-T03",
  "tags": [
@@ -14,10 +14,10 @@
  ],
  "level": "B1",
  "prerequisites": [
-  "m.smyckestillverkning"
+  "m.scrapbooking"
  ],
  "related": [],
- "recommendedOrder": 4735,
+ "recommendedOrder": 4710.606500000001,
  "words": [
   {
    "senseId": "s.modellbygge.1",
@@ -28,19 +28,7 @@
    "active": true
   },
   {
-   "senseId": "s.byggsats.1",
-   "active": true
-  },
-  {
    "senseId": "s.modellflygplan.1",
-   "active": true
-  },
-  {
-   "senseId": "s.skala-noun.1",
-   "active": true
-  },
-  {
-   "senseId": "s.bruksanvisning.1",
    "active": true
   },
   {
@@ -52,35 +40,15 @@
    "active": true
   },
   {
-   "senseId": "s.sandpapper.1",
-   "active": true
-  },
-  {
-   "senseId": "s.pincett.1",
-   "active": true
-  },
-  {
-   "senseId": "s.limma.1",
-   "active": true
-  },
-  {
    "senseId": "s.måla.1",
    "active": true
   },
   {
    "senseId": "s.grundfärg.2",
-   "active": false
-  },
-  {
-   "senseId": "s.pensel.1",
    "active": true
   },
   {
    "senseId": "s.dekal.1",
-   "active": true
-  },
-  {
-   "senseId": "s.detalj.1",
    "active": true
   },
   {
@@ -89,14 +57,6 @@
   },
   {
    "senseId": "s.diorama.1",
-   "active": false
-  },
-  {
-   "senseId": "s.radiostyrd.1",
-   "active": false
-  },
-  {
-   "senseId": "s.tålamod.1",
    "active": true
   }
  ],
@@ -106,7 +66,7 @@
    "Erik byggde modeller när han var barn. Nu har Leo fått sin första byggsats: ett modellflygplan av plast i skala 1:72. – Modellbygge kräver tålamod, säger Erik. Vi läser bruksanvisningen först.",
    "De lägger en skärmatta på köksbordet. Erik skär ut delarna med en hobbykniv, och Leo gör kanterna släta med sandpapper. De minsta delarna håller de med en pincett.",
    "Sedan limmar de ihop planet. Limmet torkar snabbt, så varje del måste hamna rätt direkt. När planet är klart målar de det först med grå grundfärg och låter det torka till nästa dag.",
-   "På söndagen målar Leo planet grönt med en smal pensel. Till sist sätter de dit dekalerna: små siffror och märken som först ska ligga i vatten. Det är sådana detaljer som gör att modellen ser riktig ut.",
+   "På söndagen målar Leo planet grönt, mycket försiktigt. Till sist sätter de dit dekalerna: små siffror och märken som först ska ligga i vatten. Det är sådana detaljer som gör att modellen ser riktig ut.",
    "Leo ställer planet på hyllan i sitt rum. Hans farfar har en modelljärnväg i källaren, med ett helt diorama med berg, hus och små människor. Leo drömmer redan om nästa modell: en radiostyrd båt."
   ],
   "questions": [
@@ -143,7 +103,7 @@
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför måste varje del hamna rätt direkt?",
     "options": [
      "Delarna är mycket dyra",

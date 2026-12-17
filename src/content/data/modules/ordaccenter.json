@@ -1,22 +1,21 @@
 {
  "id": "m.ordaccenter",
- "contentVersion": 11,
- "updatedAt": "2026-12-13",
+ "contentVersion": 12,
+ "updatedAt": "2026-12-17",
  "titleSv": "Ordaccenter",
  "titleJa": "{語|ご}アクセント",
- "descriptionSv": "Du lär dig att höra och beskriva svenskans två ordaccenter: hur tonen stiger och sjunker i accent 1 och accent 2, när accenten ger en betydelseskillnad och hur ordaccenterna låter olika i olika dialekter jämfört med japanskans tonhöjd.",
- "descriptionJa": "スウェーデン{語|ご}の{二|ふた}つの{語|ご}アクセントを{聞|き}き{取|と}って{説明|せつめい}できるようになります。アクセント1と2での{音|おと}の{上|あ}がり{下|さ}がり、アクセントで{意味|いみ}が{変|か}わる{場合|ばあい}、{方言|ほうげん}による{違|ちが}いを、{日本語|にほんご}の{高低|こうてい}アクセントと{比|くら}べながら{学|まな}びます。",
+ "descriptionSv": "Lär dig förstå hur svenskans två ordaccenter låter, när de kan ändra ett ords betydelse och hur melodin skiljer sig mellan olika delar av landet.",
+ "descriptionJa": "スウェーデン{語|ご}の{二|ふた}つの{語|ご}アクセントがどう{聞|き}こえるか、いつ{単語|たんご}の{意味|いみ}を{変|か}えるか、{地域|ちいき}によってメロディーがどう{違|ちが}うかがわかるようになります。",
  "categoryId": "R08-A01-T02",
  "tags": [
+  "vardag",
   "uttal",
   "språk"
  ],
- "level": "B2",
- "prerequisites": [
-  "m.betoningsmonster"
- ],
+ "level": "B1",
+ "prerequisites": [],
  "related": [],
- "recommendedOrder": 4325,
+ "recommendedOrder": 4310.605500000001,
  "words": [
   {
    "senseId": "s.ordaccent.1",
@@ -29,22 +28,6 @@
   {
    "senseId": "s.ton.2",
    "active": true
-  },
-  {
-   "senseId": "s.tonhöjd.1",
-   "active": false
-  },
-  {
-   "senseId": "s.stiga.1",
-   "active": true
-  },
-  {
-   "senseId": "s.sjunka.2",
-   "active": true
-  },
-  {
-   "senseId": "s.kurva.1",
-   "active": false
   },
   {
    "senseId": "s.enstavig.1",
@@ -67,19 +50,11 @@
    "active": true
   },
   {
-   "senseId": "s.förväxla.1",
+   "senseId": "s.tydlig.1",
    "active": true
   },
   {
-   "senseId": "s.härma.1",
-   "active": true
-  },
-  {
-   "senseId": "s.dialekt.1",
-   "active": true
-  },
-  {
-   "senseId": "s.uttala.1",
+   "senseId": "s.stavelse.1",
    "active": true
   }
  ],
@@ -87,9 +62,9 @@
   "titleSv": "Tanken eller tanken?",
   "paragraphs": [
    "Kenji läser en bok på svenska om ett brott. Polisen hittar en bil som har stått still hela natten, och en polis säger: ”Tanken var tom.” Kenji läser meningen högt för sin vän Elsa. Hon skrattar: – Du sa att det var tomt i ditt huvud!",
-   "Elsa förklarar att flerstaviga ord på svenska har en av två ordaccenter. Med accent 1 går tonen ner en gång. Med accent 2 stiger och sjunker tonen två gånger i många dialekter, till exempel i Stockholm. Det är det som ger svenskan dess melodi.",
-   "Oftast hörs ingen stor betydelseskillnad, men i några ordpar är accenten viktig. Tanken med accent 1 är en behållare för bensin, och tanken med accent 2 är något man tänker. Enstaviga ord, som bil och hus, har alltid accent 1.",
-   "Japanska har också en sorts ordaccent. Det japanska ordet はし kan betyda både pinnar och bro, beroende på tonhöjden. Därför tror Elsa att Kenji borde höra skillnaden lätt. Men Kenji förväxlar ofta accenterna, eftersom de svenska kurvorna ser annorlunda ut.",
+   "Elsa förklarar att flerstaviga ord på svenska har en av två ordaccenter. Med accent 1 går tonen ner en gång. Med accent 2 går tonen upp och ner två gånger i många dialekter, till exempel i Stockholm. Det är det som ger svenskan dess tydliga melodi.",
+   "Oftast hörs ingen stor betydelseskillnad, men i några ordpar är accenten viktig. Tanken med accent 1 är en behållare för bensin, och tanken med accent 2 är något man tänker. Enstaviga ord, som bil och hus, har bara en stavelse. De har alltid accent 1.",
+   "Japanska har också en sorts ordaccent. Det japanska ordet はし kan betyda både pinnar och bro, beroende på tonen. Därför tror Elsa att Kenji borde höra skillnaden lätt. Men Kenji blandar ofta ihop accenterna, eftersom de svenska tonerna går på ett annat sätt.",
    "Melodin skiljer sig också mellan olika delar av landet. I Skåne, Göteborg och Dalarna låter ordaccenterna olika, och i Finland använder de flesta som talar svenska inga ordaccenter alls. Kenji härmar Elsa tills han kan uttala båda accenterna."
   ],
   "questions": [
@@ -111,13 +86,13 @@
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför skrattar Elsa?",
     "options": [
-     "Kenji läste för fort",
-     "Boken var rolig",
-     "Kenji läste fel ord",
-     "Kenji sa tanken med fel accent"
+     "Kenji läste för fort.",
+     "Boken var rolig.",
+     "Kenji läste fel bok.",
+     "Kenji sa tanken med fel accent."
     ],
     "correctIndex": 3,
     "explanationSv": "Hon skrattar: – Du sa att det var tomt i ditt huvud!",
@@ -126,8 +101,8 @@
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vilken accent har enstaviga ord?",
+    "focus": "usage",
+    "promptSv": "Vilken accent har ett enstavigt ord som hus?",
     "options": [
      "Accent 2",
      "Accent 1",
@@ -135,7 +110,7 @@
      "Båda"
     ],
     "correctIndex": 1,
-    "explanationSv": "Enstaviga ord, som bil och hus, har alltid accent 1.",
+    "explanationSv": "De har alltid accent 1.",
     "explanationJa": "{一音節|いちおんせつ}の{単語|たんご}は、いつもアクセント1です。"
    },
    {
@@ -144,7 +119,7 @@
     "focus": "detail",
     "statementSv": "Japanska har också ord där tonen skiljer betydelsen åt.",
     "correct": true,
-    "explanationSv": "Det japanska ordet はし kan betyda både pinnar och bro, beroende på tonhöjden.",
+    "explanationSv": "Det japanska ordet はし kan betyda både pinnar och bro, beroende på tonen.",
     "explanationJa": "「はし」は{音|おと}の{上|あ}がり{下|さ}がりで「{箸|はし}」にも「{橋|はし}」にもなります。"
    },
    {
@@ -155,26 +130,6 @@
     "correct": false,
     "explanationSv": "I Skåne, Göteborg och Dalarna låter ordaccenterna olika, och i Finland använder de flesta som talar svenska inga ordaccenter alls.",
     "explanationJa": "{地域|ちいき}によって{語|ご}アクセントは{違|ちが}い、フィンランドではほとんど{使|つか}われません。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Svenskan har två ordaccenter, accent 1 och accent 2, som i några ordpar skiljer betydelse, till exempel tanken och tanken.",
-    "source": "Nationalencyklopedin, uppslagsordet accent (fonetik)",
-    "checked": "2026-11-25",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "De flesta som talar finlandssvenska använder inte skillnaden mellan accent 1 och accent 2.",
-    "source": "Institutet för de inhemska språken (Kotus), om finlandssvenskt uttal",
-    "checked": "2026-11-25",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "På japanska (Tokyodialekten) skiljer tonhöjden hashi ”pinnar” från hashi ”bro”.",
-    "source": "Nationalencyklopedin, uppslagsordet japanska",
-    "checked": "2026-11-25",
-    "recheck": "aldrig"
    }
   ]
  },

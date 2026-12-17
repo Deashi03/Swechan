@@ -1,29 +1,23 @@
 {
  "id": "m.gransvarden",
- "contentVersion": 9,
- "updatedAt": "2026-12-13",
- "titleSv": "Gränsvärden",
- "titleJa": "{極限|きょくげん}",
- "descriptionSv": "Lär dig vad ett gränsvärde är, hur en talföljd kan konvergera eller divergera och hur en graf närmar sig en asymptot, med exempel från en studsande boll och en kopp te som svalnar.",
- "descriptionJa": "{極限|きょくげん}とは{何|なに}か、{数列|すうれつ}が{収束|しゅうそく}したり{発散|はっさん}したりするとはどういうことか、グラフが{漸近線|ぜんきんせん}に{近|ちか}づくようすを、{跳|は}ねるボールや{冷|さ}めていくお{茶|ちゃ}の{例|れい}で{学|まな}びます。",
+ "contentVersion": 10,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Gränsvärden och grafer",
+ "titleJa": "{極限|きょくげん}とグラフ",
+ "descriptionSv": "Lär dig förklara när en talföljd närmar sig ett tal och när den inte gör det, och beskriva hur en graf beter sig nära en linje, ett hopp eller ett tal där den saknar värde.",
+ "descriptionJa": "{数列|すうれつ}がある{数|かず}に{近|ちか}づくときとそうでないときを{説明|せつめい}し、グラフが{直線|ちょくせん}や{跳|と}び、{値|あたい}のない{点|てん}の{近|ちか}くでどうなるかを{述|の}べられるようになります。",
  "categoryId": "R06-A02-T01",
  "tags": [
   "matematik",
   "analys"
  ],
- "level": "B2",
- "prerequisites": [
-  "m.vilseledande-statistik"
- ],
+ "level": "C1",
+ "prerequisites": [],
  "related": [],
- "recommendedOrder": 3211,
+ "recommendedOrder": 3210.5006,
  "words": [
   {
    "senseId": "s.gränsvärde.2",
-   "active": true
-  },
-  {
-   "senseId": "s.närma-sig.1",
    "active": true
   },
   {
@@ -31,158 +25,120 @@
    "active": true
   },
   {
-   "senseId": "s.talföljd.1",
-   "active": true
-  },
-  {
-   "senseId": "s.studsa.1",
-   "active": true
-  },
-  {
-   "senseId": "s.halvera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.hälften.1",
-   "active": true
-  },
-  {
-   "senseId": "s.miniräknare.1",
-   "active": true
-  },
-  {
-   "senseId": "s.decimal.1",
-   "active": true
-  },
-  {
    "senseId": "s.försumbar.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.konvergera.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.divergera.1",
-   "active": false
-  },
-  {
-   "senseId": "s.summa.1",
-   "active": true
-  },
-  {
-   "senseId": "s.närmevärde.1",
-   "active": false
-  },
-  {
-   "senseId": "s.svalna.1",
-   "active": true
-  },
-  {
-   "senseId": "s.rumstemperatur.1",
    "active": true
   },
   {
    "senseId": "s.asymptot.1",
-   "active": false
+   "active": true
+  },
+  {
+   "senseId": "s.lyfta-pennan.1",
+   "active": true
+  },
+  {
+   "senseId": "s.språng.1",
+   "active": true
+  },
+  {
+   "senseId": "s.odefinierad.1",
+   "active": true
+  },
+  {
+   "senseId": "s.slutet-intervall.1",
+   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Bollen som studsar lägre och lägre",
+  "titleSv": "Att närma sig ett tal",
   "paragraphs": [
-   "Emma läser matematik på universitetet. En kväll släpper hon en boll från två meters höjd. Varje gång bollen studsar kommer den bara upp till hälften så högt som förra gången: 1 meter, 0,5 meter, 0,25 meter och så vidare.",
-   "Höjderna bildar en talföljd. Emma tar fram sin miniräknare och halverar talet igen och igen. Efter tjugo gånger är svaret ett tal med många decimaler, ungefär 0,000002 meter. – Den höjden är försumbar, säger hon.",
-   "Talföljden närmar sig noll, men den blir aldrig exakt noll. Man säger att den konvergerar och att gränsvärdet är noll. Om bollen i stället kom upp dubbelt så högt varje gång den studsade, skulle talföljden divergera.",
-   "Sedan lägger Emma ihop alla höjderna: 1 + 0,5 + 0,25 + … Summan blir aldrig större än 2, även om bollen studsar i all oändlighet. Talet 1,999 är ett bra närmevärde, men gränsvärdet är exakt 2.",
-   "Under tiden har hennes te svalnat. Temperaturen närmar sig rumstemperatur, 21 grader. I en graf över temperaturen blir linjen y = 21 en asymptot. – Matematik finns överallt, tänker Emma, även i en kopp te."
+   "Ett av de viktigaste begreppen i matematiken är gränsvärde. Ett gränsvärde är det tal som ett uttryck kommer närmare och närmare. Ta talföljden 1, 1/2, 1/4, 1/8 och så vidare. Varje tal är hälften av det förra. Talen blir aldrig exakt noll, men skillnaden mot noll blir till slut försumbar. Man säger att talföljden konvergerar mot noll och att gränsvärdet är noll.",
+   "Alla talföljder har inte ett gränsvärde. Talföljden 1, 2, 4, 8 och så vidare blir större och större i oändlighet. Den divergerar. Även en talföljd som hoppar fram och tillbaka, som 1, −1, 1, −1, divergerar, eftersom den inte närmar sig något bestämt tal.",
+   "Gränsvärden syns också i grafer. Titta på grafen till funktionen 1/x. När x blir större och större kommer kurvan närmare och närmare x-axeln, men den når den aldrig. Linjen y = 0 är därför en asymptot till grafen. Funktionen är odefinierad för x = 0, eftersom man inte kan dela med noll. Där finns ingen punkt på grafen.",
+   "Många grafer kan man rita utan att lyfta pennan. Men en del grafer har ett språng, alltså ett ställe där värdet plötsligt hoppar upp eller ner. Ett exempel är priset för att skicka ett brev: när brevet blir tyngre än en viss vikt hoppar priset till nästa nivå.",
+   "När man studerar en funktion säger man ofta i vilket intervall man tittar på den. I ett slutet intervall, till exempel 1 ≤ x ≤ 3, är båda ändpunkterna med. Man tar alltså också med värdena för x = 1 och x = 3."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur högt kommer bollen varje gång den studsar?",
+    "promptSv": "Vad är gränsvärdet för talföljden 1, 1/2, 1/4, 1/8 …?",
     "options": [
-     "Lika högt som förra gången",
-     "Hälften så högt som förra gången",
-     "Dubbelt så högt som förra gången",
-     "En meter varje gång"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Varje gång bollen studsar kommer den bara upp till hälften så högt som förra gången.",
-    "explanationJa": "{毎回|まいかい}、{前|まえ}の{半分|はんぶん}の{高|たか}さまでしか{上|あ}がりません。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "usage",
-    "promptSv": "Varför säger Emma att höjden är försumbar?",
-    "options": [
-     "Den är så liten att den inte spelar någon roll",
-     "Miniräknaren visar fel svar",
-     "Bollen har gått sönder",
-     "Hon har glömt att räkna"
+     "Noll",
+     "Ett",
+     "Två",
+     "Det finns inget gränsvärde"
     ],
     "correctIndex": 0,
-    "explanationSv": "Efter tjugo gånger är svaret … ungefär 0,000002 meter. – Den höjden är försumbar.",
-    "explanationJa": "{高|たか}さが{小|ちい}さすぎて、{無視|むし}できるからです。"
+    "explanationSv": "Man säger att talföljden konvergerar mot noll och att gränsvärdet är noll.",
+    "explanationJa": "この{数列|すうれつ}は 0 に{収束|しゅうそく}し、{極限|きょくげん}は 0 です。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Talföljden 1, −1, 1, −1 … konvergerar.",
+    "correct": false,
+    "explanationSv": "Även en talföljd som hoppar fram och tillbaka, som 1, −1, 1, −1, divergerar, eftersom den inte närmar sig något bestämt tal.",
+    "explanationJa": "{決|き}まった{数|かず}に{近|ちか}づかないので、{発散|はっさん}します。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad är gränsvärdet för talföljden av höjderna?",
+    "focus": "usage",
+    "promptSv": "Vad kallas linjen y = 0 för grafen till 1/x?",
     "options": [
-     "Två",
-     "En",
-     "21",
-     "Noll"
+     "Ett språng",
+     "En asymptot",
+     "Ett gränsvärde",
+     "Ett slutet intervall"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Man säger att den konvergerar och att gränsvärdet är noll.",
-    "explanationJa": "{高|たか}さの{数列|すうれつ}の{極限|きょくげん}は 0 です。"
+    "correctIndex": 1,
+    "explanationSv": "Linjen y = 0 är därför en asymptot till grafen.",
+    "explanationJa": "{直線|ちょくせん} y = 0 は 1/x のグラフの{漸近線|ぜんきんせん}です。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Summan av alla höjderna blir till slut större än 2.",
+    "focus": "inference",
+    "statementSv": "Grafen till 1/x har en punkt där x = 0.",
     "correct": false,
-    "explanationSv": "Summan blir aldrig större än 2, även om bollen studsar i all oändlighet.",
-    "explanationJa": "{和|わ}は{決|けっ}して 2 より{大|おお}きくなりません。"
+    "explanationSv": "Funktionen är odefinierad för x = 0, eftersom man inte kan dela med noll.",
+    "explanationJa": "0 で{割|わ}ることはできないので、x = 0 では{定義|ていぎ}されず、グラフに{点|てん}はありません。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Teets temperatur kommer närmare och närmare 21 grader.",
-    "correct": true,
-    "explanationSv": "Temperaturen närmar sig rumstemperatur, 21 grader.",
-    "explanationJa": "お{茶|ちゃ}の{温度|おんど}は{室温|しつおん}の 21 {度|ど}に{近|ちか}づきます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Summan 1 + 1/2 + 1/4 + … har gränsvärdet 2 (en geometrisk summa), och talföljden 1, 1/2, 1/4 … konvergerar mot 0.",
-    "source": "Nationalencyklopedin, uppslagen ”gränsvärde” och ”geometrisk serie”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Ett föremål som svalnar närmar sig omgivningens temperatur men når den i modellen aldrig helt (Newtons avsvalningslag). En verklig boll tappar inte exakt hälften av höjden vid varje studs; exemplet är förenklat.",
-    "source": "Encyclopaedia Britannica, uppslaget ”Newton’s law of cooling”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "promptSv": "Varför måste man lyfta pennan när man ritar grafen för priset på ett brev?",
+    "options": [
+     "Priset närmar sig noll",
+     "Priset hoppar plötsligt till nästa nivå",
+     "Priset är odefinierat",
+     "Priset blir större i oändlighet"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Ett exempel är priset för att skicka ett brev: när brevet blir tyngre än en viss vikt hoppar priset till nästa nivå.",
+    "explanationJa": "{手紙|てがみ}がある{重|おも}さを{超|こ}えると、{料金|りょうきん}が{急|きゅう}に{次|つぎ}の{段階|だんかい}に{跳|と}ぶからです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om saker i vardagen som kommer närmare och närmare ett gränsvärde.",
+  "scenarioSv": "Ni pratar om saker som närmar sig ett värde eller plötsligt hoppar.",
   "discussionPoints": [
-   "Kan du ge ett exempel på något som närmar sig ett gränsvärde i vardagen?",
-   "Hur förklarar man ordet asymptot på japanska?",
-   "När är en skillnad så liten att den är försumbar för dig?",
-   "Vad tänker du på när du hör ordet oändligheten?"
+   "Kan du komma på något i vardagen som närmar sig ett värde utan att nå det?",
+   "Vilka priser hoppar i steg, som priset på ett brev?",
+   "Hur skulle du förklara oändlighet för ett barn?",
+   "Varför tror du att man inte kan dela med noll?"
   ]
  },
  "standard": 2

@@ -1,22 +1,23 @@
 {
  "id": "m.incheckning-och-sakerhetskontroll",
- "contentVersion": 5,
- "updatedAt": "2026-12-13",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-17",
  "titleSv": "Incheckning och säkerhetskontroll",
- "titleJa": "チェックインと{保安|ほあん}{検査|けんさ}",
- "descriptionSv": "Lär dig checka in, lämna ditt bagage och gå igenom säkerhetskontrollen, och förstå vad personalen säger till dig.",
- "descriptionJa": "チェックインをして{荷物|にもつ}を{預|あず}け、{保安|ほあん}{検査|けんさ}を{通|とお}れるようになります。{係員|かかりいん}の{言|い}うことも{分|わ}かるようになります。",
+ "titleJa": "チェックインと{保安検査|ほあんけんさ}",
+ "descriptionSv": "Lär dig checka in och lämna bagage på flygplatsen, förstå vad personalen säger i säkerhetskontrollen och hitta rätt gate.",
+ "descriptionJa": "{空港|くうこう}でチェックインして{荷物|にもつ}を{預|あず}け、{保安検査|ほあんけんさ}で{係員|かかりいん}の{言|い}うことを{理解|りかい}して、{正|ただ}しいゲートを{見|み}つけられるようになります。",
  "categoryId": "R01-A06-T06",
  "tags": [
+  "vardag",
   "resor",
   "flyg"
  ],
  "level": "A2",
  "prerequisites": [
-  "m.flygplatser-och-terminaler"
+  "m.hotellrum-och-reception"
  ],
  "related": [],
- "recommendedOrder": 652,
+ "recommendedOrder": 600.6178,
  "words": [
   {
    "senseId": "s.passagerare.1",
@@ -57,123 +58,90 @@
   {
    "senseId": "s.säkerhetspersonal.1",
    "active": true
-  },
-  {
-   "senseId": "s.tömma-fickorna.1",
-   "active": true
-  },
-  {
-   "senseId": "s.skanna.1",
-   "active": true
-  },
-  {
-   "senseId": "s.larma.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kroppsvisitera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.förbjudna-föremål.1",
-   "active": true
-  },
-  {
-   "senseId": "s.sista-utrop.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Nästan för sent",
+  "titleSv": "Takeshi flyger till Kiruna",
   "paragraphs": [
-   "Jonas ska flyga till London. Han checkar in i appen kvällen före. Incheckningen går snabbt, men han har en stor väska.",
-   "På flygplatsen går han först till självincheckningen och skriver ut en lapp till väskan. Sedan lämnar han väskan vid bagageinlämningen. Vid incheckningsdisken frågar han om en fönsterplats.",
-   "Sedan går han till säkerhetskontrollen. Det är lång kö. Säkerhetspersonalen säger: – Du måste tömma fickorna och ta av bältet.",
-   "När Jonas går igenom larmar det. Han har glömt nycklarna i jackan. En man kroppsvisiterar honom. Sedan skannar de hans väska igen. Där ligger en kniv med långt blad. Sådana knivar räknas som förbjudna föremål i handbagaget, så han måste slänga den.",
-   "Plötsligt hör Jonas: – Sista utrop för passagerare till London! Han springer till gaten.",
-   "Där har boardingen redan börjat. Han visar sitt boardingkort och kommer med i sista stund."
+   "Takeshi ska flyga från Stockholm till Kiruna för att se norrsken. Han kommer till flygplatsen två timmar före avgång, för han vill inte stressa.",
+   "Han ska lämna en stor väska, så han går först till självincheckningen. Men maskinen säger bara att något är fel. Han går i stället till incheckningsdisken. – Du har redan checkat in i appen, säger kvinnan bakom disken. Du behöver bara lämna väskan på bagageinlämningen där borta.",
+   "Hon skriver ut ett boardingkort åt honom. Där står hans plats och vilken gate han ska till. – Boardingen börjar fyrtio minuter före avgång, säger hon. Incheckningen stänger en timme före avgång, så du har gott om tid.",
+   "Sedan går Takeshi till säkerhetskontrollen. Det är lång kö. När det blir hans tur lägger han jackan och datorn i en låda. Säkerhetspersonalen ber honom gå igenom en gång till, för han har glömt sin mobil i fickan.",
+   "Till sist sitter han vid gaten. Det är många passagerare som ska till Kiruna i kväll. – Alla passagerare till Kiruna är välkomna till gate 12, säger en röst. Takeshi tar sin väska och ler. Snart ser han norrskenet."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "När gör Jonas incheckningen?",
+    "promptSv": "Varför går Takeshi till incheckningsdisken?",
     "options": [
-     "På morgonen vid disken",
-     "Kvällen före i appen",
-     "På planet",
-     "Vid gaten"
+     "Han har ingen väska.",
+     "Han vill byta plats.",
+     "Maskinen säger att något är fel.",
+     "Han har glömt sin biljett."
     ],
-    "correctIndex": 1,
-    "explanationSv": "Han checkar in i appen kvällen före.",
-    "explanationJa": "{前|まえ}の{晩|ばん}にアプリでします。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför larmar det?",
-    "options": [
-     "Jonas har nycklar i jackan",
-     "Jonas har en kniv i fickan",
-     "Väskan är för stor",
-     "Maskinen är trasig"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Han har glömt nycklarna i jackan.",
-    "explanationJa": "ジャケットに{鍵|かぎ}を{入|い}れたままだったからです。"
+    "correctIndex": 2,
+    "explanationSv": "Men maskinen säger bara att något är fel.",
+    "explanationJa": "{自動|じどう}チェックイン{機|き}が「エラー」と{表示|ひょうじ}するだけだからです。"
    },
    {
     "kind": "truefalse",
-    "id": "q3",
+    "id": "q2",
     "focus": "detail",
-    "statementSv": "Jonas får behålla kniven.",
-    "correct": false,
-    "explanationSv": "… så han måste slänga den.",
-    "explanationJa": "{捨|す}てなければなりません。"
+    "statementSv": "Takeshi har redan checkat in i appen.",
+    "correct": true,
+    "explanationSv": "– Du har redan checkat in i appen, säger kvinnan bakom disken.",
+    "explanationJa": "タケシはすでにアプリでチェックインしていました。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Vad står det på boardingkortet?",
+    "options": [
+     "Hans plats och vilken gate han ska till",
+     "Hur mycket väskan väger",
+     "När han ska åka hem",
+     "Var han ska bo i Kiruna"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Där står hans plats och vilken gate han ska till.",
+    "explanationJa": "{搭乗券|とうじょうけん}には{座席|ざせき}と{行|い}くゲートが{書|か}いてあります。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vad hör Jonas efter säkerhetskontrollen?",
+    "focus": "inference",
+    "promptSv": "Varför ber säkerhetspersonalen Takeshi gå igenom igen?",
     "options": [
-     "Spårändring",
-     "Att planet har landat",
-     "Sista utrop",
-     "Att flyget är inställt"
+     "Han har ingen biljett.",
+     "Han har glömt sin jacka.",
+     "Han har mobilen kvar i fickan.",
+     "Han är för sen."
     ],
     "correctIndex": 2,
-    "explanationSv": "Sista utrop för passagerare till London!",
-    "explanationJa": "{最終|さいしゅう}{案内|あんない}です。"
+    "explanationSv": "Säkerhetspersonalen ber honom gå igenom en gång till, för han har glömt sin mobil i fickan.",
+    "explanationJa": "ポケットに{携帯|けいたい}を{入|い}れたままだったので、もう{一度|いちど}{通|とお}るように{言|い}われました。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Jonas hinner med planet.",
+    "statementSv": "Takeshi ser fram emot resan.",
     "correct": true,
-    "explanationSv": "… kommer med i sista stund.",
-    "explanationJa": "ぎりぎり{間|ま}に{合|あ}いました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Knivar med blad över 6 cm får inte tas med i handbagaget.",
-    "source": "Transportstyrelsen, ”Vassa och trubbiga föremål (knivar m.m.)”",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "explanationSv": "Takeshi tar sin väska och ler.",
+    "explanationJa": "タケシは{笑顔|えがお}で、もうすぐオーロラが{見|み}られるのを{楽|たの}しみにしています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om incheckning och säkerhetskontroll på flygplatsen.",
+  "scenarioSv": "Ni pratar om att flyga och om flygplatser.",
   "discussionPoints": [
-   "Checkar du in i appen eller vid disken?",
-   "Har det larmat för dig i säkerhetskontrollen?",
-   "Vad tycker du är jobbigast på flygplatsen?",
-   "Har du nästan missat ett flyg någon gång?"
+   "Hur checkar du helst in: i appen, i en maskin eller vid disken?",
+   "Hur tidigt brukar du vara på flygplatsen?",
+   "Har du varit med om något i säkerhetskontrollen?",
+   "Vart skulle du vilja flyga i Sverige eller i Japan?"
   ]
  },
  "standard": 2

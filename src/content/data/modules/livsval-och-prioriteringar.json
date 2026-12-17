@@ -1,7 +1,7 @@
 {
  "id": "m.livsval-och-prioriteringar",
- "contentVersion": 7,
- "updatedAt": "2026-12-13",
+ "contentVersion": 8,
+ "updatedAt": "2026-12-17",
  "titleSv": "Livsval och prioriteringar",
  "titleJa": "{人生|じんせい}の{選択|せんたく}と{優先順位|ゆうせんじゅんい}",
  "descriptionSv": "Lär dig prata om stora val i livet och om att prioritera: jobb eller familj, pengar eller tid, och vad man är beredd att ge upp.",
@@ -14,37 +14,17 @@
  ],
  "level": "B1",
  "prerequisites": [
-  "m.ekonomiskt-ansvar"
+  "m.normer-och-forvantningar"
  ],
  "related": [],
- "recommendedOrder": 1216,
+ "recommendedOrder": 1200.6129999999998,
  "words": [
   {
    "senseId": "s.livsval.1",
    "active": true
   },
   {
-   "senseId": "s.prioritera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.prioritering.1",
-   "active": true
-  },
-  {
-   "senseId": "s.välja-bort.1",
-   "active": true
-  },
-  {
-   "senseId": "s.avstå.1",
-   "active": true
-  },
-  {
    "senseId": "s.offra.1",
-   "active": true
-  },
-  {
-   "senseId": "s.uppoffring.1",
    "active": true
   },
   {
@@ -60,10 +40,6 @@
    "active": true
   },
   {
-   "senseId": "s.materiell.1",
-   "active": true
-  },
-  {
    "senseId": "s.ekorrhjul.1",
    "active": true
   },
@@ -72,32 +48,24 @@
    "active": true
   },
   {
-   "senseId": "s.på-deltid.1",
-   "active": true
-  },
-  {
    "senseId": "s.komma-i-första-rummet.1",
    "active": true
   },
   {
-   "senseId": "s.lantliv.1",
+   "senseId": "s.växtvärk.1",
    "active": true
   },
   {
-   "senseId": "s.livsdröm.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ångra.1",
+   "senseId": "s.skjuta-i-höjden.1",
    "active": true
   }
  ],
  "reading": {
   "titleSv": "Ett svårt livsval",
   "paragraphs": [
-   "Elsa och Anders är 35 år och har två barn. Det är svårt att hitta en bra livsbalans: båda jobbar mycket, och barnen ska hämtas på förskolan varje dag. De känner att de lever i ett ekorrhjul.",
+   "Elsa och Anders är fyrtio år och har två barn. Det är svårt att hitta en bra livsbalans: båda jobbar mycket, och yngsta barnet ska hämtas på förskolan varje dag. Deras son Max är tretton och har börjat skjuta i höjden. På nätterna vaknar han ibland av växtvärk i benen. De känner att de lever i ett ekorrhjul.",
    "Nu har Elsa fått ett jobberbjudande. Hon kan göra karriär på ett stort företag i Stockholm och få en hög lön. Men då måste hon offra mycket tid med barnen.",
-   "Anders vill hellre jobba på deltid. Han tycker att livskvalitet är viktigare än materiella saker. Hans livsdröm är lantliv med en stor trädgård.",
+   "Anders vill hellre jobba på deltid. Han tycker att livskvalitet är viktigare än materiella saker. Hans dröm är att bo på landet och ha en stor trädgård.",
    "De sätter sig ner och pratar om sina prioriteringar. Vad vill de prioritera, och vad kan de välja bort? Barnen kommer i första rummet för dem båda.",
    "Till slut bestämmer sig Elsa för att avstå från jobbet i Stockholm. Det är en uppoffring, men det är ett livsval som hon inte tror att hon kommer att ångra."
   ],
@@ -114,8 +82,8 @@
      "I Norge"
     ],
     "correctIndex": 1,
-    "explanationSv": "Hon kan göra karriär på ett stort företag i Stockholm …",
-    "explanationJa": "ストックホルムです。"
+    "explanationSv": "Hon kan göra karriär på ett stort företag i Stockholm och få en hög lön.",
+    "explanationJa": "ストックホルムの{大|おお}きな{会社|かいしゃ}で、{出世|しゅっせ}して{高|たか}い{給料|きゅうりょう}をもらえます。"
    },
    {
     "kind": "choice",
@@ -130,7 +98,7 @@
     ],
     "correctIndex": 3,
     "explanationSv": "Anders vill hellre jobba på deltid.",
-    "explanationJa": "パートタイムで{働|はたら}きたいと{思|おも}っています。"
+    "explanationJa": "アンデシュはパートタイムで{働|はたら}きたいと{思|おも}っています。"
    },
    {
     "kind": "choice",
@@ -144,13 +112,13 @@
      "De jobbar och stressar varje dag utan att komma framåt"
     ],
     "correctIndex": 3,
-    "explanationSv": "Ekorrhjul betyder här ett liv med jobb och stress där varje dag är likadan.",
+    "explanationSv": "De känner att de lever i ett ekorrhjul.",
     "explanationJa": "ここでの「ekorrhjul」は、{仕事|しごと}とストレスで{毎日|まいにち}が{同|おな}じように{過|す}ぎる{生活|せいかつ}のことです。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför avstår Elsa från jobbet i Stockholm?",
     "options": [
      "Lönen är för låg",
@@ -160,7 +128,7 @@
     ],
     "correctIndex": 3,
     "explanationSv": "Barnen kommer i första rummet för dem båda.",
-    "explanationJa": "{子|こ}どもがいちばん{大切|たいせつ}だからです。"
+    "explanationJa": "{二人|ふたり}にとって{子|こ}どもが{最優先|さいゆうせん}なので、エルサは{仕事|しごと}を{断|ことわ}ります。"
    },
    {
     "kind": "truefalse",
@@ -168,8 +136,8 @@
     "focus": "inference",
     "statementSv": "Elsa tror att hon har gjort fel val.",
     "correct": false,
-    "explanationSv": "… det är ett livsval som hon inte tror att hon kommer att ångra.",
-    "explanationJa": "{後悔|こうかい}しないと{思|おも}っています。"
+    "explanationSv": "Det är en uppoffring, men det är ett livsval som hon inte tror att hon kommer att ångra.",
+    "explanationJa": "エルサは、この{選択|せんたく}を{後悔|こうかい}しないと{思|おも}っています。"
    }
   ]
  },

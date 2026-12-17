@@ -1,34 +1,49 @@
 {
  "id": "m.skyddsutrustning-i-verkstad",
- "contentVersion": 2,
- "updatedAt": "2026-12-13",
+ "contentVersion": 3,
+ "updatedAt": "2026-12-17",
  "titleSv": "Skyddsutrustning i verkstad",
  "titleJa": "{作業場|さぎょうば}の{保護具|ほごぐ}",
- "descriptionSv": "Hur man talar om säkerhet på en verkstad: vilken skyddsutrustning som behövs för olika arbeten, vem som ska stå för den och var man hittar det som behövs om en olycka händer.",
- "descriptionJa": "{作業場|さぎょうば}の{安全|あんぜん}について{話|はな}す{方法|ほうほう}を{学|まな}びます。{作業|さぎょう}によってどんな{保護具|ほごぐ}が{必要|ひつよう}か、{誰|だれ}がそれを{用意|ようい}するのか、{事故|じこ}が{起|お}きたときに{必要|ひつよう}なものがどこにあるのかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara vilka risker som finns i en verkstad, hur man skyddar sig och vad som behövs för att svetsa säkert och bra.",
+ "descriptionJa": "{作業場|さぎょうば}にどんな{危険|きけん}があるか、どのように{身|み}を{守|まも}るか、そして{安全|あんぜん}にうまく{溶接|ようせつ}するには{何|なに}が{必要|ひつよう}かを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A04-T02",
  "tags": [
-  "verkstad",
-  "arbetsmiljö",
+  "verktyg",
   "säkerhet"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
   "m.svetsning"
  ],
  "related": [],
- "recommendedOrder": 4027,
+ "recommendedOrder": 4010.6118,
  "words": [
   {
+   "senseId": "s.svetshjälm.1",
+   "active": true
+  },
+  {
+   "senseId": "s.svetstråd.1",
+   "active": true
+  },
+  {
+   "senseId": "s.skyddsgas.1",
+   "active": true
+  },
+  {
+   "senseId": "s.svetsrök.1",
+   "active": true
+  },
+  {
+   "senseId": "s.svetsfog.1",
+   "active": true
+  },
+  {
+   "senseId": "s.skärbrännare.1",
+   "active": true
+  },
+  {
    "senseId": "s.säkerhetsföreskrift.1",
-   "active": true
-  },
-  {
-   "senseId": "s.skyddsutrustning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.overall.1",
    "active": true
   },
   {
@@ -40,140 +55,92 @@
    "active": true
   },
   {
-   "senseId": "s.varselväst.1",
+   "senseId": "s.plugg.1",
    "active": true
-  },
-  {
-   "senseId": "s.hörselskydd.1",
-   "active": true
-  },
-  {
-   "senseId": "s.skyddsglasögon.1",
-   "active": true
-  },
-  {
-   "senseId": "s.visir.1",
-   "active": true
-  },
-  {
-   "senseId": "s.andningsskydd.1",
-   "active": true
-  },
-  {
-   "senseId": "s.punktutsug.1",
-   "active": false
-  },
-  {
-   "senseId": "s.hjälm.1",
-   "active": true
-  },
-  {
-   "senseId": "s.nödstopp.1",
-   "active": true
-  },
-  {
-   "senseId": "s.brandsläckare.1",
-   "active": true
-  },
-  {
-   "senseId": "s.förbandslåda.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ögondusch.1",
-   "active": false
   }
  ],
  "reading": {
-  "titleSv": "Första dagen på verkstaden",
+  "titleSv": "Att arbeta säkert i verkstaden",
   "paragraphs": [
-   "Yuki har fått sommarjobb på en verkstad som tillverkar delar till lastbilar. Första dagen går skyddsombudet Anders igenom säkerhetsföreskrifterna med henne. – Läs dem noga. De gäller alla här, säger han.",
-   "Yuki får sin skyddsutrustning: en overall, skyddsskor och skyddshandskar. – Arbetsgivaren ska ge dig den skyddsutrustning som behövs, säger Anders. Du ska inte betala något själv. I hallen har alla också varselväst, eftersom stora maskiner kör där hela dagen.",
-   "Vid maskinerna är det högt ljud, så Yuki sätter på sig hörselskydd. När hon slipar har hon skyddsglasögon, och vid vinkelslipen ett visir som skyddar hela ansiktet. Där man lackerar har alla andningsskydd.",
-   "Ovanför varje svetsplats sitter ett punktutsug som suger bort röken. Hjälm behövs i lagret, där man lyfter tunga saker högt upp.",
-   "Till sist visar Anders var nödstoppen sitter och var brandsläckaren, förbandslådan och ögonduschen finns. – Om något händer ska du veta var allt är utan att leta, säger han. Yuki känner sig trygg."
+   "I en verkstad finns det många risker: tunga saker, vassa kanter, farliga ämnen, högt ljud och värme. Därför har varje verkstad säkerhetsföreskrifter, regler om hur man ska arbeta för att undvika olyckor. Alla som börjar arbeta där måste läsa dem och följa dem.",
+   "Grunden är rätt skyddsutrustning. Skyddsskor har ett hårt skydd över tårna, så att foten inte skadas om något tungt faller ner. När man arbetar med syror eller andra farliga ämnen har man skyddshandskar av gummi eller plast.",
+   "Den som svetsar behöver extra skydd. Den vanligaste metoden i verkstäder använder svetstråd, en tunn metalltråd på en rulle som matas fram och smälter i ljusbågen. Runt ljusbågen strömmar en skyddsgas som skyddar den smälta metallen mot luften. Annars blir svetsfogen, skarven mellan de två delarna, full av små hål och svag.",
+   "Svetsaren har alltid en svetshjälm med mörkt glas, som skyddar ögonen och ansiktet mot det starka ljuset och gnistorna. När man svetsar bildas också svetsrök med mycket små bitar av metall. Den är farlig att andas in, så den ska sugas bort nära svetsfogen.",
+   "Ska man skära genom tjockt stål använder man en skärbrännare, ett verktyg med en mycket het låga. Även då behöver man skydd för ögonen och kläder som inte brinner lätt. Allt arbete är inte lika farligt. Att sätta upp en hylla är enkelt: man borrar ett hål i väggen, sätter i en plugg av plast och skruvar fast hyllan. Men även då ska man ha skyddsglasögon när man borrar."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vem går igenom säkerhetsföreskrifterna med Yuki?",
+    "promptSv": "Vad gör skyddsgasen?",
     "options": [
-     "Hennes chef",
-     "En annan kollega",
-     "En lärare från skolan",
-     "Skyddsombudet Anders"
+     "Den kyler ner svetsaren",
+     "Den suger bort röken",
+     "Den gör ljuset svagare",
+     "Den skyddar den smälta metallen mot luften"
     ],
     "correctIndex": 3,
-    "explanationSv": "Första dagen går skyddsombudet Anders igenom säkerhetsföreskrifterna med henne.",
-    "explanationJa": "{安全委員|あんぜんいいん}のアンデシュです。"
+    "explanationSv": "Runt ljusbågen strömmar en skyddsgas som skyddar den smälta metallen mot luften.",
+    "explanationJa": "シールドガスはアークのまわりに{流|なが}れて、{溶|と}けた{金属|きんぞく}を{空気|くうき}から{守|まも}ります。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vem ska betala skyddsutrustningen enligt Anders?",
-    "options": [
-     "Yuki själv",
-     "Facket",
-     "Arbetsgivaren",
-     "Kommunen"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "– Arbetsgivaren ska ge dig den skyddsutrustning som behövs, säger Anders. Du ska inte betala något själv.",
-    "explanationJa": "{雇用主|こようぬし}が{用意|ようい}します。"
+    "statementSv": "Skyddsskor har ett hårt skydd över tårna.",
+    "correct": true,
+    "explanationSv": "Skyddsskor har ett hårt skydd över tårna, så att foten inte skadas om något tungt faller ner.",
+    "explanationJa": "{安全靴|あんぜんぐつ}はつま{先|さき}が{硬|かた}い{素材|そざい}で{守|まも}られています。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför har alla varselväst i hallen?",
+    "focus": "usage",
+    "promptSv": "Vad sätter man i hålet i väggen innan man skruvar?",
     "options": [
-     "Det är kallt i hallen",
-     "Stora maskiner kör där hela dagen",
-     "Det är verkstadens färg",
-     "Det är mörkt på natten"
+     "En svetstråd",
+     "En skyddshandske",
+     "En svetsfog",
+     "En plugg"
     ],
-    "correctIndex": 1,
-    "explanationSv": "I hallen har alla också varselväst, eftersom stora maskiner kör där hela dagen.",
-    "explanationJa": "{大|おお}きな{機械|きかい}が{一日中|いちにちじゅう}{動|うご}いているからです。"
+    "correctIndex": 3,
+    "explanationSv": "Att sätta upp en hylla är enkelt: man borrar ett hål i väggen, sätter i en plugg av plast och skruvar fast hyllan.",
+    "explanationJa": "ねじを{締|し}める{前|まえ}に、{壁|かべ}の{穴|あな}にプラスチックのアンカーを{入|い}れます。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Vid vinkelslipen räcker det med skyddsglasögon.",
+    "focus": "inference",
+    "statementSv": "Utan skyddsgas blir svetsfogen starkare.",
     "correct": false,
-    "explanationSv": "När hon slipar har hon skyddsglasögon, och vid vinkelslipen ett visir som skyddar hela ansiktet.",
-    "explanationJa": "ディスクグラインダーでは、{顔|かお}{全体|ぜんたい}を{守|まも}るフェイスシールドを{使|つか}います。"
+    "explanationSv": "Annars blir svetsfogen, skarven mellan de två delarna, full av små hål och svag.",
+    "explanationJa": "シールドガスがないと、{継|つ}ぎ{目|め}は{小|ちい}さな{穴|あな}だらけで{弱|よわ}くなります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Anders vill att Yuki snabbt ska hitta nödstopp och förbandslåda om något händer.",
-    "correct": true,
-    "explanationSv": "– Om något händer ska du veta var allt är utan att leta, säger han.",
-    "explanationJa": "{何|なに}かあったとき、{探|さが}さずに{見|み}つけられるようにするためです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Om betryggande skydd inte kan nås på annat sätt ska personlig skyddsutrustning användas, och den ska tillhandahållas av arbetsgivaren.",
-    "source": "Arbetsmiljölagen (1977:1160), 2 kap. 7 §",
-    "checked": "2026-11-22",
-    "recheck": "årligen"
+    "promptSv": "Varför ska svetsröken sugas bort nära svetsfogen?",
+    "options": [
+     "Den är farlig att andas in",
+     "Den gör glaset i hjälmen mörkt",
+     "Den gör att svetstråden tar slut",
+     "Den gör svetsfogen svag"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Den är farlig att andas in, så den ska sugas bort nära svetsfogen.",
+    "explanationJa": "{溶接|ようせつ}ヒュームは{吸|す}い{込|こ}むと{危険|きけん}なので、{継|つ}ぎ{目|め}の{近|ちか}くで{吸|す}い{出|だ}します。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om säkerhet och skyddsutrustning på arbetsplatser.",
+  "scenarioSv": "Ni pratar om säkerhet när man arbetar med verktyg.",
   "discussionPoints": [
-   "Vilken skyddsutrustning har du använt på ett jobb eller i skolan?",
-   "Vad gör man i ditt hemland för att skydda arbetare i fabriker och verkstäder?",
-   "Har du sett någon arbeta utan skyddsutrustning? Vad tänkte du då?",
-   "Vad skulle du göra om en kollega inte följde säkerhetsföreskrifterna?"
+   "Vilken skyddsutrustning har du använt? När?",
+   "Har du satt upp en hylla eller en tavla själv? Hur gjorde du?",
+   "Tycker du att säkerhetsföreskrifter ibland är för många? Varför?",
+   "Vilket arbete i en verkstad tror du är farligast?"
   ]
  },
  "standard": 2

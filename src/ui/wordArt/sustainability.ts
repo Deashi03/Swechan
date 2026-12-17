@@ -8,7 +8,7 @@
  * life. Abstract words are small symbolic scenes where the coloured idea dominates and a grey copy stands beside it as
  * contrast. Digits only; no words, no brands, no logos of real organisations and no pointing fingers.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, waIn, waPulse, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, sparkle, waIn, waPulse, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, arm, bolt } from './people';
 import { P as F, type Mood, greyed } from './blindFix';
@@ -221,7 +221,7 @@ export const SUSTAINABILITY_MOTIFS: Record<string, Svg> = {
   'hres.fredningstid': all(bg(), rect(8, 14, 56, 60, WHITE, 2, C.ink, 1.4), rect(8, 14, 56, 10, '#7aa0c8', 2, C.ink, 1.2), ...range(12).map((i) => rect(12 + (i % 4) * 13, 28 + Math.floor(i / 4) * 14, 10, 10, i >= 3 && i <= 5 ? HL : '#e8e8e8', 1, C.ink, 0.8)), box(10, 40, 54, 26),
     rect(4, 78, 112, 34, SEA, 0, null), waves(78), fish(50, 94, 1, '#a8a070'), ...range(9).map((i) => circle(74 + (i % 3) * 4, 98 + Math.floor(i / 3) * 4, 1.8, '#f0b070', C.ink, 0.5)), noSign(94, 40, 16, all(line('M84 30 L102 44', WOOD2, 2), line('M102 44 L102 50', C.ink, 0.7)))),
   /** fritidsfiske: a relaxed person sits on a wooden jetty in the sun with a fishing rod, a small cooler and a thermos beside them; the line goes into a calm lake; the person is ringed in orange. */
-  'hres.fritidsfiske': all(bg(SKY), sunAt(98, 18, 7), rect(4, 76, 112, 36, WATER, 0, null), waves(78), rect(4, 70, 60, 6, WOOD, 1, C.ink, 1.2), line('M14 76 L14 96 M50 76 L50 96', WOOD2, 3), mini(36, 70, 0.62, { top: '#5aa0c8', mood: 'calm' }), line('M44 50 L92 22', WOOD2, 2), line('M92 22 L96 90', C.ink, 0.6), circle(96, 90, 2, RED, C.ink, 0.6), reach(36, 0.62, 1, 46, 50, 70),
+  'hres.fritidsfiske': all(bg(SKY), sunAt(98, 18, 7), rect(4, 76, 112, 36, WATER, 0, null), waves(78), rect(4, 70, 60, 6, WOOD, 1, C.ink, 1.2), line('M14 76 L14 96 M50 76 L50 96', WOOD2, 3), mini(36, 70, 0.62, { top: '#5aa0c8', mood: 'calm' }), moving('hres-fritidsfiske', '0%,100%{transform:translate(44px,50px) rotate(0deg) translate(-44px,-50px)}50%{transform:translate(44px,50px) rotate(2deg) translate(-44px,-50px)}', { dur: 3 }, line('M44 50 L92 22', WOOD2, 2), line('M92 22 L96 90', C.ink, 0.6), circle(96, 90, 2, RED, C.ink, 0.6)), reach(36, 0.62, 1, 46, 50, 70),
     rect(10, 62, 12, 8, '#e8e8e8', 1, C.ink, 1), rect(54, 58, 5, 12, '#c84a4a', 1.4, C.ink, 0.9), ring(36, 44, 15, 30)),
   /** fiskodling: in a calm bay, several round floating net pens are full of fish jumping; a small boat with a feeder is beside them; the pens are ringed in orange. */
   'hres.fiskodling': all(bg(SKY), path('M4 40 L30 28 L50 40 Z M80 40 L104 24 L116 34 L116 40 Z', '#7a9a6a', C.ink, 1), sea(40), ...[[36, 72], [80, 72]].map(([x, y]) => all(ellipse(x!, y!, 22, 8, 'rgba(255,255,255,0.25)', C.dark, 2), ...range(6).map((i) => line(`M${x! - 20 + i * 8} ${y! - 2} l0 18`, C.dark, 0.6)), ellipse(x!, y! + 16, 20, 6, 'none', C.dark, 0.7))),

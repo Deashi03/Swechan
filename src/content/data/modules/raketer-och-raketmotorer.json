@@ -1,25 +1,37 @@
 {
  "id": "m.raketer-och-raketmotorer",
- "contentVersion": 16,
- "updatedAt": "2026-12-13",
- "titleSv": "Raketer och raketmotorer",
- "titleJa": "ロケットとロケットエンジン",
- "descriptionSv": "Lär dig hur en raket fungerar: varför den har med sig både bränsle och syre, hur dragkraften lyfter den och varför stora raketer släpper sina steg på vägen upp. Du följer också en uppskjutning vid Esrange utanför Kiruna.",
- "descriptionJa": "ロケットのしくみを{学|まな}びます。なぜ{燃料|ねんりょう}と{酸素|さんそ}の{両方|りょうほう}を{積|つ}んでいるのか、{推力|すいりょく}がどのようにロケットを{持|も}ち{上|あ}げるのか、なぜ{大|おお}きなロケットは{上|あ}がっていく{途中|とちゅう}で{段|だん}を{切|き}り{離|はな}すのかがわかります。キルナの{近|ちか}くにあるエスレンジでの{打|う}ち{上|あ}げの{様子|ようす}も{見|み}ます。",
+ "contentVersion": 17,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Bakgrundsstrålning och raketer",
+ "titleJa": "{宇宙背景放射|うちゅうはいけいほうしゃ}とロケット",
+ "descriptionSv": "Lär dig förklara vad den kosmiska bakgrundsstrålningen är och hur den upptäcktes, och beskriva hur en raket tar sig ut i rymden.",
+ "descriptionJa": "{宇宙背景放射|うちゅうはいけいほうしゃ}とは{何|なに}か、どのように{発見|はっけん}されたかを{説明|せつめい}し、ロケットがどのように{宇宙|うちゅう}へ{出|で}るかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A06-T05",
  "tags": [
   "astronomi",
   "rymdfart"
  ],
- "level": "B2",
+ "level": "C1",
  "prerequisites": [
-  "m.kosmisk-bakgrundsstralning"
+  "m.stjarnhopar-och-nebulosor"
  ],
  "related": [],
- "recommendedOrder": 3651,
+ "recommendedOrder": 3610.6533,
  "words": [
   {
-   "senseId": "s.raket.1",
+   "senseId": "s.underjordisk.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kosmisk-bakgrundsstrålning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.myrornas-krig.1",
+   "active": true
+  },
+  {
+   "senseId": "s.efterglöd.1",
    "active": true
   },
   {
@@ -27,48 +39,12 @@
    "active": true
   },
   {
-   "senseId": "s.bränsle.1",
-   "active": true
-  },
-  {
-   "senseId": "s.bränsletank.1",
-   "active": true
-  },
-  {
-   "senseId": "s.flytande.1",
-   "active": true
-  },
-  {
-   "senseId": "s.syre.1",
-   "active": true
-  },
-  {
-   "senseId": "s.förbränning.2",
-   "active": false
-  },
-  {
-   "senseId": "s.avgas.1",
-   "active": true
-  },
-  {
-   "senseId": "s.dragkraft.1",
-   "active": false
-  },
-  {
-   "senseId": "s.ton.1",
-   "active": false
-  },
-  {
    "senseId": "s.raketsteg.1",
    "active": true
   },
   {
-   "senseId": "s.hastighet.1",
-   "active": true
-  },
-  {
    "senseId": "s.nyttolast.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.nedräkning.1",
@@ -79,118 +55,92 @@
    "active": true
   },
   {
-   "senseId": "s.explosion.1",
-   "active": false
+   "senseId": "s.geostationär.1",
+   "active": true
   }
  ],
  "reading": {
-  "titleSv": "En uppskjutning i Kiruna",
+  "titleSv": "Att lyssna på universum och resa ut i det",
   "paragraphs": [
-   "Yuki bor i Kiruna och arbetar som lärare. En morgon i mars åker hon med sin klass till Esrange utanför staden. Där skjuter forskare upp raketer som gör experiment högt över jorden.",
-   "En ingenjör visar en raket som ligger på marken. – Den är tolv meter lång, men det mesta är bränsletankar, säger hon. Bränslet kan vara fast eller flytande. Vissa raketer har också flytande syre med sig, eftersom det inte finns någon luft i rymden.",
-   "I raketmotorn sker en förbränning, och heta avgaser sprutar ut bakåt. Det ger en dragkraft framåt. – Raketen lyfter när dragkraften är större än tyngden, förklarar ingenjören. De största raketerna kan väga flera tusen ton.",
-   "Stora raketer har flera raketsteg. När bränslet i det första steget är slut, släpper det och faller ner. Då blir raketen lättare, och hastigheten ökar. Längst upp sitter nyttolasten, till exempel en satellit eller några mätinstrument.",
-   "Klockan elva börjar nedräkningen. Eleverna räknar högt: – Tre, två, ett! Raketen lyfter med ett starkt ljud. – Alla uppskjutningar går inte bra, säger ingenjören. Ibland blir det en explosion. Men i dag går allt som det ska. Yuki berättar att Japan har en liknande plats på ön Tanegashima."
+   "År 1965 hörde två amerikanska forskare ett svagt brus i sin stora antenn. Det kom från alla håll på himlen, dag och natt. De hade hittat den kosmiska bakgrundsstrålningen, en efterglöd från universums första tid. Strax efter big bang var universum mycket hett och lyste starkt. När universum har expanderat har ljuset blivit svagare och förändrats, och i dag är det mikrovågor.",
+   "Den som har sett en gammal tv utan program har faktiskt sett lite av den. En liten del av myrornas krig, det grå bruset på skärmen, kommer från den kosmiska bakgrundsstrålningen.",
+   "Mycket svaga signaler från rymden är lätta att störa. Därför bygger man ibland underjordiska laboratorier, där berget skyddar mätinstrumenten. Ett känt exempel finns djupt under ett berg i Japan. För att mäta bakgrundsstrålningen exakt har man också skickat upp satelliter ovanför atmosfären.",
+   "För att komma ut i rymden behövs en raket. En raketmotor blåser ut het gas bakåt, och då trycks raketen framåt. En stor raket är byggd av flera raketsteg. När bränslet i ett steg är slut, släpper steget och faller bort. På så sätt blir raketen lättare och kan nå högre fart. Längst upp sitter nyttolasten, till exempel en satellit.",
+   "Före varje uppskjutning kommer nedräkningen: tre, två, ett … Sedan lyfter raketen. Många satelliter för tv och väder hamnar i en geostationär bana, ungefär 36 000 kilometer ovanför ekvatorn. Där går de runt jorden lika fort som jorden snurrar, så att de alltid är över samma plats."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad är det mesta av raketen?",
+    "promptSv": "Vad är den kosmiska bakgrundsstrålningen?",
     "options": [
-     "Mätinstrument",
-     "Solpaneler",
-     "Fönster",
-     "Bränsletankar"
+     "En efterglöd från universums första tid",
+     "Ljus från solen",
+     "Ljud från en gammal tv",
+     "Strålning från en raketmotor"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Den är tolv meter lång, men det mesta är bränsletankar.",
-    "explanationJa": "ロケットのほとんどは{燃料|ねんりょう}タンクです。"
+    "correctIndex": 0,
+    "explanationSv": "De hade hittat den kosmiska bakgrundsstrålningen, en efterglöd från universums första tid.",
+    "explanationJa": "{二人|ふたり}は{宇宙背景放射|うちゅうはいけいほうしゃ}、つまり{宇宙|うちゅう}の{初期|しょき}の{名残|なごり}の{光|ひかり}を{見|み}つけたのです。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför har vissa raketer flytande syre med sig?",
-    "options": [
-     "Syret gör raketen lättare",
-     "Det finns ingen luft i rymden",
-     "Eleverna ska andas syret",
-     "Syret gör motorn kallare"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "Vissa raketer har också flytande syre med sig, eftersom det inte finns någon luft i rymden.",
-    "explanationJa": "{宇宙|うちゅう}には{空気|くうき}がないからです。"
+    "focus": "detail",
+    "statementSv": "En liten del av myrornas krig på en gammal tv kommer från rymden.",
+    "correct": true,
+    "explanationSv": "En liten del av myrornas krig, det grå bruset på skärmen, kommer från den kosmiska bakgrundsstrålningen.",
+    "explanationJa": "{古|ふる}いテレビの{砂|すな}あらしの{一部|いちぶ}は、{宇宙背景放射|うちゅうはいけいほうしゃ}から{来|き}ています。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad händer med det första raketsteget när bränslet är slut?",
+    "promptSv": "Varför bygger man underjordiska laboratorier?",
     "options": [
-     "Det släpper och faller ner",
-     "Det får nytt bränsle",
-     "Det blir nyttolast",
-     "Det sitter kvar hela resan"
+     "Det är billigare än att bygga på marken",
+     "Raketerna skjuts upp därifrån",
+     "Berget skyddar mätinstrumenten mot störningar",
+     "Det är varmare under jorden"
     ],
-    "correctIndex": 0,
-    "explanationSv": "När bränslet i det första steget är slut, släpper det och faller ner.",
-    "explanationJa": "{切|き}り{離|はな}されて{落|お}ちます。"
+    "correctIndex": 2,
+    "explanationSv": "Därför bygger man ibland underjordiska laboratorier, där berget skyddar mätinstrumenten.",
+    "explanationJa": "{山|やま}の{岩|いわ}が{測定器|そくていき}を{守|まも}るので、{地下|ちか}に{研究所|けんきゅうじょ}をつくることがあります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Raketen lyfter när dragkraften är mindre än tyngden.",
-    "correct": false,
-    "explanationSv": "Raketen lyfter när dragkraften är större än tyngden.",
-    "explanationJa": "{推力|すいりょく}が{重|おも}さより{大|おお}きいときに{上|あ}がります。"
+    "focus": "inference",
+    "promptSv": "Varför släpper ett raketsteg när bränslet är slut?",
+    "options": [
+     "Steget ska landa på månen",
+     "Nyttolasten behöver mer plats",
+     "Raketen blir lättare och kan nå högre fart",
+     "Nedräkningen är slut"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "På så sätt blir raketen lättare och kan nå högre fart.",
+    "explanationJa": "そうすることでロケットは{軽|かる}くなり、より{速|はや}く{進|すす}めます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Uppskjutningen som klassen såg gick bra.",
+    "statementSv": "En geostationär satellit syns alltid på samma ställe på himlen från jorden.",
     "correct": true,
-    "explanationSv": "Men i dag går allt som det ska.",
-    "explanationJa": "{今日|きょう}はすべて{順調|じゅんちょう}でした。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Esrange Space Center utanför Kiruna är en bas där man skjuter upp forskningsraketer och stratosfärsballonger.",
-    "source": "Swedish Space Corporation (SSC), ”Esrange Space Center”",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "En raket har med sig både bränsle och ett ämne som gör att bränslet kan brinna, till exempel flytande syre. Därför fungerar raketmotorn utan luft och kan användas i rymden.",
-    "source": "Nationalencyklopedin, uppslaget ”raket”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Stora rymdraketer väger från några hundra till flera tusen ton vid uppskjutningen (Saturn V vägde nästan 3 000 ton), och de flesta har två eller tre steg.",
-    "source": "Nationalencyklopedin, uppslaget ”raket”; NASA, ”Saturn V”",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Tanegashima Space Center är Japans största plats för uppskjutningar. Personerna i texten är påhittade.",
-    "source": "JAXA, ”Tanegashima Space Center”",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "explanationSv": "Där går de runt jorden lika fort som jorden snurrar, så att de alltid är över samma plats.",
+    "explanationJa": "{静止衛星|せいしえいせい}は{地球|ちきゅう}の{自転|じてん}と{同|おな}じ{速|はや}さで{回|まわ}るので、いつも{同|おな}じ{場所|ばしょ}の{上|うえ}にあります。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om raketer och om uppskjutningar som ni har sett eller hört om.",
+  "scenarioSv": "Ni pratar om upptäckter i rymden och om rymdresor.",
   "discussionPoints": [
-   "Har du sett en uppskjutning, på riktigt eller på tv?",
-   "Varför tror du att stora raketer har flera raketsteg?",
-   "Skulle du vilja besöka Esrange eller Tanegashima? Varför?",
-   "Vad tycker du om att raketer använder så mycket bränsle?"
+   "Minns du myrornas krig på en gammal tv? Vad kallas det på japanska?",
+   "Vilken upptäckt om universum tycker du är mest fantastisk?",
+   "Skulle du vilja se en raketuppskjutning? Var?",
+   "Vad använder du satelliter till i din vardag, utan att tänka på det?"
   ]
  },
  "standard": 2

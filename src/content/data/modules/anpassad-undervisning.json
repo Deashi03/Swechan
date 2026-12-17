@@ -1,11 +1,11 @@
 {
  "id": "m.anpassad-undervisning",
- "contentVersion": 10,
- "updatedAt": "2026-12-13",
+ "contentVersion": 11,
+ "updatedAt": "2026-12-17",
  "titleSv": "Anpassad undervisning",
  "titleJa": "{個人|こじん}に{合|あ}わせた{授業|じゅぎょう}",
- "descriptionSv": "Lär dig ord för hur skolan anpassar undervisningen efter elevernas olika förutsättningar och behov, till exempel med bildstöd och individanpassade uppgifter.",
- "descriptionJa": "{絵|え}カードや{個人|こじん}に{合|あ}わせた{課題|かだい}など、{学校|がっこう}が{生徒|せいと}それぞれの{条件|じょうけん}や{必要|ひつよう}に{合|あ}わせて{授業|じゅぎょう}を{調整|ちょうせい}することについての{言葉|ことば}を{学|まな}びます。",
+ "descriptionSv": "Du lär dig beskriva hur en lärare anpassar undervisningen efter elevernas olika förutsättningar och behov, och hur eleverna kan se vad som krävs och bedöma varandras arbeten.",
+ "descriptionJa": "{先生|せんせい}が{生徒|せいと}それぞれの{条件|じょうけん}や{必要|ひつよう}に{合|あ}わせてどう{授業|じゅぎょう}を{調整|ちょうせい}するか、そして{生徒|せいと}が{求|もと}められていることを{確|たし}かめ、お{互|たが}いの{作品|さくひん}を{評価|ひょうか}するしくみを{説明|せつめい}できるようになります。",
  "categoryId": "R03-A04-T04",
  "tags": [
   "utbildning",
@@ -14,13 +14,17 @@
  ],
  "level": "B2",
  "prerequisites": [
-  "m.bedomning-och-utvardering"
+  "m.grupparbete"
  ],
  "related": [],
- "recommendedOrder": 1637,
+ "recommendedOrder": 1600.5184,
  "words": [
   {
-   "senseId": "s.anpassa.1",
+   "senseId": "s.bedömningsmatris.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kamratbedömning.1",
    "active": true
   },
   {
@@ -28,23 +32,11 @@
    "active": true
   },
   {
-   "senseId": "s.behov.1",
-   "active": true
-  },
-  {
    "senseId": "s.förutsättning.2",
    "active": true
   },
   {
-   "senseId": "s.kartlägga.1",
-   "active": false
-  },
-  {
    "senseId": "s.individanpassad.1",
-   "active": true
-  },
-  {
-   "senseId": "s.utmaning.1",
    "active": true
   },
   {
@@ -52,27 +44,7 @@
    "active": true
   },
   {
-   "senseId": "s.extra-anpassning.1",
-   "active": true
-  },
-  {
    "senseId": "s.inkludering.1",
-   "active": false
-  },
-  {
-   "senseId": "s.funktionsnedsättning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.dyslexi.1",
-   "active": true
-  },
-  {
-   "senseId": "s.koncentrationssvårighet.1",
-   "active": true
-  },
-  {
-   "senseId": "s.talsyntes.1",
    "active": true
   },
   {
@@ -80,22 +52,22 @@
    "active": true
   },
   {
-   "senseId": "s.hörselskydd.1",
+   "senseId": "s.skolstart.1",
    "active": true
   },
   {
-   "senseId": "s.struktur.1",
-   "active": false
+   "senseId": "s.skolålder.1",
+   "active": true
   }
  ],
  "reading": {
   "titleSv": "En klass, många behov",
   "paragraphs": [
-   "Sara är lärare i en klass med 25 elever. Alla har olika förutsättningar och olika behov. Därför måste hon anpassa undervisningen, så att alla kan lära sig.",
-   "När en ny elev börjar, kartlägger Sara först vad eleven redan kan. Hiro kom från Japan i höstas. Han får individanpassade uppgifter och bildstöd på sitt schema. Det hjälper honom att förstå vad som ska hända.",
-   "Johan har dyslexi och använder talsyntes. Mia har koncentrationssvårigheter. Hon har hörselskydd när det är stökigt i klassrummet, och Sara ger henne en tydlig struktur för varje lektion. Det är extra anpassningar som hjälper många elever.",
-   "Simon är snabb och blir ofta klar först. Sara vill utmana honom. Han får svårare frågor, och han tycker om utmaningen.",
-   "Sara tror på inkludering. En elev i klassen har en funktionsnedsättning och sitter i rullstol, men är med på allt. – Små anpassningar kan göra stor skillnad, säger Sara."
+   "Vid skolstarten i augusti har Sara en ny klass med 25 elever. Alla är i samma skolålder, men de har olika förutsättningar och olika behov. Därför måste hon anpassa undervisningen, så att alla kan lära sig.",
+   "När en ny elev börjar tar Sara först reda på vad eleven redan kan. Kenji kom från Japan i somras. Han får individanpassade uppgifter och bildstöd på sitt schema. Det hjälper honom att förstå vad som ska hända under dagen.",
+   "Johan har dyslexi och får lyssna på texterna. Maja har svårt att koncentrera sig, så Sara ger henne en tydlig plan för varje lektion. Simon blir ofta klar först, och Sara vill utmana honom med svårare frågor. Små anpassningar kan göra stor skillnad, säger hon.",
+   "Sara tror på inkludering. En elev i klassen sitter i rullstol, men är med på allt, även på utflykterna. Ingen ska lämnas utanför.",
+   "När eleverna skriver texter använder Sara en bedömningsmatris. Där ser eleverna redan innan de börjar vad som krävs för olika nivåer. Ibland har klassen kamratbedömning: eleverna jämför varandras texter med matrisen. Det är inte de som sätter betyget, men de lär sig se vad som är bra och vad som saknas."
   ],
   "questions": [
    {
@@ -104,53 +76,53 @@
     "focus": "detail",
     "promptSv": "Vad gör Sara först när en ny elev börjar?",
     "options": [
-     "Hon kartlägger vad eleven kan",
+     "Hon tar reda på vad eleven redan kan",
      "Hon ger ett prov med betyg",
      "Hon ringer rektorn",
      "Hon byter klassrum"
     ],
     "correctIndex": 0,
-    "explanationSv": "När en ny elev börjar, kartlägger Sara först vad eleven redan kan.",
+    "explanationSv": "När en ny elev börjar tar Sara först reda på vad eleven redan kan.",
     "explanationJa": "まず、その{生徒|せいと}がすでに{何|なに}ができるかを{調|しら}べます。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad har Hiro på sitt schema?",
+    "promptSv": "Vad har Kenji på sitt schema?",
     "options": [
-     "Talsyntes",
-     "Hörselskydd",
-     "Bildstöd",
-     "Inga lektioner"
+     "En bedömningsmatris",
+     "Svårare frågor",
+     "Inga lektioner",
+     "Bildstöd"
     ],
-    "correctIndex": 2,
+    "correctIndex": 3,
     "explanationSv": "Han får individanpassade uppgifter och bildstöd på sitt schema.",
     "explanationJa": "{時間割|じかんわり}に{絵|え}がついています。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför får Simon svårare frågor?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att Sara vill utmana Simon?",
     "options": [
-     "Sara vill utmana honom",
-     "Han har dyslexi",
-     "Han kom från Japan",
-     "Han är ofta sjuk"
+     "Hon ger honom uppgifter som är lite svåra",
+     "Hon vill spela fotboll mot honom",
+     "Hon säger att han har fel",
+     "Hon låter honom gå hem tidigt"
     ],
     "correctIndex": 0,
-    "explanationSv": "Simon är snabb och blir ofta klar först. Sara vill utmana honom.",
-    "explanationJa": "サラが{彼|かれ}に{挑戦|ちょうせん}させたいからです。"
+    "explanationSv": "Simon blir ofta klar först, och Sara vill utmana honom med svårare frågor.",
+    "explanationJa": "{少|すこ}し{難|むずか}しい{課題|かだい}を{与|あた}えて、{力|ちから}を{引|ひ}き{出|だ}すということです。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Mia har hörselskydd när det är stökigt.",
-    "correct": true,
-    "explanationSv": "Hon har hörselskydd när det är stökigt i klassrummet …",
-    "explanationJa": "{教室|きょうしつ}が{騒|さわ}がしいとき、ミアは{耳|みみ}を{守|まも}るものをつけます。"
+    "statementSv": "Vid kamratbedömning sätter eleverna betyg på varandras texter.",
+    "correct": false,
+    "explanationSv": "Det är inte de som sätter betyget, men de lär sig se vad som är bra och vad som saknas.",
+    "explanationJa": "{生徒|せいと}は{成績|せいせき}をつけませんが、よい{点|てん}と{足|た}りない{点|てん}を{見|み}る{力|ちから}がつきます。"
    },
    {
     "kind": "truefalse",
@@ -160,20 +132,6 @@
     "correct": false,
     "explanationSv": "Därför måste hon anpassa undervisningen, så att alla kan lära sig.",
     "explanationJa": "サラは、{生徒|せいと}に{合|あ}わせて{授業|じゅぎょう}を{調整|ちょうせい}すべきだと{考|かんが}えています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Extra anpassningar är stöd som eleven får inom den vanliga undervisningen. Räcker de inte ska skolan utreda om eleven behöver särskilt stöd.",
-    "source": "Skollagen (2010:800) 3 kap.",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Riksdagen beslutade den 3 juni 2026 att reglerna om extra anpassningar ska tas bort från den 1 juli 2028.",
-    "source": "Prop. 2025/26:195 Förbättrat stöd i skolan; bet. 2025/26:UbU24",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
    }
   ]
  },

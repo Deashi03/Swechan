@@ -1,7 +1,7 @@
 {
  "id": "m.bokningar-och-avbokningar",
- "contentVersion": 6,
- "updatedAt": "2026-12-13",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-17",
  "titleSv": "Bokningar och avbokningar",
  "titleJa": "{予約|よやく}とキャンセル",
  "descriptionSv": "Lär dig boka en tid, boka om eller avboka i tid, och förstå vad det kostar att avboka för sent.",
@@ -11,12 +11,12 @@
   "tjänster",
   "tid"
  ],
- "level": "A2",
+ "level": "B1",
  "prerequisites": [
-  "m.bibliotekstjanster"
+  "m.paketet-som-inte-kom"
  ],
  "related": [],
- "recommendedOrder": 540,
+ "recommendedOrder": 500.717,
  "words": [
   {
    "senseId": "s.boka-online.1",
@@ -27,27 +27,7 @@
    "active": true
   },
   {
-   "senseId": "s.fullbokad.1",
-   "active": true
-  },
-  {
    "senseId": "s.boka-upp.1",
-   "active": false
-  },
-  {
-   "senseId": "s.avboka.1",
-   "active": true
-  },
-  {
-   "senseId": "s.väntelista.1",
-   "active": true
-  },
-  {
-   "senseId": "s.bokningsbekräftelse.1",
-   "active": true
-  },
-  {
-   "senseId": "s.boka-om.1",
    "active": true
   },
   {
@@ -56,7 +36,7 @@
   },
   {
    "senseId": "s.avbokningsregel.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.sen-avbokning.1",
@@ -68,32 +48,32 @@
   },
   {
    "senseId": "s.utebliven.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.återbud.1",
    "active": true
   },
   {
-   "senseId": "s.lämna-återbud.1",
+   "senseId": "s.byta-dragkedja.1",
    "active": true
   }
  ],
  "reading": {
   "titleSv": "Avboka i tid",
   "paragraphs": [
-   "Aiko vill klippa sig. Man kan boka online i frisörens bokningssystem. Men frisören är fullbokad hela veckan. Någon har bokat upp alla tider.",
+   "Aiko vill klippa sig. Hos frisören kan man boka online i ett bokningssystem. Men frisören är fullbokad hela veckan. Någon har bokat upp alla tider.",
    "Aiko ställer sig på väntelistan. På onsdag får hon ett sms: ”En tid är ledig på fredag klockan tio.” Hon bokar den och får en bokningsbekräftelse.",
    "På torsdag blir Leo sjuk, och Aiko måste stanna hemma. Hon vill boka om tiden. Om det inte går måste hon avboka.",
    "Hon läser avbokningsreglerna: ”Avbokningen är gratis fram till 24 timmar innan. Vid sen avbokning tar vi ut en avbokningsavgift på 300 kronor. För ett uteblivet besök får man betala hela priset.”",
    "Det är fortfarande mer än 24 timmar kvar, så Aiko avbokar gratis. Någon på väntelistan blir glad.",
-   "Samma vecka har Erik bjudit vänner på middag. Två lämnar återbud, eftersom de är sjuka. ”Två återbud – då blir det mer mat till oss!” säger Leo."
+   "Erik lämnar in sin vinterjacka till en skräddare, för han vill byta dragkedja i den. Samma vecka har han bjudit vänner på middag. Två lämnar återbud, eftersom de är sjuka. ”Två återbud – då blir det mer mat till oss!” säger Leo."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
+    "focus": "detail",
     "promptSv": "Varför står Aiko på väntelistan?",
     "options": [
      "Hon vill avboka",
@@ -103,7 +83,7 @@
     ],
     "correctIndex": 3,
     "explanationSv": "Men frisören är fullbokad hela veckan.",
-    "explanationJa": "{予約|よやく}がいっぱいだからです。"
+    "explanationJa": "その{週|しゅう}は{美容院|びよういん}の{予約|よやく}がいっぱいなので、アイコはキャンセル{待|ま}ちのリストに{入|はい}ります。"
    },
    {
     "kind": "choice",
@@ -118,22 +98,22 @@
     ],
     "correctIndex": 0,
     "explanationSv": "”En tid är ledig på fredag klockan tio.”",
-    "explanationJa": "{金曜日|きんようび}の10{時|じ}です。"
+    "explanationJa": "SMSによると、{金曜日|きんようび}の10{時|じ}が{空|あ}きました。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad kostar en sen avbokning?",
+    "focus": "usage",
+    "promptSv": "Vad är en sen avbokning?",
     "options": [
-     "Ingenting",
-     "300 kronor",
-     "Hela priset",
-     "24 kronor"
+     "När man inte kommer alls.",
+     "När man avbokar kort tid innan.",
+     "När man bokar om tiden.",
+     "När man bokar online."
     ],
     "correctIndex": 1,
     "explanationSv": "Vid sen avbokning tar vi ut en avbokningsavgift på 300 kronor.",
-    "explanationJa": "300クローナです。"
+    "explanationJa": "「sen avbokning」は{直前|ちょくぜん}のキャンセルのことです。この{美容院|びよういん}では、24{時間前|じかんまえ}を{過|す}ぎると300クローナのキャンセル{料|りょう}がかかります。"
    },
    {
     "kind": "truefalse",
@@ -142,7 +122,7 @@
     "statementSv": "Aiko måste betala för avbokningen.",
     "correct": false,
     "explanationSv": "Det är fortfarande mer än 24 timmar kvar, så Aiko avbokar gratis.",
-    "explanationJa": "{無料|むりょう}でキャンセルできます。"
+    "explanationJa": "まだ24{時間|じかん}{以上前|いじょうまえ}なので、アイコは{無料|むりょう}でキャンセルできます。"
    },
    {
     "kind": "truefalse",
@@ -151,7 +131,7 @@
     "statementSv": "Leo är glad att några lämnar återbud.",
     "correct": true,
     "explanationSv": "”Två återbud – då blir det mer mat till oss!” säger Leo.",
-    "explanationJa": "{食|た}べ{物|もの}が{増|ふ}えるので{喜|よろこ}んでいます。"
+    "explanationJa": "レオは、{来|こ}ない{人|ひと}がいると{自分|じぶん}たちの{食|た}べ{物|もの}が{増|ふ}えるので{喜|よろこ}んでいます。"
    }
   ]
  },

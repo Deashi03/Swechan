@@ -1,22 +1,23 @@
 {
  "id": "m.dammsuga-och-torka-golv",
- "contentVersion": 9,
- "updatedAt": "2026-12-13",
+ "contentVersion": 10,
+ "updatedAt": "2026-12-17",
  "titleSv": "Dammsuga och torka golv",
  "titleJa": "{掃除機|そうじき}がけと{床|ゆか}ふき",
- "descriptionSv": "Du lär dig att berätta hur du städar golven hemma, vilka redskap du använder och hur man tar hand om olika sorters golv.",
- "descriptionJa": "{家|いえ}の{床|ゆか}をどうやって{掃除|そうじ}するか、どんな{道具|どうぐ}を{使|つか}うか、いろいろな{種類|しゅるい}の{床|ゆか}をどう{手入|てい}れするかを{話|はな}せるようになります。",
+ "descriptionSv": "Lär dig berätta hur du gör rent golven hemma och vad du behöver för att göra det.",
+ "descriptionJa": "{家|いえ}の{床|ゆか}をどうやってきれいにするか、そのために{何|なに}が{必要|ひつよう}かを{話|はな}せるようになります。",
  "categoryId": "R01-A01-T05",
  "tags": [
-  "hemmet",
-  "städning"
+  "vardag",
+  "städning",
+  "hemmet"
  ],
- "level": "A2",
+ "level": "B1",
  "prerequisites": [
-  "m.stadredskap-och-rengoringsmedel"
+  "m.avlopp-och-vattenkranar"
  ],
  "related": [],
- "recommendedOrder": 230,
+ "recommendedOrder": 200.6247,
  "words": [
   {
    "senseId": "s.smuts.1",
@@ -36,15 +37,11 @@
   },
   {
    "senseId": "s.munstycke.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.dammsugarpåse.1",
-   "active": false
-  },
-  {
-   "senseId": "s.sladdlös.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.robotdammsugare.1",
@@ -61,107 +58,90 @@
   {
    "senseId": "s.våttorka.1",
    "active": true
-  },
-  {
-   "senseId": "s.parkett.1",
-   "active": true
-  },
-  {
-   "senseId": "s.klinker.1",
-   "active": false
-  },
-  {
-   "senseId": "s.heltäckningsmatta.1",
-   "active": false
-  },
-  {
-   "senseId": "s.golvlist.1",
-   "active": false
   }
  ],
  "reading": {
-  "titleSv": "Golvet",
+  "titleSv": "Storstädning före besöket",
   "paragraphs": [
-   "På lördagar städar Aiko och Erik golven. Först dammsuger Erik. Han använder det smala munstycket vid golvlisterna och i hörnen, där dammet samlas.",
-   "Under sängen hittar han stora dammråttor. Sedan är dammsugarpåsen full, och han måste byta den.",
-   "Golvet i vardagsrummet är parkett. I hallen är det klinker, som är lätt att våttorka. Där sopar Aiko upp smuts och grus på en skyffel.",
-   "Sedan moppar de köket med varmt vatten och lite allrengöring. Moppen hänger de i städskåpet efteråt.",
-   "Eriks föräldrar hade heltäckningsmatta i sovrummet förr. ”Den var svår att hålla ren”, säger Erik.",
-   "Aiko vill köpa en robotdammsugare. ”Då kan den dammsuga medan vi fikar”, säger hon. Erik vill hellre ha en sladdlös dammsugare."
+   "På lördag kommer Takeshis föräldrar från Japan på besök. På fredag eftermiddag bestämmer han och hans sambo Elin att de ska storstäda lägenheten.",
+   "De har en robotdammsugare, men den har fastnat under soffan igen, och den kommer inte in i hörnen. Under sängen hittar Elin stora dammråttor. – Den här gången tar vi den vanliga dammsugaren, säger hon.",
+   "Efter fem minuter slutar dammsugaren att suga. Dammsugarpåsen är full, och Takeshi får springa till affären och köpa nya. Sedan byter han till det smala munstycket och dammsuger längs alla väggar.",
+   "I hallen är det mycket smuts från skorna. Elin sopar golvet och tar upp gruset på en skyffel. Sedan tar Takeshi fram moppen från städskåpet. Han moppar köksgolvet, och Elin våttorkar golvet i hallen med en trasa.",
+   "När de är klara sätter de sig i soffan. – Mina föräldrar tar av sig skorna i hallen ändå, säger Takeshi, men nu kan de gå på golvet i strumpor. – Det kan vi också, skrattar Elin."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Var använder Erik det smala munstycket?",
+    "promptSv": "Varför använder de inte robotdammsugaren?",
     "options": [
-     "Under sängen",
-     "I badkaret",
-     "Vid golvlisterna och i hörnen",
-     "På bordet"
+     "Den har fastnat och kommer inte in i hörnen.",
+     "Den är trasig.",
+     "Den är för dyr att använda.",
+     "Den har ingen påse."
     ],
-    "correctIndex": 2,
-    "explanationSv": "Han använder det smala munstycket vid golvlisterna och i hörnen.",
-    "explanationJa": "{幅木|はばき}や{隅|すみ}に{細|ほそ}いノズルを{使|つか}います。"
+    "correctIndex": 0,
+    "explanationSv": "De har en robotdammsugare, men den har fastnat under soffan igen, och den kommer inte in i hörnen.",
+    "explanationJa": "ロボット{掃除機|そうじき}はソファの{下|した}で{引|ひ}っかかっていて、{隅|すみ}にも{入|はい}れません。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad hittar Erik under sängen?",
+    "promptSv": "Vad hittar Elin under sängen?",
     "options": [
-     "En dammsugarpåse",
-     "En mopp",
-     "Klinker",
-     "Stora dammråttor"
+     "En skyffel",
+     "Ett munstycke",
+     "Smuts från skorna",
+     "Dammråttor"
     ],
     "correctIndex": 3,
-    "explanationSv": "Under sängen hittar han stora dammråttor.",
-    "explanationJa": "ベッドの{下|した}に{大|おお}きな{綿|わた}ぼこりがあります。"
+    "explanationSv": "Under sängen hittar Elin stora dammråttor.",
+    "explanationJa": "エリンはベッドの{下|した}で{大|おお}きな{綿|わた}ぼこりを{見|み}つけます。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
-    "focus": "detail",
-    "statementSv": "Golvet i vardagsrummet är klinker.",
-    "correct": false,
-    "explanationSv": "Vardagsrummet har parkett. Klinker finns i hallen.",
-    "explanationJa": "リビングはフローリングで、タイルは{玄関|げんかん}です。"
+    "focus": "inference",
+    "statementSv": "Dammsugaren slutar att suga eftersom påsen är full.",
+    "correct": true,
+    "explanationSv": "Dammsugarpåsen är full, och Takeshi får springa till affären och köpa nya.",
+    "explanationJa": "{紙|かみ}パックがいっぱいになったので、{掃除機|そうじき}が{吸|す}わなくなりました。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "cause",
-    "promptSv": "Varför vill Aiko ha en robotdammsugare?",
+    "focus": "usage",
+    "promptSv": "Vad gör Elin med skyffeln?",
     "options": [
-     "Den är billig.",
-     "Den är tyst.",
-     "Erik vill det.",
-     "Den kan dammsuga medan de fikar."
+     "Hon torkar golvet med den.",
+     "Hon dammsuger med den.",
+     "Hon tar upp gruset på den.",
+     "Hon sätter den på dammsugaren."
     ],
-    "correctIndex": 3,
-    "explanationSv": "Aiko säger att den kan dammsuga medan de fikar.",
-    "explanationJa": "フィーカしている{間|あいだ}に{掃除|そうじ}してくれるからです。"
+    "correctIndex": 2,
+    "explanationSv": "Elin sopar golvet och tar upp gruset på en skyffel.",
+    "explanationJa": "エリンは{床|ゆか}を{掃|は}いて、{砂利|じゃり}をちりとりに{取|と}ります。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Heltäckningsmatta var svår att hålla ren.",
-    "correct": true,
-    "explanationSv": "Erik säger att den var svår att hålla ren.",
-    "explanationJa": "{掃除|そうじ}が{大変|たいへん}だったと{言|い}っています。"
+    "focus": "detail",
+    "statementSv": "Takeshi våttorkar golvet i hallen.",
+    "correct": false,
+    "explanationSv": "Han moppar köksgolvet, och Elin våttorkar golvet i hallen med en trasa.",
+    "explanationJa": "{玄関|げんかん}の{床|ゆか}を{水|みず}ぶきするのはエリンで、タケシは{台所|だいどころ}の{床|ゆか}にモップをかけます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om att städa golv: dammsuga, sopa och moppa, olika golv i japanska och svenska hem, och robotdammsugare.",
+  "scenarioSv": "Ni pratar om att städa golven hemma.",
   "discussionPoints": [
    "Hur ofta dammsuger du?",
-   "Vilka golv har du hemma: parkett, klinker eller tatami?",
-   "Har du en robotdammsugare? Vad tycker du om den?",
-   "Hur städar man ett tatamigolv?"
+   "Vad tycker du om robotdammsugare?",
+   "Tar man av sig skorna inomhus i Sverige och i Japan?",
+   "Vilket städjobb tycker du sämst om?"
   ]
  },
  "standard": 2

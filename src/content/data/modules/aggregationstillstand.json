@@ -1,45 +1,37 @@
 {
  "id": "m.aggregationstillstand",
- "contentVersion": 15,
- "updatedAt": "2026-12-09",
+ "contentVersion": 16,
+ "updatedAt": "2026-12-17",
  "titleSv": "Aggregationstillstånd",
  "titleJa": "{物質|ぶっしつ}の{状態|じょうたい}",
- "descriptionSv": "Lär dig beskriva hur ämnen går mellan fast form, flytande form och gas, till exempel när is smälter, vatten kokar eller torris sublimerar.",
- "descriptionJa": "{氷|こおり}が{溶|と}ける、{水|みず}が{沸騰|ふっとう}する、ドライアイスが{昇華|しょうか}するなど、{物質|ぶっしつ}が{固体|こたい}・{液体|えきたい}・{気体|きたい}の{間|あいだ}でどう{変|か}わるかを{説明|せつめい}できるようになります。",
+ "descriptionSv": "Lär dig förklara hur partiklarnas rörelse hänger ihop med temperatur, hur ämnen går mellan fast, flytande och gas och varför vatten håller värmen länge.",
+ "descriptionJa": "{粒子|りゅうし}の{動|うご}きと{温度|おんど}の{関係|かんけい}、{物質|ぶっしつ}が{固体|こたい}・{液体|えきたい}・{気体|きたい}の{間|あいだ}でどう{変|か}わるか、そして{水|みず}が{熱|ねつ}を{長|なが}く{保|たも}つ{理由|りゆう}を{説明|せつめい}できるようになります。",
  "categoryId": "R06-A03-T05",
  "tags": [
   "fysik",
-  "värmelära"
+  "värme"
  ],
- "level": "B2",
+ "level": "C1",
  "prerequisites": [
   "m.temperatur-och-varme"
  ],
  "related": [],
- "recommendedOrder": 3352,
+ "recommendedOrder": 3310.6201,
  "words": [
   {
-   "senseId": "s.aggregationstillstånd.1",
-   "active": false
-  },
-  {
-   "senseId": "s.fast.1",
+   "senseId": "s.värmerörelse.1",
    "active": true
   },
   {
-   "senseId": "s.flytande.1",
+   "senseId": "s.termisk-jämvikt.1",
    "active": true
   },
   {
-   "senseId": "s.gas.1",
+   "senseId": "s.temperaturskillnad.1",
    "active": true
   },
   {
-   "senseId": "s.smälta.1",
-   "active": true
-  },
-  {
-   "senseId": "s.smältpunkt.1",
+   "senseId": "s.termostat.1",
    "active": true
   },
   {
@@ -47,36 +39,8 @@
    "active": true
   },
   {
-   "senseId": "s.stelna.1",
-   "active": false
-  },
-  {
-   "senseId": "s.koka.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kokpunkt.1",
-   "active": true
-  },
-  {
-   "senseId": "s.avdunsta.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kondensera.1",
-   "active": false
-  },
-  {
-   "senseId": "s.vattenånga.1",
-   "active": true
-  },
-  {
-   "senseId": "s.imma.1",
-   "active": true
-  },
-  {
    "senseId": "s.sublimera.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.torris.1",
@@ -85,110 +49,98 @@
   {
    "senseId": "s.rimfrost.1",
    "active": true
+  },
+  {
+   "senseId": "s.värmekapacitet.1",
+   "active": true
+  },
+  {
+   "senseId": "s.joule.1",
+   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Vatten i tre former",
+  "titleSv": "Fast, flytande och gas",
   "paragraphs": [
-   "Lena är lärare i fysik på en gymnasieskola i Luleå. I dag pratar klassen om aggregationstillstånd. – Vatten är ett bra exempel, säger hon. Det kan vara fast som is, flytande som vatten och gas som vattenånga.",
-   "Hon lägger is i en kastrull och sätter på spisen. Isen smälter vid 0 grader, eftersom det är smältpunkten för is. När vattnet blir varmare börjar det till slut koka. Kokpunkten är 100 grader. Vattenångan kan man inte se, men när den kommer upp i den kalla luften kondenserar den till små droppar.",
-   "– Har ni sett imma på fönstret när ni duschar? frågar Lena. Det är samma sak: vattenånga blir till vatten igen på en kall yta. På vintern bildas ibland rimfrost på träden. Då går vattenångan i luften direkt till is.",
-   "Sedan visar Lena en låda med torris. Torris smälter inte. Den sublimerar, alltså går den direkt från fast form till gas. Eleverna ser en vit dimma som rinner ner över bordet.",
-   "Till sist frågar en elev om vattenpölarna ute. – Om det är minusgrader i natt fryser de till is, svarar Lena. Men i morgon kommer solen, och då avdunstar kanske vattnet. Lava stelnar på samma sätt när den blir kall. Allt handlar om temperatur."
+   "Alla ämnen består av mycket små partiklar som hela tiden rör sig. Den rörelsen kallas värmerörelse. Ju varmare ett ämne är, desto snabbare rör sig partiklarna. Temperaturen är alltså ett mått på hur snabb värmerörelsen är.",
+   "Om två saker med olika temperatur rör vid varandra, går värme från den varmare till den kallare. Det fortsätter tills båda har samma temperatur. Då säger man att de är i termisk jämvikt. Ju större temperaturskillnaden är, desto snabbare går värmen över.",
+   "Ett ämne kan vara fast, flytande eller gas. Det kallas ämnets aggregationstillstånd. När vatten fryser blir det fast, eftersom partiklarna rör sig så långsamt att de håller ihop i kristaller. När man värmer isen börjar partiklarna röra sig mer, och isen smälter. Värmer man ännu mer kokar vattnet och blir ånga.",
+   "Vissa ämnen hoppar över den flytande formen. De sublimerar och går direkt från fast form till gas. Torris, alltså fast koldioxid, sublimerar redan vid rumstemperatur. Det kan också gå åt andra hållet: en kall natt kan vattenånga i luften bli till is direkt. Då ser man rimfrost på gräset på morgonen.",
+   "Olika ämnen behöver olika mycket energi för att bli varmare. Det kallas värmekapacitet. Energi mäts i joule, och för att värma en liter vatten en grad behövs ungefär 4 200 joule. Vatten har alltså hög värmekapacitet. Därför är havet fortfarande varmt i september, när luften redan har blivit kall. Även ett element i ett hus använder samma idé: en termostat känner av temperaturen i rummet och släpper in mer varmt vatten när det behövs."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vid vilken temperatur smälter isen i kastrullen?",
+    "promptSv": "Vad är temperaturen ett mått på, enligt texten?",
     "options": [
-     "100 grader",
-     "minus 78 grader",
-     "20 grader",
-     "0 grader"
+     "Hur mycket ett ämne väger",
+     "Hur mycket energi ett ämne har fått",
+     "Hur snabb värmerörelsen är",
+     "Hur stort ett ämne är"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Isen smälter vid 0 grader, eftersom det är smältpunkten för is.",
-    "explanationJa": "{氷|こおり}の{融点|ゆうてん}は0{度|ど}です。"
+    "correctIndex": 2,
+    "explanationSv": "Temperaturen är alltså ett mått på hur snabb värmerörelsen är.",
+    "explanationJa": "{温度|おんど}は、{熱運動|ねつうんどう}の{速|はや}さを{表|あらわ}すものです。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "usage",
-    "promptSv": "Vad händer när vattenånga kondenserar?",
-    "options": [
-     "Den blir till små droppar vatten",
-     "Den blir till is direkt",
-     "Den försvinner upp i luften",
-     "Den börjar koka"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "… när den kommer upp i den kalla luften kondenserar den till små droppar.",
-    "explanationJa": "{水蒸気|すいじょうき}が{冷|ひ}えて{小|ちい}さな{水滴|すいてき}になります。"
+    "focus": "detail",
+    "statementSv": "Vid termisk jämvikt går det fortfarande värme från den ena saken till den andra.",
+    "correct": false,
+    "explanationSv": "Det fortsätter tills båda har samma temperatur.",
+    "explanationJa": "{両方|りょうほう}が{同|おな}じ{温度|おんど}になると、{熱|ねつ}はもう{移|うつ}りません。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad är speciellt med torris?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Torris … och blir till gas.”",
     "options": [
-     "Den smälter vid 0 grader",
-     "Den går direkt från fast form till gas",
-     "Den är varm",
-     "Den blir flytande i vatten"
+     "fryser",
+     "sublimerar",
+     "smälter",
+     "kokar"
     ],
     "correctIndex": 1,
-    "explanationSv": "Den sublimerar, alltså går den direkt från fast form till gas.",
-    "explanationJa": "ドライアイスは{液体|えきたい}にならずに{気体|きたい}になります。"
+    "explanationSv": "Torris, alltså fast koldioxid, sublimerar redan vid rumstemperatur.",
+    "explanationJa": "ドライアイスは{溶|と}けずに{直接|ちょくせつ}{気体|きたい}になります。これを「sublimera（{昇華|しょうか}する）」と{言|い}います。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Imma på fönstret är vattenånga som har blivit vatten igen.",
-    "correct": true,
-    "explanationSv": "Det är samma sak: vattenånga blir till vatten igen på en kall yta.",
-    "explanationJa": "{冷|つめ}たい{面|めん}で{水蒸気|すいじょうき}が{水|みず}に{戻|もど}ったものです。"
+    "focus": "inference",
+    "promptSv": "Varför är havet varmt i september?",
+    "options": [
+     "Det blir rimfrost på natten",
+     "Havet sublimerar",
+     "Vatten har hög värmekapacitet",
+     "Luften är varmare än vattnet"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Därför är havet fortfarande varmt i september, när luften redan har blivit kall.",
+    "explanationJa": "{水|みず}は{熱容量|ねつようりょう}が{大|おお}きいので、{熱|ねつ}を{長|なが}く{保|たも}ちます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Vattenpölarna fryser till is om det är plusgrader i natt.",
-    "correct": false,
-    "explanationSv": "– Om det är minusgrader i natt fryser de till is, svarar Lena.",
-    "explanationJa": "{凍|こお}るのは{氷点下|ひょうてんか}のときです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Vid normalt lufttryck smälter is vid 0 °C och vatten kokar vid 100 °C.",
-    "source": "Nationalencyklopedin, uppslaget ”vatten”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Torris är koldioxid i fast form. Den håller ungefär −78 °C och sublimerar vid normalt lufttryck.",
-    "source": "Nationalencyklopedin, uppslaget ”torris”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Rimfrost bildas när vattenånga i luften övergår direkt till is.",
-    "source": "SMHI, ”Rimfrost”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "statementSv": "Rimfrost bildas utan att vattnet först blir flytande.",
+    "correct": true,
+    "explanationSv": "Det kan också gå åt andra hållet: en kall natt kan vattenånga i luften bli till is direkt.",
+    "explanationJa": "{霜|しも}は、{空気中|くうきちゅう}の{水蒸気|すいじょうき}が{水|みず}にならずに{直接|ちょくせつ}{氷|こおり}になってできます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om vatten, is och ånga i vardagen.",
+  "scenarioSv": "Ni pratar om värme, kyla och vatten i olika former.",
   "discussionPoints": [
-   "Var ser du imma eller rimfrost i din vardag?",
-   "Hur gör du när du kokar vatten till te eller kaffe?",
-   "Har du sett torris någon gång? Var?",
-   "Vad händer med snön på våren där du bor?"
+   "Vilken temperatur har du på termostaten hemma på vintern?",
+   "Har du sett torris? Var?",
+   "Var i världen har du upplevt stor temperaturskillnad mellan dag och natt?",
+   "Varför tror du att havet ofta är varmare än luften på hösten?"
   ]
  },
  "standard": 2

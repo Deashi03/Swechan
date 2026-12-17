@@ -1,34 +1,26 @@
 {
  "id": "m.samlarkort",
- "contentVersion": 6,
- "updatedAt": "2026-12-13",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-17",
  "titleSv": "Samlarkort",
  "titleJa": "トレーディングカード",
- "descriptionSv": "Du lär dig att tala om samlarkort: hur man köper och öppnar paket, skyddar och sorterar korten, vad man gör med dubbletter och hur man beskriver att en serie är komplett eller att kort saknas.",
- "descriptionJa": "トレーディングカードについて{話|はな}せるようになります。パックを{買|か}って{開|あ}けること、カードを{守|まも}って{整理|せいり}すること、ダブったカードをどうするか、シリーズがそろった・カードが{足|た}りないという{言|い}い{方|かた}を{学|まな}びます。",
+ "descriptionSv": "Lär dig prata om att samla: att köpa och öppna paket, skydda och sortera det man samlar och berätta vad som saknas.",
+ "descriptionJa": "コレクションについて、パックを{買|か}って{開|あ}けること、{集|あつ}めたものを{守|まも}って{整理|せいり}すること、{何|なに}が{足|た}りないかを{話|はな}せるようになります。",
  "categoryId": "R08-A05-T04",
  "tags": [
+  "fritid",
   "hobby",
-  "samlande",
-  "kort"
+  "samlande"
  ],
  "level": "B1",
  "prerequisites": [
-  "m.frimarken-och-mynt"
+  "m.massor-och-festivaler"
  ],
  "related": [],
- "recommendedOrder": 4742,
+ "recommendedOrder": 4710.5225,
  "words": [
   {
-   "senseId": "s.samlarkort.1",
-   "active": true
-  },
-  {
    "senseId": "s.boosterpaket.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kortlek.1",
    "active": true
   },
   {
@@ -37,18 +29,6 @@
   },
   {
    "senseId": "s.pärm.1",
-   "active": true
-  },
-  {
-   "senseId": "s.sällsynt.1",
-   "active": true
-  },
-  {
-   "senseId": "s.dubblett.1",
-   "active": true
-  },
-  {
-   "senseId": "s.sakna.2",
    "active": true
   },
   {
@@ -61,18 +41,10 @@
   },
   {
    "senseId": "s.begränsad-upplaga.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.autograf.1",
-   "active": true
-  },
-  {
-   "senseId": "s.illustration.1",
-   "active": true
-  },
-  {
-   "senseId": "s.skydda.1",
    "active": true
   },
   {
@@ -84,7 +56,7 @@
    "active": true
   },
   {
-   "senseId": "s.sortera.1",
+   "senseId": "s.nåldyna.1",
    "active": true
   }
  ],
@@ -92,10 +64,10 @@
   "titleSv": "Mias samlarkort",
   "paragraphs": [
    "Mia samlar på samlarkort. Varje lördag går hon till spelbutiken och köper ett boosterpaket för sina egna pengar. Det bästa är att öppna paketet: man vet aldrig vilka kort man får.",
-   "Hemma sorterar Mia korten. De vanliga korten lägger hon i en låda. De sällsynta korten skyddar hon med plastfickor och sätter in i en pärm. Hon tycker mest om kort med fina illustrationer.",
-   "I Mias serie finns det 120 kort. Hon har 117 och saknar alltså tre. Av många kort har hon dubbletter, och dem byter hon med kompisarna i skolan. Hon vill så gärna att serien ska bli komplett.",
-   "Mamma Aiko berättar att hon också samlade på kort som barn i Japan. Hon har kvar några kort från en gammal utgåva, och ett av dem kom i en begränsad upplaga. – Det här kortet ska du vara rädd om, säger hon och ler.",
-   "Pappa Erik har bara ett enda samlarkort: ett ishockeykort med en autograf av hans favoritspelare. I går hände det äntligen: Mia fick tag på ett av de tre korten i ett nytt paket. Nu saknas bara två. Av de vanliga korten gör hon en kortlek och spelar med lillebror Leo."
+   "Hemma sorterar Mia korten. De vanliga korten lägger hon i en låda. De sällsynta korten skyddar hon med plastfickor och sätter in i en pärm.",
+   "I Mias serie finns det 120 kort. Hon har 117 och saknar alltså tre. Kort som hon har två av byter hon med kompisarna i skolan. Hon vill så gärna att serien ska bli komplett.",
+   "Mamma Aiko berättar att hon också samlade på kort som barn i Japan. Hon hämtar en gammal låda med nålar och tråd. Under nåldynan ligger några kort från en gammal utgåva, och ett av dem kom i en begränsad upplaga. – Det här kortet ska du vara rädd om, säger hon och ler.",
+   "Pappa Erik har bara ett enda samlarkort: ett kort med en autograf av hans favoritspelare i ishockey. I går hände det äntligen: Mia fick tag på ett av de tre korten i ett nytt paket. Nu saknas bara två."
   ],
   "questions": [
    {
@@ -106,7 +78,7 @@
     "options": [
      "Ett boosterpaket",
      "En pärm",
-     "En kortlek",
+     "En nåldyna",
      "Plastfickor"
     ],
     "correctIndex": 0,
@@ -122,7 +94,7 @@
      "I en låda",
      "I skolväskan",
      "I plastfickor i en pärm",
-     "I en kortlek"
+     "Under nåldynan"
     ],
     "correctIndex": 2,
     "explanationSv": "De sällsynta korten skyddar hon med plastfickor och sätter in i en pärm.",
@@ -131,13 +103,13 @@
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
+    "focus": "usage",
     "promptSv": "Varför är Mias serie inte komplett?",
     "options": [
-     "Hon saknar tre kort",
-     "Hon har för många dubbletter",
-     "Korten kommer från en gammal utgåva",
-     "Hon har bytt bort korten"
+     "Hon saknar tre kort.",
+     "Hon har för många kort.",
+     "Korten kommer från en gammal utgåva.",
+     "Hon har bytt bort alla kort."
     ],
     "correctIndex": 0,
     "explanationSv": "Hon har 117 och saknar alltså tre.",
@@ -147,10 +119,10 @@
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Eriks ishockeykort har en autograf.",
+    "statementSv": "Eriks kort har en autograf.",
     "correct": true,
-    "explanationSv": "Pappa Erik har bara ett enda samlarkort: ett ishockeykort med en autograf av hans favoritspelare.",
-    "explanationJa": "エリックのアイスホッケーカードには、{好|す}きな{選手|せんしゅ}のサインが{入|はい}っています。"
+    "explanationSv": "Pappa Erik har bara ett enda samlarkort: ett kort med en autograf av hans favoritspelare i ishockey.",
+    "explanationJa": "エリックのカードには、{好|す}きなアイスホッケー{選手|せんしゅ}のサインが{入|はい}っています。"
    },
    {
     "kind": "truefalse",
@@ -169,7 +141,7 @@
    "Samlade du på kort, klistermärken eller något annat när du var barn?",
    "Vilka samlarkort är populära i Japan, och vilka känner du till i Sverige?",
    "Är det roligare att köpa paket eller att byta kort med andra?",
-   "Vad gör man med alla dubbletter?"
+   "Har du något som du ska vara extra rädd om?"
   ]
  },
  "standard": 2

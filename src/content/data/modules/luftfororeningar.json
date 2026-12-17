@@ -1,26 +1,37 @@
 {
  "id": "m.luftfororeningar",
- "contentVersion": 13,
- "updatedAt": "2026-12-13",
- "titleSv": "Luftföroreningar",
- "titleJa": "{大気汚染|たいきおせん}",
- "descriptionSv": "Du lär dig beskriva var luftföroreningar i staden kommer ifrån, hur de påverkar hälsan och vad både staden och vanliga människor kan göra för renare luft.",
- "descriptionJa": "{町|まち}の{大気汚染|たいきおせん}がどこから{来|く}るのか、{健康|けんこう}にどう{影響|えいきょう}するのか、きれいな{空気|くうき}のために{町|まち}や{一人一人|ひとりひとり}が{何|なに}をできるかを{説明|せつめい}できるようになります。",
+ "contentVersion": 14,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Luftföroreningar och splittrad natur",
+ "titleJa": "{大気汚染|たいきおせん}と{分断|ぶんだん}された{自然|しぜん}",
+ "descriptionSv": "Lär dig förklara vad som gör luften i städerna sämre, varför djur får svårt när naturen delas i bitar och hur man kan hjälpa dem.",
+ "descriptionJa": "{都市|とし}の{空気|くうき}が{悪|わる}くなる{原因|げんいん}と、{自然|しぜん}が{分断|ぶんだん}されると{動物|どうぶつ}がなぜ{困|こま}るのか、そしてどう{助|たす}けられるかを{説明|せつめい}できるようになります。",
  "categoryId": "R05-A05-T04",
  "tags": [
-  "natur",
   "miljö",
-  "föroreningar"
+  "naturvård"
  ],
- "level": "B1",
+ "level": "C1",
  "prerequisites": [
-  "m.aterstalla-livsmiljoer"
+  "m.naturvard"
  ],
  "related": [],
- "recommendedOrder": 2931,
+ "recommendedOrder": 2900.6486999999997,
  "words": [
   {
-   "senseId": "s.luftförorening.1",
+   "senseId": "s.fragmenterad.1",
+   "active": true
+  },
+  {
+   "senseId": "s.spridningskorridor.1",
+   "active": true
+  },
+  {
+   "senseId": "s.återinföra.1",
+   "active": true
+  },
+  {
+   "senseId": "s.dämma-upp.1",
    "active": true
   },
   {
@@ -32,35 +43,7 @@
    "active": true
   },
   {
-   "senseId": "s.utsläpp.1",
-   "active": true
-  },
-  {
-   "senseId": "s.släppa-ut.2",
-   "active": true
-  },
-  {
-   "senseId": "s.avgas.1",
-   "active": true
-  },
-  {
-   "senseId": "s.smog.1",
-   "active": false
-  },
-  {
-   "senseId": "s.partikel.1",
-   "active": true
-  },
-  {
-   "senseId": "s.skorsten.1",
-   "active": false
-  },
-  {
    "senseId": "s.vedeldning.1",
-   "active": false
-  },
-  {
-   "senseId": "s.dubbdäck.1",
    "active": true
   },
   {
@@ -74,134 +57,90 @@
   {
    "senseId": "s.luftkvalitet.1",
    "active": true
-  },
-  {
-   "senseId": "s.gränsvärde.1",
-   "active": false
-  },
-  {
-   "senseId": "s.andningsbesvär.1",
-   "active": true
-  },
-  {
-   "senseId": "s.astma.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Luften i staden",
+  "titleSv": "Smutsig luft och natur i bitar",
   "paragraphs": [
-   "Aiko har bott i Stockholm i två år. Hon har astma, och på våren får hon ofta andningsbesvär när hon cyklar till jobbet längs en stor gata. Därför börjar hon läsa om luftföroreningar.",
-   "Hon lär sig att det mesta av föroreningarna i staden kommer från trafiken. Bilar och bussar släpper ut avgaser med många farliga ämnen. Dubbdäck skadar gatan, och då blir det vägdamm med mycket små partiklar. Partiklarna är så små att man andas in dem djupt ner i lungorna.",
-   "På vintern kommer det också rök från vedeldning och från skorstenar. När det är kallt och inte blåser kan föroreningarna stanna kvar över staden i flera dagar. I många stora städer i världen blir det då smog, en grå dimma som man kan se.",
-   "Staden mäter luftkvaliteten varje dag. Det finns gränsvärden för hur mycket partiklar luften får innehålla. På några gator är det förbjudet att köra med dubbdäck, och i en app kan Aiko se när luften är dålig.",
-   "Nu cyklar Aiko på en mindre gata med träd. När hon väntar på sin man i bilen stänger hon av motorn, för hon vill inte köra på tomgång. – Alla kan göra lite för att inte förorena luften, säger hon. Utsläppen blir mindre om fler cyklar, går eller åker buss."
+   "Människor påverkar miljön på många sätt. Två av de största problemen är att vi förorenar luften och att vi delar naturen i små bitar. Båda problemen går att se i och runt städerna.",
+   "Luftkvaliteten i svenska städer har blivit bättre de senaste femtio åren, men den är fortfarande inte bra överallt. Den största föroreningen kommer från trafiken. Bilarnas avgaser innehåller farliga gaser och små partiklar. Den som låter bilen köra på tomgång släpper ut avgaser i onödan, och i många städer är det förbjudet att stå på tomgång i mer än en minut.",
+   "På våren kommer ett annat problem: vägdamm. Under vintern nöter dubbdäcken på asfalten, och när gatorna torkar, virvlar dammet upp. De små partiklarna går djupt ner i lungorna. På vintern kan också vedeldning ge dålig luft i områden med många villor, särskilt när det är kallt och vindstilla.",
+   "Naturen runt städerna har blivit fragmenterad. Vägar, järnvägar, åkrar och hus delar skogarna och ängarna i små öar. Ett djur som lever i en liten skog kan ha svårt att hitta mat och en partner. Därför försöker man bygga spridningskorridorer, alltså band av natur som binder ihop områdena. Det kan vara en rad med träd eller en bro av gräs över en motorväg.",
+   "Ibland kan man också återinföra arter som har försvunnit. Bävern var helt borta från Sverige, men den återinfördes på 1920-talet med djur från Norge. Nu finns det över hundratusen bävrar. Bävern dämmer upp bäckar med grenar och skapar nya våtmarker där många andra arter kan leva."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Varför börjar Aiko läsa om luftföroreningar?",
-    "options": [
-     "Hon ska skriva en bok",
-     "Hon har fått ett nytt jobb",
-     "Hon vill köpa en bil",
-     "Hon får andningsbesvär när hon cyklar"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Hon har astma, och på våren får hon ofta andningsbesvär när hon cyklar till jobbet …",
-    "explanationJa": "{自転車|じてんしゃ}に{乗|の}ると{息苦|いきぐる}しくなるからです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "detail",
-    "promptSv": "Var kommer det mesta av föroreningarna i staden ifrån?",
+    "promptSv": "Var kommer den största föroreningen i städerna ifrån?",
     "options": [
      "Från trafiken",
-     "Från havet",
-     "Från skogen",
-     "Från affärerna"
+     "Från vedeldning",
+     "Från fabrikerna",
+     "Från bävrarna"
     ],
     "correctIndex": 0,
-    "explanationSv": "Hon lär sig att det mesta av föroreningarna i staden kommer från trafiken.",
-    "explanationJa": "{交通|こうつう}から{来|き}ます。"
+    "explanationSv": "Den största föroreningen kommer från trafiken.",
+    "explanationJa": "{最大|さいだい}の{汚染|おせん}は{交通|こうつう}から{来|き}ます。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Vägdamm är ett problem på våren.",
+    "correct": true,
+    "explanationSv": "På våren kommer ett annat problem: vägdamm.",
+    "explanationJa": "{春|はる}には{道路|どうろ}の{粉塵|ふんじん}という{別|べつ}の{問題|もんだい}があります。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Hur kan dubbdäck göra luften sämre?",
+    "focus": "usage",
+    "promptSv": "Vad är en spridningskorridor?",
     "options": [
-     "De ger vägdamm med små partiklar",
-     "De låter mycket",
-     "De släpper ut rök",
-     "De gör att bilen går långsamt"
+     "En väg genom skogen",
+     "En gata utan bilar",
+     "Ett band av natur som binder ihop områden",
+     "En damm som bävern bygger"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Dubbdäck skadar gatan, och då blir det vägdamm med mycket små partiklar.",
-    "explanationJa": "{道路|どうろ}を{削|けず}って、{小|ちい}さな{粒子|りゅうし}を{含|ふく}む{粉塵|ふんじん}を{出|だ}すからです。"
+    "correctIndex": 2,
+    "explanationSv": "Därför försöker man bygga spridningskorridorer, alltså band av natur som binder ihop områdena.",
+    "explanationJa": "そこで、{自然|しぜん}の{地域|ちいき}どうしをつなぐ{帯|おび}のような{自然|しぜん}、つまり{生態|せいたい}{回廊|かいろう}をつくろうとしています。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
     "focus": "inference",
-    "statementSv": "Föroreningarna stannar lättare kvar när det blåser mycket.",
-    "correct": false,
-    "explanationSv": "När det är kallt och inte blåser kan föroreningarna stanna kvar över staden …",
-    "explanationJa": "{風|かぜ}がないときに{汚染物質|おせんぶっしつ}がたまりやすくなります。"
+    "promptSv": "Varför är det svårt för djur att leva i en fragmenterad natur?",
+    "options": [
+     "Luften är för ren",
+     "Det finns för många bävrar",
+     "De har svårt att hitta mat och en partner",
+     "Det är för mycket vatten"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Ett djur som lever i en liten skog kan ha svårt att hitta mat och en partner.",
+    "explanationJa": "{小|ちい}さな{森|もり}にすむ{動物|どうぶつ}は、えさや{相手|あいて}を{見|み}つけるのが{難|むずか}しくなります。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "detail",
-    "statementSv": "Staden mäter luftkvaliteten varje dag.",
-    "correct": true,
-    "explanationSv": "Staden mäter luftkvaliteten varje dag.",
-    "explanationJa": "{町|まち}は{毎日|まいにち}{空気|くうき}の{質|しつ}を{測|はか}っています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Vägtrafiken är den största källan till luftföroreningar i svenska städer; dubbdäck sliter på vägbanan och ger höga halter av partiklar (PM10) på våren.",
-    "source": "Naturvårdsverket, ”Luftföroreningar”; SLB-analys",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Vedeldning i småhus är en stor källa till partiklar vintertid, särskilt med äldre pannor och kaminer.",
-    "source": "Naturvårdsverket, ”Vedeldning”",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Det finns gränsvärden (miljökvalitetsnormer) för bland annat partiklar och kvävedioxid i utomhusluft.",
-    "source": "Luftkvalitetsförordningen (2010:477); Naturvårdsverket",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "I Stockholm är dubbdäck förbjudna på några gator, till exempel Hornsgatan (sedan 2010).",
-    "source": "Stockholms stad, ”Dubbdäcksförbud”",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Många kommuner har lokala föreskrifter som begränsar tomgångskörning, ofta till en minut.",
-    "source": "Kommunernas lokala trafikföreskrifter, till exempel Stockholms stad; Naturvårdsverket",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
+    "statementSv": "Bävern har alltid funnits kvar i Sverige.",
+    "correct": false,
+    "explanationSv": "Bävern var helt borta från Sverige, men den återinfördes på 1920-talet med djur från Norge.",
+    "explanationJa": "ビーバーはスウェーデンから{完全|かんぜん}にいなくなりましたが、1920{年代|ねんだい}にノルウェーの{個体|こたい}で{再導入|さいどうにゅう}されました。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om luften där ni bor och om vad som förorenar den.",
+  "scenarioSv": "Ni pratar om luften i staden och om naturen runt den.",
   "discussionPoints": [
    "Hur är luftkvaliteten där du bor?",
-   "Vad tror du förorenar luften mest i din stad?",
-   "Har du sett smog någon gång? Var var det?",
-   "Vad kan man själv göra för att släppa ut mindre?"
+   "Tycker du att det borde vara förbjudet att köra på tomgång överallt?",
+   "Har du sett en bro för djur över en motorväg?",
+   "Vilken art skulle du vilja återinföra i Japan eller i Sverige?"
   ]
  },
  "standard": 2

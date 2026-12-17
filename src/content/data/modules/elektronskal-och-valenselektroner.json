@@ -1,13 +1,14 @@
 {
  "id": "m.elektronskal-och-valenselektroner",
- "contentVersion": 8,
- "updatedAt": "2026-12-13",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-17",
  "titleSv": "Elektronskal och valenselektroner",
  "titleJa": "{電子殻|でんしかく}と{価電子|かでんし}",
- "descriptionSv": "Lär dig hur elektronerna är fördelade i skal, varför ädelgaserna är stabila och hur natrium och klor byter elektroner och blir salt.",
- "descriptionJa": "{電子|でんし}が{殻|かく}にどのように{入|はい}っているか、なぜ{貴|き}ガスは{安定|あんてい}しているのか、そしてナトリウムと{塩素|えんそ}が{電子|でんし}をやりとりして{塩|しお}になるしくみを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara hur elektronerna är ordnade i en atom, varför valenselektronerna styr kemiska reaktioner och var energin i kärnkraft kommer ifrån.",
+ "descriptionJa": "{原子|げんし}の{中|なか}で{電子|でんし}がどのように{並|なら}んでいるか、なぜ{価電子|かでんし}が{化学反応|かがくはんのう}を{決|き}めるのか、そして{原子力|げんしりょく}のエネルギーがどこから{来|く}るのかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A04-T01",
  "tags": [
+  "natur",
   "kemi",
   "atomer"
  ],
@@ -16,8 +17,20 @@
   "m.isotoper"
  ],
  "related": [],
- "recommendedOrder": 3417,
+ "recommendedOrder": 3410.5141,
  "words": [
+  {
+   "senseId": "s.kärnkraft.1",
+   "active": true
+  },
+  {
+   "senseId": "s.spårämne.1",
+   "active": true
+  },
+  {
+   "senseId": "s.stråldos.1",
+   "active": true
+  },
   {
    "senseId": "s.elektronskal.1",
    "active": true
@@ -27,16 +40,8 @@
    "active": true
   },
   {
-   "senseId": "s.elektron.1",
-   "active": true
-  },
-  {
-   "senseId": "s.atomkärna.1",
-   "active": true
-  },
-  {
    "senseId": "s.energinivå.2",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.rymma.1",
@@ -48,147 +53,95 @@
   },
   {
    "senseId": "s.elektronkonfiguration.1",
-   "active": false
-  },
-  {
-   "senseId": "s.ädelgas.1",
-   "active": true
-  },
-  {
-   "senseId": "s.stabil.2",
-   "active": true
-  },
-  {
-   "senseId": "s.reaktiv.1",
    "active": true
   },
   {
    "senseId": "s.avge.2",
    "active": true
-  },
-  {
-   "senseId": "s.ta-upp-kropp.3",
-   "active": true
-  },
-  {
-   "senseId": "s.jon.1",
-   "active": true
-  },
-  {
-   "senseId": "s.neutral.1",
-   "active": false
-  },
-  {
-   "senseId": "s.natrium.1",
-   "active": true
-  },
-  {
-   "senseId": "s.klor.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Två farliga ämnen blir salt",
+  "titleSv": "Elektroner i skal och en kärna med energi",
   "paragraphs": [
-   "Sofia läser kemi på distans och lagar mat samtidigt. Hon strör salt i grytan och tänker på det hon har läst. Salt består av natrium och klor. Natrium är en metall som reagerar kraftigt med vatten, och klor är en giftig gas. – Hur kan två farliga ämnen bli något som vi äter? frågar hon sin man Johan.",
-   "Svaret finns i elektronskalen. Elektronerna i en atom finns i olika skal runt atomkärnan, på olika energinivåer. Det första skalet, närmast kärnan, kan rymma två elektroner, och det andra skalet kan rymma åtta. Elektronerna i skalet längst ut kallas valenselektroner.",
-   "Natrium har 11 elektroner och elektronkonfigurationen 2, 8, 1. Klor har 17 elektroner: 2, 8, 7. Ädelgaserna har ett fullt skal längst ut. Därför är de stabila och reagerar nästan aldrig. Natrium och klor har inte fulla skal, och de är mycket reaktiva.",
-   "När natrium och klor möts, avger natriumatomen sin enda valenselektron, och kloratomen tar upp den. Nu har båda ett fullt skal längst ut. Men atomerna är inte längre neutrala. Natrium har blivit en positiv jon och klor en negativ jon. Jonerna drar sig till varandra och bildar salt.",
-   "– Så atomerna byter elektroner för att bli lika stabila som ädelgaserna, säger Johan. – Precis, säger Sofia och smakar på maten. Och nu behöver grytan lite mer salt."
+   "En atom har en liten kärna i mitten och elektroner runt omkring. Elektronerna ligger i lager som kallas elektronskal. Skalet närmast kärnan kan rymma två elektroner, och nästa skal kan rymma åtta. Hur elektronerna är fördelade kallas elektronkonfiguration. Natrium har till exempel elektronkonfigurationen 2, 8, 1.",
+   "Varje skal hör till en bestämd energinivå. Elektroner långt från kärnan har mer energi och sitter inte lika hårt fast som elektroner nära kärnan.",
+   "Elektronerna i skalet längst ut kallas valenselektroner. Det är de som bestämmer hur atomen reagerar. Atomer som har ett fullt skal längst ut, som ädelgaserna, reagerar nästan aldrig. Natrium avger gärna sin enda valenselektron, och klor tar gärna upp en. Då får båda ett fullt skal.",
+   "Kemiska reaktioner handlar alltså om elektronerna. Men i kärnkraft kommer energin från atomkärnan. När tunga kärnor delas, frigörs mycket mer energi än i en kemisk reaktion.",
+   "Radioaktiva isotoper kan också hjälpa oss. På sjukhus används de som spårämne, för att se var ett ämne samlas i kroppen. Man väljer isotoper som snabbt försvinner, så att patientens stråldos blir låg."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur många elektroner kan det första skalet, närmast kärnan, rymma?",
+    "promptSv": "Hur många elektroner kan skalet närmast kärnan rymma?",
     "options": [
-     "Åtta",
      "Två",
+     "Åtta",
      "En",
-     "Tre"
+     "Elva"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Det första skalet, närmast kärnan, kan rymma två elektroner …",
-    "explanationJa": "いちばん{内側|うちがわ}の{殻|かく}には{電子|でんし}が2{個|こ}まで{入|はい}ります。"
+    "correctIndex": 0,
+    "explanationSv": "Skalet närmast kärnan kan rymma två elektroner, och nästa skal kan rymma åtta.",
+    "explanationJa": "いちばん{内側|うちがわ}の{殻|かく}には{電子|でんし}が2{個|こ}{入|はい}ります。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vilken elektronkonfiguration har klor?",
+    "focus": "usage",
+    "promptSv": "Vad kallas elektronerna i skalet längst ut?",
     "options": [
-     "2, 8, 7",
-     "2, 8, 1",
-     "2, 8, 8",
-     "2, 7"
+     "Spårämnen",
+     "Valenselektroner",
+     "Energinivåer",
+     "Fulla skal"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Klor har 17 elektroner: 2, 8, 7.",
-    "explanationJa": "{塩素|えんそ}の{電子配置|でんしはいち}は 2, 8, 7 です。"
+    "correctIndex": 1,
+    "explanationSv": "Elektronerna i skalet längst ut kallas valenselektroner.",
+    "explanationJa": "いちばん{外側|そとがわ}の{殻|かく}の{電子|でんし}は「valenselektron（{価電子|かでんし}）」です。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför reagerar ädelgaserna nästan aldrig?",
-    "options": [
-     "De har inga elektroner",
-     "De är metaller",
-     "De har bara en valenselektron",
-     "De har ett fullt skal längst ut"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Ädelgaserna har ett fullt skal längst ut. Därför är de stabila …",
-    "explanationJa": "いちばん{外側|そとがわ}の{殻|かく}が{満|み}たされているので{安定|あんてい}しています。"
+    "focus": "inference",
+    "statementSv": "Ädelgaserna reagerar sällan eftersom de har ett fullt skal längst ut.",
+    "correct": true,
+    "explanationSv": "Atomer som har ett fullt skal längst ut, som ädelgaserna, reagerar nästan aldrig.",
+    "explanationJa": "{貴|き}ガスはいちばん{外側|そとがわ}が{閉殻|へいかく}なので、ほとんど{反応|はんのう}しません。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Natriumatomen tar upp en elektron från kloratomen.",
+    "statementSv": "I kärnkraft kommer energin från elektronerna.",
     "correct": false,
-    "explanationSv": "… avger natriumatomen sin enda valenselektron, och kloratomen tar upp den.",
-    "explanationJa": "{電子|でんし}を{放出|ほうしゅつ}するのはナトリウムで、{受|う}け{取|と}るのは{塩素|えんそ}です。"
+    "explanationSv": "Men i kärnkraft kommer energin från atomkärnan.",
+    "explanationJa": "{原子力|げんしりょく}のエネルギーは{原子核|げんしかく}から{来|き}ます。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "I salt är natrium och klor inte längre neutrala atomer.",
-    "correct": true,
-    "explanationSv": "Men atomerna är inte längre neutrala. Natrium har blivit en positiv jon och klor en negativ jon.",
-    "explanationJa": "{塩|しお}の{中|なか}では、ナトリウムと{塩素|えんそ}はイオンになっています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "I skalmodellen rymmer det första elektronskalet 2 elektroner och det andra 8. Natrium har elektronkonfigurationen 2, 8, 1 och klor 2, 8, 7.",
-    "source": "Skolverket, kursplan i kemi; Nationalencyklopedin, uppslaget ”elektronskal”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Ädelgaserna har fullt yttersta skal (ädelgasstruktur) och reagerar mycket sällan.",
-    "source": "Nationalencyklopedin, uppslaget ”ädelgaser”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "När natrium och klor reagerar avger natrium en elektron och klor tar upp den. Jonerna Na⁺ och Cl⁻ bildar natriumklorid (koksalt).",
-    "source": "Nationalencyklopedin, uppslaget ”natriumklorid”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "promptSv": "Varför väljer man isotoper som snabbt försvinner på sjukhus?",
+    "options": [
+     "Så att de syns bättre",
+     "Så att de blir tyngre",
+     "Så att de får fler elektroner",
+     "Så att stråldosen blir låg"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Man väljer isotoper som snabbt försvinner, så att patientens stråldos blir låg.",
+    "explanationJa": "{患者|かんじゃ}が{受|う}ける{放射線|ほうしゃせん}の{量|りょう}を{少|すく}なくするためです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om elektroner, om salt och om kemi i köket.",
+  "scenarioSv": "Ni pratar om atomer, energi och kärnkraft.",
   "discussionPoints": [
-   "Visste du att salt består av två farliga ämnen? Vad tänker du om det?",
-   "Hur mycket salt använder du när du lagar mat?",
-   "Vilka andra saker i köket tror du att man kan förklara med kemi?",
-   "Är det lättare eller svårare att lära sig kemi på ett nytt språk? Varför?"
+   "Hur får Japan och Sverige sin el i dag?",
+   "Vad tycker du om kärnkraft? Vilka fördelar och nackdelar ser du?",
+   "Har du gjort en undersökning på sjukhus där man använde röntgen eller något liknande?",
+   "Varför tror du att det är viktigt att veta hur elektronerna sitter i en atom?"
   ]
  },
  "standard": 2

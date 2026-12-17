@@ -57,8 +57,9 @@ describe('the Grundkurs ten-word modules (etapp 6)', () => {
   });
 
   it('has 246 ten-word modules in Universitetsord besides the 28 in Studiesvenska', () => {
-    // Vardag 1 (etapp 7) adds 209 ten-word modules and 65 in Kompissvenska and Småord & sambandsord to Vardagssvenska
+    // Vardag 1 (etapp 7) adds 209 ten-word modules and 65 in Kompissvenska and Småord & sambandsord to Vardagssvenska;
+    // etapp 10 (1.13) adds Fortsättning 274 and Fördjupning 541 to Universitetsord, Vardag 2 274, Vardag 3 274 and Vardag 4 213
     const ten = getContent().modules.filter((m) => m.words.length === 10);
-    expect(ten.length).toBe(246 + 28 + 209 + 65);
+    expect(ten.length).toBe(246 + 28 + 209 + 65 + 274 + 541 + 274 + 274 + 213);
   });
 });

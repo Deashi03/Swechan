@@ -1,37 +1,29 @@
 {
  "id": "m.kolvaten",
- "contentVersion": 10,
- "updatedAt": "2026-12-09",
+ "contentVersion": 11,
+ "updatedAt": "2026-12-17",
  "titleSv": "Kolväten",
  "titleJa": "{炭化水素|たんかすいそ}",
- "descriptionSv": "Lär dig vad kolväten är, hur olja delas upp i gasol, bensin och asfalt efter kolkedjornas längd och varför fossila bränslen påverkar klimatet.",
- "descriptionJa": "{炭化水素|たんかすいそ}とは{何|なに}か、{石油|せきゆ}が{炭素鎖|たんそさ}の{長|なが}さによってプロパンガス、ガソリン、アスファルトなどに{分|わ}けられるしくみ、そして{化石燃料|かせきねんりょう}が{気候|きこう}に{影響|えいきょう}する{理由|りゆう}を{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara vad ett kolväte är, hur längden på kolkedjan påverkar ämnet och hur olja delas upp i olika produkter.",
+ "descriptionJa": "{炭化水素|たんかすいそ}とは{何|なに}か、{炭素鎖|たんそさ}の{長|なが}さが{物質|ぶっしつ}にどう{影響|えいきょう}するか、そして{石油|せきゆ}がどのように{製品|せいひん}に{分|わ}けられるかを{説明|せつめい}できるようになります。",
  "categoryId": "R06-A04-T05",
  "tags": [
   "kemi",
   "organisk kemi"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
   "m.buffertlosningar"
  ],
  "related": [],
- "recommendedOrder": 3451,
+ "recommendedOrder": 3410.6185,
  "words": [
   {
-   "senseId": "s.kol.1",
-   "active": true
-  },
-  {
-   "senseId": "s.väte.1",
+   "senseId": "s.snäckskal.1",
    "active": true
   },
   {
    "senseId": "s.kolväte.1",
-   "active": true
-  },
-  {
-   "senseId": "s.metan.1",
    "active": true
   },
   {
@@ -52,15 +44,11 @@
   },
   {
    "senseId": "s.oljeraffinaderi.1",
-   "active": false
-  },
-  {
-   "senseId": "s.bensin.1",
    "active": true
   },
   {
    "senseId": "s.fotogen.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.asfalt.1",
@@ -69,126 +57,90 @@
   {
    "senseId": "s.kolkedja.1",
    "active": true
-  },
-  {
-   "senseId": "s.enkelbindning.1",
-   "active": false
-  },
-  {
-   "senseId": "s.dubbelbindning.1",
-   "active": false
-  },
-  {
-   "senseId": "s.fossilt-bränsle.1",
-   "active": true
-  },
-  {
-   "senseId": "s.brandfarlig.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Från gasol till asfalt",
+  "titleSv": "Kol och väte",
   "paragraphs": [
-   "Sara läser kemi på kvällarna. Läraren börjar med kolväten. – Ett kolväte är ett ämne som bara består av kol och väte, säger han. Det låter enkelt, men det finns tusentals olika kolväten.",
-   "Det minsta kolvätet är metan, som är den viktigaste delen i naturgas. Sedan kommer gaser som finns i gasol, till exempel butan. Ju fler atomer kol det finns i kolkedjan, desto större blir molekylen.",
-   "Olja från marken är en blandning av många kolväten. På ett oljeraffinaderi delar man upp oljan. Korta kolkedjor blir gasol och bensin. Lite längre kedjor blir fotogen och diesel, och av den tjocka resten gör man asfalt till vägarna.",
-   "Läraren ritar strukturformler på tavlan. I vissa kolväten finns bara enkelbindningar mellan kolatomerna. I andra finns en dubbelbindning, och då kan molekylen lättare reagera med andra ämnen.",
-   "Nästan alla kolväten är brandfarliga, och det är därför vi använder dem som bränsle. Men olja, kol och naturgas är fossila bränslen. När de brinner bildas koldioxid, som påverkar klimatet. – Därför försöker vi använda mindre av dem, säger läraren."
+   "Ett kolväte är ett ämne vars molekyler bara består av kol och väte. Kol kan binda till fyra andra atomer, och kolatomer kan också binda till varandra. Därför kan de bilda en kolkedja, där atomerna sitter efter varandra som länkar. Det finns mycket många olika kolväten, eftersom kedjorna kan vara korta eller långa.",
+   "Längden på kolkedjan bestämmer hur ämnet är vid vanlig temperatur. Metan har bara en kolatom och är en gas. Butan har fyra kolatomer och är också en gas, men under tryck blir det flytande. Butan finns, tillsammans med andra små kolväten, i gasol till grillen. Längre kedjor ger vätskor, och mycket långa kedjor ger fasta ämnen.",
+   "De flesta kolväten vi använder kommer från olja och naturgas. De har bildats av små växter och djur som levde i havet för många miljoner år sedan. När de dog sjönk de till botten och hamnade under sand och lera, ungefär som snäckskal som långsamt blir till sten. Under högt tryck och värme blev de till slut olja och gas.",
+   "Olja från marken är en blandning av många kolväten. På ett oljeraffinaderi värmer man oljan i höga torn och delar upp den. De korta kolkedjorna blir gas först, och de långa sist. Högst upp i tornet får man gasol, längre ner bensin, sedan fotogen och diesel. Längst ner blir det en tjock, svart rest, och den blandar man med sten till asfalt.",
+   "Nästan alla kolväten kan brinna, och därför använder vi dem som bränsle. Men när de brinner bildas koldioxid, som ökar växthuseffekten. Därför försöker många länder i dag använda mindre olja och naturgas."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vilka grundämnen finns i ett kolväte?",
+    "promptSv": "Vad består ett kolväte av?",
     "options": [
-     "Kol och väte",
-     "Kol och syre",
-     "Väte och syre",
-     "Kol, väte och kväve"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Ett kolväte är ett ämne som bara består av kol och väte.",
-    "explanationJa": "{炭素|たんそ}と{水素|すいそ}だけです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad är den viktigaste delen i naturgas?",
-    "options": [
-     "Butan",
-     "Metan",
-     "Bensin",
-     "Asfalt"
+     "Kol, väte och syre",
+     "Bara kol och väte",
+     "Olja och sten",
+     "Bara kol"
     ],
     "correctIndex": 1,
-    "explanationSv": "Det minsta kolvätet är metan, som är den viktigaste delen i naturgas.",
-    "explanationJa": "メタンです。"
+    "explanationSv": "Ett kolväte är ett ämne vars molekyler bara består av kol och väte.",
+    "explanationJa": "{炭化水素|たんかすいそ}の{分子|ぶんし}は{炭素|たんそ}と{水素|すいそ}だけでできています。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Butan är en vätska vid vanlig temperatur.",
+    "correct": false,
+    "explanationSv": "Butan har fyra kolatomer och är också en gas, men under tryck blir det flytande.",
+    "explanationJa": "ブタンはふつうの{温度|おんど}では{気体|きたい}ですが、{圧力|あつりょく}をかけると{液体|えきたい}になります。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "usage",
-    "promptSv": "Vad gör man på ett oljeraffinaderi?",
+    "focus": "detail",
+    "promptSv": "Vad gör man av resten längst ner i tornet?",
     "options": [
-     "Man delar upp olja i olika produkter",
-     "Man tar upp olja ur marken",
-     "Man bygger vägar",
-     "Man säljer gasol till kunder"
+     "Gasol",
+     "Bensin",
+     "Fotogen",
+     "Asfalt"
     ],
-    "correctIndex": 0,
-    "explanationSv": "På ett oljeraffinaderi delar man upp oljan.",
-    "explanationJa": "{石油|せきゆ}をいろいろな{製品|せいひん}に{分|わ}けます。"
+    "correctIndex": 3,
+    "explanationSv": "Längst ner blir det en tjock, svart rest, och den blandar man med sten till asfalt.",
+    "explanationJa": "いちばん{下|した}に{残|のこ}る{黒|くろ}いものは、{石|いし}とまぜてアスファルトにします。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
     "focus": "inference",
-    "statementSv": "Bensin har längre kolkedjor än asfalt.",
-    "correct": false,
-    "explanationSv": "Korta kolkedjor blir gasol och bensin … av den tjocka resten gör man asfalt.",
-    "explanationJa": "ガソリンの{炭素鎖|たんそさ}はアスファルトより{短|みじか}いです。"
+    "promptSv": "Vilket ämne har längst kolkedjor?",
+    "options": [
+     "Gasol",
+     "Asfalt",
+     "Butan",
+     "Metan"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Längre kedjor ger vätskor, och mycket långa kedjor ger fasta ämnen.",
+    "explanationJa": "とても{長|なが}い{炭素鎖|たんそさ}は{固体|こたい}になります。アスファルトはその{例|れい}です。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
-    "focus": "cause",
-    "statementSv": "Man använder kolväten som bränsle eftersom de kan brinna.",
+    "focus": "usage",
+    "statementSv": "Man kan säga att olja och naturgas är kolväten som används som bränsle.",
     "correct": true,
-    "explanationSv": "Nästan alla kolväten är brandfarliga, och det är därför vi använder dem som bränsle.",
-    "explanationJa": "{燃|も}えやすいので、{燃料|ねんりょう}として{使|つか}われます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Kolväten består bara av kol och väte. Metan är huvudbeståndsdelen i naturgas, och gasol är i huvudsak propan och butan. Butan är gas vid rumstemperatur men flytande under tryck i tändare.",
-    "source": "Nationalencyklopedin, uppslagen ”kolväten”, ”naturgas” och ”gasol”",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "I ett oljeraffinaderi delas råolja upp genom destillation efter kokpunkt: gasol och bensin har korta kolkedjor, fotogen och diesel längre, och den tunga resten ger bitumen till asfalt. Sverige har stora oljeraffinaderier i Göteborg och Lysekil.",
-    "source": "Nationalencyklopedin, uppslagen ”raffinaderi” och ”bitumen”; Energimyndigheten, om oljeraffinaderier i Sverige",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Förbränning av fossila bränslen bildar koldioxid, som är en växthusgas. Personerna i texten är påhittade.",
-    "source": "Naturvårdsverket, om växthusgaser och fossila bränslen",
-    "checked": "2026-12-03",
-    "recheck": "aldrig"
+    "explanationSv": "Nästan alla kolväten kan brinna, och därför använder vi dem som bränsle.",
+    "explanationJa": "ほとんどの{炭化水素|たんかすいそ}は{燃|も}えるので、{燃料|ねんりょう}として{使|つか}われます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om kolväten som ni använder i vardagen.",
+  "scenarioSv": "Ni pratar om olja, gas och bränslen i vardagen.",
   "discussionPoints": [
-   "Vilka bränslen använder du hemma eller i bilen?",
-   "Har du grillat med gasol eller med kol?",
-   "Hur skulle vardagen se ut utan olja?",
-   "Vad tycker du att vi ska använda i stället för fossila bränslen?"
+   "Vilka saker hemma är gjorda av olja?",
+   "Grillar du med gasol, kol eller el? Varför?",
+   "Hur värmer man upp hus i Japan och i Sverige?",
+   "Tror du att vi kan sluta använda olja och naturgas? När?"
   ]
  },
  "standard": 2

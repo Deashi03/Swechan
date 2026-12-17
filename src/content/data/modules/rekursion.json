@@ -1,23 +1,39 @@
 {
  "id": "m.rekursion",
- "contentVersion": 12,
- "updatedAt": "2026-12-13",
+ "contentVersion": 13,
+ "updatedAt": "2026-12-17",
  "titleSv": "Rekursion",
  "titleJa": "{再帰|さいき}",
- "descriptionSv": "Lär dig vad rekursion är, varför varje rekursion behöver ett basfall och hur talföljder, ränta på ränta och fraktaler kan beskrivas med hjälp av sig själva.",
- "descriptionJa": "{再帰|さいき}とは{何|なに}か、なぜ{再帰|さいき}にはいつも{基底|きてい}ケースが{必要|ひつよう}なのか、そして{数列|すうれつ}・{複利|ふくり}・フラクタルを、それ{自身|じしん}を{使|つか}って{表|あらわ}す{方法|ほうほう}を{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara olika sätt att söka i en lista och hur man kan lösa ett problem genom att först lösa en mindre del av samma problem.",
+ "descriptionJa": "リストの{中|なか}を{探|さが}すいろいろな{方法|ほうほう}と、{同|おな}じ{問題|もんだい}のより{小|ちい}さな{部分|ぶぶん}を{先|さき}に{解|と}くことで{問題|もんだい}を{解|と}く{方法|ほうほう}を{説明|せつめい}できるようになります。",
  "categoryId": "R06-A02-T05",
  "tags": [
   "matematik",
-  "diskret matematik"
+  "datavetenskap"
  ],
- "level": "B2",
+ "level": "C1",
  "prerequisites": [
-  "m.trad-och-sokning"
+  "m.bevismetoder"
  ],
  "related": [],
- "recommendedOrder": 3256,
+ "recommendedOrder": 3210.5136,
  "words": [
+  {
+   "senseId": "s.sökning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.linjär-sökning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.i-alfabetisk-ordning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.binär-sökning.1",
+   "active": true
+  },
   {
    "senseId": "s.rekursion.1",
    "active": true
@@ -31,154 +47,100 @@
    "active": true
   },
   {
-   "senseId": "s.upprepning.1",
-   "active": false
-  },
-  {
-   "senseId": "s.talföljd.1",
-   "active": true
-  },
-  {
-   "senseId": "s.föregående.1",
-   "active": true
-  },
-  {
-   "senseId": "s.formel.1",
-   "active": false
-  },
-  {
-   "senseId": "s.ränta-på-ränta.1",
-   "active": true
-  },
-  {
-   "senseId": "s.dela-upp.1",
-   "active": true
-  },
-  {
-   "senseId": "s.delproblem.1",
-   "active": true
-  },
-  {
-   "senseId": "s.steg-för-steg.1",
-   "active": true
-  },
-  {
-   "senseId": "s.räkna-baklänges.1",
-   "active": true
-  },
-  {
-   "senseId": "s.upprepa.1",
-   "active": true
-  },
-  {
-   "senseId": "s.oändlighet.1",
-   "active": false
-  },
-  {
    "senseId": "s.fraktal.1",
    "active": true
   },
   {
-   "senseId": "s.spegel.1",
+   "senseId": "s.sorteringsalgoritm.1",
+   "active": true
+  },
+  {
+   "senseId": "s.rumstemperatur.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Dockor i dockor",
+  "titleSv": "Problem inuti problem",
   "paragraphs": [
-   "Rekursion betyder att något beskrivs med hjälp av sig självt. En matrjosjka är en bra bild: när man öppnar dockan finns en mindre docka inuti, och i den en ännu mindre. Till slut kommer man till den minsta dockan, som inte går att öppna. Den motsvarar basfallet, där upprepningen tar slut.",
-   "I matematik beskriver man ofta en talföljd på det sättet. I Fibonaccis talföljd 1, 1, 2, 3, 5, 8, 13 … är varje tal summan av de två föregående talen. Formeln säger bara hur man går från ett steg till nästa, och de två första talen är basfallen.",
-   "Ränta på ränta fungerar likadant. Pengarna på kontot efter ett år är pengarna från året innan plus räntan på dem. Om du sätter in 1 000 kronor med 5 procent ränta har du 1 050 kronor efter ett år och 1 102,50 kronor efter två år.",
-   "En dator kan lösa stora problem med rekursion. Man delar upp problemet i mindre delproblem av samma sort och löser dem steg för steg. Ett enkelt exempel är att räkna baklänges från 10: säg 10, och räkna sedan baklänges från 9. När du kommer till 0 slutar du – det är basfallet. Utan basfall skulle datorn upprepa samma sak i all oändlighet.",
-   "Rekursion finns också i naturen och i konsten. En fraktal är en figur där varje del liknar hela figuren, ungefär som grenarna på ett träd. Och om du ställer två speglar mot varandra ser du bilder i bilder som verkar fortsätta hur långt som helst."
+   "När man letar efter något i en lista gör man en sökning. Det lättaste sättet är linjär sökning: man tittar på en sak i taget, från början till slutet. Om listan är lång kan det ta lång tid.",
+   "Om namnen står i alfabetisk ordning kan man i stället använda binär sökning. Man tittar på namnet i mitten och fortsätter sedan bara i den halva där namnet kan finnas. Därför är det viktigt med en bra sorteringsalgoritm, som ställer saker i ordning snabbt.",
+   "Många sådana metoder bygger på rekursion. Man löser ett problem genom att först lösa en mindre del av samma problem. En bild för rekursion är en matrjosjka: inuti varje docka finns en mindre docka, tills man kommer till den minsta, som inte går att öppna. I en rekursion kallas det sista och lättaste fallet basfallet. Utan basfall skulle det aldrig ta slut.",
+   "Även en talföljd kan beskrivas med rekursion. Ett glas te som är 81 grader står i ett rum där det är 21 grader. Varje minut minskar skillnaden mot rumstemperatur med en tiondel: 81, 75, 69,6 och så vidare. Varje tal räknas ut från det förra, och talföljden närmar sig 21 grader.",
+   "I geometrin ger rekursion figurer som kallas fraktaler. Där ser varje liten del ut som hela figuren i mindre storlek."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad motsvarar den minsta dockan i en matrjosjka?",
+    "promptSv": "Hur gör man vid linjär sökning?",
     "options": [
-     "Det största delproblemet",
-     "Den första upprepningen",
-     "Hela talföljden",
-     "Basfallet"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Den motsvarar basfallet, där upprepningen tar slut.",
-    "explanationJa": "{基底|きてい}ケースにあたります。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "usage",
-    "promptSv": "Hur får man nästa tal i Fibonaccis talföljd?",
-    "options": [
-     "Man tar det föregående talet två gånger",
-     "Man lägger till 1",
-     "Man lägger ihop de två föregående talen",
-     "Man halverar det föregående talet"
+     "Tittar i mitten av listan",
+     "Ställer listan i ordning först",
+     "Tittar på en sak i taget från början till slutet",
+     "Börjar med den minsta dockan"
     ],
     "correctIndex": 2,
-    "explanationSv": "… är varje tal summan av de två föregående talen.",
-    "explanationJa": "{前|まえ}の{二|ふた}つの{数|かず}を{足|た}します。"
+    "explanationSv": "Det lättaste sättet är linjär sökning: man tittar på en sak i taget, från början till slutet.",
+    "explanationJa": "{線形探索|せんけいたんさく}では、{最初|さいしょ}から{最後|さいご}まで{一|ひと}つずつ{見|み}ていきます。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "inference",
+    "statementSv": "Binär sökning fungerar bara om listan står i ordning.",
+    "correct": true,
+    "explanationSv": "Om namnen står i alfabetisk ordning kan man i stället använda binär sökning.",
+    "explanationJa": "{二分探索|にぶんたんさく}は、リストが{順番|じゅんばん}に{並|なら}んでいるときに{使|つか}えます。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "detail",
-    "promptSv": "Hur mycket pengar har man på kontot efter två år?",
+    "focus": "usage",
+    "promptSv": "Vad kallas det sista och lättaste fallet i en rekursion?",
     "options": [
-     "1 050 kronor",
-     "1 100 kronor",
-     "1 102,50 kronor",
-     "1 000 kronor"
+     "En fraktal",
+     "Basfallet",
+     "En matrjosjka",
+     "En sökning"
     ],
-    "correctIndex": 2,
-    "explanationSv": "… och 1 102,50 kronor efter två år.",
-    "explanationJa": "1 102,50クローナです。"
+    "correctIndex": 1,
+    "explanationSv": "I en rekursion kallas det sista och lättaste fallet basfallet.",
+    "explanationJa": "{再帰|さいき}のいちばん{簡単|かんたん}な{最後|さいご}の{場合|ばあい}を{基底|きてい}ケースと{言|い}います。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q4",
-    "focus": "inference",
-    "statementSv": "Utan basfall skulle datorn aldrig sluta räkna.",
-    "correct": true,
-    "explanationSv": "Utan basfall skulle datorn upprepa samma sak i all oändlighet.",
-    "explanationJa": "{基底|きてい}ケースがないと、{同|おな}じことを{永遠|えいえん}にくり{返|かえ}します。"
+    "focus": "detail",
+    "promptSv": "Vilken temperatur närmar sig teet?",
+    "options": [
+     "81 grader",
+     "75 grader",
+     "21 grader",
+     "Noll grader"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Varje tal räknas ut från det förra, och talföljden närmar sig 21 grader.",
+    "explanationJa": "お{茶|ちゃ}の{温度|おんど}は{室温|しつおん}の21{度|ど}に{近|ちか}づきます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "detail",
-    "statementSv": "I en fraktal liknar varje del hela figuren.",
+    "statementSv": "I en fraktal ser varje liten del ut som hela figuren.",
     "correct": true,
-    "explanationSv": "En fraktal är en figur där varje del liknar hela figuren …",
-    "explanationJa": "フラクタルでは、どの{部分|ぶぶん}も{全体|ぜんたい}に{似|に}ています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "I Fibonaccis talföljd 1, 1, 2, 3, 5, 8, 13 … är varje tal summan av de två föregående talen.",
-    "source": "Nationalencyklopedin, uppslaget ”Fibonaccital”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "1 000 kronor med 5 procent ränta per år blir 1 050 kronor efter ett år och 1 102,50 kronor efter två år (1 000 · 1,05 · 1,05).",
-    "source": "Uträkning; Nationalencyklopedin, uppslaget ”ränta på ränta”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "explanationSv": "Där ser varje liten del ut som hela figuren i mindre storlek.",
+    "explanationJa": "フラクタルでは、どの{小|ちい}さな{部分|ぶぶん}も{全体|ぜんたい}を{小|ちい}さくした{形|かたち}です。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om saker som upprepar sig själva, i matematik, natur och vardag.",
+  "scenarioSv": "Ni pratar om att söka, sortera och lösa problem steg för steg.",
   "discussionPoints": [
-   "Har du sett en matrjosjka eller något liknande i Japan?",
-   "Kan du hitta något i naturen som ser ut som en fraktal?",
-   "Hur brukar du dela upp en stor uppgift i mindre delar?",
-   "Vad händer om man ställer två speglar mot varandra?"
+   "Hur letar du efter ett namn i en lång lista på papper?",
+   "Har du sett en matrjosjka? Var då?",
+   "Kan du komma på något i naturen som liknar en fraktal?",
+   "Hur skulle du förklara rekursion för en vän som inte läser matematik?"
   ]
  },
  "standard": 2

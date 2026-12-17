@@ -1,24 +1,31 @@
 {
  "id": "m.borsens-aktorer",
- "contentVersion": 3,
- "updatedAt": "2026-12-03",
- "titleSv": "Börsens aktörer",
- "titleJa": "{証券取引所|しょうけんとりひきじょ}の{参加者|さんかしゃ}",
- "descriptionSv": "Lär dig vem som köper och säljer på börsen, vad mäklare och analytiker gör och vilka regler som gäller för handeln.",
- "descriptionJa": "{証券取引所|しょうけんとりひきじょ}で{誰|だれ}が{売|う}り{買|か}いしているのか、{証券会社|しょうけんがいしゃ}やアナリストが{何|なに}をしているのか、そして{取引|とりひき}にはどんなルールがあるのかを{学|まな}びます。",
+ "contentVersion": 4,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Att handla aktier på börsen",
+ "titleJa": "{証券取引所|しょうけんとりひきじょ}での{株|かぶ}の{売買|ばいばい}",
+ "descriptionSv": "Lär dig förstå hur en aktieaffär går till, från mäklaren till priset, och hur man kan hålla ordning på sin portfölj.",
+ "descriptionJa": "{証券会社|しょうけんがいしゃ}から{値段|ねだん}の{決|き}まり{方|かた}まで、{株|かぶ}の{取引|とりひき}の{流|なが}れを{理解|りかい}し、{自分|じぶん}のポートフォリオをどう{整|ととの}えるかがわかるようになります。",
  "categoryId": "R03-A03-T06",
  "tags": [
   "ekonomi",
-  "aktier",
-  "börsen"
+  "sparande"
  ],
  "level": "B2",
  "prerequisites": [
   "m.diversifiering"
  ],
  "related": [],
- "recommendedOrder": 1556,
+ "recommendedOrder": 1500.6163,
  "words": [
+  {
+   "senseId": "s.geografisk.1",
+   "active": true
+  },
+  {
+   "senseId": "s.ombalansera.1",
+   "active": true
+  },
   {
    "senseId": "s.börs.1",
    "active": true
@@ -36,14 +43,6 @@
    "active": true
   },
   {
-   "senseId": "s.köpare.1",
-   "active": true
-  },
-  {
-   "senseId": "s.säljare.1",
-   "active": true
-  },
-  {
    "senseId": "s.mäklare.2",
    "active": true
   },
@@ -53,149 +52,95 @@
   },
   {
    "senseId": "s.köpkurs.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.säljkurs.1",
-   "active": false
-  },
-  {
-   "senseId": "s.investerare.1",
-   "active": true
-  },
-  {
-   "senseId": "s.småsparare.1",
-   "active": true
-  },
-  {
-   "senseId": "s.institutionell-investerare.1",
-   "active": false
-  },
-  {
-   "senseId": "s.fondförvaltare.1",
-   "active": true
-  },
-  {
-   "senseId": "s.analytiker.1",
-   "active": true
-  },
-  {
-   "senseId": "s.börsintroduktion.1",
-   "active": false
-  },
-  {
-   "senseId": "s.insiderhandel.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Vem handlar på börsen?",
+  "titleSv": "Så går en aktieaffär till",
   "paragraphs": [
-   "På börsen i Stockholm köps och säljs aktier i flera hundra börsnoterade företag varje dag. Förr stod människor i ett stort rum och ropade, men i dag sker allt med datorer. Aktiemarknaden är en del av finansmarknaden, där man också handlar med obligationer och valutor.",
-   "På börsen finns det alltid köpare och säljare. Köparna lägger en köpkurs, och säljarna en säljkurs. När priserna möts blir det en affär, och då ändras aktiekursen.",
-   "Lisa är småsparare. Hon kan inte handla direkt på börsen, utan går via en mäklare på nätet. För varje köp betalar hon ett litet courtage. De största investerarna är dock inte personer som Lisa, utan institutionella investerare, till exempel pensionsfonder och försäkringsbolag.",
-   "I fonderna arbetar fondförvaltare som väljer vilka aktier fonden ska köpa. De läser rapporter från analytiker, som undersöker företagen och ger råd. Särskilt mycket intresse blir det vid en börsintroduktion, när ett nytt företag kommer till börsen.",
-   "Det finns också regler. En statlig myndighet har tillsyn över börsen. Insiderhandel är förbjudet: den som vet något hemligt om ett företag får inte köpa eller sälja aktier innan alla andra vet samma sak."
+   "Finansmarknaden är ett namn för all handel med pengar, lån, aktier och andra värdepapper. En del av den är aktiemarknaden, alltså all handel med aktier. Den största delen av handeln med svenska aktier sker på börsen i Stockholm. Förr stod människor i ett stort rum och ropade, men i dag sker all handel med datorer.",
+   "Ett företag vars aktier köps och säljs på en börs är börsnoterat. Då kan vem som helst bli delägare. Men företaget måste också följa särskilda regler och berätta öppet om sin ekonomi. De flesta svenska företag är inte börsnoterade, utan ägs av några få personer.",
+   "Den som vill köpa aktier kan inte själv handla direkt på börsen. Man måste gå via en mäklare, oftast en bank eller ett företag på nätet. Mäklaren tar en avgift för varje köp och varje försäljning. Avgiften kallas courtage. Den som köper och säljer ofta betalar alltså mycket i courtage.",
+   "För varje aktie finns det två priser. Köpkursen är det högsta pris som en köpare vill betala just nu. Säljkursen är det lägsta pris som en säljare vill ha. Säljkursen är alltid lite högre än köpkursen. När en köpare och en säljare möts på samma pris blir det en affär.",
+   "Många sparare vill inte bara ha svenska aktier. Med en bra geografisk fördelning äger man företag i många delar av världen och är inte beroende av hur det går för ett enda land. Men priserna ändras hela tiden. Om aktierna har gått upp mycket blir de en större del av portföljen än man tänkt. Därför brukar man ombalansera, till exempel en gång om året: man säljer lite av det som har gått upp och köper det som har gått ner."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur köper Lisa aktier?",
+    "promptSv": "Vad kallas avgiften till mäklaren?",
     "options": [
-     "Direkt på börsen",
-     "Via en mäklare på nätet",
-     "Genom att ringa företaget",
-     "På ett bankkontor varje dag"
+     "Köpkurs",
+     "Courtage",
+     "Säljkurs",
+     "Ränta"
     ],
     "correctIndex": 1,
-    "explanationSv": "Hon kan inte handla direkt på börsen, utan går via en mäklare på nätet.",
-    "explanationJa": "ネットの{証券会社|しょうけんがいしゃ}を{通|とお}して{買|か}います。"
+    "explanationSv": "Avgiften kallas courtage.",
+    "explanationJa": "その{手数料|てすうりょう}は「courtage（{売買手数料|ばいばいてすうりょう}）」と{呼|よ}ばれます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vilka är de största investerarna på börsen?",
-    "options": [
-     "Småsparare",
-     "Institutionella investerare",
-     "Analytiker",
-     "Mäklare"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "De största investerarna är dock inte personer som Lisa, utan institutionella investerare.",
-    "explanationJa": "{機関投資家|きかんとうしか}です。"
+    "statementSv": "De flesta svenska företag är börsnoterade.",
+    "correct": false,
+    "explanationSv": "De flesta svenska företag är inte börsnoterade, utan ägs av några få personer.",
+    "explanationJa": "スウェーデンの{会社|かいしゃ}の{多|おお}くは{上場|じょうじょう}しておらず、{少数|しょうすう}の{人|ひと}が{所有|しょゆう}しています。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad gör en fondförvaltare?",
+    "promptSv": "En köpare vill betala högst 50 kronor för en aktie. Vad kallas det priset?",
     "options": [
-     "Har tillsyn över börsen",
-     "Säljer bostäder",
-     "Bestämmer räntan",
-     "Väljer vilka aktier fonden ska köpa"
+     "Säljkurs",
+     "Courtage",
+     "Avkastning",
+     "Köpkurs"
     ],
     "correctIndex": 3,
-    "explanationSv": "I fonderna arbetar fondförvaltare som väljer vilka aktier fonden ska köpa.",
-    "explanationJa": "ファンドがどの{株|かぶ}を{買|か}うかを{選|えら}びます。"
+    "explanationSv": "Köpkursen är det högsta pris som en köpare vill betala just nu.",
+    "explanationJa": "{買|か}い{手|て}が{今|いま}{払|はら}ってもよいと{思|おも}ういちばん{高|たか}い{値段|ねだん}が、{買|か}い{値|ね}（köpkurs）です。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Lisa betalar ingenting när hon köper aktier.",
-    "correct": false,
-    "explanationSv": "För varje köp betalar hon ett litet courtage.",
-    "explanationJa": "{買|か}うたびに{少|すこ}し{手数料|てすうりょう}を{払|はら}います。"
+    "focus": "inference",
+    "statementSv": "Den som köper och säljer aktier varje dag får betala mycket i avgifter.",
+    "correct": true,
+    "explanationSv": "Den som köper och säljer ofta betalar alltså mycket i courtage.",
+    "explanationJa": "よく{売|う}り{買|か}いする{人|ひと}は、たくさんの{売買手数料|ばいばいてすうりょう}を{払|はら}うことになります。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Det är förbjudet att använda hemlig information för att handla med aktier.",
-    "correct": true,
-    "explanationSv": "Insiderhandel är förbjudet …",
-    "explanationJa": "インサイダー{取引|とりひき}は{禁止|きんし}されています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Finansinspektionen har tillsyn över den svenska finansmarknaden.",
-    "source": "Finansinspektionen (fi.se)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Insiderhandel är förbjuden enligt EU:s marknadsmissbruksförordning (MAR) och straffbar enligt svensk lag.",
-    "source": "EU-förordning 596/2014 (MAR); lagen (2016:1307) om straff för marknadsmissbruk på värdepappersmarknaden",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Privatpersoner handlar på börsen via en bank eller ett värdepappersbolag, som oftast tar ut courtage.",
-    "source": "Finansinspektionen (fi.se); Konsumenternas Bank- och finansbyrå (konsumenternas.se)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Inför en börsintroduktion ska företaget ge ut ett prospekt som har godkänts av Finansinspektionen.",
-    "source": "EU:s prospektförordning (2017/1129); Finansinspektionen (fi.se)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "promptSv": "Varför vill många ha en geografisk fördelning?",
+    "options": [
+     "För att slippa betala courtage",
+     "För att inte vara beroende av ett enda land",
+     "För att få en högre köpkurs",
+     "För att bara äga svenska aktier"
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Med en bra geografisk fördelning äger man företag i många delar av världen och är inte beroende av hur det går för ett enda land.",
+    "explanationJa": "{地理的|ちりてき}によく{分散|ぶんさん}すれば、{一|ひと}つの{国|くに}の{状況|じょうきょう}だけに{左右|さゆう}されません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om börsen och om människorna som arbetar där.",
+  "scenarioSv": "Ni pratar om aktier och börsen.",
   "discussionPoints": [
-   "Har du följt börsen eller köpt aktier någon gång?",
-   "Skulle du lita på en analytikers råd? Varför eller varför inte?",
-   "Varför tror du att insiderhandel är förbjudet?",
-   "Vilka företag i ditt hemland skulle du vilja vara aktieägare i?"
+   "Känner du någon som äger aktier? Hur köpte hen dem?",
+   "Vilka börsnoterade företag i Japan eller Sverige känner du till?",
+   "Är det bättre att köpa och sälja ofta, eller att behålla aktierna länge? Varför?",
+   "Vad skulle du göra om börsen föll kraftigt?"
   ]
  },
  "standard": 2

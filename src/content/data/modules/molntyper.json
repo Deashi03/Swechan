@@ -1,34 +1,46 @@
 {
  "id": "m.molntyper",
- "contentVersion": 8,
- "updatedAt": "2026-12-03",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-17",
  "titleSv": "Molntyper",
  "titleJa": "{雲|くも}の{種類|しゅるい}",
- "descriptionSv": "Lär dig känna igen och beskriva de vanligaste molnen, förstå varför de ligger på olika höjd och vad de säger om vädret som kommer.",
- "descriptionJa": "よく{見|み}る{雲|くも}を{見分|みわ}けて{説明|せつめい}できるようになります。{雲|くも}によって{高|たか}さがちがう{理由|りゆう}や、{雲|くも}を{見|み}てこれからの{天気|てんき}がどうわかるかを{学|まな}びます。",
- "categoryId": "R05-A02-T03",
+ "descriptionSv": "Lär dig beskriva atmosfärens övre lager och känna igen olika molntyper, så att du kan säga något om hur vädret kan bli.",
+ "descriptionJa": "{大気|たいき}の{上|うえ}のほうの{層|そう}について{説明|せつめい}し、いろいろな{雲|くも}の{種類|しゅるい}を{見分|みわ}けて、{天気|てんき}がどうなりそうかを{言|い}えるようになります。",
+ "categoryId": "R05-A02-T02",
  "tags": [
-  "natur",
-  "väder",
-  "moln"
+  "meteorologi",
+  "moln",
+  "atmosfär"
  ],
- "level": "B1",
+ "level": "B2",
  "prerequisites": [
   "m.atmosfarens-lager"
  ],
  "related": [],
- "recommendedOrder": 2621,
+ "recommendedOrder": 2600.6068999999998,
  "words": [
   {
+   "senseId": "s.mesosfär.1",
+   "active": true
+  },
+  {
+   "senseId": "s.meteor.1",
+   "active": true
+  },
+  {
+   "senseId": "s.termosfär.1",
+   "active": true
+  },
+  {
+   "senseId": "s.satellit.1",
+   "active": true
+  },
+  {
+   "senseId": "s.rymd.1",
+   "active": true
+  },
+  {
    "senseId": "s.molntyp.1",
-   "active": true
-  },
-  {
-   "senseId": "s.höjd.1",
-   "active": true
-  },
-  {
-   "senseId": "s.iskristall.1",
    "active": true
   },
   {
@@ -40,148 +52,96 @@
    "active": true
   },
   {
-   "senseId": "s.skikt.1",
-   "active": false
-  },
-  {
    "senseId": "s.dimmoln.1",
-   "active": false
-  },
-  {
-   "senseId": "s.dimma.1",
    "active": true
   },
   {
    "senseId": "s.regnmoln.1",
    "active": true
-  },
-  {
-   "senseId": "s.molntäcke.1",
-   "active": false
-  },
-  {
-   "senseId": "s.stackmoln.1",
-   "active": true
-  },
-  {
-   "senseId": "s.vattenånga.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kondensera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.torna-upp-sig.1",
-   "active": false
-  },
-  {
-   "senseId": "s.bymoln.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Moln på olika höjd",
+  "titleSv": "Från meteorer till regnmoln",
   "paragraphs": [
-   "Yuki ska skriva en artikel om svenskt väder och besöker SMHI i Norrköping. Där träffar hon meteorologen Lena. De går upp på taket och tittar på himlen. – Alla moln består av vatten, säger Lena. I luften finns det alltid vattenånga, men den kan man inte se. När luften stiger blir den kallare, och då kondenserar vattenångan till små droppar. Högt uppe, där det är mycket kallt, blir det i stället iskristaller.",
-   "– Meteorologerna delar in molnen i tio molntyper, och man delar in dem efter höjd, fortsätter Lena. Högst upp, oftast högre än fem kilometer, ligger fjädermolnen. De är tunna och vita och består av iskristaller.",
-   "Längre ner, på två till sju kilometers höjd, ligger skiktmolnen. De är grå och täcker himlen som ett jämnt skikt, så att solen bara syns svagt. Lägst av alla ligger dimmolnen. De kan hänga så lågt att man inte ser toppen på höga hus. Om ett dimmoln når ända ner till marken kallar vi det dimma.",
-   "– Regnmolnen är tjocka och mörkgrå, säger Lena. När de kommer blir det ett tätt molntäcke över hela himlen, och det kan regna eller snöa i många timmar. Stackmolnen är vita och runda, som bomull. De bildas en solig dag, när marken blir varm och varm luft stiger uppåt.",
-   "På eftermiddagen ser Yuki ett stackmoln som växer snabbt. – Titta, säger Lena. Molnet tornar upp sig. Om det fortsätter att växa kan det bli ett bymoln. Ett bymoln kan bli mer än tio kilometer högt, och det kan ge kraftigt regn och åska. – Då är det kanske dags att gå in, säger Yuki."
+   "Ovanför troposfären och stratosfären finns fler lager i atmosfären. Mesosfären ligger ungefär 50–85 kilometer upp. Där är det kallare än någon annanstans i atmosfären, ibland nästan minus 90 grader. De flesta små stenar som kommer från rymden brinner upp här. Vi ser dem som en meteor, en snabb ljus linje på himlen.",
+   "Ännu högre upp ligger termosfären. Luften är så tunn att det nästan är som i rymden. Här åker rymdstationen ISS runt jorden, ungefär 400 kilometer upp, och även många satelliter.",
+   "Moln finns nästan bara i det lägsta lagret, troposfären. Meteorologer delar in molnen i tio huvudtyper efter hur de ser ut och hur högt de ligger. Om man känner igen olika molntyper kan man ofta gissa hur vädret blir.",
+   "Högst upp ligger fjädermoln. De är tunna och vita och består av iskristaller. Om de blir fler och tjockare kan det komma regn om ett dygn. På medelhög höjd finns skiktmoln, som täcker himlen som ett jämnt grått lager. Bakom dem ser solen ut som en blek skiva.",
+   "Längst ner ligger dimmoln. De är grå och har ingen tydlig form, och de kan dölja toppen på höga hus. Når molnet ända ner till marken kallas det dimma. Regnmoln är tjocka och mörkgrå. De kan ge regn eller snö i många timmar."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad består fjädermolnen av?",
+    "promptSv": "Var är det kallast i atmosfären?",
     "options": [
-     "Små droppar av regn",
-     "Rök från fabriker",
-     "Iskristaller",
-     "Damm från marken"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "De är tunna och vita och består av iskristaller.",
-    "explanationJa": "{巻雲|けんうん}は{氷|こおり}の{結晶|けっしょう}でできています。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför bildas stackmoln en solig dag?",
-    "options": [
-     "Det blåser kall vind från havet",
-     "Solen smälter snön i fjällen",
-     "Det kommer en ny front från väster",
-     "Marken blir varm och varm luft stiger uppåt"
+     "I termosfären",
+     "I troposfären",
+     "Nära marken",
+     "I mesosfären"
     ],
     "correctIndex": 3,
-    "explanationSv": "De bildas en solig dag, när marken blir varm och varm luft stiger uppåt.",
-    "explanationJa": "{地面|じめん}が{温|あたた}まり、{暖|あたた}かい{空気|くうき}が{上|のぼ}るからです。"
+    "explanationSv": "Där är det kallare än någon annanstans i atmosfären, ibland nästan minus 90 grader.",
+    "explanationJa": "{中間圏|ちゅうかんけん}は{大気|たいき}の{中|なか}でいちばん{寒|さむ}く、マイナス90{度|ど}{近|ちか}くになることもあります。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Rymdstationen ISS åker runt jorden i termosfären.",
+    "correct": true,
+    "explanationSv": "Här åker rymdstationen ISS runt jorden, ungefär 400 kilometer upp, och även många satelliter.",
+    "explanationJa": "{国際宇宙|こくさいうちゅう}ステーションや{多|おお}くの{人工衛星|じんこうえいせい}は、{熱圏|ねつけん}で{地球|ちきゅう}のまわりを{回|まわ}っています。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad kallar man ett dimmoln som når ända ner till marken?",
+    "promptSv": "Vilken molntyp kan dölja toppen på höga hus?",
     "options": [
-     "Ett skiktmoln",
-     "Dimma",
-     "Ett molntäcke",
-     "Ett bymoln"
+     "Fjädermoln",
+     "Dimmoln",
+     "Skiktmoln",
+     "Meteor"
     ],
     "correctIndex": 1,
-    "explanationSv": "Om ett dimmoln når ända ner till marken kallar vi det dimma.",
-    "explanationJa": "{地面|じめん}まで{下|お}りた{層雲|そううん}は「dimma（{霧|きり}）」です。"
+    "explanationSv": "De är grå och har ingen tydlig form, och de kan dölja toppen på höga hus.",
+    "explanationJa": "{低|ひく}い{灰色|はいいろ}の「dimmoln（{層雲|そううん}）」は、{高|たか}い{建物|たてもの}の{上|うえ}の{部分|ぶぶん}を{隠|かく}すことがあります。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Regnmolnen är tunna och vita.",
-    "correct": false,
-    "explanationSv": "Regnmolnen är tjocka och mörkgrå.",
-    "explanationJa": "{雨雲|あまぐも}は{厚|あつ}くて{暗|くら}い{灰色|はいいろ}です。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q5",
     "focus": "inference",
-    "statementSv": "Ett bymoln kan vara mycket högre än ett vanligt stackmoln.",
+    "statementSv": "Om fjädermolnen blir fler och tjockare kan man vänta sig regn.",
     "correct": true,
-    "explanationSv": "Ett bymoln kan bli mer än tio kilometer högt …",
-    "explanationJa": "{積乱雲|せきらんうん}は{十|じゅう}キロメートル{以上|いじょう}の{高|たか}さになることがあります。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "WMO:s internationella molnatlas delar in molnen i tio huvudtyper (släkten) efter höjd och form: höga, medelhöga och låga moln samt moln med stor vertikal utsträckning.",
-    "source": "WMO, International Cloud Atlas",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "explanationSv": "Om de blir fler och tjockare kan det komma regn om ett dygn.",
+    "explanationJa": "{巻雲|けんうん}が{増|ふ}えて{厚|あつ}くなると、{一日|いちにち}ぐらいで{雨|あめ}になることがあります。"
    },
    {
-    "text": "Svenska namn: cirrus = fjädermoln, altostratus = skiktmoln, stratus = dimmoln, nimbostratus = regnmoln, cumulus = stackmoln, cumulonimbus = bymoln. Höga moln ligger på mellersta breddgrader oftast över cirka 5 km och består av iskristaller; medelhöga moln ligger på ungefär 2–7 km; dimmolnens bas ligger ofta under 500 m.",
-    "source": "SMHI Kunskapsbanken, ”Moln”; WMO, International Cloud Atlas",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Bymoln (cumulonimbus) kan nå 10–15 km höjd och ger kraftiga skurar, byar, hagel och åska.",
-    "source": "SMHI Kunskapsbanken, ”Moln”; WMO, International Cloud Atlas",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "kind": "choice",
+    "id": "q5",
+    "focus": "detail",
+    "promptSv": "Vad består fjädermoln av?",
+    "options": [
+     "Iskristaller",
+     "Små stenar",
+     "Rök",
+     "Stora regndroppar"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "De är tunna och vita och består av iskristaller.",
+    "explanationJa": "{巻雲|けんうん}は{薄|うす}くて{白|しろ}く、{氷晶|ひょうしょう}でできています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om moln och om hur himlen ser ut där ni bor.",
+  "scenarioSv": "Ni pratar om himlen, molnen och rymden.",
   "discussionPoints": [
-   "Vilka molntyper ser du oftast där du bor?",
-   "Hur ser himlen ut i dag? Beskriv molnen.",
-   "Kan man förutsäga vädret genom att titta på molnen? Hur?",
-   "Vad är det vackraste molnet eller den vackraste himlen du har sett?"
+   "Vilka molntyper ser du på himlen i dag?",
+   "Har du sett en meteor? Var var du då?",
+   "Använder du molnen för att gissa hur vädret blir?",
+   "Skulle du vilja resa ut i rymden? Varför eller varför inte?"
   ]
  },
  "standard": 2

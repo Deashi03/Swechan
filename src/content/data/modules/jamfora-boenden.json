@@ -1,50 +1,30 @@
 {
  "id": "m.jamfora-boenden",
- "contentVersion": 5,
- "updatedAt": "2026-12-12",
+ "contentVersion": 6,
+ "updatedAt": "2026-12-17",
  "titleSv": "Jämföra boenden",
  "titleJa": "{宿|やど}を{比|くら}べる",
- "descriptionSv": "Hur man väljer mellan hotell, vandrarhem och lägenhet på en resa. Du lär dig jämföra pris, läge och standard, läsa recensioner och betyg och förstå vad som ingår i priset.",
- "descriptionJa": "{旅行|りょこう}でホテル、ユースホステル、アパートのどれにするかを{選|えら}ぶための{言葉|ことば}を{学|まな}びます。{値段|ねだん}、{立地|りっち}、{設備|せつび}を{比|くら}べ、レビューや{評価|ひょうか}を{読|よ}み、{料金|りょうきん}に{何|なに}が{含|ふく}まれているかを{理解|りかい}できるようになります。",
+ "descriptionSv": "Lär dig jämföra olika sorters boende på en resa, förstå vad som ingår och vilka regler som gäller, och förklara vad du väljer och varför.",
+ "descriptionJa": "{旅行|りょこう}でいろいろな{宿|やど}を{比|くら}べ、{何|なに}が{含|ふく}まれているか、どんなルールがあるかを{理解|りかい}し、どれを{選|えら}ぶか、その{理由|りゆう}を{説明|せつめい}できるようになります。",
  "categoryId": "R08-A06-T04",
  "tags": [
+  "fritid",
   "resor",
-  "planering",
   "boende"
  ],
  "level": "B1",
  "prerequisites": [
-  "m.boka-transport"
+  "m.dykning-och-snorkling"
  ],
  "related": [],
- "recommendedOrder": 4843,
+ "recommendedOrder": 4810.6197,
  "words": [
   {
    "senseId": "s.boende.1",
    "active": true
   },
   {
-   "senseId": "s.jämföra.1",
-   "active": true
-  },
-  {
-   "senseId": "s.vandrarhem.1",
-   "active": true
-  },
-  {
    "senseId": "s.sovsal.1",
-   "active": true
-  },
-  {
-   "senseId": "s.läge.1",
-   "active": true
-  },
-  {
-   "senseId": "s.central.1",
-   "active": true
-  },
-  {
-   "senseId": "s.ingå.1",
    "active": true
   },
   {
@@ -54,22 +34,6 @@
   {
    "senseId": "s.delat-badrum.1",
    "active": true
-  },
-  {
-   "senseId": "s.per-natt.1",
-   "active": true
-  },
-  {
-   "senseId": "s.recension.1",
-   "active": true
-  },
-  {
-   "senseId": "s.betyg.1",
-   "active": true
-  },
-  {
-   "senseId": "s.lyhörd.1",
-   "active": false
   },
   {
    "senseId": "s.självhushåll.1",
@@ -84,96 +48,100 @@
    "active": true
   },
   {
-   "senseId": "s.fördel.1",
+   "senseId": "s.besöksregel.1",
    "active": true
   },
   {
-   "senseId": "s.nackdel.1",
+   "senseId": "s.naturvägledare.1",
+   "active": true
+  },
+  {
+   "senseId": "s.djurliv.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Hotell, vandrarhem eller lägenhet?",
+  "titleSv": "Var ska vi bo i fjällen?",
   "paragraphs": [
-   "I Berlin måste Sara och Kenji hitta ett boende för tre nätter. De jämför tre olika alternativ på nätet: ett hotell, ett vandrarhem och en lägenhet.",
-   "Hotellet har ett bra läge. Det ligger centralt, nära de stora sevärdheterna, och frukost ingår i priset. Alla rum har eget badrum. Men det kostar 1 400 kronor per natt, och i en recension skriver en gäst att hotellet är lyhört.",
-   "På vandrarhemmet kostar en säng i sovsal bara 250 kronor. Ett dubbelrum med delat badrum kostar 700 kronor. Vandrarhemmet har ett högt betyg, 9 av 10, och många gäster skriver att personalen är trevlig.",
-   "Lägenheten har självhushåll, så de kan laga sin egen mat. Värden svarar snabbt på frågor och verkar vänlig. Men förutom priset för nätterna måste de betala en städavgift på 400 kronor.",
-   "De skriver upp fördelar och nackdelar. – Jag vill inte sova i en sovsal med tio personer, säger Kenji. – Och hotellet är för dyrt, säger Sara. Till sist väljer de dubbelrummet på vandrarhemmet."
+   "Kenji och Sara ska åka till fjällen en vecka i juli. De vill vandra och se djurlivet där. Nu letar de efter boende på nätet.",
+   "Det finns tre förslag. Ett hotell i byn har rum med eget badrum och frukost. Det är bekvämt, men det är dyrt. Ett vandrarhem har sängar i sovsal och några dubbelrum med delat badrum i korridoren. Det är mycket billigare.",
+   "Det tredje förslaget är en liten stuga med självhushåll. Där finns ett kök, så de kan laga sin egen mat. Värden bor i huset bredvid. Men det tillkommer en städavgift om de inte städar själva.",
+   "I annonsen står det också om besöksreglerna i området: man får inte göra upp eld överallt, och hundar ska vara kopplade. På dagarna går en naturvägledare med grupper och berättar om fåglar och växter. – Det vill jag vara med på, säger Sara.",
+   "– Jag vill inte sova i en sovsal med tio personer, säger Kenji. – Och hotellet är för dyrt, säger Sara. Till sist väljer de stugan. Där kan de laga mat, vila och gå ut tidigt på morgonen."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad ingår i priset på hotellet?",
+    "promptSv": "Vad finns på hotellet?",
     "options": [
-     "Middag",
-     "Städning av lägenheten",
-     "Frukost",
-     "Parkering"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Det ligger centralt, nära de stora sevärdheterna, och frukost ingår i priset.",
-    "explanationJa": "ホテルの{料金|りょうきん}には{朝食|ちょうしょく}が{含|ふく}まれています。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad skriver en gäst om hotellet i en recension?",
-    "options": [
-     "Att frukosten är dålig",
-     "Att hotellet är lyhört",
-     "Att personalen är otrevlig",
-     "Att det ligger långt från centrum"
+     "Bara sängar i sovsal",
+     "Rum med eget badrum och frukost",
+     "Ett eget kök i varje rum",
+     "Ett delat badrum i korridoren"
     ],
     "correctIndex": 1,
-    "explanationSv": "i en recension skriver en gäst att hotellet är lyhört.",
-    "explanationJa": "{音|おと}がよく{聞|き}こえるホテルだと{書|か}いています。"
+    "explanationSv": "Ett hotell i byn har rum med eget badrum och frukost.",
+    "explanationJa": "{村|むら}のホテルには、{専用|せんよう}のバスルームと{朝食|ちょうしょく}の{付|つ}いた{部屋|へや}があります。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "I stugan kan Kenji och Sara laga sin egen mat.",
+    "correct": true,
+    "explanationSv": "Där finns ett kök, så de kan laga sin egen mat.",
+    "explanationJa": "コテージにはキッチンがあるので、{自分|じぶん}たちで{料理|りょうり}ができます。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad betyder det att lägenheten har självhushåll?",
+    "promptSv": "När måste de betala städavgiften?",
     "options": [
-     "Man måste städa hela huset",
-     "Man kan laga sin egen mat där",
-     "Frukost ingår",
-     "Värden lagar maten"
+     "Om de kommer sent på kvällen",
+     "Om de äter frukost",
+     "Om de inte städar själva",
+     "Om de har en hund med sig"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Lägenheten har självhushåll, så de kan laga sin egen mat.",
-    "explanationJa": "{自分|じぶん}で{料理|りょうり}ができるという{意味|いみ}です。"
+    "correctIndex": 2,
+    "explanationSv": "Men det tillkommer en städavgift om de inte städar själva.",
+    "explanationJa": "{自分|じぶん}たちで{掃除|そうじ}しない{場合|ばあい}は、{清掃料|せいそうりょう}がかかります。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Lägenheten kostar inget extra förutom priset för nätterna.",
+    "focus": "inference",
+    "statementSv": "Kenji vill gärna sova i en sovsal.",
     "correct": false,
-    "explanationSv": "Men förutom priset för nätterna måste de betala en städavgift på 400 kronor.",
-    "explanationJa": "{宿泊料|しゅくはくりょう}のほかに、400クローナの{清掃料|せいそうりょう}がかかります。"
+    "explanationSv": "Jag vill inte sova i en sovsal med tio personer, säger Kenji.",
+    "explanationJa": "ケンジは、10{人|にん}と{一緒|いっしょ}の{相部屋|あいべや}では{寝|ね}たくないと{言|い}っています。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
-    "focus": "inference",
-    "statementSv": "Sara och Kenji väljer ett rum utan eget badrum.",
-    "correct": true,
-    "explanationSv": "Ett dubbelrum med delat badrum kostar 700 kronor.",
-    "explanationJa": "{二人|ふたり}が{選|えら}んだユースホステルのダブルルームは、バスルームが{共同|きょうどう}です。"
+    "focus": "detail",
+    "promptSv": "Vad gör naturvägledaren?",
+    "options": [
+     "Städar stugorna",
+     "Säljer mat i byn",
+     "Bokar rum på hotellet",
+     "Går med grupper och berättar om fåglar och växter"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "På dagarna går en naturvägledare med grupper och berättar om fåglar och växter.",
+    "explanationJa": "{昼間|ひるま}は、{自然|しぜん}ガイドがグループを{案内|あんない}して、{鳥|とり}や{植物|しょくぶつ}について{話|はな}します。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni jämför olika boenden inför en resa.",
+  "scenarioSv": "Ni ska resa tillsammans och väljer boende.",
   "discussionPoints": [
-   "Vad är viktigast för dig när du väljer boende: pris, läge eller recensioner?",
-   "Kan du tänka dig att sova i en sovsal? Varför eller varför inte?",
-   "Vilka fördelar och nackdelar har självhushåll?",
-   "Har du någon gång bott någonstans som inte var som på bilderna?"
+   "Vilket boende väljer du helst på en resa: hotell, vandrarhem eller stuga? Varför?",
+   "Skulle du kunna sova i en sovsal? Varför eller varför inte?",
+   "Vad är viktigast för dig när du bokar boende?",
+   "Hur bor man ofta på resor i Japan, till exempel på ett ryokan?"
   ]
  },
  "standard": 2

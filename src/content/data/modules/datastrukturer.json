@@ -1,34 +1,30 @@
 {
  "id": "m.datastrukturer",
- "contentVersion": 6,
- "updatedAt": "2026-12-13",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-17",
  "titleSv": "Datastrukturer",
  "titleJa": "データ{構造|こうぞう}",
- "descriptionSv": "Hur man beskriver hur ett program ordnar och sparar data: köer och stackar, träd med nivåer och noder, och hur uppgifter länkas och struktureras så att man hittar dem.",
- "descriptionJa": "プログラムがデータをどのように{並|なら}べて{保存|ほぞん}するかを{説明|せつめい}する{方法|ほうほう}を{学|まな}びます。キューとスタック、{段|だん}とノードのあるツリー、そして{情報|じょうほう}を{見|み}つけやすくするためにどうつなぎ、どう{整理|せいり}するかを{学|まな}びます。",
+ "descriptionSv": "Lär dig förklara enkla datastrukturer som kö, stack och träd, och hur en app når ut till användarna.",
+ "descriptionJa": "キュー、スタック、ツリーのような{簡単|かんたん}なデータ{構造|こうぞう}と、アプリが{利用者|りようしゃ}に{届|とど}くしくみを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A02-T04",
  "tags": [
-  "programmering",
   "teknik",
-  "datorer"
+  "it",
+  "programmering"
  ],
  "level": "B1",
  "prerequisites": [
   "m.distribution-och-driftsattning"
  ],
  "related": [],
- "recommendedOrder": 3841,
+ "recommendedOrder": 3810.5131,
  "words": [
   {
-   "senseId": "s.datastruktur.1",
+   "senseId": "s.distribution.1",
    "active": true
   },
   {
-   "senseId": "s.lista.2",
-   "active": false
-  },
-  {
-   "senseId": "s.lagra.1",
+   "senseId": "s.datastruktur.1",
    "active": true
   },
   {
@@ -45,7 +41,7 @@
   },
   {
    "senseId": "s.rot.2",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.nod.1",
@@ -56,116 +52,97 @@
    "active": true
   },
   {
-   "senseId": "s.kategori.1",
-   "active": false
-  },
-  {
    "senseId": "s.hierarkisk.1",
    "active": true
   },
   {
    "senseId": "s.uppsättning.1",
    "active": true
-  },
-  {
-   "senseId": "s.länka.2",
-   "active": true
-  },
-  {
-   "senseId": "s.strukturera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.element.4",
-   "active": false
-  },
-  {
-   "senseId": "s.samling.1",
-   "active": false
   }
  ],
  "reading": {
-  "titleSv": "Ordning i appen",
+  "titleSv": "Att ordna data",
   "paragraphs": [
-   "Saki har fått sitt första jobb som programmerare. Företaget gör en app för en vårdcentral. Första dagen säger chefen Lars: – Innan vi skriver något måste vi välja rätt datastruktur. Det är sättet som programmet ska lagra all information på.",
-   "Patienterna som ringer vårdcentralen ställs i en kö. Den som ringde först får svar först, precis som i kön på posten. Kön är en lista där varje element är ett samtal. Nya samtal läggs alltid sist.",
-   "Appen har också en stack. Där sparas det som personalen har gjort, så att man kan ångra det senaste. Det som lades in sist ligger överst och tas bort först, som i en hög med tallrikar.",
-   "Menyn i appen är byggd som ett träd. Roten är startsidan, och varje nod är en sida. Sidorna på samma nivå hör till samma kategori, till exempel ”Boka tid” eller ”Mina recept”. – Vårdcentralen är hierarkisk på samma sätt, skrattar Lars. Chefen står överst.",
-   "Varje patient har en uppsättning uppgifter: namn, personnummer och telefon. Uppgifterna är länkade till varandra, så att man hittar allt om en patient på en gång. På kvällen strukturerar Saki sin samling av anteckningar. – Det är som att städa, tänker hon. Allt måste ha sin plats."
+   "När en app ska spara uppgifter måste programmeraren bestämma hur de ska ordnas. Det sättet kallas en datastruktur. Valet beror på vad appen ska göra mest: hitta något snabbt, lägga till nytt eller ta ut saker i rätt ordning.",
+   "Två enkla datastrukturer är kö och stack. I en kö tas det som kom in först också ut först, precis som när människor väntar på sin tur hos läkaren. En skrivare använder en kö: dokumenten skrivs ut i den ordning de kom.",
+   "I en stack är det tvärtom. Det som lades in sist tas ut först, som en hög med tallrikar. Därför tas det senaste du gjorde bort först när du trycker på ”ångra”.",
+   "Många uppgifter är hierarkiska, alltså ordnade i nivåer där vissa delar står över andra. Då passar ett träd. Ett träd består av noder, punkter som är kopplade med linjer. Den översta noden kallas roten, och från den grenar sig resten ut. Mapparna i en dator är ett bra exempel: alla mappar ligger på någon nivå under roten. När man ritar trädet hamnar roten högst upp, fast ett riktigt träd har roten i marken.",
+   "Varje nod kan innehålla en uppsättning uppgifter, till exempel namn, adress och telefonnummer för en patient.",
+   "När appen är klar måste den nå användarna. Det kallas distribution. Förr såldes mjukvara på skivor i butiker, men i dag sker distributionen nästan alltid genom appbutiker på nätet."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad måste man göra innan man skriver något, enligt Lars?",
+    "promptSv": "Vad tas ut först i en kö?",
     "options": [
-     "Ringa vårdcentralen",
-     "Köpa en ny dator",
-     "Rita menyn på papper",
-     "Välja rätt datastruktur"
+     "Det som kom in först",
+     "Det som lades in sist",
+     "Det som är viktigast",
+     "Roten"
     ],
-    "correctIndex": 3,
-    "explanationSv": "– Innan vi skriver något måste vi välja rätt datastruktur.",
-    "explanationJa": "まず{正|ただ}しいデータ{構造|こうぞう}を{選|えら}ばなければなりません。"
+    "correctIndex": 0,
+    "explanationSv": "I en kö tas det som kom in först också ut först, precis som när människor väntar på sin tur hos läkaren.",
+    "explanationJa": "キューでは、{先|さき}に{入|はい}ったものが{先|さき}に{取|と}り{出|だ}されます。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "usage",
-    "promptSv": "Vem får svar först i kön?",
-    "options": [
-     "Den som ringde sist",
-     "Den som är sjukast",
-     "Den som har bokat tid",
-     "Den som ringde först"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Den som ringde först får svar först, precis som i kön på posten.",
-    "explanationJa": "{最初|さいしょ}に{電話|でんわ}した{人|ひと}が{最初|さいしょ}に{応答|おうとう}してもらえます。"
+    "focus": "detail",
+    "statementSv": "Roten är den översta noden i ett träd.",
+    "correct": true,
+    "explanationSv": "Den översta noden kallas roten, och från den grenar sig resten ut.",
+    "explanationJa": "{一番|いちばん}{上|うえ}のノードを「rot（ルート）」と{呼|よ}びます。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför har appen en stack?",
+    "focus": "usage",
+    "promptSv": "Vilket ord passar? ”Mapparna i datorn är ordnade i nivåer. De är ___.”",
     "options": [
-     "För att patienterna ska få svar snabbare",
-     "För att menyn ska bli större",
-     "För att spara tallrikar",
-     "För att man ska kunna ångra det senaste"
+     "långsamma",
+     "tomma",
+     "snabba",
+     "hierarkiska"
     ],
     "correctIndex": 3,
-    "explanationSv": "Där sparas det som personalen har gjort, så att man kan ångra det senaste.",
-    "explanationJa": "{最後|さいご}にしたことを{取|と}り{消|け}せるようにするためです。"
+    "explanationSv": "Många uppgifter är hierarkiska, alltså ordnade i nivåer där vissa delar står över andra.",
+    "explanationJa": "いくつかの{段|だん}に{並|なら}んでいるものは「hierarkisk（{階層的|かいそうてき}）」です。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Startsidan är roten i trädet.",
-    "correct": true,
-    "explanationSv": "Roten är startsidan, och varje nod är en sida.",
-    "explanationJa": "スタートページがツリーのルートです。"
+    "focus": "inference",
+    "statementSv": "Funktionen ”ångra” bygger på en kö.",
+    "correct": false,
+    "explanationSv": "Därför tas det senaste du gjorde bort först när du trycker på ”ångra”.",
+    "explanationJa": "{最後|さいご}にしたことが{先|さき}に{消|き}えるので、キューではなくスタックです。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Uppgifterna om en patient finns på flera ställen som inte hänger ihop.",
-    "correct": false,
-    "explanationSv": "Uppgifterna är länkade till varandra, så att man hittar allt om en patient på en gång.",
-    "explanationJa": "{情報|じょうほう}はつながっているので、{一度|いちど}にすべて{見|み}つけられます。"
+    "promptSv": "Hur får de flesta användare en ny app i dag?",
+    "options": [
+     "På en skiva i en butik",
+     "Genom en kö hos läkaren",
+     "Med brev",
+     "Genom en appbutik på nätet"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Förr såldes mjukvara på skivor i butiker, men i dag sker distributionen nästan alltid genom appbutiker på nätet.",
+    "explanationJa": "{今|いま}はほとんどの{場合|ばあい}、ネットのアプリストアを{通|とお}じて{配布|はいふ}されます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hur man håller ordning på saker och information.",
+  "scenarioSv": "Ni pratar om hur saker ordnas i datorer och i vardagen.",
   "discussionPoints": [
-   "Var i vardagen står du i kö, och hur lång tid tar det?",
-   "Hur strukturerar du filerna och mapparna i din dator eller mobil?",
-   "Är din arbetsplats eller skola hierarkisk? Hur märks det?",
-   "Vilken uppsättning uppgifter behöver en app för att boka tid hos en läkare?"
+   "Hur ordnar du mapparna i din dator eller mobil?",
+   "Var i vardagen ser du köer och stackar?",
+   "Är din arbetsplats eller skola hierarkisk? På vilket sätt?",
+   "Hur brukar du hitta och hämta nya appar?"
   ]
  },
  "standard": 2

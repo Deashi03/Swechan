@@ -1,24 +1,35 @@
 {
  "id": "m.sparvaxlar",
- "contentVersion": 4,
- "updatedAt": "2026-12-03",
+ "contentVersion": 5,
+ "updatedAt": "2026-12-17",
  "titleSv": "Spårväxlar",
- "titleJa": "ポイント（{分岐器|ぶんきき}）",
- "descriptionSv": "Du lär dig att förklara hur ett tåg byter spår i en växel och vad som kan gå fel på vintern, och att förstå vad föraren säger i högtalaren när tåget står still.",
- "descriptionJa": "{列車|れっしゃ}がポイントでどのように{線路|せんろ}を{移|うつ}るか、{冬|ふゆ}に{何|なに}が{起|お}こりうるかを{説明|せつめい}できるようになります。{列車|れっしゃ}が{止|と}まったときの{運転士|うんてんし}のアナウンスもわかるようになります。",
+ "titleJa": "{鉄道|てつどう}のポイント",
+ "descriptionSv": "Lär dig förklara hur ett tåg byter spår, varför växlarna kan krångla på vintern och hur man ändrar ett tåg på stationen.",
+ "descriptionJa": "{列車|れっしゃ}がどうやって{線路|せんろ}を{移|うつ}るか、{冬|ふゆ}にポイントが{故障|こしょう}しやすい{理由|りゆう}、{駅|えき}で{列車|れっしゃ}の{編成|へんせい}をどう{変|か}えるかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A06-T03",
  "tags": [
-  "järnväg",
-  "fordon",
-  "vinter"
+  "teknik",
+  "järnväg"
  ],
  "level": "B2",
  "prerequisites": [
   "m.lok-och-motorvagnar"
  ],
  "related": [],
- "recommendedOrder": 4232,
+ "recommendedOrder": 4210.6230000000005,
  "words": [
+  {
+   "senseId": "s.dubbeldäckare.1",
+   "active": true
+  },
+  {
+   "senseId": "s.batteritåg.1",
+   "active": true
+  },
+  {
+   "senseId": "s.koppla-isär.1",
+   "active": true
+  },
   {
    "senseId": "s.växel.4",
    "active": true
@@ -46,134 +57,90 @@
   {
    "senseId": "s.stickspår.1",
    "active": true
-  },
-  {
-   "senseId": "s.ändstation.1",
-   "active": false
-  },
-  {
-   "senseId": "s.vända.2",
-   "active": true
-  },
-  {
-   "senseId": "s.växelfel.1",
-   "active": false
-  },
-  {
-   "senseId": "s.växelvärme.1",
-   "active": true
-  },
-  {
-   "senseId": "s.frysa-fast.1",
-   "active": true
-  },
-  {
-   "senseId": "s.krängning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.gnissla.1",
-   "active": false
-  },
-  {
-   "senseId": "s.sakta-ner.1",
-   "active": true
-  },
-  {
-   "senseId": "s.hastighetsbegränsning.1",
-   "active": true
   }
  ],
  "reading": {
-  "titleSv": "Snö i växeln",
+  "titleSv": "Där spåren delar sig",
   "paragraphs": [
-   "Yuki pendlar varje dag med tåg från Uppsala till Stockholm. En morgon i januari säger föraren i högtalaren: – Vi har ett växelfel strax norr om Stockholm. Vi måste sakta ner och vänta.",
-   "En växel är en plats där ett spår delar sig i två. I växeln finns växeltungor, rörliga delar som flyttas åt sidan. När man lägger om växeln, flyttas tungorna, och tåget kan byta spår.",
-   "I natt har det snöat mycket. Växlarna har växelvärme som ska smälta snön, men snö och is har ändå fastnat mellan växeltungan och rälsen. Växeln har frusit fast. En banarbetare går ut och vevar om växeln för hand.",
-   "Efter tjugo minuter får tåget köra igen. Genom växeln är det hastighetsbegränsning, så tåget kör långsamt. Yuki känner en krängning när tåget kör över till det andra spåret, och hjulen gnisslar.",
-   "Genom fönstret ser hon ett tåg för banarbetare som står på ett stickspår och ett godståg som väntar på ett sidospår. Stockholm är tågets ändstation. Där ska tåget vända och köra tillbaka till Uppsala, men nu är det en halvtimme sent."
+   "Ett tåg kan inte svänga som en bil. För att komma från ett spår till ett annat måste det köra genom en växel, en plats där spåret delar sig. Utan växlar skulle varje tåg bara kunna köra fram och tillbaka på ett enda spår.",
+   "Den viktigaste delen av en växel är de två växeltungorna. Det är spetsiga delar av spåret som kan flyttas åt sidan. När trafikledaren lägger om växeln flyttar en elektrisk motor tungorna, och tåget kan byta spår. I dag görs det nästan alltid på distans. Om motorn inte fungerar kan personal behöva gå ut och veva om växeln för hand.",
+   "På vintern är växlarna en svag punkt. Om snö eller is fastnar mellan växeltungan och resten av spåret går växeln inte att låsa, och tåget får inte köra. Därför har många växlar värme som smälter snön.",
+   "Växlar leder också till spår vid sidan av huvudspåret. Ett sidospår hänger ihop med huvudspåret i båda ändarna, så att ett långsamt tåg kan köra in där och släppa förbi ett snabbare. Ett stickspår hänger bara ihop i ena änden. Där kan vagnar stå parkerade, men tåget måste köra tillbaka samma väg.",
+   "På stora stationer används växlar också när man vill ändra ett tåg. Två tågsätt kan kopplas ihop till ett långt tåg, och längre fram kan personalen koppla isär dem, så att de fortsätter åt olika håll. På vissa sträckor kör dubbeldäckare med två våningar för att få plats med fler resenärer. På spår utan kontaktledning börjar man i stället använda batteritåg, som laddar under kontaktledningen och sedan kör vidare på batterierna."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Varför måste tåget sakta ner?",
+    "promptSv": "Vad flyttar växeltungorna när man lägger om en växel?",
     "options": [
-     "Det är fel på en växel",
-     "En dörr är trasig",
-     "Det är för många resenärer",
-     "Föraren är sjuk"
+     "En elektrisk motor",
+     "Tåget självt",
+     "Snön",
+     "Batterierna i tåget"
     ],
     "correctIndex": 0,
-    "explanationSv": "Föraren säger att det är ett växelfel norr om Stockholm.",
-    "explanationJa": "ポイントの{故障|こしょう}があるからです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad händer med växeltungorna när man lägger om växeln?",
-    "options": [
-     "De flyttas åt sidan",
-     "De värms upp",
-     "De lyfts upp",
-     "De byts ut"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Texten säger att tungorna flyttas när man lägger om växeln.",
-    "explanationJa": "ポイントを{切|き}り{替|か}えると、トングレールが{横|よこ}に{動|うご}きます。"
+    "explanationSv": "När trafikledaren lägger om växeln flyttar en elektrisk motor tungorna, och tåget kan byta spår.",
+    "explanationJa": "{指令員|しれいいん}がポイントを{切|き}り{替|か}えると、{電気|でんき}モーターがトングレールを{動|うご}かし、{列車|れっしゃ}は{別|べつ}の{線路|せんろ}に{移|うつ}れます。"
    },
    {
     "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Ett stickspår hänger ihop med huvudspåret i båda ändarna.",
+    "correct": false,
+    "explanationSv": "Ett stickspår hänger bara ihop i ena änden.",
+    "explanationJa": "{行|ゆ}き{止|ど}まりの{側線|そくせん}は、{片方|かたほう}の{端|はし}だけで{本線|ほんせん}とつながっています。"
+   },
+   {
+    "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "statementSv": "Växeln frös fast trots växelvärmen.",
-    "correct": true,
-    "explanationSv": "Snö och is fastnade ändå mellan växeltungan och rälsen, och växeln frös fast.",
-    "explanationJa": "{融雪装置|ゆうせつそうち}があっても、ポイントは{凍|こお}りついてしまいました。"
+    "focus": "usage",
+    "promptSv": "Vad kan personal göra om motorn i en växel inte fungerar?",
+    "options": [
+     "Koppla isär tåget",
+     "Köra in på ett stickspår",
+     "Veva om växeln för hand",
+     "Ladda batterierna"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Om motorn inte fungerar kan personal behöva gå ut och veva om växeln för hand.",
+    "explanationJa": "モーターが{動|うご}かないときは、{係員|かかりいん}が{外|そと}に{出|で}て、{手|て}でハンドルを{回|まわ}してポイントを{切|き}り{替|か}えなければならないことがあります。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "promptSv": "Hur löser banarbetaren problemet?",
+    "focus": "inference",
+    "promptSv": "Varför kör ett långsamt tåg in på ett sidospår?",
     "options": [
-     "Han ringer till föraren",
-     "Han vevar om växeln för hand",
-     "Han sandar spåret",
-     "Han stänger av strömmen"
+     "För att ladda batterierna",
+     "För att byta förare",
+     "För att växeln har frusit",
+     "För att ett snabbare tåg ska komma förbi"
     ],
-    "correctIndex": 1,
-    "explanationSv": "En banarbetare går ut och vevar om växeln för hand.",
-    "explanationJa": "{手|て}でハンドルを{回|まわ}して{切|き}り{替|か}えます。"
+    "correctIndex": 3,
+    "explanationSv": "Ett sidospår hänger ihop med huvudspåret i båda ändarna, så att ett långsamt tåg kan köra in där och släppa förbi ett snabbare.",
+    "explanationJa": "{側線|そくせん}は{両端|りょうたん}で{本線|ほんせん}とつながっているので、{遅|おそ}い{列車|れっしゃ}がそこに{入|はい}って、{速|はや}い{列車|れっしゃ}を{先|さき}に{行|い}かせることができます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Godståget står på ett spår som tar slut.",
-    "correct": false,
-    "explanationSv": "Det är tåget för banarbetare som står på ett stickspår. Godståget väntar på ett sidospår.",
-    "explanationJa": "{行|ゆ}き{止|ど}まりの{側線|そくせん}にいるのは{作業用|さぎょうよう}の{列車|れっしゃ}です。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "En växel har rörliga växeltungor som läggs om så att tåget kan köra in på ett annat spår, och växelvärme smälter snö och is i växeln.",
-    "source": "Nationalencyklopedin, uppslaget ”spårväxel”; Trafikverket, ”Växlar”",
-    "checked": "2026-11-23",
-    "recheck": "aldrig"
+    "statementSv": "Snö kan göra att tågen blir försenade på vintern.",
+    "correct": true,
+    "explanationSv": "Om snö eller is fastnar mellan växeltungan och resten av spåret går växeln inte att låsa, och tåget får inte köra.",
+    "explanationJa": "トングレールとほかのレールの{間|あいだ}に{雪|ゆき}や{氷|こおり}がはさまると、ポイントを{固定|こてい}できず、{列車|れっしゃ}は{走|はし}れません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om tågresor på vintern och om vad som kan hända i växlarna.",
+  "scenarioSv": "Ni pratar om tåg, förseningar och hur järnvägen fungerar.",
   "discussionPoints": [
-   "Har du suttit på ett tåg som har stått still på grund av ett växelfel?",
-   "Vad tycker du att man ska göra för att tågen ska fungera bättre på vintern?",
-   "Märker du när tåget byter spår? Hur känns det?",
-   "Har du någon gång bytt spår i livet, till exempel bytt yrke?"
+   "Har ditt tåg någon gång blivit försenat på grund av växelfel?",
+   "Har du åkt i en dubbeldäckare? Var satt du helst?",
+   "Varför tror du att tågen i Japan sällan är försenade?",
+   "Vad borde man göra för att tågen ska fungera bättre på vintern?"
   ]
  },
  "standard": 2

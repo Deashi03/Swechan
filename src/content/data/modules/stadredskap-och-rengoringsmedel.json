@@ -1,7 +1,7 @@
 {
  "id": "m.stadredskap-och-rengoringsmedel",
- "contentVersion": 6,
- "updatedAt": "2026-11-26",
+ "contentVersion": 7,
+ "updatedAt": "2026-12-17",
  "titleSv": "Städredskap och rengöringsmedel",
  "titleJa": "{掃除道具|そうじどうぐ}と{洗剤|せんざい}",
  "descriptionSv": "Du lär dig vad städredskapen och rengöringsmedlen heter, vad man använder dem till och hur man hanterar starka medel på ett säkert sätt.",
@@ -11,12 +11,12 @@
   "hemmet",
   "städning"
  ],
- "level": "A2",
+ "level": "B1",
  "prerequisites": [
-  "m.badrumsproblem-och-reparation"
+  "m.kopa-bostad-och-flytta-in"
  ],
  "related": [],
- "recommendedOrder": 229,
+ "recommendedOrder": 200.6053,
  "words": [
   {
    "senseId": "s.trasa.1",
@@ -32,78 +32,58 @@
   },
   {
    "senseId": "s.skurborste.1",
-   "active": false
-  },
-  {
-   "senseId": "s.hink.1",
-   "active": true
-  },
-  {
-   "senseId": "s.damm.1",
    "active": true
   },
   {
    "senseId": "s.dammtrasa.1",
-   "active": false
-  },
-  {
-   "senseId": "s.rengöringsmedel.1",
    "active": true
   },
   {
    "senseId": "s.allrengöring.1",
-   "active": false
-  },
-  {
-   "senseId": "s.diskmedel.1",
    "active": true
   },
   {
    "senseId": "s.sprayflaska.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.gummihandske.1",
    "active": true
   },
   {
-   "senseId": "s.frätande.1",
-   "active": false
-  },
-  {
    "senseId": "s.städskåp.1",
-   "active": false
+   "active": true
   },
   {
-   "senseId": "s.svamp.2",
+   "senseId": "s.bordsskiva.1",
    "active": true
   }
  ],
  "reading": {
   "titleSv": "Städskåpet",
   "paragraphs": [
-   "Aiko och Erik ska städa ordentligt för första gången i det nya huset. De öppnar städskåpet.",
-   "Där finns en hink, trasor och en dammtrasa för allt damm på hyllorna. Det finns också en skurborste för golvet.",
-   "I köket finns en disktrasa och en diskborste vid diskbänken. ”I Japan diskar vi ofta med en svamp”, säger Aiko. ”Svenskar använder diskborste.”",
-   "Erik har köpt många olika rengöringsmedel. ”Vi behöver inte så många”, säger Aiko. ”Allrengöring räcker till det mesta, och diskmedel till disken.”",
-   "Medlet till toaletten är frätande. Aiko tar på sig gummihandskar innan hon använder det. Medlet till fönstren finns i en sprayflaska.",
-   "Efter tre timmar är allt rent. ”Nu ska vi bara hålla det rent”, säger Erik."
+   "Aiko och Erik ska storstäda hemma på lördag. De öppnar städskåpet för att se vad de har.",
+   "Där finns gamla trasor, en dammtrasa för allt damm på hyllorna och en skurborste för golvet i badrummet.",
+   "I köket finns en disktrasa och en diskborste vid diskbänken. – I Japan diskar vi ofta med en svamp, säger Aiko. Svenskar använder diskborste.",
+   "Erik har köpt många olika rengöringsmedel. – Vi behöver inte så många, säger Aiko. Allrengöring räcker till det mesta, och diskmedel till disken.",
+   "Medlet till toaletten är starkt. Aiko tar på sig gummihandskar innan hon använder det. Medlet till fönstren finns i en sprayflaska.",
+   "Till sist torkar Erik bordsskivan på köksbordet med en blöt trasa. Efter tre timmar är allt rent. – Nu ska vi bara hålla det rent, säger han."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad använder man till dammet på hyllorna?",
+    "promptSv": "Vad använder de till dammet på hyllorna?",
     "options": [
-     "En dammtrasa",
      "En skurborste",
      "Diskmedel",
-     "En hink"
+     "En sprayflaska",
+     "En dammtrasa"
     ],
-    "correctIndex": 0,
-    "explanationSv": "Det finns en dammtrasa för allt damm på hyllorna.",
-    "explanationJa": "{棚|たな}のほこりにはほこり{取|と}りを{使|つか}います。"
+    "correctIndex": 3,
+    "explanationSv": "Där finns gamla trasor, en dammtrasa för allt damm på hyllorna och en skurborste för golvet i badrummet.",
+    "explanationJa": "{棚|たな}のほこりには、ほこり{取|と}りを{使|つか}います。"
    },
    {
     "kind": "choice",
@@ -113,12 +93,12 @@
     "options": [
      "En diskborste",
      "En skurborste",
-     "En trasa",
+     "En dammtrasa",
      "En svamp"
     ],
     "correctIndex": 3,
-    "explanationSv": "Aiko säger att man i Japan ofta diskar med en svamp.",
-    "explanationJa": "{日本|にほん}ではスポンジで{洗|あら}うことが{多|おお}いと{言|い}っています。"
+    "explanationSv": "– I Japan diskar vi ofta med en svamp, säger Aiko.",
+    "explanationJa": "アイコによると、{日本|にほん}ではスポンジで{食器|しょっき}を{洗|あら}うことが{多|おお}いです。"
    },
    {
     "kind": "truefalse",
@@ -126,23 +106,23 @@
     "focus": "detail",
     "statementSv": "Aiko tycker att de behöver många olika rengöringsmedel.",
     "correct": false,
-    "explanationSv": "Hon säger att allrengöring räcker till det mesta.",
-    "explanationJa": "{万能洗剤|ばんのうせんざい}でたいてい{十分|じゅうぶん}だと{言|い}っています。"
+    "explanationSv": "Allrengöring räcker till det mesta, och diskmedel till disken.",
+    "explanationJa": "アイコは、たいていは{万能洗剤|ばんのうせんざい}で{十分|じゅうぶん}だと{言|い}っています。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "cause",
+    "focus": "usage",
     "promptSv": "Varför tar Aiko på sig gummihandskar?",
     "options": [
-     "Det är kallt.",
-     "Medlet är frätande.",
-     "Hon vill inte bli blöt.",
-     "Handskarna är fina."
+     "För att det är kallt",
+     "För att skydda händerna mot det starka medlet",
+     "För att diska med svamp",
+     "För att torka damm"
     ],
     "correctIndex": 1,
-    "explanationSv": "Medlet till toaletten är frätande.",
-    "explanationJa": "トイレ{用|よう}の{洗剤|せんざい}は{腐食性|ふしょくせい}があるからです。"
+    "explanationSv": "Aiko tar på sig gummihandskar innan hon använder det.",
+    "explanationJa": "トイレ{用|よう}の{洗剤|せんざい}は{強|つよ}いので、ゴム{手袋|てぶくろ}で{手|て}を{守|まも}ります。"
    },
    {
     "kind": "truefalse",
@@ -151,7 +131,7 @@
     "statementSv": "Det tog lång tid att städa.",
     "correct": true,
     "explanationSv": "Efter tre timmar är allt rent.",
-    "explanationJa": "3{時間|じかん}かかりました。"
+    "explanationJa": "{掃除|そうじ}に3{時間|じかん}かかったので、{時間|じかん}がかかりました。"
    }
   ]
  },

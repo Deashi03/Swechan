@@ -1,15 +1,14 @@
 {
  "id": "m.materialleveranser",
- "contentVersion": 8,
- "updatedAt": "2026-12-13",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-17",
  "titleSv": "Materialleveranser",
- "titleJa": "{資材|しざい}の{配達|はいたつ}",
- "descriptionSv": "Du lär dig hur material kommer till ett bygge: från beställning och leveranstid till att lasset lossas, kontrolleras och kvitteras. Du lär dig också hur materialet förvaras och skyddas och vad som händer med det som blir över.",
- "descriptionJa": "{資材|しざい}が{工事現場|こうじげんば}に{届|とど}くまでの{流|なが}れを{学|まな}びます。{注文|ちゅうもん}と{納期|のうき}から、{荷降|におろ}し、{確認|かくにん}、{受領|じゅりょう}のサインまでがわかるようになります。また、{資材|しざい}をどう{保管|ほかん}して{守|まも}るか、{余|あま}ったものがどうなるかも{学|まな}びます。",
+ "titleJa": "{資材|しざい}の{搬入|はんにゅう}",
+ "descriptionSv": "Lär dig förklara hur material planeras, levereras och tas emot på ett bygge och vad som händer när något kommer för sent.",
+ "descriptionJa": "{建設|けんせつ}{現場|げんば}で{資材|しざい}がどのように{計画|けいかく}され、{届|とど}けられ、{受|う}け{取|と}られるか、そして{何|なに}かが{遅|おく}れたときに{何|なに}が{起|お}こるかを{説明|せつめい}できるようになります。",
  "categoryId": "R07-A05-T02",
  "tags": [
-  "bygg",
-  "arbete",
+  "byggteknik",
   "logistik"
  ],
  "level": "B1",
@@ -17,18 +16,22 @@
   "m.arbetsmoment-och-etapper"
  ],
  "related": [],
- "recommendedOrder": 4126,
+ "recommendedOrder": 4110.6106,
  "words": [
   {
-   "senseId": "s.beställa.1",
+   "senseId": "s.ytskikt.1",
+   "active": true
+  },
+  {
+   "senseId": "s.byggtid.1",
+   "active": true
+  },
+  {
+   "senseId": "s.färdigställa.1",
    "active": true
   },
   {
    "senseId": "s.leverans.1",
-   "active": true
-  },
-  {
-   "senseId": "s.leverera.1",
    "active": true
   },
   {
@@ -37,10 +40,6 @@
   },
   {
    "senseId": "s.restnoterad.1",
-   "active": false
-  },
-  {
-   "senseId": "s.lastbil.1",
    "active": true
   },
   {
@@ -57,131 +56,91 @@
   },
   {
    "senseId": "s.lyftband.1",
-   "active": false
-  },
-  {
-   "senseId": "s.följesedel.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kvittera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.upplag.1",
-   "active": false
-  },
-  {
-   "senseId": "s.presenning.1",
-   "active": true
-  },
-  {
-   "senseId": "s.stöld.1",
-   "active": true
-  },
-  {
-   "senseId": "s.byggavfall.1",
-   "active": true
-  },
-  {
-   "senseId": "s.container.1",
-   "active": true
-  },
-  {
-   "senseId": "s.sortera.1",
    "active": true
   }
  ],
  "reading": {
-  "titleSv": "Leveransen klockan sju",
+  "titleSv": "Rätt material i rätt tid",
   "paragraphs": [
-   "Jonas är arbetsledare på ett bygge med nya lägenheter. I mars beställde han fönster till hela huset från en fabrik som levererar till många byggen. Leveranstiden var fyra veckor, men tio av fönstren var restnoterade och kommer senare.",
-   "Klockan sju en tisdag kommer leveransen. Det är en kranbil, och föraren kan lossa allt själv. Han lägger lyftband runt pallarna och lyfter av dem med kranen, en efter en. En vanlig lastbil hade behövt byggkranen.",
-   "Jonas tar följesedeln och räknar. Det ska vara tolv pallar, men en pall har ett trasigt fönster. Han skriver det på följesedeln och kvitterar sedan leveransen med sitt namn.",
-   "Pallarna ställs på upplaget bakom bygget, och Jonas lägger en presenning över dem. Förra månaden var det en stöld på bygget, så nu står upplaget innanför stängslet, där det finns kameror.",
-   "Fönstren kom i papp och plast. Allt det blir byggavfall. Vid grinden står sex containrar, och alla på bygget måste sortera: trä i en container, metall i en annan och så vidare. – Det är bättre för miljön, och det kostar mindre, säger Jonas."
+   "På ett bygge behövs stora mängder material, och det måste komma i rätt tid. Om det kommer för tidigt finns det ingen plats att ställa det, och om det kommer för sent måste arbetet vänta. Därför planerar man varje leverans noga.",
+   "När man beställer material frågar man efter leveranstiden, alltså hur lång tid det tar innan varan kommer. Ibland är en vara restnoterad. Den är slut i lagret just nu, men företaget som säljer den har beställt nya. Då kan leveranstiden bli flera veckor längre, och hela byggtiden kan påverkas.",
+   "Det mesta materialet kommer på pallar, låga ställ av trä som är lätta att lyfta och flytta. En kranbil har en egen liten kran och kan lossa pallarna själv. Tunga saker, som stora paket med brädor, lyfter man med lyftband, starka band som man lägger runt lasten. Innan kranen lyfter måste man kontrollera att banden är hela.",
+   "När man tar emot en leverans ska man räkna allt och se om något är trasigt. Det som är fel skriver man ner direkt, annars kan det bli svårt att få nya varor eller pengar tillbaka. Materialet ska sedan skyddas mot regn och stöld.",
+   "Material till ytskikten, som golv, kakel och färg, kommer sent. Det används först när huset är tätt och torrt. Om det kommer för sent kan man inte färdigställa lägenheterna i tid, och de som ska flytta in får vänta."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur lång var leveranstiden för fönstren?",
+    "promptSv": "Vad betyder det att en vara är restnoterad?",
     "options": [
-     "Två dagar",
-     "Tio veckor",
-     "En månad och en vecka",
-     "Fyra veckor"
+     "Den har redan kommit fram",
+     "Den är trasig",
+     "Den är slut, men nya är på väg",
+     "Den står på bygget"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Leveranstiden var fyra veckor, men tio av fönstren var restnoterade och kommer senare.",
-    "explanationJa": "{配達|はいたつ}までの{期間|きかん}は4{週間|しゅうかん}でした。"
+    "correctIndex": 2,
+    "explanationSv": "Den är slut i lagret just nu, men företaget som säljer den har beställt nya.",
+    "explanationJa": "「restnoterad」は、いまは{在庫|ざいこ}がないが、{新|あたら}しいものをすでに{注文|ちゅうもん}してある{状態|じょうたい}です。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför behövs inte byggkranen den här gången?",
-    "options": [
-     "Pallarna är lätta",
-     "Det regnar",
-     "Föraren har många hjälpare",
-     "Kranbilen har en egen kran"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Det är en kranbil, och föraren kan lossa allt själv.",
-    "explanationJa": "クレーン{付|つ}きトラックなので、{運転手|うんてんしゅ}が{自分|じぶん}で{降|お}ろせます。"
+    "focus": "detail",
+    "statementSv": "En kranbil kan lossa pallarna själv.",
+    "correct": true,
+    "explanationSv": "En kranbil har en egen liten kran och kan lossa pallarna själv.",
+    "explanationJa": "クレーン{付|つ}きトラックは、{自分|じぶん}のクレーンでパレットを{降|お}ろせます。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "usage",
-    "promptSv": "Vad gör Jonas innan han kvitterar?",
+    "promptSv": "Vad lägger man runt tunga saker så att en kran kan lyfta dem?",
     "options": [
-     "Han ringer platschefen",
-     "Han betalar fönstren",
-     "Han lägger en presenning över pallarna",
-     "Han skriver på följesedeln att ett fönster är trasigt"
+     "Pallar",
+     "Kakel",
+     "Lyftband",
+     "Brädor"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Han skriver det på följesedeln och kvitterar sedan leveransen med sitt namn.",
-    "explanationJa": "{受領|じゅりょう}のサインの{前|まえ}に、{壊|こわ}れた{窓|まど}のことを{納品書|のうひんしょ}に{書|か}きます。"
+    "correctIndex": 2,
+    "explanationSv": "Tunga saker, som stora paket med brädor, lyfter man med lyftband, starka band som man lägger runt lasten.",
+    "explanationJa": "{重|おも}いものは、まわりにスリングベルトをかけてクレーンでつり{上|あ}げます。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Upplaget står nu innanför stängslet.",
+    "focus": "inference",
+    "statementSv": "Om materialet kommer för tidigt kan det bli svårt att hitta plats för det.",
     "correct": true,
-    "explanationSv": "… så nu står upplaget innanför stängslet, där det finns kameror.",
-    "explanationJa": "{盗難|とうなん}があったので、{資材置|しざいお}き{場|ば}はフェンスの{内側|うちがわ}にあります。"
+    "explanationSv": "Om det kommer för tidigt finns det ingen plats att ställa det, och om det kommer för sent måste arbetet vänta.",
+    "explanationJa": "{早|はや}く{届|とど}きすぎると、{置|お}く{場所|ばしょ}がありません。"
    },
    {
-    "kind": "truefalse",
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "På bygget slänger man allt avfall i samma container.",
-    "correct": false,
-    "explanationSv": "Vid grinden står sex containrar, och alla på bygget måste sortera …",
-    "explanationJa": "6つのコンテナがあり、ごみを{分別|ぶんべつ}しなければなりません。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Bygg- och rivningsavfall ska sorteras i minst trä, mineral, metall, glas, plast och gips.",
-    "source": "Avfallsförordningen (2020:614); Naturvårdsverket",
-    "checked": "2026-11-22",
-    "recheck": "årligen"
+    "promptSv": "Vad kan hända om golv och kakel kommer för sent?",
+    "options": [
+     "Huset blir inte tätt",
+     "Kranen kan inte lyfta",
+     "Grunden måste göras om",
+     "Lägenheterna blir inte klara i tid"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Om det kommer för sent kan man inte färdigställa lägenheterna i tid, och de som ska flytta in får vänta.",
+    "explanationJa": "{仕上|しあ}げ{材|ざい}が{遅|おく}れると、アパートを{予定|よてい}どおりに{完成|かんせい}させられず、{入居者|にゅうきょしゃ}は{待|ま}たなければなりません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om leveranser, både till ett bygge och hem till er själva.",
+  "scenarioSv": "Ni pratar om att beställa och ta emot varor.",
   "discussionPoints": [
-   "Har du fått en leverans där något saknades? Vad gjorde du?",
-   "Vad brukar du kontrollera innan du kvitterar ett paket?",
-   "Hur sorterar man avfall där du bor?",
-   "Varför tror du att det är så många stölder på byggen?"
+   "Har du väntat länge på en vara som var restnoterad? Vad hände?",
+   "Vad gör du om en vara som kommer hem till dig är trasig?",
+   "Vilka varor beställer du oftast på nätet?",
+   "Hur tror du att man planerar leveranser till ett stort bygge?"
   ]
  },
  "standard": 2

@@ -6,7 +6,7 @@
  * portraits. Good is warm (gold, heart, sun), bad is dark (storm, bolt); a green tick and a red cross
  * only support the scene. No words, no letters, no pointing fingers, no religious or national symbols.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, star, waIn, waPulse, waShake, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, sparkle, star, waIn, waPulse, waShake, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, arm, bolt, bubble, cloud, heart, sun, thought } from './people';
 import { P as F, type Mood, coin, greyed, drop } from './blindFix';
@@ -214,7 +214,7 @@ export const ETHICS_MOTIFS: Record<string, Svg> = {
     g('translate(0 -64)', fig(30, '#4a3b63', 'laugh', { h: 0.42 })), g('translate(0 -22)', fig(60, C.green, 'smile', { h: 0.42 })), g('translate(0 -6)', fig(90, C.sky, 'frown', { h: 0.42 })),
     greyed(at(100, 20, 0.35, box(-20, 0, 18, 30, C.grey2), box(0, 0, 18, 30, C.grey2), box(20, 0, 18, 30, C.grey2))), zig(14, 30, 30, HL), ground),
   'etik.förtjäna': all(sky(WARM, 112), path('M4 100 L56 100 L56 112 L4 112 Z', '#8a5a34', null), ...[12, 24, 36, 48].map((x) => all(line(`M${x} 100 L${x} 92`, C.green, 1.6), circle(x, 90, 3, C.green, C.ink, 0.8))),
-    fig(70, C.orange, 'laugh', { h: 0.9 }), sweat(80, 36), reach(70, 0.9, -1, 52, 82), line('M52 82 L44 106 M40 106 L48 106', C.brown, 2), arrow(86, 56, 96, 46, GOLD, 2), medal(104, 40, 1.4), rays(104, 40, 9, 13, 10, GOLD, 1.2), ground),
+    fig(70, C.orange, 'laugh', { h: 0.9 }), sweat(80, 36), reach(70, 0.9, -1, 52, 82), line('M52 82 L44 106 M40 106 L48 106', C.brown, 2), waIn('etik-fortjana', -8, 8, arrow(86, 56, 96, 46, GOLD, 2), medal(104, 40, 1.4), rays(104, 40, 9, 13, 10, GOLD, 1.2)), ground),
   'etik.okunnighetens-slöja': all(sky('#f6f2ea', 112), villa(92, 50, 0.9), hut(92, 96, 1), fig(28, '#7a5aa8', 'calm', { h: 0.84 }), veil(8, 20, 42, 92),
     arrow(52, 64, 70, 46, HL, 1.8), arrow(52, 74, 70, 90, HL, 1.8), qm(62, 70, 16, HL), ground),
   'etik.lika-möjligheter': all(sky('#e8f6ea', 112), cloud(60, 18, 1.6, C.white), star(60, 16, 6, GOLD),
@@ -224,13 +224,13 @@ export const ETHICS_MOTIFS: Record<string, Svg> = {
   // ── 2227 Etiska dilemman ──
   'etik.rädda': all(sky(DAY, 64), path('M4 64 L116 64 L116 112 L4 112 Z', WATER, null), path('M4 70 C20 66 30 74 46 70 C62 66 72 74 88 70 C100 67 110 72 116 70', 'none', C.white, 1.4),
     path('M70 64 L116 64 L116 112 L96 112 Z', '#e6d3b3', C.ink, 1.2), fig(96, C.red, 'smile', { h: 0.72 }), reach(96, 0.72, -1, 64, 70), line('M64 70 L44 82', C.ink, 1),
-    ring(40, 84, 1), circle(32, 82, 6, C.skin, C.ink, 1.2), path('M27 78 C27 74 37 74 37 78', 'none', C.hair, 2), line('M28 86 L22 80 M36 86 L40 78', C.skin, 3), drop(20, 74, 0.8, C.white)),
+    moving('etik-radda', '0%,100%{transform:translate(0,0)}50%{transform:translate(0,-2px)}', { dur: 2.2 }, ring(40, 84, 1), circle(32, 82, 6, C.skin, C.ink, 1.2), path('M27 78 C27 74 37 74 37 78', 'none', C.hair, 2), line('M28 86 L22 80 M36 86 L40 78', C.skin, 3)), drop(20, 74, 0.8, C.white)),
   'etik.spårvagnsproblemet': all(sky('#eef4fa', 112), line('M4 92 L50 92 C70 92 80 76 116 70 M50 92 L116 96', RAIL, 3), line('M4 98 L50 98 C70 98 82 82 116 76 M50 98 L116 102', RAIL, 3), tramCar(26, 90, 0.9),
     ...[86, 94, 102, 110].map((x) => bust(x, 66, C.orange, 0.62)), bust(106, 88, C.denim, 0.7), bust(94, 58, C.orange, 0.62),
     rect(44, 60, 8, 12, C.dark, 1, C.ink, 1), circle(48, 64, 2.4, C.red, C.ink, 0.6), fig(60, C.green, 'shock', { h: 0.42 }), reach(60, 0.42, -1, 50, 66), qm(60, 30, 18, HL)),
   'etik.organdonation': all(sky('#eef6f6', 112), bed(26, 92, 40, ''), path('M8 86 L44 86 L44 90 L8 90 Z', '#cfe4f0', null), greyed(circle(12, 82, 6, C.grey2, C.ink, 1)), at(18, 50, 1, rect(-8, -6, 16, 12, C.white, 2, C.ink, 1), heart(0, 0, 0.35, C.red)),
     bed(94, 92, 40, ''), path('M76 86 L112 86 L112 90 L76 90 Z', '#f6d6d6', null), circle(80, 82, 6, C.skin, C.ink, 1.2), line('M77 84 Q80 86 83 84', C.ink, 0.9),
-    fig(60, C.mint, 'smile', { h: 0.62 }), reach(60, 0.62, 1, 70, 82), cooler(72, 86), arrow(40, 40, 84, 40, C.red, 2.2), heart(62, 34, 0.5, C.red)),
+    fig(60, C.mint, 'smile', { h: 0.62 }), reach(60, 0.62, 1, 70, 82), cooler(72, 86), arrow(40, 40, 84, 40, C.red, 2.2), waIn('etik-organdonation', -30, 0, heart(62, 34, 0.5, C.red))),
   'etik.det-minst-onda': all(sky('#f3ece0', 112), door(36, 104, '#7a6a8a'), storm(36, 50, 1.1), bolt(28, 64, 0.5), door(86, 104, '#9a8a9a'), cloud(86, 54, 0.6, '#8a8a96'), drop(84, 62, 0.6),
     fig(60, C.green, 'frown', { h: 0.5 }), arrow(66, 92, 74, 92, HL, 2), tick(104, 28, 0.9), cross(18, 28, 0.9), line('M4 104 L116 104', C.grey2, 2)),
 };

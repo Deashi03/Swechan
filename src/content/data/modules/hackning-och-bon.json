@@ -1,23 +1,23 @@
 {
  "id": "m.hackning-och-bon",
- "contentVersion": 8,
- "updatedAt": "2026-12-03",
+ "contentVersion": 9,
+ "updatedAt": "2026-12-17",
  "titleSv": "Häckning och bon",
  "titleJa": "{繁殖|はんしょく}と{巣|す}",
- "descriptionSv": "Lär dig hur fåglar bygger bon, lägger och ruvar ägg och tar hand om sina ungar tills de kan flyga, och varför man inte ska störa dem under häckningen.",
- "descriptionJa": "{鳥|とり}がどのように{巣|す}を{作|つく}り、{卵|たまご}を{産|う}んで{温|あたた}め、{飛|と}べるようになるまで{雛|ひな}を{育|そだ}てるのか、そしてなぜ{繁殖期|はんしょくき}に{鳥|とり}をじゃましてはいけないのかを{学|まな}びます。",
+ "descriptionSv": "Lär dig berätta hur fåglar bygger bo, ruvar sina ägg och tar hand om ungarna tills de kan flyga.",
+ "descriptionJa": "{鳥|とり}がどのように{巣|す}を{作|つく}り、{卵|たまご}を{温|あたた}め、{飛|と}べるようになるまで{雛|ひな}を{育|そだ}てるのかを{話|はな}せるようになります。",
  "categoryId": "R05-A03-T02",
  "tags": [
+  "fritid",
   "natur",
-  "djur",
   "fåglar"
  ],
  "level": "B1",
  "prerequisites": [
-  "m.nabbar-och-fjaderdrakt"
+  "m.smafaglar-vid-fagelbordet"
  ],
  "related": [],
- "recommendedOrder": 2716,
+ "recommendedOrder": 2700.5223,
  "words": [
   {
    "senseId": "s.häcka.1",
@@ -25,7 +25,7 @@
   },
   {
    "senseId": "s.häckning.1",
-   "active": false
+   "active": true
   },
   {
    "senseId": "s.bo-noun.1",
@@ -40,14 +40,6 @@
    "active": true
   },
   {
-   "senseId": "s.lera.1",
-   "active": true
-  },
-  {
-   "senseId": "s.värpa.1",
-   "active": true
-  },
-  {
    "senseId": "s.äggskal.1",
    "active": true
   },
@@ -56,19 +48,7 @@
    "active": true
   },
   {
-   "senseId": "s.kläcka.1",
-   "active": true
-  },
-  {
-   "senseId": "s.kull.1",
-   "active": false
-  },
-  {
    "senseId": "s.fågelunge.1",
-   "active": true
-  },
-  {
-   "senseId": "s.gapa.1",
    "active": true
   },
   {
@@ -78,20 +58,16 @@
   {
    "senseId": "s.lämna-boet.1",
    "active": true
-  },
-  {
-   "senseId": "s.boparasit.1",
-   "active": false
   }
  ],
  "reading": {
-  "titleSv": "Livet i fågelholken",
+  "titleSv": "Livet i fågelhuset",
   "paragraphs": [
-   "Olle och hans morfar Per har satt upp en fågelholk med en liten kamera i. På en skärm i köket kan de se vad som händer inne i fågelholken. I april kommer två talgoxar och börjar bygga bo. De bär in gräs, hår och små kvistar.",
-   "I början av maj värper honan ett ägg varje dag. Till slut ligger nio små vita ägg med röda prickar i boet. Sedan ruvar honan i ungefär två veckor. Hanen kommer med mat till henne.",
-   "En morgon ser Olle små äggskal i boet. Honan har kläckt äggen! Ungarna har nästan inga fjädrar, men de gapar stort så fort föräldrarna kommer. Talgoxarna flyger fram och tillbaka hela dagen med insekter till kullen. En fågelunge äter hundratals insekter om dagen.",
-   "Efter knappt tre veckor är ungarna flygfärdiga. En efter en hoppar de ut genom hålet och lämnar boet. – Kommer de tillbaka? frågar Olle. – Inte till fågelholken, säger morfar. Men kanske häckar de i trädgården nästa år. Under häckningen är det viktigt att inte störa fåglarna.",
-   "Morfar berättar att alla fåglar inte bygger bo på samma sätt. Svalorna bygger sina bon av lera inne i gamla ladugårdar. Göken bygger inget bo alls. Den är en boparasit och lägger sitt ägg i andra fåglars bon."
+   "Olle och hans morfar Per har satt upp ett litet fågelhus med en kamera i. På en skärm i köket kan de se vad som händer inne i huset. I april kommer två talgoxar och börjar bygga bo. De bär in gräs, hår och små kvistar.",
+   "I början av maj lägger honan ett ägg varje dag. Till slut ligger nio små vita ägg med röda prickar i boet. Sedan ruvar honan i ungefär två veckor. Hanen kommer med mat till henne.",
+   "En morgon ser Olle små äggskal i boet. Ungarna har kommit ut! De har nästan inga fjädrar, men de öppnar näbben stort så fort föräldrarna kommer. En fågelunge äter hundratals insekter om dagen.",
+   "Efter knappt tre veckor är ungarna flygfärdiga. En efter en hoppar de ut genom hålet och lämnar boet. – Kommer de tillbaka? frågar Olle. – Inte till fågelhuset, säger morfar. Men kanske häckar de i trädgården nästa år.",
+   "Morfar berättar att man inte får störa fåglarna under häckningen. Han berättar också att alla fåglar inte bygger bo på samma sätt. Svalorna gör sina bon av lera under taket på gamla hus."
   ],
   "questions": [
    {
@@ -128,59 +104,47 @@
     "kind": "choice",
     "id": "q3",
     "focus": "inference",
-    "promptSv": "Hur förstår Olle att honan har kläckt äggen?",
+    "promptSv": "Hur förstår Olle att ungarna har kommit ut?",
     "options": [
-     "Han hör göken",
-     "Han ser äggskal i boet",
-     "Ungarna flyger ut",
-     "Hanen slutar komma"
+     "Han ser äggskal i boet.",
+     "Ungarna flyger ut.",
+     "Hanen slutar komma.",
+     "Han hör det i köket."
     ],
-    "correctIndex": 1,
-    "explanationSv": "En morgon ser Olle små äggskal i boet. Honan har kläckt äggen!",
+    "correctIndex": 0,
+    "explanationSv": "En morgon ser Olle små äggskal i boet.",
     "explanationJa": "{巣|す}の{中|なか}に{卵|たまご}の{殻|から}が{見|み}えたからです。"
    },
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
-    "statementSv": "Ungarna kommer tillbaka till fågelholken när de har lämnat boet.",
+    "focus": "usage",
+    "statementSv": "Ungarna kommer tillbaka till fågelhuset när de har lämnat boet.",
     "correct": false,
-    "explanationSv": "– Inte till fågelholken, säger morfar.",
+    "explanationSv": "– Inte till fågelhuset, säger morfar.",
     "explanationJa": "{巣立|すだ}った{雛|ひな}は{巣箱|すばこ}には{戻|もど}ってきません。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "detail",
-    "statementSv": "Göken lägger sitt ägg i andra fåglars bon.",
-    "correct": true,
-    "explanationSv": "Den är en boparasit och lägger sitt ägg i andra fåglars bon.",
-    "explanationJa": "カッコウはほかの{鳥|とり}の{巣|す}に{卵|たまご}を{産|う}みます。"
+    "statementSv": "Man får störa fåglarna under häckningen.",
+    "correct": false,
+    "explanationSv": "Morfar berättar att man inte får störa fåglarna under häckningen.",
+    "explanationJa": "{繁殖期|はんしょくき}には{鳥|とり}を{邪魔|じゃま}してはいけません。"
    }
   ],
   "factSources": [
    {
     "text": "Talgoxen lägger ofta 6–12 vita ägg med rödbruna prickar, ett om dagen. Honan ruvar i ungefär två veckor, och ungarna lämnar boet efter knappt tre veckor.",
     "source": "BirdLife Sverige, ”Talgoxe”; Nationalencyklopedin, ”talgoxe”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Ladusvalan bygger sitt bo av lera, ofta inne i ladugårdar och andra uthus.",
-    "source": "BirdLife Sverige, ”Ladusvala”",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
-   },
-   {
-    "text": "Göken är boparasit och lägger sina ägg i andra fåglars bon.",
-    "source": "Nationalencyklopedin, ”gök”",
-    "checked": "2026-12-02",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    },
    {
     "text": "Det är förbjudet att avsiktligt störa vilda fåglar, särskilt under häckningen, och att förstöra deras bon och ägg.",
     "source": "Artskyddsförordningen (2007:845) 4 §",
-    "checked": "2026-12-02",
+    "checked": "2026-12-16",
     "recheck": "aldrig"
    }
   ]
@@ -190,8 +154,8 @@
   "discussionPoints": [
    "Har du sett ett fågelbo på nära håll?",
    "Vad skulle du göra om du hittade en fågelunge på marken?",
-   "Vad tycker du om att göken lägger sina ägg i andra fåglars bon?",
-   "Skulle du vilja ha en fågelholk med kamera?"
+   "Vilka fåglar bygger bo nära människor där du bor?",
+   "Skulle du vilja ha ett fågelhus med kamera?"
   ]
  },
  "standard": 2
