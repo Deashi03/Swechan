@@ -1,7 +1,7 @@
 {
  "id": "m.baturer",
  "contentVersion": 5,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-17",
  "titleSv": "Båtturer",
  "titleJa": "ボートツアー",
  "descriptionSv": "Hur man pratar om att åka på båttur som gäst: att följa med på en tur med guide eller i en segelbåt, att hantera sjösjuka, vem som väjer för vem och vilka regler om alkohol som gäller för den som kör båten.",
@@ -13,7 +13,9 @@
   "båt"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.boka-transport"
+ ],
  "related": [],
  "recommendedOrder": 4810.7128,
  "words": [
@@ -61,11 +63,11 @@
  "reading": {
   "titleSv": "Två båtturer",
   "paragraphs": [
-   "I juni gör Yuki två båtturer i skärgården. Den första är en sälsafari i en snabb motorbåt. Alla får flytvästar innan de går ut. Guiden kör ut i hög fart, men nära några små öar saktar han ner och stänger av motorn. På stenarna ligger tio sälar och vilar.",
+   "I juni gör Yuki två båtturer i skärgården. Den första är en sälsafari i en snabb motorbåt. Alla får flytvästar innan de går ut. Guiden kör ut i hög fart, men nära några små öar saktar han ner och stänger av motorn. På stenarna ligger tio stora grå djur och vilar i solen.",
    "Några dagar senare bjuder Annas morbror Per dem på en tur med sin segelbåt. Yuki har aldrig seglat förut. Ombord får hon hjälpa till med repen, och sedan sitter hon på däck och känner vinden i ansiktet.",
    "Efter en stund börjar båten luta och gunga, och Yuki blir sjösjuk. – Titta på horisonten och ät lite, säger Per. Det brukar hjälpa. Per är kapten och berättar om reglerna till sjöss. När en motorbåt kommer emot dem, väjer den. – Motorbåtar ska oftast väja för segelbåtar, säger han.",
    "Per dricker bara vatten under dagen. – Den som kör en båt ska vara nykter, säger han. Min båt är elva meter lång, så samma promillegräns som för bil gäller för mig: 0,2 promille.",
-   "På kvällen ska de lägga till vid en brygga på en liten ö. Yuki hjälper till att förtöja båten. De grillar och tittar på solnedgången. – Båtturer är det bästa med svensk sommar, säger Yuki."
+   "På kvällen ska de lägga till vid en brygga på en liten ö. Yuki hjälper till att förtöja båten. På bryggan springer en liten sädesärla fram och tillbaka. De grillar och tittar på solnedgången. – Båtturer är det bästa med svensk sommar, säger Yuki."
   ],
   "questions": [
    {
@@ -86,22 +88,22 @@
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad ska Yuki göra när hon är sjösjuk, enligt Per?",
+    "focus": "usage",
+    "promptSv": "Vad gör Yuki när hon hjälper till att förtöja båten?",
     "options": [
-     "Gå och lägga sig",
-     "Dricka mycket kaffe",
-     "Simma en stund",
-     "Titta på horisonten och äta lite"
+     "Hon kör båten till ön",
+     "Hon gör fast båten vid bryggan med rep",
+     "Hon tittar efter fåglar",
+     "Hon lagar mat på däck"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Titta på horisonten och ät lite, säger Per.",
-    "explanationJa": "{水平線|すいへいせん}を{見|み}て、{少|すこ}し{食|た}べるように{言|い}います。"
+    "correctIndex": 1,
+    "explanationSv": "Yuki hjälper till att förtöja båten.",
+    "explanationJa": "ユキはロープでボートを{桟橋|さんばし}につなぐ{手伝|てつだ}いをします。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför gäller promillegränsen 0,2 för Pers båt?",
     "options": [
      "Den är elva meter lång",
@@ -136,19 +138,19 @@
    {
     "text": "Promillegränsen för sjöfylleri är 0,2 promille, samma som för rattfylleri. Den gäller för den som för en båt som kan köra minst 15 knop eller har ett skrov som är minst 10 meter långt.",
     "source": "Transportstyrelsen: Var nykter på sjön; Polisen: Rattfylleri och sjöfylleri",
-    "checked": "2026-11-29",
+    "checked": "2026-12-17",
     "recheck": "årligen"
    },
    {
     "text": "Alla ombord ska ha en flytväst i rätt storlek.",
     "source": "Transportstyrelsen: Använd flytväst",
-    "checked": "2026-11-29",
+    "checked": "2026-12-17",
     "recheck": "årligen"
    },
    {
     "text": "De internationella sjövägsreglerna gäller i svenska vatten. Enligt dem ska ett maskindrivet fartyg som huvudregel hålla undan för ett segelfartyg, men det finns undantag.",
     "source": "Transportstyrelsen: Sjösäkerhet för fritidsbåtsförare; Internationella sjövägsreglerna (COLREG), regel 18",
-    "checked": "2026-11-29",
+    "checked": "2026-12-17",
     "recheck": "årligen"
    }
   ]
