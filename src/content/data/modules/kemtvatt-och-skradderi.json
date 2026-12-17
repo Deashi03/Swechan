@@ -1,18 +1,21 @@
 {
  "id": "m.kemtvatt-och-skradderi",
  "contentVersion": 4,
- "updatedAt": "2026-12-02",
+ "updatedAt": "2026-12-17",
  "titleSv": "Kemtvätt och skrädderi",
- "titleJa": "クリーニングと{洋服|ようふく}{直|なお}し",
- "descriptionSv": "Lär dig lämna kläder på kemtvätt och be en skräddare ändra eller laga dem.",
- "descriptionJa": "{服|ふく}をクリーニングに{出|だ}したり、{仕立|した}て{屋|や}に{直|なお}しや{修理|しゅうり}を{頼|たの}んだりする{方法|ほうほう}を{学|まな}びます。",
+ "titleJa": "クリーニング{店|てん}と{洋服|ようふく}{直|なお}し",
+ "descriptionSv": "Lär dig lämna in kläder på ett tvätteri och förklara för en skräddare hur ett plagg ska ändras.",
+ "descriptionJa": "クリーニング{店|てん}に{服|ふく}を{預|あず}けたり、{仕立|した}て{屋|や}にどう{直|なお}してほしいか{説明|せつめい}したりできるようになります。",
  "categoryId": "R01-A05-T06",
  "tags": [
-  "tjänster",
-  "kläder"
+  "vardag",
+  "kläder",
+  "service"
  ],
- "level": "A2",
- "prerequisites": [],
+ "level": "B1",
+ "prerequisites": [
+  "m.oppettider-och-kundservice"
+ ],
  "related": [],
  "recommendedOrder": 500.70349999999996,
  "words": [
@@ -58,88 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Före bröllopet",
+  "titleSv": "Två butiker i samma hus",
   "paragraphs": [
-   "Erik ska på bröllop. Hans kostym har en fläck, så han tar den till kemtvätten. Fläckbehandling kostar extra. Han lämnar också fem skjortor till skjorttvätt.",
-   "Han får en inlämningslapp. ”Kostymen är klar på torsdag. Glöm inte lappen”, säger personalen. Täcket lämnar Aiko på ett tvätteri.",
-   "Bredvid kemtvätten ligger ett skrädderi. På skylten står det: ”Ändringssömnad”. Erik vill korta byxorna, och skräddaren mäter hans ben.",
-   "Aikos klänning är lite för stor. Skräddaren ska sy in den. Farmor har en gammal klänning som hon vill sy om till en kjol.",
-   "Leos jacka har en trasig dragkedja. ”Är den lagningsbar?” frågar Aiko. ”Ja, vi kan byta dragkedja för 300 kronor.”",
-   "Brudgummen har en måttsydd kostym. Han har varit på provning tre gånger."
+   "Johan har fått ett nytt jobb på ett kontor. Han behöver se fin ut, men han har inte tid att stryka skjortor varje kväll. I huset där han bor finns ett tvätteri och ett skrädderi bredvid varandra.",
+   "På måndag lämnar han fem skjortor till skjorttvätt. En av dem har en fläck av rödvin. – Vi kan göra en fläckbehandling, säger kvinnan i kassan. Det kostar lite extra. Johan får en inlämningslapp och ska hämta skjortorna på torsdag.",
+   "Sedan går han in i skrädderiet. På skylten i fönstret står det ”Ändringssömnad – snabbt och billigt”. Han har med sig ett par byxor som är för långa och en kavaj som är för stor.",
+   "Skräddaren heter Omar. Han mäter benen och kavajen. – Jag kan korta byxorna och sy in kavajen lite i midjan, säger han. Det tar en vecka.",
+   "Johan visar också en gammal kostym som han fick av sin pappa. – Kan du sy om den så att den passar mig? Omar tittar på den länge. – Ja, men det blir ett stort jobb, säger han."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför tar Erik kostymen till kemtvätten?",
+    "focus": "detail",
+    "promptSv": "Varför lämnar Johan skjortorna till tvätteriet?",
     "options": [
-     "Den har en fläck",
-     "Den är för stor",
-     "Den är trasig",
-     "Den är ny"
+     "Han har ingen tvättmaskin.",
+     "De är för stora.",
+     "Han har inte tid att stryka dem.",
+     "De är nya."
     ],
-    "correctIndex": 0,
-    "explanationSv": "Hans kostym har en fläck, så han tar den till kemtvätten.",
-    "explanationJa": "しみがあるからです。"
+    "correctIndex": 2,
+    "explanationSv": "Han behöver se fin ut, men han har inte tid att stryka skjortor varje kväll.",
+    "explanationJa": "{毎晩|まいばん}ワイシャツにアイロンをかける{時間|じかん}がないからです。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "När är kostymen klar?",
+    "focus": "usage",
+    "promptSv": "Vad ska Johan göra med inlämningslappen?",
     "options": [
-     "På fredag",
-     "I morgon",
-     "Om en vecka",
-     "På torsdag"
+     "Sätta den på skjortan",
+     "Slänga den direkt",
+     "Visa den när han hämtar skjortorna",
+     "Ge den till skräddaren"
     ],
-    "correctIndex": 3,
-    "explanationSv": "”Kostymen är klar på torsdag.”",
-    "explanationJa": "{木曜日|もくようび}です。"
-   },
-   {
-    "kind": "choice",
-    "id": "q3",
-    "focus": "detail",
-    "promptSv": "Vad vill Erik göra med byxorna?",
-    "options": [
-     "Korta dem",
-     "Sy in dem",
-     "Byta dragkedja",
-     "Tvätta dem"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Erik vill korta byxorna.",
-    "explanationJa": "{裾|すそ}を{詰|つ}めたいです。"
+    "correctIndex": 2,
+    "explanationSv": "Johan får en inlämningslapp och ska hämta skjortorna på torsdag.",
+    "explanationJa": "{預|あず}かり{証|しょう}は、{品物|しなもの}を{受|う}け{取|と}るときに{見|み}せるものです。"
    },
    {
     "kind": "truefalse",
-    "id": "q4",
+    "id": "q3",
     "focus": "detail",
-    "statementSv": "Leos jacka går inte att laga.",
+    "statementSv": "Fläckbehandlingen ingår i priset för skjorttvätten.",
     "correct": false,
-    "explanationSv": "”Ja, vi kan byta dragkedja för 300 kronor.”",
-    "explanationJa": "{直|なお}せます。"
+    "explanationSv": "Det kostar lite extra.",
+    "explanationJa": "しみ{抜|ぬ}きには{追加|ついか}{料金|りょうきん}がかかります。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att korta byxorna?",
+    "options": [
+     "Göra dem smalare",
+     "Göra dem längre",
+     "Göra dem kortare",
+     "Tvätta dem"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "– Jag kan korta byxorna och sy in kavajen lite i midjan, säger han.",
+    "explanationJa": "「korta」は{短|みじか}くするという{意味|いみ}です。{細|ほそ}くするのは「sy in」です。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Brudgummens kostym är sydd efter hans mått.",
+    "statementSv": "Det är mer arbete att sy om kostymen än att korta byxorna.",
     "correct": true,
-    "explanationSv": "Brudgummen har en måttsydd kostym.",
-    "explanationJa": "オーダーメイドです。"
+    "explanationSv": "– Ja, men det blir ett stort jobb, säger han.",
+    "explanationJa": "スーツを{仕立|した}て{直|なお}すのは{大|おお}きな{仕事|しごと}だと{言|い}っています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om kemtvätt och skrädderi: vad ni lämnar till kemtvätt, om ni lagar kläder och om ni har något måttsytt.",
+  "scenarioSv": "Ni pratar om att lämna kläder till tvätteri och skrädderi.",
   "discussionPoints": [
-   "Vad lämnar du till kemtvätt?",
-   "Har du kortat byxor eller bytt dragkedja hos en skräddare?",
-   "Lagar du kläder själv eller köper du nytt?",
-   "Är det vanligt med kemtvätt i Japan?"
+   "Har du lämnat kläder till ett tvätteri någon gång? Vad var det?",
+   "Vad gör du när ett par byxor är för långa?",
+   "Skulle du låta sy om ett gammalt plagg?",
+   "Är det vanligt att lämna skjortor till tvätt i Japan?"
   ]
  },
  "standard": 2
