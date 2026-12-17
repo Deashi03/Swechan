@@ -1,0 +1,148 @@
+{
+ "id": "m.paket-och-retur",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Paket och retur",
+ "titleJa": "{荷物|にもつ}と{返品|へんぴん}",
+ "descriptionSv": "Lär dig följa ett paket, förstå meddelanden om leveransen och skicka tillbaka en vara.",
+ "descriptionJa": "{荷物|にもつ}の{配送|はいそう}{状況|じょうきょう}を{確認|かくにん}し、{配達|はいたつ}のお{知|し}らせを{理解|りかい}して、{商品|しょうひん}を{返品|へんぴん}できるようになります。",
+ "categoryId": "R01-A05-T05",
+ "tags": [
+  "vardag",
+  "post",
+  "handla"
+ ],
+ "level": "B1",
+ "prerequisites": [
+  "m.kvitton-och-fakturor"
+ ],
+ "related": [],
+ "recommendedOrder": 500.709,
+ "words": [
+  {
+   "senseId": "s.ute-för-leverans.1",
+   "active": true
+  },
+  {
+   "senseId": "s.beräknad.1",
+   "active": true
+  },
+  {
+   "senseId": "s.avisera.1",
+   "active": true
+  },
+  {
+   "senseId": "s.avisering.1",
+   "active": true
+  },
+  {
+   "senseId": "s.levererad.1",
+   "active": true
+  },
+  {
+   "senseId": "s.fri-retur.1",
+   "active": true
+  },
+  {
+   "senseId": "s.originalförpackning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.oanvänd.1",
+   "active": true
+  },
+  {
+   "senseId": "s.nyskick.1",
+   "active": true
+  },
+  {
+   "senseId": "s.mjukt-vatten.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Kaffemaskinen",
+  "paragraphs": [
+   "Lisa bor i Göteborg och har beställt en ny kaffemaskin på nätet. I appen står det ”Beräknad leverans: torsdag”. Hon är glad, för hon har saknat riktigt kaffe hela veckan.",
+   "På torsdag morgon får hon ett sms: ”Ditt paket är ute för leverans.” Hon stannar hemma hela dagen, men ingen kommer. På kvällen kommer en avisering i stället: paketet ligger i en butik nära hennes hus. Företaget brukar avisera med sms, så hon har koden i mobilen.",
+   "Hon hämtar paketet, och i appen står det nu ”Levererad”. Hemma öppnar hon kartongen. Maskinen är fin, men den är mycket större än hon trodde. Den får inte plats under skåpen i köket.",
+   "I boken till maskinen läser hon att man inte behöver ta bort kalk så ofta om man har mjukt vatten. – Det har vi här, tänker Lisa. Men det hjälper inte när maskinen inte får plats.",
+   "Butiken har fri retur, så Lisa bestämmer sig för att skicka tillbaka maskinen. Den är oanvänd och i nyskick. Hon lägger den i originalförpackningen igen, skriver ut en etikett och lämnar paketet i samma butik. Sedan beställer hon en mindre modell."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "usage",
+    "promptSv": "Vad betyder ”Beräknad leverans: torsdag”?",
+    "options": [
+     "Paketet kommer troligen på torsdag.",
+     "Paketet kom på torsdag.",
+     "Paketet måste hämtas på torsdag.",
+     "Paketet skickas tillbaka på torsdag."
+    ],
+    "correctIndex": 0,
+    "explanationSv": "I appen står det ”Beräknad leverans: torsdag”.",
+    "explanationJa": "「beräknad」は{予定|よてい}・{見込|みこ}みという{意味|いみ}なので、{木曜日|もくようび}に{届|とど}く{予定|よてい}です。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Paketet kommer hem till Lisa på torsdag.",
+    "correct": false,
+    "explanationSv": "På kvällen kommer en avisering i stället: paketet ligger i en butik nära hennes hus.",
+    "explanationJa": "{家|いえ}には{届|とど}かず、{近|ちか}くの{店|みせ}で{受|う}け{取|と}る{通知|つうち}が{来|き}ました。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "detail",
+    "promptSv": "Vad är problemet med maskinen?",
+    "options": [
+     "Den är trasig.",
+     "Den gör dåligt kaffe.",
+     "Den har fel färg.",
+     "Den är för stor för köket."
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Den får inte plats under skåpen i köket.",
+    "explanationJa": "マシンが{大|おお}きすぎて、{台所|だいどころ}の{棚|たな}の{下|した}に{入|はい}りません。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
+    "focus": "inference",
+    "statementSv": "Lisa behöver inte betala för att skicka tillbaka maskinen.",
+    "correct": true,
+    "explanationSv": "Butiken har fri retur, så Lisa bestämmer sig för att skicka tillbaka maskinen.",
+    "explanationJa": "{返品|へんぴん}{無料|むりょう}なので、{送|おく}り{返|かえ}すのにお{金|かね}はかかりません。"
+   },
+   {
+    "kind": "choice",
+    "id": "q5",
+    "focus": "inference",
+    "promptSv": "Varför kan Lisa skicka tillbaka maskinen utan problem?",
+    "options": [
+     "Den är billig.",
+     "Den är oanvänd och ligger i originalförpackningen.",
+     "Hon har köpt den i en butik.",
+     "Hon har mjukt vatten."
+    ],
+    "correctIndex": 1,
+    "explanationSv": "Den är oanvänd och i nyskick.",
+    "explanationJa": "{未使用|みしよう}で{新品|しんぴん}{同様|どうよう}、{元|もと}の{箱|はこ}に{入|い}っているので、{問題|もんだい}なく{返品|へんぴん}できます。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om att beställa på nätet och skicka tillbaka varor.",
+  "discussionPoints": [
+   "Hur ofta beställer du saker på nätet?",
+   "Vill du helst få paketet hem eller hämta det själv?",
+   "Har du skickat tillbaka något? Varför?",
+   "Hur fungerar paket och retur i Japan?"
+  ]
+ },
+ "standard": 2
+}
