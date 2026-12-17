@@ -1,4 +1,4 @@
-## Osläppt – 2026-12-17: Startsidan som en rak Vardagssvenska-stig (etapp 11c, del 3)
+## 1.15 – 2026-12-17: Startsidan som en rak Vardagssvenska-stig (etapp 11c, del 3)
 
 Produktägarens modell från 16 december (`docs/TRACKS_PLAN_ETAPP11.md`, avsnitt 7): en stig för vardagssvenskan, och ett knapptryck på Universitetssvenska ger stigarna att välja mellan.
 

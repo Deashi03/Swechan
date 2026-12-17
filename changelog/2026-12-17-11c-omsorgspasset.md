@@ -1,4 +1,4 @@
-## Osläppt – 2026-12-17: omsorgspasset för stigarna i fokus (etapp 11c, del 2)
+## 1.15 – 2026-12-17: omsorgspasset för stigarna i fokus (etapp 11c, del 2)
 
 `docs/TRACKS_PLAN_ETAPP11.md` avsnitt 4.2. Med en stig i fokus kommer universitetsmodulerna tidigare än texterna räknade med. 140 texter krävde då fler ogjorda moduler före sig än kursens gräns (Grundkurs 2, Fortsättning 4). Nu gör ingen det.
 

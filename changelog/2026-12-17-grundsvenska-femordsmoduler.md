@@ -1,4 +1,4 @@
-## Osläppt – 2026-12-17: Grundsvenska i femordsmoduler (etapp 11c, del 1)
+## 1.15 – 2026-12-17: Grundsvenska i femordsmoduler (etapp 11c, del 1)
 
 Produktägarens beslut 16–17 december (`docs/TRACKS_PLAN_ETAPP11.md` avsnitt 3): orden i Studiesvenska är svårare att använda, så modulerna blir mindre, med fler repetitioner och exempel. Stigen heter nu **Grundsvenska**. Den är kortare än de andra och tar slut när orden är inlärda.
 
