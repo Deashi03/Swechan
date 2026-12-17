@@ -278,10 +278,8 @@ Kontrollerat ordförråd med automatisk kontroll, inlärningskedjor med två gru
 ## v1.14 – Universitetsstigar med fokus, 11a och 11b (klar)
 - `docs/TRACKS_PLAN_ETAPP11.md` avsnitt 1, 2, 4.1, 5, 6, 7 (utom startsidan) och 8: stigarna STEM, Humaniora, Samhälle och Studiesvenska, fokus som ger två av tre universitetsdagar, fri studie som inte flyttar turen, kurser och pokaler per stig, "Utanför ordningen" och "Rekommenderad före denna", Dexie-version 6.
 
-## Nästa: etapp 11c, innehållet (`docs/TRACKS_PLAN_ETAPP11.md` avsnitt 3 och 4.2)
-- Studiesvenska skuren i femordsmoduler (cirka 56) med fler exempel och repetitioner, och regler och kontrakt för femordsmoduler.
-- Omsorgspasset: 140 texter över gränsen (`quality/backlog/forhandsord-fokus.json`), Grundkursen först och den stig Urara väljer först.
-- Startsidan som en rak Vardagssvenska-stig (avsnitt 7), om produktägaren vill det före innehållet.
+## v1.15 – Etapp 11c, innehållet och startsidan (klar)
+- `docs/TRACKS_PLAN_ETAPP11.md` avsnitt 3, 4.2 och 7: Grundsvenska i 56 femordsmoduler med fler exempel och två övningsomgångar, omsorgspasset (0 texter över gränsen i fokusstigarna) och startsidan som en rak Vardagssvenska-stig.
 
 ## Senare: repetitionsmotorn, resten (hette tidigare 1.6, 1.5 och 1.4)
 - Repetitionsbördan: minnesmål och längre intervall (produktägaren 12 december: skjuts till en senare uppdatering).
