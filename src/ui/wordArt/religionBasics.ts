@@ -268,7 +268,7 @@ export const RELIGION_BASICS_MOTIFS: Record<string, Svg> = {
   'relb.meditation': all(ground, sitter(60, 110, 1.15, C.mint), ellipse(60, 66, 44, 52, 'none', '#b8dccb', 2), sparkle(20, 30, 3, '#7fb2a0'), sparkle(100, 30, 3, '#7fb2a0')),
   'relb.lotusställning': all(ground, sitter(60, 110, 1.3, '#7aa0c4', { feet: true }), ring(60, 100, 30), lotus(102, 30, 1.2)),
   'relb.inre-frid': all(greyed(cloud(20, 24, 1.2, C.grey), cloud(100, 26, 1.2, C.grey), path('M10 40 L16 48 L12 48 L18 58', 'none', C.ink, 1.6), path('M104 44 L110 52 L106 52 L112 62', 'none', C.ink, 1.6)),
-    ellipse(60, 70, 34, 40, '#e6f3ee', '#9ccfb8', 2), sitter(60, 104, 0.95, C.mint), ground),
+    moving('relb-inre-frid', '0%,100%{opacity:1}50%{opacity:.5}', { dur: 4 }, ellipse(60, 70, 34, 40, '#e6f3ee', '#9ccfb8', 2)), sitter(60, 104, 0.95, C.mint), ground),
   // ── Tempel och helgedomar ────────────────────────────────────────
   'relb.helgedom': all(ground, tree(14, 112, 1.2), tree(106, 112, 1.2), torii(34, 112, 1.1), shrine(80, 112, 1.3), line('M44 112 L66 112', '#c9b98a', 4)),
   'relb.gudshus': all(ground, domeHouse(44, 112, 1.2), dashBox(14, 50, 64, 62), ...[0, 1].map((i) => fig(92 + i * 14, [C.orange, C.green][i]!, 'smile', { h: 0.5 })), arrow(86, 96, 62, 104, HL, 2)),

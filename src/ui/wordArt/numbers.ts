@@ -6,7 +6,7 @@
  * close words (ental/tiotal/hundratal/tusental, faktor/produkt, udda/jämn, överstiga/understiga …)
  * share one layout where only the highlighted part differs.
  */
-import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, sparkle, star, waIn, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, sparkle, star, waIn, waBob, type Svg } from './kit';
 import { HL, T, arm, bubble, thought } from './people';
 import { P, greyed } from './blindFix';
 
@@ -173,9 +173,9 @@ export const NUMBER_MOTIFS: Record<string, Svg> = {
   /** två och två: six small children walk in three pairs, holding hands, along a path. */
   'tal.två-och-två': all(bg('#e6f2dc'), line('M4 104 L116 104', C.grey2, 8), ...[[22, C.orange, C.sky], [58, C.green, C.pink], [94, C.purple, C.yellow]].map(([x, a, b]) => all(at(x as number - 8, 70, 1.2, path('M-6 20 C-6 8 6 8 6 20 Z', a as string, C.ink, 1), circle(0, 2, 5, C.skin, C.ink, 1.1), path('M-5 0 C-5 -5 5 -5 5 0 C3 -2 -3 -2 -5 0 Z', C.hair, null), line('M-3 20 L-3 28 M3 20 L3 28', C.ink, 1.6)), at(x as number + 8, 70, 1.2, path('M-6 20 C-6 8 6 8 6 20 Z', b as string, C.ink, 1), circle(0, 2, 5, C.skin, C.ink, 1.1), path('M-5 0 C-5 -5 5 -5 5 0 C3 -2 -3 -2 -5 0 Z', C.hair, null), line('M-3 20 L-3 28 M3 20 L3 28', C.ink, 1.6)), line(`M${x as number - 2} 88 L${x as number + 2} 88`, C.skin, 3), rect(x as number - 17, 64, 34, 44, 'none', 6, HL, 1.4))), num(60, 26, '2 + 2 + 2', 12, HL)),
   /** bli över: seven buns; three plates hold two each and the seventh bun lies alone outside, ringed. */
-  'tal.bli-över': all(bg('#f6efe4'), rect(6, 70, 108, 6, C.tan, 2, C.ink, 1.4), ...[22, 52, 82].map((x) => all(plate(x, 62), bun(x - 5, 58), bun(x + 5, 58))), bun(106, 50), ring(106, 50, 10), arrow(104, 30, 106, 40, HL, 2.2), num(98, 24, '1', 14, HL), num(52, 30, '7 : 2', 14, C.dark)),
+  'tal.bli-över': all(bg('#f6efe4'), rect(6, 70, 108, 6, C.tan, 2, C.ink, 1.4), ...[22, 52, 82].map((x) => all(plate(x, 62), bun(x - 5, 58), bun(x + 5, 58))), waBob('tal-bli-over', 3, bun(106, 50), ring(106, 50, 10)), arrow(104, 30, 106, 40, HL, 2.2), num(98, 24, '1', 14, HL), num(52, 30, '7 : 2', 14, C.dark)),
   /** gå jämnt upp: six buns on three plates, two each, and nothing left over; a check mark. */
-  'tal.gå-jämnt-upp': all(bg('#f6efe4'), rect(6, 70, 108, 6, C.tan, 2, C.ink, 1.4), ...[22, 52, 82].map((x) => all(plate(x, 62), bun(x - 5, 58), bun(x + 5, 58))), circle(106, 54, 9, 'none', C.grey, 1.2, ), num(106, 58, '0', 11, C.grey), check(104, 30, 1.2), num(52, 30, '6 : 2', 14, C.dark)),
+  'tal.gå-jämnt-upp': all(bg('#f6efe4'), rect(6, 70, 108, 6, C.tan, 2, C.ink, 1.4), ...[22, 52, 82].map((x) => all(plate(x, 62), waIn(`tal-ga-jamnt-upp-${x}`, Math.round((52 - x) * 0.4), -14, bun(x - 5, 58), bun(x + 5, 58)))), circle(106, 54, 9, 'none', C.grey, 1.2, ), num(106, 58, '0', 11, C.grey), check(104, 30, 1.2), num(52, 30, '6 : 2', 14, C.dark)),
   /** delbar: a big 12; a list of checks shows that 12 can be divided by 2, 3, 4 and 6; the 5 row is grey with a cross. */
   'tal.delbar.2': all(bg(), circle(26, 58, 20, MARK, HL, 2.6), num(26, 66, '12', 20, HL), ...[2, 3, 4, 6].map((d, i) => all(num(70, 24 + i * 18, `: ${d}`, 13), check(98, 20 + i * 18, 0.8))), greyed(num(70, 98, ': 5', 13)), cross(98, 94, 0.7), line('M50 58 L56 58', HL, 2), line('M56 18 L56 102', C.grey2, 1)),
   /** multipel: hops of 3 along a number line 0…12 land on 3, 6, 9 and 12, which are highlighted. */

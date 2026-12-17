@@ -308,7 +308,7 @@ export const URBAN_PLANNING_MOTIFS: Record<string, Svg> = {
     rect(70, 60, 42, 30, C.white, 1, C.ink, 1.4), rect(68, 56, 46, 5, '#5a5f6a', 1, C.ink, 1), rect(76, 64, 14, 22, '#e6eaee', 1, C.ink, 1), circle(83, 75, 4, '#bfe3f5', C.ink, 0.8), rect(94, 64, 14, 10, '#d9a066', 1, C.ink, 1), sparkle(100, 44, 5),
     coin(88, 102, 5), upArrow(100, 108, 94, C.accent), coin(76, 102, 5)),
   'splan.renoveringsvräkning': all(rect(4, 8, 112, 104, '#e8f4fb', 0, null), ground, rect(54, 20, 56, 92, '#f6d99a', 0, C.ink, 1.6), ...[64, 82, 100].flatMap((x) => [34, 58, 82].map((y) => win(x, y, 8, 10))), sparkle(46, 24, 4),
-    coinStack(86, 110, 3), upArrow(100, 108, 90, RED), fig(28, C.grey, 'frown', { h: 0.82 }), reach(28, 0.82, -1, 14, 86), rect(8, 86, 12, 14, C.brown, 2, C.ink, 1.2), arrow(40, 104, 10, 104, C.grey, 2)),
+    coinStack(86, 110, 3), upArrow(100, 108, 90, RED), waIn('splan-renoveringsvrakning', 14, 0, fig(28, C.grey, 'frown', { h: 0.82 }), reach(28, 0.82, -1, 14, 86), rect(8, 86, 12, 14, C.brown, 2, C.ink, 1.2)), arrow(40, 104, 10, 104, C.grey, 2)),
   'splan.gentrifiering': all(rect(4, 8, 112, 104, '#e8f4fb', 0, null), ground, greyed(rect(6, 40, 50, 72, '#ccc', 0, C.ink, 1.2), rect(12, 84, 18, 18, '#aaa', 0, null), worn(40, 56)), arrow(58, 76, 64, 76, C.accent, 2.4),
     rect(64, 40, 50, 72, '#f6d99a', 0, C.ink, 1.4), shopFront(68, 92, 42, C.green), win(76, 56, 8, 10), win(100, 56, 8, 10), coffee(110, 32), coinStack(98, 34, 3),
     fig(30, C.grey, 'frown', { h: 0.5 }), fig(84, C.purple, 'smile', { h: 0.5, hairStyle: 'long' })),
