@@ -1,0 +1,156 @@
+{
+ "id": "m.vardbesok-och-hudbesvar",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Vårdbesök och hudbesvär",
+ "titleJa": "{受診|じゅしん}と{肌|はだ}のトラブル",
+ "descriptionSv": "Lär dig berätta om vanliga besvär som åksjuka och problem med huden, och förstå vart man vänder sig när vårdcentralen är stängd.",
+ "descriptionJa": "{乗|の}り{物酔|ものよ}いや{肌|はだ}のトラブルなどよくある{不調|ふちょう}について{話|はな}し、{診療所|しんりょうじょ}が{閉|し}まっているときにどこへ{行|い}けばよいかが{分|わ}かるようになります。",
+ "categoryId": "R02-A02-T02",
+ "tags": [
+  "vardag",
+  "hälsa",
+  "vården"
+ ],
+ "level": "B2",
+ "prerequisites": [
+  "m.halsoundersokningar"
+ ],
+ "related": [],
+ "recommendedOrder": 800.7082,
+ "words": [
+  {
+   "senseId": "s.omtöcknad.1",
+   "active": true
+  },
+  {
+   "senseId": "s.åksjuka.1",
+   "active": true
+  },
+  {
+   "senseId": "s.fjälla.1",
+   "active": true
+  },
+  {
+   "senseId": "s.eksem.1",
+   "active": true
+  },
+  {
+   "senseId": "s.akne.1",
+   "active": true
+  },
+  {
+   "senseId": "s.förnyad-bedömning.1",
+   "active": true
+  },
+  {
+   "senseId": "s.patientlag.1",
+   "active": true
+  },
+  {
+   "senseId": "s.akuten.1",
+   "active": true
+  },
+  {
+   "senseId": "s.jourcentral.1",
+   "active": true
+  },
+  {
+   "senseId": "s.halvsidig.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "En helg med vården",
+  "paragraphs": [
+   "Familjen Andersson åkte till fjällen över helgen. På vägen dit fick sonen Oskar åksjuka i bilen, och de måste stanna två gånger. Ingen var glad när de kom fram.",
+   "På lördagen fick dottern Ida, sexton år, ont i huvudet. Hon har akne och har börjat med en ny medicin mot finnarna. Huden i ansiktet har blivit torr och fjällar. Dessutom känner hon sig omtöcknad. – Är det medicinen? frågar hon.",
+   "Pappa Per har eksem på händerna, och det har blivit värre i den kalla luften. Han ringer 1177. Sjuksköterskan säger att de kan åka till en jourcentral i närheten, eftersom den vanliga vårdcentralen är stängd på helgen. Det är inte så allvarligt att de behöver åka till akuten.",
+   "På jourcentralen tittar läkaren på Ida och säger att hon ska sluta med medicinen några dagar. Hon förklarar också vad man ska göra vid farligare symtom. – Om någon får en halvsidig domning i ansiktet eller armen ska man ringa 112 direkt, säger hon.",
+   "Ida undrar om hon kan få träffa en annan läkare om hon inte håller med. – Ja, säger läkaren. Enligt patientlagen kan du ibland få en förnyad bedömning av en annan läkare. Men jag tror att du blir bra snart."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Varför fick familjen stanna på vägen?",
+    "options": [
+     "Oskar hade åksjuka.",
+     "Bilen gick sönder.",
+     "Ida hade ont i huvudet.",
+     "Per var trött."
+    ],
+    "correctIndex": 0,
+    "explanationSv": "På vägen dit fick sonen Oskar åksjuka i bilen, och de måste stanna två gånger.",
+    "explanationJa": "オスカルが{車酔|くるまよ}いをしたので、2{回|かい}{止|と}まりました。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att Ida känner sig omtöcknad?",
+    "options": [
+     "Hon har ont i magen.",
+     "Hon är mycket glad.",
+     "Hon är hungrig.",
+     "Hon kan inte tänka riktigt klart."
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Dessutom känner hon sig omtöcknad.",
+    "explanationJa": "「omtöcknad」は、{頭|あたま}がぼうっとしてはっきり{考|かんが}えられないことです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Familjen åker till akuten.",
+    "correct": false,
+    "explanationSv": "Det är inte så allvarligt att de behöver åka till akuten.",
+    "explanationJa": "{救急|きゅうきゅう}ではなく、{夜間|やかん}・{休日診療所|きゅうじつしんりょうじょ}に{行|い}きます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "detail",
+    "promptSv": "När ska man enligt läkaren ringa 112 direkt?",
+    "options": [
+     "Vid halvsidig domning i ansiktet eller armen",
+     "Vid åksjuka",
+     "Vid akne",
+     "Vid torr hud"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "– Om någon får en halvsidig domning i ansiktet eller armen ska man ringa 112 direkt, säger hon.",
+    "explanationJa": "{顔|かお}や{腕|うで}の{片側|かたがわ}にしびれが{出|で}たら、すぐに112に{電話|でんわ}します。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "inference",
+    "statementSv": "Ida har rätt att ibland be om en annan läkares bedömning.",
+    "correct": true,
+    "explanationSv": "Enligt patientlagen kan du ibland få en förnyad bedömning av en annan läkare.",
+    "explanationJa": "{患者法|かんじゃほう}により、セカンドオピニオンを{受|う}けられることがあります。"
+   }
+  ],
+  "factSources": [
+   {
+    "text": "Enligt patientlagen kan man i vissa fall få en förnyad medicinsk bedömning.",
+    "source": "Patientlag (2014:821) och 1177",
+    "checked": "2026-12-17",
+    "recheck": "årligen"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om att söka vård när den vanliga vårdcentralen är stängd.",
+  "discussionPoints": [
+   "Vart vänder du dig om du blir sjuk en helg?",
+   "Har du någon gång haft åksjuka? Vad hjälper?",
+   "När tycker du att man ska åka till akuten?",
+   "Skulle du vilja ha en förnyad bedömning om du inte höll med läkaren? Varför?"
+  ]
+ },
+ "standard": 2
+}
