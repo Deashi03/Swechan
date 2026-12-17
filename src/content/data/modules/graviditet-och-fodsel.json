@@ -1,8 +1,7 @@
 {
- "standard": 2,
  "id": "m.graviditet-och-fodsel",
  "contentVersion": 5,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-17",
  "titleSv": "Graviditet och födsel",
  "titleJa": "{妊娠|にんしん}と{出産|しゅっさん}",
  "descriptionSv": "Lär dig prata om en graviditet, om besöken hos barnmorskan och om vad som händer när ett barn föds.",
@@ -14,7 +13,9 @@
   "barn"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.slakt-som-haller-ihop"
+ ],
  "related": [],
  "recommendedOrder": 1000.6078,
  "words": [
@@ -96,7 +97,7 @@
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
+    "focus": "inference",
     "promptSv": "Varför åkte de till sjukhuset mitt i natten?",
     "options": [
      "Karin hade ont i huvudet",
@@ -105,8 +106,8 @@
      "Kenji mådde illa"
     ],
     "correctIndex": 1,
-    "explanationSv": "Värkarna började mitt i natten … – Jag tror att vattnet går!",
-    "explanationJa": "{陣痛|じんつう}が{始|はじ}まり、{破水|はすい}したからです。"
+    "explanationSv": "Värkarna började mitt i natten.",
+    "explanationJa": "{夜中|よなか}に{陣痛|じんつう}が{始|はじ}まり、{破水|はすい}もしたので、すぐ{病院|びょういん}へ{行|い}きました。"
    },
    {
     "kind": "choice",
@@ -132,26 +133,6 @@
     "explanationSv": "Läkaren hade pratat om kejsarsnitt, men det behövdes inte.",
     "explanationJa": "{帝王切開|ていおうせっかい}の{話|はなし}は{出|で}ましたが、{必要|ひつよう}ありませんでした。"
    }
-  ],
-  "factSources": [
-   {
-    "text": "Besöken hos mödrahälsovården under graviditeten kostar inget.",
-    "source": "1177, ”Mödrahälsovård – kontroller under graviditeten”",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Lustgas är den vanligaste smärtlindringen vid förlossning i Sverige.",
-    "source": "1177, ”Smärtlindring vid förlossning”; Socialstyrelsen, Medicinska födelseregistret",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Knappt vart femte barn i Sverige föds med kejsarsnitt, omkring 18 procent.",
-    "source": "Socialstyrelsen, Medicinska födelseregistret (statistik om graviditeter, förlossningar och nyfödda)",
-    "checked": "2026-12-03",
-    "recheck": "årligen"
-   }
   ]
  },
  "conversation": {
@@ -162,5 +143,6 @@
    "Ska partnern vara med på förlossningen, tycker du?",
    "Vad gör man med navelsträngen i ditt land?"
   ]
- }
+ },
+ "standard": 2
 }
