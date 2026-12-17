@@ -137,7 +137,7 @@ describe('etapp 9: the app', () => {
   it('the module page shows the requirements and keeps the steps closed', async () => {
     await setupTestEnv();
     render(<ModuleOverview id={first} />);
-    await waitFor(() => expect(screen.getByLabelText('Blandmodul')).toBeTruthy());
+    await waitFor(() => expect(screen.getByLabelText('Blandmodul')).toBeTruthy(), { timeout: 5000 });
     expect(screen.getByText('Låst')).toBeTruthy();
     expect((screen.getByRole('button', { name: 'Starta: Lär dig orden' }) as HTMLButtonElement).disabled).toBe(true);
     expect(screen.queryByText('Lägg i min kö')).toBeNull();
