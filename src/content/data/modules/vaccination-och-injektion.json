@@ -1,20 +1,21 @@
 {
- "standard": 2,
  "id": "m.vaccination-och-injektion",
  "contentVersion": 3,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-17",
  "titleSv": "Vaccination och injektion",
  "titleJa": "{予防接種|よぼうせっしゅ}と{注射|ちゅうしゃ}",
- "descriptionSv": "Lär dig prata om vaccinationer och sprutor, förstå det svenska vaccinationsprogrammet och veta vilka vaccin du kan behöva som vuxen eller inför en resa.",
- "descriptionJa": "{予防接種|よぼうせっしゅ}や{注射|ちゅうしゃ}について{話|はな}し、スウェーデンの{予防接種|よぼうせっしゅ}プログラムを{理解|りかい}し、{大人|おとな}になってからや{旅行|りょこう}の{前|まえ}にどんなワクチンが{必要|ひつよう}かがわかるようになります。",
+ "descriptionSv": "Lär dig prata om vaccin och sprutor, förstå hur barn och vuxna vaccineras i Sverige och berätta om att vara rädd för nålar.",
+ "descriptionJa": "ワクチンや{注射|ちゅうしゃ}について{話|はな}し、スウェーデンで{子|こ}どもや{大人|おとな}がどのように{予防接種|よぼうせっしゅ}を{受|う}けるかを{理解|りかい}し、{針|はり}が{怖|こわ}いことについて{話|はな}せるようになります。",
  "categoryId": "R02-A02-T04",
  "tags": [
   "hälsa",
-  "läkemedel",
-  "vaccin"
+  "vaccin",
+  "vård"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.olyckor-sar-och-livraddning"
+ ],
  "related": [],
  "recommendedOrder": 800.6264,
  "words": [
@@ -60,108 +61,88 @@
   }
  ],
  "reading": {
-  "titleSv": "Dags för vaccin",
+  "titleSv": "Hiroshi och sprutorna",
   "paragraphs": [
-   "I åttan får hela klassen en kallelse till vaccination hos skolsköterskan. Det ingår i det svenska vaccinationsprogrammet.",
-   "Leo är spruträdd och vill inte gå. – Det är bara en liten injektion i armen, säger sköterskan. Hon ger en spruta på några sekunder, och Leo märker nästan ingenting.",
-   "Pappa trampade på en spik i trädgården. På vårdcentralen frågar de när han senast fick vaccin mot stelkramp. Det var länge sedan, så han får en påfyllnadsdos.",
-   "Familjen ska åka till sommarstugan i skärgården, där det finns många fästingar. Alla vaccinerar sig mot TBE. Mamma skriver in det i allas vaccinationskort.",
-   "Meis kusin ska resa till Indien och behöver flera resevaccin. Vaccinen har hög skyddseffekt, säger sköterskan.",
-   "Mormor minns pandemin, när det var massvaccination i idrottshallen. Många hoppades att det skulle ge flockimmunitet. Hon berättar också om när hon låg på sjukhus och fick dropp, och om sin granne som injicerar insulin själv varje dag."
+   "Hiroshi är spruträdd. Redan när han ser en nål blir han blek. Men den här våren behöver han flera sprutor.",
+   "Först ska hans dotter Saki få vaccin. Hon är fem år, och enligt det svenska vaccinationsprogrammet är det dags för en ny dos. Hiroshi följer med till barnavårdscentralen. Sjuksköterskan ska ge en spruta i armen. Saki är inte alls lika rädd som pappa. – Det kändes bara lite, säger hon efteråt.",
+   "Sedan är det Hiroshis tur. Familjen har köpt ett sommarhus i Stockholms skärgård, där det finns många fästingar. – Ni bör vaccinera er mot TBE, säger sköterskan. Det behövs tre doser första året. Hiroshi får också en påfyllnadsdos mot stelkramp, eftersom det var länge sedan han fick den.",
+   "Hiroshi sitter stilla och tittar bort. Han tänker på sin kollega som har diabetes och måste injicera insulin flera gånger om dagen. Hon tar en injektion varje dag, så då klarar han en. Vaccinationen tar bara en minut. – Det var inte så farligt, säger han och ler lite.",
+   "På kvällen berättar han för Saki om när han var liten i Japan. Han var sjuk och låg på sjukhuset och fick dropp i flera dagar. – Sedan dess tycker jag inte om nålar, säger han. Saki klappar honom på armen. – Men nu var du modig, pappa."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vem ger vaccinet i skolan?",
+    "promptSv": "Hur reagerar Hiroshi när han ser en nål?",
     "options": [
-     "Läraren",
-     "Skolsköterskan",
-     "En apotekare",
-     "Rektorn"
-    ],
-    "correctIndex": 1,
-    "explanationSv": "… en kallelse till vaccination hos skolsköterskan.",
-    "explanationJa": "{学校|がっこう}の{看護師|かんごし}です。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "detail",
-    "promptSv": "Varför får pappa en påfyllnadsdos?",
-    "options": [
-     "Det var länge sedan han fick vaccin mot stelkramp",
-     "Han ska resa till Indien",
-     "Han är spruträdd",
-     "Han har TBE"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "Det var länge sedan, så han får en påfyllnadsdos.",
-    "explanationJa": "{前回|ぜんかい}の{接種|せっしゅ}からずいぶんたっているからです。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q3",
-    "focus": "detail",
-    "statementSv": "Leo har mycket ont av sprutan.",
-    "correct": false,
-    "explanationSv": "… och Leo märker nästan ingenting.",
-    "explanationJa": "ほとんど{何|なに}も{感|かん}じませんでした。"
-   },
-   {
-    "kind": "choice",
-    "id": "q4",
-    "focus": "detail",
-    "promptSv": "Varför vaccinerar sig familjen mot TBE?",
-    "options": [
-     "De ska resa till Asien",
-     "Skolan kräver det",
-     "Mormor är sjuk",
-     "Det finns många fästingar vid sommarstugan"
+     "Han skrattar.",
+     "Han blir arg.",
+     "Han somnar.",
+     "Han blir blek."
     ],
     "correctIndex": 3,
-    "explanationSv": "… där det finns många fästingar. Alla vaccinerar sig mot TBE.",
-    "explanationJa": "{別荘|べっそう}のあたりにダニが{多|おお}いからです。"
+    "explanationSv": "Redan när han ser en nål blir han blek.",
+    "explanationJa": "{針|はり}を{見|み}ただけで{顔|かお}が{青|あお}ざめます。"
    },
    {
     "kind": "truefalse",
-    "id": "q5",
+    "id": "q2",
+    "focus": "detail",
+    "statementSv": "Saki är mer rädd än sin pappa.",
+    "correct": false,
+    "explanationSv": "Saki är inte alls lika rädd som pappa.",
+    "explanationJa": "サキはお{父|とう}さんほど{怖|こわ}がっていません。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Varför ska familjen vaccinera sig mot TBE?",
+    "options": [
+     "De ska resa till Japan.",
+     "Saki har varit sjuk.",
+     "Det ingår i skolans program.",
+     "De har ett sommarhus där det finns många fästingar."
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Familjen har köpt ett sommarhus i Stockholms skärgård, där det finns många fästingar.",
+    "explanationJa": "{別荘|べっそう}のある{群島|ぐんとう}にはダニが{多|おお}いからです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
     "focus": "inference",
-    "statementSv": "Många vaccinerades samtidigt under pandemin.",
+    "statementSv": "Hiroshis skydd mot stelkramp hade blivit svagt.",
     "correct": true,
-    "explanationSv": "… när det var massvaccination i idrottshallen.",
-    "explanationJa": "{集団予防接種|しゅうだんよぼうせっしゅ}がありました。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Barn i Sverige erbjuds vaccin enligt det allmänna vaccinationsprogrammet inom barnhälsovården och elevhälsan, bland annat en påfyllnadsdos mot difteri, stelkramp och kikhosta i årskurs 8 eller 9.",
-    "source": "Folkhälsomyndigheten: vaccinationsprogram för barn",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "explanationSv": "Hiroshi får också en påfyllnadsdos mot stelkramp, eftersom det var länge sedan han fick den.",
+    "explanationJa": "{前|まえ}の{接種|せっしゅ}からずいぶんたったので、{追加接種|ついかせっしゅ}が{必要|ひつよう}でした。"
    },
    {
-    "text": "Vuxna rekommenderas en påfyllnadsdos mot stelkramp vart tjugonde år.",
-    "source": "Folkhälsomyndigheten: vaccination mot difteri och stelkramp",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Vaccin mot TBE rekommenderas för den som ofta vistas i områden där TBE är vanligt, till exempel delar av Stockholms skärgård.",
-    "source": "1177: TBE; Folkhälsomyndigheten",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "kind": "choice",
+    "id": "q5",
+    "focus": "detail",
+    "promptSv": "Vad hände när Hiroshi var liten?",
+    "options": [
+     "Han flyttade till Sverige.",
+     "Han blev biten av en fästing.",
+     "Han arbetade på ett sjukhus.",
+     "Han fick dropp på sjukhuset i flera dagar."
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Han var sjuk och låg på sjukhuset och fick dropp i flera dagar.",
+    "explanationJa": "{病気|びょうき}で{入院|にゅういん}し、{何日|なんにち}も{点滴|てんてき}を{受|う}けました。"
    }
   ]
  },
  "conversation": {
   "scenarioSv": "Ni pratar om vaccin och sprutor.",
   "discussionPoints": [
-   "Är du spruträdd?",
-   "Vilka vaccin får barn i Japan?",
-   "Har du ett vaccinationskort?",
-   "Varför är flockimmunitet viktigt?"
+   "Är du spruträdd? Vad gör du för att det ska kännas bättre?",
+   "Vilka vaccin har du fått som vuxen?",
+   "Har du vaccinerat dig mot TBE?",
+   "Hur ser vaccinationsprogrammet ut för barn i Japan?"
   ]
- }
+ },
+ "standard": 2
 }

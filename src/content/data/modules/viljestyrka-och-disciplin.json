@@ -1,19 +1,21 @@
 {
- "standard": 2,
  "id": "m.viljestyrka-och-disciplin",
  "contentVersion": 5,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-17",
  "titleSv": "Viljestyrka och disciplin",
- "titleJa": "{意志|いし}の{力|ちから}と{自制|じせい}",
- "descriptionSv": "Lär dig prata om att hålla fast vid ett beslut, om frestelser och om hur man gör när man vill ge upp.",
- "descriptionJa": "{決|き}めたことを{守|まも}り{通|とお}すこと、{誘惑|ゆうわく}、そしてあきらめたくなったときにどうするかについて{話|はな}せるようになります。",
+ "titleJa": "{意志|いし}の{力|ちから}と{規律|きりつ}",
+ "descriptionSv": "Lär dig prata om att hålla fast vid ett beslut, om att stå emot eller ge efter för frestelser och om hur man tar nya tag när det går dåligt.",
+ "descriptionJa": "{決|き}めたことをやり{通|とお}すこと、{誘惑|ゆうわく}に{耐|た}えたり{負|ま}けたりすること、うまくいかないときにどう{気|き}を{取|と}り{直|なお}すかについて{話|はな}せるようになります。",
  "categoryId": "R02-A03-T06",
  "tags": [
-  "motivation",
-  "disciplin"
+  "vilja",
+  "vanor",
+  "människan"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.oro-stod-och-att-ta-sig-igenom"
+ ],
  "related": [],
  "recommendedOrder": 900.6204,
  "words": [
@@ -59,87 +61,88 @@
   }
  ],
  "reading": {
-  "titleSv": "Emils nyårslöfte",
+  "titleSv": "Jonas springer ett halvmaraton",
   "paragraphs": [
-   "I januari bestämde Emil att han skulle träna tre gånger i veckan och sluta äta godis. Det kräver viljestyrka och disciplin.",
-   "De första veckorna var han disciplinerad. Han gick till gymmet och höll fast vid sin plan. Han hade bra självdisciplin.",
-   "Men i februari blev det svårare. På jobbet fanns det alltid kakor, och frestelsen var stor. Det var lockande att ta en. En dag kunde han inte motstå dem, och han föll för frestelsen.",
-   "Sedan började han prokrastinera: han sköt upp träningen till nästa dag, och nästa. Han kände sig odisciplinerad. Han visste att han måste skärpa sig.",
-   "Emil tog sig samman. Han bestämde att han inte skulle ge efter så lätt igen. – Det handlar inte om att vara perfekt, utan om att hålla ut, säger han nu."
+   "I januari bestämde Jonas att han skulle springa ett halvmaraton i september. Han gjorde en plan: springa tre gånger i veckan och sluta äta godis. – Det krävs viljestyrka, sa hans sambo Elin. Men du klarar det.",
+   "De första veckorna var Jonas mycket disciplinerad. Han sprang varje måndag, onsdag och lördag, även när det snöade. Men i mars blev han odisciplinerad. Det var mörkt och kallt, och soffan var en stor frestelse.",
+   "En kväll stod en skål med godis på bordet. Han försökte motstå den i en timme. Till slut var det för lätt att falla för frestelsen, och han åt upp allt. Efteråt förstod han att han måste skärpa sig.",
+   "I april var han sjuk i två veckor. Han tappade all kondition och ville ge upp. Elin sa att det inte var farligt att ge efter ibland, men att han inte skulle sluta helt. Han lyckades ta sig samman och började springa igen.",
+   "Det som hjälpte mest var självdisciplin och en enkel regel: aldrig två dagar i rad utan träning. I september sprang Jonas hela loppet. – Det var inte snabbt, säger han och ler. Men jag kom i mål!"
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad bestämde Emil i januari?",
+    "promptSv": "Hur ofta skulle Jonas springa enligt planen?",
     "options": [
-     "Att flytta",
-     "Att byta jobb",
-     "Att lära sig japanska",
-     "Att träna och sluta äta godis"
+     "Varje dag",
+     "En gång i veckan",
+     "Två gånger i månaden",
+     "Tre gånger i veckan"
     ],
     "correctIndex": 3,
-    "explanationSv": "… han skulle träna tre gånger i veckan och sluta äta godis.",
-    "explanationJa": "トレーニングとお{菓子断|かしだ}ちです。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q2",
-    "focus": "detail",
-    "statementSv": "Emil var disciplinerad de första veckorna.",
-    "correct": true,
-    "explanationSv": "De första veckorna var han disciplinerad.",
-    "explanationJa": "{最初|さいしょ}は{規律正|きりつただ}しくできました。"
+    "explanationSv": "Han gjorde en plan: springa tre gånger i veckan och sluta äta godis.",
+    "explanationJa": "{週|しゅう}に3{回|かい}{走|はし}る{計画|けいかく}でした。"
    },
    {
     "kind": "choice",
+    "id": "q2",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att Jonas föll för frestelsen?",
+    "options": [
+     "Han åt godiset fast han inte borde.",
+     "Han ramlade när han sprang.",
+     "Han slutade äta godis.",
+     "Han köpte nya skor."
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Till slut var det för lätt att falla för frestelsen, och han åt upp allt.",
+    "explanationJa": "「falla för frestelsen」は、{誘惑|ゆうわく}に{負|ま}けて、すべきでないことをしてしまうことです。"
+   },
+   {
+    "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "promptSv": "Vad fanns det alltid på jobbet?",
-    "options": [
-     "Kakor",
-     "Frukt",
-     "Glass",
-     "Bröd"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "På jobbet fanns det alltid kakor …",
-    "explanationJa": "クッキーです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vad började Emil göra sedan?",
-    "options": [
-     "Skjuta upp träningen",
-     "Träna mer",
-     "Äta mindre",
-     "Sova mer"
-    ],
-    "correctIndex": 0,
-    "explanationSv": "… han sköt upp träningen till nästa dag, och nästa.",
-    "explanationJa": "トレーニングを{先延|さきの}ばしにしました。"
+    "statementSv": "Jonas var disciplinerad hela våren.",
+    "correct": false,
+    "explanationSv": "Men i mars blev han odisciplinerad.",
+    "explanationJa": "3{月|がつ}には{規律|きりつ}がなくなってしまいました。"
    },
    {
     "kind": "truefalse",
-    "id": "q5",
+    "id": "q4",
     "focus": "inference",
-    "statementSv": "Emil tycker att man måste vara perfekt.",
-    "correct": false,
-    "explanationSv": "– Det handlar inte om att vara perfekt …",
-    "explanationJa": "{完璧|かんぺき}でなくていいと{思|おも}っています。"
+    "statementSv": "Jonas började träna igen efter att han hade varit sjuk.",
+    "correct": true,
+    "explanationSv": "Han lyckades ta sig samman och började springa igen.",
+    "explanationJa": "{気|き}を{取|と}り{直|なお}して、また{走|はし}り{始|はじ}めました。"
+   },
+   {
+    "kind": "choice",
+    "id": "q5",
+    "focus": "detail",
+    "promptSv": "Vilken regel hjälpte Jonas mest?",
+    "options": [
+     "Aldrig äta godis",
+     "Springa varje morgon",
+     "Träna med Elin",
+     "Aldrig två dagar i rad utan träning"
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Det som hjälpte mest var självdisciplin och en enkel regel: aldrig två dagar i rad utan träning.",
+    "explanationJa": "「トレーニングなしの{日|ひ}を2{日続|ふつかつづ}けない」というルールです。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om viljestyrka och disciplin.",
+  "scenarioSv": "Ni pratar om viljestyrka, disciplin och frestelser.",
   "discussionPoints": [
-   "Har du bra självdisciplin?",
-   "Vilken frestelse är svårast för dig att motstå?",
-   "Brukar du prokrastinera?",
-   "Vad hjälper dig att hålla ut?"
+   "Vad är din största frestelse?",
+   "När har du behövt mycket viljestyrka?",
+   "Är du disciplinerad eller odisciplinerad med träning eller studier?",
+   "Vad gör du när du vill ge upp?"
   ]
- }
+ },
+ "standard": 2
 }

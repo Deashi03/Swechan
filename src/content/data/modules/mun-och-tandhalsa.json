@@ -1,20 +1,21 @@
 {
- "standard": 2,
  "id": "m.mun-och-tandhalsa",
  "contentVersion": 3,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-17",
  "titleSv": "Mun- och tandhälsa",
  "titleJa": "{口|くち}と{歯|は}の{健康|けんこう}",
- "descriptionSv": "Lär dig prata med tandläkaren och tandhygienisten om tänder och tandkött, förstå vanliga behandlingar och veta hur du sköter munnen hemma.",
- "descriptionJa": "{歯|は}や{歯茎|はぐき}について{歯科医|しかい}や{歯科衛生士|しかえいせいし}と{話|はな}し、よくある{治療|ちりょう}を{理解|りかい}し、{家|いえ}での{口|くち}の{手入|てい}れの{仕方|しかた}がわかるようになります。",
+ "descriptionSv": "Lär dig berätta hur det känns i tänderna och munnen, förstå vad tandläkaren och tandhygienisten gör och prata om att vara rädd för tandvård.",
+ "descriptionJa": "{歯|は}や{口|くち}の{中|なか}の{感|かん}じを{伝|つた}え、{歯医者|はいしゃ}や{歯科衛生士|しかえいせいし}が{何|なに}をするかを{理解|りかい}し、{歯医者|はいしゃ}が{怖|こわ}いことについて{話|はな}せるようになります。",
  "categoryId": "R02-A02-T06",
  "tags": [
   "hälsa",
-  "förebyggande",
-  "tänder"
+  "tandvård",
+  "kroppen"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.folja-en-behandling"
+ ],
  "related": [],
  "recommendedOrder": 800.6153,
  "words": [
@@ -60,95 +61,88 @@
   }
  ],
  "reading": {
-  "titleSv": "Hos tandläkaren",
+  "titleSv": "Kenji går till tandläkaren",
   "paragraphs": [
-   "Aiko har fått en kallelse till tandläkaren. Hon har lite tandvårdsrädsla och tycker inte om att gå dit. Men hon har tandvärk, och när hon dricker något kallt får hon en ilning i en tand.",
-   "Först träffar hon en tandhygienist. Tandhygienisten tar bort tandsten och tittar på tandköttet. – Ditt tandkött blöder lite. Det kan vara en lätt tandköttsinflammation, säger hon.",
-   "Sedan kommer tandläkaren och en tandsköterska. Tandläkaren hittar karies i en tand. – Det är ett litet hål. Jag lagar det med en fyllning, säger han. Du behöver ingen rotfyllning.",
-   "Han tittar också på röntgenbilden. – Vi kan behöva ta bort en visdomstand längst in i munnen om några år.",
-   "– Borsta tänderna två gånger om dagen med tandkräm med fluor och använd tandtråd i mellanrummen. Det är bra för din munhälsa. Aiko lovar att tänka mer på sin tandhälsa."
+   "Kenji har tandvårdsrädsla. Han har inte varit hos tandläkaren på fem år. Men nu har han haft tandvärk i en vecka, och han får ilningar när han dricker kallt vatten. Han ringer till tandvården och får en tid samma dag.",
+   "Tandsköterskan säger hej och ger honom ett glas vatten. Kenji berättar att han är rädd. – Det är bra att du säger det, svarar tandläkaren. Vi tar det lugnt och förklarar allt vi gör.",
+   "Tandläkaren tittar och säger att Kenji har ett stort hål i en tand. Bakterierna har kommit långt in. – Du behöver en rotfyllning, men du får medicin, så det gör inte ont. Hon säger också att en visdomstand längst bak behöver tas bort senare.",
+   "Två veckor senare träffar Kenji en tandhygienist. Hon tar bort tandsten och visar hur han ska använda tandtråd. – Ditt tandkött blöder lite. Det är en lätt tandköttsinflammation, säger hon. Om du borstar ordentligt och använder tandtråd varje kväll blir det bättre.",
+   "När Kenji går hem är han nästan glad. – Det var inte alls så farligt som jag trodde, säger han till sin sambo."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad händer när Aiko dricker något kallt?",
+    "promptSv": "Varför ringer Kenji till tandvården?",
     "options": [
-     "Hon får ont i halsen",
-     "Hon får feber",
-     "Ingenting",
-     "Hon får en ilning i en tand"
+     "Han vill byta tandläkare.",
+     "Han har tappat en tand.",
+     "Han ska ta bort tandsten.",
+     "Han har haft tandvärk i en vecka."
     ],
     "correctIndex": 3,
-    "explanationSv": "… när hon dricker något kallt får hon en ilning i en tand.",
-    "explanationJa": "{歯|は}がしみます。"
+    "explanationSv": "Men nu har han haft tandvärk i en vecka, och han får ilningar när han dricker kallt vatten.",
+    "explanationJa": "1{週間|しゅうかん}{歯|は}が{痛|いた}くて、{冷|つめ}たい{水|みず}を{飲|の}むとしみるからです。"
    },
    {
-    "kind": "choice",
+    "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad gör tandhygienisten?",
-    "options": [
-     "Lagar ett hål",
-     "Tar bort en tand",
-     "Tar bort tandsten",
-     "Ger henne medicin"
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Tandhygienisten tar bort tandsten …",
-    "explanationJa": "{歯石|しせき}を{取|と}ります。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q3",
-    "focus": "detail",
-    "statementSv": "Aiko behöver en rotfyllning.",
+    "statementSv": "Kenji säger inte till tandläkaren att han är rädd.",
     "correct": false,
-    "explanationSv": "Du behöver ingen rotfyllning.",
-    "explanationJa": "{根管治療|こんかんちりょう}は{必要|ひつよう}ありません。"
+    "explanationSv": "Kenji berättar att han är rädd.",
+    "explanationJa": "ケンジは{怖|こわ}いことを{話|はな}しました。"
    },
    {
     "kind": "choice",
-    "id": "q4",
-    "focus": "detail",
-    "promptSv": "Hur ofta ska Aiko borsta tänderna?",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Vad gör en tandhygienist enligt texten?",
     "options": [
-     "En gång i veckan",
-     "En gång om dagen",
-     "Två gånger om dagen",
-     "Efter varje måltid"
+     "Tar bort tandsten och visar hur man använder tandtråd",
+     "Gör rotfyllningar",
+     "Tar bort visdomständer",
+     "Ger patienten ett glas vatten"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Borsta tänderna två gånger om dagen …",
-    "explanationJa": "1{日|にち}2{回|かい}です。"
+    "correctIndex": 0,
+    "explanationSv": "Hon tar bort tandsten och visar hur han ska använda tandtråd.",
+    "explanationJa": "{歯科衛生士|しかえいせいし}は{歯石|しせき}を{取|と}り、デンタルフロスの{使|つか}い{方|かた}を{教|おし}えます。"
    },
    {
     "kind": "truefalse",
+    "id": "q4",
+    "focus": "inference",
+    "statementSv": "Kenji kan själv göra tandköttsinflammationen bättre.",
+    "correct": true,
+    "explanationSv": "Om du borstar ordentligt och använder tandtråd varje kväll blir det bättre.",
+    "explanationJa": "きちんと{歯|は}をみがいてフロスを{使|つか}えば、よくなると{言|い}われています。"
+   },
+   {
+    "kind": "choice",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Aiko tycker om att gå till tandläkaren.",
-    "correct": false,
-    "explanationSv": "Hon har lite tandvårdsrädsla och tycker inte om att gå dit.",
-    "explanationJa": "{歯医者|はいしゃ}は{少|すこ}し{怖|こわ}いです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Att borsta tänderna två gånger om dagen med fluortandkräm och rengöra mellan tänderna skyddar mot karies och tandköttsinflammation.",
-    "source": "1177: Tänder och munhälsa; Folktandvården",
-    "checked": "2026-12-02",
-    "recheck": "aldrig"
+    "promptSv": "Hur känner sig Kenji efter besöken?",
+    "options": [
+     "Mer rädd än förut.",
+     "Arg på tandläkaren.",
+     "Lättare, det var inte så farligt.",
+     "Trött och ledsen."
+    ],
+    "correctIndex": 2,
+    "explanationSv": "– Det var inte alls så farligt som jag trodde, säger han till sin sambo.",
+    "explanationJa": "{思|おも}っていたほど{怖|こわ}くなかったので、ほっとしています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om tänder och tandvård.",
+  "scenarioSv": "Ni pratar om tänder och om att gå till tandläkaren.",
   "discussionPoints": [
    "Hur ofta går du till tandläkaren?",
-   "Har du tandvårdsrädsla?",
-   "Använder du tandtråd?",
-   "Har du kvar dina visdomständer?"
+   "Är du rädd för tandläkaren? Varför eller varför inte?",
+   "Vad gör du för att ta hand om dina tänder?",
+   "Är tandvården annorlunda i Japan och i Sverige?"
   ]
- }
+ },
+ "standard": 2
 }
