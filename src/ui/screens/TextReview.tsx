@@ -60,6 +60,7 @@ function TextReviewBody({ initial }: { initial: TextReviewRecord }) {
       {phase === 'questions' && (
         <Questions
           questions={questions}
+          links={body.reading.senseLinks}
           initial={{ answers: rec.answers, questionIndex: rec.index }}
           onAnswer={(_answers, _next, questionId, correct) => answerTextReview(rec.date, questionId, correct)}
           finishLabel="Klar med textrepetitionen"

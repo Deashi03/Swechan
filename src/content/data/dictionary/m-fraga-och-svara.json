@@ -37,6 +37,20 @@
      "explanation": {
       "sv": "Ett frågeord står först i frågan och visar vad man vill veta: vem frågar efter en person, var efter en plats och när efter en tid. Därför kan man inte svara bara ja eller nej på en sådan fråga.",
       "ja": "{疑問詞|ぎもんし}は{質問|しつもん}の{最初|さいしょ}に{来|き}て、{何|なに}を{知|し}りたいかを{表|あらわ}します。vemは{人|ひと}、varは{場所|ばしょ}、närは{時間|じかん}をたずねます。そのため、このような{質問|しつもん}には「はい」か「いいえ」だけでは{答|こた}えられません。"
+     },
+     "senseLinks": {
+      "def": {
+       "11": "s.vad.1",
+       "12": "s.vara.1"
+      },
+      "expl": {
+       "8": "s.vad.1",
+       "17": "s.vara.1"
+      },
+      "ex0": {
+       "5": "s.vad.1",
+       "6": "s.vara.1"
+      }
      }
     }
    ],
@@ -98,7 +112,12 @@
       "status": "ai-draft"
      },
      "labelSv": "svara",
-     "order": 1
+     "order": 1,
+     "senseLinks": {
+      "use": {
+       "10": "s.utan.1"
+      }
+     }
     },
     {
      "id": "s.besvara.2",
@@ -162,6 +181,11 @@
      "explanation": {
       "sv": "En följdfråga bygger på svaret som man just har fått. Den visar att man har lyssnat och vill veta mer, till exempel: Varför valde du det?",
       "ja": "{関連|かんれん}した{質問|しつもん}は、{今|いま}もらった{答|こた}えをもとにした{質問|しつもん}です。{話|はなし}をよく{聞|き}いていて、もっと{知|し}りたいことを{示|しめ}します。たとえば「どうしてそれを{選|えら}んだの？」です。"
+     },
+     "senseLinks": {
+      "ex0": {
+       "1": "s.jag-pronomen.1"
+      }
      }
     }
    ],
@@ -215,7 +239,23 @@
      "collocations": [
       "svara med en motfråga",
       "ställa en motfråga"
-     ]
+     ],
+     "senseLinks": {
+      "expl": {
+       "0": "s.om-conjunction.1",
+       "3": "s.vad.1",
+       "4": "-",
+       "10": "s.vad.1",
+       "22": "s.vara.1",
+       "36": "s.vara.1",
+       "49": "s.kort-adj.1"
+      },
+      "ex0": {
+       "0": "s.vad.1",
+       "1": "-",
+       "4": "s.vad.1"
+      }
+     }
     }
    ],
    "senseInventory": {
@@ -257,7 +297,15 @@
      "quality": {
       "status": "ai-draft"
      },
-     "order": 1
+     "order": 1,
+     "senseLinks": {
+      "use": {
+       "0": "s.om-conjunction.1"
+      },
+      "ex0": {
+       "5": "s.jag-pronomen.1"
+      }
+     }
     },
     {
      "id": "s.jo.2",
@@ -280,7 +328,13 @@
      "quality": {
       "status": "ai-draft"
      },
-     "order": 2
+     "order": 2,
+     "senseLinks": {
+      "ex0": {
+       "2": "s.vara.1",
+       "5": "s.jag-pronomen.1"
+      }
+     }
     }
    ],
    "senseInventory": {
@@ -321,6 +375,15 @@
      "explanation": {
       "sv": "Nja är ett mjukt nej. Man säger det när man inte vill säga nej rakt ut, och ofta kommer en förklaring efter: Nja, den var lite lång.",
       "ja": "「nja」はやわらかい「いいえ」です。はっきり「いいえ」と{言|い}いたくないときに{使|つか}い、そのあとに{理由|りゆう}を{言|い}うことがよくあります。「うーん、ちょっと{長|なが}かったかな」のように。"
+     },
+     "senseLinks": {
+      "expl": {
+       "24": "s.vara.1"
+      },
+      "ex0": {
+       "0": "s.vara.1",
+       "5": "s.vara.1"
+      }
      }
     }
    ],
@@ -357,6 +420,11 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "senseLinks": {
+      "ex0": {
+       "0": "s.var.1"
+      }
      }
     }
    ],
@@ -433,6 +501,11 @@
      "explanation": {
       "sv": "Man säger det beror på när svaret kan bli olika, till exempel ja en dag och nej en annan. Ofta säger man också vad det beror på: Det beror på vädret.",
       "ja": "{答|こた}えが{変|か}わるとき、たとえばある{日|ひ}は「はい」で{別|べつ}の{日|ひ}は「いいえ」のときに「det beror på」と{言|い}います。{何|なに}によるのかも{一緒|いっしょ}に{言|い}うことがよくあります。「{天気|てんき}によるね」のように。"
+     },
+     "senseLinks": {
+      "expl": {
+       "23": "s.vad.1"
+      }
      }
     }
    ],
@@ -509,6 +582,15 @@
      "explanation": {
       "sv": "Ett rakt svar säger tydligt ja eller nej. Man ber om ett rakt svar när den andra pratar om annat i stället för att svara.",
       "ja": "はっきりした{答|こた}えとは、「はい」か「いいえ」をはっきり{言|い}う{答|こた}えです。{相手|あいて}が{答|こた}えずに{別|べつ}の{話|はなし}をするとき、はっきりした{答|こた}えを{求|もと}めます。"
+     },
+     "senseLinks": {
+      "expl": {
+       "10": "-",
+       "18": "s.om.1"
+      },
+      "ex0": {
+       "0": "s.jag-pronomen.1"
+      }
      }
     }
    ],
@@ -568,7 +650,21 @@
      "collocations": [
       "försöka slingra sig",
       "slingra sig undan frågan"
-     ]
+     ],
+     "senseLinks": {
+      "def": {
+       "5": "s.utan-conjunction.1",
+       "7": "s.om.1"
+      },
+      "expl": {
+       "8": "s.om.1",
+       "17": "-"
+      },
+      "ex0": {
+       "4": "s.jag-pronomen.1",
+       "6": "s.var.1"
+      }
+     }
     },
     {
      "id": "s.slingra-sig.2",
@@ -607,7 +703,16 @@
       "slingra sig fram",
       "slingra sig genom dalen",
       "slingra sig uppför berget"
-     ]
+     ],
+     "senseLinks": {
+      "def": {
+       "0": "s.om.1",
+       "2": "s.väg.1"
+      },
+      "expl": {
+       "2": "s.väg.1"
+      }
+     }
     }
    ],
    "senseInventory": {
@@ -665,7 +770,19 @@
        "senseId": "s.ingen-aning.1",
        "relation": "related"
       }
-     ]
+     ],
+     "senseLinks": {
+      "def": {
+       "3": "s.vad.1"
+      },
+      "expl": {
+       "24": "s.jag-pronomen.1",
+       "39": "s.ord.1"
+      },
+      "ex1": {
+       "0": "s.jag-pronomen.1"
+      }
+     }
     }
    ],
    "senseInventory": {
@@ -713,6 +830,16 @@
      ],
      "quality": {
       "status": "ai-draft"
+     },
+     "senseLinks": {
+      "def": {
+       "6": "s.om.1",
+       "13": "s.om.1"
+      },
+      "ex0": {
+       "4": "s.om.1",
+       "5": "s.min.1"
+      }
      }
     }
    ],
@@ -767,7 +894,21 @@
      "collocations": [
       "ett frågvist barn",
       "vara frågvis av sig"
-     ]
+     ],
+     "senseLinks": {
+      "def": {
+       "9": "s.om.1"
+      },
+      "expl": {
+       "9": "s.vad.1",
+       "16": "s.om.1"
+      },
+      "ex1": {
+       "2": "s.jag-pronomen.1",
+       "4": "s.så.1",
+       "7": "s.vara.1"
+      }
+     }
     }
    ],
    "senseInventory": {

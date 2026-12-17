@@ -64,15 +64,16 @@ export async function foreWords(moduleId: string, repo: ContentRepository = getC
   const index = getDictionaryIndex();
   const out: ForeWord[] = [];
   const seen = new Set<string>();
-  for (const p of body.reading.paragraphs) {
-    for (const s of segmentText(p, index)) {
-      const id = s.isWord ? s.entryIds[0] : undefined;
+  for (const [pi, p] of body.reading.paragraphs.entries()) {
+    for (const s of segmentText(p, index, body.reading.senseLinks?.[`p${pi}`])) {
+      // 1.17 del 4: a form of several headwords without a note is not one word; the learner chooses in the text.
+      const id = s.isWord && s.entryIds.length === 1 ? s.entryIds[0] : undefined;
       if (!id || seen.has(id)) continue;
       seen.add(id);
       if (!isNewInText(s.entryIds, ctx, repo)) continue;
       const e = repo.getLexEntry(id)!;
       // The sense a module teaches is the meaning the learner will meet first.
-      const sense = e.senses.find((x) => repo.modulesForSense(x.id).length > 0) ?? e.senses[0];
+      const sense = (s.senseId ? e.senses.find((x) => x.id === s.senseId) : undefined) ?? e.senses.find((x) => repo.modulesForSense(x.id).length > 0) ?? e.senses[0];
       out.push({ entryId: id, lemma: e.lemma, ja: sense?.ja ?? '' });
     }
   }

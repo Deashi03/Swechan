@@ -29,6 +29,7 @@ jobs:
       - run: npm run tracks:order -- --focus --check
       - run: npm run tracks:mixed -- --check
       - run: npm run links:guard -- --check
+      - run: npm run links:check
       - run: npm run build
       - run: node scripts/bundle-report.mjs --check
       - uses: actions/upload-pages-artifact@v3
