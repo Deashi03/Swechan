@@ -1,11 +1,11 @@
 {
  "id": "m.somnad",
  "contentVersion": 4,
- "updatedAt": "2026-12-12",
+ "updatedAt": "2026-12-16",
  "titleSv": "Sömnad",
  "titleJa": "{裁縫|さいほう}",
- "descriptionSv": "Du lär dig att beskriva hur man syr ett plagg hemma, från tyg och mönster till färdig söm, och att tala om redskapen på sybordet och om vad man gör när plagget inte passar.",
- "descriptionJa": "{家|いえ}で{服|ふく}を{縫|ぬ}う{流|なが}れを、{布|ぬの}と{型紙|かたがみ}から{縫|ぬ}い{上|あ}がりまで{説明|せつめい}できるようになります。{裁縫|さいほう}{道具|どうぐ}や、{服|ふく}のサイズが{合|あ}わないときにどうするかも{話|はな}せます。",
+ "descriptionSv": "Lär dig berätta hur man syr ett plagg hemma, från tyg och mönster till färdigt plagg, och vad man gör när det inte passar.",
+ "descriptionJa": "{家|いえ}で{服|ふく}を{縫|ぬ}う{流|なが}れを、{布|ぬの}と{型紙|かたがみ}から{仕上|しあ}がりまで{説明|せつめい}し、サイズが{合|あ}わないときにどうするかを{話|はな}せるようになります。",
  "categoryId": "R08-A05-T03",
  "tags": [
   "hobby",
@@ -13,7 +13,9 @@
   "textil"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.samlarmassor"
+ ],
  "related": [],
  "recommendedOrder": 4710.625300000001,
  "words": [
@@ -61,11 +63,11 @@
  "reading": {
   "titleSv": "En kjol till Mia",
   "paragraphs": [
-   "Aiko har hittat ett blommigt tyg i en tygaffär och vill sy en kjol till Mia. Hon har inte hållit på med sömnad sedan skolan i Japan, men hon har lånat en symaskin av Eriks mamma.",
-   "Först mäter hon Mia med ett måttband. Sedan lägger hon mönstret på tyget och nålar fast det med knappnålar. Hon klipper till två delar och lämnar en centimeter sömsmån runt om.",
-   "Nu ska hon trä symaskinen. Tråden från trådrullen ska gå genom flera små hål och till sist genom nålen. Det tar tio minuter. Aiko syr en raksöm på varje sida och sedan sicksack längs kanterna.",
-   "Mia provar kjolen. Den är för stor. Aiko får sprätta upp den ena sömmen och sy den en gång till. Hon sätter tillbaka alla knappnålar i nåldynan så att ingen trampar på dem.",
-   "Till sist syr hon fållen för hand med små stygn. Mia är nöjd och vill ha en likadan kjol till sin docka. Av bitarna som blev över tänker Aiko sy ett litet lapptäcke."
+   "Aiko har hittat ett tyg med blommor i en tygaffär och vill sy en kjol till Mia. Hon har inte hållit på med sömnad sedan skolan i Japan, men hon har lånat en symaskin av Eriks mamma.",
+   "Först mäter hon Mia med ett måttband. Sedan lägger hon mönstret på tyget och nålar fast det med knappnålar. Hon klipper till två delar och lämnar en centimeter extra runt om.",
+   "Nu ska hon trä symaskinen. Tråden från trådrullen ska gå genom flera små hål och till sist genom nålen. Det tar tio minuter. Sedan syr Aiko ihop delarna på båda sidorna.",
+   "Mia provar kjolen. Den är för stor. Aiko får ta bort tråden på ena sidan och sy den en gång till. Hon sätter tillbaka alla knappnålar i nåldynan så att ingen trampar på dem.",
+   "Till sist syr hon kanten längst ner för hand med små stygn. Mia är nöjd och vill ha en likadan kjol till sin docka. Av bitarna som blev över tänker Aiko sy ett litet lapptäcke."
   ],
   "questions": [
    {
@@ -74,10 +76,10 @@
     "focus": "detail",
     "promptSv": "Vad gör Aiko innan hon klipper till tyget?",
     "options": [
-     "Hon syr en raksöm",
+     "Hon syr ihop delarna",
      "Hon nålar fast mönstret på tyget",
-     "Hon sprättar upp en söm",
-     "Hon syr fållen för hand"
+     "Hon provar kjolen på Mia",
+     "Hon syr kanten för hand"
     ],
     "correctIndex": 1,
     "explanationSv": "Sedan lägger hon mönstret på tyget och nålar fast det med knappnålar.",
@@ -86,17 +88,17 @@
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "cause",
-    "promptSv": "Varför måste Aiko sprätta upp en söm?",
+    "focus": "inference",
+    "promptSv": "Varför måste Aiko sy ena sidan en gång till?",
     "options": [
      "Tråden tog slut",
      "Tyget gick sönder",
-     "Mia tycker inte om färgen",
-     "Kjolen är för stor"
+     "Kjolen är för stor",
+     "Mia tycker inte om färgen"
     ],
-    "correctIndex": 3,
+    "correctIndex": 2,
     "explanationSv": "Den är för stor.",
-    "explanationJa": "スカートが{大|おお}きすぎたからです。"
+    "explanationJa": "スカートが{大|おお}きすぎたので、{縫|ぬ}い{直|なお}さなければなりません。"
    },
    {
     "kind": "choice",
@@ -117,10 +119,10 @@
     "kind": "truefalse",
     "id": "q4",
     "focus": "detail",
-    "statementSv": "Aiko syr fållen på symaskinen.",
+    "statementSv": "Aiko syr kanten längst ner på symaskinen.",
     "correct": false,
-    "explanationSv": "Till sist syr hon fållen för hand med små stygn.",
-    "explanationJa": "すそは{手|て}で{縫|ぬ}いました。"
+    "explanationSv": "Till sist syr hon kanten längst ner för hand med små stygn.",
+    "explanationJa": "すそは{手|て}で{細|こま}かく{縫|ぬ}いました。"
    },
    {
     "kind": "truefalse",

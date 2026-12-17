@@ -1,11 +1,11 @@
 {
  "id": "m.klattring",
  "contentVersion": 3,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Klättring",
  "titleJa": "クライミング",
- "descriptionSv": "Hur det går till att prova klättring för första gången: vilken utrustning man hyr, hur man säkrar varandra och kontrollerar knut och sele, och hur man pratar om höjdrädsla och om att våga släppa och firas ner.",
- "descriptionJa": "{初|はじ}めてクライミングを{体験|たいけん}するときの{流|なが}れを{学|まな}びます。{借|か}りる{道具|どうぐ}、お{互|たが}いのビレイの{仕方|しかた}、{結|むす}び{目|め}とハーネスの{確認|かくにん}、そして{高|たか}い{所|ところ}が{怖|こわ}いことや、{手|て}を{放|はな}して{下|お}ろしてもらうことについて{話|はな}せるようになります。",
+ "descriptionSv": "Lär dig berätta hur det går till att prova klättring för första gången: vilken utrustning man hyr, hur man säkrar varandra och hur man pratar om att vara rädd för höjder.",
+ "descriptionJa": "{初|はじ}めてクライミングを{体験|たいけん}するときの{流|なが}れを{話|はな}せるようになります。{借|か}りる{道具|どうぐ}、お{互|たが}いのビレイの{仕方|しかた}、そして{高|たか}い{所|ところ}が{怖|こわ}いことについての{話|はな}し{方|かた}です。",
  "categoryId": "R08-A06-T05",
  "tags": [
   "äventyr",
@@ -13,7 +13,9 @@
   "säkerhet"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.karta-och-kompass"
+ ],
  "related": [],
  "recommendedOrder": 4810.6256,
  "words": [
@@ -71,7 +73,7 @@
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
+    "focus": "detail",
     "promptSv": "Varför går Yuki och Anna till klätterhallen?",
     "options": [
      "Det är för varmt ute",
@@ -81,7 +83,7 @@
     ],
     "correctIndex": 3,
     "explanationSv": "Det regnar i Göteborg, så Yuki och Anna går till en klätterhall.",
-    "explanationJa": "{雨|あめ}が{降|ふ}っているからです。"
+    "explanationJa": "{雨|あめ}が{降|ふ}っているので、{屋内|おくない}のクライミングジムに{行|い}きます。"
    },
    {
     "kind": "choice",
@@ -96,7 +98,7 @@
     ],
     "correctIndex": 0,
     "explanationSv": "Titta på varandras sele, knut och karbinhake.",
-    "explanationJa": "お{互|たが}いのハーネス、{結|むす}び{目|め}、カラビナを{見|み}ます。"
+    "explanationJa": "お{互|たが}いのハーネス、{結|むす}び{目|め}、カラビナを{確認|かくにん}します。"
    },
    {
     "kind": "choice",
@@ -116,11 +118,11 @@
    {
     "kind": "truefalse",
     "id": "q4",
-    "focus": "detail",
+    "focus": "usage",
     "statementSv": "Den som säkrar håller repet hela tiden.",
     "correct": true,
-    "explanationSv": "… den som står på golvet håller repet hela tiden och drar in det när klättraren klättrar uppåt.",
-    "explanationJa": "{床|ゆか}に{立|た}っている{人|ひと}は、ずっとロープを{持|も}っています。"
+    "explanationSv": "Sedan lär de sig att säkra: den som står på golvet håller repet hela tiden och drar in det när klättraren klättrar uppåt.",
+    "explanationJa": "「säkra（ビレイする）」とは、{床|ゆか}に{立|た}ってずっとロープを{持|も}ち、{登|のぼ}る{人|ひと}が{落|お}ちないようにすることです。"
    },
    {
     "kind": "truefalse",
@@ -129,15 +131,7 @@
     "statementSv": "Yuki gav upp innan hon kom till toppen.",
     "correct": false,
     "explanationSv": "Yuki klättrar vidare och når toppen.",
-    "explanationJa": "ユキはあきらめずに{登|のぼ}り{続|つづ}け、{頂上|ちょうじょう}に{着|つ}きます。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "I en grundkurs i topprepsklättring inomhus lär man sig bland annat att ta på selen, knyta in sig med en åttaknut, säkra och göra kamratkontroll av knut, sele och karbinhake innan man klättrar.",
-    "source": "Svenska Klätterförbundet: Norm för kurs i topprepsklättring inomhus (klatterforbundet.se)",
-    "checked": "2026-11-29",
-    "recheck": "årligen"
+    "explanationJa": "ユキはあきらめずに{登|のぼ}り{続|つづ}け、いちばん{上|うえ}まで{着|つ}きます。"
    }
   ]
  },
@@ -147,7 +141,7 @@
    "Har du klättrat i en klätterhall eller ute på klippor?",
    "Är du höjdrädd? Vad gör du då?",
    "Varför tror du att kamratkontrollen är viktig?",
-   "Vilken känns läskigast: att klättra upp, att släppa greppet eller att firas ner?"
+   "Vilket känns läskigast: att klättra upp, att släppa greppet eller att firas ner?"
   ]
  },
  "standard": 2
