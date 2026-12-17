@@ -10,18 +10,14 @@
  * the learner comes back here with the next step on top. The stigar moved to Kurser; the gear and the chapter
  * pill are in Urara's menu.
  */
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { getContent } from '../../content/repository';
 import { now as clockNow } from '../../lib/clock';
 import { ensureDailySession, reviewLoad } from '../../daily/dailySession';
-import { computeForecast } from '../../stats/forecast';
 import { backupDue, saveBackupFile } from '../../storage/backup';
 import { toast } from '../components/Toast';
 import { wordOfTheDay } from '../../daily/wordOfTheDay';
 import { getModuleProgress, isStepUnlocked, learnPartLabel, learnPartWaiting, recommendedModule } from '../../modules/moduleService';
-import { openModuleQueue } from '../../modules/moduleQueue';
-import { pathWindow, type PathWindowInput } from '../../modules/pathWindow';
-import { learnConfig } from '../../config/appConfig';
 import { modulePlace } from '../../content/trackPathRuntime';
 import { chapterState } from '../../rewards/chapters';
 import { getPendingRewards, unlockedMoments } from '../../rewards/rewards';
@@ -31,7 +27,7 @@ import { getDb, getMeta } from '../../storage/db';
 import type { ModuleProgressRecord, StepId } from '../../storage/types';
 import { weekOf, weekdayShortSv } from '../../lib/date';
 import { href, navigate, type Route } from '../app/router';
-import { useCachedLiveQuery, useSettings, useStreak, useToday, useTrackPath } from '../app/hooks';
+import { useCachedLiveQuery, useStreak, useToday, useTrackPath } from '../app/hooks';
 import { homeMoment, markHomeMoment, readHomeMemory, type HomeMoment } from '../avatar/moments';
 import { Icon } from '../components/Icon';
 import { Ja } from '../components/Ja';
@@ -39,6 +35,9 @@ import { useDictionarySheet } from '../dictionary/DictionarySheet';
 import { Avatar } from '../avatar/Avatar';
 import { Art } from '../art/LazyArt';
 import { UraraMenu } from '../home/UraraMenu';
+import { WordImage } from '../components/WordImage';
+import { imageFor } from '../../content/images';
+import { fx } from '../../feedback/fx';
 
 const MARK_SV = { completed: 'klar', frozen: 'skyddad av freeze', missed: 'missad', today: 'idag, inte klar än', 'today-done': 'idag, klar', future: 'kommande', 'before-start': 'före start' } as const;
 const DATE_FMT = new Intl.DateTimeFormat('sv-SE', { weekday: 'long', day: 'numeric', month: 'long' });
@@ -68,7 +67,6 @@ export function Home() {
   const streak = useStreak();
   const installDate = useCachedLiveQuery('home.installDate', () => getMeta<string>('installDate'), []);
   const path = useTrackPath();
-  const settings = useSettings();
   const rec = useCachedLiveQuery('home.rec', () => recommendedModule(), [day?.modulesCompleted.length, day?.learnPartsDone?.length, path]);
   const recProgress = useCachedLiveQuery('home.recProgress', () => (rec ? getModuleProgress(rec.id) : undefined), [rec?.id, day?.learnPartsDone?.length]);
   // 1.6 (etapp 1): which system and track the recommended module belongs to.
@@ -85,13 +83,11 @@ export function Home() {
   const dict = useDictionarySheet();
   // 1.7 (etapp 4): data for the path.
   const progressList = useCachedLiveQuery('home.progress', () => getDb().moduleProgress.toArray(), []);
-  const queue = useCachedLiveQuery('home.queue', () => openModuleQueue((id) => !!getContent().getModule(id)), [rec?.id]);
   const learnedSenses = useCachedLiveQuery('home.learned', async () => new Set((await getDb().cards.orderBy('senseId').uniqueKeys()) as string[]), [day?.reviewIndex, day?.learnPartsDone?.length, day?.modulesCompleted.length]);
   // 1.11 (etapp 8): the chapter (ten completed modules) and rewards that are due.
   const chapter = progressList ? chapterState(progressList.filter((p) => p.status === 'completed').length) : null;
   const pending = useCachedLiveQuery('home.pending', () => (path ? getPendingRewards(path) : []), [path, progressList]);
   const newWordsOf = (id: string) => (getContent().getModule(id)?.words ?? []).filter((w) => !learnedSenses?.has(w.senseId)).length;
-  const daysOf = (id: string) => Math.max(1, Math.ceil(newWordsOf(id) / learnConfig.maxNewWordsPerDay));
 
   const reviewDone = !!day?.reviewCompletedAt;
   const moduleDone = (day?.modulesCompleted.length ?? 0) > 0;
@@ -111,7 +107,6 @@ export function Home() {
   }, [moment, today, day, allDone, unlocked]);
   const doneModule = day?.modulesCompleted[0] ? getContent().getModule(day.modulesCompleted[0]) : undefined;
   const now = clockNow();
-  const forecast = useCachedLiveQuery('home.forecast', () => (ready && day ? computeForecast(day) : undefined), [ready, day]);
   // Wrapped, so that "not loaded yet" (undefined) differs from "never saved" ({ at: undefined }).
   const backup = useCachedLiveQuery('home.backup', async () => ({ at: await getMeta<number>('lastBackupAt') }), []);
   const [backupLater, setBackupLater] = useState(false);
@@ -145,35 +140,9 @@ export function Home() {
       : text ? `${getContent().getModule(text.moduleId)?.titleSv ?? ''}` : undefined,
   };
 
-  // 1.17: what the cards show.
+  // 1.18 (del 1, B3 + U2 + U3): what the card shows. No time estimate (produktägaren).
   const reviewLeft = Math.max(0, (day?.reviewTarget ?? 0) - (day?.reviewIndex ?? 0));
-  const reviewMinutes = reviewLeft > 0 ? Math.max(1, Math.round((reviewLeft * (forecast?.secondsPerTask ?? 15)) / 60)) : 0;
-
-  // 1.7 (etapp 4): the path – completed modules below, the recommended one in the middle, coming ones above.
   const partLabel = learnPartLabel(recProgress);
-  const currentDays = !rec ? 0 : recProgress?.learnParts && recProgress.steps.learn !== 'completed'
-    ? Math.max(1, recProgress.learnParts.parts.length - recProgress.learnParts.index)
-    : recProgress?.steps.learn === 'completed' ? 1 : daysOf(rec.id);
-  const windowInput = useMemo(
-    () => (path && progressList && queue ? ({
-      completed: progressList.filter((p) => p.status === 'completed').map((p) => ({ moduleId: p.moduleId, completedAt: p.completedAt, recommended: p.recommended })),
-      focusSince: settings.focusPathSince,
-      current: rec?.id,
-      currentDays,
-      queue,
-      exists: (id) => !!getContent().getModule(id),
-      daysOf,
-    } satisfies PathWindowInput) : null),
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-    [path, progressList, queue, rec?.id, currentDays, learnedSenses, settings.focusPathSince],
-  );
-  // 11c: "I morgon" follows the whole order (both systems); the path on the home screen shows Vardagssvenska only.
-  const steps = useMemo(() => (path && windowInput ? pathWindow(path, { ...windowInput, after: 1 }) : []), [path, windowInput]);
-  const firstAhead = steps.find((st) => st.state === 'upcoming');
-  const tomorrowModule = currentDays > 1 ? rec : firstAhead ? getContent().getModule(firstAhead.moduleId) : undefined;
-  const tomorrowPlace = tomorrowModule && path?.placeOf(tomorrowModule.id);
-  const tomorrow = tomorrowModule ? `${tomorrowPlace ? `${tomorrowPlace.systemTitle} · ` : ''}${tomorrowModule.titleSv}${currentDays > 1 ? ' · nästa del' : ''}` : null;
-
   const [menuOpen, setMenuOpen] = useState(false);
 
   // 1.16: the word of the day needs the lexicon, which is read after the first screen is drawn (main.tsx).
@@ -187,44 +156,121 @@ export function Home() {
 
   const hour = now.getHours();
   const hello = hour >= 3 && hour < 10 ? 'God morgon' : hour < 18 && hour >= 10 ? 'Hej' : 'God kväll';
+
+  // The parts of the day as rows. The one that is next becomes the large part of the card with the one button.
+  type Part = { key: 'module' | 'review' | 'text'; title: string; sub: string; state: 'done' | 'open' | 'wait'; route: Route | null; art?: string; count?: number };
+  const parts: Part[] = [];
+  if (moduleDone && doneModule) parts.push({ key: 'module', title: doneModule.titleSv, sub: 'Dagens modul är klar', state: 'done', route: null, art: doneModule.id });
+  else if (rec) parts.push({
+    key: 'module', title: rec.titleSv, art: rec.id, route: moduleRoute,
+    state: partDone || waiting ? 'done' : 'open',
+    sub: partDone || waiting
+      ? `Dagens ord är klara${waiting ? ' · nästa del i morgon' : ''}`
+      : `Dagens modul${recPlace?.systemTitle ? ` · ${recPlace.systemTitle}` : ''} · ${newWordsOf(rec.id)} nya ord${partLabel ? ` · del ${partLabel.part} av ${partLabel.parts}` : ''}`,
+  });
+  parts.push({
+    key: 'review', title: 'Dagens repetition', route: reviewOpen ? reviewRoute : null, count: reviewOpen ? reviewLeft : undefined,
+    state: !day || day.noReviewMaterial ? 'wait' : reviewDone ? 'done' : 'open',
+    sub: !day ? 'Förbereds …' : day.noReviewMaterial ? 'Börjar när du har lärt dig dina första ord' : reviewDone ? `Klar · ${day.reviewTarget ?? 0} ord` : `${reviewLeft} ord att repetera`,
+  });
+  if (text) parts.push({
+    key: 'text', title: 'Dagens text', route: textOpen ? textRoute : null, state: text.completedAt ? 'done' : 'open',
+    sub: `${getContent().getModule(text.moduleId)?.titleSv ?? ''} · ${Object.keys(text.answers).length} av ${text.questionIds.length} frågor`,
+  });
+  const lead = next ? parts.find((p) => p.route && p.route === next.route) : undefined;
+  const rest = parts.filter((p) => p !== lead);
+  const goLabel = !next ? '' : next.label.startsWith('Fortsätt') ? 'Fortsätt' : allDone ? next.label : 'Börja';
+
   return (
     <div className="stack home">
-      {/* 1.17.2 (produktägaren, punkt 3): a calmer home screen. Urara and the day at the top, the two tasks of the
-          day, the week as one line, and Dagens ord. No word pictures before the module starts. */}
+      {/* 1.18 (del 1, B3): one card for the day with one button, the week right under the greeting, Dagens ord last. */}
       <header className="home-head">
-        {/* 1.17 (punkt 10, D6): Urara's face opens her menu (1.17.2: it slides out from this corner). */}
         <button type="button" className="urara-face" onClick={() => setMenuOpen(true)} aria-label="Uraras meny: Statistik, Kapitel och pokaler, Inställningar" aria-haspopup="dialog">
           <Avatar name={moment?.name ?? 'urara'} size={56} play={moment?.play ?? false} always label={HOME_LABEL[moment?.name ?? 'urara'] ?? 'Urara'} />
         </button>
         <div className="home-hello" aria-live="polite">
           <div className="xsmall muted home-date">{capitalize(DATE_FMT.format(now))}</div>
-          <h1 id="today-title" className="home-title">
-            {allDone ? <><span className="ok-dot"><Icon name="check" size={14} /></span> Dagen är klar</> : `${hello}!`}
-          </h1>
+          <h1 id="today-title" className="home-title">{allDone ? 'Dagen är klar' : `${hello}!`}</h1>
         </div>
-        {streak && (
+        {streak && streak.current > 0 && (
           <span className="pill streak" aria-label={`Streak: ${streak.current} ${streak.current === 1 ? 'dag' : 'dagar'}`}><Icon name="flame" size={16} />{streak.current}</span>
         )}
       </header>
       {menuOpen && <UraraMenu chapter={chapter} onClose={() => setMenuOpen(false)} />}
 
-      {pending && pending.length > 0 && (
-        <button className="card clickable reward-card row" onClick={() => navigate({ name: 'reward' })}>
-          <span className="icon-circle chest-circle" aria-hidden><Icon name={pending[0]!.kind === 'chapter' ? 'chest' : 'trophy'} size={20} /></span>
-          <span className="grow small" style={{ textAlign: 'left' }}>
-            <strong>{pending[0]!.kind === 'chapter' ? `Kapitel ${pending[0]!.number} är klart!` : `${pending[0]!.course.titleSv} är klar!`}</strong><br />
-            <span className="muted">{pending[0]!.kind === 'chapter' ? 'Öppna kistan' : 'Hämta pokalen'}</span>
-          </span>
-          <Icon name="chevron" size={18} />
-        </button>
+      {streak && today && (
+        <a className="home-week" href={href({ name: 'stats' })} aria-label={`Veckans streak: ${streak.current} ${streak.current === 1 ? 'dag' : 'dagar'}. Statistik`}>
+          {calendarDays(streak, weekOf(today), today, installDate ?? today).map((d) => (
+            <span key={d.date} className="day">
+              <span className={`dot ${d.mark}`} aria-label={`${d.date}: ${MARK_SV[d.mark]}`}>{d.mark === 'frozen' ? <Icon name="snow" size={12} /> : d.mark === 'completed' || d.mark === 'today-done' ? <Icon name="check" size={12} /> : ''}</span>
+              {weekdayShortSv(d.date)}
+            </span>
+          ))}
+        </a>
       )}
+
+      <section className="card day-card" aria-labelledby="day-card-title">
+        {pending && pending.length > 0 && (
+          <button className="day-reward row" onClick={() => navigate({ name: 'reward' })}>
+            <span className="icon-circle chest-circle" aria-hidden><Icon name={pending[0]!.kind === 'chapter' ? 'chest' : 'trophy'} size={18} /></span>
+            <span className="grow small"><strong>{pending[0]!.kind === 'chapter' ? `Kapitel ${pending[0]!.number} är klart!` : `${pending[0]!.course.titleSv} är klar!`}</strong> <span className="muted">{pending[0]!.kind === 'chapter' ? 'Öppna kistan' : 'Hämta pokalen'}</span></span>
+            <Icon name="chevron" size={16} />
+          </button>
+        )}
+        <span id="day-card-title" className="xsmall muted today-kicker">Dagens pass</span>
+        {lead ? (
+          <div className="day-lead">
+            <div className="today-row">
+              {lead.art ? <a className="today-art" href={href({ name: 'module', id: lead.art })} aria-label={`Om modulen ${lead.title}`}><Art id={lead.art} size={52} /></a>
+                : <span className="icon-circle big" aria-hidden><Icon name={lead.key === 'review' ? 'review' : 'book'} size={22} /></span>}
+              <span className="grow">
+                <h2 id={lead.key === 'module' ? 'module-title' : 'review-title'} className="today-card-title">{lead.title}</h2>
+                <span className="xsmall muted">{lead.sub}</span>
+              </span>
+            </div>
+            <button className="btn block today-go" data-part={lead.key} onClick={() => navigate(lead.route!)}><span className="today-go-main">{goLabel}</span></button>
+          </div>
+        ) : (
+          <div className="today-row day-done">
+            <span className="icon-circle big done" aria-hidden><Icon name="check" size={22} /></span>
+            <span className="grow"><h2 className="today-card-title">{allDone ? 'Bra jobbat!' : 'Inget mer i dag'}</h2><span className="xsmall muted">{allDone ? 'Sviten är räddad. Vill du göra mer finns det kvar nedan.' : 'Alla moduler är klara.'}</span></span>
+          </div>
+        )}
+        {rest.length > 0 && (
+          <ul className="day-rows" aria-label="Resten av dagen">
+            {rest.map((p) => {
+              const body = (
+                <>
+                  <span className={`day-mark ${p.state}`} aria-hidden>
+                    {p.state === 'done' ? <Icon name="check" size={13} /> : p.state === 'wait' ? <Icon name="clock" size={13} /> : p.count ? p.count : <Icon name="book" size={13} />}
+                  </span>
+                  <span className="grow small"><strong id={p.key === 'module' ? 'module-title' : p.key === 'review' ? 'review-title' : undefined} role={p.key === 'review' ? 'heading' : undefined} aria-level={p.key === 'review' ? 2 : undefined}>{p.title}</strong><br /><span className="xsmall muted">{p.sub}</span></span>
+                  {p.route && <Icon name="chevron" size={16} />}
+                </>
+              );
+              return <li key={p.key}>{p.route ? <a className="day-row" data-part={p.key} href={href(p.route)} aria-label={`${p.title}: ${p.sub}`}>{body}</a> : <div className="day-row">{body}</div>}</li>;
+            })}
+          </ul>
+        )}
+        {moduleDone && doneModule && (
+          <a className="day-row day-extra" href={href({ name: 'converse', id: doneModule.id })}>
+            <span className="day-mark extra" aria-hidden><Icon name="chat" size={13} /></span>
+            <span className="grow small">Samtalsövning <span className="muted">· frivillig</span></span>
+            <Icon name="chevron" size={16} />
+          </a>
+        )}
+        {load && load.debt > 0 && reviewDone && (
+          <a className="day-row day-extra" href={href({ name: 'review' })}>
+            <span className="day-mark extra" aria-hidden>+</span>
+            <span className="grow small"><strong>{load.debt} förfallna ord</strong> <span className="muted">ryms inte i dagens repetition</span></span>
+            <Icon name="chevron" size={16} />
+          </a>
+        )}
+      </section>
 
       {showBackup && (
         <section className="card tint-primary stack-sm" aria-label="Säkerhetskopia">
-          <div className="row" style={{ gap: 10, alignItems: 'flex-start' }}>
-            <span className="icon-circle"><Icon name="share" size={18} /></span>
-            <span className="grow small"><strong>Dags att spara en säkerhetskopia</strong><br /><span className="muted">Din progression finns bara på den här telefonen. Spara filen i Filer, så kan du återställa den under Inställningar.</span></span>
-          </div>
+          <span className="small"><strong>Dags att spara en säkerhetskopia</strong><br /><span className="muted">Din progression finns bara på den här telefonen.</span></span>
           <div className="row" style={{ gap: 8 }}>
             <button className="btn small grow" onClick={async () => { if (await saveBackupFile()) toast('Säkerhetskopian är sparad'); }}>Spara säkerhetskopia</button>
             <button className="btn ghost small" onClick={() => setBackupLater(true)}>Senare</button>
@@ -232,103 +278,37 @@ export function Home() {
         </section>
       )}
 
-      <div className="section-head home-section"><span>Dagens pass</span>{!allDone && <span className="xsmall muted">{day?.noReviewMaterial ? 'Modulen räcker i dag' : 'En av dem räcker'}</span>}</div>
-
-      {/* 1.17 (punkt 9): today's module first – its picture, title and "Börja". */}
-      <section className={`card today-card${next?.route === moduleRoute && moduleRoute ? ' up-next' : ''}`} aria-labelledby="module-title">
-        {moduleDone && doneModule ? (
-          <>
-            <div className="today-row">
-              <span className="today-art done"><Art id={doneModule.id} size={52} /><span className="path-check" aria-hidden><Icon name="check" size={14} /></span></span>
-              <span className="grow">
-                <span className="xsmall muted today-kicker">Dagens modul är klar</span>
-                <h2 id="module-title" className="today-card-title">{doneModule.titleSv}</h2>
-              </span>
-            </div>
-            <a className="today-sub row" href={href({ name: 'converse', id: doneModule.id })} style={{ gap: 10, color: 'inherit', textDecoration: 'none' }}>
-              <span className="icon-circle" aria-hidden><Icon name="chat" size={16} /></span>
-              <span className="grow small">Samtalsövning <span className="muted">· frivillig</span></span>
-              <Icon name="chevron" size={16} />
-            </a>
-          </>
-        ) : rec ? (
-          <>
-            <div className="today-row">
-              <a className="today-art" href={href({ name: 'module', id: rec.id })} aria-label={`Om modulen ${rec.titleSv}`}><Art id={rec.id} size={52} /></a>
-              <span className="grow">
-                <span className="xsmall muted today-kicker">{partDone ? 'Dagens ord är klara' : 'Dagens modul'}{recPlace?.systemTitle ? ` · ${recPlace.systemTitle}` : ''}</span>
-                <h2 id="module-title" className="today-card-title">{rec.titleSv}</h2>
-                <span className="xsmall muted">{newWordsOf(rec.id)} nya ord{partLabel ? ` · del ${partLabel.part} av ${partLabel.parts}` : ''}{waiting ? ' · nästa del i morgon' : ''}</span>
-              </span>
-            </div>
-            {moduleRoute && !partDone && (
-              <button className={`btn block today-go${next?.route === moduleRoute ? '' : ' secondary'}`} onClick={() => navigate(moduleRoute)}>
-                <span className="today-go-main">{recProgress ? 'Fortsätt' : 'Börja'}</span>
-              </button>
-            )}
-          </>
-        ) : <div className="small muted" id="module-title">Alla moduler är klara.</div>}
-      </section>
-
-      {/* 1.17 (punkt 9): today's review, with the day's text after it. */}
-      <section className={`card today-card${next?.route === reviewRoute || next?.route === textRoute ? ' up-next' : ''}`} aria-labelledby="review-title">
-        <div className="today-row">
-          <span className={`icon-circle big ${reviewDone || day?.noReviewMaterial ? 'done' : ''}`} aria-hidden><Icon name={reviewDone || day?.noReviewMaterial ? 'check' : 'review'} size={22} /></span>
-          <span className="grow">
-            <h2 id="review-title" className="today-card-title">Dagens repetition</h2>
-            <span className="xsmall muted">
-              {!day ? 'Förbereds…' : day.noReviewMaterial ? 'Börjar när du har lärt dig dina första ord.'
-                : reviewDone ? `Klar · ${day?.reviewTarget ?? 0} ord`
-                : `${reviewLeft} ord kvar${reviewMinutes ? ` · ungefär ${reviewMinutes} min` : ''}`}
-            </span>
-          </span>
-        </div>
-        {reviewOpen && (
-          <button className={`btn block today-go${allDone || next?.route !== reviewRoute ? ' secondary' : ''}`} onClick={() => navigate(reviewRoute)}>
-            <span className="today-go-main">{(day?.reviewIndex ?? 0) > 0 ? 'Fortsätt' : allDone ? 'Repetera också (frivilligt)' : 'Börja'}</span>
-          </button>
-        )}
-        {text && (
-          <div className="today-sub row" style={{ gap: 10 }}>
-            <span className={`ok-dot ${text.completedAt ? '' : 'todo'}`}>{text.completedAt && <Icon name="check" size={14} />}</span>
-            <span className="grow small">Dagens text · <span className="muted">{getContent().getModule(text.moduleId)?.titleSv} · {Object.keys(text.answers).length} av {text.questionIds.length} frågor</span></span>
-            {textOpen && <a className={`btn small ${reviewOpen ? 'secondary' : ''}`} href={href(textRoute)} aria-label={textLabel}>{text.index > 0 ? 'Fortsätt' : 'Läs'}</a>}
-          </div>
-        )}
-        {load && load.debt > 0 && reviewDone && (
-          <div className="today-sub row between small">
-            <span><strong>{load.debt} förfallna ord</strong> <span className="muted">ryms inte i dagens repetition.</span></span>
-            <a className="btn secondary small" href={href({ name: 'review' })}>Extra</a>
-          </div>
-        )}
-      </section>
-
-      {tomorrow && <div className="xsmall muted home-tomorrow">I morgon: {tomorrow}</div>}
-
-      {wotd && (
-        <button className="card clickable word-of-day" onClick={() => dict.open({ senseId: wotd.sense.id })} aria-label={`Dagens ord: ${wotd.entry.lemma}`}>
-          <span className="grow">
-            <span className="xsmall muted today-kicker">Dagens ord</span>
-            <strong className="wotd-lemma">{wotd.entry.lemma}</strong>
-            <Ja text={wotd.sense.ja} className="small ja-gloss" />
-          </span>
-          <Icon name="chevron" size={18} />
-        </button>
-      )}
-
-      {streak && today && (
-        <a className="card clickable home-week" href={href({ name: 'stats' })} aria-label={`Veckans streak: ${streak.current} ${streak.current === 1 ? 'dag' : 'dagar'}. Statistik`}>
-          <div className="week">
-            {calendarDays(streak, weekOf(today), today, installDate ?? today).map((d) => (
-              <div key={d.date} className="day">
-                <span className={`dot ${d.mark}`} aria-label={`${d.date}: ${MARK_SV[d.mark]}`}>{d.mark === 'frozen' ? <Icon name="snow" size={13} /> : d.mark === 'completed' || d.mark === 'today-done' ? <Icon name="check" size={13} /> : ''}</span>
-                {weekdayShortSv(d.date)}
-              </div>
-            ))}
-          </div>
-          <Icon name="chevron" size={18} />
-        </a>
-      )}
+      {wotd && <WordOfDayCard key={wotd.sense.id} senseId={wotd.sense.id} lemma={wotd.entry.lemma} ja={wotd.sense.ja} onOpen={() => dict.open({ senseId: wotd.sense.id })} />}
     </div>
+  );
+}
+
+/** 1.18 (del 1, A8): Dagens ord as a card that turns over – the Swedish word, and on the back the Japanese, the
+ *  picture and an example. The full sense is loaded only when the card is turned. */
+function WordOfDayCard({ senseId, lemma, ja, onOpen }: { senseId: string; lemma: string; ja: string; onOpen: () => void }) {
+  const [flipped, setFlipped] = useState(false);
+  const [, setLoaded] = useState(0);
+  const repo = getContent();
+  useEffect(() => { if (flipped && !repo.getSense(senseId)) repo.ensureSenses([senseId]).then(() => setLoaded((n) => n + 1)).catch(() => {}); }, [flipped, senseId, repo]);
+  const ex = repo.getSense(senseId)?.sense.examples[0];
+  return (
+    <section className={`wotd${flipped ? ' flipped' : ''}`} aria-label="Dagens ord">
+      <button type="button" className="wotd-inner" onClick={() => { setFlipped(!flipped); fx.tap(); }} aria-pressed={flipped} aria-label={flipped ? `Dagens ord ${lemma}: ${ja}. Vänd tillbaka` : `Dagens ord: ${lemma}. Vänd kortet`}>
+        <span className="wotd-face wotd-front">
+          <span className="xsmall muted today-kicker">Dagens ord</span>
+          <strong className="wotd-lemma" lang="sv">{lemma}</strong>
+          <span className="xsmall muted">Tryck för att vända</span>
+        </span>
+        <span className="wotd-face wotd-back" aria-hidden={!flipped}>
+          {flipped && imageFor(senseId) && <span className="wotd-art"><WordImage senseId={senseId} size={64} /></span>}
+          <span className="wotd-text">
+            <strong className="small" lang="sv">{lemma}</strong>
+            <Ja text={ja} className="ja-gloss" />
+            {ex && <span className="xsmall wotd-ex" lang="sv">{ex.sv}</span>}
+          </span>
+        </span>
+      </button>
+      {flipped && <button type="button" className="btn ghost small wotd-open" onClick={onOpen}>Öppna i ordboken</button>}
+    </section>
   );
 }

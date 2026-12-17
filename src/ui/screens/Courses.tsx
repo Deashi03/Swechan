@@ -40,6 +40,18 @@ function useRecommendedId(): string | undefined {
   return useLiveQuery(async () => (await recommendedModule())?.id, []);
 }
 
+/** 1.16/1.18 (del 1, B1): the module finished last today – Urara hops from it once, on whichever stig it is drawn. */
+export function useHop(): { from: string; onStart: () => void } | undefined {
+  const today = useToday();
+  const day = useLiveQuery(() => (today ? getDb().dailySessions.get(today) : undefined), [today]);
+  const hopFrom = day?.modulesCompleted[day.modulesCompleted.length - 1];
+  return useMemo(() => {
+    if (!hopFrom) return undefined;
+    try { if (localStorage.getItem('swechan.hopSeen') === hopFrom) return undefined; } catch { return undefined; }
+    return { from: hopFrom, onStart: () => { try { localStorage.setItem('swechan.hopSeen', hopFrom); } catch { /* private mode */ } } };
+  }, [hopFrom]);
+}
+
 function useOpened(): Set<string> {
   return useLiveQuery(async () => new Set((await getDb().rewards.toArray()).map((r) => r.id)), [], new Set<string>());
 }
@@ -54,16 +66,9 @@ export function SystemsOverview() {
   const done = useDone();
   const learned = useLearned();
   const recId = useRecommendedId();
-  const today = useToday();
-  const day = useLiveQuery(() => (today ? getDb().dailySessions.get(today) : undefined), [today]);
   const [stig, setStig] = useState<string>(() => { try { return localStorage.getItem('swechan.homeStig') ?? 'vardag'; } catch { return 'vardag'; } });
   const choose = (id: string) => { setStig(id); try { localStorage.setItem('swechan.homeStig', id); } catch { /* private mode */ } };
-  const hopFrom = day?.modulesCompleted[day.modulesCompleted.length - 1];
-  const hop = useMemo(() => {
-    if (!hopFrom) return undefined;
-    try { if (localStorage.getItem('swechan.hopSeen') === hopFrom) return undefined; } catch { return undefined; }
-    return { from: hopFrom, onStart: () => { try { localStorage.setItem('swechan.hopSeen', hopFrom); } catch { /* private mode */ } } };
-  }, [hopFrom]);
+  const hop = useHop();
   if (!path || !done) return null;
   const repo = getContent();
   const newWordsOf = (id: string) => (repo.getModule(id)?.words ?? []).filter((w) => !learned?.has(w.senseId)).length;
@@ -71,6 +76,8 @@ export function SystemsOverview() {
   const shown = stigar.find((st) => st.id === stig && st.id !== 'universitet') ?? stigar[0]!;
   return (
     <section className="stack-sm" aria-label="Tre stigar">
+      {/* 1.18 (del 1, B4): the three buttons stay at the top while the stig scrolls. */}
+      <div className="stig-bar">
       <div className="system-bars three" role="group" aria-label="Stigar">
         {stigar.map((st) => {
           const course = st.system && st.id !== 'universitet' ? path.currentCourse(st.system, done) : undefined;
@@ -81,13 +88,14 @@ export function SystemsOverview() {
             <>
               <strong>{st.titleSv}</strong>
               <ProgressBar value={doneN} max={ids.length} label={st.titleSv} onPrimary />
-              <span className="xsmall">{course ? `${course.titleSv} · ` : ''}{fmt(doneN)} av {fmt(ids.length)}</span>
+              <span className="xsmall">{fmt(doneN)} av {fmt(ids.length)}</span>
             </>
           );
           return st.id === 'universitet'
             ? <a key={st.id} className={`system-bar ${st.tone}`} href={href(st.route)} aria-label={`${label}. Öppna Universitet`}>{body}</a>
             : <button key={st.id} type="button" className={`system-bar ${st.tone}${shown.id === st.id ? ' on' : ''}`} aria-pressed={shown.id === st.id} aria-label={label} onClick={() => choose(st.id)}>{body}</button>;
         })}
+      </div>
       </div>
       <a className="row xsmall stig-open" href={href(shown.route)}>Kurser och spår i {shown.titleSv} <Icon name="chevron" size={14} /></a>
       {/* 1.17.1 (S1): the stig is part of the page, and the page scrolls it. */}
@@ -180,6 +188,7 @@ function UniversityView({ path, done, initialPath }: { path: TrackPath; done: Se
   const learned = useLearned();
   const newWordsOf = (id: string) => (repo.getModule(id)?.words ?? []).filter((w) => !learned?.has(w.senseId)).length;
   const recId = useRecommendedId();
+  const hop = useHop();
   const paths = path.universityPaths();
   const sys = path.systems.find((s) => s.id === 'universitet')!;
   const [picking, setPicking] = useState(false);
@@ -242,7 +251,7 @@ function UniversityView({ path, done, initialPath }: { path: TrackPath; done: Se
               </div>
               {/* 1.17.2 (produktägaren): Universitet has three stigar, STEM, Humaniora and Samhälle, with no further
                   division – one stig each, in the order the modules come. */}
-              <StigView path={path} ids={ids} done={done} tone={sp.id} title={sp.titleSv} newWordsOf={newWordsOf} currentId={recId} page />
+              <StigView path={path} ids={ids} done={done} tone={sp.id} title={sp.titleSv} newWordsOf={newWordsOf} currentId={recId} hop={hop} page />
             </section>
           );
         })}
@@ -352,6 +361,7 @@ function StigScreen({ path, back, onBack, title, art, ids, intro, tone }: { path
   const done = useDone();
   const learned = useLearned();
   const recId = useRecommendedId();
+  const hop = useHop();
   const repo = getContent();
   const mods = useMemo(() => ids.filter((id) => repo.getModule(id)), [ids, repo]);
   if (!done) return <PageSkeleton />;
@@ -369,7 +379,7 @@ function StigScreen({ path, back, onBack, title, art, ids, intro, tone }: { path
         </div>
       </header>
       {intro}
-      <StigView path={path} ids={mods} done={done} tone={tone} newWordsOf={newWordsOf} currentId={recId} page />
+      <StigView path={path} ids={mods} done={done} tone={tone} newWordsOf={newWordsOf} currentId={recId} hop={hop} page />
     </div>
   );
 }

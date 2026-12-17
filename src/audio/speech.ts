@@ -27,7 +27,7 @@ export interface SpeechService {
   state?(): SpeechState;
 }
 
-export type SpeechState = { supported: boolean; voice: string; voices: number; speaking: boolean; pending: boolean; paused: boolean; asked: number; started: number };
+export type SpeechState = { supported: boolean; voice: string; voices: number; speaking: boolean; pending: boolean; paused: boolean; asked: number; started: number; retried?: number; lost?: number };
 
 /** Roughly how long a Swedish text takes to read, plus a margin: the guard for voices that never fire `onend`. */
 export const guardMs = (text: string, rate = 0.9) => Math.round(1500 + (text.length * 85) / rate);
@@ -38,6 +38,13 @@ export const isAppleMobile = () =>
   typeof navigator !== 'undefined' &&
   navigator.vendor.startsWith('Apple') &&
   (/iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1));
+
+/** 1.18 (B5): how long an utterance may take to start before it is tried again. */
+export const START_WATCH_MS = 1200;
+/** Browsers that fire `onstart` (all real ones). The test stubs without it are left alone. */
+const canWatch = (u: object) => 'onstart' in u;
+/** The screen, for the log. */
+const where = () => (typeof location !== 'undefined' ? location.hash.replace(/^#\/?/, '').split('/').slice(0, 3).join('/') || 'hem' : '');
 
 /** Picks the Swedish voice from a voice list. Exported for tests. */
 export function pickSwedish(voices: Pick<SpeechSynthesisVoice, 'lang' | 'localService'>[]) {
@@ -67,6 +74,9 @@ class BrowserSpeech implements SpeechService {
   /** 1.5.1: utterances that actually started (for Ljuddiagnos). */
   started = 0;
   spoken = 0;
+  /** 1.18: utterances tried again, and utterances lost (for Ljuddiagnos and the measurement report). */
+  retried = 0;
+  lost = 0;
   /** Everything Ljuddiagnos shows about the speech right now. */
   state(): SpeechState {
     const ok = typeof window !== 'undefined' && 'speechSynthesis' in window;
@@ -76,7 +86,7 @@ class BrowserSpeech implements SpeechService {
       voice: this.voiceName ?? 'ingen',
       voices: synth ? synth.getVoices().length : 0,
       speaking: !!synth?.speaking, pending: !!synth?.pending, paused: !!synth?.paused,
-      asked: this.spoken, started: this.started,
+      asked: this.spoken, started: this.started, retried: this.retried, lost: this.lost,
     };
   }
   get voiceName() { return this.voice?.name ?? (this.langOnly ? 'Systemets svenska röst' : null); }
@@ -117,39 +127,68 @@ class BrowserSpeech implements SpeechService {
     if (!this.voice) this.pick();
     if ((!this.voice && !this.langOnly) || !queue.length) { opts.onEnd?.(); return; }
     const synth = window.speechSynthesis;
-    if (synth.speaking || synth.pending) synth.cancel();
+    // 1.18 (del 1, B5): Safari on iPhone can drop an utterance that is spoken right after cancel(). When something
+    // was playing (the learner tapped on before the reading ended), wait until the stop has settled, at most 250 ms.
+    const busy = synth.speaking || synth.pending;
+    if (busy) synth.cancel();
     const rate = opts.rate ?? 0.9;
     const next = (i: number) => {
       if (run !== this.run) return;
       if (i >= queue.length) { this.current = null; opts.onEnd?.(); return; }
       const text = opts.raw ? queue[i]! : applyPronunciations(queue[i]!);
-      const u = new SpeechSynthesisUtterance(text);
-      if (this.voice) u.voice = this.voice;
-      u.lang = this.voice?.lang ?? 'sv-SE';
-      u.rate = rate;
       let done = false;
+      let started = false;
+      let guard: ReturnType<typeof setTimeout> | undefined;
+      let watch: ReturnType<typeof setTimeout> | undefined;
       const after = () => {
         if (done) return;
         done = true;
         clearTimeout(guard);
+        clearTimeout(watch);
         if (i + 1 < queue.length) setTimeout(() => next(i + 1), opts.gapMs ?? 1500);
         else next(i + 1);
       };
-      u.onend = after;
-      u.onerror = (e) => {
-        // 1.5.1: the reason is shown in Ljuddiagnos. "interrupted"/"canceled" also come when the app itself stops.
-        const why = (e as SpeechSynthesisErrorEvent).error ?? 'okänt';
-        if (run === this.run || (why !== 'interrupted' && why !== 'canceled')) audioLog.add(`uppläsning fel: ${why}`);
-        after();
+      const say = (attempt: number) => {
+        const u = new SpeechSynthesisUtterance(text);
+        const watchable = canWatch(u);
+        if (this.voice) u.voice = this.voice;
+        u.lang = this.voice?.lang ?? 'sv-SE';
+        u.rate = rate;
+        u.onend = () => { if (this.current === u) after(); };
+        u.onerror = (e) => {
+          // 1.5.1: the reason is shown in Ljuddiagnos. "interrupted"/"canceled" also come when the app itself stops.
+          const why = (e as SpeechSynthesisErrorEvent).error ?? 'okänt';
+          if (run === this.run || (why !== 'interrupted' && why !== 'canceled')) audioLog.add(`uppläsning fel: ${why} (${where()})`);
+          if (this.current === u) after();
+        };
+        u.onstart = () => { started = true; this.started++; };
+        this.current = u;
+        this.spoken++;
+        if (synth.paused) synth.resume();
+        synth.speak(u);
+        // 1.18 (B5): an utterance that never starts is tried once more, and every one that is lost is logged.
+        clearTimeout(watch);
+        if (watchable) watch = setTimeout(() => {
+          if (started || done || run !== this.run) return;
+          if (attempt === 0) {
+            audioLog.add(`uppläsningen startade inte, försöker igen (${where()})`);
+            this.retried++;
+            if (synth.speaking || synth.pending) synth.cancel();
+            setTimeout(() => { if (run === this.run && !done) say(1); }, 120);
+          } else { audioLog.add(`uppläsningen uteblev (${where()})`); this.lost++; }
+        }, START_WATCH_MS);
       };
-      u.onstart = () => { this.started++; };
-      const guard = setTimeout(after, guardMs(text, rate));
-      this.current = u;
-      this.spoken++;
-      if (synth.paused) synth.resume();
-      synth.speak(u);
+      guard = setTimeout(after, guardMs(text, rate) + START_WATCH_MS);
+      say(0);
     };
-    next(0);
+    if (!busy) { next(0); return; }
+    const t0 = Date.now();
+    const wait = () => {
+      if (run !== this.run) return;
+      if ((!synth.speaking && !synth.pending) || Date.now() - t0 >= 250) next(0);
+      else setTimeout(wait, 25);
+    };
+    setTimeout(wait, 40);
   }
 
   stop() {

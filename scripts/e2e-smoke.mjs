@@ -195,8 +195,9 @@ async function tallSurfaces(where) {
 // 1.17.1: Kurser shows the stigar first; the topics and Min kö are one tap away.
 const toTopics = () => page.getByRole('button', { name: 'Ämnen och Min kö' }).click();
 const homeReady = () => page.getByRole('heading', { name: 'Dagens repetition' }).waitFor();
-const startReview = () => page.locator('section[aria-labelledby="review-title"]').getByRole('button', { name: /^(Börja|Fortsätt|Repetera också \(frivilligt\))$/ }).click();
-const startModule = () => page.locator('section[aria-labelledby="module-title"]').getByRole('button', { name: /^(Börja|Fortsätt)$/ }).click();
+// 1.18 (del 1): one card for the day – the part is the card's button when it is next, otherwise its row.
+const startReview = () => page.locator('.day-card [data-part="review"]').first().click();
+const startModule = () => page.locator('.day-card [data-part="module"]').first().click();
 const isoDay = () => `2026-11-${String(day).padStart(2, '0')}`;
 
 /**
@@ -239,7 +240,7 @@ async function doModule(moduleTitleRe, { checks = false, promptIncludes = null, 
   await click('Jag har läst texten');
   await answerQuestions('Klar med läsningen');
   // 1.6: steps 1 and 2 complete the module; the conversation is an optional link
-  assert(await visible(page.getByText('Modulen är klar.', { exact: false })), `module counts after reading (${moduleTitleRe})`);
+  assert(await visible(page.getByRole('heading', { name: 'Modulen är klar!' })), `module counts after reading (${moduleTitleRe})`);
   await click('Prata om orden (frivilligt)');
   await click('Kopiera samtalsprompt');
   const clip = await page.evaluate(() => navigator.clipboard.readText());
@@ -288,12 +289,13 @@ try {
 
   // 3–4: home with streak + two tasks ------------------------------------
   await homeReady();
-  assert(await visible(page.getByText('Börjar när du har lärt dig dina första ord.')), 'day 1: no review material → review counts as done');
-  assert(await visible(page.getByLabel(/Streak: 0 dagar/)), 'streak starts at 0');
+  assert(await visible(page.getByText('Börjar när du har lärt dig dina första ord')), 'day 1: no review material → review counts as done');
+  assert(await visible(page.getByLabel(/streak: 0 dagar/i)), 'streak starts at 0');
   await shot('02-home-day1');
   // 1.17 (del 2, punkt 9): the home screen is the day's routine – no stig; Urara's face opens her menu.
   assert((await page.getByRole('region', { name: 'Stigen' }).count()) === 0, '1.17: the home screen has no stig');
-  assert(await visible(page.locator('section[aria-labelledby="module-title"]').getByRole('button', { name: 'Börja' })), '1.17: today\'s module has its own card with "Börja"');
+  assert(await visible(page.locator('.day-card [data-part="module"]').getByText('Börja')), '1.18: the day\'s card has one "Börja", for the module on day 1');
+  assert((await page.locator('.day-card .today-go').count()) === 1, '1.18: exactly one button on the day\'s card');
   await page.getByRole('button', { name: /^Uraras meny/ }).click();
   assert(await visible(page.getByRole('list', { name: 'Uraras meny' }).getByRole('link', { name: /Inställningar/ })), '1.17: Urara\'s menu has Statistik, Kapitel och pokaler, Inställningar');
   await shot('02a-urara-menu');
@@ -386,7 +388,7 @@ try {
       await shot('06b-greeting');
       await click('Till dagens pass');
       await homeReady();
-      assert(await visible(page.getByText(/\d+ ord kvar/)), 'day 2: review of yesterday\'s words (1.3: what is due, one card per word)');
+      assert(await visible(page.getByText(/\d+ ord att repetera/)), 'day 2: review of yesterday\'s words (1.3: what is due, one card per word)');
       await shot('07-home-day2');
       await startReview();
       await runExercises('Dagens repetition är klar!');
@@ -396,7 +398,7 @@ try {
       assert(await visible(page.getByText('Dagen är klar')), 'day 2 is complete after the review alone');
       assert(await visible(page.getByLabel(/Streak: 2 dagar/)), 'streak is 2 after day 2');
       // 1.6 (etapp 3): no earlier text yet, so no text review
-      if (partDone) assert(!(await page.locator('.today-sub').getByText(/Dagens text/).isVisible().catch(() => false)), 'no text review before a text has been read');
+      if (partDone) assert(!(await page.locator('.day-card').getByText(/Dagens text/).isVisible().catch(() => false)), 'no text review before a text has been read');
   };
   await doModule('Hemmet', { checks: true, onPart: async () => { partDone = true; await dayOneAndTwo(); } });
   if (!partDone) {
@@ -407,7 +409,7 @@ try {
 
   // 1.6 (etapp 1): after a Vardagssvenska module the recommended module is in Universitetsord
   await toDay(4);
-  assert(await visible(page.locator('.today-kicker').getByText(/Universitetsord/)), 'day 3: the recommended module is in Universitetsord');
+  assert(await visible(page.locator('.day-card').getByText(/Dagens modul · Universitetsord/)), 'day 3: the recommended module is in Universitetsord');
   await shot('07b-home-university-day');
   // 1.17 (del 2): in Kurser the Vardagssvenska stig waits at its next module; the blue card leads to the university stigar
   await page.goto(`${BASE}#/explore`);
@@ -451,14 +453,14 @@ try {
   await runExercises('Dagens repetition är klar!');
   await click('Till startsidan');
   // 1.6 (etapp 3): the text review comes after the word review
-  await page.getByRole('link', { name: 'Läs dagens text (3 frågor)' }).click();
+  await page.locator('.day-card [data-part="text"]').first().click();
   await page.getByRole('heading', { level: 1 }).first().waitFor();
   await shot('08a-text-review');
   await click(/Jag har läst texten/);
   await answerQuestions('Klar med textrepetitionen');
   assert(await visible(page.getByText('Textrepetitionen är klar!')), 'the text review is done after three questions');
   await click('Till startsidan');
-  assert(await visible(page.locator('.today-sub').getByText(/Dagens text/)), 'the home screen shows the day\'s text');
+  assert(await visible(page.locator('.day-card').getByText(/Dagens text/)), 'the home screen shows the day\'s text');
   await startModule();
   await doModule('Ordklasser');
 

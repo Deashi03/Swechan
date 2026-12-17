@@ -30,3 +30,18 @@ export function homeStigar(path: TrackPath): HomeStig[] {
     { id: 'universitet', titleSv: 'Universitet', tone: 'universitet', system: 'universitet', ids: path.modulesOf('universitet').filter((m) => !ownIds.has(m)), route: { name: 'system', id: 'universitet' } },
   ];
 }
+
+/**
+ * 1.18 (del 1, B1): where the learner goes after a finished module – the stig the module lies on, with that stig
+ * chosen, so that Urara's hop plays there. Vardagssvenska and Grundsvenska are in Kurser; a university module
+ * opens its stig in Universitet.
+ */
+export function stigRouteFor(path: TrackPath, moduleId: string): Route {
+  const st = homeStigar(path).find((s) => s.id !== 'universitet' && s.ids.includes(moduleId));
+  if (st) {
+    try { localStorage.setItem('swechan.homeStig', st.id); } catch { /* private mode */ }
+    return { name: 'explore' };
+  }
+  const up = path.universityPaths().find((p) => path.modulesOfPath(p.id).includes(moduleId));
+  return up ? { name: 'studyPath', id: up.id } : { name: 'explore' };
+}

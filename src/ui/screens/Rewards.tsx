@@ -22,6 +22,9 @@ import { getDb, getMeta } from '../../storage/db';
 import type { PlacementResult, RewardRecord } from '../../storage/types';
 import { useTrackPath } from '../app/hooks';
 import { goBack, href, navigate } from '../app/router';
+import { useHop } from './Courses';
+import { showStigarNext } from './Explore';
+import { stigRouteFor } from '../home/stigar';
 import { Avatar } from '../avatar/Avatar';
 import { Icon } from '../components/Icon';
 import { Ja } from '../components/Ja';
@@ -88,6 +91,7 @@ export function RewardScreen() {
   const [index, setIndex] = useState(0);
   const [rec, setRec] = useState<RewardRecord | null>(null);
   const next = useLiveQuery(() => recommendedModule(), []);
+  const hop = useHop();
   useEffect(() => { if (path && !queue) getPendingRewards(path).then(setQueue, () => setQueue([])); }, [path, queue]);
   const current = queue?.[index];
   const opening = useRef<string | null>(null);
@@ -110,7 +114,9 @@ export function RewardScreen() {
     );
   }
   const more = index < queue.length - 1;
-  const goOn = () => { if (more) { setRec(null); setIndex(index + 1); } else navigate({ name: 'home' }, { replace: true }); };
+  // 1.18 (del 1, B1): after the last chest, on to the stig of the module just finished (Urara's hop), if any.
+  const leave = () => { if (path && hop) { showStigarNext(); navigate(stigRouteFor(path, hop.from), { replace: true }); } else navigate({ name: 'home' }, { replace: true }); };
+  const goOn = () => { if (more) { setRec(null); setIndex(index + 1); } else leave(); };
 
   if (current.kind === 'chapter') {
     const moment = CHEST_MOMENTS.find((m) => m.name === shown?.moment);

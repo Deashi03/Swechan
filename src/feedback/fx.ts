@@ -916,37 +916,49 @@ export const HOP = { check: 0, fill: 0.36, crouch: 1.0, jump: 1.18, land: 1.66, 
 
 /** Ljudet till hoppet: bocken (två träklubbor), tre stigande toner medan vägen fylls, ett glid uppåt
  *  i hoppet, och en mjuk duns med tre ljusa toner och glitter när hon landar. */
-function hopSound() {
+function hopSound(o = 0) {
   syncLog.sound()
-  musicUntil = performance.now() + 3200
+  musicUntil = performance.now() + 3200 + o * 1000
   // Bocken: en kvint, kort och varm.
-  mallet(note(7), HOP.check, 0.32, 0.2)
-  mallet(note(12), HOP.check + 0.085, 0.5, 0.22)
+  mallet(note(7), o + HOP.check, 0.32, 0.2)
+  mallet(note(12), o + HOP.check + 0.085, 0.5, 0.22)
   // Vägen fylls: tre toner uppåt (C–E–G), var och en lite ljusare.
   ;[0, 4, 7].forEach((semi, i) => {
-    mallet(note(semi), HOP.fill + i * 0.19, 0.4, 0.16 + i * 0.02)
-    harp(note(semi + 12), HOP.fill + i * 0.19 + 0.03, 0.06)
+    mallet(note(semi), o + HOP.fill + i * 0.19, 0.4, 0.16 + i * 0.02)
+    harp(note(semi + 12), o + HOP.fill + i * 0.19 + 0.03, 0.06)
   })
-  noise(HOP.fill, 0.6, { from: 700, to: 2600, q: 0.8, gain: 0.02 })
+  noise(o + HOP.fill, 0.6, { from: 700, to: 2600, q: 0.8, gain: 0.02 })
   // Ansatsen och hoppet: ett kort tag nedåt, sedan ett glid uppåt med luft.
-  tone(392, HOP.crouch, 0.16, { type: 'triangle', gain: 0.1, slideTo: 330 })
-  tone(440, HOP.jump, 0.42, { gain: 0.15, slideTo: 1175, attack: 0.02 })
-  tone(880, HOP.jump + 0.02, 0.4, { gain: 0.05, slideTo: 2350, attack: 0.03 })
-  noise(HOP.jump, 0.4, { from: 900, to: 5200, q: 0.7, gain: 0.035 })
+  tone(392, o + HOP.crouch, 0.16, { type: 'triangle', gain: 0.1, slideTo: 330 })
+  tone(440, o + HOP.jump, 0.42, { gain: 0.15, slideTo: 1175, attack: 0.02 })
+  tone(880, o + HOP.jump + 0.02, 0.4, { gain: 0.05, slideTo: 2350, attack: 0.03 })
+  noise(o + HOP.jump, 0.4, { from: 900, to: 5200, q: 0.7, gain: 0.035 })
   // Landningen: en mjuk duns, tre ljusa toner (G–C–E) och glitter.
-  bass(note(-17), HOP.land, 0.34, 0.26)
-  noise(HOP.land, 0.08, { from: 220, gain: 0.14, type: 'lowpass' })
+  bass(note(-17), o + HOP.land, 0.34, 0.26)
+  noise(o + HOP.land, 0.08, { from: 220, gain: 0.14, type: 'lowpass' })
   ;[7, 12, 16].forEach((semi, i) => {
-    mallet(note(semi), HOP.land + 0.05 + i * 0.075, i === 2 ? 0.8 : 0.45, 0.22)
-    if (i === 2) bell(note(semi + 12), HOP.land + 0.05 + i * 0.075, 1.1, 0.07)
+    mallet(note(semi), o + HOP.land + 0.05 + i * 0.075, i === 2 ? 0.8 : 0.45, 0.22)
+    if (i === 2) bell(note(semi + 12), o + HOP.land + 0.05 + i * 0.075, 1.1, 0.07)
   })
-  sparkle(note(28), HOP.land + 0.3, 4, 0.045)
-  vibrate([10, Math.round(HOP.land * 1000) - 10, 22])
+  sparkle(note(28), o + HOP.land + 0.3, 4, 0.045)
+  vibrate([10, Math.round(o + HOP.land * 1000) - 10, 22])
 }
 
 /** Spelar hoppets ljud och returnerar hur många millisekunder bilden ska vänta för att gå i takt. */
+/** 1.18 (del 1, A1 + L1): before the hop the finished module is stamped – the circle fills clockwise and the
+ *  check is drawn. The hop starts HOP_STAMP seconds later. */
+export const HOP_STAMP = 0.6
+
+/** L1, the stamp: a dull thud at 110 Hz and a short rustle of paper. */
+function stampSound() {
+  tone(110, 0.38, 0.08, { type: 'sine', gain: 0.4, slideTo: 90 })
+  noise(0.38, 0.09, { from: 1800, to: 4200, q: 0.6, gain: 0.05 })
+}
+
 export function hopScene(): number {
-  hopSound()
+  syncLog.sound()
+  stampSound()
+  hopSound(HOP_STAMP)
   return lagMs()
 }
 
