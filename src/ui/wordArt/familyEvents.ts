@@ -4,7 +4,7 @@
  * arms (a pose never shows a third arm); the person a word is about is in colour and the others are
  * muted or grey; abstract words are small symbolic scenes.
  */
-import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, sparkle, star, waBob, waIn, waPulse, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, sparkle, star, waBob, waIn, waPulse, waGrow, type Svg } from './kit';
 import { HL, T, balloon, bubble, cup, envelope, heart, note, sun, thought } from './people';
 import { coin, greyed, table } from './blindFix';
 import { checkIcon, heartIcon } from './labelIcons';
@@ -179,7 +179,7 @@ const kidsHats = [C.red, C.green, C.purple, C.sky];
 
 export const FAMILY_EVENT_MOTIFS: Record<string, Svg> = {
   // ── Födelsedagar ────────────────────────────────────────────────
-  'hög.fylla-år': all(ground, greyed(fig({ x: 28, h: 0.58 })), T(28, 38, '5', 14, C.grey), arrow(44, 70, 62, 70, HL, 3), fig({ x: 88, h: 0.7, top: C.orange, crown: true }), circle(88, 18, 11, YEL, C.ink, 1.8), T(88, 23, '6', 14)),
+  'hög.fylla-år': all(ground, greyed(fig({ x: 28, h: 0.58 })), T(28, 38, '5', 14, C.grey), waIn('hog-fylla-ar-pil', -8, 0, arrow(44, 70, 62, 70, HL, 3)), fig({ x: 88, h: 0.7, top: C.orange, crown: true }), waGrow('hog-fylla-ar', circle(88, 18, 11, YEL, C.ink, 1.8), T(88, 23, '6', 14))),
   'hög.födelsedagsbarn': all(ground, muted(fig({ x: 20, h: 0.62, mood: 'sing', hat: C.green }), fig({ x: 100, h: 0.62, mood: 'sing', hat: C.purple })), fig({ x: 60, h: 0.72, top: C.orange, crown: true, mood: 'laugh' }), mark(60, 22), gift(36, 104, 0.55, C.red), gift(84, 104, 0.55, C.sky, C.pink), notes([[16, 30, 0.7], [104, 28, 0.7]])),
   'hög.önska-sig': all(ground, fig({ x: 34, h: 0.7, top: C.orange, l: [[-13, -38], [-16, -22], [-6, -12]], r: [[13, -38], [16, -22], [6, -12]] }), thought(82, 30, 50, all(bike(82, 34, 0.9))), heartIcon(60, 52, 1, C.red)),
   'hög.inbjudningskort': all(envelope(84, 90, 1.1), card(54, 54, 1.9, all(ellipse(-11, -6, 4, 5, C.red, C.ink, 1), line('M-11 -1 C-12 2 -10 4 -11 7', C.ink, 0.6), ellipse(-5, -8, 3.4, 4.4, YEL, C.ink, 1), line('M-5 -3.6 C-6 0 -4 2 -5 5', C.ink, 0.6), g('translate(4 6) scale(0.42)', cake(0, 0, { w: 36, h: 14, candles: 3 })), line('M-14 10 L-4 10', C.grey, 1.2)), WHITE, -8), sparkle(16, 20, 5)),

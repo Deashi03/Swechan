@@ -2,7 +2,7 @@
  * Shoes and accessories (0.18, backfill of Kläder & stil 308–314): everyday and dress shoes,
  * hats and caps, scarves and mittens, bags, jewellery and watches, belts and small accessories.
  */
-import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, sparkle, waIn, waShake, waSway, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, moving, path, rect, sparkle, waIn, waShake, waSway, waPulse, type Svg } from './kit';
 import { figure } from './figures';
 import { HL, T } from './people';
 import { ground } from './homeKit';
@@ -72,7 +72,7 @@ export const ACCESSORY_MOTIFS: Record<string, Svg> = {
   'acc.sula': all(ground, shoe('boot', 60, 92, 1.5, '#a0673d'), rect(10, 82, 100, 16, 'none', 4, HL, 2.6)),
   'acc.skosnöre': all(shoe('sneaker', 60, 104, 1.6, C.white), path('M60 70 C40 56 40 82 60 72 C80 56 80 82 60 70', 'none', C.red, 3), path('M60 72 C54 84 50 92 46 100 M60 72 C66 84 70 90 76 94', 'none', C.red, 3), circle(60, 70, 18, 'none', HL, 1.8)),
   'acc.skavsår': all(foot(54, 100, 1.5), g('translate(22 82)', circle(0, 0, 8, '#e88a8a', C.ink, 1.4), circle(0, -1, 5, '#f4b0b0', null)), circle(22, 82, 14, 'none', HL, 2)),
-  'acc.gå-in': all(shoe('oxford', 30, 64, 0.75, C.brown), ...[[14, 50], [40, 44]].map(([x, y]) => path(`M${x!} ${y!} l-3 -4 M${x! + 4} ${y! - 2} l0 -5`, 'none', HL, 1.6)), arrow(56, 60, 70, 60, HL, 2.2), shoe('oxford', 94, 64, 0.75, C.brown), T(30, 96, '1', 10, C.grey), T(94, 96, '20', 10, C.grey)),
+  'acc.gå-in': all(shoe('oxford', 30, 64, 0.75, C.brown), waPulse('acc-ga-in-2', ...[[14, 50], [40, 44]].map(([x, y]) => path(`M${x!} ${y!} l-3 -4 M${x! + 4} ${y! - 2} l0 -5`, 'none', HL, 1.6))), waIn('acc-ga-in', -8, 0, arrow(56, 60, 70, 60, HL, 2.2)), shoe('oxford', 94, 64, 0.75, C.brown), T(30, 96, '1', 10, C.grey), T(94, 96, '20', 10, C.grey)),
   'acc.skokräm': all(g('translate(36 86)', ellipse(0, 0, 22, 8, '#c9a06a', C.ink, 1.8), path('M-22 0 L-22 -10 L22 -10 L22 0', '#c9a06a', C.ink, 1.8), ellipse(0, -10, 22, 8, C.dark, C.ink, 1.8)), shoe('oxford', 84, 60, 0.9, C.black), g('translate(78 96) rotate(-10)', rect(-20, -6, 40, 10, C.brown, 3, C.ink, 1.4), ...[-14, -7, 0, 7, 14].map((d) => line(`M${d} 4 L${d} 10`, '#c9a06a', 2))), sparkle(100, 40, 5, C.white), sparkle(66, 44, 4, C.white)),
   // ── Finskor och klackar (309) ───────────────────────────────────
   'acc.finsko': all(ground, shoe('patent', 40, 106, 1, C.black), shoe('pump', 88, 106, 0.9, C.red), sparkle(64, 30, 6, C.gold)),

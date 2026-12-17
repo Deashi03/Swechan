@@ -8,7 +8,7 @@
  * along an orange arrow, or the oxygen is grey and crossed out and only a small bolt comes out).
  * Digits and maths signs only; no words, no brands and no pointing fingers.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, waIn, type Svg } from './kit';
 import { HL } from './people';
 import { greyed } from './blindFix';
 import { figure } from './figures';
@@ -184,11 +184,11 @@ export const ECOBIO_MOTIFS: Record<string, Svg> = {
     path('M44 22 C30 26 24 36 24 44', 'none', HL, 2.4), path('M24 44 L20 38 L28 38 Z', HL, null), path('M40 70 C52 80 62 84 70 86', 'none', HL, 2.4), path('M70 86 L63 87 L66 80 Z', HL, null),
     path('M96 76 C100 56 92 34 76 22', 'none', HL, 2.4), path('M76 22 L84 22 L80 28 Z', HL, null), line('M58 102 L58 34', C.grey, 1.6, '3 3')),
   'ekob.urlakning': all(bg(SKY), rect(4, 36, 112, 26, SOIL, 0, null), rect(4, 62, 112, 26, '#c9a77a', 0, null), rect(4, 88, 112, 24, '#d9c9a8', 0, null), line('M4 62 L116 62 M4 88 L116 88', C.ink, 0.8),
-    ...range(6).map((i) => line(`M${12 + i * 18} 8 l-3 8 M${20 + i * 18} 20 l-3 8`, WATER2, 1.8)),
+    waIn('ekob-urlakning-2', 3, -8, ...range(6).map((i) => line(`M${12 + i * 18} 8 l-3 8 M${20 + i * 18} 20 l-3 8`, WATER2, 1.8))),
     at(60, 36, 1, line('M0 0 L0 -14', GRASS2, 2), path('M0 -10 C-6 -14 -10 -12 -12 -10 C-8 -8 -4 -8 0 -10 Z M0 -12 C6 -16 10 -14 12 -12 C8 -10 4 -10 0 -12 Z', '#c9c86a', C.ink, 0.8), line('M0 0 L-4 10 M0 0 L4 12', '#e8d3a2', 1.2)),
     ...[[20, 44], [96, 46], [86, 54]].map(([x, y]) => circle(x!, y!, 2.6, '#3f6fb5', C.ink, 0.6)),
     ...[[30, 48, 30, 104], [60, 56, 64, 106], [88, 46, 90, 104]].map(([a, b, c, d]) => line(`M${a} ${b} L${c} ${d}`, WATER2, 3, '4 3')),
-    ...[[30, 68, '#f2c14e'], [31, 92, '#d0679a'], [62, 80, '#3f6fb5'], [63, 98, '#f2c14e'], [89, 74, '#d0679a'], [90, 96, '#3f6fb5']].map(([x, y, c]) => circle(x as number, y as number, 2.8, c as string, C.ink, 0.6)),
+    waIn('ekob-urlakning', 0, -14, ...[[30, 68, '#f2c14e'], [31, 92, '#d0679a'], [62, 80, '#3f6fb5'], [63, 98, '#f2c14e'], [89, 74, '#d0679a'], [90, 96, '#3f6fb5']].map(([x, y, c]) => circle(x as number, y as number, 2.8, c as string, C.ink, 0.6))),
     arrow(30, 100, 30, 110, HL, 2.6), arrow(64, 102, 64, 111, HL, 2.6), arrow(90, 100, 90, 110, HL, 2.6), frame(16, 64, 88, 46)),
   // ── Organismers livscykler ─────────────────────────────────────────
   'ekob.äggläggning': all(bg('#eef4ea'), path('M6 30 C30 10 90 14 114 34 C90 40 30 42 6 30 Z', LEAF, C.ink, 1.4), line('M6 30 L112 32', LEAF2, 1.2),

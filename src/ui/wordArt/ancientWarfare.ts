@@ -7,7 +7,7 @@
  * dots and the enemy is red. The thing the word names is coloured or ringed in orange; a grey copy stands
  * beside it where a contrast helps. Digits only; no words and no pointing fingers.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, waBob, waIn, waPulse, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, waBob, waIn, waPulse, moving, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, arm } from './people';
 import { P as F, type Mood, greyed } from './blindFix';
@@ -150,9 +150,9 @@ export const ANCIENT_WARFARE_MOTIFS: Record<string, Svg> = {
   // ── 2001 Bronsålderns vapen ──
   'fkrig.dolk': all(fig(34, '#b98a52', 'calm', { h: 1, bottom: '#6b5a44' }), on(34, 1, helmB()), reach(34, 1, 1, 58, 64), dagger(60, 60, 0.9, 30), ring(66, 50, 16),
     greyed(longSword(96, 92, 1.05, 0)), ground),
-  'fkrig.hugga': all(fig(38, '#b98a52', 'angry', { bottom: '#6b5a44' }), reach(38, 1, 1, 60, 30), reach(38, 1, -1, 56, 36), battleAxe(66, 46, 0.75, 52, C.silver),
+  'fkrig.hugga': all(fig(38, '#b98a52', 'angry', { bottom: '#6b5a44' }), reach(38, 1, 1, 60, 30), reach(38, 1, -1, 56, 36), moving('fkrig-hugga', '0%,100%{transform:rotate(0)}45%{transform:rotate(-16deg)}60%{transform:rotate(3deg)}72%{transform:rotate(0)}', { dur: 1.8, spin: true }, battleAxe(66, 46, 0.75, 52, C.silver)),
     path('M58 14 C76 14 90 30 92 52', 'none', HL, 2.4, ), path('M86 50 L92 56 L95 47', 'none', HL, 2.4), rect(78, 84, 34, 28, '#c9975c', 3, C.ink, 1.6), ellipse(95, 84, 17, 4, '#e3c08a', C.ink, 1.4), line('M95 80 L95 92', C.ink, 1.6),
-    path('M100 70 l4 -4 l2 3 Z M88 72 l-3 -5 l4 0 Z', '#e3c08a', C.ink, 0.8), ground),
+    waIn('fkrig-hugga-2', 0, 6, path('M100 70 l4 -4 l2 3 Z M88 72 l-3 -5 l4 0 Z', '#e3c08a', C.ink, 0.8)), ground),
   'fkrig.klinga': all(g('translate(60 60) rotate(-30)', path('M0 -58 L6 -46 L6 10 L-6 10 L-6 -46 Z', C.silver, HL, 3), line('M0 -46 L0 8', C.grey, 1.2), greyed(rect(-16, 10, 32, 5, WOOD, 1, C.ink, 1.2), rect(-3.4, 15, 6.8, 18, WOOD, 1, C.ink, 1.2), circle(0, 35, 4.4, BRONZE, C.ink, 1.2)))),
   'fkrig.egg': all(g('translate(52 62) rotate(-30)', path('M0 -58 L8 -46 L8 10 L-6 10 L-6 -46 Z', C.grey2, C.ink, 1.4), line('M8 -46 L8 8 M0 -58 L8 -46', HL, 3.4), greyed(rect(-16, 10, 32, 5, WOOD, 1, C.ink, 1.2), rect(-3.4, 15, 6.8, 18, WOOD, 1, C.ink, 1.2))),
     path('M88 30 L104 22 L104 44 Z', '#a8d08a', C.ink, 1.2), path('M90 36 L106 48 L94 56 Z', '#a8d08a', C.ink, 1.2), path('M80 30 l4 -4 M83 36 l5 -1 M80 42 l4 3', 'none', HL, 1.6)),

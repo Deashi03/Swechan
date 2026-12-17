@@ -10,7 +10,7 @@
  * odla (streak → warmth → colonies) / bakteriekoloni (one dot ringed and zoomed) / odling (a throat swab sent to a dish).
  * Digits, maths signs and chemical symbols only; no words, no brands, no protected emblems.
  */
-import { C, all, arrow, circle, ellipse, g, hand, line, moving, path, rect, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, hand, line, moving, path, rect, waShake, type Svg } from './kit';
 import { HL, T } from './people';
 import { greyed } from './blindFix';
 import { figure } from './figures';
@@ -110,7 +110,7 @@ function toes(mark: 'skin' | 'nail'): Svg {
   if (mark === 'skin') {
     const gaps: [number, number][] = [[49, 52], [66, 52], [79, 56]];
     for (const [x, y] of gaps) out.push(ellipse(x, y, 3.4, 6, '#f3d9d0', '#c8746a', 1.2), line(`M${x - 2} ${y - 3} l2 1 M${x + 1} ${y + 1} l2 1 M${x - 2} ${y + 3} l1.5 1`, C.white, 1.4));
-    out.push(oval(64, 54, 22, 12), line('M104 26 l4 -4 l2 4 l4 -4 M104 36 l4 -4 l2 4 l4 -4', C.red, 1.6));
+    out.push(oval(64, 54, 22, 12), waShake('mikro-fotsvamp', line('M104 26 l4 -4 l2 4 l4 -4 M104 36 l4 -4 l2 4 l4 -4', C.red, 1.6)));
   } else out.push(ring(38, 36, 15), greyed(ellipse(64, 54, 18, 6, 'none', C.grey, 1)));
   return all(...out);
 }

@@ -7,7 +7,7 @@
  * block with a flag, here the tax office), a navy shield (insurance), the % sign (interest), price
  * tags with arrows (prices), and a grey reference where a contrast helps. Amounts are digits only.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, waIn, waPulse, waShake, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, sparkle, waIn, waPulse, waShake, waGrow, type Svg } from './kit';
 import { type Build } from './figures';
 import { HL, T, arm } from './people';
 import { P as F, type Mood, greyed } from './blindFix';
@@ -148,7 +148,7 @@ export const PRIVATE_ECONOMY_MOTIFS: Record<string, Svg> = {
   'pek.extrainkomst': all(greyed(column(26, 104, 56, 22)), column(64, 104, 22, 18), plusB(64, 70, 8), arrow(84, 70, 70, 74, HL, 2.2), fig(98, C.orange, 'laugh', { h: 0.72 }), bag(110, 104, 0.45), ring(64, 90, 18), ground),
   'pek.bidrag': all(office(24, 86, 0.75), curveArrow('M40 46 C54 30 70 34 74 48', 74, 48, 70, C.green, 2.4), coin(52, 34, 4.5), coin(62, 32, 4.5), fig(84, C.orange, 'smile', { h: 0.78 }), child(106, C.yellow), ground),
   'pek.försörjningsstöd': all(townHall(26, 90, 0.9), curveArrow('M44 60 C56 46 70 46 78 56', 78, 56, 50, C.green, 2.4), coin(60, 46, 4.5), fig(90, C.orange, 'frown', { h: 0.8 }), openWallet(110, 92, 0.45), house(74, 24, 0.6), food(106, 24, 0.6), ground),
-  'pek.gå-plus': all(bars(24, 104, 24, 10, [70, 40], [C.green, RED]), stack(70, 72, 3, 9), limit(58, 82, 64, C.green), plusB(96, 30, 13), fig(100, C.orange, 'laugh', { h: 0.6 }), ground),
+  'pek.gå-plus': all(bars(24, 104, 24, 10, [70, 40], [C.green, RED]), waIn('pek-ga-plus', 0, -10, stack(70, 72, 3, 9)), limit(58, 82, 64, C.green), waGrow('pek-ga-plus-2', plusB(96, 30, 13)), fig(100, C.orange, 'laugh', { h: 0.6 }), ground),
   'pek.gå-minus': all(bars(24, 104, 24, 10, [40, 70], [C.green, RED]), limit(20, 50, 64, RED), waPulse('pek-ga-minus', minusB(96, 30, 13)), fig(100, C.orange, 'frown', { h: 0.6 }), ground),
   'pek.spendera': all(fig(54, C.orange, 'laugh', { h: 0.85 }), reach(54, 0.85, -1, 30, 72), bag(26, 86, 0.9, C.orange), bag(82, 88, 0.9, C.purple), reach(54, 0.85, 1, 80, 74), waIn('pek-spendera', 12, 16, coin(30, 44, 5), coin(20, 30, 5), coin(36, 22, 5), curveArrow('M42 56 C36 44 30 36 22 22', 22, 22, 240, RED, 1.8)), ground),
   'pek.lägga-pengar-på': all(fig(22, C.orange, 'smile', { h: 0.78 }), reach(22, 0.78, 1, 40, 62), waIn('pek-lagga-pengar-pa', -12, 4, coin(44, 58, 5), curveArrow('M50 54 C60 44 66 44 72 50', 72, 50, 40, HL, 2.2)), stack(58, 46, 2, 6), shirt(78, 72, 1.1), shirt(98, 74, 1.1, C.green), shirt(88, 96, 1.1, C.red), shirt(106, 98, 1, C.yellow), ground),
