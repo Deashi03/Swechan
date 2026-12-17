@@ -9390,17 +9390,19 @@
   {
    "id": "m.besoka-frisoren",
    "contentVersion": 4,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-17",
    "titleSv": "Besöka frisören",
    "titleJa": "{美容院|びよういん}に{行|い}く",
-   "descriptionSv": "Lär dig säga vad du vill hos frisören, från att boka tid till klippning, färgning och permanent.",
-   "descriptionJa": "{予約|よやく}からカット、カラー、パーマまで、{美容院|びよういん}で{希望|きぼう}を{伝|つた}えられるようになります。",
+   "descriptionSv": "Lär dig säga vad du vill hos frisören, till exempel hur mycket som ska klippas bort och om håret ska tvättas.",
+   "descriptionJa": "どのくらい{切|き}るか、シャンプーをするかなど、{美容院|びよういん}で{自分|じぶん}の{希望|きぼう}を{伝|つた}えられるようになります。",
    "categoryId": "R01-A03-T06",
    "tags": [
     "skönhet"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.monster-och-texturer-pa-tyg"
+   ],
    "related": [],
    "recommendedOrder": 300.71729999999997,
    "words": [
@@ -9451,17 +9453,19 @@
   {
    "id": "m.stil-och-tillfalle",
    "contentVersion": 6,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-17",
    "titleSv": "Stil och tillfälle",
    "titleJa": "スタイルと{場面|ばめん}",
-   "descriptionSv": "Att förstå en klädkod på en inbjudan och välja kläder som passar tillfället, så att man varken blir för fin eller för enkel.",
+   "descriptionSv": "Lär dig förstå en klädkod på en inbjudan och välja kläder som passar tillfället, så att du varken blir för fin eller för enkel.",
    "descriptionJa": "{招待状|しょうたいじょう}のドレスコードを{理解|りかい}し、{着飾|きかざ}りすぎず、くだけすぎない、その{場|ば}にふさわしい{服|ふく}を{選|えら}べるようになります。",
    "categoryId": "R01-A03-T04",
    "tags": [
     "kläder"
    ],
    "level": "B1",
-   "prerequisites": [],
+   "prerequisites": [
+    "m.besoka-frisoren"
+   ],
    "related": [],
    "recommendedOrder": 300.7181,
    "words": [
@@ -13125,17 +13129,20 @@
   {
    "id": "m.vikt-och-volym",
    "contentVersion": 8,
-   "updatedAt": "2026-12-13",
-   "titleSv": "Vikt och volym",
-   "titleJa": "{重|おも}さと{容量|ようりょう}",
-   "descriptionSv": "Lär dig väga och mäta i köket och i affären, läsa vikt och volym på förpackningar och jämföra priser per liter.",
-   "descriptionJa": "{台所|だいどころ}や{店|みせ}で{重|おも}さや{量|りょう}を{量|はか}り、{包装|ほうそう}に{書|か}かれた{重|おも}さや{容量|ようりょう}を{読|よ}み、リットル{当|あ}たりの{値段|ねだん}を{比|くら}べられるようになります。",
+   "updatedAt": "2026-12-17",
+   "titleSv": "Handla åt en granne",
+   "titleJa": "{近所|きんじょ}の{人|ひと}の{買|か}い{物|もの}をする",
+   "descriptionSv": "Lär dig förstå vikt och pris per liter på förpackningar, och prata om att hjälpa någon som vill klara sig själv.",
+   "descriptionJa": "パッケージに{書|か}かれた{重|おも}さやリットルあたりの{値段|ねだん}を{理解|りかい}し、{自分|じぶん}でやりたい{人|ひと}を{手伝|てつだ}うことについて{話|はな}せるようになります。",
    "categoryId": "R01-A04-T06",
    "tags": [
-    "mått"
+    "handel",
+    "hemmet"
    ],
-   "level": "B1",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.att-hinna-och-forsena-sig"
+   ],
    "related": [],
    "recommendedOrder": 400.7179,
    "words": [
@@ -16138,7 +16145,7 @@
   {
    "id": "m.bokningar-och-avbokningar",
    "contentVersion": 6,
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-17",
    "titleSv": "Bokningar och avbokningar",
    "titleJa": "{予約|よやく}とキャンセル",
    "descriptionSv": "Lär dig boka en tid, boka om eller avboka i tid, och förstå vad det kostar att avboka för sent.",
@@ -16148,8 +16155,10 @@
     "tjänster",
     "tid"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.paketet-som-inte-kom"
+   ],
    "related": [],
    "recommendedOrder": 500.717,
    "words": [
@@ -16200,7 +16209,7 @@
   {
    "id": "m.angerratt-och-retur",
    "contentVersion": 5,
-   "updatedAt": "2026-12-02",
+   "updatedAt": "2026-12-17",
    "titleSv": "Ångerrätt och retur",
    "titleJa": "クーリングオフと{返品|へんぴん}",
    "descriptionSv": "Lär dig hur ångerrätten fungerar när du handlar på nätet, och hur du skickar tillbaka en vara som du inte vill ha.",
@@ -16210,8 +16219,10 @@
     "handel",
     "internet"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B1",
+   "prerequisites": [
+    "m.bokningar-och-avbokningar"
+   ],
    "related": [],
    "recommendedOrder": 500.7176,
    "words": [
@@ -19723,21 +19734,22 @@
    "bodyFile": "skyltar-och-dofter.json"
   },
   {
-   "id": "m.v4-184",
-   "contentVersion": 3,
-   "updatedAt": "2026-12-03",
-   "titleSv": "Tåg & långresor, fortsättning 1 (utkast)",
-   "titleJa": "{列車|れっしゃ}での{荷物|にもつ}",
-   "descriptionSv": "Lär dig prata om hur du tar med dig väskor och cykel på tåget, var du kan lämna bagage på stationen och vad utropen om bagage betyder.",
-   "descriptionJa": "{列車|れっしゃ}にかばんや{自転車|じてんしゃ}を{持|も}ち{込|こ}むこと、{駅|えき}で{荷物|にもつ}を{預|あず}けられる{場所|ばしょ}、そして{荷物|にもつ}についてのアナウンスの{意味|いみ}について{話|はな}せるようになります。",
+   "id": "m.vaskor-och-platser-pa-taget",
+   "contentVersion": 1,
+   "updatedAt": "2026-12-17",
+   "titleSv": "Väskor och platser på tåget",
+   "titleJa": "{列車|れっしゃ}の{荷物|にもつ}と{座席|ざせき}",
+   "descriptionSv": "Lär dig förstå meddelanden om bagage på stationen, välja plats på tåget och förstå vad som gäller för din biljett.",
+   "descriptionJa": "{駅|えき}での{荷物|にもつ}についてのアナウンスを{理解|りかい}し、{列車|れっしゃ}の{座席|ざせき}を{選|えら}んで、{自分|じぶん}の{切符|きっぷ}の{条件|じょうけん}がわかるようになります。",
    "categoryId": "R01-A06-T05",
    "tags": [
     "resor",
-    "tåg",
-    "bagage"
+    "tåg"
    ],
-   "level": "A2",
-   "prerequisites": [],
+   "level": "B2",
+   "prerequisites": [
+    "m.skyltar-och-dofter"
+   ],
    "related": [],
    "recommendedOrder": 600.7184000000001,
    "words": [
@@ -19783,7 +19795,7 @@
     }
    ],
    "standard": 2,
-   "bodyFile": "v4-184.json"
+   "bodyFile": "vaskor-och-platser-pa-taget.json"
   },
   {
    "id": "m.reparera-en-cykel",
