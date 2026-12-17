@@ -121,7 +121,7 @@ Två åtgärder, som produktägaren beslutade:
 
 - **Min kö räknas som fri studie.** En modul ur kön flyttar inte turen eller fokusmönstret, eftersom den inte är vägens egen modul för dagen. Kön fungerar i övrigt som förut.
 - **Den naturliga modulen tas utanför Studiesvenska**, så att Studiesvenska bara kommer på sina egna dagar.
-- **Startsidan** är kvar som stigen med två sidor. Den raka Vardagssvenska-stigen görs i 11c, eller tidigare om produktägaren vill.
+- **Startsidan** är kvar som stigen med två sidor. Den raka Vardagssvenska-stigen görs i 11c, eller tidigare om produktägaren vill. *Gjord i 11c (`changelog/2026-12-17-11c-startsidan.md`): startsidan visar bara Vardagssvenska, och på en universitetsdag väntar Urara vid nästa Vardagssvenska-modul.*
 
 Siffrorna i avsnitt 4 är nu räknade med appens regel (*fokus, fokus, naturlig*) på ordningen efter etapp 10: STEM 321, Humaniora 1 142 och Samhälle 522 okända ordformer i de första 274 universitetsmodulerna, och 140 texter över gränsen.
 
