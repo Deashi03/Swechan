@@ -1,17 +1,21 @@
 {
  "id": "m.avlopp-och-vattenkranar",
  "contentVersion": 6,
- "updatedAt": "2026-11-26",
+ "updatedAt": "2026-12-16",
  "titleSv": "Avlopp och vattenkranar",
  "titleJa": "{排水|はいすい}と{蛇口|じゃぐち}",
- "descriptionSv": "Hur vattnet kommer in i huset och går ut igen, vad de olika kranarna heter och vad man gör när det blir stopp i avloppet.",
- "descriptionJa": "{水|みず}が{家|いえ}に{入|はい}って{出|で}ていくしくみ、いろいろな{蛇口|じゃぐち}の{名前|なまえ}、そして{排水|はいすい}がつまったときにすることを{学|まな}びます。",
+ "descriptionSv": "Lär dig berätta om vanliga problem med vatten och avlopp hemma och förstå hur man gör när det är stopp eller läcker.",
+ "descriptionJa": "{家|いえ}の{水|みず}まわりや{排水|はいすい}のよくある{問題|もんだい}について{話|はな}し、つまったり{漏|も}れたりしたときの{対処|たいしょ}を{理解|りかい}できるようになります。",
  "categoryId": "R01-A01-T04",
  "tags": [
-  "hemmet"
+  "vardag",
+  "boende",
+  "badrum"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.grannar-och-storningar"
+ ],
  "related": [],
  "recommendedOrder": 200.62369999999999,
  "words": [
@@ -57,88 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Stopp i avloppet",
+  "titleSv": "Stopp i badrummet",
   "paragraphs": [
-   "Vattnet rinner inte ur badkaret. ”Det är stopp i avloppet”, säger Erik. Smutsvattnet står kvar.",
-   "Han rensar golvbrunnen i badrummet. Den är full av hår. Sedan skruvar han av vattenlåset under handfatet. Där hittar han Aikos gamla ring!",
-   "I köket droppar vattenkranen hela natten. ”Vi måste byta blandaren”, säger Aiko. Innan Erik börjar, stänger han av huvudkranen, så att inget vatten kommer.",
-   "En granne berättar att vattenledningarna i huset är gamla. ”Rören kan gå sönder”, säger han. ”Häll aldrig fett i avloppet, då blir det en propp.”",
-   "När allt fungerar igen, dricker Aiko ett glas vatten direkt från kranen. ”I Sverige är kranvattnet bra dricksvatten”, säger Erik.",
-   "På vintern är kallvattnet så kallt att det gör ont i händerna."
+   "En söndag kväll märker Kenji att vattnet inte rinner ner i duschen. Det står fem centimeter smutsvatten på golvet. Golvbrunnen är full av hår, och det är stopp.",
+   "Han ringer sin vän Johan, som är rörmokare. – Först kan du rensa golvbrunnen själv, säger Johan. Ta upp locket och dra ut håret. Det brukar räcka.",
+   "Medan Kenji pratar ser han att det droppar från blandaren vid handfatet. Den läcker. – Och nu har jag tappat en ring i handfatet också, suckar han. – Den sitter säkert i vattenlåset, säger Johan. Sätt i proppen först, så att inget mer försvinner.",
+   "Johan kommer över efter en timme. – Innan jag tar bort vattenlåset ska vi stänga av vattnet, säger han. Vet du var huvudkranen sitter? Kenji vet inte. De hittar den till slut i ett skåp i hallen.",
+   "Johan tar bort den böjda delen av röret under handfatet, och där ligger ringen. Sedan byter han en liten del i blandaren. Han öppnar huvudkranen igen och vrider på vattenkranen. Kallvattnet rinner som det ska, och inget droppar längre."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför rinner vattnet inte ur badkaret?",
-    "options": [
-     "Kranen är stängd.",
-     "Huvudkranen är trasig.",
-     "Det är stopp i avloppet.",
-     "Det är för mycket vatten."
-    ],
-    "correctIndex": 2,
-    "explanationSv": "Erik säger att det är stopp i avloppet.",
-    "explanationJa": "{排水|はいすい}がつまっているからです。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad hittar Erik i vattenlåset?",
+    "promptSv": "Varför rinner vattnet inte ner i duschen?",
     "options": [
-     "Aikos gamla ring",
-     "Mycket fett",
-     "En tandborste",
-     "Ingenting"
+     "Golvbrunnen är full av hår.",
+     "Huvudkranen är avstängd.",
+     "Blandaren läcker.",
+     "Ringen sitter i golvbrunnen."
     ],
     "correctIndex": 0,
-    "explanationSv": "Under handfatet hittar han Aikos gamla ring.",
-    "explanationJa": "アイコの{古|ふる}い{指輪|ゆびわ}を{見|み}つけます。"
+    "explanationSv": "Golvbrunnen är full av hår, och det är stopp.",
+    "explanationJa": "{排水口|はいすいこう}が{髪|かみ}の{毛|け}でいっぱいで、つまっています。"
    },
    {
     "kind": "truefalse",
-    "id": "q3",
+    "id": "q2",
     "focus": "detail",
-    "statementSv": "Erik stänger av huvudkranen innan han byter blandaren.",
-    "correct": true,
-    "explanationSv": "Innan Erik börjar stänger han av huvudkranen.",
-    "explanationJa": "{作業|さぎょう}の{前|まえ}に{元栓|もとせん}を{閉|し}めます。"
+    "statementSv": "Johan tycker att Kenji ska ringa en rörmokare direkt.",
+    "correct": false,
+    "explanationSv": "– Först kan du rensa golvbrunnen själv, säger Johan.",
+    "explanationJa": "ヨハンは、まず{自分|じぶん}で{排水口|はいすいこう}を{掃除|そうじ}できると{言|い}います。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Varför ska Kenji sätta i proppen?",
+    "options": [
+     "Så att vattnet blir varmt.",
+     "Så att det inte luktar.",
+     "Så att inget mer försvinner ner i röret.",
+     "Så att blandaren slutar droppa."
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Sätt i proppen först, så att inget mer försvinner.",
+    "explanationJa": "{栓|せん}をすれば、それ{以上|いじょう}{何|なに}も{流|なが}れていきません。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "cause",
-    "promptSv": "Varför ska man inte hälla fett i avloppet?",
+    "focus": "detail",
+    "promptSv": "Var sitter huvudkranen?",
     "options": [
-     "Det luktar gott.",
-     "Rören blir varma.",
-     "Det blir en propp.",
-     "Vattnet blir varmt."
+     "Under handfatet",
+     "I köket",
+     "I källaren",
+     "I ett skåp i hallen"
     ],
-    "correctIndex": 2,
-    "explanationSv": "Grannen säger att det blir en propp.",
-    "explanationJa": "つまりの{原因|げんいん}になるからです。"
+    "correctIndex": 3,
+    "explanationSv": "De hittar den till slut i ett skåp i hallen.",
+    "explanationJa": "{元栓|もとせん}は{玄関|げんかん}の{戸棚|とだな}の{中|なか}にありました。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Man kan dricka vatten från kranen i Sverige.",
+    "statementSv": "Efter Johans hjälp läcker blandaren inte längre.",
     "correct": true,
-    "explanationSv": "Erik säger att kranvattnet är bra dricksvatten.",
-    "explanationJa": "{水道水|すいどうすい}は{飲|の}めると{言|い}っています。"
+    "explanationSv": "Kallvattnet rinner som det ska, och inget droppar längre.",
+    "explanationJa": "ヨハンが{部品|ぶひん}を{交換|こうかん}したので、もう{水|みず}は{漏|も}れていません。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om vatten i huset: kranar, avlopp och stopp, kranvatten i Sverige och i Japan, och vad du gör när något går sönder.",
+  "scenarioSv": "Ni pratar om problem med vatten och avlopp hemma.",
   "discussionPoints": [
-   "Dricker du vatten från kranen?",
-   "Har du haft stopp i avloppet? Vad gjorde du?",
+   "Har du haft stopp i avloppet någon gång? Vad gjorde du?",
    "Vet du var huvudkranen sitter där du bor?",
-   "Kan du laga en droppande kran själv?"
+   "Lagar du små saker hemma själv, eller ringer du någon?",
+   "Hur ser badrummen ut i Japan och i Sverige? Har de golvbrunn?"
   ]
  },
  "standard": 2

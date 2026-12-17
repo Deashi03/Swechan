@@ -1,19 +1,21 @@
 {
  "id": "m.forseningar-och-trafikstorningar",
  "contentVersion": 7,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-16",
  "titleSv": "Förseningar och trafikstörningar",
  "titleJa": "{遅延|ちえん}と{運行|うんこう}{障害|しょうがい}",
- "descriptionSv": "Lär dig förstå trafikinformation när tåg och bussar är försenade, hitta andra sätt att resa och få pengar tillbaka efter en lång försening.",
- "descriptionJa": "{電車|でんしゃ}やバスが{遅|おく}れたときに{運行情報|うんこうじょうほう}を{理解|りかい}し、ほかの{移動手段|いどうしゅだん}を{見|み}つけ、{長|なが}い{遅延|ちえん}のあとでお{金|かね}を{返|かえ}してもらう{方法|ほうほう}を{学|まな}びます。",
+ "descriptionSv": "Lär dig förstå trafikinformation när tåg och bussar inte går som vanligt och berätta att du blir sen.",
+ "descriptionJa": "{電車|でんしゃ}やバスがいつも{通|どお}りに{走|はし}らないときの{運行情報|うんこうじょうほう}を{理解|りかい}し、{遅|おく}れることを{伝|つた}えられるようになります。",
  "categoryId": "R01-A06-T01",
  "tags": [
-  "resor",
-  "kollektivtrafik",
-  "problem"
+  "vardag",
+  "trafik",
+  "kollektivtrafik"
  ],
- "level": "A2",
- "prerequisites": [],
+ "level": "B1",
+ "prerequisites": [
+  "m.trafikregler-for-cyklister"
+ ],
  "related": [],
  "recommendedOrder": 600.6202000000001,
  "words": [
@@ -59,96 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "En dålig morgon",
+  "titleSv": "En morgon med strul",
   "paragraphs": [
-   "Erik kollar trafikinformationen. Det är trafikstörningar på pendeltåget. På grund av signalfel är det stopp i trafiken i tjugo minuter.",
-   "Igår var det ett växelfel, och i helgen blir det spårarbete. Då går inga tåg, bara ersättningsbussar.",
-   "På stationen hör Erik ett utrop: ”Tåget mot stan är inställt.” Han går till bussen i stället.",
-   "Men en gata är avstängd, så bussen kör en omledning. Den stannar inte vid Eriks vanliga hållplats.",
-   "Erik kommer fram en timme för sent. Om resan blir mer än 20 minuter försenad, kan man ta taxi och få tillbaka pengarna för den. Det står i resegarantin. Men Erik tog bussen, så nu ansöker han om förseningsersättning i stället.",
-   "Nästa dag går allt som vanligt igen."
+   "Sofia bor i Uppsala och pendlar till jobbet i Stockholm. Varje morgon kollar hon trafikinformationen i appen innan hon går hemifrån.",
+   "I dag står det att det är trafikstörningar. Först var det ett signalfel norr om Stockholm, och sedan ett växelfel på grund av snö och is. Nu är det stopp i trafiken, och ingen vet hur länge.",
+   "På stationen hör Sofia att ersättningsbussar ska gå i stället. Det står också att det blir spårarbete i helgen, så då går inga tåg alls. Hon suckar och ställer sig i kön till bussen.",
+   "Bussen kommer inte heller fram som vanligt. En gata i centrum är avstängd, och det står på en skärm i bussen att det blir en omledning runt torget. Vid en stoppskylt står bussen länge, eftersom det är mycket trafik.",
+   "Sofia skickar ett meddelande till sin chef: ”Jag blir en timme sen, det är strul med tågen igen.” Chefen svarar snabbt: ”Ingen fara. Jag sitter själv på en ersättningsbuss.”"
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför är det stopp i trafiken?",
+    "focus": "detail",
+    "promptSv": "Vad gör Sofia innan hon går hemifrån?",
     "options": [
-     "Spårarbete",
-     "Snö",
-     "Signalfel",
-     "En olycka"
+     "Hon kollar trafikinformationen.",
+     "Hon ringer sin chef.",
+     "Hon köper en biljett.",
+     "Hon tar bilen."
     ],
-    "correctIndex": 2,
-    "explanationSv": "På grund av signalfel är det stopp i trafiken.",
-    "explanationJa": "{信号|しんごう}{故障|こしょう}のためです。"
+    "correctIndex": 0,
+    "explanationSv": "Varje morgon kollar hon trafikinformationen i appen innan hon går hemifrån.",
+    "explanationJa": "ソフィアは{毎朝|まいあさ}、{家|いえ}を{出|で}る{前|まえ}にアプリで{運行情報|うんこうじょうほう}を{確認|かくにん}します。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vad går i helgen i stället för tåg?",
+    "promptSv": "Varför blev det ett växelfel?",
     "options": [
-     "Taxi",
-     "Ersättningsbussar",
-     "Spårvagnar",
-     "Ingenting"
+     "På grund av spårarbete",
+     "På grund av en avstängd gata",
+     "På grund av ett signalfel",
+     "På grund av snö och is"
     ],
-    "correctIndex": 1,
-    "explanationSv": "Då går inga tåg, bara ersättningsbussar.",
-    "explanationJa": "{代行|だいこう}バスです。"
+    "correctIndex": 3,
+    "explanationSv": "Först var det ett signalfel norr om Stockholm, och sedan ett växelfel på grund av snö och is.",
+    "explanationJa": "ポイント{故障|こしょう}は{雪|ゆき}と{氷|こおり}のせいで{起|お}きました。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
-    "focus": "detail",
-    "statementSv": "Bussen stannar vid Eriks vanliga hållplats.",
+    "focus": "inference",
+    "statementSv": "Sofia kan ta tåget till jobbet i helgen.",
     "correct": false,
-    "explanationSv": "Den stannar inte vid Eriks vanliga hållplats.",
-    "explanationJa": "{止|と}まりません。"
+    "explanationSv": "Det står också att det blir spårarbete i helgen, så då går inga tåg alls.",
+    "explanationJa": "{週末|しゅうまつ}は{線路|せんろ}{工事|こうじ}があり、{電車|でんしゃ}はまったく{走|はし}りません。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vad ansöker Erik om?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att bussen kör en omledning?",
     "options": [
-     "Förseningsersättning",
-     "Ett nytt kort",
-     "Ett periodkort",
-     "En taxi"
+     "Den kör en annan väg än vanligt.",
+     "Den står still.",
+     "Den kör snabbare.",
+     "Den går inte alls."
     ],
     "correctIndex": 0,
-    "explanationSv": "Nu ansöker han om förseningsersättning.",
-    "explanationJa": "{遅延|ちえん}{補償|ほしょう}です。"
+    "explanationSv": "En gata i centrum är avstängd, och det står på en skärm i bussen att det blir en omledning runt torget.",
+    "explanationJa": "「omledning」は、{道|みち}が{通行止|つうこうど}めなので、いつもと{違|ちが}う{道|みち}を{通|とお}るという{意味|いみ}です。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Erik tog inte taxi.",
+    "statementSv": "Chefen har också problem med trafiken.",
     "correct": true,
-    "explanationSv": "Men Erik tog bussen, så nu ansöker han om förseningsersättning i stället.",
-    "explanationJa": "エリックはバスに{乗|の}ったので、タクシーには{乗|の}りませんでした。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Om en resa i kollektivtrafiken väntas bli mer än 20 minuter försenad har resenären rätt till ersättning för skäliga kostnader för annan transport, till exempel taxi, och till prisavdrag.",
-    "source": "Lag (2015:953) om kollektivtrafikresenärers rättigheter, 14–15 §§ (riksdagen.se)",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "explanationSv": "Jag sitter själv på en ersättningsbuss.",
+    "explanationJa": "{上司|じょうし}も{代行|だいこう}バスに{乗|の}っているので、{同|おな}じように{困|こま}っています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om förseningar och störningar i trafiken: vad som brukar hända, hur man får information och om man kan få pengar tillbaka.",
+  "scenarioSv": "Ni pratar om förseningar i kollektivtrafiken.",
   "discussionPoints": [
-   "Har du varit med om en stor trafikstörning?",
-   "Var kollar du trafikinformation?",
-   "Finns det ersättningsbussar i Japan?",
-   "Kan man få förseningsersättning i Japan?"
+   "Hur tar du dig till jobbet eller skolan?",
+   "Har du varit med om stopp i trafiken? Vad gjorde du?",
+   "Vad säger man till chefen eller läraren när man blir sen?",
+   "Är tågen oftare sena i Sverige eller i Japan, tror du?"
   ]
  },
  "standard": 2

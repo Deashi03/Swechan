@@ -1,17 +1,21 @@
 {
  "id": "m.hudvardsrutiner",
  "contentVersion": 4,
- "updatedAt": "2026-11-28",
+ "updatedAt": "2026-12-16",
  "titleSv": "Hudvårdsrutiner",
  "titleJa": "スキンケアの{習慣|しゅうかん}",
- "descriptionSv": "Lär dig beskriva en rutin för hudvård, från rengöring på kvällen till solskydd på sommaren.",
- "descriptionJa": "{夜|よる}の{洗顔|せんがん}から{夏|なつ}の{日焼|ひや}け{止|ど}めまで、スキンケアの{習慣|しゅうかん}を{説明|せつめい}できるようになります。",
+ "descriptionSv": "Lär dig berätta hur du tar hand om huden och jämföra hudvård i Japan och Sverige.",
+ "descriptionJa": "{自分|じぶん}の{肌|はだ}の{手入|てい}れの{仕方|しかた}を{話|はな}し、{日本|にほん}とスウェーデンのスキンケアを{比|くら}べられるようになります。",
  "categoryId": "R01-A03-T06",
  "tags": [
-  "skönhet"
+  "vardag",
+  "hudvård",
+  "kultur"
  ],
- "level": "B1",
- "prerequisites": [],
+ "level": "B2",
+ "prerequisites": [
+  "m.prova-klader"
+ ],
  "related": [],
  "recommendedOrder": 300.624,
  "words": [
@@ -57,96 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Kvällsrutinen",
+  "titleSv": "Hudvård i två länder",
   "paragraphs": [
-   "Aiko har en lång rutin för hudvård på kvällen. Först kommer rengöring. Sedan använder hon ansiktsvatten, som många gör i Japan, och till sist nattkräm.",
-   "”Varför gör du så mycket?” frågar Erik. ”Alla har olika hudtyp. Jag har torr hy, så jag behöver mycket fuktkräm”, säger Aiko.",
-   "Leo har fått en finne på näsan. ”Tvätta ansiktet, men rör inte finnen”, säger Aiko. ”Rengöring gör också porerna renare.”",
-   "På fredagar har Aiko och Mia ansiktsmask, och en gång i veckan gör de peeling.",
-   "På sommaren måste alla smörja in sig med solskydd. Barnen ska ha hög solskyddsfaktor.",
-   "Farmor skrattar: ”Jag har rynkor, men de kommer från att jag har skrattat mycket i livet.”"
+   "Naoko och Ingrid är kollegor. En dag i fikarummet börjar de prata om hudvård. Ingrid säger att hennes hy har blivit torr nu när det är vinter.",
+   "– Vilken hudtyp har du? frågar Naoko. – Torr, tror jag, säger Ingrid. Jag tvättar bara ansiktet med vatten och tar lite fuktkräm på morgonen.",
+   "Naoko berättar om hur många i Japan gör. Först kommer rengöring, så att porerna blir rena. Sedan tar man ansiktsvatten, och efter det en kräm. – I Japan har nästan alla ansiktsvatten i badrummet, säger hon.",
+   "På kvällen har Naoko en nattkräm, och en gång i veckan gör hon peeling. – Men inte oftare, säger hon. Annars blir huden röd. Och på sommaren använder hon alltid solkräm med hög solskyddsfaktor, även när hon bara går till jobbet.",
+   "Ingrid lyssnar och skrattar. – Det låter som mycket jobb. Men jag ska nog köpa en nattkräm. Naoko lovar att följa med till affären och hjälpa henne att välja en som passar torr hy."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Vad gör Aiko först på kvällen?",
+    "promptSv": "Varför har Ingrids hy blivit torr?",
     "options": [
-     "Nattkräm",
-     "Rengöring",
-     "Ansiktsmask",
-     "Peeling"
+     "Hon har gjort peeling för ofta.",
+     "Det är vinter.",
+     "Hon har varit i solen.",
+     "Hon har bytt kräm."
     ],
     "correctIndex": 1,
-    "explanationSv": "Först kommer rengöring.",
-    "explanationJa": "クレンジングです。"
+    "explanationSv": "Ingrid säger att hennes hy har blivit torr nu när det är vinter.",
+    "explanationJa": "イングリッドは、{冬|ふゆ}になって{肌|はだ}が{乾燥|かんそう}してきたと{言|い}っています。"
    },
    {
     "kind": "choice",
     "id": "q2",
     "focus": "detail",
-    "promptSv": "Vilken hudtyp har Aiko?",
+    "promptSv": "Vad gör Ingrid med ansiktet på morgonen?",
     "options": [
-     "Fet hy",
-     "Torr hy",
-     "Känslig hy",
-     "Normal hy"
+     "Hon tar ansiktsvatten och nattkräm.",
+     "Hon gör peeling.",
+     "Hon tvättar det med vatten och tar fuktkräm.",
+     "Hon tar solkräm."
     ],
-    "correctIndex": 1,
-    "explanationSv": "”Jag har torr hy.”",
-    "explanationJa": "{乾燥肌|かんそうはだ}です。"
-   },
-   {
-    "kind": "truefalse",
-    "id": "q3",
-    "focus": "detail",
-    "statementSv": "Aiko säger att Leo ska röra finnen.",
-    "correct": false,
-    "explanationSv": "”Tvätta ansiktet, men rör inte finnen.”",
-    "explanationJa": "さわらないように{言|い}っています。"
+    "correctIndex": 2,
+    "explanationSv": "Jag tvättar bara ansiktet med vatten och tar lite fuktkräm på morgonen.",
+    "explanationJa": "イングリッドは{水|みず}で{顔|かお}を{洗|あら}い、{朝|あさ}に{少|すこ}し{保湿|ほしつ}クリームをつけるだけです。"
    },
    {
     "kind": "choice",
-    "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vad behöver barnen på sommaren?",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Vad kommer först i den japanska rutinen som Naoko berättar om?",
     "options": [
-     "Nattkräm",
      "Ansiktsvatten",
+     "Nattkräm",
      "Peeling",
-     "Hög solskyddsfaktor"
+     "Rengöring"
     ],
     "correctIndex": 3,
-    "explanationSv": "Barnen ska ha hög solskyddsfaktor.",
-    "explanationJa": "{高|たか}いSPFです。"
+    "explanationSv": "Först kommer rengöring, så att porerna blir rena.",
+    "explanationJa": "{最初|さいしょ}はクレンジングで、{毛穴|けあな}をきれいにします。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q4",
+    "focus": "detail",
+    "statementSv": "Naoko gör peeling varje dag.",
+    "correct": false,
+    "explanationSv": "På kvällen har Naoko en nattkräm, och en gång i veckan gör hon peeling.",
+    "explanationJa": "ナオコがピーリングをするのは{週|しゅう}に1{回|かい}だけです。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Farmor är inte ledsen över sina rynkor.",
+    "statementSv": "Ingrid vill pröva något av det som Naoko berättar om.",
     "correct": true,
-    "explanationSv": "”De kommer från att jag har skrattat mycket i livet.”",
-    "explanationJa": "たくさん{笑|わら}ったしるしだと{思|おも}っています。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Barn ska ha solskyddsmedel med solskyddsfaktor 30 eller högre på den hud som inte täcks av kläder.",
-    "source": "1177, Så skyddar du dig mot solen",
-    "checked": "2026-11-28",
-    "recheck": "årligen"
+    "explanationSv": "Men jag ska nog köpa en nattkräm.",
+    "explanationJa": "イングリッドはナイトクリームを{買|か}ってみようと{思|おも}っています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om hudvård: era rutiner, hudtyp, solskydd och skillnader mellan Sverige och Japan.",
+  "scenarioSv": "Ni pratar om att ta hand om huden.",
   "discussionPoints": [
-   "Har du en rutin för hudvård?",
-   "Vilken hudtyp har du?",
-   "Använder du solskydd varje dag?",
-   "Varför är hudvård så populärt i Japan?"
+   "Hur ser din hudvård ut på morgonen och på kvällen?",
+   "Vilken hudtyp har du? Ändras den under året?",
+   "Använder du solkräm i vardagen?",
+   "Varför tror du att hudvård är så viktigt för många i Japan?"
   ]
  },
  "standard": 2

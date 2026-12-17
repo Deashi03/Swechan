@@ -1,17 +1,21 @@
 {
  "id": "m.restaurangmenyer",
  "contentVersion": 3,
- "updatedAt": "2026-11-28",
+ "updatedAt": "2026-12-16",
  "titleSv": "Restaurangmenyer",
  "titleJa": "レストランのメニュー",
- "descriptionSv": "Du lär dig läsa en svensk restaurangmeny, förstå hur en middag med flera rätter är uppbyggd och fråga vad restaurangen rekommenderar.",
- "descriptionJa": "スウェーデンのレストランのメニューを{読|よ}み、コース{料理|りょうり}の{流|なが}れを{理解|りかい}し、おすすめをたずねられるようになります。",
+ "descriptionSv": "Lär dig förstå en svensk restaurangmeny, fråga om rätterna och beställa en middag i flera steg.",
+ "descriptionJa": "スウェーデンのレストランのメニューを{理解|りかい}し、{料理|りょうり}について{質問|しつもん}して、コース{形式|けいしき}の{夕食|ゆうしょく}を{注文|ちゅうもん}できるようになります。",
  "categoryId": "R01-A02-T05",
  "tags": [
-  "mat"
+  "vardag",
+  "mat",
+  "restaurang"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.japansk-mat-pa-svenska"
+ ],
  "related": [],
  "recommendedOrder": 5.625699999999999,
  "words": [
@@ -57,88 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Vad står på menyn?",
+  "titleSv": "Middag på krogen",
   "paragraphs": [
-   "För Aikos födelsedag går Erik och Aiko till en fin restaurang. Kocken ger dem menyn. Det finns ett stort urval.",
-   "Menyn har förrätter, varmrätter och efterrätter. Det finns också smårätter att dela och en barnmeny. ”Vad kan du rekommendera?” frågar Erik.",
-   "”Vår specialitet är lax från Norrland”, säger kocken. ”Och avsmakningsmenyn har sju rätter, inklusive dessert.”",
-   "Aiko väljer avsmakningsmenyn. Erik tar soppa till förrätt och lax som varmrätt.",
-   "Kocken ger dem vinlistan. Erik vill ha ett glas vitt vin. Aiko ska köra bil hem, så hon tar en alkoholfri dryck.",
-   "Efterrätten är en sorbet av lingon. ”Det här är den bästa födelsedagen”, säger Aiko."
+   "Maria fyller fyrtio år och bjuder sin familj på middag på en restaurang i Gamla stan i Stockholm. Hennes vän Kenji från Japan är också med. De är sju personer, och två av dem är barn.",
+   "Servitören ger dem menyerna. Där finns förrätter, varmrätter och efterrätter, och längst bak en barnmeny med köttbullar och pannkakor. Urvalet är stort, och Kenji vet inte vad han ska välja.",
+   "– Vad är husets specialitet? frågar Maria. – Fläsk med rotmos, svarar servitören. Det är en gammal svensk rätt. Kenji vill gärna pröva den. Rotmos är gjort av kålrot, potatis och morötter, förklarar Maria.",
+   "Till förrätt beställer de några smårätter som alla kan dela: sill, ägg och lite rökt lax. Marias bror ber att få se vinlistan, men de flesta dricker vatten eller öl utan alkohol.",
+   "Efter varmrätten är alla mätta. – Vill ni ha dessert? frågar servitören. Barnen vill ha glass, och Maria tar en kaka med kaffe. – Det finns alltid plats för efterrätt, skrattar hon."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför går de till restaurangen?",
+    "focus": "detail",
+    "promptSv": "Vad finns på barnmenyn?",
     "options": [
-     "Erik arbetar där.",
-     "De har inget hemma.",
-     "De ska träffa vänner.",
-     "Det är Aikos födelsedag."
+     "Sill och ägg",
+     "Fläsk med rotmos",
+     "Köttbullar och pannkakor",
+     "Glass och kaka"
     ],
-    "correctIndex": 3,
-    "explanationSv": "De går dit för Aikos födelsedag.",
-    "explanationJa": "アイコの{誕生日|たんじょうび}だからです。"
+    "correctIndex": 2,
+    "explanationSv": "Där finns förrätter, varmrätter och efterrätter, och längst bak en barnmeny med köttbullar och pannkakor.",
+    "explanationJa": "お{子様|こさま}メニューにはミートボールとパンケーキがあります。"
    },
    {
     "kind": "choice",
     "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vad är restaurangens specialitet?",
+    "focus": "usage",
+    "promptSv": "Vad betyder ”husets specialitet”?",
     "options": [
-     "Köttbullar",
-     "Pizza",
-     "Sushi",
-     "Lax från Norrland"
+     "Den billigaste rätten",
+     "En rätt för barn",
+     "En liten rätt att dela",
+     "Den rätt som restaurangen är känd för"
     ],
     "correctIndex": 3,
-    "explanationSv": "Kocken säger att specialiteten är lax från Norrland.",
-    "explanationJa": "{店|みせ}の{名物|めいぶつ}はノルランド{産|さん}のサーモンです。"
+    "explanationSv": "– Vad är husets specialitet? frågar Maria.",
+    "explanationJa": "「husets specialitet」は、その{店|みせ}の{名物|めいぶつ}{料理|りょうり}のことです。"
    },
    {
     "kind": "truefalse",
     "id": "q3",
     "focus": "detail",
-    "statementSv": "Desserten ingår i avsmakningsmenyn.",
+    "statementSv": "Rotmos är gjort av kålrot, potatis och morötter.",
     "correct": true,
-    "explanationSv": "Avsmakningsmenyn har sju rätter, inklusive dessert.",
-    "explanationJa": "テイスティングコースにはデザートが{含|ふく}まれています。"
-   },
-   {
-    "kind": "choice",
-    "id": "q4",
-    "focus": "cause",
-    "promptSv": "Varför dricker Aiko något utan alkohol?",
-    "options": [
-     "Hon tycker inte om vin.",
-     "Hon är för ung.",
-     "Det finns inget vin.",
-     "Hon ska köra bil hem."
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Aiko ska köra bil hem.",
-    "explanationJa": "{車|くるま}を{運転|うんてん}して{帰|かえ}るからです。"
+    "explanationSv": "Rotmos är gjort av kålrot, potatis och morötter, förklarar Maria.",
+    "explanationJa": "マリアは、{根菜|こんさい}のマッシュはスウェーデンかぶ、じゃがいも、にんじんで{作|つく}ると{説明|せつめい}します。"
    },
    {
     "kind": "truefalse",
-    "id": "q5",
+    "id": "q4",
     "focus": "inference",
-    "statementSv": "Aiko tyckte om kvällen.",
-    "correct": true,
-    "explanationSv": "Hon säger att det är den bästa födelsedagen.",
-    "explanationJa": "{最高|さいこう}の{誕生日|たんじょうび}だと{言|い}っています。"
+    "statementSv": "Alla vid bordet dricker vin.",
+    "correct": false,
+    "explanationSv": "Marias bror ber att få se vinlistan, men de flesta dricker vatten eller öl utan alkohol.",
+    "explanationJa": "ほとんどの{人|ひと}は{水|みず}かノンアルコールビールを{飲|の}んでいます。"
+   },
+   {
+    "kind": "choice",
+    "id": "q5",
+    "focus": "detail",
+    "promptSv": "Vad tar Maria efter varmrätten?",
+    "options": [
+     "Glass",
+     "Inget",
+     "En kaka med kaffe",
+     "Fler smårätter"
+    ],
+    "correctIndex": 2,
+    "explanationSv": "Barnen vill ha glass, och Maria tar en kaka med kaffe.",
+    "explanationJa": "マリアはケーキとコーヒーを{頼|たの}みます。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om restaurangmenyer: förrätt, varmrätt och efterrätt, hur menyer ser ut i Japan och i Sverige, och vad du brukar välja.",
+  "scenarioSv": "Ni pratar om att äta på restaurang.",
   "discussionPoints": [
-   "Vad väljer du först när du läser en meny?",
-   "Hur ser en meny ut på en japansk restaurang?",
-   "Har du ätit en avsmakningsmeny? Hur var det?",
-   "Vilken efterrätt tycker du bäst om?"
+   "Äter du förrätt, varmrätt och efterrätt när du går på restaurang?",
+   "Har du ätit en svensk specialitet? Vad tyckte du?",
+   "Vad är en typisk barnmeny i Japan?",
+   "Delar man ofta smårätter när man äter ute i Japan?"
   ]
  },
  "standard": 2
