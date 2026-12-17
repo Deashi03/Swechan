@@ -1,0 +1,148 @@
+{
+ "id": "m.salvor-kramer-och-nasspray",
+ "contentVersion": 1,
+ "updatedAt": "2026-12-17",
+ "titleSv": "Salvor, krämer och nässpray",
+ "titleJa": "{軟膏|なんこう}、クリーム、{点鼻薬|てんびやく}",
+ "descriptionSv": "Lär dig förstå hur man använder krämer, geler och sprayer och vad som står på förpackningen.",
+ "descriptionJa": "クリーム・ジェル・スプレーの{使|つか}い{方|かた}や、{箱|はこ}に{書|か}いてあることを{理解|りかい}できるようになります。",
+ "categoryId": "R02-A04-T03",
+ "tags": [
+  "vardag",
+  "hälsa",
+  "läkemedel"
+ ],
+ "level": "B2",
+ "prerequisites": [
+  "m.dop-och-namngivning"
+ ],
+ "related": [],
+ "recommendedOrder": 1000.7182,
+ "words": [
+  {
+   "senseId": "s.putta.1",
+   "active": true
+  },
+  {
+   "senseId": "s.AKUT-testet.1",
+   "active": true
+  },
+  {
+   "senseId": "s.underfunktion.1",
+   "active": true
+  },
+  {
+   "senseId": "s.applicera.1",
+   "active": true
+  },
+  {
+   "senseId": "s.tunt-lager.1",
+   "active": true
+  },
+  {
+   "senseId": "s.gel.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kortison.1",
+   "active": true
+  },
+  {
+   "senseId": "s.kortisonkräm.1",
+   "active": true
+  },
+  {
+   "senseId": "s.lokal.1",
+   "active": true
+  },
+  {
+   "senseId": "s.nässpray.1",
+   "active": true
+  }
+ ],
+ "reading": {
+  "titleSv": "Skåpet i badrummet",
+  "paragraphs": [
+   "Anna städar skåpet i badrummet. Där står flaskor och tuber från flera år. Hon läser på varje förpackning och lägger dem i olika högar.",
+   "Först hittar hon sin egen kortisonkräm. Hon har eksem på händerna på vintern. Läkaren har sagt att hon ska applicera ett tunt lager på kvällen, högst en vecka i taget. – Det är en lokal behandling, sa läkaren. Krämen verkar bara där du smörjer den.",
+   "Sedan hittar hon en gel som kyler. Den köpte hon när sonen Oskar hade slagit i knät. Bredvid ligger mannens nässpray, som han tar när han är förkyld och täppt i näsan. Han har också kortison i tablettform mot sin allergi, men bara på våren.",
+   "Mammas tabletter ligger också där. Mamma har underfunktion i sköldkörteln och tar en tablett varje morgon. Hon har glömt dem här efter sitt besök i julas.",
+   "Plötsligt kommer lilla Elsa in och puttar ner en tub på golvet. Anna skrattar och lägger den högst upp. På insidan av skåpdörren sitter en lapp om AKUT-testet. Den har suttit där sedan Anna gick en kurs i första hjälpen."
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "id": "q1",
+    "focus": "detail",
+    "promptSv": "Varför har Anna en kortisonkräm?",
+    "options": [
+     "Hon har slagit i knät.",
+     "Hon är täppt i näsan.",
+     "Hon har allergi.",
+     "Hon har eksem på händerna."
+    ],
+    "correctIndex": 3,
+    "explanationSv": "Hon har eksem på händerna på vintern.",
+    "explanationJa": "アンナは{冬|ふゆ}に{手|て}に{湿疹|しっしん}ができるからです。"
+   },
+   {
+    "kind": "choice",
+    "id": "q2",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att behandlingen är lokal?",
+    "options": [
+     "Krämen verkar bara där man smörjer den.",
+     "Krämen kommer från en lokal butik.",
+     "Krämen verkar i hela kroppen.",
+     "Krämen är gratis."
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Krämen verkar bara där du smörjer den.",
+    "explanationJa": "「lokal」な{治療|ちりょう}とは、{塗|ぬ}った{場所|ばしょ}だけに{効|き}く{治療|ちりょう}のことです。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q3",
+    "focus": "detail",
+    "statementSv": "Mannen tar kortison mot sin allergi hela året.",
+    "correct": false,
+    "explanationSv": "Han har också kortison i tablettform mot sin allergi, men bara på våren.",
+    "explanationJa": "{夫|おっと}がアレルギーのステロイドを{飲|の}むのは{春|はる}だけです。"
+   },
+   {
+    "kind": "choice",
+    "id": "q4",
+    "focus": "inference",
+    "promptSv": "Varför ligger mammas tabletter i Annas skåp?",
+    "options": [
+     "Mamma glömde dem när hon hälsade på.",
+     "Anna har underfunktion i sköldkörteln.",
+     "Oskar behöver dem.",
+     "Läkaren gav dem till Anna."
+    ],
+    "correctIndex": 0,
+    "explanationSv": "Hon har glömt dem här efter sitt besök i julas.",
+    "explanationJa": "お{母|かあ}さんはクリスマスに{来|き}たとき、{薬|くすり}を{忘|わす}れていきました。"
+   },
+   {
+    "kind": "truefalse",
+    "id": "q5",
+    "focus": "detail",
+    "statementSv": "Elsa puttar ner en tub på golvet.",
+    "correct": true,
+    "explanationSv": "Plötsligt kommer lilla Elsa in och puttar ner en tub på golvet.",
+    "explanationJa": "エルサはチューブを{軽|かる}く{押|お}して{床|ゆか}に{落|お}としました。"
+   }
+  ]
+ },
+ "conversation": {
+  "scenarioSv": "Ni pratar om mediciner hemma och om hur man använder dem.",
+  "discussionPoints": [
+   "Vilka mediciner har du hemma?",
+   "Hur ofta går du igenom dina mediciner och kastar gamla?",
+   "Läser du alltid vad som står på förpackningen?",
+   "Har du gått en kurs i första hjälpen? Vad lärde du dig?"
+  ]
+ },
+ "standard": 2
+}
