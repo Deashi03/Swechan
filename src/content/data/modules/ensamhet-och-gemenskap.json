@@ -1,19 +1,21 @@
 {
  "id": "m.ensamhet-och-gemenskap",
  "contentVersion": 6,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-17",
  "titleSv": "Ensamhet och gemenskap",
  "titleJa": "{孤独|こどく}とつながり",
- "descriptionSv": "Lär dig prata om känslan av ensamhet och om olika sätt att hitta gemenskap och nya vänner, också när man är äldre.",
- "descriptionJa": "{孤独|こどく}の{気持|きも}ちや、{年|とし}をとってからも{仲間|なかま}や{新|あたら}しい{友|とも}だちを{見|み}つけるいろいろな{方法|ほうほう}について{話|はな}せるようになります。",
+ "descriptionSv": "Lär dig prata om att känna sig ensam och om att dra sig undan, och berätta var och hur man kan hitta gemenskap med andra.",
+ "descriptionJa": "{寂|さび}しさや{人|ひと}を{避|さ}けることについて{話|はな}し、どこでどうやってほかの{人|ひと}とのつながりを{見|み}つけられるかを{説明|せつめい}できるようになります。",
  "categoryId": "R02-A06-T03",
  "tags": [
-  "ensamhet",
-  "gemenskap",
+  "människan",
+  "relationer",
   "äldre"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.tonar-och-forsta-jobbet"
+ ],
  "related": [],
  "recommendedOrder": 1200.6179,
  "words": [
@@ -59,101 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Ingrid hittar nya vänner",
+  "titleSv": "Ingrid och Albin",
   "paragraphs": [
-   "Förra året flyttade Olle till ett äldreboende. Nu bor Ingrid ensam i lägenheten. Hon hälsar på Olle nästan varje dag, men på kvällarna kommer ensamheten. Ingrid har börjat känna sig ensam.",
-   "Ingrid är inte den enda. Många äldre är ensamboende, och hennes granne Eva har varit änka i tio år. Ofrivillig ensamhet är vanligt bland de allra äldsta. Den som blir isolerad kan börja dra sig undan och känna tomhet.",
-   "Karin är orolig. Hon ringer varje dag för att hålla kontakten och håller Ingrid sällskap på helgerna. Hon tycker också att Ingrid ska ha ett sällskapsdjur, men Ingrid vill inte ha någon katt.",
-   "I stället vill Ingrid hitta en ny gemenskap. Hon börjar gå till en mötesplats för seniorer, där det finns kaffe, musik och samvaro. Där träffar hon nya vänner, och hennes sociala nätverk blir större.",
-   "Efter några månader blir Ingrid själv volontär. Hon är besöksvän till en kvinna som inte kan gå ut. Ingrid säger att hon kan känna sig behövd igen, och att det är det bästa med hela veckan."
+   "Ingrid är 78 år och ensamboende sedan hennes man dog. Hon har svårt att gå, och på vintern går hon nästan aldrig ut. Hon har blivit isolerad. Hon har en katt, men ett sällskapsdjur kan inte prata.",
+   "Hennes barnbarn Albin är sexton. Han är mitt i en tonårsrevolt. Han säger emot sina föräldrar, och efter skolan brukar han stänga in sig på sitt rum. Hans mamma är orolig. – Han har börjat dra sig undan, säger hon.",
+   "En dag får Albin en uppgift i skolan: han ska intervjua en äldre person. Han ringer till mormor. Hon blir så glad att hon nästan gråter.",
+   "Albin kommer till Ingrid varje tisdag. De pratar om hur det var när hon var ung. – Det är ofrivillig ensamhet, säger Ingrid en dag. Jag har inte valt att vara ensam. Man kan känna sig ensam i en stad full av människor.",
+   "Albin hittar en mötesplats för äldre på biblioteket. Där är det kaffe och samvaro varje torsdag. Nu går Ingrid dit, och Albin följer ibland med. – Hon är gladare nu, säger Albins mamma. Och Albin också."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Var bor Olle nu?",
+    "promptSv": "Varför har Ingrid blivit isolerad?",
     "options": [
-     "Hemma hos Karin",
-     "I lägenheten med Ingrid",
-     "Hos grannen Eva",
-     "På ett äldreboende"
+     "Hon bor på en ö.",
+     "Hon har svårt att gå och går nästan aldrig ut på vintern.",
+     "Hon vill inte träffa någon.",
+     "Hon har flyttat till en ny stad."
     ],
-    "correctIndex": 3,
-    "explanationSv": "Förra året flyttade Olle till ett äldreboende.",
-    "explanationJa": "{老人|ろうじん}ホームです。"
+    "correctIndex": 1,
+    "explanationSv": "Hon har svårt att gå, och på vintern går hon nästan aldrig ut.",
+    "explanationJa": "{歩|ある}くのが{大変|たいへん}で、{冬|ふゆ}はほとんど{外|そと}に{出|で}ないからです。"
    },
    {
     "kind": "truefalse",
     "id": "q2",
     "focus": "detail",
-    "statementSv": "Eva har varit änka i tio år.",
+    "statementSv": "Albin brukar stänga in sig på sitt rum efter skolan.",
     "correct": true,
-    "explanationSv": "… hennes granne Eva har varit änka i tio år.",
-    "explanationJa": "10{年前|ねんまえ}から{未亡人|みぼうじん}です。"
+    "explanationSv": "Han säger emot sina föräldrar, och efter skolan brukar han stänga in sig på sitt rum.",
+    "explanationJa": "{放課後|ほうかご}は{自分|じぶん}の{部屋|へや}に{閉|と}じこもります。"
    },
    {
     "kind": "choice",
     "id": "q3",
-    "focus": "cause",
-    "promptSv": "Varför ringer Karin varje dag?",
+    "focus": "usage",
+    "promptSv": "Vad menar Ingrid med ”ofrivillig ensamhet”?",
     "options": [
-     "För att hon har tråkigt på jobbet",
-     "För att hon vill låna pengar",
-     "För att Olle har bett henne",
-     "För att hålla kontakten med sin mamma"
+     "Att hon inte har valt att vara ensam",
+     "Att hon tycker om att vara ensam",
+     "Att hon bor med sin katt",
+     "Att hon inte vill träffa Albin"
     ],
-    "correctIndex": 3,
-    "explanationSv": "Hon ringer varje dag för att hålla kontakten …",
-    "explanationJa": "{母親|ははおや}と{連絡|れんらく}を{取|と}り{続|つづ}けるためです。"
+    "correctIndex": 0,
+    "explanationSv": "Jag har inte valt att vara ensam.",
+    "explanationJa": "「ofrivillig」は「{自分|じぶん}で{選|えら}んだのではない」という{意味|いみ}です。"
    },
    {
     "kind": "choice",
     "id": "q4",
     "focus": "detail",
-    "promptSv": "Vad finns på mötesplatsen för seniorer?",
+    "promptSv": "Vad finns på biblioteket varje torsdag?",
     "options": [
-     "Katter och hundar",
-     "Läkare och sjuksköterskor",
-     "Böcker att låna",
-     "Kaffe, musik och samvaro"
+     "En kurs för tonåringar",
+     "En läkare",
+     "En bokrea",
+     "Kaffe och samvaro för äldre"
     ],
     "correctIndex": 3,
-    "explanationSv": "… där det finns kaffe, musik och samvaro.",
-    "explanationJa": "コーヒー・{音楽|おんがく}・{交流|こうりゅう}です。"
+    "explanationSv": "Där är det kaffe och samvaro varje torsdag.",
+    "explanationJa": "{毎週|まいしゅう}{木曜日|もくようび}に、コーヒーを{飲|の}んで{交流|こうりゅう}する{時間|じかん}があります。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Ingrid mår bättre när hon får hjälpa någon annan.",
+    "statementSv": "Träffarna med mormor är bra också för Albin.",
     "correct": true,
-    "explanationSv": "Ingrid säger att hon kan känna sig behövd igen, och att det är det bästa med hela veckan.",
-    "explanationJa": "{人|ひと}の{役|やく}に{立|た}てることが、{一週間|いっしゅうかん}でいちばんうれしいことです。"
-   }
-  ],
-  "factSources": [
-   {
-    "text": "Problem med ensamhet är vanligast i de yngsta och de äldsta åldersgrupperna, och bland de allra äldsta är de vanligare hos kvinnor än hos män.",
-    "source": "Folkhälsomyndigheten, Ensamhet – förekomst, konsekvenser och åtgärder",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Föreningar och församlingar, till exempel Röda korset och Svenska kyrkan, har besöksverksamhet där volontärer hälsar på äldre som är ensamma.",
-    "source": "Svenska Röda korset, Besöksverksamhet; Svenska kyrkan, besöksgrupper",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
+    "explanationSv": "Och Albin också.",
+    "explanationJa": "アルビンのお{母|かあ}さんは、アルビンも{前|まえ}より{元気|げんき}になったと{言|い}っています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om ensamhet och gemenskap.",
+  "scenarioSv": "Ni pratar om ensamhet och om att hitta gemenskap.",
   "discussionPoints": [
-   "Vad är skillnaden mellan att vara ensam och att känna sig ensam?",
-   "Varför blir många äldre ofrivilligt ensamma?",
-   "Finns det mötesplatser för äldre där du bor?",
-   "Skulle du vilja vara besöksvän? Varför eller varför inte?"
+   "När har du känt dig ensam?",
+   "Var kan man träffa nya människor där du bor?",
+   "Tror du att ett sällskapsdjur kan hjälpa mot ensamhet?",
+   "Är ofrivillig ensamhet ett problem i Japan också?"
   ]
  },
  "standard": 2
