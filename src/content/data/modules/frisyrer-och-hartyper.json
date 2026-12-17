@@ -1,17 +1,21 @@
 {
  "id": "m.frisyrer-och-hartyper",
  "contentVersion": 3,
- "updatedAt": "2026-11-28",
+ "updatedAt": "2026-12-17",
  "titleSv": "Frisyrer och hårtyper",
- "titleJa": "ヘアスタイルと{髪質|かみしつ}",
- "descriptionSv": "Lär dig beskriva olika frisyrer och hårtyper, till exempel hur håret ser ut och hur långt det är.",
- "descriptionJa": "{髪|かみ}の{見|み}た{目|め}や{長|なが}さなど、いろいろなヘアスタイルと{髪質|かみしつ}を{説明|せつめい}できるようになります。",
+ "titleJa": "{髪型|かみがた}と{髪質|かみしつ}",
+ "descriptionSv": "Lär dig beskriva ditt hår och säga hos frisören hur du vill ha det.",
+ "descriptionJa": "{自分|じぶん}の{髪|かみ}を{説明|せつめい}し、{美容院|びよういん}でどんな{髪型|かみがた}にしたいか{伝|つた}えられるようになります。",
  "categoryId": "R01-A03-T06",
  "tags": [
-  "skönhet"
+  "vardag",
+  "utseende",
+  "frisör"
  ],
  "level": "B1",
- "prerequisites": [],
+ "prerequisites": [
+  "m.tvatta-torka-och-laga-klader"
+ ],
  "related": [],
  "recommendedOrder": 300.7032,
  "words": [
@@ -57,88 +61,87 @@
   }
  ],
  "reading": {
-  "titleSv": "Gamla foton",
+  "titleSv": "Hos frisören",
   "paragraphs": [
-   "Familjen tittar på gamla foton. Det är roligt att se alla frisyrer genom åren.",
-   "Farfar var långhårig när han var ung. Han hade vågigt hår och bena i mitten. Nu är han nästan skallig.",
-   "Farmor hade en lång fläta, och senare en hårknut. ”Det var praktiskt”, säger hon.",
-   "Aiko har rakt, tjockt svart hår. Förr hade hon lugg, men nu har hon klippt sig i page. Mia har lockigt hår som ofta blir tovigt. När hon tränar har hon hästsvans.",
-   "Leo var kortklippt hela förra sommaren. Han hade snagg.",
-   "”Alla har olika hårtyp”, säger frisören Sara. ”Därför passar olika frisyrer olika personer.”"
+   "Saki har bott i Göteborg i ett halvår. Hennes hår har blivit långt, och hon har bokat en tid hos frisören nära jobbet. Hon vet inte riktigt vilken frisyr hon vill ha.",
+   "Frisören heter Ingrid. Hon känner på Sakis hår. – Du har en fin hårtyp, säger hon. Håret är tjockt och rakt, men lite vågigt längst ner. Det är tovigt i nacken, så Ingrid börjar med att borsta det försiktigt.",
+   "– Vill du ha lugg? frågar Ingrid. Saki tänker efter. Hon hade lugg som barn, men nu vill hon inte ha det. I stället vill hon flytta benan lite åt sidan.",
+   "Ingrid visar bilder på olika frisyrer. På en bild har en kvinna en lång fläta, på en annan en hårknut högt upp på huvudet. – Med långt hår kan du göra båda, säger Ingrid. Och en hästsvans när du tränar.",
+   "Till sist klipper Ingrid bara några centimeter. Bredvid sitter en flicka med lockigt hår som ska klippa sig kort. Saki ser i spegeln och ler. Hon tycker om sitt nya hår."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
     "focus": "detail",
-    "promptSv": "Hur var farfars hår när han var ung?",
+    "promptSv": "Vad gör Ingrid först?",
     "options": [
-     "Kort och lockigt",
-     "Han var skallig",
-     "Han hade snagg",
-     "Långt och vågigt"
-    ],
-    "correctIndex": 3,
-    "explanationSv": "Farfar var långhårig när han var ung. Han hade vågigt hår.",
-    "explanationJa": "{長|なが}くてウェーブがかかっていました。"
-   },
-   {
-    "kind": "choice",
-    "id": "q2",
-    "focus": "detail",
-    "promptSv": "Vilken frisyr har Aiko nu?",
-    "options": [
-     "Page",
-     "Lugg",
-     "Fläta",
-     "Hästsvans"
+     "Hon borstar håret i nacken.",
+     "Hon klipper luggen.",
+     "Hon gör en fläta.",
+     "Hon tvättar håret."
     ],
     "correctIndex": 0,
-    "explanationSv": "Nu har hon klippt sig i page.",
-    "explanationJa": "ボブです。"
+    "explanationSv": "Det är tovigt i nacken, så Ingrid börjar med att borsta det försiktigt.",
+    "explanationJa": "えり{足|あし}の{髪|かみ}がもつれているので、まずそっととかします。"
    },
    {
     "kind": "truefalse",
-    "id": "q3",
+    "id": "q2",
     "focus": "detail",
-    "statementSv": "Mias hår är rakt.",
+    "statementSv": "Saki vill ha lugg.",
     "correct": false,
-    "explanationSv": "Mia har lockigt hår som ofta blir tovigt.",
-    "explanationJa": "{巻|ま}き{毛|げ}です。"
+    "explanationSv": "Hon hade lugg som barn, men nu vill hon inte ha det.",
+    "explanationJa": "{子|こ}どものころは{前髪|まえがみ}がありましたが、{今|いま}はいりません。"
+   },
+   {
+    "kind": "choice",
+    "id": "q3",
+    "focus": "usage",
+    "promptSv": "Vad är en bena?",
+    "options": [
+     "Linjen där håret delas åt två håll",
+     "Hår som hänger över pannan",
+     "Ett band runt håret",
+     "Hår i små ringar"
+    ],
+    "correctIndex": 0,
+    "explanationSv": "I stället vill hon flytta benan lite åt sidan.",
+    "explanationJa": "「bena」は{髪|かみ}が{左右|さゆう}に{分|わ}かれる{線|せん}、つまり{分|わ}け{目|め}です。"
    },
    {
     "kind": "choice",
     "id": "q4",
-    "focus": "detail",
-    "promptSv": "Vad har Mia när hon tränar?",
+    "focus": "inference",
+    "promptSv": "Varför säger Ingrid att Saki kan göra både fläta och hårknut?",
     "options": [
-     "Hårknut",
-     "Fläta",
-     "Snagg",
-     "Hästsvans"
+     "Hon har lockigt hår.",
+     "Hon har långt hår.",
+     "Hon har kort hår.",
+     "Hon har tunt hår."
     ],
-    "correctIndex": 3,
-    "explanationSv": "När hon tränar har hon hästsvans.",
-    "explanationJa": "ポニーテールです。"
+    "correctIndex": 1,
+    "explanationSv": "– Med långt hår kan du göra båda, säger Ingrid.",
+    "explanationJa": "{髪|かみ}が{長|なが}いので、{三|み}つ{編|あ}みもおだんごもできます。"
    },
    {
     "kind": "truefalse",
     "id": "q5",
     "focus": "inference",
-    "statementSv": "Frisören tycker att samma frisyr passar alla.",
-    "correct": false,
-    "explanationSv": "”Därför passar olika frisyrer olika personer.”",
-    "explanationJa": "{人|ひと}によって{合|あ}う{髪型|かみがた}は{違|ちが}います。"
+    "statementSv": "Saki är nöjd med frisören.",
+    "correct": true,
+    "explanationSv": "Hon tycker om sitt nya hår.",
+    "explanationJa": "{新|あたら}しい{髪型|かみがた}が{気|き}に{入|い}っているので{満足|まんぞく}しています。"
    }
   ]
  },
  "conversation": {
-  "scenarioSv": "Ni pratar om frisyrer och hårtyper: vilket hår ni har och vilka frisyrer ni har haft.",
+  "scenarioSv": "Ni pratar om hår och frisyrer.",
   "discussionPoints": [
+   "Vilken frisyr har du nu? Har du haft en annan förut?",
    "Vilken hårtyp har du?",
-   "Vilken frisyr hade du som barn?",
-   "Har du någon gång haft en frisyr som du ångrar?",
-   "Vilka frisyrer är populära i Japan just nu?"
+   "Hur ofta går du till frisören?",
+   "Vilka frisyrer är vanliga i Japan och i Sverige?"
   ]
  },
  "standard": 2
