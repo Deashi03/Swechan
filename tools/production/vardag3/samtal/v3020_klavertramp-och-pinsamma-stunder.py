@@ -20,7 +20,7 @@ reading = ('Ett litet klavertramp', [
   ch('q4', 'usage', 'Hur räddade Lars situationen?', ['Han skrattade bort det och började prata om något annat.', 'Han blev arg på Yuki.', 'Han gick hem.', 'Han berättade för chefen.'],
      'Han skrattade bort det och började prata om något annat.', '{笑|わら}ってごまかし、ほかの{話|はなし}を{始|はじ}めました。'),
   tf('q5', 'inference', 'Yuki ville göra något tillbaka för Lars.', True,
-     'Nästa dag tog hon med sig kaffe och bullar till Lars.', 'ユキはラルスに{恩|おん}を{感|かん}じて、{次|つぎ}の{日|ひ}にコーヒーとパンを{持|も}って{行|い}きました。')])
+     'Nästa dag tog hon med sig kaffe och bullar till Lars.', 'ユキはラーシュに{恩|おん}を{感|かん}じて、{次|つぎ}の{日|ひ}にコーヒーとパンを{持|も}って{行|い}きました。')])
 conv = ('Ni pratar om missförstånd och pinsamma stunder mellan människor från olika kulturer.',
  ['Har du varit med om en kulturkrock? Vad hände?', 'Är du mer indirekt eller mer frispråkig när du säger nej?',
   'Har du trampat i klaveret någon gång? Hur räddade du situationen?', 'Vilka oskrivna regler i ditt land kan vara svåra för svenskar?'])

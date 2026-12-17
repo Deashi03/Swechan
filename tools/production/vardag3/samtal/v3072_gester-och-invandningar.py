@@ -12,11 +12,11 @@ reading = ('Samma gest, olika betydelse', [
   tf('q2', 'inference', 'En svensk kan tro att Aiko vill att hen ska gå när hon vinkar som i Japan.', True,
      'Aiko visar hur man vinkar till sig någon i Japan, med handen nedåt.', '{手|て}のひらを{下|した}に{向|む}ける{日本|にほん}の{手招|てまね}きは、スウェーデンでは「あっちへ{行|い}って」という{意味|いみ}に{見|み}えることがあります。'),
   ch('q3', 'usage', 'Vad menar Johan när han säger att det är att jämföra äpplen och päron?', ['Ett leende och en gest är för olika för att jämföras.', 'Han vill ha frukt.', 'Alla gester är lika.', 'Lena har rätt.'],
-     'Ett leende är ingen gest.', 'ジョハンは、{笑顔|えがお}はジェスチャーではないので、{比|くら}べられないものを{比|くら}べていると{言|い}っています。'),
+     'Ett leende är ingen gest.', 'ヨハンは、{笑顔|えがお}はジェスチャーではないので、{比|くら}べられないものを{比|くら}べていると{言|い}っています。'),
   tf('q4', 'detail', 'Lena håller med Johan.', False,
-     'Han får mothugg från Lena.', 'レーナはジョハンに{反対|はんたい}しました。'),
+     'Han får mothugg från Lena.', 'レーナはヨハンに{反対|はんたい}しました。'),
   ch('q5', 'detail', 'Vad vill Johan ha mer av på kursen?', ['Tid för diskussion', 'Kaffe', 'Gester', 'Läxor'],
-     'Johan ger den inte tummen ner, men han säger att han vill ha mer tid för diskussion.', 'ジョハンは、もっと{話|はな}し{合|あ}いの{時間|じかん}がほしいと{言|い}っています。')])
+     'Johan ger den inte tummen ner, men han säger att han vill ha mer tid för diskussion.', 'ヨハンは、もっと{話|はな}し{合|あ}いの{時間|じかん}がほしいと{言|い}っています。')])
 conv = ('Ni pratar om gester i olika länder och om hur man säger emot på ett trevligt sätt.',
  ['Vilka gester betyder olika saker i Japan och i Sverige?', 'Hur pekar du på dig själv?',
   'Hur säger du emot en kollega utan att det blir otrevligt?', 'Har du gjort en gest som någon har missförstått?'])
