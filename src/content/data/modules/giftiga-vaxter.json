@@ -1,7 +1,7 @@
 {
  "id": "m.giftiga-vaxter",
  "contentVersion": 10,
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-17",
  "titleSv": "Giftiga växter",
  "titleJa": "{有毒植物|ゆうどくしょくぶつ}",
  "descriptionSv": "Lär dig känna igen vanliga giftiga växter i Sverige, vad som gör dem farliga och vad man gör om någon har ätit av en giftig växt.",
@@ -13,7 +13,9 @@
   "säkerhet"
  ],
  "level": "B2",
- "prerequisites": [],
+ "prerequisites": [
+  "m.skadedjur-och-vaxtsjukdomar"
+ ],
  "related": [],
  "recommendedOrder": 2800.7189,
  "words": [
@@ -61,27 +63,27 @@
  "reading": {
   "titleSv": "Titta, men smaka inte",
   "paragraphs": [
-   "Elin arbetar på en förskola. En gång i månaden tar hon med barnen ut i naturen. Innan de går pratar hon med sin nya kollega Kenta om giftiga växter. – Små barn stoppar allt i munnen, så vi måste känna igen giftväxterna, säger hon.",
-   "I förskolans trädgård växer liljekonvaljer, fingerborgsblommor och stormhatt. – De är vackra, men alla tre innehåller gift, säger Elin. Stormhatten är en av de mest giftiga växterna i Norden. Kenta blir förvånad. Han kände igen stormhatten från Japan, men han visste inte att den fanns i Sverige.",
-   "Vid sjön visar Elin en växt med vita blommor som ett paraply. – Det är odört. Den är farlig, eftersom man kan förväxla den med ätliga växter. Vid stranden klättrar besksöta med blanka röda bär. I skogen växer tibast, som också har röda bär. – Röda bär lockar barn, så vi lär dem att aldrig äta bär utan att fråga.",
-   "Längs vägen står några enorma växter som är högre än Kenta. Det är jätteloka. – Rör den inte! säger Elin. Om man får växtsaften på huden och sedan är i solen kan man få stora blåsor, ungefär som brännskador.",
-   "Tillbaka på förskolan går de igenom vad man ska göra om ett barn har förtärt en giftig växt: ta bort det som är kvar i munnen, ge lite att dricka och ring efter råd. Om barnet får illamående eller kräks kan det vara en förgiftning. Om barnet blir mycket trött eller får svårt att andas ska man ringa 112. Kenta skriver upp allt i sin telefon."
+   "Elin arbetar på en förskola, och i dag ska barnen ut i naturen. Först pratar hon med sin nya kollega Kenta. – Små barn stoppar allt i munnen, så vi måste känna igen giftväxterna, säger hon.",
+   "I förskolans trädgård växer fingerborgsblommor och stormhatt. – Båda innehåller gift, säger Elin. Stormhatten är en av de mest giftiga växterna i Norden. Kenta känner igen den från Japan, men han visste inte att den fanns i Sverige.",
+   "Vid sjön visar Elin en växt med vita blommor som ett paraply. – Det är odört. Man kan förväxla den med ätliga växter. Vid stranden klättrar besksöta med blanka röda bär, och i skogen växer tibast, som också har röda bär. – Röda bär lockar barn, så vi lär dem att aldrig äta bär utan att fråga.",
+   "På vägen tillbaka ympar en äldre man ett äppelträd vid kolonilotterna. Han sätter en kvist från ett gammalt träd på ett ungt. – Äpplena får ni gärna smaka i höst, säger han.",
+   "På förskolan tvättar alla händerna, eftersom växtsaften från vissa giftväxter kan irritera huden. Sedan går Elin och Kenta igenom vad man gör om ett barn har förtärt en giftig växt: ta bort det som är kvar i munnen, ge lite att dricka och ring efter råd. Om barnet mår illa eller kräks kan det vara en förgiftning."
   ],
   "questions": [
    {
     "kind": "choice",
     "id": "q1",
-    "focus": "cause",
-    "promptSv": "Varför måste personalen på förskolan känna igen giftväxter?",
+    "focus": "usage",
+    "promptSv": "Vad betyder det att ett barn har ”förtärt” en växt?",
     "options": [
-     "De ska sälja växterna",
-     "Barnen ska plocka dem till vasen",
-     "Små barn stoppar allt i munnen",
-     "Kenta ska skriva en bok om dem"
+     "Barnet har rört vid den",
+     "Barnet har plockat den",
+     "Barnet har ätit av den",
+     "Barnet har luktat på den"
     ],
     "correctIndex": 2,
-    "explanationSv": "– Små barn stoppar allt i munnen, så vi måste känna igen giftväxterna, säger hon.",
-    "explanationJa": "{小|ちい}さな{子|こ}どもは{何|なん}でも{口|くち}に{入|い}れるからです。"
+    "explanationSv": "Sedan går Elin och Kenta igenom vad man gör om ett barn har förtärt en giftig växt: ta bort det som är kvar i munnen, ge lite att dricka och ring efter råd.",
+    "explanationJa": "「förtära」は{口|くち}にする、{食|た}べるという{意味|いみ}です。だから{口|くち}に{残|のこ}っているものを{取|と}り{除|のぞ}きます。"
    },
    {
     "kind": "choice",
@@ -95,23 +97,23 @@
      "Den luktar mycket starkt"
     ],
     "correctIndex": 0,
-    "explanationSv": "Den är farlig, eftersom man kan förväxla den med ätliga växter.",
+    "explanationSv": "Man kan förväxla den med ätliga växter.",
     "explanationJa": "{食|た}べられる{植物|しょくぶつ}と{間違|まちが}えやすいからです。"
    },
    {
     "kind": "choice",
     "id": "q3",
     "focus": "detail",
-    "promptSv": "Vad kan hända om man får saft från jättelokan på huden och sedan är i solen?",
+    "promptSv": "Vad gör mannen vid kolonilotterna?",
     "options": [
-     "Man blir mycket trött",
-     "Man kan få stora blåsor",
-     "Huden blir blå",
-     "Ingenting händer"
+     "Han plockar giftiga bär",
+     "Han klipper gräset",
+     "Han vattnar blommorna",
+     "Han ympar ett äppelträd"
     ],
-    "correctIndex": 1,
-    "explanationSv": "… kan man få stora blåsor, ungefär som brännskador.",
-    "explanationJa": "{大|おお}きな{水|みず}ぶくれができることがあります。"
+    "correctIndex": 3,
+    "explanationSv": "På vägen tillbaka ympar en äldre man ett äppelträd vid kolonilotterna.",
+    "explanationJa": "{市民農園|しみんのうえん}で、{年配|ねんぱい}の{男性|だんせい}がリンゴの{木|き}に{接|つ}ぎ{木|き}をしています。"
    },
    {
     "kind": "truefalse",
@@ -119,7 +121,7 @@
     "focus": "detail",
     "statementSv": "Kenta visste redan att stormhatt fanns i Sverige.",
     "correct": false,
-    "explanationSv": "… men han visste inte att den fanns i Sverige.",
+    "explanationSv": "Kenta känner igen den från Japan, men han visste inte att den fanns i Sverige.",
     "explanationJa": "スウェーデンにもあることは{知|し}りませんでした。"
    },
    {
@@ -134,7 +136,7 @@
   ],
   "factSources": [
    {
-    "text": "Liljekonvalj, fingerborgsblomma, stormhatt, odört, tibast och besksöta är giftiga.",
+    "text": "Fingerborgsblomma, stormhatt, odört, tibast och besksöta är giftiga.",
     "source": "Giftinformationscentralen, växtlistan",
     "checked": "2026-12-02",
     "recheck": "aldrig"
@@ -146,13 +148,7 @@
     "recheck": "aldrig"
    },
    {
-    "text": "Jättelokan kommer från Kaukasus och är en invasiv främmande art. Växtsaften gör huden känslig för sol och kan ge blåsor.",
-    "source": "Naturvårdsverket, ”Jätteloka”; Giftinformationscentralen",
-    "checked": "2026-12-02",
-    "recheck": "årligen"
-   },
-   {
-    "text": "Har någon ätit av en giftig växt: ta bort det som är kvar i munnen, ge lite att dricka och ring Giftinformationscentralen för råd. Vid allvarliga symtom, till exempel svårt att andas eller om personen är svår att väcka, ring 112.",
+    "text": "Har någon ätit av en giftig växt: ta bort det som är kvar i munnen, ge lite att dricka och ring Giftinformationscentralen för råd.",
     "source": "Giftinformationscentralen; 1177 Vårdguiden",
     "checked": "2026-12-02",
     "recheck": "årligen"
