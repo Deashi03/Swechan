@@ -103,6 +103,8 @@ export function CompoundLine({ parts, onOpen }: { parts: { text: string; entryId
 
 export function EntryView({ entry, focusSenseId, onOpenSense }: { entry: VocabularyEntry; focusSenseId?: string; onOpenSense: (senseId: string) => void }) {
   const repo = getContent();
+  // 1.17 del 4: a noted word opens its sense, any other word the headword's first sense.
+  const openLinked = (id: string, senseId?: string) => onOpenSense(senseId ?? repo.getLexEntry(id)!.senses[0]!.id);
   const forms = inflectionForms(entry.inflection);
   const infl = entry.inflection;
   const parts = compoundParts(entry, repo.lexicon);
@@ -159,18 +161,18 @@ export function EntryView({ entry, focusSenseId, onOpenSense }: { entry: Vocabul
               // Kvalitetsplanen A6: this sense inflects differently from the headword (ett damm / en damm).
               <p className="small muted">Böjning i den här betydelsen: {s.inflection.kind === 'noun' && `${s.inflection.gender} `}{inflectionForms(s.inflection).map((f) => f.form).join(', ')}{s.inflection.kind === 'noun' && s.inflection.indefPl === null ? ' (ingen plural)' : ''}</p>
             )}
-            <p><SvText text={s.defSv} exclude={[entry.id]} onOpen={(id) => onOpenSense(repo.getLexEntry(id)!.senses[0]!.id)} /></p>
+            <p><SvText text={s.defSv} exclude={[entry.id]} links={s.senseLinks?.def} onOpen={openLinked} /></p>
             <Ja text={s.defJa} as="p" className="ja-word" />
             {s.explanation && (
               <div className="card tint-primary stack-sm small" style={{ boxShadow: 'none' }}>
                 <div className="xsmall muted" style={{ fontWeight: 800 }}>Förklaring · <Ja text="{詳|くわ}しい{説明|せつめい}" /></div>
-                <div><SvText text={s.explanation.sv} exclude={[entry.id]} onOpen={(id) => onOpenSense(repo.getLexEntry(id)!.senses[0]!.id)} /></div>
+                <div><SvText text={s.explanation.sv} exclude={[entry.id]} links={s.senseLinks?.expl} onOpen={openLinked} /></div>
                 <Ja text={s.explanation.ja} as="div" className="ja-word" />
               </div>
             )}
             {s.examples.map((ex, k) => (
               <div key={k} className="stack-sm" style={{ borderLeft: '3px solid var(--c-primary-tint)', paddingLeft: 10 }}>
-                <div className="row"><span className="grow"><SvText text={ex.sv} exclude={[entry.id]} onOpen={(id) => onOpenSense(repo.getLexEntry(id)!.senses[0]!.id)} /></span><SpeakButton text={ex.sv} label="Lyssna på meningen" /></div>
+                <div className="row"><span className="grow"><SvText text={ex.sv} exclude={[entry.id]} links={s.senseLinks?.[`ex${k}`]} onOpen={openLinked} /></span><SpeakButton text={ex.sv} label="Lyssna på meningen" /></div>
                 <Ja text={ex.ja} as="div" className="ja-word ja-example" />
               </div>
             ))}

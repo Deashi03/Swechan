@@ -64,6 +64,7 @@ export function ReadStep({ id }: { id: string }) {
       {phase === 'questions' && (
         <Questions
           questions={m.reading.questions}
+          links={m.reading.senseLinks}
           initial={progress?.read}
           onAnswer={(answers, questionIndex) => saveReadState(id, { answers, questionIndex, textRead: true })}
           finishLabel="Klar med läsningen"
@@ -99,7 +100,7 @@ export function ReadingText({ moduleId, onDone, doneLabel = 'Jag har läst texte
   const [active, setActive] = useState<string | null>(null);
   const targetEntries = useMemo(() => new Set(m.words.map((w) => repo.getLex(w.senseId)?.entry.id)), [m, repo]);
   const senseFor = (entryId: string) => m.words.find((w) => repo.getLex(w.senseId)?.entry.id === entryId)?.senseId;
-  const paragraphs = useMemo(() => m.reading.paragraphs.map((p) => segmentText(p, getDictionaryIndex())), [m]);
+  const paragraphs = useMemo(() => m.reading.paragraphs.map((p, i) => segmentText(p, getDictionaryIndex(), m.reading.senseLinks?.[`p${i}`])), [m]);
   // 1.7 (etapp 4): words the learner has not learned yet get a dashed underline.
   const [ctx, setCtx] = useState<NewWordContext | null>(null);
   useEffect(() => { let alive = true; newWordContext(moduleId).then((c) => alive && setCtx(c), () => {}); return () => { alive = false; }; }, [moduleId]);
@@ -142,7 +143,7 @@ export function ReadingText({ moduleId, onDone, doneLabel = 'Jag har läst texte
                   className={`word-link ${isTarget ? 'target' : ''} ${isHard ? 'hard' : ''} ${isNewWord ? 'new-word' : ''} ${active === key ? 'active' : ''}`}
                   onClick={() => {
                     setActive(key);
-                    if (entryId) dict.open({ entryId, senseId: isTarget ? senseFor(entryId) : undefined });
+                    if (entryId) dict.open({ entryId, senseId: s.senseId ?? (isTarget ? senseFor(entryId) : undefined) });
                     else dict.open({ choices: { text: s.text, entryIds: s.entryIds } });
                   }}
                 >
@@ -159,8 +160,10 @@ export function ReadingText({ moduleId, onDone, doneLabel = 'Jag har läst texte
 }
 
 /** The comprehension questions, one at a time. `onAnswer` saves after every answer (pause/resume safe). */
-export function Questions({ questions, initial, onAnswer, onFinish, finishLabel }: {
+export function Questions({ questions, initial, onAnswer, onFinish, finishLabel, links }: {
   questions: ReadingQuestion[];
+  /** 1.17 del 4: the module's sense notes (`<question id>.prompt` / `.expl`). */
+  links?: Readonly<Record<string, Readonly<Record<string, string>>>>;
   initial?: { answers: Record<string, boolean>; questionIndex: number };
   onAnswer: (answers: Record<string, boolean>, nextIndex: number, questionId: string, correct: boolean) => Promise<unknown>;
   onFinish: () => Promise<void>;
@@ -199,7 +202,7 @@ export function Questions({ questions, initial, onAnswer, onFinish, finishLabel 
     <div className="stack">
       <ProgressBar value={index} max={questions.length} label={`Fråga ${index + 1} av ${questions.length}`} accent />
       <div className="small muted">Fråga {index + 1} av {questions.length} · {q.kind === 'truefalse' ? 'Sant eller falskt?' : 'Välj rätt svar'}</div>
-      <div className="card"><strong><SvText text={q.kind === 'choice' ? q.promptSv : q.statementSv} /></strong></div>
+      <div className="card"><strong><SvText text={q.kind === 'choice' ? q.promptSv : q.statementSv} links={links?.[`${q.id}.prompt`]} /></strong></div>
       <div className="options">
         {options.map((o, i) => (
           <button key={i} className={`option ${answered && i === correctIndex ? 'correct' : answered && i === picked ? 'wrong' : answered ? 'dim' : ''}`} disabled={answered}
@@ -211,7 +214,7 @@ export function Questions({ questions, initial, onAnswer, onFinish, finishLabel 
       {answered && (
         <div className={`feedback ${picked === correctIndex ? 'ok' : 'fail'} stack-sm`} aria-live="polite">
           <strong>{picked === correctIndex ? 'Rätt!' : 'Inte riktigt.'}</strong>
-          <div className="small"><SvText text={q.explanationSv} /></div>
+          <div className="small"><SvText text={q.explanationSv} links={links?.[`${q.id}.expl`]} /></div>
           {q.explanationJa && <Ja text={q.explanationJa} as="div" className="ja-word" />}
         </div>
       )}

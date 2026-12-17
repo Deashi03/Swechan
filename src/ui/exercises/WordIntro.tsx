@@ -33,6 +33,7 @@ import { reduced } from '../../feedback/fx';
 import { SpeakButton } from '../components/SpeakButton';
 import { ComparisonHead, ComparisonItem } from '../dictionary/ComparisonView';
 import { SvText } from '../components/SvText';
+import { linksFrom, wordCount, type SenseLinks } from '../../dictionary/segmentText';
 import { otherSenseBlocks } from './OtherSenses';
 import { PhotoCredit, WordImage } from '../components/WordImage';
 import { imageFor } from '../../content/images';
@@ -168,7 +169,7 @@ export function WordIntro({ senseId, compact, onNext, onKnown, onExclude }: { se
       key: 'def',
       node: (
         <div className="stack-sm">
-          <p style={{ margin: 0 }}><SvText text={sense.defSv} exclude={[entry.id]} /></p>
+          <p style={{ margin: 0 }}><SvText text={sense.defSv} exclude={[entry.id]} links={sense.senseLinks?.def} /></p>
           {/* 1.5: the Japanese definition is always shown under the Swedish one. */}
           <Ja text={sense.defJa} as="p" className="ja-word" />
         </div>
@@ -179,7 +180,7 @@ export function WordIntro({ senseId, compact, onNext, onKnown, onExclude }: { se
       speak: [x.sv],
       node: (
         <div className="intro-example">
-          <div className="row"><span className="grow"><SvText text={x.sv} exclude={[entry.id]} /></span><SpeakButton text={x.sv} label="Lyssna på meningen" /></div>
+          <div className="row"><span className="grow"><SvText text={x.sv} exclude={[entry.id]} links={sense.senseLinks?.[`ex${i}`]} /></span><SpeakButton text={x.sv} label="Lyssna på meningen" /></div>
           <Ja text={x.ja} as="div" className="ja-word ja-example" />
         </div>
       ),
@@ -192,22 +193,24 @@ export function WordIntro({ senseId, compact, onNext, onKnown, onExclude }: { se
     }
     // 1.5: one block per text with the Swedish on top and the Japanese right under it, so the page break can
     // never separate them (1.4.3 had them as separate blocks). Long texts become sentence pairs.
-    const pairBlocks = (key: string, tint: string, text: { sv: string; ja: string }, head?: ReactNode): Block[] => {
+    const pairBlocks = (key: string, tint: string, text: { sv: string; ja: string }, links: SenseLinks | undefined, head?: ReactNode): Block[] => {
       const pairs = sentencePairs(text.sv, text.ja);
+      // 1.17 del 4: the notes count words from the start of the whole text, so the second half starts later.
+      const offsets = pairs.map((_, i) => pairs.slice(0, i).reduce((n, p) => n + wordCount(p.sv), 0));
       return pairs.map((pair, i) => ({
         key: `${key}-${i}`,
         node: (
           <div className={`card ${tint} small stack-sm lang-pair`} style={{ boxShadow: 'none' }} data-testid={`word-${key}`}>
             {head && <div className="xsmall muted" style={{ fontWeight: 800 }}>{head}{pairs.length > 1 ? ` (${i + 1}/${pairs.length})` : ''}</div>}
-            <div lang="sv"><SvText text={pair.sv} exclude={[entry.id]} /></div>
+            <div lang="sv"><SvText text={pair.sv} exclude={[entry.id]} links={linksFrom(links, offsets[i]!)} /></div>
             <Ja text={pair.ja} as="div" className="ja-word" />
           </div>
         ),
       }));
     };
     const explanation: Block[] = [];
-    if (sense.explanation) explanation.push(...pairBlocks('explanation', 'tint-primary', sense.explanation, <>Förklaring · <Ja text="{詳|くわ}しい{説明|せつめい}" /></>));
-    if (sense.usageNote) explanation.push(...pairBlocks('usage', 'tint-warning', sense.usageNote));
+    if (sense.explanation) explanation.push(...pairBlocks('explanation', 'tint-primary', sense.explanation, sense.senseLinks?.expl, <>Förklaring · <Ja text="{詳|くわ}しい{説明|せつめい}" /></>));
+    if (sense.usageNote) explanation.push(...pairBlocks('usage', 'tint-warning', sense.usageNote, sense.senseLinks?.use));
     if (explanation.length) out.push({ key: 'explanation', label: 'Förklaring', blocks: explanation });
     // 1.4.3: what used to be one long "Mer om ordet" is three parts of its own.
     if (forms.length > 1) out.push({ key: 'forms', label: 'Böjning', blocks: [{ key: 'forms', node: <InflectionTable inflection={sense.inflection ?? entry.inflection} senseId={senseId} /> }] });
