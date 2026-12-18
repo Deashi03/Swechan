@@ -1136,3 +1136,16 @@ html.reduce-motion .gift-open { animation: none; }
 .dict-tip-bubble { position: relative; margin: 0 0 8px; padding: 10px 14px; border-radius: 16px 16px 16px 4px; background: var(--c-surface); border: 1px solid var(--c-border); }
 @media (prefers-reduced-motion: reduce) { html:not(.full-motion) .discover-tile, html:not(.full-motion) .dice { animation: none; } }
 html.reduce-motion .discover-tile, html.reduce-motion .dice { animation: none; }
+
+/* 1.18.3: the neighbouring university pages follow the finger while swiping. */
+.uni-peeks { position: fixed; inset: 0; z-index: 1; pointer-events: none; }
+.uni-peeks[hidden] { display: none; }
+.uni-peek { position: absolute; top: 0; bottom: 0; width: 100%; display: grid; align-items: center; padding: 0 var(--sp-4); }
+.uni-peek.next { left: 100%; }
+.uni-peek.prev { right: 100%; }
+.uni-peek-card { display: grid; gap: 10px; padding: 20px; border-radius: 24px; background: var(--tone-tint, var(--c-surface)); border: 2px solid var(--tone, var(--c-border)); }
+.uni-peek-title { font-size: 1.6rem; color: var(--tone, inherit); }
+.uni-peek .progress > span { background: var(--tone, var(--c-primary)); }
+.uni-peek-next { display: grid; justify-items: center; gap: 4px; padding-top: 8px; text-align: center; }
+.uni-peek-kicker { font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--tone, var(--c-primary)); }
+.uni-peek.tone-stem { --tone: var(--c-stem); --tone-tint: var(--c-stem-tint); } .uni-peek.tone-humaniora { --tone: var(--c-humaniora); --tone-tint: var(--c-humaniora-tint); } .uni-peek.tone-samhalle { --tone: var(--c-samhalle); --tone-tint: var(--c-samhalle-tint); }
