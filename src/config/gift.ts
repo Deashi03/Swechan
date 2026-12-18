@@ -6,8 +6,8 @@
 import type { AvatarName } from '../ui/avatar/moments';
 
 export const giftConfig = {
-  /** The animation that comes out of the parcel. Until the Christmas animation is packed: the heart. */
-  avatar: 'tillsammans-hjarta' as AvatarName,
+  /** The animation that comes out of the parcel: Jonathan gives Urara a present (eight drawings, 18 December). */
+  avatar: 'tillsammans-jul' as AvatarName,
   greetingSv: 'God jul, Urara! Den här julklappen är en app jag har byggt till dig, så att du kan lära dig svenska lite varje dag.',
   greetingJa: 'メリークリスマス、ウララ！このプレゼントは、{毎日|まいにち}{少|すこ}しずつスウェーデン{語|ご}を{学|まな}べるように、あなたのために{作|つく}ったアプリです。',
   signature: 'Jonathan',

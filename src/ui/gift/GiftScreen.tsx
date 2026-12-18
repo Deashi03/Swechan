@@ -3,13 +3,13 @@
  * loosens the ribbon and lifts the lid, and the picture comes out with the greeting. "Öppna din julklapp" ends the
  * first start (no placement test, the product owner's decision) and starts the guided tour.
  */
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { fx } from '../../feedback/fx';
 import { giftConfig } from '../../config/gift';
 import { setMeta } from '../../storage/db';
 import { startTour } from '../../tour/tourState';
 import { navigate } from '../app/router';
-import { Avatar } from '../avatar/Avatar';
+import { Avatar, avatarUrl } from '../avatar/Avatar';
 import { Ja } from '../components/Ja';
 
 /** Deterministic snow: 28 flakes spread over the screen. */
@@ -51,6 +51,9 @@ function Parcel({ open }: { open: boolean }) {
 export function GiftScreen() {
   const [stage, setStage] = useState<'wrapped' | 'opening' | 'card'>('wrapped');
 
+  // The animation is fetched while the parcel waits, so it plays at once when the lid comes off.
+  useEffect(() => { const im = new Image(); im.src = avatarUrl(giftConfig.avatar); }, []);
+
   const open = () => {
     if (stage !== 'wrapped') return;
     fx.reveal();
@@ -86,7 +89,7 @@ export function GiftScreen() {
       <Snow />
       <div className="gift-card stack-sm">
         <div className="gift-photo">
-          <Avatar name={giftConfig.avatar} size={220} always label="Jonathan och Urara önskar god jul" />
+          <Avatar name={giftConfig.avatar} size={250} always label="Jonathan ger Urara en julklapp" />
         </div>
         <h1 className="gift-title">God jul!</h1>
         <p className="gift-greeting">{giftConfig.greetingSv}</p>
