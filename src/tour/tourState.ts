@@ -5,7 +5,8 @@
 import { getMeta, setMeta } from '../storage/db';
 import { TOUR_STEPS } from './steps';
 
-export type TourState = { step: number; active: boolean; doneAt?: number; skipped?: boolean };
+/** tips (B7): the first-time tips in the exercises already shown. */
+export type TourState = { step: number; active: boolean; doneAt?: number; skipped?: boolean; tips?: string[] };
 
 let state: TourState = { step: 0, active: false };
 const listeners = new Set<() => void>();
@@ -27,10 +28,14 @@ export async function loadTour(): Promise<TourState> {
   return state;
 }
 
-export const startTour = () => save({ step: 0, active: true });
+export const startTour = () => save({ step: 0, active: true, tips: [] });
 export const nextTourStep = () =>
   state.step + 1 >= TOUR_STEPS.length ? endTour(false) : save({ ...state, step: state.step + 1 });
-export const endTour = (skipped: boolean) => save({ step: 0, active: false, doneAt: Date.now(), skipped });
+export const endTour = (skipped: boolean) => save({ ...state, step: 0, active: false, doneAt: Date.now(), skipped });
+
+/** B7: tips are shown to someone who has had the tour (the first start at Christmas, or "Visa rundturen igen"). */
+export const tipDue = (key: string): boolean => !!state.tips && !state.tips.includes(key);
+export const markTipSeen = (key: string) => save({ ...state, tips: [...(state.tips ?? []), key] });
 
 /** Test hook. */
 export function resetTourForTests(): void { state = { step: 0, active: false }; listeners.clear(); }

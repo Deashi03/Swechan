@@ -35,3 +35,22 @@ describe('the guided tour (1.19)', () => {
     }
   });
 });
+
+describe('first-time tips (1.19, B7)', () => {
+  beforeEach(() => resetTourForTests());
+  it('come once each, and only after the tour has been started', async () => {
+    const { tipFor } = await import('./tips');
+    const { markTipSeen, tipDue } = await import('./tourState');
+    expect(tipDue('choice')).toBe(false);
+    await startTour();
+    expect(tipFor({ kind: 'intro' })?.key).toBe('wordcard');
+    expect(tipFor({ kind: 'exercise', exerciseType: 'spelling' })?.key).toBe('typed');
+    expect(tipFor({ kind: 'exercise', exerciseType: 'listen_choice' })?.key).toBe('listen');
+    expect(tipFor({ kind: 'exercise', exerciseType: 'meaning_choice' })?.key).toBe('choice');
+    expect(tipDue('choice')).toBe(true);
+    await markTipSeen('choice');
+    await endTour(false);
+    expect(tipDue('choice')).toBe(false);
+    expect(tipDue('typed')).toBe(true);
+  });
+});

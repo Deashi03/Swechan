@@ -21,7 +21,8 @@ import { exportBackup } from '../storage/backup';
 
 /** answerButtons (1.4.1): "Rätt svar"/"Fel svar" in every question (ui/exercises/DevAnswerButtons.tsx). */
 export type DevState = { clockOffsetDays: number; unlockAllSteps: boolean; answerButtons: boolean };
-const DEFAULT_DEV: DevState = { clockOffsetDays: 0, unlockAllSteps: false, answerButtons: true };
+// 1.19 (B10): the test buttons are off on a new phone; switch them on in Utvecklarverktyg.
+const DEFAULT_DEV: DevState = { clockOffsetDays: 0, unlockAllSteps: false, answerButtons: false };
 let devState: DevState = { ...DEFAULT_DEV };
 
 export const getDevState = () => devState;

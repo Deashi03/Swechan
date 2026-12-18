@@ -1032,3 +1032,5 @@ html.reduce-motion .tour-ring, html.reduce-motion .tour-bubble { animation: none
 @media (prefers-reduced-motion: reduce) { html:not(.full-motion) .gift-snow { display: none; } html:not(.full-motion) .gift-open { animation: none; } }
 html.reduce-motion .gift-snow { display: none; }
 html.reduce-motion .gift-open { animation: none; }
+.tour-tip { pointer-events: auto; background: rgba(10, 18, 40, 0.45); }
+.tour-tip .tour-bubble { top: calc(env(safe-area-inset-top) + 18vh); }
