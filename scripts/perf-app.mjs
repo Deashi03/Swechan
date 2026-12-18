@@ -85,6 +85,19 @@ const HOME = "visible('main') && document.body.innerText.includes('DAGENS PASS')
 const DICT = "visible('input[aria-label=\"Sök i ordboken\"]') && document.querySelectorAll('main .list-item').length > 0";
 const tab = (label) => `.tabbar a@@${label}`;
 
+/** 1.19: the first screen is the Christmas present in December (config/gift.ts), the welcome screen otherwise. */
+async function skipFirstStart(p) {
+  const parcel = p.getByRole('button', { name: 'Öppna paketet' });
+  const skip = p.getByRole('button', { name: 'Hoppa över' });
+  await Promise.race([parcel.waitFor({ timeout: 60000 }), skip.waitFor({ timeout: 60000 })]);
+  if (await parcel.isVisible().catch(() => false)) {
+    await parcel.click();
+    await p.getByRole('button', { name: /Öppna din julklapp/ }).click();
+    await p.locator('.tour').waitFor();
+  }
+  await skip.click();
+}
+
 try {
   // 1. Cold start: network like fast 4G (cache empty), then CPU throttled.
   await cdp.send('Network.enable');
@@ -92,12 +105,12 @@ try {
   await throttle(THROTTLE);
   const t0 = Date.now();
   await page.goto(BASE);
-  await page.getByRole('button', { name: 'Hoppa över' }).waitFor({ timeout: 60000 });
+  await Promise.race([page.getByRole('button', { name: 'Hoppa över' }).waitFor({ timeout: 60000 }), page.getByRole('button', { name: 'Öppna paketet' }).waitFor({ timeout: 60000 })]);
   results.push({ name: 'Kallstart: första skärmen (tom cache, 4G)', ms: Date.now() - t0 });
   console.log(`Kallstart första skärmen: ${Date.now() - t0} ms`);
   const bytes = await page.evaluate(() => performance.getEntriesByType('resource').reduce((s, e) => s + (e.transferSize || 0), 0));
   results.push({ name: 'Kallstart: överförda byte', ms: Math.round(bytes / 1024), unit: 'kB' });
-  await page.getByRole('button', { name: 'Hoppa över' }).click();
+  await skipFirstStart(page);
   await page.getByText('DAGENS PASS', { exact: true }).waitFor({ timeout: 60000 });
   results.push({ name: 'Kallstart: hemskärmen klar', ms: Date.now() - t0 });
   await cdp.send('Network.emulateNetworkConditions', { offline: false, latency: 0, downloadThroughput: -1, uploadThroughput: -1 });

@@ -2,6 +2,8 @@
  * Developer tools panel (development phase only, devConfig.toolsEnabled).
  */
 import { useEffect, useState } from 'react';
+import { previewGift } from '../../config/gift';
+import { navigate } from '../app/router';
 import { APP_VERSION, devConfig } from '../../config/appConfig';
 import {
   addAllWordsToReview, completeTodaysReviewInstantly, getDevState, makeAllCardsDue, recreateTodaysReview, resetAllProgress, simulateStudyHistory, updateDevState, type DevState,
@@ -40,6 +42,7 @@ export function DevToolsPanel() {
         <span>Testknappar i frågorna (Test: rätt / Test: fel)</span>
         <input type="checkbox" className="switch" checked={st.answerButtons} onChange={async (e) => setSt(await updateDevState({ answerButtons: e.target.checked }))} />
       </label>
+      <button className="btn secondary small" onClick={() => { previewGift(true); navigate({ name: 'welcome' }); }}>Visa julhälsningen (förhandsvisning)</button>
       <PerfMeter />
       <SimulateButtons />
       <AudioDiagnosis />

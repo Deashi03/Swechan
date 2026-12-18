@@ -1,5 +1,7 @@
 import { BonusScreen, ChapterTestScreen, QuickRoundScreen } from '../screens/ChapterTest';
 import { useLiveQuery } from 'dexie-react-hooks';
+import { TourOverlay } from '../tour/TourOverlay';
+import { loadTour } from '../../tour/tourState';
 import { useEffect, useRef, useState } from 'react';
 import { getMeta, requestPersistentStorage } from '../../storage/db';
 import { DictionarySheetProvider } from '../dictionary/DictionarySheet';
@@ -109,7 +111,7 @@ export function App() {
     return () => mq?.removeEventListener?.('change', sync);
   }, [settings.theme]);
 
-  useEffect(() => { void loadAcceptedAnswers(); }, []);
+  useEffect(() => { void loadAcceptedAnswers(); void loadTour(); }, []);
   useEffect(() => { setFxSettings({ sound: settings.sound, haptics: settings.haptics, audioLag: settings.audioLag }); }, [settings.sound, settings.haptics, settings.audioLag]);
 
   useEffect(() => { requestPersistentStorage(); prefetchAfterStart(); }, []);
@@ -160,6 +162,7 @@ export function App() {
           </div>
         )}
         {!focus && <TabBar current={route} />}
+        <TourOverlay route={route} />
         <ToastHost />
       </div>
     </DictionarySheetProvider>
