@@ -282,7 +282,7 @@ export function WordIntro({ senseId, compact, onNext, onKnown, onExclude }: { se
         )}
       </div>
       <div className="intro-card">
-        {hasImage && !smallHead && <div className="intro-picture"><WordImage senseId={senseId} size={headLevel ? 120 : 180} label={entry.lemma} mode="intro" /><PhotoCredit senseId={senseId} /></div>}
+        {hasImage && !smallHead && <div className="intro-picture"><WordImage senseId={senseId} size={headLevel ? 120 : 200} label={entry.lemma} mode="intro" /><PhotoCredit senseId={senseId} /></div>}
         <div className="row">
           {hasImage && smallHead && <div className="intro-thumb"><WordImage senseId={senseId} size={64} label={entry.lemma} mode="still" /></div>}
           <div className="grow fit-box">

@@ -21,7 +21,7 @@ import type { ContentRepository } from '../content/repository';
 import type { ModuleWord } from '../content/schema';
 import { createRng, shuffle } from '../lib/random';
 import type { Dimension, LearnOutcome, LearnPlanItem, LearnSessionState, Rating } from '../storage/types';
-import { hasInflectionExercise } from './exercises/generate';
+import { hasInflectionExercise, prepositionFrame } from './exercises/generate';
 import type { ExerciseType } from './exercises/types';
 import { DIMENSION_OF, isPractice } from './exercises/types';
 import { canChooseGender } from '../content/genus';
@@ -80,6 +80,9 @@ export function buildLearnPlan(words: ModuleWord[], repo: ContentRepository, see
       }
       if (w.active && hasInflectionExercise(ref.entry)) later[2]!.push(ex(w.senseId, 'inflection'));
       if (repo.comparisonsForSense(w.senseId).length) later[2]!.push(ex(w.senseId, 'synonym_choice'));
+      // 1.18 (del 2, P6): the preposition the word goes with, when one of its examples shows it.
+      const full = repo.getSense(w.senseId);
+      if (full && prepositionFrame(full)) later[2]!.push(ex(w.senseId, 'preposition_choice'));
     });
     if (batch.length >= 3) plan.push({ kind: 'exercise', senseId: batch[0]!.senseId, exerciseType: 'match', dimension: 'meaning', partners: batch.slice(1).map((w) => w.senseId) });
     // en or ett (1.1): four nouns where the choice exists, the batch's own first, then earlier ones in the module.

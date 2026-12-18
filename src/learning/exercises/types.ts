@@ -11,7 +11,9 @@ import type { Dimension } from '../../storage/types';
 export type ExerciseType = 'meaning_choice' | 'reverse_choice' | 'context_choice' | 'synonym_choice' | 'image_choice' | 'image_pick'
   | 'listen_choice' | 'listen_sentence' | 'match' | 'gender_choice' | 'spelling' | 'inflection'
   /** 1.5 (P3, P5, P6): hear the word and write it; write the missing word of a sentence; en or ett for one noun. */
-  | 'dictation' | 'sentence_write' | 'article_choice';
+  | 'dictation' | 'sentence_write' | 'article_choice'
+  /** 1.18 (del 2, P6): the preposition the word goes with ("på golvet", "tänka på"). */
+  | 'preposition_choice';
 
 /** 1.5: typed exercises (a text field instead of options). */
 export const TYPED_TYPES: ExerciseType[] = ['spelling', 'inflection', 'dictation', 'sentence_write'];
@@ -33,7 +35,7 @@ export type ChoiceOption = { senseId: string | null; label: string; lang: 'sv' |
 type Base = { senseId: string; dimension: Dimension; pos?: string };
 
 export type ChoiceExercise = Base & {
-  type: 'meaning_choice' | 'reverse_choice' | 'context_choice' | 'synonym_choice' | 'image_choice' | 'image_pick' | 'listen_choice' | 'listen_sentence' | 'article_choice';
+  type: 'meaning_choice' | 'reverse_choice' | 'context_choice' | 'synonym_choice' | 'image_choice' | 'image_pick' | 'listen_choice' | 'listen_sentence' | 'article_choice' | 'preposition_choice';
   /** Listening (1.0): this Swedish text is read aloud; the options appear a second after the reading. */
   listen?: string;
   /** Example sentence shown with the result (1.0: an example after every answer). */
@@ -129,6 +131,7 @@ export const DIMENSION_OF: Record<ExerciseType, Dimension> = {
   dictation: 'spelling',
   sentence_write: 'spelling',
   article_choice: 'inflection',
+  preposition_choice: 'meaning',
 };
 
 export type Outcome = 'first' | 'retry' | 'failed';

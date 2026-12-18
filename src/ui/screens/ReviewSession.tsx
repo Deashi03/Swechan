@@ -37,6 +37,7 @@ import { exerciseSenseIds, preloadVisuals } from '../components/preloadVisual';
 import { useSensesReady } from '../app/useSenses';
 import { FrameFoot, SessionFrame } from '../session/SessionFrame';
 import { SessionSummary } from '../session/SessionSummary';
+import { RecordLines, startMissedDrill } from './MissedDrill';
 import { useNoListen } from '../session/listening';
 import { useSpeechReady } from '../session/useSpeechReady';
 
@@ -238,10 +239,14 @@ export function ReviewSession({ mode, words }: { mode: 'daily' | 'extra' | 'word
           { value: retries.length, label: 'omprov' },
           { value: tally.best, label: 'längsta svit' },
         ]}
-        note={<p className="muted">{ids.length} ord repeterade.</p>}
+        note={<><p className="muted">{ids.length} ord repeterade.</p><RecordLines run={tally.best} answered={s.answered} first={s.first} /></>}
         doneLabel="Till startsidan"
         onDone={() => navigate({ name: 'home' })}
-        actions={mode === 'extra' ? <button className="btn secondary block" onClick={() => planExtraReviews(10).then((n) => { stats.current = { answered: 0, first: 0, retries: 0 }; startSessionFx(); setExtra({ ids: n, index: 0, retries: [], rIndex: 0 }); })}>10 till</button> : undefined}
+        actions={<>
+          {/* 1.18 (del 2, Q8): the words that went wrong, once more – voluntary, and the schedule is not touched. */}
+          {retries.length > 0 && <button className="btn secondary block" onClick={() => startMissedDrill([...new Set(retries)])}>Öva de {new Set(retries).size} orden du missade en gång till</button>}
+          {mode === 'extra' && <button className="btn secondary block" onClick={() => planExtraReviews(10).then((n) => { stats.current = { answered: 0, first: 0, retries: 0 }; startSessionFx(); setExtra({ ids: n, index: 0, retries: [], rIndex: 0 }); })}>10 till</button>}
+        </>}
       />
     );
   }

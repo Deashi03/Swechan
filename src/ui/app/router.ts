@@ -22,6 +22,8 @@ export type Route =
   | { name: 'lists' }
   | { name: 'list'; id: string }
   | { name: 'pairDrill'; a: string; b: string }
+  /* 1.18 (del 2, Q8) */
+  | { name: 'missedDrill' }
   | { name: 'dictionary'; entryId?: string; tab?: 'saved' }
   | { name: 'settings' }
   | { name: 'stats' }
@@ -56,6 +58,7 @@ export function parseHash(hash: string): Route {
       if (b === 'personal') return { name: 'personalLearn' };
       if (b === 'text') return { name: 'textReview' };
       if (b === 'words') return { name: 'wordPractice' };
+      if (b === 'missed') return { name: 'missedDrill' };
       if (b === 'pair' && c && d) return { name: 'pairDrill', a: c, b: d };
       return { name: 'review' };
     case 'dictionary':
@@ -94,6 +97,7 @@ export function href(r: Route): string {
     case 'personalLearn': return '#/review/personal';
     case 'textReview': return '#/review/text';
     case 'wordPractice': return '#/review/words';
+    case 'missedDrill': return '#/review/missed';
     case 'lists': return '#/lists';
     case 'list': return `#/lists/${e(r.id)}`;
     case 'pairDrill': return `#/review/pair/${e(r.a)}/${e(r.b)}`;
@@ -168,5 +172,5 @@ export function useRoute(): Route {
 
 /** Routes that hide the tab bar so the learner can focus. */
 export function isFocusRoute(r: Route): boolean {
-  return ['learn', 'read', 'converse', 'reviewSession', 'textReview', 'personalLearn', 'wordPractice', 'pairDrill', 'placement', 'welcome', 'greeting', 'reward', 'chapterTalk'].includes(r.name);
+  return ['learn', 'read', 'converse', 'reviewSession', 'textReview', 'personalLearn', 'wordPractice', 'pairDrill', 'missedDrill', 'placement', 'welcome', 'greeting', 'reward', 'chapterTalk'].includes(r.name);
 }
