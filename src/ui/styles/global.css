@@ -360,9 +360,10 @@ span.xsmall.muted, span.small.muted, span.xsmall.faint { display: inline-block; 
    between them, and the tab bar stays still. The curve is a critically damped spring (x = 1 − (1 + ωt)·e^(−ωt), ωT = 8.4), sampled
    into linear() so it is the same every time. */
 :root { --spring: linear(0, 0.067, 0.2057, 0.3589, 0.5005, 0.6204, 0.7168, 0.7917, 0.8486, 0.8909, 0.922, 0.9446, 0.9609, 0.9725, 0.9808, 0.9866, 0.9907, 0.9935, 0.9955, 0.9969, 1); }
-html[data-tab-slide]::view-transition-group(root) { animation-duration: 0.22s; }
+html[data-tab-slide]::view-transition-group(root) { animation-duration: 0.34s; }
 html[data-tab-slide]::view-transition-old(root), html[data-tab-slide]::view-transition-new(root) {
-  animation-duration: 0.22s; animation-timing-function: var(--spring); animation-fill-mode: both; mix-blend-mode: normal;
+  /* 1.18.4: as long as a page swipe on the iPhone home screen (about a third of a second). */
+  animation-duration: 0.34s; animation-timing-function: var(--spring); animation-fill-mode: both; mix-blend-mode: normal;
 }
 html[data-tab-slide='left']::view-transition-old(root) { animation-name: tab-out-left; }
 html[data-tab-slide='left']::view-transition-new(root) { animation-name: tab-in-right; }
@@ -1165,3 +1166,16 @@ html.reduce-motion .discover-tile, html.reduce-motion .dice { animation: none; }
 .word-image.anim { animation: img-in 160ms ease-out both; }
 @keyframes img-in { from { opacity: 0; } }
 html.reduce-motion .word-image.photo { transition: none; }
+
+/* 1.18.4: the dictionary's search is the page – a large box that stays at the top. */
+.dict-head { gap: 8px; align-items: center; }
+.dict-head-tools { gap: 6px; }
+.dict-head-btn { display: inline-flex; align-items: center; gap: 5px; height: 36px; padding: 0 12px; border-radius: 999px; border: 1px solid var(--c-border); background: var(--c-surface); color: var(--c-primary); font-weight: 700; font-size: var(--fs-sm); text-decoration: none; cursor: pointer; -webkit-tap-highlight-color: transparent; touch-action: manipulation; transition: transform 280ms var(--spring); }
+.dict-head-btn:active { transform: scale(0.94); transition-duration: 0s; }
+.dict-head-count { min-width: 1ch; }
+.dict-search { position: sticky; top: env(safe-area-inset-top); z-index: 5; margin: 0 calc(-1 * var(--sp-4)); padding: 6px var(--sp-4) 8px; background: var(--c-bg); }
+.dict-search-icon { position: absolute; left: calc(var(--sp-4) + 16px); top: 50%; transform: translateY(-50%); color: var(--c-text-muted); display: flex; pointer-events: none; }
+.input.dict-search-input { height: 54px; padding-left: 48px; padding-right: 44px; font-size: 1.1rem; border-radius: 16px; border-width: 1.5px; box-shadow: 0 2px 10px rgba(20, 33, 58, 0.06); }
+.input.dict-search-input:focus { border-color: var(--c-primary); box-shadow: 0 0 0 4px var(--c-primary-tint, rgba(42, 91, 215, 0.15)); }
+.input.dict-search-input::-webkit-search-cancel-button { display: none; }
+.dict-search-clear { position: absolute; right: calc(var(--sp-4) + 10px); top: 50%; transform: translateY(-50%); width: 30px; height: 30px; border-radius: 50%; border: 0; background: var(--c-surface-2); color: var(--c-text-muted); display: grid; place-items: center; cursor: pointer; }

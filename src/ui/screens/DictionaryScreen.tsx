@@ -212,11 +212,16 @@ export function DictionaryScreen({ entryId, tab }: { entryId?: string; tab?: 'sa
   }
   return (
     <div className={`stack${sel.active ? ' selecting' : ''}`}>
-      <h1>Ordbok</h1>
-      <div className="row wrap" role="tablist">
-        <a role="tab" aria-selected={tab !== 'saved'} className={`btn small ${tab === 'saved' ? 'secondary' : ''}`} href={href({ name: 'dictionary' })}>Sök</a>
-        <a role="tab" aria-selected={tab === 'saved'} className={`btn small ${tab === 'saved' ? '' : 'secondary'}`} href={href({ name: 'dictionary', tab: 'saved' })}>Sparade ord ({saved.length})</a>
-        {!sel.active && <button type="button" className="btn ghost small" style={{ marginLeft: 'auto' }} onClick={() => startSelecting()}><Icon name="check" size={16} /> Välj ord</button>}
+      {/* 1.18.4: the search is the page. The title shares its row with two small buttons, Sparade ord and
+          Välj ord, and the search box below is large and stays at the top while the page scrolls. */}
+      <div className="row dict-head">
+        <h1 className="grow" style={{ margin: 0 }}>{tab === 'saved' ? 'Sparade ord' : 'Ordbok'}</h1>
+        <nav className="row dict-head-tools" role="tablist" aria-label="Ordboken">
+          {tab === 'saved'
+            ? <a role="tab" aria-selected={false} className="dict-head-btn" href={href({ name: 'dictionary' })}><Icon name="search" size={18} /> Sök</a>
+            : <a role="tab" aria-selected={false} className="dict-head-btn" href={href({ name: 'dictionary', tab: 'saved' })} aria-label={`Sparade ord (${saved.length})`}><Icon name="bookmark" size={18} /><span className="dict-head-count">{saved.length}</span></a>}
+          {!sel.active && <button type="button" className="dict-head-btn" onClick={() => startSelecting()} aria-label="Välj ord"><Icon name="check" size={18} /> Välj</button>}
+        </nav>
       </div>
       {sel.active ? <p className="small muted" style={{ margin: 0 }}>{sel.listId ? 'Lägg till eller ta bort ord i listan. ' : ''}Tryck på orden du vill öva på. Sök, byt bokstav eller öppna Sparade ord – valet finns kvar.</p> : <ContinuePractice />}
       {tab === 'saved' ? (
@@ -246,7 +251,11 @@ export function DictionaryScreen({ entryId, tab }: { entryId?: string; tab?: 'sa
         )
       ) : (
         <>
-          <input className="input search" type="search" placeholder="Svenska, böjningsform, japanska, kana…" value={q} onChange={(e) => setQ(e.target.value)} aria-label="Sök i ordboken" autoCapitalize="off" autoCorrect="off" spellCheck={false} />
+          <div className="dict-search">
+            <span className="dict-search-icon" aria-hidden><Icon name="search" size={20} /></span>
+            <input className="input search dict-search-input" type="search" enterKeyHint="search" placeholder="Svenska, japanska eller kana" value={q} onChange={(e) => setQ(e.target.value)} aria-label="Sök i ordboken" autoCapitalize="off" autoCorrect="off" spellCheck={false} />
+            {q && <button type="button" className="dict-search-clear" aria-label="Töm sökrutan" onClick={() => setQ('')}><Icon name="close" size={16} /></button>}
+          </div>
           {q.trim() ? <SearchResults hits={hits} onOpen={(id) => navigate({ name: 'dictionary', entryId: id })} selected={sel.active ? sel.ids : undefined} onToggle={toggleSelected} /> : (
             // 1.18 (U10): the dictionary opens on the search. The A–Ö list is one tap away, and remembered.
             <>

@@ -29,7 +29,7 @@ const PAD_BOTTOM = 110;
 /** 1.17 (del 2): the narrow stigar side by side in Universitet. */
 const COMPACT = { row: 78, above: 8, below: 46, top: 40, bottom: 90 };
 /** 1.17 (del 2, punkt 1): only the steps within this distance (px) of the visible part are drawn. */
-const BUFFER = 1500;
+const BUFFER = 2600;
 /** jsdom and hidden panels have no height: assume a phone's panel. */
 const FALLBACK_VIEW = 520;
 const SIDE_X = { vardag: 28, universitet: 72 } as const;
@@ -110,11 +110,18 @@ export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, ti
   const canvasRef = useRef<HTMLDivElement>(null);
   const around = (y: number): View => ({ top: y - FALLBACK_VIEW / 2, bottom: y + FALLBACK_VIEW / 2 });
   const [view, setView] = useState<View>(() => around(current >= 0 ? pts[current]!.y : 0));
+  const drawn = useRef<View>(view);
+  drawn.current = view;
   const frame = useRef(0);
-  const sync = (force = false) => {
+  const sync = (force = false, urgent = true) => {
     const v = readView(canvasRef.current, scroller.current, page);
-    // 1.17.2: as a transition, so that React never holds up a frame of the scroll.
-    if (v) startTransition(() => setView((old) => (!force && Math.abs(old.top - v.top) < STEP ? old : v)));
+    if (!v) return;
+    // 1.17.2: as a transition, so that React never holds up a frame of the scroll. 1.18.4: but when the screen
+    // comes within 1 200 px of the edge of what is drawn (a fast flick on an iPhone), at once – an empty stretch
+    // of stig is worse than one slower frame.
+    const near = urgent && (v.top < drawn.current.top - BUFFER + 900 || v.bottom > drawn.current.bottom + BUFFER - 900);
+    const apply = () => setView((old) => (!force && !near && Math.abs(old.top - v.top) < STEP ? old : v));
+    if (near) apply(); else startTransition(apply);
   };
   // 1.18.1 (produktägaren: inget viktigt får bli oåtkomligt när man scrollar i en stig): on a page-long stig a
   // round button above the tab bar leads back to Urara's module when it is off the screen. Set only when it
@@ -138,8 +145,14 @@ export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, ti
   const pendingScroll = useRef<number | null>(null);
   useEffect(() => {
     if (!page || !active) return () => cancelAnimationFrame(frame.current);
-    if (pendingScroll.current !== null) { const y = pendingScroll.current; pendingScroll.current = null; requestAnimationFrame(() => scrollToY(y)); }
-    onScroll();
+    if (pendingScroll.current !== null) {
+      const y = pendingScroll.current;
+      pendingScroll.current = null;
+      // 1.18.4: inside a tab slide the stig is at Urara before the browser takes its picture, so it does not jump
+      // after the slide. Otherwise in the next frame (the iOS layer bug, 1.17.2).
+      if (document.documentElement.dataset.tabSlide) scrollToY(y); else requestAnimationFrame(() => scrollToY(y));
+    }
+    sync(false, false);
     window.addEventListener('scroll', onScroll, { passive: true });
     window.addEventListener('resize', onScroll);
     return () => { window.removeEventListener('scroll', onScroll); window.removeEventListener('resize', onScroll); cancelAnimationFrame(frame.current); };

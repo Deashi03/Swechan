@@ -389,7 +389,10 @@ try {
       return n;
     });
     log(`stig scroll: ${changes} nodes added or removed per 4 000 px (${Math.round(changes / 4)} per 1 000 px)`);
-    assert(changes / 4 < 120, `1.17.2: scrolling 1 000 px changes few nodes on the stig (${Math.round(changes / 4)})`);
+    // 1.18.4: 120 → 160. The old figure (about 90) was low because the stig fell behind a fast scroll and left
+    // empty stretches (produktägarens skärmbilder 2026-12-18); it now always draws what comes on screen. The
+    // frame time below is the real check of the cost, and it is unchanged (median 16 ms).
+    assert(changes / 4 < 160, `1.17.2: scrolling 1 000 px changes few nodes on the stig (${Math.round(changes / 4)})`);
     // 1.17.1: smooth scrolling. With the CPU slowed down four times, a frame takes under 20 ms (median).
     const cdp = await context.newCDPSession(page);
     await cdp.send('Emulation.setCPUThrottlingRate', { rate: 4 });
