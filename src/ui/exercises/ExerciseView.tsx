@@ -13,6 +13,7 @@
  * Kontrollera in typed ones (the product owner's decision 10 December). The result also carries the
  * response time and whether the hint was used (etapp 9: rating from response time and hint).
  */
+import { letterMarks } from '../../feedback/letters';
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { learnConfig } from '../../config/appConfig';
 import { emit } from '../../feedback/events';
@@ -301,7 +302,7 @@ function TypedView({ ex, onDone, onUndo, tallyAtStart }: ViewProps<TypedExercise
     setNear(r.nearMiss);
     wrongAnswers.current.push(answer.trim());
     setWrongOnce(true);
-    emit({ type: 'answer_incorrect', senseId: ex.senseId });
+    emit({ type: 'answer_incorrect', senseId: ex.senseId, letters: letterMarks(answer, ex.accepted) });
     const used = r.nearMiss === 'other-form' ? attempts : attempts + 1; // right word, wrong form: free retry
     setAttempts(used);
     if (used >= learnConfig.maxAttempts) end('revealed');

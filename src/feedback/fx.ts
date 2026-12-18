@@ -5,6 +5,7 @@
  *  - uppläsning och tema är borttagna (Swechan har egen talmotor i src/audio/speech.ts),
  *  - "minska rörelse" följer Swechans tre lägen (system, minska, full) via klasserna på <html>.
  */
+import { noteStep } from './letters'
 import { milestoneLevel, streakTier } from './combo'
 
 export type FxSettings = { sound: boolean; haptics: boolean; audioLag: number }
@@ -636,6 +637,21 @@ export const fx = {
     noise(0, 0.07, { from: 300, gain: 0.12, type: 'lowpass' })
     vibrate([40, 60, 40])
   },
+  /** 1.18 (L6): a wrong typed answer, letter by letter: a marimba note for every right letter in a rising run, a
+   *  muted note for a wrong one, then a soft low note. Long answers get a faster run (see letters.ts). */
+  letters(marks: boolean[]) {
+    syncLog.sound()
+    const step = noteStep(marks.length)
+    let up = 0
+    marks.forEach((ok, i) => {
+      const t = i * step
+      if (ok) mallet(deg(up++ % 15), t, 0.18, 0.13)
+      else tone(196, t, 0.07, { type: 'triangle', gain: 0.16, slideTo: 160 })
+    })
+    const end = marks.length * step + 0.05
+    tone(185, end, 0.22, { type: 'triangle', gain: 0.22, slideTo: 150 })
+    vibrate([30, 40, 30])
+  },
   /** 1.18 (L8): a wrong drag – a soft thud at 150 Hz, 60 ms. Not the wrong-answer melody. */
   nudge() {
     syncLog.sound()
@@ -647,14 +663,52 @@ export const fx = {
     tone(800 * Math.pow(2, i / 12), 0, 0.04, { type: 'triangle', gain: 0.22 })
     noise(0, 0.02, { from: 2000, gain: 0.05 })
   },
-  /** 1.18 (L10): a word is saved – a soft lift of two notes and a small glitter, like slipping a card into a pocket. */
+  /** 1.18 (L10): a word is saved – a short click and a tone a fifth up, 0.15 s. `unsave` is the same backwards. */
   save() {
     syncLog.sound()
-    noise(0, 0.08, { from: 1200, to: 3200, q: 0.9, gain: 0.03 })
-    mallet(note(4), 0.02, 0.3, 0.16)
-    mallet(note(11), 0.1, 0.45, 0.16)
-    sparkle(note(23), 0.16, 2, 0.035)
+    noise(0, 0.015, { from: 3000, gain: 0.07 })
+    mallet(note(7), 0.03, 0.12, 0.16)
+    mallet(note(14), 0.09, 0.2, 0.16)
     vibrate(8)
+  },
+  unsave() {
+    syncLog.sound()
+    mallet(note(14), 0, 0.12, 0.12)
+    mallet(note(7), 0.06, 0.2, 0.12)
+    noise(0.13, 0.015, { from: 3000, gain: 0.05 })
+  },
+  /** 1.18 (L3): a freeze saved the streak – ice: two high bells (E and B, two octaves up) 60 ms apart and a thin bright hiss. */
+  freeze() {
+    syncLog.sound()
+    bell(note(28), 0, 0.9, 0.07)
+    bell(note(35), 0.06, 1.0, 0.06)
+    noise(0, 0.4, { from: 6000, to: 9000, q: 1.2, gain: 0.018 })
+  },
+  /** 1.18 (L4): the chest – a wooden creak (low noise, falling, 0.25 s), a short silence, and six rising glitter notes. */
+  chest() {
+    syncLog.sound()
+    noise(0, 0.25, { from: 420, to: 160, q: 4, gain: 0.09 })
+    tone(140, 0, 0.25, { type: 'sawtooth', gain: 0.025, slideTo: 95 })
+    ;[0, 2, 4, 7, 9, 12].forEach((d, i) => mallet(note(d + 12), 0.45 + i * 0.07, 0.4, 0.12))
+    sparkle(note(31), 0.9, 4, 0.04)
+    vibrate([12, 420, 10])
+  },
+  /** 1.18 (L5): the trophy – three bells G, C, E rising over 0.8 s with a bass under the last. */
+  trophy() {
+    syncLog.sound()
+    musicUntil = performance.now() + 2000
+    bell(note(7), 0, 1.0, 0.12); mallet(note(7), 0, 0.5, 0.18)
+    bell(note(12), 0.3, 1.0, 0.12); mallet(note(12), 0.3, 0.5, 0.18)
+    bell(note(16), 0.6, 1.6, 0.13); mallet(note(16), 0.6, 0.9, 0.2)
+    bass(note(-12), 0.6, 1.2, 0.22)
+    sparkle(note(28), 0.75, 5, 0.05)
+    vibrate([15, 285, 15, 285, 30])
+  },
+  /** 1.18 (L9): the day's greeting – three pentatonic notes in a second, rising in the morning, falling and lower at night. */
+  greeting(evening = false) {
+    syncLog.sound()
+    const notes = evening ? [4, 2, -3] : [0, 4, 9]
+    notes.forEach((d, i) => mallet(note(d - (evening ? 5 : 0)), i * 0.3, i === 2 ? 0.8 : 0.45, 0.16))
   },
   /** Ett par hamnar rätt i dra-övningen. */
   pop(i = 0) {

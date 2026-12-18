@@ -979,6 +979,28 @@ html.dark .wotd-face, .dark .wotd-face { border-color: transparent; }
 .rec-dot { width: 10px; height: 10px; border-radius: 50%; background: #fff; display: inline-block; animation: rec-blink 1s ease-in-out infinite; }
 @keyframes rec-blink { 50% { opacity: 0.3; } }
 .dict-today { box-shadow: none; }
+/* 1.18 del 4 (A7): the circle grows into the first word picture. */
+html[data-art-morph] .intro-picture .word-image { view-transition-name: module-art; }
+::view-transition-group(module-art) { animation-duration: 0.45s; animation-timing-function: cubic-bezier(0.2, 0.9, 0.3, 1.05); }
+::view-transition-old(module-art), ::view-transition-new(module-art) { height: 100%; width: 100%; object-fit: cover; border-radius: 16px; }
+html[data-art-morph]::view-transition-old(root), html[data-art-morph]::view-transition-new(root) { animation-duration: 0.3s; }
+/* 1.18 del 4 (R10): Urara says a sentence. */
+.urara-profile { flex-wrap: wrap; }
+button.urara-profile-pic { padding: 0; cursor: pointer; font: inherit; }
+.urara-says { flex-basis: 100%; box-shadow: none; background: var(--c-accent-tint, var(--c-surface-2)); animation: fx-fade 0.25s ease-out; }
+/* 1.18 del 4 (P10): the chapter test's result per skill. */
+.skill-scores { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.skill-scores li { display: grid; grid-template-columns: 4.5em 1fr 3em; align-items: center; gap: 10px; font-size: var(--fs-sm); }
+.skill-scores strong { text-align: right; }
+.skill-bar { height: 8px; border-radius: 4px; background: var(--c-surface-2, rgba(0,0,0,0.08)); overflow: hidden; }
+.skill-bar > span { display: block; height: 100%; background: var(--c-primary); border-radius: 4px; }
+.bonus-row { gap: 12px; width: 100%; border: 1px solid var(--c-border); font: inherit; color: inherit; cursor: pointer; }
+.chapter-test-link { margin-right: 10px; font-weight: 700; }
+/* 1.18 del 5 (Q3): vacation mode. */
+.home-away { display: flex; align-items: center; gap: 6px; align-self: flex-start; padding: 4px 12px; border-radius: 999px; background: var(--c-primary-tint); color: var(--c-primary-strong); text-decoration: none; font-weight: 700; }
+.setting-block { display: flex; flex-direction: column; align-items: flex-start; }
+.backup-row { gap: 12px; width: 100%; border: 1px solid var(--c-border); font: inherit; color: inherit; cursor: pointer; box-shadow: none; }
+.backup-preview { display: flex; flex-direction: column; align-items: flex-start; box-shadow: none; }
 
 /* 1.19 (julklappen): the guided tour (ui/tour/TourOverlay.tsx). */
 .tour { position: fixed; inset: 0; z-index: 70; pointer-events: none; }

@@ -1,0 +1,40 @@
+/**
+ * 1.18 (del 5, L6): letter by letter. A wrong typed answer is heard as a quick rising run where each right letter is
+ * a marimba note and each wrong one a muted note, so the ear hears where the mistake is. Computed once when the
+ * answer is checked (never while typing), so it cannot slow down fast typing.
+ */
+
+/** Marks each typed letter right (true) or wrong (false) against the closest answer (edit-distance alignment). */
+export function letterMarks(typed: string, answers: readonly string[]): boolean[] {
+  const t = [...typed.trim().toLowerCase()];
+  if (!t.length || !answers.length) return [];
+  let best: boolean[] | null = null;
+  let bestCost = Infinity;
+  for (const raw of answers) {
+    const a = [...raw.trim().toLowerCase()];
+    const n = t.length, m = a.length;
+    const d: number[][] = Array.from({ length: n + 1 }, (_, i) => Array.from({ length: m + 1 }, (_, j) => (i === 0 ? j : j === 0 ? i : 0)));
+    for (let i = 1; i <= n; i++) for (let j = 1; j <= m; j++) {
+      d[i]![j] = Math.min(d[i - 1]![j]! + 1, d[i]![j - 1]! + 1, d[i - 1]![j - 1]! + (t[i - 1] === a[j - 1] ? 0 : 1));
+    }
+    if (d[n]![m]! >= bestCost) continue;
+    bestCost = d[n]![m]!;
+    // Walk back: a typed letter is right when it is matched to the same letter.
+    const marks = new Array<boolean>(n).fill(false);
+    let i = n, j = m;
+    while (i > 0 && j > 0) {
+      const same = t[i - 1] === a[j - 1];
+      if (d[i]![j] === d[i - 1]![j - 1]! + (same ? 0 : 1)) { marks[i - 1] = same; i--; j--; }
+      else if (d[i]![j] === d[i - 1]![j]! + 1) { marks[i - 1] = false; i--; }
+      else j--;
+    }
+    best = marks;
+  }
+  return best ?? [];
+}
+
+/** The time between notes: 30 ms, shorter for long answers so the run never takes more than 0.45 s. */
+export const MAX_RUN_S = 0.45;
+export function noteStep(letters: number): number {
+  return Math.min(0.03, MAX_RUN_S / Math.max(1, letters));
+}

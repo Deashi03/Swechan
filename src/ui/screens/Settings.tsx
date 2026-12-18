@@ -1,3 +1,7 @@
+import { buildStudyData } from '../../dev/studyData';
+import { downloadJson, previewBackup, type BackupPreview } from '../../storage/backup';
+import { sendAllReports } from '../components/ReportSheet';
+import { VacationSetting } from '../components/VacationSetting';
 import { Ja } from '../components/Ja';
 import { startTour } from '../../tour/tourState';
 import { useLiveQuery } from 'dexie-react-hooks';
@@ -153,6 +157,7 @@ function ErrorReports() {
           </li>
         ))}
       </ul>
+      <button className="btn block" onClick={() => void sendAllReports()}>Skicka till Jonathan</button>
       <button className="btn secondary block" onClick={() => void copy()}>Kopiera listan</button>
     </section>
   );
@@ -168,14 +173,30 @@ export function SettingsScreen() {
   const file = useRef<HTMLInputElement>(null);
   useEffect(() => { getSpeech().isAvailable().then((ok) => setVoice(ok ? getSpeech().voiceName : null)); navigator.storage?.persisted?.().then(setPersisted).catch(() => setPersisted(null)); }, []);
 
+  const exportStudyData = async () => {
+    const repo = getContent();
+    const data = buildStudyData(await getDb().reviewEvents.toArray(), (id) => repo.getLex(id)?.entry.lemma, { appVersion: APP_VERSION });
+    downloadJson(`swechan-studiedata-${new Date().toISOString().slice(0, 10)}.json`, data);
+    toast(`Studiedata med ${data.answers} svar är sparad`);
+  };
   const lastBackup = useLiveQuery(() => getMeta<number>('lastBackupAt'), []);
   const doExport = async () => {
     if (await saveBackupFile()) toast('Säkerhetskopian är sparad');
   };
+  // 1.18 (del 5, Ö10): the file is read first and shown, and nothing is replaced until "Läs in" is pressed.
+  const [pending, setPending] = useState<{ text: string; preview: BackupPreview } | null>(null);
   const doImport = async (f: File) => {
-    if (!confirm('Importera säkerhetskopian? Nuvarande data ersätts (en återställningspunkt sparas först).')) return;
-    const r = await importBackup(await f.text());
-    setImportMsg(r.ok ? `Importerat: ${r.counts.cards} repetitionskort, ${r.counts.modules} moduler, ${r.counts.savedWords} sparade ord.` : r.error);
+    const text = await f.text();
+    const p = previewBackup(text);
+    if (!p.ok) { setImportMsg(p.error); return; }
+    setImportMsg(null);
+    setPending({ text, preview: p.preview });
+  };
+  const confirmImport = async () => {
+    if (!pending) return;
+    const r = await importBackup(pending.text);
+    setPending(null);
+    setImportMsg(r.ok ? `Inläst: ${r.counts.cards} repetitionskort, ${r.counts.modules} moduler, ${r.counts.savedWords} sparade ord.` : r.error);
   };
 
   return (
@@ -192,6 +213,7 @@ export function SettingsScreen() {
             <button className="icon-btn" aria-label="Öka" onClick={() => updateSettings({ dailyReviewCount: s.dailyReviewCount + 5 })}>+</button>
           </span>
         </label>
+        <VacationSetting />
         <div className="row between">
           <span>Nivåtest<br /><span className="xsmall muted">{placement?.estimatedLevel ? `Uppskattad nivå: ungefär ${placement.estimatedLevel}` : placement?.skipped ? 'Överhoppat' : 'Inte gjort'}</span></span>
           <a className="btn secondary small" href={href({ name: 'placement' })}>{placement && !placement.skipped ? 'Gör om' : 'Gör testet'}</a>
@@ -236,7 +258,34 @@ export function SettingsScreen() {
         <button className="btn block" onClick={doExport}><Icon name="share" size={18} /> Spara säkerhetskopia</button>
         <button className="btn secondary block" onClick={() => file.current?.click()}>Importera säkerhetskopia</button>
         <input ref={file} type="file" accept="application/json,.json" hidden onChange={(e) => { const f = e.target.files?.[0]; if (f) doImport(f); e.target.value = ''; }} />
+        {pending && (
+          <div className="card tint-accent stack-sm backup-preview" role="region" aria-label="Säkerhetskopians innehåll">
+            <strong>Det här finns i kopian</strong>
+            <span className="small">Sparad {new Date(pending.preview.exportedAt).toLocaleString('sv-SE', { day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit' })}{pending.preview.appVersion ? ` · version ${pending.preview.appVersion}` : ''}</span>
+            <ul className="small" style={{ margin: 0, paddingLeft: 18 }}>
+              <li>{pending.preview.cards} ord i repetitionen</li>
+              <li>{pending.preview.modulesDone} klara moduler</li>
+              <li>{pending.preview.streak} dagar i rad · {pending.preview.studyDays} studiedagar totalt</li>
+              <li>{pending.preview.savedWords} sparade ord{pending.preview.lists ? ` · ${pending.preview.lists} listor` : ''}</li>
+            </ul>
+            <span className="xsmall muted">Det som finns i appen nu ersätts. En återställningspunkt sparas först, så du kan ångra.</span>
+            <div className="row" style={{ gap: 8 }}>
+              <button className="btn small" onClick={() => void confirmImport()}>Läs in kopian</button>
+              <button className="btn ghost small" onClick={() => setPending(null)}>Avbryt</button>
+            </div>
+          </div>
+        )}
         {importMsg && <p className="small" role="status">{importMsg}</p>}
+        <details className="small move-guide">
+          <summary><strong>Byta telefon?</strong></summary>
+          <ol style={{ paddingLeft: 20, margin: '8px 0 0' }}>
+            <li>Tryck på <strong>Spara säkerhetskopia</strong> på den gamla telefonen och spara filen i Filer, till exempel iCloud Drive.</li>
+            <li>Öppna Swechan på den nya telefonen (Safari → Dela → Lägg till på hemskärmen).</li>
+            <li>Gå till Inställningar → <strong>Importera säkerhetskopia</strong> och välj filen. Appen visar vad kopian innehåller innan något ersätts.</li>
+          </ol>
+          <p className="xsmall muted" style={{ marginBottom: 0 }}>Kopian innehåller allt: orden och deras schema, modulerna, sviten, sparade ord, listor och inställningar.</p>
+        </details>
+        <button className="btn ghost small" onClick={() => void exportStudyData()}>Exportera studiedata (för analys, utan personuppgifter)</button>
         {restore && (
           <button className="btn ghost small" onClick={async () => { if (confirm('Ångra senaste importen och återställ datan som fanns innan?')) { await undoLastImport(); toast('Återställt'); } }}>
             Ångra senaste import ({new Date(restore).toLocaleString('sv-SE')})

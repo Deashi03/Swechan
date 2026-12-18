@@ -35,3 +35,30 @@ export function reportsAsText(reports: ErrorReport[], lemmaOf: (senseId: string)
   const kind = (k: ReportKind) => REPORT_KINDS.find((x) => x.key === k)?.sv ?? k;
   return reports.map((r) => `${new Date(r.at).toISOString().slice(0, 10)}  ${r.senseId} (${lemmaOf(r.senseId)})  ${kind(r.kind)}${r.note ? ` – ${r.note}` : ''}`).join('\n');
 }
+
+/** 1.18 (del 5, Ö5): a reminder after every ten reports since the last one was sent or put off. */
+export const REMIND_EVERY = 10;
+export type ReportsReminded = { at: number; count: number };
+export function reportReminderDue(count: number, reminded: ReportsReminded | undefined): boolean {
+  return count >= REMIND_EVERY && count - (reminded?.count ?? 0) >= REMIND_EVERY;
+}
+export async function markReportsReminded(count: number, at = Date.now()): Promise<void> {
+  await setMeta('reportsRemindedAt', { at, count } satisfies ReportsReminded);
+}
+
+/** "Skicka till Jonathan": the share sheet (Meddelanden, Mail …) with the list as text, or a copy where it is missing. */
+export async function sendReports(text: string, count: number): Promise<'shared' | 'copied' | 'failed'> {
+  const nav = navigator as Navigator & { share?: (d: { title?: string; text?: string }) => Promise<void> };
+  const canShare = typeof nav.share === 'function';
+  try {
+    if (canShare) await nav.share!({ title: 'Swechan – rapporterade fel', text });
+    else await navigator.clipboard.writeText(text);
+  } catch (e) {
+    if ((e as Error)?.name === 'AbortError') return 'failed';
+    try { await navigator.clipboard.writeText(text); } catch { return 'failed'; }
+    await markReportsReminded(count);
+    return 'copied';
+  }
+  await markReportsReminded(count);
+  return canShare ? 'shared' : 'copied';
+}

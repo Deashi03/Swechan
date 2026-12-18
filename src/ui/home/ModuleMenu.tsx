@@ -17,6 +17,7 @@ import { getModuleProgress, isStepUnlocked, learnPartWaiting } from '../../modul
 import type { StepId } from '../../storage/types';
 import { useToday } from '../app/hooks';
 import { navigate } from '../app/router';
+import { morphFromCircle } from '../app/artMorph';
 import { Art } from '../art/LazyArt';
 import { Icon } from '../components/Icon';
 import { toast } from '../components/Toast';
@@ -86,7 +87,12 @@ export function ModuleMenu({ target, path, newWords, tone, onClose }: { target: 
   const pictures = m.words.filter((w) => imageFor(w.senseId)).slice(0, 4);
   const waiting = !!today && learnPartWaiting(progress, today);
   const nextStep: StepId = (['learn', 'read'] as StepId[]).find((s) => progress?.steps[s] !== 'completed' && isStepUnlocked(progress, s)) ?? 'learn';
-  const go = (step: StepId | 'module') => { onClose(); navigate(step === 'module' ? { name: 'module', id: m.id } : { name: step, id: m.id }); };
+  const go = (step: StepId | 'module') => {
+    const to = () => { onClose(); navigate(step === 'module' ? { name: 'module', id: m.id } : { name: step, id: m.id }); };
+    // 1.18 (A7): the circle grows into the first word picture when the word step starts.
+    if (step === 'learn') morphFromCircle(ref.current?.querySelector<HTMLElement>('.sheet-art') ?? null, to);
+    else to();
+  };
   const started = !!progress && progress.status !== 'completed';
   const stateChip = target.state === 'done' ? 'Klar' : target.state === 'current' ? 'I dag' : target.inDays !== undefined ? inDaysSv(target.inDays) : started ? 'Påbörjad' : null;
 

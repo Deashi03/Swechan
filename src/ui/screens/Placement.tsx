@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { fx } from '../../feedback/fx';
 import { useToday } from '../app/hooks';
 import { markGreeted } from '../avatar/greeting';
 import { getContent } from '../../content/repository';
@@ -108,6 +109,8 @@ export function GreetingScreen() {
   useNoGreetingToday();
   const hour = new Date().getHours();
   const hello = hour < 10 ? 'God morgon' : hour < 18 ? 'Hej' : 'God kväll';
+  // 1.18 (L9): three notes, rising in the morning and falling in the evening.
+  useEffect(() => { const t = setTimeout(() => fx.greeting(hour >= 18), 300); return () => clearTimeout(t); }, []); // eslint-disable-line react-hooks/exhaustive-deps
   const helloJa = hour < 10 ? 'おはよう' : hour < 18 ? 'こんにちは' : 'こんばんは';
   return (
     <div className="stack celebrate greeting">

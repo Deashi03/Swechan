@@ -16,6 +16,8 @@ import { ComparisonView } from '../dictionary/ComparisonView';
 import { useDictionarySheet } from '../dictionary/DictionarySheet';
 import { Icon } from '../components/Icon';
 import { Avatar } from '../avatar/Avatar';
+import { isBonusDue } from '../../rewards/bonus';
+import { getMeta } from '../../storage/db';
 
 const SKILL_SV: Record<string, string> = { text: 'betydelse', listen: 'hörförståelse', write: 'stavning', inflect: 'böjning' };
 
@@ -27,6 +29,7 @@ export function ReviewHub() {
   const today = useToday();
   const [ready, setReady] = useState(false);
   useEffect(() => { if (today) void ensureDailySession().then(() => setReady(true)); }, [today]);
+  const extras = useLiveQuery(async () => (today ? { bonus: await isBonusDue(today), best: (await getMeta<number>('quickBest')) ?? 0 } : undefined), [today]);
   const data = useLiveQuery(async () => {
     if (!today || !ready) return undefined;
     const db = getDb();
@@ -73,6 +76,22 @@ export function ReviewHub() {
           )}
           <button className="btn secondary block" onClick={() => navigate({ name: 'reviewSession', mode: 'extra' })}>Repetera 10 ord till</button>
         </section>
+      )}
+
+      {/* 1.18 (del 4, R10 + R4): the week's bonus question, and the 60-second quick round. Neither affects the schedule. */}
+      {extras?.bonus && data.cardCount >= 4 && (
+        <button type="button" className="card row bonus-row" onClick={() => navigate({ name: 'bonus' })}>
+          <span className="icon-circle" aria-hidden><Icon name="trophy" size={18} /></span>
+          <span className="grow" style={{ textAlign: 'left' }}><strong>Veckans bonusfråga</strong><br /><span className="xsmall muted">En fråga, en gång i veckan</span></span>
+          <Icon name="chevron" size={18} />
+        </button>
+      )}
+      {data.cardCount >= 4 && (
+        <button type="button" className="card row bonus-row" onClick={() => navigate({ name: 'quickRound' })}>
+          <span className="icon-circle" aria-hidden><Icon name="flame" size={18} /></span>
+          <span className="grow" style={{ textAlign: 'left' }}><strong>Snabbrunda på 60 sekunder</strong><br /><span className="xsmall muted">{extras?.best ? `Ditt rekord: ${extras.best} rätt` : 'Så många rätt du hinner på en minut'}</span></span>
+          <Icon name="chevron" size={18} />
+        </button>
       )}
 
       {pending.length > 0 && (

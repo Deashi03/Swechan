@@ -35,15 +35,18 @@ export function initialStreak(today: StudyDate, cfg: StreakConfig): StreakState 
   };
 }
 
-/** Settle every date after `lastSettledDate` and before `today`. */
-export function settleStreak(state: StreakState, today: StudyDate): { state: StreakState; events: StreakEvent[] } {
+/** Settle every date after `lastSettledDate` and before `today`. 1.18 (Q3): a date `away` (vacation) keeps a
+ *  running streak like a freeze, without using one. */
+export function settleStreak(state: StreakState, today: StudyDate, away?: (date: StudyDate) => boolean): { state: StreakState; events: StreakEvent[] } {
   const yesterday = addDays(today, -1);
   if (diffDays(state.lastSettledDate, yesterday) <= 0) return { state, events: [] };
   const s: StreakState = { ...state, history: { ...state.history } };
   const events: StreakEvent[] = [];
   for (const d of dateRange(addDays(state.lastSettledDate, 1), yesterday)) {
     if (s.history[d] === 'completed' || s.history[d] === 'frozen') continue;
-    if (s.current > 0 && s.freezes > 0) {
+    if (s.current > 0 && away?.(d)) {
+      s.history[d] = 'frozen';
+    } else if (s.current > 0 && s.freezes > 0) {
       s.freezes -= 1;
       s.history[d] = 'frozen';
       events.push({ type: 'streak_freeze_used', date: d });

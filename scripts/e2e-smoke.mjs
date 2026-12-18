@@ -580,6 +580,17 @@ try {
   const backup = JSON.parse(fs.readFileSync(file, 'utf8'));
   assert(backup.format === 'swechan-backup' && backup.backupVersion === 7 && Array.isArray(backup.data.rewards) && backup.data.wordLists?.length === 1 && backup.data.cards.length >= 15 && backup.data.dailySessions.length >= 3 && backup.data.textReviews.length >= 1, `export contains progress and the text review (cards ${backup.data.cards.length}, days ${backup.data.dailySessions.length}, text reviews ${backup.data.textReviews.length}; 1.10: a ten-word module, 11c: and a five-word module in Grundsvenska; 1.11: rewards)`);
 
+  // 1.18 del 5 (Ö10, Ö6): the backup is shown before anything is replaced, and the study data can be exported.
+  await page.locator('input[type="file"][accept*="json"]').setInputFiles(file);
+  const preview = page.getByRole('region', { name: 'Säkerhetskopians innehåll' });
+  assert(await visible(preview.getByText(`${backup.data.cards.length} ord i repetitionen`)), '1.18: the import shows what the backup holds first');
+  await shot('22b-backup-preview');
+  await preview.getByRole('button', { name: 'Avbryt' }).click();
+  const [sd] = await Promise.all([page.waitForEvent('download'), click(/Exportera studiedata/)]);
+  const study = JSON.parse(fs.readFileSync(await sd.path(), 'utf8'));
+  assert(study.format === 'swechan-studiedata-1' && study.answers > 0 && study.perWord.length > 0, `1.18: the study data has answers per word (${study.answers})`);
+  assert(await visible(page.getByText('Semesterläge').first()), '1.18: vacation mode is in Settings');
+
   // 0.4 phase F: the catalog menu ------------
   await toDay(day + 1);
   await page.goto(`${BASE}#/explore`);
@@ -652,6 +663,15 @@ try {
   const median = timings[Math.floor(timings.length / 2)];
   log(`next card → picture (ms): ${timings.join(', ')}; median ${median}`);
   assert(timings.length >= 3 && median < 150, `a card's picture is visible within 150 ms of "next" (median ${median} ms)`);
+
+  // 1.18 del 4 (R4): the quick round on learned words, from Repetition.
+  await page.goto(`${BASE}#/review`);
+  await page.getByRole('button', { name: /Snabbrunda på 60 sekunder/ }).click();
+  await click('Starta', { exact: true });
+  assert(await visible(page.getByText(/^\d+ s$/)), '1.18: the quick round counts down');
+  assert(await visible(page.locator('.option, .gender-btn, .match-grid').first()), '1.18: the quick round shows a question');
+  await shot('10-quick-round');
+  await page.goto(BASE);
 
   const relevantErrors = errors.filter((e) => !/favicon|speechSynthesis/i.test(e));
   assert(relevantErrors.length === 0, `no console/page errors (${relevantErrors.join(' | ')})`);

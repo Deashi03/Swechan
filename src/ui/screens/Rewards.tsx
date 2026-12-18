@@ -31,6 +31,8 @@ import { Ja } from '../components/Ja';
 import { PageHeader } from '../components/PageHeader';
 import { ProgressBar } from '../components/Progress';
 import { toast } from '../components/Toast';
+import { fx } from '../../feedback/fx';
+import { getChapterTests, SKILL_SV } from '../../rewards/chapterTest';
 
 const fmt = (n: number) => n.toLocaleString('sv-SE');
 const NUM_SV = ['inga', 'ett', 'två', 'tre', 'fyra', 'fem', 'sex', 'sju', 'åtta', 'nio', 'tio'];
@@ -98,6 +100,8 @@ export function RewardScreen() {
   useEffect(() => {
     if (!current || opening.current === current.id) return;
     opening.current = current.id;
+    // 1.18 (L4, L5): the chest creaks open, the trophy has its fanfare.
+    setTimeout(() => (current.kind === 'chapter' ? fx.chest() : fx.trophy()), 250);
     openReward(current).then(setRec, () => setRec(null));
   }, [current]);
   // The record can change (the conversation was done): read it live.
@@ -137,6 +141,7 @@ export function RewardScreen() {
           </div>
         )}
         {shown && <TalkLink rec={shown} />}
+        {shown && <a className="talk-link small" href={href({ name: 'chapterTest', chapter: current.number })}><Icon name="check" size={18} /> Kapitelprov: 15 frågor <span className="faint">frivilligt</span></a>}
         <button className="btn block today-go" onClick={goOn}>
           <span className="today-go-main">{more ? 'Vidare' : `Vidare till kapitel ${current.number + 1}`}</span>
           {!more && next && <span className="today-go-sub">Nästa: {next.titleSv}</span>}
@@ -168,6 +173,7 @@ export function ChaptersScreen() {
   const data = useLiveQuery(async () => ({
     done: completedInOrder(await getDb().moduleProgress.toArray()),
     rewards: await getDb().rewards.toArray(),
+    tests: await getChapterTests(),
   }), []);
   const [page, setPage] = useState(0);
   if (!data) return <PageSkeleton />;
@@ -212,7 +218,12 @@ export function ChaptersScreen() {
                   <span className="grow">
                     <strong>Kapitel {r.number}</strong><br />
                     <span className="xsmall muted">{r.seeded ? 'Klart före 1.11' : `${fmt(r.words)} nya ord · ${new Date(r.openedAt).toLocaleDateString('sv-SE')}`}</span>
+                    {data.tests[r.number] && <><br /><span className="xsmall muted">Prov: {(['understand', 'listen', 'spell', 'inflect'] as const).filter((k) => data.tests[r.number]!.skills[k]).map((k) => `${SKILL_SV[k]} ${data.tests[r.number]!.skills[k]!.right}/${data.tests[r.number]!.skills[k]!.total}`).join(' · ')}</span></>}
                   </span>
+                  {/* 1.18 (P10): the chapter test, with the best result per skill. */}
+                  <a className="xsmall chapter-test-link" href={href({ name: 'chapterTest', chapter: r.number })} aria-label={data.tests[r.number] ? `Kapitelprov ${r.number}: ${data.tests[r.number]!.right} av ${data.tests[r.number]!.total} rätt. Gör om` : `Gör kapitelprovet för kapitel ${r.number}`}>
+                    {data.tests[r.number] ? `${data.tests[r.number]!.right}/${data.tests[r.number]!.total}` : 'Prov'}
+                  </a>
                   <a className="xsmall" href={href({ name: 'chapterTalk', chapter: r.number })} aria-label={`Prata om orden i kapitel ${r.number}${r.talkDoneAt ? ', gjort' : ', frivilligt'}`}>
                     <Icon name="chat" size={16} /> {r.talkDoneAt ? 'Gjort' : 'Prata'}
                   </a>
