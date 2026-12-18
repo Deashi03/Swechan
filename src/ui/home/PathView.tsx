@@ -32,6 +32,10 @@ const COMPACT = { row: 78, above: 8, below: 46, top: 40, bottom: 90 };
 const BUFFER = 2600;
 /** 1.18.5: what a still stig (the neighbouring page during a swipe) draws around the screen, above and below (px). */
 const PEEK_BUFFER = 500;
+/** 1.18.6: no "Nästa modul" button this long (ms) after a stig is shown. */
+const JUMP_QUIET = 450;
+/** 1.18.6: the longest way (px) the "Nästa modul" button glides; a longer way is shortened to this first. */
+const GLIDE_MAX = 3000;
 /** jsdom and hidden panels have no height: assume a phone's panel. */
 const FALLBACK_VIEW = 520;
 const SIDE_X = { vardag: 28, universitet: 72 } as const;
@@ -134,15 +138,19 @@ export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, ti
   const [jump, setJump] = useState<'up' | 'down' | null>(null);
   const curY = useRef<number | null>(null);
   curY.current = current >= 0 ? pts[current]!.y : null;
+  // 1.18.6: the button stays away while a stig is being opened and moved to Urara, so it never flashes up for
+  // a frame after a swipe or a tab change.
+  const quietUntil = useRef(0);
   const checkJump = () => {
-    if (!page) return;
+    if (!page || performance.now() < quietUntil.current) return;
     const v = readView(canvasRef.current, null, true);
     const cy = curY.current;
     const next = !v || cy === null ? null : cy < v.top + 140 ? 'up' : cy > v.bottom - 160 ? 'down' : null;
     setJump((o) => (o === next ? o : next));
   };
   const onScroll = () => {
-    if (frame.current) return;
+    // 1.18.6: a page being swiped away is not drawn again for the scroll that places the next page.
+    if (frame.current || document.documentElement.dataset.pageTurn) return;
     frame.current = requestAnimationFrame(() => { frame.current = 0; sync(); checkJump(); });
   };
   // 1.18.3: a stig in a hidden tab neither listens to the window nor scrolls it.
@@ -150,6 +158,8 @@ export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, ti
   const pendingScroll = useRef<number | null>(null);
   useEffect(() => {
     if (!page || !active || peek) return () => cancelAnimationFrame(frame.current);
+    quietUntil.current = performance.now() + JUMP_QUIET;
+    const recheck = window.setTimeout(checkJump, JUMP_QUIET + 20);
     if (pendingScroll.current !== null) {
       const y = pendingScroll.current;
       pendingScroll.current = null;
@@ -160,7 +170,7 @@ export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, ti
     sync(false, false);
     window.addEventListener('scroll', onScroll, { passive: true });
     window.addEventListener('resize', onScroll);
-    return () => { window.removeEventListener('scroll', onScroll); window.removeEventListener('resize', onScroll); cancelAnimationFrame(frame.current); };
+    return () => { clearTimeout(recheck); window.removeEventListener('scroll', onScroll); window.removeEventListener('resize', onScroll); cancelAnimationFrame(frame.current); };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [page, active]);
   // The recommended module starts in the middle of the panel or the screen (no animation: instant scroll).
@@ -176,6 +186,39 @@ export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, ti
       if (el) el.scrollTop = Math.max(0, y - (el.clientHeight || FALLBACK_VIEW) / 2 - 20);
     }
   };
+  /**
+   * 1.18.6 (produktägaren: "Nästa modul" ska scrolla ner fort och mjukt, inte teleportera): a short glide to Urara's
+   * module, fast at first and gently braking, like a tap on the iPhone's status bar. A stig can be tens of
+   * thousands of pixels long, so a long way is first shortened to the last GLIDE_MAX px, which then glide. A touch
+   * or the wheel stops the glide.
+   */
+  const glide = useRef(0);
+  const glideToY = (y: number) => {
+    const canvas = canvasRef.current;
+    if (!page || !canvas) { scrollToY(y); return; }
+    const h = window.innerHeight || FALLBACK_VIEW;
+    const max = document.documentElement.scrollHeight - h;
+    const to = Math.min(max, Math.max(0, canvas.getBoundingClientRect().top + window.scrollY + y - h / 2));
+    let from = window.scrollY;
+    if (reduced() || Math.abs(to - from) < 2) { window.scrollTo(0, to); return; }
+    if (Math.abs(to - from) > GLIDE_MAX) { from = to - Math.sign(to - from) * GLIDE_MAX; window.scrollTo(0, from); }
+    const dist = to - from;
+    const ms = Math.min(600, 280 + Math.abs(dist) / 10);
+    const t0 = performance.now();
+    cancelAnimationFrame(glide.current);
+    const stop = () => { cancelAnimationFrame(glide.current); glide.current = 0; off(); };
+    const off = () => { window.removeEventListener('touchstart', stop); window.removeEventListener('wheel', stop); };
+    window.addEventListener('touchstart', stop, { passive: true, once: true });
+    window.addEventListener('wheel', stop, { passive: true, once: true });
+    const stepFrame = (now: number) => {
+      const k = Math.min(1, (now - t0) / ms);
+      // ease-out quint: quick start, long soft stop
+      window.scrollTo(0, from + dist * (1 - Math.pow(1 - k, 5)));
+      if (k < 1) glide.current = requestAnimationFrame(stepFrame); else { glide.current = 0; off(); }
+    };
+    glide.current = requestAnimationFrame(stepFrame);
+  };
+  useEffect(() => () => cancelAnimationFrame(glide.current), []);
   useLayoutEffect(() => {
     if (current < 0) return;
     const y = pts[current]!.y;
@@ -254,7 +297,7 @@ export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, ti
     >
       {page && active && !peek && jump && current >= 0 && createPortal(
         <div className="stig-jump">
-          <button type="button" className="stig-jump-btn primary" onClick={() => scrollToY(pts[current]!.y)} aria-label="Till nästa modul"><Icon name={jump} size={18} /><span>Nästa modul</span></button>
+          <button type="button" className="stig-jump-btn primary" onClick={() => glideToY(pts[current]!.y)} aria-label="Till nästa modul"><Icon name={jump} size={18} /><span>Nästa modul</span></button>
         </div>, document.body,
       )}
       <div className="path-scroll" ref={scroller} onScroll={page ? undefined : onScroll}>

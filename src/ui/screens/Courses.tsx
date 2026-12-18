@@ -291,6 +291,7 @@ function UniversityPages({ path, done, paths, page, setPage, newWordsOf, recId, 
    * in the middle of the screen, as the stig scrolls itself when it opens – so the page that slides in is the
    * page you land on. The layer is as wide as the frame and lies right beside it, so there is no gap.
    */
+  const landing = useRef<{ prev?: number; next?: number }>({});
   const placePeeks = (fr: DOMRect) => {
     const pk = peeks.current, cur = box.current;
     if (!pk || !cur) return;
@@ -301,6 +302,7 @@ function UniversityPages({ path, done, paths, page, setPage, newWordsOf, recId, 
     // neighbour's stig too, so the neighbour stops where the page will stop scrolling.
     const ownCanvas = cur.querySelector<HTMLElement>('.path-canvas');
     const below = ownCanvas ? Math.max(0, document.documentElement.scrollHeight - (ownCanvas.getBoundingClientRect().bottom + window.scrollY)) : 0;
+    landing.current = {};
     for (const sec of pk.querySelectorAll<HTMLElement>('.uni-peek > .uni-page')) {
       sec.style.top = '0px';
       const canvas = sec.querySelector<HTMLElement>('[data-current-y]');
@@ -310,6 +312,7 @@ function UniversityPages({ path, done, paths, page, setPage, newWordsOf, recId, 
       const max = Math.max(0, docTop + off + canvas.offsetHeight + below - h);
       const scroll = Math.min(max, Math.max(0, docTop + y - h / 2));
       sec.style.top = `${docTop - scroll}px`;
+      landing.current[sec.parentElement!.classList.contains('prev') ? 'prev' : 'next'] = scroll;
     }
   };
   useEffect(() => () => { clearTimeout(clipOff.current); unwindow.current?.(); }, []);
@@ -338,11 +341,26 @@ function UniversityPages({ path, done, paths, page, setPage, newWordsOf, recId, 
     // is then built at once, in the same task, in its ordinary place on the page. No frame in between is drawn,
     // so the preview is replaced by the real page – never by an empty page or the wrong preview – and the new
     // stig scrolls to Urara on the real page, not inside the window.
+    // 1.18.6 (produktägaren: skärmen blixtrade till efter svepet): the page is first scrolled to where the new
+    // stig will stand, while only the neighbour's still picture is on the screen, and the new page is built in
+    // the next frame. So the document never shrinks under the scroll in the same frame as the new page is laid
+    // out (iOS then drew the sticky stig buttons blank for a frame).
     setTimeout(() => {
       clearTimeout(clipOff.current);
-      unwindow.current?.();
-      flushSync(() => { setPeeking(false); setPage(to); });
-      window.dispatchEvent(new Event('scroll'));
+      const y = landing.current[dir > 0 ? 'next' : 'prev'];
+      const frame = win.current?.parentElement;
+      document.documentElement.dataset.pageTurn = '1';
+      if (y !== undefined && frame) {
+        const need = y + (window.innerHeight || 800) - (frame.getBoundingClientRect().top + window.scrollY);
+        frame.style.minHeight = `${Math.max(frame.offsetHeight, Math.ceil(need))}px`;
+        window.scrollTo(0, y);
+      }
+      requestAnimationFrame(() => {
+        unwindow.current?.();
+        flushSync(() => { setPeeking(false); setPage(to); });
+        delete document.documentElement.dataset.pageTurn;
+        window.dispatchEvent(new Event('scroll'));
+      });
     }, 200);
   };
   const onDown = (e: React.PointerEvent) => { if (e.pointerType === 'mouse' && e.button !== 0) return; drag.current = { x: e.clientX, y: e.clientY, t: performance.now(), dx: 0, on: false }; };
