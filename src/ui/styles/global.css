@@ -1139,17 +1139,13 @@ html.reduce-motion .gift-open { animation: none; }
 html.reduce-motion .discover-tile, html.reduce-motion .dice { animation: none; }
 
 /* 1.18.3: the neighbouring university pages follow the finger while swiping. */
-.uni-peeks { position: fixed; inset: 0; z-index: 1; pointer-events: none; }
-.uni-peeks[hidden] { display: none; }
-.uni-peek { position: absolute; top: 0; bottom: 0; width: 100%; display: grid; align-items: center; padding: 0 var(--sp-4); }
+.uni-peeks { position: fixed; top: 0; bottom: 0; left: 0; width: 100%; z-index: 1; pointer-events: none; overflow: visible; }
+/* 1.18.5: built ahead but not shown until a swipe; still laid out, so the stigar can be placed before they slide in. */
+.uni-peeks:not(.on) { visibility: hidden; }
+.uni-peek { position: absolute; top: 0; bottom: 0; width: 100%; overflow: hidden; }
 .uni-peek.next { left: 100%; }
 .uni-peek.prev { right: 100%; }
-.uni-peek-card { display: grid; gap: 10px; padding: 20px; border-radius: 24px; background: var(--tone-tint, var(--c-surface)); border: 2px solid var(--tone, var(--c-border)); }
-.uni-peek-title { font-size: 1.6rem; color: var(--tone, inherit); }
-.uni-peek .progress > span { background: var(--tone, var(--c-primary)); }
-.uni-peek-next { display: grid; justify-items: center; gap: 4px; padding-top: 8px; text-align: center; }
-.uni-peek-kicker { font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--tone, var(--c-primary)); }
-.uni-peek.tone-stem { --tone: var(--c-stem); --tone-tint: var(--c-stem-tint); } .uni-peek.tone-humaniora { --tone: var(--c-humaniora); --tone-tint: var(--c-humaniora-tint); } .uni-peek.tone-samhalle { --tone: var(--c-samhalle); --tone-tint: var(--c-samhalle-tint); }
+.uni-peek > .uni-page { position: absolute; left: 0; right: 0; top: 0; }
 
 /* 1.18.3 (system 3): everything you can press goes down the moment the finger lands and springs back when it
    lifts, like the buttons of iOS. Elements that already move with their own transform keep their rules above. */

@@ -6,7 +6,7 @@
  */
 import { PageSkeleton } from '../components/Skeleton';
 import { useLiveQuery } from 'dexie-react-hooks';
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { startTransition, useEffect, useMemo, useRef, useState } from 'react';
 import { flushSync } from 'react-dom';
 import type { SystemId, TrackPath } from '../../content/tracks';
 import { getContent } from '../../content/repository';
@@ -251,6 +251,13 @@ function UniversityPages({ path, done, paths, page, setPage, newWordsOf, recId, 
   const win = useRef<HTMLDivElement>(null);
   const peeks = useRef<HTMLDivElement>(null);
   const [peeking, setPeeking] = useState(false);
+  // 1.18.5 (produktägaren: "Direkt till stigen"): the neighbouring pages are the real stigar, built a moment
+  // after a page has settled (or at once when a swipe starts before that), never a card in their place.
+  const [peeksFor, setPeeksFor] = useState(-1);
+  useEffect(() => {
+    const t = window.setTimeout(() => startTransition(() => setPeeksFor(page)), 350);
+    return () => clearTimeout(t);
+  }, [page]);
   const unwindow = useRef<(() => void) | null>(null);
   /**
    * 1.18.2: a moving page is first put in a window the size of the screen. iOS paints a transformed layer as
@@ -263,6 +270,7 @@ function UniversityPages({ path, done, paths, page, setPage, newWordsOf, recId, 
     const place = () => { const el = box.current; if (el) el.style.top = `${frame.getBoundingClientRect().top}px`; };
     if (!unwindow.current) {
       const fr = frame.getBoundingClientRect();
+      placePeeks(fr); // while the page still lies in its ordinary place
       frame.style.minHeight = `${fr.height}px`;
       Object.assign(w.style, { position: 'fixed', top: '0', bottom: '0', left: `${fr.left}px`, width: `${fr.width}px`, overflow: 'hidden', zIndex: '1' });
       window.addEventListener('scroll', place, { passive: true });
@@ -271,12 +279,38 @@ function UniversityPages({ path, done, paths, page, setPage, newWordsOf, recId, 
         for (const k of ['position', 'top', 'bottom', 'left', 'width', 'overflow', 'zIndex', 'transform', 'transition', 'opacity'] as const) w.style[k] = '';
         frame.style.minHeight = '';
         if (box.current) { box.current.style.position = ''; box.current.style.top = ''; }
-        if (peeks.current) { peeks.current.style.transform = ''; peeks.current.style.transition = ''; }
+        if (peeks.current) for (const k of ['transform', 'transition', 'left', 'width'] as const) peeks.current.style[k] = '';
         unwindow.current = null;
       };
     }
     const el = box.current;
     if (el) { el.style.position = 'relative'; place(); }
+  };
+  /**
+   * 1.18.5: each neighbouring stig is placed where it will stand when it has been swiped in – with Urara's module
+   * in the middle of the screen, as the stig scrolls itself when it opens – so the page that slides in is the
+   * page you land on. The layer is as wide as the frame and lies right beside it, so there is no gap.
+   */
+  const placePeeks = (fr: DOMRect) => {
+    const pk = peeks.current, cur = box.current;
+    if (!pk || !cur) return;
+    Object.assign(pk.style, { left: `${fr.left}px`, width: `${fr.width}px` });
+    const h = window.innerHeight || 800;
+    const docTop = cur.getBoundingClientRect().top + window.scrollY;
+    // What lies below the stig on the page now (the rest of the panel, the room for the tab bar) lies below the
+    // neighbour's stig too, so the neighbour stops where the page will stop scrolling.
+    const ownCanvas = cur.querySelector<HTMLElement>('.path-canvas');
+    const below = ownCanvas ? Math.max(0, document.documentElement.scrollHeight - (ownCanvas.getBoundingClientRect().bottom + window.scrollY)) : 0;
+    for (const sec of pk.querySelectorAll<HTMLElement>('.uni-peek > .uni-page')) {
+      sec.style.top = '0px';
+      const canvas = sec.querySelector<HTMLElement>('[data-current-y]');
+      if (!canvas) continue;
+      const off = canvas.getBoundingClientRect().top - sec.getBoundingClientRect().top;
+      const y = off + Number(canvas.dataset.currentY);
+      const max = Math.max(0, docTop + off + canvas.offsetHeight + below - h);
+      const scroll = Math.min(max, Math.max(0, docTop + y - h / 2));
+      sec.style.top = `${docTop - scroll}px`;
+    }
   };
   useEffect(() => () => { clearTimeout(clipOff.current); unwindow.current?.(); }, []);
   const set = (dx: number, ms = 0) => {
@@ -320,6 +354,7 @@ function UniversityPages({ path, done, paths, page, setPage, newWordsOf, recId, 
       if (Math.abs(dy) > 10 && Math.abs(dy) > Math.abs(dx)) { drag.current = null; return; }
       if (Math.abs(dx) < 10) return;
       d.on = true;
+      if (peeksFor !== page) flushSync(() => setPeeksFor(page));
     }
     // Rubber band at the first and the last page.
     const edge = (dx > 0 && page === 0) || (dx < 0 && page === paths.length - 1);
@@ -353,35 +388,35 @@ function UniversityPages({ path, done, paths, page, setPage, newWordsOf, recId, 
         <StigView path={path} ids={ids} done={done} tone={sp.id} title={sp.titleSv} newWordsOf={newWordsOf} currentId={recId} hop={hop} page />
       </section>
       </div>
-      <div ref={peeks} className="uni-peeks" aria-hidden hidden={!peeking}>
-        {page > 0 && <PagePeek path={path} done={done} sp={paths[page - 1]!} side="prev" />}
-        {page < paths.length - 1 && <PagePeek path={path} done={done} sp={paths[page + 1]!} side="next" />}
+      <div ref={peeks} className={`uni-peeks${peeking ? ' on' : ''}`} aria-hidden inert>
+        {peeksFor === page && page > 0 && <PagePeek path={path} done={done} sp={paths[page - 1]!} side="prev" newWordsOf={newWordsOf} recId={recId} />}
+        {peeksFor === page && page < paths.length - 1 && <PagePeek path={path} done={done} sp={paths[page + 1]!} side="next" newWordsOf={newWordsOf} recId={recId} />}
       </div>
     </div>
   );
 }
 
-/** 1.18.3: what the neighbouring university page looks like while it is swiped in: its name, progress and next module. */
-function PagePeek({ path, done, sp, side }: { path: TrackPath; done: Set<string>; sp: ReturnType<TrackPath['universityPaths']>[number]; side: 'prev' | 'next' }) {
+/** 1.18.5: the neighbouring university page while it is swiped in: the same head and stig as the page itself,
+ *  drawn still around Urara's module (placed by `placePeeks`). */
+function PagePeek({ path, done, sp, side, newWordsOf, recId }: {
+  path: TrackPath; done: Set<string>; sp: ReturnType<TrackPath['universityPaths']>[number]; side: 'prev' | 'next';
+  newWordsOf: (id: string) => number; recId?: string;
+}) {
   const repo = getContent();
+  const settings = useSettings();
   const mods = path.modulesOfPath(sp.id);
   const n = mods.filter((m) => done.has(m)).length;
-  const next = mods.find((m) => !done.has(m) && repo.getModule(m));
-  const mod = next ? repo.getModule(next) : undefined;
+  const ids = useMemo(() => mods.filter((m) => repo.getModule(m)), [mods, repo]);
   return (
-    <div className={`uni-peek ${side} tone-${sp.id}`}>
-      <div className="uni-peek-card">
-        <strong className="uni-peek-title">{sp.titleSv}</strong>
-        <span className="small muted">{sp.descriptionSv}</span>
-        <ProgressBar value={n} max={mods.length} label={`${sp.titleSv}: ${n} av ${mods.length}`} />
-        {mod && (
-          <span className="uni-peek-next">
-            <Art id={mod.id} size={88} />
-            <span className="xsmall uni-peek-kicker">Nästa på stigen</span>
-            <strong>{mod.titleSv}</strong>
-          </span>
-        )}
-      </div>
+    <div className={`uni-peek ${side}`}>
+      <section className={`uni-page tone-${sp.id}`}>
+        <div className="stack-xs uni-page-head">
+          <span className="small muted">{sp.descriptionSv}{settings.focusPath === sp.id ? ' Fokus: får två av tre universitetsdagar.' : ''}</span>
+          <ProgressBar value={n} max={mods.length} label={`${sp.titleSv}: ${n} av ${mods.length}`} />
+          <span className="xsmall muted">{fmt(n)} av {fmt(mods.length)} moduler klara</span>
+        </div>
+        <StigView path={path} ids={ids} done={done} tone={sp.id} title={sp.titleSv} newWordsOf={newWordsOf} currentId={recId} page peek />
+      </section>
     </div>
   );
 }

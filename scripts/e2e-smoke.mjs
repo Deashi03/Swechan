@@ -491,7 +491,8 @@ try {
     await tallSurfaces('Universitet');
     await page.getByRole('tab', { name: /Samhälle/ }).click();
     await page.waitForTimeout(600);
-    assert((await page.locator('.uni-page').count()) === 1 && (await page.locator('#uni-page.tone-samhalle').count()) === 1, '1.17.2: the Samhälle tab shows its page alone');
+    // 1.18.5: the neighbouring stigar are drawn still beside it (hidden until a swipe); the page itself is alone.
+    assert((await page.locator('.uni-window .uni-page').count()) === 1 && (await page.locator('#uni-page.tone-samhalle').count()) === 1, '1.17.2: the Samhälle tab shows its page alone');
     assert(await visible(page.locator('#uni-page.tone-samhalle').getByRole('region', { name: 'Stigen' }).getByRole('button', { name: /nästa på stigen$/ })), '1.17.2: Samhälle is one stig with its next module');
     await shot('07d-university-samhalle');
     // 1.18.1: a swipe turns the page, like the iPhone's home screen.
@@ -499,6 +500,8 @@ try {
       const y = 420;
       await page.mouse.move(80, y); await page.mouse.down();
       for (let i = 1; i <= 12; i++) { await page.mouse.move(80 + i * 18, y); await page.waitForTimeout(16); }
+      // 1.18.5 (produktägaren: "Direkt till stigen"): mid-swipe, the page coming in is the real stig, not a card.
+      assert(await visible(page.locator('.uni-peeks.on .uni-peek.prev .uni-page.tone-humaniora [data-current-y]')) && (await page.locator('.uni-peek-card').count()) === 0, '1.18.5: mid-swipe the neighbouring page is its real stig');
       await page.mouse.up();
       await page.waitForTimeout(700);
       assert((await page.locator('#uni-page.tone-humaniora').count()) === 1, '1.18.1: swiping right from Samhälle shows Humaniora');

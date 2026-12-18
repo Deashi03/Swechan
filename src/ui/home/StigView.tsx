@@ -20,7 +20,7 @@ export function stigNextIndex(mods: readonly string[], done: ReadonlySet<string>
   return i < 0 ? mods.length - 1 : i;
 }
 
-export function StigView({ path, ids, done, tone, title, newWordsOf, hop, currentId, urara, compact, page, alignBelow, autoScroll }: {
+export function StigView({ path, ids, done, tone, title, newWordsOf, hop, currentId, urara, compact, page, alignBelow, autoScroll, peek }: {
   path: TrackPath; ids: readonly string[]; done: ReadonlySet<string>; tone: string; title?: string; newWordsOf: (id: string) => number;
   hop?: { from: string; onStart?: () => void; onLand?: () => void };
   /** 1.17: today's recommended module; drawn as "Rekommenderad i dag" when it is on this stig. */
@@ -28,7 +28,7 @@ export function StigView({ path, ids, done, tone, title, newWordsOf, hop, curren
   urara?: { name: AvatarName; play: boolean; label: string };
   compact?: boolean;
   /** 1.17.1: see PathView. */
-  page?: boolean; alignBelow?: number; autoScroll?: boolean;
+  page?: boolean; alignBelow?: number; autoScroll?: boolean; peek?: boolean;
 }) {
   const repo = getContent();
   const mods = useMemo(() => ids.filter((id) => repo.getModule(id)), [ids, repo]);
@@ -41,5 +41,5 @@ export function StigView({ path, ids, done, tone, title, newWordsOf, hop, curren
     return { moduleId: id, state: 'upcoming' as const, systemId, ...(i === nextIndex && !allDone ? { next: true as const } : {}) };
   }), [mods, done, nextIndex, allDone, path, currentId]);
   if (!mods.length) return null;
-  return <PathView path={path} steps={steps} newWordsOf={newWordsOf} plain tone={tone} title={title} hop={hop} urara={urara} compact={compact} page={page} alignBelow={alignBelow} autoScroll={autoScroll} />;
+  return <PathView path={path} steps={steps} newWordsOf={newWordsOf} plain tone={tone} title={title} hop={hop} urara={urara} compact={compact} page={page} alignBelow={alignBelow} autoScroll={autoScroll} peek={peek} />;
 }

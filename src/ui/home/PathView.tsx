@@ -30,6 +30,8 @@ const PAD_BOTTOM = 110;
 const COMPACT = { row: 78, above: 8, below: 46, top: 40, bottom: 90 };
 /** 1.17 (del 2, punkt 1): only the steps within this distance (px) of the visible part are drawn. */
 const BUFFER = 2600;
+/** 1.18.5: what a still stig (the neighbouring page during a swipe) draws around the screen, above and below (px). */
+const PEEK_BUFFER = 500;
 /** jsdom and hidden panels have no height: assume a phone's panel. */
 const FALLBACK_VIEW = 520;
 const SIDE_X = { vardag: 28, universitet: 72 } as const;
@@ -61,7 +63,7 @@ export function compactRoomBelow(nextIndex: number): number {
 
 export const inDaysSv = (n: number) => (n <= 1 ? 'I morgon' : `Om ${n} dagar`);
 
-export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, title, above, below, hop, compact, page = false, alignBelow, autoScroll = true }: {
+export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, title, above, below, hop, compact, page = false, alignBelow, autoScroll = true, peek = false }: {
   path: TrackPath; steps: PathStep[]; newWordsOf: (moduleId: string) => number; urara?: { name: AvatarName; play: boolean; label: string }; only?: SystemId;
   /** 1.16 (etapp 3): a stig that is a plain list of modules (a university stig, Grundsvenska): straight, no days. */
   plain?: boolean;
@@ -81,6 +83,9 @@ export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, ti
   alignBelow?: number;
   /** Scroll so that Urara's module is in the middle when the stig opens (default). */
   autoScroll?: boolean;
+  /** 1.18.5: a still picture of the stig around Urara's module (the neighbouring page during a swipe): no scroll,
+   *  no listeners, only the steps near her module drawn. The canvas carries her module's y in `data-current-y`. */
+  peek?: boolean;
 }) {
   const repo = getContent();
   const scroller = useRef<HTMLDivElement>(null);
@@ -144,7 +149,7 @@ export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, ti
   const active = useTabActive();
   const pendingScroll = useRef<number | null>(null);
   useEffect(() => {
-    if (!page || !active) return () => cancelAnimationFrame(frame.current);
+    if (!page || !active || peek) return () => cancelAnimationFrame(frame.current);
     if (pendingScroll.current !== null) {
       const y = pendingScroll.current;
       pendingScroll.current = null;
@@ -174,6 +179,7 @@ export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, ti
   useLayoutEffect(() => {
     if (current < 0) return;
     const y = pts[current]!.y;
+    if (peek) return;
     if (!autoScroll) { const v = readView(canvasRef.current, scroller.current, page); setView(v ?? around(y)); return; }
     // Draw around Urara's module, and scroll there in the next frame (1.17.2): a window.scrollTo in the same task
     // as the layout change can leave layers blank in iOS Safari (WebKit 310087).
@@ -223,9 +229,10 @@ export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, ti
   };
   // The drawn part: indices lo..hi (index 0 is the lowest step). Urara's module and the hop are always drawn.
   let lo = n, hi = -1;
+  const buffer = peek ? PEEK_BUFFER : BUFFER;
   for (let i = 0; i < n; i++) {
     const y = pts[i]!.y;
-    if (y >= view.top - BUFFER && y <= view.bottom + BUFFER) { if (i < lo) lo = i; if (i > hi) hi = i; }
+    if (y >= view.top - buffer && y <= view.bottom + buffer) { if (i < lo) lo = i; if (i > hi) hi = i; }
   }
   if (hi < 0) { lo = Math.max(0, current - 4); hi = Math.min(n - 1, Math.max(current, 0) + 8); }
   if (hopping) { lo = Math.min(lo, hopFrom); hi = Math.max(hi, current); }
@@ -245,7 +252,7 @@ export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, ti
       style={hopping ? ({ '--hop-dx': `${hopping.dx}px`, '--hop-dy': `${hopping.dy}px`, '--hop-lag': `${hopping.lag}ms`, '--stamp-lag': `${hopping.lag - HOP_STAMP * 1000}ms` } as CSSProperties) : undefined}
       onPointerDownCapture={hopping ? () => setHopping(null) : undefined}
     >
-      {page && active && jump && current >= 0 && createPortal(
+      {page && active && !peek && jump && current >= 0 && createPortal(
         <div className="stig-jump">
           <button type="button" className="stig-jump-btn primary" onClick={() => scrollToY(pts[current]!.y)} aria-label="Till nästa modul"><Icon name={jump} size={18} /><span>Nästa modul</span></button>
         </div>, document.body,
@@ -257,7 +264,7 @@ export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, ti
           {!plain && (!only || only === 'universitet') && <span className="path-side universitet">{path.systems.find((s) => s.id === 'universitet')?.titleSv ?? 'Universitetsord'}</span>}
         </div>
         {above}
-        <div className="path-canvas" ref={canvasRef} style={{ height }}>
+        <div className="path-canvas" ref={canvasRef} style={{ height }} data-current-y={peek && current >= 0 ? pts[current]!.y : undefined}>
           {/* 1.17.1: the road is drawn only around the drawn steps, so no layer is tens of thousands of pixels tall
               (iOS Safari can leave such a layer blank). */}
           <svg className="path-road" viewBox={`0 ${roadTop} 100 ${roadH}`} preserveAspectRatio="none" width="100%" height={roadH} style={{ top: roadTop, height: roadH, bottom: 'auto' }} aria-hidden>
