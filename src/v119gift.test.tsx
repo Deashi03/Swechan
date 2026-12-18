@@ -1,17 +1,36 @@
 import { act, fireEvent, render, screen } from '@testing-library/react';
 import { describe, expect, it, vi } from 'vitest';
-import { isGiftSeason } from './config/gift';
+import { isChristmasEve, previewGift } from './config/gift';
 import { getMeta } from './storage/db';
 import { setupTestEnv } from './test/helpers';
 import { getTour, resetTourForTests } from './tour/tourState';
 
 describe('1.19: the Christmas present at the first start', () => {
-  it('is the first screen from 1 December to Trettondedag jul', () => {
-    expect(isGiftSeason(new Date('2026-12-24T09:00:00'))).toBe(true);
-    expect(isGiftSeason(new Date('2026-12-01T00:30:00'))).toBe(true);
-    expect(isGiftSeason(new Date('2027-01-06T22:00:00'))).toBe(true);
-    expect(isGiftSeason(new Date('2027-01-07T08:00:00'))).toBe(false);
-    expect(isGiftSeason(new Date('2026-11-30T23:00:00'))).toBe(false);
+  it('is the first screen on Christmas Eve only, in Swedish time', () => {
+    expect(isChristmasEve(new Date('2026-12-24T09:00:00+01:00'))).toBe(true);
+    expect(isChristmasEve(new Date('2026-12-23T23:30:00Z'))).toBe(true); // 00:30 in Stockholm
+    expect(isChristmasEve(new Date('2026-12-24T23:30:00Z'))).toBe(false); // 00:30 on the 25th
+    expect(isChristmasEve(new Date('2026-12-23T22:00:00+01:00'))).toBe(false);
+    expect(isChristmasEve(new Date('2026-12-18T10:00:00+01:00'))).toBe(false);
+  });
+
+  it('is shown any day as a preview, without touching the onboarding', async () => {
+    await setupTestEnv();
+    resetTourForTests();
+    vi.useFakeTimers({ toFake: ['Date', 'setTimeout'], now: new Date('2026-12-18T11:00:00+01:00') });
+    const { WelcomeScreen } = await import('./ui/screens/Placement');
+    const plain = render(<WelcomeScreen />);
+    expect(plain.container.textContent).not.toContain('En julklapp till dig');
+    plain.unmount();
+    previewGift(true);
+    render(<WelcomeScreen />);
+    fireEvent.click(screen.getByRole('button', { name: 'Öppna paketet' }));
+    act(() => { vi.advanceTimersByTime(1200); });
+    vi.useRealTimers();
+    await act(async () => { fireEvent.click(screen.getByRole('button', { name: /Öppna din julklapp/ })); });
+    await vi.waitFor(() => expect(getTour().active).toBe(true));
+    expect(await getMeta('onboarded')).toBeUndefined();
+    expect(await getMeta('placement')).toBeUndefined();
   });
 
   it('opens, shows the greeting, skips the placement test and starts the tour', async () => {

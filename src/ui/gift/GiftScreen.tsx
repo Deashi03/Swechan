@@ -1,11 +1,12 @@
 /**
  * 1.19 (julklappen, B2 A): the first screen is a Christmas present. A wrapped parcel under falling snow; a tap
  * loosens the ribbon and lifts the lid, and the picture comes out with the greeting. "Öppna din julklapp" ends the
- * first start (no placement test, the product owner's decision) and starts the guided tour.
+ * first start (no placement test, the product owner's decision) and starts the guided tour. Shown on Christmas Eve
+ * only (config/gift.ts), or as a preview from the developer tools.
  */
 import { useEffect, useState } from 'react';
 import { fx } from '../../feedback/fx';
-import { giftConfig } from '../../config/gift';
+import { giftConfig, previewGift } from '../../config/gift';
 import { setMeta } from '../../storage/db';
 import { startTour } from '../../tour/tourState';
 import { navigate } from '../app/router';
@@ -48,7 +49,8 @@ function Parcel({ open }: { open: boolean }) {
   );
 }
 
-export function GiftScreen() {
+/** `preview`: opened from the developer tools – the progress, the onboarding and the placement are left alone. */
+export function GiftScreen({ preview = false }: { preview?: boolean }) {
   const [stage, setStage] = useState<'wrapped' | 'opening' | 'card'>('wrapped');
 
   // The animation is fetched while the parcel waits, so it plays at once when the lid comes off.
@@ -62,6 +64,12 @@ export function GiftScreen() {
   };
   const begin = async () => {
     fx.tap();
+    if (preview) {
+      previewGift(false);
+      await startTour();
+      navigate({ name: 'home' }, { replace: true });
+      return;
+    }
     await setMeta('placement', { takenAt: Date.now(), skipped: true, estimatedLevel: null, perLevel: {} });
     await setMeta('onboarded', true);
     await startTour();

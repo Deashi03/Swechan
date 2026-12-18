@@ -6,18 +6,25 @@
 import type { AvatarName } from '../ui/avatar/moments';
 
 export const giftConfig = {
-  /** The animation that comes out of the parcel: Jonathan gives Urara a present (eight drawings, 18 December). */
-  avatar: 'tillsammans-jul' as AvatarName,
+  /** The animation that comes out of the parcel: Jonathan gives Urara a present (built in the avatar thread, 18 December). */
+  avatar: 'tillsammans-julklapp' as AvatarName,
   greetingSv: 'God jul, Urara! Den här julklappen är en app jag har byggt till dig, så att du kan lära dig svenska lite varje dag.',
   greetingJa: 'メリークリスマス、ウララ！このプレゼントは、{毎日|まいにち}{少|すこ}しずつスウェーデン{語|ご}を{学|まな}べるように、あなたのために{作|つく}ったアプリです。',
   signature: 'Jonathan',
 };
 
 /**
- * B4 A: the greeting is shown at the first start only during the Christmas season, 1 December to 6 January
- * (Trettondedag jul). Outside it the ordinary welcome screen is shown, so nothing needs to be removed after Christmas.
+ * The product owner, 18 December: the greeting is shown at the first start only on Christmas Eve, 24 December in
+ * Swedish time (whatever the phone's time zone). Any other day the ordinary welcome screen is shown. In the developer
+ * tools, "Visa julhälsningen" shows it any day (`previewGift`), without touching the progress.
  */
-export function isGiftSeason(d: Date = new Date()): boolean {
-  const m = d.getMonth(), day = d.getDate();
-  return m === 11 || (m === 0 && day <= 6);
+export function isChristmasEve(d: Date = new Date()): boolean {
+  const parts = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Stockholm', month: 'numeric', day: 'numeric' }).formatToParts(d);
+  const get = (t: string) => Number(parts.find((p) => p.type === t)?.value);
+  return get('month') === 12 && get('day') === 24;
 }
+
+let preview = false;
+/** Developer tools: show the greeting once more, as a preview. */
+export const previewGift = (on: boolean) => { preview = on; };
+export const isGiftPreview = () => preview;

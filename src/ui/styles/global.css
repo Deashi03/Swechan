@@ -1025,7 +1025,7 @@ button.urara-profile-pic { padding: 0; cursor: pointer; font: inherit; }
 html.reduce-motion .tour-ring, html.reduce-motion .tour-bubble { animation: none; }
 
 /* 1.19 (julklappen): the Christmas greeting at the first start (ui/gift/GiftScreen.tsx). */
-.gift { position: relative; min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; padding: 24px 16px calc(24px + env(safe-area-inset-bottom)); text-align: center; overflow: hidden; background: linear-gradient(180deg, #1d2b52 0%, #2f4a7a 55%, #3f6fb5 100%); color: #fff; margin: calc(-1 * var(--sp-4)); }
+.gift { position: relative; min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; padding: calc(24px + env(safe-area-inset-top)) 16px calc(24px + env(safe-area-inset-bottom)); text-align: center; overflow: hidden; background: linear-gradient(180deg, #1d2b52 0%, #2f4a7a 55%, #3f6fb5 100%); color: #fff; margin: calc(-1 * var(--sp-4)); }
 .gift .muted { color: rgba(255, 255, 255, 0.78); }
 .gift-title { margin: 0; color: #fff; font-size: var(--fs-xl, 1.6rem); }
 .gift-top, .gift-card, .gift-open, .gift-hint { position: relative; z-index: 1; }

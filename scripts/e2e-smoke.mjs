@@ -313,7 +313,7 @@ try {
     const seen = [];
     for (let i = 0; i < 30; i++) {
       await p3.clock.runFor(1200);
-      const tour = p3.locator('.tour');
+      const tour = p3.locator('.tour[data-step]');
       if (!(await tour.count())) break;
       seen.push(await tour.getAttribute('data-step'));
       const next = p3.locator('.tour-bubble .btn:not(.ghost)');
