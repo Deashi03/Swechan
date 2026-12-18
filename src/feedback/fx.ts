@@ -5,6 +5,7 @@
  *  - uppläsning och tema är borttagna (Swechan har egen talmotor i src/audio/speech.ts),
  *  - "minska rörelse" följer Swechans tre lägen (system, minska, full) via klasserna på <html>.
  */
+import { noteStep } from './letters'
 import { milestoneLevel, streakTier } from './combo'
 
 export type FxSettings = { sound: boolean; haptics: boolean; audioLag: number }
@@ -635,6 +636,21 @@ export const fx = {
     tone(155, 0.13, 0.34, { type: 'triangle', gain: 0.3, slideTo: 123 })
     noise(0, 0.07, { from: 300, gain: 0.12, type: 'lowpass' })
     vibrate([40, 60, 40])
+  },
+  /** 1.18 (L6): a wrong typed answer, letter by letter: a marimba note for every right letter in a rising run, a
+   *  muted note for a wrong one, then a soft low note. Long answers get a faster run (see letters.ts). */
+  letters(marks: boolean[]) {
+    syncLog.sound()
+    const step = noteStep(marks.length)
+    let up = 0
+    marks.forEach((ok, i) => {
+      const t = i * step
+      if (ok) mallet(deg(up++ % 15), t, 0.18, 0.13)
+      else tone(196, t, 0.07, { type: 'triangle', gain: 0.16, slideTo: 160 })
+    })
+    const end = marks.length * step + 0.05
+    tone(185, end, 0.22, { type: 'triangle', gain: 0.22, slideTo: 150 })
+    vibrate([30, 40, 30])
   },
   /** 1.18 (L8): a wrong drag – a soft thud at 150 Hz, 60 ms. Not the wrong-answer melody. */
   nudge() {

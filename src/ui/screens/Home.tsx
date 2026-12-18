@@ -10,6 +10,9 @@
  * the learner comes back here with the next step on top. The stigar moved to Kurser; the gear and the chapter
  * pill are in Urara's menu.
  */
+import { useLiveQuery } from 'dexie-react-hooks';
+import { activeVacation, getVacation, isAway } from '../../daily/vacation';
+import { dateSv } from '../components/VacationSetting';
 import { useEffect, useState } from 'react';
 import { getContent } from '../../content/repository';
 import { now as clockNow } from '../../lib/clock';
@@ -145,7 +148,9 @@ export function Home() {
   const partLabel = learnPartLabel(recProgress);
   const [menuOpen, setMenuOpen] = useState(false);
   // 1.18 (L3): the day after a missed day that a freeze saved, a short sound of ice, once.
-  const frozeYesterday = !!today && streak?.history?.[addDays(today, -1)] === 'frozen';
+  const vacation = useLiveQuery(() => getVacation(), []);
+  const away = today ? activeVacation(vacation, today) : undefined;
+  const frozeYesterday = !!today && streak?.history?.[addDays(today, -1)] === 'frozen' && !isAway(vacation, addDays(today, -1));
   useEffect(() => {
     if (!frozeYesterday || !today) return;
     try { if (localStorage.getItem('swechan.freezeHeard') === today) return; } catch { return; }
@@ -204,6 +209,10 @@ export function Home() {
           <span className="pill streak" aria-label={`Streak: ${streak.current} ${streak.current === 1 ? 'dag' : 'dagar'}`}><Icon name="flame" size={16} />{streak.current}</span>
         )}
       </header>
+      {/* 1.18 (Q3): vacation mode is shown, with a way back. */}
+      {away && today && today >= away.from && (
+        <a className="home-away small" href={href({ name: 'settings' })}><Icon name="snow" size={14} /> Semesterläge till och med {dateSv(away.until)} · sviten står kvar</a>
+      )}
       {menuOpen && <UraraMenu chapter={chapter} onClose={() => setMenuOpen(false)} />}
 
       {streak && today && (

@@ -5,7 +5,7 @@
  */
 export type LearningEvent =
   | { type: 'answer_correct'; senseId: string; firstTry: boolean }
-  | { type: 'answer_incorrect'; senseId: string }
+  | { type: 'answer_incorrect'; senseId: string; /** 1.18 (L6): a typed answer, letter by letter (right/wrong). */ letters?: boolean[] }
   | { type: 'word_mastered'; senseId: string }
   | { type: 'review_completed' }
   | { type: 'module_step_completed'; moduleId: string; step: string }

@@ -6,6 +6,7 @@
  * starts so progress like "7/25" survives app restarts. Words learned today
  * are never part of today's mandatory review.
  */
+import { spreadAfterVacation } from './vacation';
 import { sessionConfig } from '../config/appConfig';
 import { getContent } from '../content/repository';
 import { emit } from '../feedback/events';
@@ -81,6 +82,8 @@ export async function ensureDailySession(at: Date = clockNow()): Promise<DailySe
   const existing = await db.dailySessions.get(today);
   if (existing) return existing;
   const settings = await getSettings();
+  // 1.18 (Q3): the first day back after a vacation spreads the words that fell due over a week.
+  await spreadAfterVacation(today, at.getTime());
   const sel = await planReview(at, today, settings.dailyReviewCount);
   const rec: DailySessionRecord = {
     date: today,

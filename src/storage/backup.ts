@@ -175,6 +175,24 @@ async function replaceAll(data: Backup['data'], restorePoint?: Backup['data']) {
   });
 }
 
+/** 1.18 (del 5, Ö10): what a backup holds, read without writing anything (the "provläge" before an import). */
+export type BackupPreview = { exportedAt: string; appVersion?: string; cards: number; modulesDone: number; savedWords: number; lists: number; streak: number; studyDays: number };
+export function previewBackup(text: string): { ok: true; preview: BackupPreview } | { ok: false; error: string } {
+  let parsed: unknown;
+  try { parsed = JSON.parse(text); } catch { return { ok: false, error: 'Filen är inte giltig JSON.' }; }
+  let migrated: unknown;
+  try { migrated = migrateBackup(structuredClone(parsed)); } catch (e) { return { ok: false, error: (e as Error).message }; }
+  const res = BackupSchema.safeParse(migrated);
+  if (!res.success) return { ok: false, error: 'Filen är inte en giltig Swechan-säkerhetskopia.' };
+  const d = res.data.data;
+  const streak = d.meta.find((m) => m.key === 'streak')?.value as { current?: number; totalCompletedDays?: number } | undefined;
+  return { ok: true, preview: {
+    exportedAt: res.data.exportedAt, appVersion: (res.data as { appVersion?: string }).appVersion,
+    cards: d.cards.length, modulesDone: d.moduleProgress.filter((m) => (m as { status?: string }).status === 'completed').length,
+    savedWords: d.savedWords.length, lists: d.wordLists?.length ?? 0, streak: streak?.current ?? 0, studyDays: streak?.totalCompletedDays ?? 0,
+  } };
+}
+
 export async function importBackup(text: string): Promise<ImportResult> {
   let parsed: unknown;
   try { parsed = JSON.parse(text); } catch { return { ok: false, error: 'Filen är inte giltig JSON.' }; }

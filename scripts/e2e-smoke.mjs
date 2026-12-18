@@ -540,6 +540,17 @@ try {
   const backup = JSON.parse(fs.readFileSync(file, 'utf8'));
   assert(backup.format === 'swechan-backup' && backup.backupVersion === 7 && Array.isArray(backup.data.rewards) && backup.data.wordLists?.length === 1 && backup.data.cards.length >= 15 && backup.data.dailySessions.length >= 3 && backup.data.textReviews.length >= 1, `export contains progress and the text review (cards ${backup.data.cards.length}, days ${backup.data.dailySessions.length}, text reviews ${backup.data.textReviews.length}; 1.10: a ten-word module, 11c: and a five-word module in Grundsvenska; 1.11: rewards)`);
 
+  // 1.18 del 5 (Ö10, Ö6): the backup is shown before anything is replaced, and the study data can be exported.
+  await page.locator('input[type="file"][accept*="json"]').setInputFiles(file);
+  const preview = page.getByRole('region', { name: 'Säkerhetskopians innehåll' });
+  assert(await visible(preview.getByText(`${backup.data.cards.length} ord i repetitionen`)), '1.18: the import shows what the backup holds first');
+  await shot('22b-backup-preview');
+  await preview.getByRole('button', { name: 'Avbryt' }).click();
+  const [sd] = await Promise.all([page.waitForEvent('download'), click(/Exportera studiedata/)]);
+  const study = JSON.parse(fs.readFileSync(await sd.path(), 'utf8'));
+  assert(study.format === 'swechan-studiedata-1' && study.answers > 0 && study.perWord.length > 0, `1.18: the study data has answers per word (${study.answers})`);
+  assert(await visible(page.getByText('Semesterläge').first()), '1.18: vacation mode is in Settings');
+
   // 0.4 phase F: the catalog menu ------------
   await toDay(day + 1);
   await page.goto(`${BASE}#/explore`);
