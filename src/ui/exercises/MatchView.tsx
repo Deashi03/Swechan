@@ -6,7 +6,7 @@
  */
 import { useRef, useState } from 'react';
 import { emit } from '../../feedback/events';
-import { fx } from '../../feedback/fx';
+import { fx, reduced } from '../../feedback/fx';
 import type { ExerciseResult, MatchExercise } from '../../learning/exercises/types';
 import { Ja } from '../components/Ja';
 import { FrameFoot } from '../session/SessionFrame';
@@ -23,6 +23,10 @@ export function MatchView({ ex, onDone }: { ex: MatchExercise; onDone: (r: Exerc
   const start = useRef<string | null>(null);
   const finished = done.size === ex.words.length;
   const doneRef = useRef(false);
+  // 1.18 (del 2, A5): a right pair glides together, becomes one card that sinks away, and the rest move up.
+  const chips = useRef(new Map<string, HTMLButtonElement | null>());
+  const [glide, setGlide] = useState<Record<string, { dx: number; dy: number }>>({});
+  const [gone, setGone] = useState<Set<string>>(new Set());
 
   const attempt = (wordId: string, meaningId: string) => {
     if (done.has(wordId)) return;
@@ -31,9 +35,15 @@ export function MatchView({ ex, onDone }: { ex: MatchExercise; onDone: (r: Exerc
       setDone(next);
       setSelected(null);
       fx.pop(next.size);
+      const a = chips.current.get(`w:${wordId}`)?.getBoundingClientRect(), b = chips.current.get(`m:${meaningId}`)?.getBoundingClientRect();
+      if (a && b && !reduced()) {
+        setGlide((g) => ({ ...g, [wordId]: { dx: b.left - a.left, dy: b.top - a.top } }));
+        setTimeout(() => setGone((x) => new Set(x).add(wordId)), 700);
+      }
       if (next.size === ex.words.length) emit({ type: 'answer_correct', senseId: ex.senseId, firstTry: misses.current === 0 });
     } else {
       misses.current++;
+      fx.nudge(); // 1.18 (L8): a soft thud, not the "wrong" melody – a wrong drag is not a mistake
       setShake(`${wordId}|${meaningId}`);
       setTimeout(() => setShake(null), 420);
       setSelected(null);
@@ -76,8 +86,9 @@ export function MatchView({ ex, onDone }: { ex: MatchExercise; onDone: (r: Exerc
                 key={w.senseId}
                 type="button"
                 lang="sv"
-                className={`match-chip word${isDone ? ' done' : ''}${selected === w.senseId ? ' selected' : ''}${shaking ? ' shake' : ''}`}
-                style={{ '--i': i } as React.CSSProperties}
+                ref={(el) => { chips.current.set(`w:${w.senseId}`, el); }}
+                className={`match-chip word${isDone ? ' done' : ''}${selected === w.senseId ? ' selected' : ''}${shaking ? ' shake' : ''}${glide[w.senseId] ? ' glide' : ''}${gone.has(w.senseId) ? ' gone' : ''}`}
+                style={{ '--i': i, ...(glide[w.senseId] ? { '--gx': `${glide[w.senseId]!.dx}px`, '--gy': `${glide[w.senseId]!.dy}px` } : {}) } as React.CSSProperties}
                 disabled={isDone}
                 aria-pressed={selected === w.senseId}
                 onPointerDown={() => { start.current = w.senseId; setSelected(w.senseId); }}
@@ -102,7 +113,8 @@ export function MatchView({ ex, onDone }: { ex: MatchExercise; onDone: (r: Exerc
                 key={m.senseId}
                 type="button"
                 data-meaning={m.senseId}
-                className={`match-chip meaning${isDone ? ' done' : ''}${shaking ? ' shake' : ''}`}
+                ref={(el) => { chips.current.set(`m:${m.senseId}`, el); }}
+                className={`match-chip meaning${isDone ? ' done' : ''}${shaking ? ' shake' : ''}${glide[m.senseId] ? ' glide-to' : ''}${gone.has(m.senseId) ? ' gone' : ''}`}
                 style={{ '--i': i } as React.CSSProperties}
                 disabled={isDone}
                 onClick={() => { if (selected) attempt(selected, m.senseId); }}

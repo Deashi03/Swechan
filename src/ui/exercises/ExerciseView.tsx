@@ -26,6 +26,7 @@ import { useSettings } from '../app/hooks';
 import { Ja, LangText } from '../components/Ja';
 import { fitWord } from '../components/fitWord';
 import { Icon } from '../components/Icon';
+import { useSlowPress } from '../components/SpeakButton';
 import { WordImage } from '../components/WordImage';
 import { EdgeDrawer, type DrawerItem } from '../session/EdgeDrawer';
 import { FrameFoot } from '../session/SessionFrame';
@@ -87,10 +88,10 @@ function ListenPrompt({ text, onReady }: { text: string; onReady: () => void }) 
   const s = useSettings();
   const [playing, setPlaying] = useState(false);
   const ready = useRef(false);
-  const play = () => {
+  const play = (rate = s.ttsRate) => {
     setPlaying(true);
     getSpeech().speak(text, {
-      rate: s.ttsRate,
+      rate,
       onEnd: () => {
         setPlaying(false);
         // The options appear a second after the reading, so that the learner listens first (japanska appen).
@@ -100,8 +101,9 @@ function ListenPrompt({ text, onReady }: { text: string; onReady: () => void }) 
   };
   // Started in the same task as the tap that showed the question (iPhone only speaks in response to a tap).
   useLayoutEffect(() => { play(); return () => getSpeech().stop(); }, []); // eslint-disable-line react-hooks/exhaustive-deps
+  const slow = useSlowPress(play, s.ttsRate);
   return (
-    <button type="button" className={`listen-btn${playing ? ' playing' : ''}`} onClick={play} aria-label="Lyssna igen">
+    <button type="button" className={`listen-btn${playing ? ' playing' : ''}`} {...slow} aria-label="Lyssna igen (håll inne för långsamt)">
       <Icon name="speaker" size={40} />
       <span>{playing ? 'Lyssna …' : 'Lyssna igen'}</span>
     </button>
@@ -202,7 +204,8 @@ function ChoiceView({ ex, onDone, onUndo }: ViewProps<ChoiceExercise>) {
           {ex.options.map((o, i) => {
             const cls = (state !== 'answering' && i === ex.correctIndex) ? 'correct' : wrong.includes(i) ? 'wrong' : state !== 'answering' ? 'dim' : '';
             const answered = state !== 'answering' || wrong.includes(i);
-            const key = <span className="opt-key" aria-hidden>{cls === 'correct' ? <Icon name="check" size={13} /> : i + 1}</span>;
+            // 1.18 (del 2, A4): the check is drawn in the right option.
+            const key = <span className="opt-key" aria-hidden>{cls === 'correct' ? <svg className="draw-check" viewBox="0 0 24 24" width={14} height={14}><path d="M5 12.5l4.5 4.5L19 7.5" pathLength={1} /></svg> : i + 1}</span>;
             return o.image ? (
               <button key={i} ref={(el) => { optRefs.current[i] = el; }} className={`option image-option ${cls}`} style={{ '--i': i } as React.CSSProperties} onClick={() => choose(i)} disabled={answered} aria-label={answered ? o.label : `Bild ${i + 1}`}>
                 <WordImage senseId={o.image} size={140} label={answered ? o.label : `Bild ${i + 1}`} />

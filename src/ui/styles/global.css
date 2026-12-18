@@ -951,3 +951,13 @@ html.dark .wotd-face, .dark .wotd-face { border-color: transparent; }
 .stig-bar .system-bars.three .system-bar { padding: 7px 9px; gap: 3px; }
 .stig-bar .system-bar .xsmall { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .stig-bar .system-bar .progress { height: 5px; }
+/* 1.18 (del 2, U9): one dot per word in the module's session, and "Ord 3 av 10". */
+.frame-dots { flex: 1; display: grid; justify-items: center; gap: 2px; min-width: 0; }
+.frame-dots-row { display: flex; gap: 5px; flex-wrap: nowrap; }
+.frame-dots-row i { width: 10px; height: 10px; border-radius: 50%; background: var(--c-surface-2); border: 1.5px solid var(--c-border); transition: background 0.3s, border-color 0.3s, transform 0.3s var(--spring, ease-out); }
+.frame-dots-row i.on { background: var(--c-success); border-color: var(--c-success); transform: scale(1.08); }
+.frame-dots-row i.now { border-color: var(--c-primary); background: var(--c-primary-tint, #e8efff); }
+.frame-dots-label { font-size: 11px; font-weight: 700; color: var(--c-text-muted); line-height: 1; }
+/* 1.18 (del 2, R9) */
+.record-lines { display: grid; gap: 6px; margin-top: var(--sp-2); }
+.record-line { display: flex; align-items: center; justify-content: center; gap: 6px; color: var(--c-streak, #e07a00); font-size: var(--fs-sm); animation: fx-rise 0.4s ease-out both; }

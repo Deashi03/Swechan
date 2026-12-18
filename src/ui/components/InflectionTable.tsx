@@ -5,7 +5,8 @@
  * Every form can be tapped to hear it. The general notes are still there behind "Om böjningen", for
  * whoever wants them, but never shown by themselves.
  */
-import type { CSSProperties, ReactNode } from 'react';
+import { useEffect, useRef, type CSSProperties, type ReactNode } from 'react';
+import { fx, reduced } from '../../feedback/fx';
 import { getSpeech } from '../../audio/speech';
 import { getContent } from '../../content/repository';
 import { inflectionForms, type FormInfo } from '../../content/morphology';
@@ -45,6 +46,19 @@ function Cell({ f, base, say }: { f: FormInfo | undefined; base: string; say?: s
 }
 
 export function InflectionTable({ inflection, senseId, notes = true }: { inflection: Inflection; senseId?: string; notes?: boolean }) {
+  // 1.18 (del 2, A6 + L7): the stems stand still and the endings glide into place in colour, one box at a time,
+  // each with a wooden click a step higher. Once per table shown; under reduced motion they are simply there.
+  const root = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const ends = [...(root.current?.querySelectorAll<HTMLElement>('.infl-end') ?? [])];
+    if (!ends.length || reduced()) return;
+    const timers = ends.map((el, i) => {
+      el.style.setProperty('--n', String(i));
+      el.classList.add('glide-in');
+      return setTimeout(() => fx.click(i * 2), 250 + i * 180 + 200);
+    });
+    return () => timers.forEach(clearTimeout);
+  }, [senseId]);
   const forms = inflectionForms(inflection);
   if (forms.length < 2 && inflection.kind !== 'adjective') return null;
   const by = (k: string) => forms.find((f) => f.key === k);
@@ -102,7 +116,7 @@ export function InflectionTable({ inflection, senseId, notes = true }: { inflect
     );
   }
   return (
-    <div className="infl-view stack-sm">
+    <div className="infl-view stack-sm" ref={root}>
       {body}
       {variants.length > 0 && <div className="xsmall muted" lang="sv">Även: {variants.join(', ')}</div>}
       {grammar.length > 0 && (

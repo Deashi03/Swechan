@@ -88,6 +88,16 @@ function LearnSessionInner({ state: initial, poolSenseIds, onSave, onExit: exitN
   const canListen = !!voice && !noListen;
   const item = state.plan[state.index];
   const prog = sessionProgress(state);
+  // 1.18 (del 2, U9): the words of the session in order; a word is done when its last step is behind.
+  const words = useMemo(() => {
+    const own = new Set(state.plan.filter((it) => it.kind === 'intro' || (it.kind === 'exercise' && it.probe)).map((it) => it.senseId));
+    const last = new Map<string, number>();
+    state.plan.forEach((it, i) => { if (own.has(it.senseId)) last.set(it.senseId, i); });
+    const ids = [...own];
+    const done = ids.map((id) => last.get(id)! < state.index);
+    const cur = item ? ids.indexOf(item.senseId) : -1;
+    return { done, current: cur >= 0 ? cur + 1 : Math.min(ids.length, done.filter(Boolean).length + 1) };
+  }, [state.plan, state.index, item]);
 
   const genFor = (it: typeof item, index: number) => {
     if (!it || it.kind !== 'exercise') return null;
@@ -182,6 +192,7 @@ function LearnSessionInner({ state: initial, poolSenseIds, onSave, onExit: exitN
         onExit={onExit}
         progress={prog.value}
         notches={prog.notches}
+        words={words}
         stepKey={state.index}
         listening={!!voice}
         devItems={[{ label: 'Hoppa över steget (utvecklare)', onSelect: () => { const fin = finishAllForDev(state); setState(fin); void saves.push(() => onSave(fin)); } }]}

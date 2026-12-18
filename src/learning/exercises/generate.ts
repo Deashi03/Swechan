@@ -613,6 +613,58 @@ export function genArticleChoice(ref: SenseRef, ctx: GenContext): ChoiceExercise
 }
 
 /**
+ * 1.18 (del 2, P6): which preposition goes with the word. Taken from the word's own examples: a noun with the
+ * preposition right in front of it ("Det ligger leksaker på golvet"), a verb with the preposition right after it
+ * ("Jag tänker på dig"). The other options are the prepositions most often mixed up with it.
+ */
+const PREPS = ['på', 'i', 'vid', 'till', 'av', 'om', 'med', 'för', 'från', 'hos'] as const;
+const PREP_CONFUSED: Record<string, string[]> = {
+  på: ['i', 'vid', 'till'], i: ['på', 'vid', 'till'], vid: ['på', 'i', 'hos'], till: ['på', 'i', 'för'],
+  av: ['från', 'med', 'om'], om: ['på', 'för', 'av'], med: ['av', 'hos', 'för'], för: ['till', 'om', 'åt'],
+  från: ['av', 'till', 'ur'], hos: ['vid', 'på', 'med'],
+};
+/** Only a preposition the dictionary itself ties to the word (a collocation or the usage note), so that the
+ *  question tests a fixed expression ("på golvet") and not one of several prepositions that would all fit. */
+function fixedWith(ref: SenseRef, prep: string): boolean {
+  const stem = ref.entry.lemma.toLowerCase().slice(0, Math.max(3, Math.min(5, ref.entry.lemma.length - 1)));
+  const has = (t: string | undefined) => !!t && t.toLowerCase().split(/[\s,.;:()–]+/).includes(prep) && t.toLowerCase().includes(stem);
+  return (ref.sense.collocations ?? []).some(has) || has(ref.sense.usageNote?.sv);
+}
+export function prepositionFrame(ref: SenseRef): { ex: { sv: string; ja: string }; at: number; prep: string } | null {
+  if (ref.entry.lemma.includes(' ')) return null;
+  const verb = ref.entry.pos === 'verb';
+  if (!verb && ref.entry.pos !== 'noun') return null;
+  for (const ex of ref.sense.examples) {
+    const hit = findFormInSentence(ex.sv, ref.entry);
+    if (!hit) continue;
+    const words = tokenize(ex.sv).filter((t) => t.isWord);
+    const i = words.findIndex((t) => t.start === hit.start);
+    const p = verb ? words[i + 1] : words[i - 1];
+    if (!p || (verb && p.start < hit.end)) continue;
+    const prep = ex.sv.slice(p.start, p.end);
+    if (!(PREPS as readonly string[]).includes(prep) || !fixedWith(ref, prep)) continue;
+    return { ex, at: p.start, prep };
+  }
+  return null;
+}
+export function genPrepositionChoice(ref: SenseRef, ctx: GenContext): ChoiceExercise | null {
+  const f = prepositionFrame(ref);
+  if (!f) return null;
+  const rng = createRng(ctx.seed + 29);
+  const wrong = (PREP_CONFUSED[f.prep] ?? []).slice(0, 2).map((w) => ({ senseId: null, label: w, lang: 'sv' as const }));
+  const { options, correctIndex } = assemble({ senseId: ref.sense.id, label: f.prep, lang: 'sv' }, wrong, rng);
+  return {
+    type: 'preposition_choice', senseId: ref.sense.id, dimension: 'meaning', pos: ref.entry.pos,
+    prompt: `${f.ex.sv.slice(0, f.at)}＿＿＿${f.ex.sv.slice(f.at + f.prep.length)}`, promptLang: 'sv',
+    instructionSv: 'Vilken preposition passar?', instructionJa: '{合|あ}う{前置詞|ぜんちし}はどれですか。',
+    options, correctIndex,
+    hint: { text: f.ex.ja, lang: 'ja' },
+    explanation: { text: f.ex.sv, lang: 'sv' },
+    note: { text: f.ex.ja, lang: 'ja' },
+  };
+}
+
+/**
  * 1.5 (P7): "Träna paret" – three sentences where the learner chooses between two words they mix up. Each
  * sentence is an example of one of the two; the other is offered in the same form where it has one.
  */
@@ -665,6 +717,7 @@ const GENERATORS: Record<ExerciseType, (ref: SenseRef, ctx: GenContext) => Exerc
   dictation: genDictation,
   sentence_write: genSentenceWrite,
   article_choice: genArticleChoice,
+  preposition_choice: genPrepositionChoice,
 };
 
 const FALLBACK: ExerciseType[] = ['reverse_choice', 'meaning_choice'];

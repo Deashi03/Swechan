@@ -76,6 +76,8 @@ export type FrameProps = {
   progress: number;
   /** Tunna skåror i fältet (t.ex. delarna i modulens steg 1), som andelar 0–1. */
   notches?: number[];
+  /** 1.18 (del 2, U9): one dot per word, filled when the word is done, and "Ord 3 av 10". */
+  words?: { done: boolean[]; current: number };
   /** Changes when a new question is shown: the middle scrolls back to the top. */
   stepKey?: string | number;
   /** Developer-only extra entries in the menu. */
@@ -89,7 +91,7 @@ export type FrameProps = {
   children: ReactNode;
 };
 
-export function SessionFrame({ onExit, exitLabel = 'Pausa och gå tillbaka', progress, notches, stepKey, devItems, listening, notice, menu: withMenu = true, children }: FrameProps) {
+export function SessionFrame({ onExit, exitLabel = 'Pausa och gå tillbaka', progress, notches, words, stepKey, devItems, listening, notice, menu: withMenu = true, children }: FrameProps) {
   const root = useRef<HTMLDivElement>(null);
   const body = useRef<HTMLDivElement>(null);
   const [foot, setFoot] = useState<HTMLElement | null>(null);
@@ -129,12 +131,19 @@ export function SessionFrame({ onExit, exitLabel = 'Pausa och gå tillbaka', pro
         <div className="frame" ref={root}>
           <header className="frame-top">
             <button className="icon-btn" onClick={onExit} aria-label={exitLabel}><Icon name="close" /></button>
+            {words && words.done.length > 1 && words.done.length <= 20 ? (
+              <div className="frame-dots" role="progressbar" aria-label="Framsteg i passet" aria-valuemin={0} aria-valuemax={words.done.length} aria-valuenow={words.done.filter(Boolean).length} aria-valuetext={`Ord ${words.current} av ${words.done.length}`}>
+                <span className="frame-dots-row">{words.done.map((d, i) => <i key={i} className={`${d ? 'on' : ''}${i + 1 === words.current && !d ? ' now' : ''}`} />)}</span>
+                <span className="frame-dots-label">Ord {words.current} av {words.done.length}</span>
+              </div>
+            ) : (
             <div className="frame-progress" role="progressbar" aria-label="Framsteg i passet" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(pct)}>
               <div className="frame-progress-fill" style={{ transform: `scaleX(${pct / 100})` }}>
                 {tally.combo > 0 && <i className="shine" key={tally.combo} />}
               </div>
               {notches?.map((n, i) => <i key={i} className="frame-notch" style={{ left: `${n * 100}%` }} aria-hidden />)}
             </div>
+            )}
             {withMenu ? <button className="icon-btn" onClick={() => { fx.tap(); setMenu(true); }} aria-label="Meny" aria-haspopup="dialog"><Icon name="menu" /></button> : <span className="icon-btn-space" />}
             <div className="frame-combo" aria-live="polite">
               {tally.combo >= 2 && <span className="combo" key={tally.combo}><Icon name="flame" size={14} /> {tally.combo} i rad</span>}

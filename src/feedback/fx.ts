@@ -636,6 +636,17 @@ export const fx = {
     noise(0, 0.07, { from: 300, gain: 0.12, type: 'lowpass' })
     vibrate([40, 60, 40])
   },
+  /** 1.18 (L8): a wrong drag – a soft thud at 150 Hz, 60 ms. Not the wrong-answer melody. */
+  nudge() {
+    syncLog.sound()
+    tone(150, 0, 0.06, { type: 'sine', gain: 0.32, slideTo: 130 })
+    vibrate(10)
+  },
+  /** 1.18 (L7): a wooden click at 800 Hz, a step higher for each box (`i`). */
+  click(i = 0) {
+    tone(800 * Math.pow(2, i / 12), 0, 0.04, { type: 'triangle', gain: 0.22 })
+    noise(0, 0.02, { from: 2000, gain: 0.05 })
+  },
   /** Ett par hamnar rätt i dra-övningen. */
   pop(i = 0) {
     syncLog.sound()
