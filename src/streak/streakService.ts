@@ -3,6 +3,7 @@ import { emit } from '../feedback/events';
 import type { StudyDate } from '../lib/date';
 import { getMeta, setMeta } from '../storage/db';
 import type { StreakState } from '../storage/types';
+import { getVacation, isAway } from '../daily/vacation';
 import { initialStreak, recordCompletion, settleStreak, type StreakEvent } from './streak';
 
 function publish(events: StreakEvent[]) {
@@ -17,7 +18,8 @@ function publish(events: StreakEvent[]) {
 export async function loadStreak(today: StudyDate): Promise<StreakState> {
   if (!(await getMeta<string>('installDate'))) await setMeta('installDate', today);
   const stored = (await getMeta<StreakState>('streak')) ?? initialStreak(today, streakConfig);
-  const { state, events } = settleStreak(stored, today);
+  const vacation = await getVacation();
+  const { state, events } = settleStreak(stored, today, vacation ? (d) => isAway(vacation, d) : undefined);
   if (state !== stored || !(await getMeta('streak'))) await setMeta('streak', state);
   publish(events);
   return state;

@@ -240,7 +240,7 @@ describe('U5 / 1.4.4 point 4: tabs', () => {
   it('has four tabs in the glide order (1.17: Statistik is in Urara\'s menu), and sub-pages belong to their tab', () => {
     expect(TABS.map((t) => t.label)).toEqual(['Hem', 'Kurser', 'Repetition', 'Ordbok']);
     expect(tabIndexOf({ name: 'module', id: 'm.x' })).toBe(1);
-    expect(tabIndexOf({ name: 'stats' })).toBe(0);
+    expect(tabIndexOf({ name: 'stats' })).toBe(-1); // 1.18 (U4): no tab is marked on Statistik
     expect(tabIndexOf({ name: 'settings' })).toBe(0);
     expect(tabIndexOf({ name: 'reviewSession', mode: 'daily' })).toBe(-1);
   });

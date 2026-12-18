@@ -4,6 +4,8 @@
  * the goal of 90 %), what is coming (the forecast for seven days), the study days (calendar and answers per day)
  * and how far the words have come (the knowledge staircase).
  */
+import { shareWeekCard } from '../stats/weekCard';
+import { toast } from '../components/Toast';
 import { PageHeader } from '../components/PageHeader';
 import { PageSkeleton } from '../components/Skeleton';
 import { useLiveQuery } from 'dexie-react-hooks';
@@ -43,7 +45,7 @@ export function StatsScreen() {
     const [stats, forecast, installDate] = await Promise.all([computeStats(), computeForecast(day), getMeta<string>('installDate')]);
     return { day, stats, forecast, installDate: installDate ?? today };
   }, [today, ready]);
-  if (!data || !today) return <div className="stack"><h1>Statistik</h1><PageSkeleton /></div>;
+  if (!data || !today) return <div className="stack"><PageHeader title="Statistik" onBack={() => goBack({ name: 'home' })} backLabel="Hem" /><PageSkeleton /></div>;
   const { day, stats, forecast } = data;
   const left = day.noReviewMaterial ? 0 : Math.max(0, day.reviewPlan.length - day.reviewIndex);
   const done = day.reviewIndex;
@@ -52,8 +54,9 @@ export function StatsScreen() {
   return (
     <div className="stack">
       {/* 1.17 (del 2, D2): Statistik opens from Urara's menu on the home screen. */}
+      {/* 1.18 (del 5, U4): one title. The heading is for screen readers, the header shows it. */}
       <PageHeader title="Statistik" onBack={() => goBack({ name: 'home' })} backLabel="Hem" />
-      <h1>Statistik</h1>
+      <h1 className="sr-only">Statistik</h1>
 
       {empty && (
         <section className="card empty-state">
@@ -65,6 +68,8 @@ export function StatsScreen() {
           </div>
         </section>
       )}
+      {/* U4: until there is something to show, the welcome card stands alone. */}
+      {!empty && <>
 
       <section className="card stack-sm" aria-label="I dag">
         <div className="row between">
@@ -72,7 +77,7 @@ export function StatsScreen() {
           {day.completedAt && <span className="chip done"><Icon name="check" size={14} /> Dagen klar</span>}
         </div>
         <div className="meter" role="img" aria-label={`${done} av ${done + left} repeterade i dag`}>
-          <span style={{ width: `${done + left ? (done / (done + left)) * 100 : 100}%` }} />
+          <span style={{ width: `${done + left ? (done / (done + left)) * 100 : 0}%` }} />
         </div>
         <span className="xsmall muted">{done} repeterade hittills i dag{left === 0 && !day.noReviewMaterial ? ', allt klart' : ''}.</span>
       </section>
@@ -106,6 +111,11 @@ export function StatsScreen() {
       </section>
 
       <Retention rows={stats.retention} />
+      {/* 1.18 (del 5, Ö4): the week as a picture, for the share sheet. */}
+      <button className="btn secondary block" onClick={async () => { const r = await shareWeekCard(today); if (r === 'saved') toast('Bilden är sparad'); else if (r === 'failed') toast('Bilden kunde inte göras'); }}>
+        <Icon name="share" size={18} /> Dela veckan som bild
+      </button>
+      </>}
     </div>
   );
 }

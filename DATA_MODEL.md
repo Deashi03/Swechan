@@ -101,6 +101,7 @@ Alla är valfria, saknas de används standardvärdet, och de följer med säkerh
 - `excludedWords` (`{ senseId, at, card? }[]`): ord som inte studeras. `card` är det borttagna repetitionskortet, så att Ångra ger tillbaka schema och historik.
 - `errorReports` (`{ senseId, kind, note?, at }[]`): "Rapportera fel".
 - `recentLookups` (`string[]`, post-id, högst 10, nyast först): senaste uppslag i ordboken.
+- 1.18: `records` (personliga rekord efter repetitionen), `wordNotes` (`{ senseId: { text, at } }`, egna anteckningar), `chapterTests` (`{ kapitel: { at, right, total, skills } }`, bästa kapitelprovet), `quickBest` (rekord i snabbrundan), `bonusWeek` (måndagen i veckan då bonusfrågan besvarades), `vacation` (`{ from, until, setAt, spread? }`, semesterläget; `spread` när orden har spridits), `reportsRemindedAt` (`{ at, count }`, senaste påminnelsen om felrapporterna). Inställningarna får `textSv`, `textJa` och `textRuby` (0,9–1,3, standard 1).
 - `wordPractice` (1.17 del 3): en påbörjad "Öva på valda ord": alla valda `senseIds`, `listId`, `phase` (`learn | review`), de nya orden i omgången `learnIds` med inlärningspasset `learn`, repetitionens `reviewIds`, `freshIds` (inlärda i omgången: övas utan att schemat ändras), `index`, `retries`, `rIndex`. Tas bort när omgången är klar.
 
 ### Studiedag

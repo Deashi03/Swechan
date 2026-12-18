@@ -31,7 +31,7 @@ export function nextTally(t: Tally, e: LearningEvent, toastId: number): Tally {
 
 let toastId = 0;
 function onEvent(e: LearningEvent) {
-  if (e.type === 'answer_incorrect') { fx.wrong(); set(nextTally(tally, e, toastId)); return; }
+  if (e.type === 'answer_incorrect') { if (e.letters?.length && e.letters.some(Boolean)) fx.letters(e.letters); else fx.wrong(); set(nextTally(tally, e, toastId)); return; }
   if (e.type !== 'answer_correct') return;
   const next = nextTally(tally, e, ++toastId);
   fx.correct(e.firstTry ? next.combo : 1);

@@ -5,7 +5,9 @@
  * header). Del 3 adds Mina listor, the word lists saved from the dictionary.
  */
 import { useLiveQuery } from 'dexie-react-hooks';
-import { getDb } from '../../storage/db';
+import { getDb, getMeta } from '../../storage/db';
+import { saveBackupFile } from '../../storage/backup';
+import { toast } from '../components/Toast';
 import { href, navigate, type Route } from '../app/router';
 import { Avatar } from '../avatar/Avatar';
 import { SideDrawer } from '../components/SideDrawer';
@@ -17,6 +19,23 @@ import { getContent } from '../../content/repository';
 import { wordOfTheDay } from '../../daily/wordOfTheDay';
 import { getSpeech } from '../../audio/speech';
 import { fx } from '../../feedback/fx';
+
+/** 1.18 (Q4): the backup with one tap – how old the last copy is, and "Spara nu" straight to the share sheet. */
+export function backupAgeSv(last: number | undefined, now = Date.now()): string {
+  if (!last) return 'Ingen kopia sparad än';
+  const days = Math.floor((now - last) / 86_400_000);
+  return `Senaste kopia: ${days <= 0 ? 'i dag' : days === 1 ? 'i går' : `för ${days} dagar sedan`}`;
+}
+function BackupRow() {
+  const last = useLiveQuery(() => getMeta<number>('lastBackupAt'), []);
+  const [busy, setBusy] = useState(false);
+  return (
+    <button type="button" className="card row backup-row" disabled={busy} onClick={async () => { setBusy(true); try { if (await saveBackupFile()) toast('Säkerhetskopian är sparad'); } finally { setBusy(false); } }}>
+      <span className="icon-circle" aria-hidden><Icon name="share" size={18} /></span>
+      <span className="grow" style={{ textAlign: 'left' }}><strong>Säkerhetskopia</strong><br /><span className="xsmall muted">{backupAgeSv(last)} · Spara nu</span></span>
+    </button>
+  );
+}
 
 /** 1.18 (R10): a hidden thing – five quick taps on Urara and she says a Swedish sentence with today's word. */
 function UraraSays() {
@@ -69,6 +88,7 @@ export function UraraMenu({ chapter, onClose }: { chapter: { chapter: number; do
             <Ja text="{今日|きょう}も{一緒|いっしょ}にがんばろう！" className="small muted" />
           </span>
         </div>
+        <BackupRow />
         <ul className="list card" style={{ padding: '0 12px' }} aria-label="Uraras meny">
           {rows.map((r) => (
             <li key={r.title}>
