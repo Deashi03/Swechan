@@ -6,7 +6,8 @@
  */
 import { PageSkeleton } from '../components/Skeleton';
 import { useLiveQuery } from 'dexie-react-hooks';
-import { startTransition, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { flushSync } from 'react-dom';
 import type { SystemId, TrackPath } from '../../content/tracks';
 import { getContent } from '../../content/repository';
 import { getDb } from '../../storage/db';
@@ -244,7 +245,6 @@ function UniversityPages({ path, done, paths, page, setPage, newWordsOf, recId, 
 }) {
   const box = useRef<HTMLDivElement>(null);
   const drag = useRef<{ x: number; y: number; t: number; dx: number; on: boolean } | null>(null);
-  const enter = useRef<number>(0);
   const clipOff = useRef<number | undefined>(undefined);
   const settings = useSettings();
   const repo = getContent();
@@ -271,6 +271,7 @@ function UniversityPages({ path, done, paths, page, setPage, newWordsOf, recId, 
         for (const k of ['position', 'top', 'bottom', 'left', 'width', 'overflow', 'zIndex', 'transform', 'transition', 'opacity'] as const) w.style[k] = '';
         frame.style.minHeight = '';
         if (box.current) { box.current.style.position = ''; box.current.style.top = ''; }
+        if (peeks.current) { peeks.current.style.transform = ''; peeks.current.style.transition = ''; }
         unwindow.current = null;
       };
     }
@@ -299,18 +300,17 @@ function UniversityPages({ path, done, paths, page, setPage, newWordsOf, recId, 
     const dir = to > page ? 1 : -1;
     if (reducedMotion()) { set(0); setPage(to); return; }
     set(-dir * w, 200);
-    enter.current = dir;
-    setTimeout(() => startTransition(() => setPage(to)), 200);
+    // 1.18.4: when the neighbour's preview has slid in, the screen-sized window is put away first and the new page
+    // is then built at once, in the same task, in its ordinary place on the page. No frame in between is drawn,
+    // so the preview is replaced by the real page – never by an empty page or the wrong preview – and the new
+    // stig scrolls to Urara on the real page, not inside the window.
+    setTimeout(() => {
+      clearTimeout(clipOff.current);
+      unwindow.current?.();
+      flushSync(() => { setPeeking(false); setPage(to); });
+      window.dispatchEvent(new Event('scroll'));
+    }, 200);
   };
-  // The new page comes in from the side it was swiped from.
-  useLayoutEffect(() => {
-    const dir = enter.current;
-    enter.current = 0;
-    const el = box.current;
-    if (!dir || !el) return;
-    // The neighbour's peek has already slid in, so the real page takes its place at rest.
-    set(0);
-  }, [page]);
   const onDown = (e: React.PointerEvent) => { if (e.pointerType === 'mouse' && e.button !== 0) return; drag.current = { x: e.clientX, y: e.clientY, t: performance.now(), dx: 0, on: false }; };
   const onMove = (e: React.PointerEvent) => {
     const d = drag.current;
