@@ -20,7 +20,8 @@ export interface SpeechService {
   isAvailable(): Promise<boolean>;
   speak(text: string, opts?: SpeakOptions): void;
   /** Read `texts` one after another with `gapMs` between them. */
-  speakAll(texts: string[], opts?: SpeakOptions & { gapMs?: number }): void;
+  /** 1.18 (P9): `onItem(i)` when text i starts to be heard (read-along). */
+  speakAll(texts: string[], opts?: SpeakOptions & { gapMs?: number; onItem?: (i: number) => void }): void;
   stop(): void;
   readonly voiceName: string | null;
   /** 1.5.1: for Ljuddiagnos in the developer tools. */
@@ -121,7 +122,7 @@ class BrowserSpeech implements SpeechService {
     this.speakAll([text], { ...opts, gapMs: 0 });
   }
 
-  speakAll(texts: string[], opts: SpeakOptions & { gapMs?: number } = {}) {
+  speakAll(texts: string[], opts: SpeakOptions & { gapMs?: number; onItem?: (i: number) => void } = {}) {
     const queue = texts.filter((t) => t && t.trim());
     const run = ++this.run;
     if (!this.voice) this.pick();
@@ -161,11 +162,12 @@ class BrowserSpeech implements SpeechService {
           if (run === this.run || (why !== 'interrupted' && why !== 'canceled')) audioLog.add(`uppläsning fel: ${why} (${where()})`);
           if (this.current === u) after();
         };
-        u.onstart = () => { started = true; this.started++; };
+        u.onstart = () => { started = true; this.started++; if (this.current === u) opts.onItem?.(i); };
         this.current = u;
         this.spoken++;
         if (synth.paused) synth.resume();
         synth.speak(u);
+        if (!watchable) opts.onItem?.(i);
         // 1.18 (B5): an utterance that never starts is tried once more, and every one that is lost is logged.
         clearTimeout(watch);
         if (watchable) watch = setTimeout(() => {

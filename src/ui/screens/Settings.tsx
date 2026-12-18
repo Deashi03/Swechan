@@ -1,3 +1,4 @@
+import { Ja } from '../components/Ja';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useEffect, useRef, useState } from 'react';
 import { getSpeech } from '../../audio/speech';
@@ -202,6 +203,10 @@ export function SettingsScreen() {
           <span>Utseende</span>
           <Segmented label="Utseende" value={s.theme} onChange={(v) => updateSettings({ theme: v })} options={[{ value: 'system', label: 'System' }, { value: 'light', label: 'Ljust' }, { value: 'dark', label: 'Mörkt' }]} />
         </div>
+        <SettingSlider label={<>Svensk text: {Math.round(s.textSv * 100)} %</>} min={0.9} max={1.3} step={0.05} value={s.textSv} onChange={(v) => updateSettings({ textSv: v })} ariaLabel="Storlek på svensk text" />
+        <SettingSlider label={<>Japansk text: {Math.round(s.textJa * 100)} %</>} min={0.9} max={1.3} step={0.05} value={s.textJa} onChange={(v) => updateSettings({ textJa: v })} ariaLabel="Storlek på japansk text" />
+        {s.furigana && <SettingSlider label={<>Furigana: {Math.round(s.textRuby * 100)} %</>} min={0.9} max={1.3} step={0.05} value={s.textRuby} onChange={(v) => updateSettings({ textRuby: v })} ariaLabel="Storlek på furigana" />}
+        <p className="xsmall muted" style={{ margin: 0 }}>Exempel: <span lang="sv">Jag dricker kaffe.</span> <Ja text="{私|わたし}はコーヒーを{飲|の}みます。" className="ja-gloss" /></p>
         <SettingSwitch label="Visa furigana" checked={s.furigana} onChange={(v) => updateSettings({ furigana: v })} />
         <div className="setting">
           <span>Animationer</span>

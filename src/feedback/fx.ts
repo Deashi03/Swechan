@@ -647,6 +647,15 @@ export const fx = {
     tone(800 * Math.pow(2, i / 12), 0, 0.04, { type: 'triangle', gain: 0.22 })
     noise(0, 0.02, { from: 2000, gain: 0.05 })
   },
+  /** 1.18 (L10): a word is saved – a soft lift of two notes and a small glitter, like slipping a card into a pocket. */
+  save() {
+    syncLog.sound()
+    noise(0, 0.08, { from: 1200, to: 3200, q: 0.9, gain: 0.03 })
+    mallet(note(4), 0.02, 0.3, 0.16)
+    mallet(note(11), 0.1, 0.45, 0.16)
+    sparkle(note(23), 0.16, 2, 0.035)
+    vibrate(8)
+  },
   /** Ett par hamnar rätt i dra-övningen. */
   pop(i = 0) {
     syncLog.sound()

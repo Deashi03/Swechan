@@ -28,6 +28,9 @@ import { SvText } from '../components/SvText';
 import { PhotoCredit, WordImage } from '../components/WordImage';
 import { imageFor } from '../../content/images';
 import { toggleSelected, useSelection } from './selection';
+import { fx } from '../../feedback/fx';
+import { getWordNote, NOTE_MAX, setWordNote } from '../../learning/wordNotes';
+import { SelfRecord } from '../components/SelfRecord';
 
 const LEVEL_SV = { introduced: 'Introducerat', understood: 'Förstått', active: 'Aktivt behärskat', consolidated: 'Långsiktigt befäst' } as const;
 const REGISTER_SV: Record<string, string> = { informal: 'vardagligt', formal: 'formellt', technical: 'fackspråk', historical: 'historiskt', literary: 'litterärt' };
@@ -35,16 +38,18 @@ const REL_SV: Record<string, string> = { synonym: 'synonym', near: 'närliggande
 
 function SenseStatus({ senseId, word }: { senseId: string; word: string }) {
   const [reporting, setReporting] = useState(false);
+  const [noting, setNoting] = useState(false);
   const sel = useSelection();
   const data = useLiveQuery(async () => {
     const db = getDb();
-    const [cards, events, saved, excluded] = await Promise.all([
+    const [cards, events, saved, excluded, note] = await Promise.all([
       db.cards.where('senseId').equals(senseId).toArray(),
       db.reviewEvents.where('senseId').equals(senseId).toArray(),
       db.savedWords.get(senseId),
       getExcluded(),
+      getWordNote(senseId),
     ]);
-    return { level: knowledgeLevel(cards, events), inPool: cards.length > 0, saved, excluded: excluded.some((w) => w.senseId === senseId), card: cards[0], timeZone: (await getSettings()).timeZone };
+    return { note, level: knowledgeLevel(cards, events), inPool: cards.length > 0, saved, excluded: excluded.some((w) => w.senseId === senseId), card: cards[0], timeZone: (await getSettings()).timeZone };
   }, [senseId]);
   if (!data) return null;
   // 1.17 (del 3): while words are chosen in the dictionary, each sense can be chosen on its own.
@@ -56,6 +61,14 @@ function SenseStatus({ senseId, word }: { senseId: string; word: string }) {
     toast('Borttaget ur repetitionen');
   };
   return (
+    <>
+    {data.note && !noting && (
+      <button type="button" className="word-note card tint-accent small" onClick={() => setNoting(true)} aria-label={`Din anteckning: ${data.note.text}. Ändra`}>
+        <span className="xsmall muted" style={{ fontWeight: 800 }}>Din anteckning</span>
+        <span style={{ whiteSpace: 'pre-wrap' }}>{data.note.text}</span>
+      </button>
+    )}
+    {noting && <NoteEditor initial={data.note?.text ?? ''} onDone={async (text) => { await setWordNote(senseId, text); setNoting(false); if (text.trim() !== (data.note?.text ?? '')) toast(text.trim() ? 'Anteckningen sparades' : 'Anteckningen togs bort'); }} />}
     <div className="row wrap" style={{ gap: 8 }}>
       {sel.active && (
         <button className={`btn small${picked ? '' : ' secondary'}`} aria-pressed={picked} onClick={() => toggleSelected(senseId)}>
@@ -63,7 +76,7 @@ function SenseStatus({ senseId, word }: { senseId: string; word: string }) {
         </button>
       )}
       {data.level && <span className="chip done">{LEVEL_SV[data.level]}</span>}
-      <button className="btn secondary small" aria-pressed={!!data.saved} onClick={async () => toast((await toggleSaved(senseId)) ? 'Ordet sparades' : 'Borttaget från sparade ord')}>
+      <button className="btn secondary small" aria-pressed={!!data.saved} onClick={async () => { const on = await toggleSaved(senseId); if (on) fx.save(); toast(on ? 'Ordet sparades' : 'Borttaget från sparade ord'); }}>
         <Icon name="bookmark" size={16} /> {data.saved ? 'Sparat' : 'Spara ord'}
       </button>
       {data.excluded ? (
@@ -82,9 +95,27 @@ function SenseStatus({ senseId, word }: { senseId: string; word: string }) {
           {data.inPool && <button className="btn ghost small" onClick={() => void remove()}><Icon name="hide" size={16} /> Ta bort ur repetitionen</button>}
         </>
       )}
+      {!noting && <button className="btn ghost small" onClick={() => setNoting(true)}><Icon name="pencil" size={16} /> {data.note ? 'Ändra anteckning' : 'Anteckning'}</button>}
       <button className="btn ghost small" onClick={() => setReporting(true)}><Icon name="flag" size={16} /> Rapportera fel</button>
       {reporting && <ReportSheet senseId={senseId} word={word} onClose={() => setReporting(false)} />}
       {devConfig.toolsEnabled && data.card && <div className="xsmall muted" style={{ flexBasis: '100%' }} data-testid="dev-card">Utvecklare: {describeCard(data.card, data.timeZone)}</div>}
+    </div>
+    </>
+  );
+}
+
+/** 1.18 (P8): the learner's own note on the word. An empty note is removed. */
+function NoteEditor({ initial, onDone }: { initial: string; onDone: (text: string) => void }) {
+  const [text, setText] = useState(initial);
+  return (
+    <div className="stack-sm">
+      <textarea className="input note-input" value={text} maxLength={NOTE_MAX} rows={3} autoFocus aria-label="Din anteckning om ordet"
+        placeholder="Till exempel: en minnesregel, en mening du hört eller var du såg ordet." onChange={(e) => setText(e.target.value)} />
+      <div className="row" style={{ gap: 8 }}>
+        <button className="btn small" onClick={() => onDone(text)}>Spara anteckningen</button>
+        <button className="btn ghost small" onClick={() => onDone(initial)}>Avbryt</button>
+        {initial && <button className="btn ghost small" style={{ marginLeft: 'auto' }} onClick={() => onDone('')}>Ta bort</button>}
+      </div>
     </div>
   );
 }
@@ -126,6 +157,7 @@ export function EntryView({ entry, focusSenseId, onOpenSense }: { entry: Vocabul
           <span className="badge">nivå {entry.level}</span>
           <PronunciationButton word={entry.lemma} />
         </div>
+        <SelfRecord text={spokenLemma(entry)} />
         {parts && <CompoundLine parts={parts} onOpen={(id) => onOpenSense(repo.getLexEntry(id)!.senses[0]!.id)} />}
         {entry.pronunciationNote && <p className="small muted" style={{ marginTop: 6 }}>Uttal: {entry.pronunciationNote}</p>}
       </header>

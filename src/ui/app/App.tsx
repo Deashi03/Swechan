@@ -79,6 +79,15 @@ export function App() {
     html.classList.toggle('full-motion', settings.reducedMotion === 'full');
   }, [settings.furigana, settings.reducedMotion]);
 
+  // 1.18 (Q9): the three text sizes. Swedish scales the whole app (rem), Japanese and furigana on top of it.
+  useEffect(() => {
+    const st = document.documentElement.style;
+    const set = (k: string, v: number) => (v === 1 ? st.removeProperty(k) : st.setProperty(k, String(v)));
+    set('--text-sv', settings.textSv);
+    set('--text-ja', settings.textJa);
+    set('--text-ruby', settings.textRuby);
+  }, [settings.textSv, settings.textJa, settings.textRuby]);
+
   // 1.5 (U7): dark mode – 'system' leaves the choice to prefers-color-scheme in tokens.css.
   useEffect(() => {
     const html = document.documentElement;

@@ -1,7 +1,9 @@
 @import './tokens.css';
 
 *, *::before, *::after { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
+html { -webkit-text-size-adjust: 100%; font-size: calc(100% * var(--text-sv, 1)); }
+/* 1.18 (Q9): Japanese and furigana sizes on top of the Swedish one. */
+.ja-in { font-size: calc(1em * var(--text-ja, 1)); }
 body {
   margin: 0;
   background: var(--c-bg);
@@ -27,13 +29,13 @@ p { margin: 0 0 var(--sp-3); }
 /* Japanese text & furigana */
 .ja { line-height: var(--lh-ja); font-feature-settings: 'palt'; }
 ruby { ruby-position: over; }
-rt { font-size: 0.55em; color: var(--c-text-muted); font-weight: var(--fw-normal); user-select: none; }
+rt { font-size: calc(0.55em * var(--text-ruby, 1)); color: var(--c-text-muted); font-weight: var(--fw-normal); user-select: none; }
 html.no-furigana rt { display: none; }
 /* 0.15: Japanese tied to the word being learned (translation, definition, example, explanation, feedback).
    Instructions and UI chrome keep the small muted style; these are full-size, dark and with readable furigana. */
 .ja-word { display: block; font-size: var(--fs-md); color: var(--c-ja); font-weight: var(--fw-normal); line-height: 2.05; }
 .ja-gloss { color: var(--c-ja); font-weight: var(--fw-medium); }
-.ja-word rt, .ja-gloss rt, .prompt-ja rt { font-size: 0.6em; color: var(--c-ja-ruby); font-weight: var(--fw-medium); }
+.ja-word rt, .ja-gloss rt, .prompt-ja rt { font-size: calc(0.6em * var(--text-ruby, 1)); color: var(--c-ja-ruby); font-weight: var(--fw-medium); }
 .ja-example { margin-top: 2px; }
 
 /* Layout */
@@ -961,3 +963,19 @@ html.dark .wotd-face, .dark .wotd-face { border-color: transparent; }
 /* 1.18 (del 2, R9) */
 .record-lines { display: grid; gap: 6px; margin-top: var(--sp-2); }
 .record-line { display: flex; align-items: center; justify-content: center; gap: 6px; color: var(--c-streak, #e07a00); font-size: var(--fs-sm); animation: fx-rise 0.4s ease-out both; }
+
+/* 1.18 del 3 (A9): unlearned words glow once when the text opens; looked up, the dashed line turns solid. */
+.word-link.new-word { animation: new-glow 1.8s ease-out 0.3s both; border-radius: 4px; }
+@keyframes new-glow { 0% { background: transparent; } 30% { background: color-mix(in srgb, var(--c-accent) 45%, transparent); } 100% { background: transparent; } }
+.word-link.new-word.looked { text-decoration-style: solid; text-decoration-color: var(--c-primary); }
+/* 1.18 del 3 (P9): read-along – the sentence being heard. */
+.reading .read-now { background: color-mix(in srgb, var(--c-accent) 38%, transparent); box-decoration-break: clone; -webkit-box-decoration-break: clone; transition: background 0.2s; }
+.reading-along .word-link.new-word { animation: none; }
+/* 1.18 del 3 (P8, P5): own note and the recording. */
+.word-note { display: flex; flex-direction: column; gap: 2px; text-align: left; width: 100%; background: var(--c-warning-tint); border: 0; font: inherit; color: inherit; cursor: pointer; box-shadow: none; }
+.note-input { min-height: 80px; resize: vertical; font: inherit; }
+.self-record { margin-top: 6px; }
+.btn.recording { background: var(--c-error); }
+.rec-dot { width: 10px; height: 10px; border-radius: 50%; background: #fff; display: inline-block; animation: rec-blink 1s ease-in-out infinite; }
+@keyframes rec-blink { 50% { opacity: 0.3; } }
+.dict-today { box-shadow: none; }

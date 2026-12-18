@@ -17,6 +17,8 @@ import { Icon } from '../components/Icon';
 import { SelectionBar } from '../dictionary/SelectionBar';
 import { startSelecting, toggleSelected, useSelection } from '../dictionary/selection';
 import { getWordPractice } from '../../modules/wordPractice';
+import { wordOfTheDay } from '../../daily/wordOfTheDay';
+import { useToday } from '../app/hooks';
 
 /** 1.17 (del 3): the round mark of a word row while words are chosen. */
 export function PickMark({ on }: { on: boolean }) {
@@ -62,7 +64,21 @@ function RecentLookups() {
 }
 
 /** 1.2: the search, the letter and the scroll position survive opening a word and going back. */
-const remembered = { q: '', letter: 'a', shown: LIST_PAGE, scrollY: 0 };
+const remembered = { q: '', letter: 'a', shown: LIST_PAGE, scrollY: 0, browse: false };
+
+/** 1.18 (U10): today's word as one row on the dictionary's start. */
+function TodaysWord() {
+  const today = useToday();
+  const repo = getContent();
+  const w = today && repo.lexiconReady ? wordOfTheDay(today) : undefined;
+  if (!w) return null;
+  return (
+    <a className="card row dict-today" href={href({ name: 'dictionary', entryId: w.entry.id })} style={{ gap: 12, textDecoration: 'none', color: 'inherit' }}>
+      <span className="grow"><span className="xsmall muted" style={{ fontWeight: 800 }}>Dagens ord</span><br /><strong lang="sv">{w.entry.lemma}</strong> <Ja text={w.sense.ja} className="small ja-gloss" /></span>
+      <Icon name="chevron" size={18} />
+    </a>
+  );
+}
 
 function WordList() {
   const repo = getContent();
@@ -97,6 +113,7 @@ export function DictionaryScreen({ entryId, tab }: { entryId?: string; tab?: 'sa
   const repo = getContent();
   const [q, setQuery] = useState(remembered.q);
   const setQ = (v: string) => { remembered.q = v; setQuery(v); };
+  const [browse, setBrowse] = useState(remembered.browse);
   const isList = !entryId && tab !== 'saved';
   const hits = useQuickSearch(q, 40);
   useEffect(() => { warmDictionaryIndex(); }, []);
@@ -157,7 +174,21 @@ export function DictionaryScreen({ entryId, tab }: { entryId?: string; tab?: 'sa
         <>
           <input className="input search" type="search" placeholder="Svenska, böjningsform, japanska, kana…" value={q} onChange={(e) => setQ(e.target.value)} aria-label="Sök i ordboken" autoCapitalize="off" autoCorrect="off" spellCheck={false} />
           {q.trim() ? <SearchResults hits={hits} onOpen={(id) => navigate({ name: 'dictionary', entryId: id })} selected={sel.active ? sel.ids : undefined} onToggle={toggleSelected} /> : (
-            <><RecentLookups /><WordList /></>
+            // 1.18 (U10): the dictionary opens on the search. The A–Ö list is one tap away, and remembered.
+            <>
+              <RecentLookups />
+              <TodaysWord />
+              {!sel.active && saved.length > 0 && (
+                <a className="card row" href={href({ name: 'dictionary', tab: 'saved' })} style={{ gap: 12, textDecoration: 'none', color: 'inherit' }}>
+                  <span className="icon-circle" aria-hidden><Icon name="bookmark" size={18} /></span>
+                  <span className="grow"><strong>Sparade ord</strong><br /><span className="xsmall muted">{saved.length} ord</span></span>
+                  <Icon name="chevron" size={18} />
+                </a>
+              )}
+              {browse || sel.active ? <WordList /> : (
+                <button className="btn secondary block" onClick={() => { remembered.browse = true; setBrowse(true); }}>Bläddra A–Ö · {fmt(repo.lexicon.length)} ord</button>
+              )}
+            </>
           )}
         </>
       )}

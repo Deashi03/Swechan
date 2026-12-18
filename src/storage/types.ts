@@ -289,6 +289,10 @@ export type Settings = {
   focusPath: string | null;
   /** Etapp 11: when the focus was chosen (ms). The focus pattern counts from here, so a new focus starts it over. */
   focusPathSince: number | null;
+  /** 1.18 (Q9): text size of the Swedish (the whole app), the Japanese and the furigana, 0.9–1.3. */
+  textSv: number;
+  textJa: number;
+  textRuby: number;
 };
 
 export type PlacementResult = {
