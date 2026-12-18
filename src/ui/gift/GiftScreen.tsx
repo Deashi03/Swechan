@@ -12,8 +12,6 @@ import { navigate } from '../app/router';
 import { Avatar } from '../avatar/Avatar';
 import { Ja } from '../components/Ja';
 
-const base = (): string => (import.meta as { env?: { BASE_URL?: string } }).env?.BASE_URL ?? '/';
-
 /** Deterministic snow: 28 flakes spread over the screen. */
 const FLAKES = Array.from({ length: 28 }, (_, i) => ({
   left: (i * 37) % 100, size: 4 + ((i * 7) % 6), delay: -((i * 0.73) % 9), dur: 7 + ((i * 1.3) % 6), drift: ((i % 5) - 2) * 10,
@@ -52,8 +50,6 @@ function Parcel({ open }: { open: boolean }) {
 
 export function GiftScreen() {
   const [stage, setStage] = useState<'wrapped' | 'opening' | 'card'>('wrapped');
-  const [photo, setPhoto] = useState(0);
-  const photos = giftConfig.photos;
 
   const open = () => {
     if (stage !== 'wrapped') return;
@@ -90,15 +86,8 @@ export function GiftScreen() {
       <Snow />
       <div className="gift-card stack-sm">
         <div className="gift-photo">
-          {photos.length
-            ? <img src={`${base()}gift/${photos[photo]}`} alt="" onClick={() => photos.length > 1 && setPhoto((photo + 1) % photos.length)} />
-            : <Avatar name="tillsammans-hjarta" size={200} always label="Jonathan och Urara gör ett hjärta" />}
+          <Avatar name={giftConfig.avatar} size={220} always label="Jonathan och Urara önskar god jul" />
         </div>
-        {photos.length > 1 && (
-          <div className="gift-dots" role="tablist" aria-label="Bilder">
-            {photos.map((p, i) => <button key={p} role="tab" aria-selected={i === photo} aria-label={`Bild ${i + 1} av ${photos.length}`} className={i === photo ? 'on' : ''} onClick={() => setPhoto(i)} />)}
-          </div>
-        )}
         <h1 className="gift-title">God jul!</h1>
         <p className="gift-greeting">{giftConfig.greetingSv}</p>
         <Ja as="p" className="gift-greeting-ja" text={giftConfig.greetingJa} />

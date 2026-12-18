@@ -1,11 +1,13 @@
 /**
  * 1.19 (julklappen, planen "Plan: julhälsning och rundtur i Swechan", B1–B4): the Christmas greeting that replaces
- * the welcome screen at the first start. The pictures are files in public/gift/ (B1 A); with none, a drawn picture
- * of Jonathan and Urara stands in their place.
+ * the welcome screen at the first start. The picture is a Christmas animation of Jonathan and Urara (the product
+ * owner's answer to B1, 18 December), packed like the other avatars (public/avatar/, ui/avatar/manifest.json).
  */
+import type { AvatarName } from '../ui/avatar/moments';
+
 export const giftConfig = {
-  /** Files in public/gift/, the first is the main picture. Empty = the drawn picture. */
-  photos: [] as string[],
+  /** The animation that comes out of the parcel. Until the Christmas animation is packed: the heart. */
+  avatar: 'tillsammans-hjarta' as AvatarName,
   greetingSv: 'God jul, Urara! Den här julklappen är en app jag har byggt till dig, så att du kan lära dig svenska lite varje dag.',
   greetingJa: 'メリークリスマス、ウララ！このプレゼントは、{毎日|まいにち}{少|すこ}しずつスウェーデン{語|ご}を{学|まな}べるように、あなたのために{作|つく}ったアプリです。',
   signature: 'Jonathan',
