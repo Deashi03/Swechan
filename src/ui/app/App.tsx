@@ -1,3 +1,4 @@
+import { BonusScreen, ChapterTestScreen, QuickRoundScreen } from '../screens/ChapterTest';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useEffect, useRef, useState } from 'react';
 import { getMeta, requestPersistentStorage } from '../../storage/db';
@@ -51,6 +52,9 @@ function Screen({ route }: { route: Route }) {
     case 'list': return <ListScreen key={route.id} id={route.id} />;
     case 'pairDrill': return <PairDrillScreen key={`${route.a}|${route.b}`} a={route.a} b={route.b} />;
     case 'missedDrill': return <MissedDrillScreen />;
+    case 'chapterTest': return <ChapterTestScreen key={route.chapter} chapter={route.chapter} />;
+    case 'quickRound': return <QuickRoundScreen />;
+    case 'bonus': return <BonusScreen />;
     case 'dictionary': return <DictionaryScreen key={`${route.entryId}${route.tab}`} entryId={route.entryId} tab={route.tab} />;
     case 'settings': return <SettingsScreen />;
     case 'stats': return <StatsScreen />;

@@ -25,7 +25,7 @@ import { ensureTextReview, getTextReview } from '../../daily/textReview';
 import { calendarDays } from '../../streak/streak';
 import { getDb, getMeta } from '../../storage/db';
 import type { ModuleProgressRecord, StepId } from '../../storage/types';
-import { weekOf, weekdayShortSv } from '../../lib/date';
+import { addDays, weekOf, weekdayShortSv } from '../../lib/date';
 import { href, navigate, type Route } from '../app/router';
 import { useCachedLiveQuery, useStreak, useToday, useTrackPath } from '../app/hooks';
 import { homeMoment, markHomeMoment, readHomeMemory, type HomeMoment } from '../avatar/moments';
@@ -144,6 +144,14 @@ export function Home() {
   const reviewLeft = Math.max(0, (day?.reviewTarget ?? 0) - (day?.reviewIndex ?? 0));
   const partLabel = learnPartLabel(recProgress);
   const [menuOpen, setMenuOpen] = useState(false);
+  // 1.18 (L3): the day after a missed day that a freeze saved, a short sound of ice, once.
+  const frozeYesterday = !!today && streak?.history?.[addDays(today, -1)] === 'frozen';
+  useEffect(() => {
+    if (!frozeYesterday || !today) return;
+    try { if (localStorage.getItem('swechan.freezeHeard') === today) return; } catch { return; }
+    const t = setTimeout(() => { try { localStorage.setItem('swechan.freezeHeard', today); } catch { /* private mode */ } fx.freeze(); }, 500);
+    return () => clearTimeout(t);
+  }, [frozeYesterday, today]);
 
   // 1.16: the word of the day needs the lexicon, which is read after the first screen is drawn (main.tsx).
   const [wotd, setWotd] = useState(() => (today && getContent().lexiconReady ? wordOfTheDay(today) : undefined));
