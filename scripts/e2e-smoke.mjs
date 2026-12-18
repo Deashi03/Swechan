@@ -485,8 +485,17 @@ try {
   await page.getByRole('button', { name: /molekyl/ }).first().click();
   assert(await visible(page.getByTestId('entry-picture')), '1.17: the dictionary word card shows the picture of the word');
   await shot('09a-entry-picture');
+  // 1.18 del 3 (P8): an own note on the word, from its buttons.
+  await click('Anteckning', { exact: true });
+  await page.getByLabel('Din anteckning om ordet').fill('Liten del av ett ämne');
+  await click('Spara anteckningen');
+  assert(await visible(page.getByText('Liten del av ett ämne')), '1.18: the note is shown on the word');
   await page.goto(`${BASE}#/dictionary`);
   await page.getByLabel('Sök i ordboken').fill('');
+  // 1.18 del 3 (U10): the dictionary opens on the search, with the A–Ö list behind a button.
+  assert(await visible(page.getByRole('button', { name: /Bläddra A–Ö/ })), '1.18: the A–Ö list is behind a button');
+  assert(await visible(page.getByText('Senast uppslagna')), '1.18: the recent lookups are on the dictionary start');
+  await shot('09a2-dictionary-start');
   await click('Välj ord');
   for (const w of ['molekyl', 'atom']) {
     await page.getByLabel('Sök i ordboken').fill(w);

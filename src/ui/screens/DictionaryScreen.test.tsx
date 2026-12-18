@@ -8,6 +8,9 @@ describe('Ordboken (1.2)', () => {
   afterEach(cleanup);
   it('visar en bokstav i taget, högst en sida, och fler på begäran', () => {
     const { container } = render(<DictionarySheetProvider><DictionaryScreen /></DictionarySheetProvider>);
+    // 1.18 (U10): the dictionary opens on the search; the A–Ö list is behind a button.
+    expect(container.querySelector('.letter-row')).toBeNull();
+    fireEvent.click(screen.getByRole('button', { name: /Bläddra A–Ö/ }));
     expect(container.querySelectorAll('.list-item').length).toBeLessThanOrEqual(LIST_PAGE);
     fireEvent.click(screen.getByRole('tab', { name: 'K' }));
     const rows = [...container.querySelectorAll('.list-item strong')].map((e) => e.textContent!.toLowerCase());

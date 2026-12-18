@@ -5,7 +5,7 @@ import { parseFurigana } from '../../content/furigana';
 export function Ja({ text, className, as: Tag = 'span' }: { text: string; className?: string; as?: 'span' | 'p' | 'div' }) {
   return (
     <Tag className={`ja ${className ?? ''}`} lang="ja">
-      {parseFurigana(text).map((seg, i) =>
+      <span className="ja-in">{parseFurigana(text).map((seg, i) =>
         seg.reading ? (
           <ruby key={i}>
             {seg.text}
@@ -16,7 +16,7 @@ export function Ja({ text, className, as: Tag = 'span' }: { text: string; classN
         ) : (
           <Fragment key={i}>{seg.text}</Fragment>
         ),
-      )}
+      )}</span>
     </Tag>
   );
 }

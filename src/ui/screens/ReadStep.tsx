@@ -123,11 +123,29 @@ export function ReadingText({ moduleId, onDone, doneLabel = 'Jag har läst texte
   useEffect(() => { let alive = true; newWordContext(moduleId).then((c) => alive && setCtx(c), () => {}); return () => { alive = false; }; }, [moduleId]);
   const anyNew = useMemo(() => !!ctx && paragraphs.some((spans) => spans.some((s) => s.isWord && isNewInText(s.entryIds, ctx, repo))), [ctx, paragraphs, repo]);
 
+  // 1.18 (A9): words looked up while reading turn from dashed to solid.
+  const [looked, setLooked] = useState<ReadonlySet<string>>(new Set());
+  // 1.18 (P9): read-along – the text is read sentence by sentence and the sentence being heard is marked.
+  const sentences = useMemo(() => sentencesOf(paragraphs), [paragraphs]);
+  const [now, setNow] = useState(-1);
+  const textRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (now < 0) return;
+    const el = textRef.current?.querySelector(`[data-s="${now}"]`);
+    if (!el || typeof el.getBoundingClientRect !== 'function') return;
+    const r = el.getBoundingClientRect();
+    if (r.top < 70 || r.bottom > window.innerHeight - 90) el.scrollIntoView?.({ block: 'center', behavior: 'smooth' });
+  }, [now]);
+  useEffect(() => () => getSpeech().stop(), []);
   const toggleSpeech = () => {
     const sp = getSpeech();
-    if (speaking) { sp.stop(); setSpeaking(false); return; }
+    if (speaking) { sp.stop(); setSpeaking(false); setNow(-1); return; }
     setSpeaking(true);
-    sp.speak(`${m.reading.titleSv}. ${m.reading.paragraphs.join(' ')}`, { rate: settings.ttsRate, onEnd: () => setSpeaking(false) });
+    sp.speakAll([m.reading.titleSv, ...sentences.texts], {
+      rate: settings.ttsRate, gapMs: 180,
+      onItem: (i) => setNow(i - 1),
+      onEnd: () => { setSpeaking(false); setNow(-1); },
+    });
   };
 
   return (
@@ -142,12 +160,14 @@ export function ReadingText({ moduleId, onDone, doneLabel = 'Jag har läst texte
       </div>
       {voice === false && <p className="xsmall faint">Uppläsning är inte tillgänglig: ingen svensk röst hittades på enheten. (På iPhone: Inställningar → Hjälpmedel → Uppläst innehåll → Röster → Svenska.)</p>}
       <p className="small muted">{intro ?? 'Tryck på ett ord för att slå upp det. Understrukna ord är modulens målord.'}{anyNew && <> <span className="new-word-key">Streckade ord</span> har du inte lärt dig än.</>}</p>
-      <div className="card reading" lang="sv">
+      <div className={`card reading${now >= 0 ? ' reading-along' : ''}`} lang="sv" ref={textRef}>
         {paragraphs.map((spans, pi) => (
           <p key={pi}>
             {spans.map((s, si) => {
               // 1.17 (punkt 7): a word whose link would be misleading has no entries (linkGuard) and is plain text.
-              if (!s.isWord || !s.entryIds.length) return <span key={si}>{s.text}</span>;
+              const sIdx = sentences.of[pi]![si]!;
+              const nowCls = sIdx === now ? ' read-now' : '';
+              if (!s.isWord || !s.entryIds.length) return <span key={si} data-s={sIdx} className={nowCls || undefined}>{s.text}</span>;
               const key = `${pi}-${si}`;
               // A form of several headwords: the module's own word if it is one of them, otherwise the learner chooses.
               const entryId = s.entryIds.find((id) => targetEntries.has(id)) ?? (s.entryIds.length === 1 ? s.entryIds[0] : undefined);
@@ -157,9 +177,11 @@ export function ReadingText({ moduleId, onDone, doneLabel = 'Jag har läst texte
               return (
                 <button
                   key={si}
-                  className={`word-link ${isTarget ? 'target' : ''} ${isHard ? 'hard' : ''} ${isNewWord ? 'new-word' : ''} ${active === key ? 'active' : ''}`}
+                  data-s={sIdx}
+                  className={`word-link ${isTarget ? 'target' : ''} ${isHard ? 'hard' : ''} ${isNewWord ? 'new-word' : ''} ${isNewWord && entryId && looked.has(entryId) ? 'looked' : ''} ${active === key ? 'active' : ''}${nowCls}`}
                   onClick={() => {
                     setActive(key);
+                    if (entryId) setLooked((l) => new Set(l).add(entryId));
                     if (entryId) dict.open({ entryId, senseId: s.senseId ?? (isTarget ? senseFor(entryId) : undefined) });
                     else dict.open({ choices: { text: s.text, entryIds: s.entryIds } });
                   }}
@@ -174,6 +196,26 @@ export function ReadingText({ moduleId, onDone, doneLabel = 'Jag har läst texte
       <button className="btn block" onClick={() => { getSpeech().stop(); onDone([...new Set(paragraphs.flatMap((spans) => spans.flatMap((sp) => { const id = sp.isWord ? sp.entryIds.find((x) => targetEntries.has(x)) ?? (sp.entryIds.length === 1 ? sp.entryIds[0] : undefined) : undefined; return id ? [id] : []; })))]); }}>{doneLabel}</button>
     </div>
   );
+}
+
+/** 1.18 (P9): which sentence each piece of the text belongs to, and the text of each sentence. A sentence ends at
+ *  . ! ? or … in the text between words, and always at the end of a paragraph. */
+export function sentencesOf(paragraphs: readonly (readonly { text: string; isWord: boolean }[])[]) {
+  const of: number[][] = [];
+  const texts: string[] = [];
+  let cur = '';
+  const close = () => { if (cur.trim()) { texts.push(cur.trim()); cur = ''; } };
+  for (const spans of paragraphs) {
+    const row: number[] = [];
+    for (const sp of spans) {
+      row.push(texts.length);
+      cur += sp.text;
+      if (!sp.isWord && /[.!?…]/.test(sp.text)) close();
+    }
+    close();
+    of.push(row);
+  }
+  return { of, texts };
 }
 
 /** The comprehension questions, one at a time. `onAnswer` saves after every answer (pause/resume safe). */
