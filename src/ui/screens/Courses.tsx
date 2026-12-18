@@ -237,18 +237,43 @@ function UniversityPages({ path, done, paths, page, setPage, newWordsOf, recId, 
   const clipOff = useRef<number | undefined>(undefined);
   const settings = useSettings();
   const repo = getContent();
-  const set = (dx: number, ms = 0) => {
+  const win = useRef<HTMLDivElement>(null);
+  const unwindow = useRef<(() => void) | null>(null);
+  /**
+   * 1.18.2: a moving page is first put in a window the size of the screen. iOS paints a transformed layer as
+   * tall as the whole stig (tens of thousands of pixels) blank for a moment, so only the screen-sized window moves.
+   * The page keeps its place on the screen inside it, and the frame keeps its height so nothing scrolls.
+   */
+  const openWindow = () => {
+    const w = win.current, frame = w?.parentElement;
+    if (!w || !frame) return;
+    const place = () => { const el = box.current; if (el) el.style.top = `${frame.getBoundingClientRect().top}px`; };
+    if (!unwindow.current) {
+      const fr = frame.getBoundingClientRect();
+      frame.style.minHeight = `${fr.height}px`;
+      Object.assign(w.style, { position: 'fixed', top: '0', bottom: '0', left: `${fr.left}px`, width: `${fr.width}px`, overflow: 'hidden', zIndex: '1' });
+      window.addEventListener('scroll', place, { passive: true });
+      unwindow.current = () => {
+        window.removeEventListener('scroll', place);
+        for (const k of ['position', 'top', 'bottom', 'left', 'width', 'overflow', 'zIndex', 'transform', 'transition', 'opacity'] as const) w.style[k] = '';
+        frame.style.minHeight = '';
+        if (box.current) { box.current.style.position = ''; box.current.style.top = ''; }
+        unwindow.current = null;
+      };
+    }
     const el = box.current;
-    if (!el) return;
-    el.style.transition = ms ? `transform ${ms}ms cubic-bezier(0.22, 1, 0.36, 1), opacity ${ms}ms ease-out` : 'none';
-    el.style.transform = dx ? `translate3d(${dx}px, 0, 0)` : '';
-    el.style.opacity = dx ? String(Math.max(0.35, 1 - Math.abs(dx) / (el.clientWidth * 1.4))) : '';
-    // The frame clips the sides only while a page moves: a tall clipped layer at rest is what iOS left blank (1.17.2).
-    const frame = el.parentElement;
-    if (!frame) return;
+    if (el) { el.style.position = 'relative'; place(); }
+  };
+  useEffect(() => () => { clearTimeout(clipOff.current); unwindow.current?.(); }, []);
+  const set = (dx: number, ms = 0) => {
+    const w = win.current;
+    if (!w) return;
     clearTimeout(clipOff.current);
-    if (dx) frame.classList.add('moving');
-    else clipOff.current = window.setTimeout(() => frame.classList.remove('moving'), ms + 40);
+    if (dx) openWindow();
+    w.style.transition = ms ? `transform ${ms}ms cubic-bezier(0.22, 1, 0.36, 1), opacity ${ms}ms ease-out` : 'none';
+    w.style.transform = dx ? `translate3d(${dx}px, 0, 0)` : '';
+    w.style.opacity = dx ? String(Math.max(0.35, 1 - Math.abs(dx) / ((box.current?.clientWidth || 360) * 1.4))) : '';
+    if (!dx) clipOff.current = window.setTimeout(() => unwindow.current?.(), ms + 40);
   };
   const turn = (to: number) => {
     const el = box.current;
@@ -269,8 +294,6 @@ function UniversityPages({ path, done, paths, page, setPage, newWordsOf, recId, 
     set(dir * (el.clientWidth || 360) * 0.6);
     void el.offsetWidth;
     set(0, 260);
-    const t = setTimeout(() => { if (box.current) { box.current.style.transition = ''; box.current.style.opacity = ''; } }, 280);
-    return () => clearTimeout(t);
   }, [page]);
   const onDown = (e: React.PointerEvent) => { if (e.pointerType === 'mouse' && e.button !== 0) return; drag.current = { x: e.clientX, y: e.clientY, t: performance.now(), dx: 0, on: false }; };
   const onMove = (e: React.PointerEvent) => {
@@ -304,6 +327,7 @@ function UniversityPages({ path, done, paths, page, setPage, newWordsOf, recId, 
   const ids = mods.filter((m) => repo.getModule(m));
   return (
     <div className="uni-pages" onPointerDown={onDown} onPointerMove={onMove} onPointerUp={onUp} onPointerCancel={() => { drag.current = null; set(0, 220); }}>
+      <div ref={win} className="uni-window">
       <section ref={box} key={sp.id} className={`uni-page tone-${sp.id}`} role="tabpanel" id="uni-page" aria-labelledby={`uni-tab-${sp.id}`}>
         <div className="stack-xs uni-page-head">
           <span className="small muted">{sp.descriptionSv}{settings.focusPath === sp.id ? ' Fokus: får två av tre universitetsdagar.' : ''}</span>
@@ -312,6 +336,7 @@ function UniversityPages({ path, done, paths, page, setPage, newWordsOf, recId, 
         </div>
         <StigView path={path} ids={ids} done={done} tone={sp.id} title={sp.titleSv} newWordsOf={newWordsOf} currentId={recId} hop={hop} page />
       </section>
+      </div>
     </div>
   );
 }

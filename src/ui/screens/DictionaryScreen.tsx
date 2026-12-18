@@ -1,6 +1,6 @@
 import { Avatar } from '../avatar/Avatar';
 import { useLiveQuery } from 'dexie-react-hooks';
-import { useEffect, useLayoutEffect, useState } from 'react';
+import { useEffect, useLayoutEffect, useMemo, useState } from 'react';
 import { getContent } from '../../content/repository';
 import type { LexEntry } from '../../content/repository';
 import { warmDictionaryIndex } from '../../dictionary/dictionaryService';
@@ -18,7 +18,10 @@ import { SelectionBar } from '../dictionary/SelectionBar';
 import { startSelecting, toggleSelected, useSelection } from '../dictionary/selection';
 import { getWordPractice } from '../../modules/wordPractice';
 import { wordOfTheDay } from '../../daily/wordOfTheDay';
-import { useToday } from '../app/hooks';
+import { useSettings, useToday } from '../app/hooks';
+import { allWordImages, imageFor } from '../../content/images';
+import { WordImage } from '../components/WordImage';
+import { getSpeech } from '../../audio/speech';
 
 /** 1.17 (del 3): the round mark of a word row while words are chosen. */
 export function PickMark({ on }: { on: boolean }) {
@@ -66,17 +69,85 @@ function RecentLookups() {
 /** 1.2: the search, the letter and the scroll position survive opening a word and going back. */
 const remembered = { q: '', letter: 'a', shown: LIST_PAGE, scrollY: 0, browse: false };
 
-/** 1.18 (U10): today's word as one row on the dictionary's start. */
+/** 1.18 (U10), 1.18.2: today's word on the dictionary's start, with its picture and a button that says it. */
 function TodaysWord() {
   const today = useToday();
+  const settings = useSettings();
   const repo = getContent();
   const w = today && repo.lexiconReady ? wordOfTheDay(today) : undefined;
   if (!w) return null;
   return (
-    <a className="card row dict-today" href={href({ name: 'dictionary', entryId: w.entry.id })} style={{ gap: 12, textDecoration: 'none', color: 'inherit' }}>
-      <span className="grow"><span className="xsmall muted" style={{ fontWeight: 800 }}>Dagens ord</span><br /><strong lang="sv">{w.entry.lemma}</strong> <Ja text={w.sense.ja} className="small ja-gloss" /></span>
-      <Icon name="chevron" size={18} />
-    </a>
+    <div className="card row dict-today">
+      <a className="row grow" href={href({ name: 'dictionary', entryId: w.entry.id })} style={{ gap: 12, textDecoration: 'none', color: 'inherit', minWidth: 0 }}>
+        {imageFor(w.sense.id) ? <WordImage senseId={w.sense.id} size={56} label={w.entry.lemma} /> : <span className="icon-circle big" aria-hidden><Icon name="sparkle" size={22} /></span>}
+        <span className="grow"><span className="xsmall dict-kicker">Dagens ord</span><br /><strong lang="sv" className="dict-today-word">{w.entry.lemma}</strong><br /><Ja text={w.sense.ja} className="small ja-gloss" /></span>
+      </a>
+      <button type="button" className="btn ghost small icon-only" aria-label={`Lyssna: ${w.entry.lemma}`} onClick={() => getSpeech().speak(w.entry.lemma, { rate: settings.ttsRate })}><Icon name="speaker" size={20} /></button>
+    </div>
+  );
+}
+
+/** 1.18.2: tips that Urara gives on the dictionary's start, one per visit. */
+const TIPS = [
+  'Du kan söka på japanska också, till exempel 猫.',
+  'Skriv en böjd form, som ”sprang”, så hittar jag ”springa”.',
+  'Kana fungerar: prova ねこ.',
+  'Tryck på högtalaren i en ordpost för att höra ordet.',
+  'Spara ord du vill komma ihåg. De hamnar under Sparade ord.',
+  'Med ”Välj ord” kan du öva på precis de ord du vill.',
+];
+
+/** 1.18.2: four words with pictures to discover, shuffled with the dice. Only words in the dictionary. */
+function Discover() {
+  const repo = getContent();
+  const pool = useMemo(() => (repo.lexiconReady ? allWordImages().filter((i) => !!repo.getLex(i.senseId)) : []), [repo.lexiconReady, repo]);
+  const [seed, setSeed] = useState(() => Math.random());
+  const [spin, setSpin] = useState(0);
+  if (pool.length < 4) return null;
+  const picks: string[] = [];
+  let x = Math.floor(seed * pool.length);
+  const step = 7919 % pool.length || 1;
+  while (picks.length < 4) {
+    const id = pool[x % pool.length]!.senseId;
+    if (!picks.includes(id)) picks.push(id);
+    x += step;
+  }
+  const random = () => {
+    const r = pool[Math.floor(Math.random() * pool.length)]!;
+    navigate({ name: 'dictionary', entryId: repo.getLex(r.senseId)!.entry.id });
+  };
+  return (
+    <section className="stack-sm dict-discover" aria-labelledby="dict-discover-title">
+      <div className="row between">
+        <h2 id="dict-discover-title" className="section-title" style={{ margin: 0 }}>Upptäck ord</h2>
+        <button type="button" className="btn ghost small" onClick={() => { setSeed(Math.random()); setSpin((n) => n + 1); }} aria-label="Blanda nya ord">
+          <span className="dice" key={spin}><Icon name="dice" size={18} /></span> Blanda
+        </button>
+      </div>
+      <div className="discover-grid" key={seed}>
+        {picks.map((id, i) => {
+          const ref = repo.getLex(id)!;
+          return (
+            <a key={id} className="discover-tile" href={href({ name: 'dictionary', entryId: ref.entry.id })} style={{ animationDelay: `${i * 50}ms` }}>
+              <WordImage senseId={id} size={72} label={ref.entry.lemma} />
+              <strong lang="sv">{ref.entry.lemma}</strong>
+              <Ja text={ref.sense.ja} className="xsmall ja-gloss" />
+            </a>
+          );
+        })}
+      </div>
+      <button type="button" className="btn secondary block" onClick={random}><Icon name="dice" size={18} /> Slumpa ett ord</button>
+    </section>
+  );
+}
+
+function UraraTip() {
+  const [i] = useState(() => Math.floor(Math.random() * TIPS.length));
+  return (
+    <div className="row dict-tip">
+      <Avatar name="urara-tanker" size={56} label="Urara" />
+      <p className="dict-tip-bubble small">{TIPS[i]}</p>
+    </div>
   );
 }
 
@@ -186,7 +257,11 @@ export function DictionaryScreen({ entryId, tab }: { entryId?: string; tab?: 'sa
                 </a>
               )}
               {browse || sel.active ? <WordList /> : (
-                <button className="btn secondary block" onClick={() => { remembered.browse = true; setBrowse(true); }}>Bläddra A–Ö · {fmt(repo.lexicon.length)} ord</button>
+                <>
+                  <Discover />
+                  <button className="btn secondary block" onClick={() => { remembered.browse = true; setBrowse(true); }}>Bläddra A–Ö · {fmt(repo.lexicon.length)} ord</button>
+                  <UraraTip />
+                </>
               )}
             </>
           )}
