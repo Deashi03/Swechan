@@ -9,7 +9,7 @@
  * 1.11 (etapp 8): the two systems come first (SystemsOverview, Courses.tsx).
  */
 import { useLiveQuery } from 'dexie-react-hooks';
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import type { CatalogIndex, MenuItem } from '../../content/catalog/catalogIndex';
 import { loadCatalog } from '../../content/catalog/loadCatalog';
 import { getContent } from '../../content/repository';
@@ -149,12 +149,25 @@ export function Explore({ categoryId }: { categoryId?: string }) {
   const items = catalog ? catalog.menuItems(validCategory) : [];
   const [view, setView] = useState<'stigar' | 'amnen'>(lastView);
   const chooseView = (v: 'stigar' | 'amnen') => { lastView = v; setView(v); window.scrollTo(0, 0); };
+  const searchRef = useRef<HTMLInputElement>(null);
+  const [focusSearch, setFocusSearch] = useState(false);
+  useEffect(() => { if (focusSearch) { searchRef.current?.focus(); setFocusSearch(false); } }, [focusSearch]);
+
+  // 1.18.1: the stigar are the whole page under their band; the search and Ämnen och Min kö are tools in it.
+  if (!cat && view === 'stigar' && !q.trim()) {
+    return (
+      <div className="stack kurser-stigar">
+        <h1 className="sr-only">Kurser</h1>
+        <SystemsOverview onTopics={() => chooseView('amnen')} onSearch={() => { chooseView('amnen'); setFocusSearch(true); }} />
+      </div>
+    );
+  }
 
   return (
     <div className="stack">
       {cat ? <PageHeader title="Kurser" onBack={() => goBack(cat.parentCatalogCategoryId ? { name: 'explore', categoryId: cat.parentCatalogCategoryId } : { name: 'explore' })} /> : null}
       <h1>{cat ? cat.titleSv : 'Kurser'}</h1>
-      <input className="input search" type="search" placeholder="Sök moduler, ämnen och ord" value={q} onChange={(e) => setQ(e.target.value)} aria-label="Global sökning" autoCapitalize="off" autoCorrect="off" spellCheck={false} />
+      <input ref={searchRef} className="input search" type="search" placeholder="Sök moduler, ämnen och ord" value={q} onChange={(e) => setQ(e.target.value)} aria-label="Global sökning" autoCapitalize="off" autoCorrect="off" spellCheck={false} />
       {q.trim() ? <SearchResults query={q} catalog={catalog} /> : !catalog ? <CatalogLoading error={error} retry={retry} /> : (
         <>
           {cat && <Crumbs catalog={catalog} categoryId={cat.catalogCategoryId} />}

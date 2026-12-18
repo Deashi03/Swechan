@@ -22,7 +22,7 @@ import { getSettings, updateSettings } from './storage/settings';
 import type { ModuleProgressRecord } from './storage/types';
 import { setupTestEnv } from './test/helpers';
 import { href, parseHash } from './ui/app/router';
-import { PathScreen, SystemScreen } from './ui/screens/Courses';
+import { PathScreen, SystemsOverview } from './ui/screens/Courses';
 
 const repo = getContent();
 const config = TrackConfig.parse(configJson);
@@ -276,32 +276,36 @@ describe('etapp 11: screens', () => {
 
   it('1.16, 1.17.2: Universitet shows STEM, Humaniora and Samhälle, one stig each; choosing a focus saves it with the time', async () => {
     await setupTestEnv();
-    render(<SystemScreen id="universitet" />);
-    await screen.findByText(/Fokus:/);
-    const tabs = screen.getByRole('tablist', { name: 'Stigar' }).querySelectorAll('[role="tab"]');
-    expect([...tabs].map((t) => t.textContent)).toEqual(['STEM', 'Humaniora', 'Samhälle']);
+    // 1.18.1: Universitet is in Kurser, under the three stig buttons.
+    localStorage.setItem('swechan.homeStig', 'universitet');
+    render(<SystemsOverview />);
+    const tabs = (await screen.findByRole('tablist', { name: 'Universitetets stigar' })).querySelectorAll('[role="tab"]');
+    expect([...tabs].map((t) => t.getAttribute('aria-label'))).toEqual(['STEM', 'Humaniora', 'Samhälle']);
     // 1.17.2 (produktägaren): three stigar and no further division – no columns, no courses.
     expect(document.querySelector('.stig-columns')).toBeNull();
     expect(screen.queryByRole('list', { name: 'Kurser' })).toBeNull();
     const stig = await screen.findByRole('region', { name: 'Stigen' });
     expect(stig.querySelectorAll('.path-step.next')).toHaveLength(1);
     expect(screen.queryByText(/Öppna stigen/)).toBeNull();
-    fireEvent.click(screen.getByText(/Fokus:/));
+    fireEvent.click(screen.getByRole('button', { name: /^Fokus: / }));
     expect(screen.queryByRole('radio', { name: /Grundsvenska/ })).toBeNull();
     fireEvent.click(await screen.findByRole('radio', { name: /Humaniora/ }));
     fireEvent.click(screen.getByRole('button', { name: 'Spara' }));
     await waitFor(async () => expect((await getSettings()).focusPath).toBe('humaniora'));
     expect((await getSettings()).focusPathSince).toBeGreaterThan(0);
-    await screen.findAllByText('★ Fokus');
+    await waitFor(() => expect(document.querySelector('.uni-dot-star')).toBeTruthy());
   });
 
   it('1.16, 1.17.2: a path opens the university view on its page; an old link to a stig inside it opens the whole path', async () => {
     await setupTestEnv();
-    const { unmount } = render(<PathScreen id="stem" />);
-    await screen.findByRole('tab', { name: 'STEM', selected: true });
+    // 1.18.1: an old address opens Kurser with Universitet on the path's page.
+    localStorage.clear();
+    const { unmount } = render(<PathScreen id="humaniora" section="matematik" />);
+    await waitFor(() => expect(localStorage.getItem('swechan.uniPage')).toBe('humaniora'));
+    expect(localStorage.getItem('swechan.homeStig')).toBe('universitet');
     unmount();
-    render(<PathScreen id="stem" section="matematik" />);
-    await screen.findByRole('tab', { name: 'STEM', selected: true });
+    render(<SystemsOverview />);
+    await screen.findByRole('tab', { name: 'Humaniora', selected: true });
     const stig = await screen.findByRole('region', { name: 'Stigen' });
     expect(stig.querySelectorAll('.path-step').length).toBeGreaterThan(5);
     expect(stig.querySelectorAll('.path-step.next')).toHaveLength(1);

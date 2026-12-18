@@ -668,6 +668,7 @@ html[data-theme='dark'] { --c-grund-tint: #12301f; --c-stem-tint: #172647; --c-h
 .system-bar.grund { background: var(--c-grund); }
 .system-bar.vardag.on { color: #fff; outline: 2px solid var(--c-vardag); outline-offset: 2px; box-shadow: 0 3px 0 rgba(0, 0, 0, 0.15); }
 .system-bar.grund.on { color: #fff; outline: 2px solid var(--c-grund); outline-offset: 2px; box-shadow: 0 3px 0 rgba(0, 0, 0, 0.15); }
+.system-bar.universitet.on { color: #fff; outline: 2px solid var(--c-uni); outline-offset: 2px; box-shadow: 0 3px 0 rgba(0, 0, 0, 0.15); }
 .system-card.vardag { border-left-color: var(--c-vardag); } .system-card.grund { border-left-color: var(--c-grund); } .system-card.universitet { border-left-color: var(--c-uni); }
 
 /* Tones of a drawn stig */
@@ -703,9 +704,6 @@ html[data-theme='dark'] .uni-tab.on.tone-stem { color: var(--c-primary); }
 .stig-mini-node.next { width: 54px; height: 54px; border-width: 4px; opacity: 1; box-shadow: 0 4px 0 rgba(0, 0, 0, 0.14); }
 .stig-column-next { font-weight: 700; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 2.5em; }
 .stig-column-open { font-size: 11.5px; white-space: nowrap; font-weight: 800; color: var(--tone, var(--c-primary)); display: inline-flex; align-items: center; gap: 2px; }
-.uni-dots { display: flex; justify-content: center; gap: 6px; }
-.uni-dots span { width: 7px; height: 7px; border-radius: 50%; background: var(--c-border); transition: transform var(--t-normal) var(--ease-out), background var(--t-normal); }
-.uni-dots span.on { background: var(--c-primary); transform: scale(1.3); }
 
 /* The module menu (förslag 1A) */
 .menu-backdrop { position: fixed; inset: 0; z-index: 40; background: var(--c-overlay); opacity: 0.55; animation: menu-dim 0.22s ease-out both; }
@@ -1001,3 +999,68 @@ button.urara-profile-pic { padding: 0; cursor: pointer; font: inherit; }
 .setting-block { display: flex; flex-direction: column; align-items: flex-start; }
 .backup-row { gap: 12px; width: 100%; border: 1px solid var(--c-border); font: inherit; color: inherit; cursor: pointer; box-shadow: none; }
 .backup-preview { display: flex; flex-direction: column; align-items: flex-start; box-shadow: none; }
+
+/* 1.18.1: the jump button on a long stig, above the tab bar (PathView). */
+.stig-jump { position: fixed; z-index: 30; right: max(12px, calc((100vw - var(--content-max, 640px)) / 2 + 12px)); bottom: calc(var(--tabbar-h) + env(safe-area-inset-bottom) + 12px); display: flex; flex-direction: column; align-items: flex-end; gap: 8px; animation: fx-fade 0.2s ease-out; }
+.stig-jump-btn { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 16px 0 12px; border-radius: 999px; border: 1px solid var(--c-border); background: var(--c-surface); color: var(--c-text); font: inherit; font-size: var(--fs-sm); font-weight: 700; box-shadow: var(--shadow-md, 0 6px 18px rgba(0, 0, 0, 0.25)); cursor: pointer; }
+.stig-jump-btn.primary { background: var(--c-primary); border-color: transparent; color: #fff; }
+/* 1.18.1: the tools under the three stig buttons (Courses.tsx, SystemsOverview), always at the top. */
+.stig-tools { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 6px; min-height: 36px; }
+.stig-tool-link { display: inline-flex; align-items: center; gap: 2px; color: var(--c-text-muted); text-decoration: none; font-weight: 700; padding: 6px 2px; }
+.stig-tool-icons { display: inline-flex; gap: 2px; flex: none; }
+.stig-tool { display: inline-grid; place-items: center; width: 36px; height: 36px; border: 0; border-radius: 50%; background: transparent; color: var(--c-text-muted); cursor: pointer; text-decoration: none; padding: 0; }
+.stig-tool:active { background: var(--c-surface-2); }
+.stig-tool.on { color: var(--c-accent, #ffd54a); }
+.stig-tool.on svg path { fill: currentColor; }
+.uni-dots { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.uni-dots-name { font-size: var(--fs-sm); color: var(--tone, var(--c-text)); white-space: nowrap; }
+.uni-dots.tone-stem { --tone: var(--c-stem); } .uni-dots.tone-humaniora { --tone: var(--c-humaniora); } .uni-dots.tone-samhalle { --tone: var(--c-samhalle); }
+html[data-theme='dark'] .uni-dots.tone-stem, html.dark .uni-dots.tone-stem { --tone: var(--c-primary); }
+.uni-dots-row { display: inline-flex; align-items: center; }
+.uni-dot { display: inline-grid; place-items: center; width: 22px; height: 36px; border: 0; padding: 0; background: transparent; cursor: pointer; }
+.uni-dot-mark { width: 7px; height: 7px; border-radius: 4px; background: var(--c-text-muted); opacity: 0.55; transition: width var(--t-normal) var(--ease-out), opacity var(--t-normal); }
+.uni-dot.on .uni-dot-mark { width: 18px; opacity: 1; background: var(--tone, var(--c-uni)); }
+.uni-dot.tone-stem { --tone: var(--c-stem); } .uni-dot.tone-humaniora { --tone: var(--c-humaniora); } .uni-dot.tone-samhalle { --tone: var(--c-samhalle); }
+.uni-dot-star { color: var(--c-accent, #ffd54a); font-size: 10px; }
+.kurser-stigar .uni-pages { touch-action: pan-y; margin: 0 calc(-1 * var(--sp-4)); }
+.kurser-stigar .uni-pages.moving { overflow-x: clip; }
+.kurser-stigar .uni-page { padding: 0 var(--sp-4); }
+.uni-page-head { padding-top: 2px; }
+.stig-band { position: sticky; top: env(safe-area-inset-top); z-index: 6; margin: 0 calc(-1 * var(--sp-4)); padding: 4px var(--sp-4) 6px; background: var(--c-bg); }
+/* 1.18.1 (produktägaren 18 december): the home screen – the module and the review equal, side by side, filling
+   the screen; Dagens ord a small speech bubble from Urara. */
+.home { display: flex; flex-direction: column; min-height: calc(100dvh - var(--tabbar-h) - env(safe-area-inset-bottom) - env(safe-area-inset-top) - var(--sp-4) - var(--sp-6)); }
+.home > .day-card { flex: 1 1 auto; display: flex; flex-direction: column; }
+.day-parts { flex: 1 1 auto; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; min-height: 260px; }
+.day-part { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 4px; padding: 14px 12px 12px; border-radius: var(--r-lg); background: var(--c-surface-2); border: 1px solid var(--c-border); min-width: 0; }
+.day-part.done { background: transparent; }
+.day-part-art { position: relative; margin-bottom: 8px; }
+.day-part .today-art { width: 72px; height: 72px; }
+.day-part .icon-circle.big { width: 72px; height: 72px; }
+.day-part .icon-circle.big.done { background: var(--c-success-tint, var(--c-surface)); color: var(--c-success); }
+.day-part-check { position: absolute; right: -4px; bottom: -2px; width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; background: var(--c-success); color: #fff; border: 2px solid var(--c-surface); }
+.day-part-kicker { margin: 0; color: var(--c-text-muted); font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; font-size: 10.5px; }
+.day-part-title { font-size: var(--fs-md); line-height: 1.25; overflow-wrap: anywhere; hyphens: auto; }
+.day-part-sub { flex: 1 1 auto; }
+.day-part .today-go { margin-top: auto; padding-block: 12px; }
+.day-part-done { margin-top: auto; align-self: stretch; text-align: center; padding: 10px 0; font-weight: 800; color: var(--c-text-muted); border-radius: var(--r-pill, 999px); border: 1px dashed var(--c-border); }
+.day-part.done .day-part-done { color: var(--c-success); border-style: solid; border-color: var(--c-success); }
+.day-card .day-rows { margin-top: 2px; }
+/* Dagens ord: Urara's bubble. */
+.wotd.wotd-bubble { align-self: flex-start; max-width: calc(100% - 8px); margin: -6px 0 0 6px; display: flex; align-items: center; gap: 4px; perspective: 600px; }
+.wotd-bubble .wotd-inner { min-height: 0; width: auto; }
+.wotd-bubble .wotd-face { display: flex; align-items: center; gap: 8px; padding: 8px 12px; border-radius: 16px; position: relative; }
+.wotd-bubble .wotd-face::before { content: ''; position: absolute; top: -7px; left: 18px; width: 14px; height: 14px; background: inherit; border-left: inherit; border-top: inherit; transform: rotate(45deg); border-radius: 3px 0 0 0; }
+.wotd-bubble.flipped .wotd-inner { transform: rotateX(180deg); }
+.wotd-bubble .wotd-back { transform: rotateX(180deg); grid-template-columns: none; }
+.wotd-bubble .wotd-back::before { display: none; }
+.wotd-kicker { font-size: 10.5px; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; color: var(--c-text-muted); }
+.wotd-bubble .wotd-lemma { font-size: var(--fs-md); }
+.wotd-turn { display: inline-grid; color: var(--c-text-muted); animation: wotd-nudge 4s ease-in-out 1.5s 2; }
+@keyframes wotd-nudge { 0%, 85%, 100% { transform: rotate(0); } 92% { transform: rotate(-160deg); } }
+.wotd-bubble .wotd-art { width: 32px; height: 32px; flex: none; }
+.wotd-bubble .wotd-ja { font-size: var(--fs-sm); }
+.wotd-bubble .wotd-open { flex: none; display: inline-grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--c-border); background: var(--c-surface); color: var(--c-text-muted); cursor: pointer; }
+html.reduce-motion .wotd-turn { animation: none; }
+@media (prefers-reduced-motion: reduce) { html:not(.full-motion) .wotd-turn { animation: none; } }
+html[data-theme='dark'] .uni-dot.tone-stem, html.dark .uni-dot.tone-stem { --tone: var(--c-primary); }

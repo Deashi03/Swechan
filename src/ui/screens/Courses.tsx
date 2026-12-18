@@ -6,13 +6,13 @@
  */
 import { PageSkeleton } from '../components/Skeleton';
 import { useLiveQuery } from 'dexie-react-hooks';
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import type { SystemId, TrackPath } from '../../content/tracks';
 import { getContent } from '../../content/repository';
 import { getDb } from '../../storage/db';
 import { updateSettings } from '../../storage/settings';
 import { useSettings, useToday, useTrackPath } from '../app/hooks';
-import { goBack, href } from '../app/router';
+import { goBack, href, navigate } from '../app/router';
 import { Art } from '../art/LazyArt';
 import { BottomSheet } from '../components/BottomSheet';
 import { Icon } from '../components/Icon';
@@ -23,6 +23,7 @@ import { toast } from '../components/Toast';
 import { StigView } from '../home/StigView';
 import { homeStigar } from '../home/stigar';
 import { recommendedModule } from '../../modules/moduleService';
+import { showStigarNext } from './Explore';
 
 const fmt = (n: number) => n.toLocaleString('sv-SE');
 
@@ -57,26 +58,49 @@ function useOpened(): Set<string> {
 }
 
 /**
- * Kurser, at the top. 1.17 (del 2, punkt 9): the stigar live here (until 1.17 on the home screen). Three buttons
- * choose the stig; Vardagssvenska and Grundsvenska are drawn below, whole and freely scrollable, and Universitet
- * opens STEM, Humaniora and Samhälle. Urara hops here from the module she finished to the next one.
+ * Kurser, at the top. 1.17 (del 2, punkt 9): the stigar live here (until 1.17 on the home screen).
+ * 1.18.1 (produktägaren 18 december): the three stig buttons are always at the top, whichever stig is shown –
+ * Universitet too opens here, in place, so no stig needs a back arrow. Universitet's STEM, Humaniora and
+ * Samhälle are pages that are swiped like the iPhone's home screen. What used to lie above the stig (the search,
+ * Ämnen och Min kö, the courses, the focus) is a slim row of tools in the same band, so nothing is out of reach
+ * while scrolling, and "Nästa modul" (PathView) leads back to Urara.
  */
-export function SystemsOverview() {
+export function SystemsOverview({ onSearch, onTopics }: { onSearch?: () => void; onTopics?: () => void }) {
   const path = useTrackPath();
   const done = useDone();
   const learned = useLearned();
   const recId = useRecommendedId();
+  const settings = useSettings();
   const [stig, setStig] = useState<string>(() => { try { return localStorage.getItem('swechan.homeStig') ?? 'vardag'; } catch { return 'vardag'; } });
-  const choose = (id: string) => { setStig(id); try { localStorage.setItem('swechan.homeStig', id); } catch { /* private mode */ } };
+  const choose = (id: string) => {
+    if (id === stig) { window.scrollTo({ top: 0, behavior: 'smooth' }); return; }
+    setStig(id);
+    try { localStorage.setItem('swechan.homeStig', id); } catch { /* private mode */ }
+  };
   const hop = useHop();
-  if (!path || !done) return null;
+  const [uniPage, setUniPage] = useState<string | null>(() => { try { return localStorage.getItem('swechan.uniPage'); } catch { return null; } });
+  const [picking, setPicking] = useState(false);
+  // The tools work before the stigar are read, so Ämnen and the search are never waiting on them.
+  if (!path || !done) return (
+    <section className="stack-sm" aria-label="Tre stigar">
+      <div className="stig-bar"><div className="stig-tools"><span /><span className="stig-tool-icons">
+        {onTopics && <button type="button" className="stig-tool" onClick={onTopics} aria-label="Ämnen och Min kö"><Icon name="menu" size={18} /></button>}
+        {onSearch && <button type="button" className="stig-tool" onClick={onSearch} aria-label="Sök moduler, ämnen och ord"><Icon name="search" size={18} /></button>}
+      </span></div></div>
+    </section>
+  );
   const repo = getContent();
   const newWordsOf = (id: string) => (repo.getModule(id)?.words ?? []).filter((w) => !learned?.has(w.senseId)).length;
   const stigar = homeStigar(path);
-  const shown = stigar.find((st) => st.id === stig && st.id !== 'universitet') ?? stigar[0]!;
+  const shown = stigar.find((st) => st.id === stig) ?? stigar[0]!;
+  const uni = shown.id === 'universitet';
+  const paths = path.universityPaths().filter((p) => !p.standalone);
+  const page = Math.max(0, paths.findIndex((p) => p.id === (uniPage ?? settings.focusPath)));
+  const setPage = (i: number) => { const id = paths[i]?.id ?? null; setUniPage(id); try { if (id) localStorage.setItem('swechan.uniPage', id); } catch { /* private mode */ } };
+  const focus = settings.focusPath;
+  const pageId = paths[page]?.id;
   return (
     <section className="stack-sm" aria-label="Tre stigar">
-      {/* 1.18 (del 1, B4): the three buttons stay at the top while the stig scrolls. */}
       <div className="stig-bar">
       <div className="system-bars three" role="group" aria-label="Stigar">
         {stigar.map((st) => {
@@ -84,22 +108,47 @@ export function SystemsOverview() {
           const ids = course ? path.modulesOfCourse(course) : st.ids;
           const doneN = ids.filter((id) => done.has(id)).length;
           const label = `${st.titleSv}${course ? `, ${course.titleSv}` : ''}: ${doneN} av ${ids.length} moduler`;
-          const body = (
-            <>
+          return (
+            <button key={st.id} type="button" className={`system-bar ${st.tone}${shown.id === st.id ? ' on' : ''}`} aria-pressed={shown.id === st.id} aria-label={label} onClick={() => choose(st.id)}>
               <strong>{st.titleSv}</strong>
               <ProgressBar value={doneN} max={ids.length} label={st.titleSv} onPrimary />
               <span className="xsmall">{fmt(doneN)} av {fmt(ids.length)}</span>
-            </>
+            </button>
           );
-          return st.id === 'universitet'
-            ? <a key={st.id} className={`system-bar ${st.tone}`} href={href(st.route)} aria-label={`${label}. Öppna Universitet`}>{body}</a>
-            : <button key={st.id} type="button" className={`system-bar ${st.tone}${shown.id === st.id ? ' on' : ''}`} aria-pressed={shown.id === st.id} aria-label={label} onClick={() => choose(st.id)}>{body}</button>;
         })}
       </div>
+      <div className="stig-tools">
+        {uni ? (
+          <div className={`uni-dots tone-${pageId}`}>
+            <strong className="uni-dots-name" aria-live="polite">{paths[page]?.titleSv}{focus === pageId && <span className="uni-dot-star" aria-label=", i fokus"> ★</span>}</strong>
+            <span role="tablist" aria-label="Universitetets stigar" className="uni-dots-row">
+              {paths.map((sp, i) => (
+                <button key={sp.id} type="button" role="tab" id={`uni-tab-${sp.id}`} aria-selected={i === page} aria-controls="uni-page" aria-label={sp.titleSv} className={`uni-dot tone-${sp.id}${i === page ? ' on' : ''}`} onClick={() => setPage(i)}>
+                  <span className="uni-dot-mark" aria-hidden />
+                </button>
+              ))}
+            </span>
+          </div>
+        ) : (
+          <a className="stig-tool-link xsmall" href={href(shown.route)}>Kurser och spår <Icon name="chevron" size={12} /></a>
+        )}
+        <span className="stig-tool-icons">
+          {uni && (
+            <button type="button" className={`stig-tool${focus ? ' on' : ''}`} onClick={() => setPicking(true)} aria-label={`Fokus: ${focus ? paths.find((p) => p.id === focus)?.titleSv : 'inget'}. Välj fokus`}>
+              <Icon name="star" size={18} />
+            </button>
+          )}
+          {onTopics && <button type="button" className="stig-tool" onClick={onTopics} aria-label="Ämnen och Min kö"><Icon name="menu" size={18} /></button>}
+          {onSearch && <button type="button" className="stig-tool" onClick={onSearch} aria-label="Sök moduler, ämnen och ord"><Icon name="search" size={18} /></button>}
+        </span>
       </div>
-      <a className="row xsmall stig-open" href={href(shown.route)}>Kurser och spår i {shown.titleSv} <Icon name="chevron" size={14} /></a>
-      {/* 1.17.1 (S1): the stig is part of the page, and the page scrolls it. */}
-      <StigView key={shown.id} path={path} ids={shown.ids} done={done} tone={shown.tone} title={shown.titleSv} newWordsOf={newWordsOf} currentId={recId} hop={hop} urara={{ name: 'urara', play: false, label: 'Urara' }} page />
+      </div>
+      {uni ? (
+        <UniversityPages path={path} done={done} paths={paths} page={page} setPage={setPage} newWordsOf={newWordsOf} recId={recId} hop={hop} />
+      ) : (
+        <StigView key={shown.id} path={path} ids={shown.ids} done={done} tone={shown.tone} title={shown.titleSv} newWordsOf={newWordsOf} currentId={recId} hop={hop} urara={{ name: 'urara', play: false, label: 'Urara' }} page />
+      )}
+      {picking && <FocusSheet path={path} current={settings.focusPath} onClose={() => setPicking(false)} onSaved={(id) => { const i = paths.findIndex((p) => p.id === id); if (i >= 0) setPage(i); }} />}
     </section>
   );
 }
@@ -135,7 +184,7 @@ export function SystemScreen({ id, initialPath }: { id: SystemId; initialPath?: 
   const done = useDone();
   const opened = useOpened();
   if (!path || !done) return <PageSkeleton />;
-  if (id === 'universitet') return <UniversityView path={path} done={done} initialPath={initialPath} />;
+  if (id === 'universitet') return <UniversityRedirect initialPath={initialPath} />;
   const sys = path.systems.find((s) => s.id === id)!;
   const repo = getContent();
   return (
@@ -173,90 +222,96 @@ export function SystemScreen({ id, initialPath }: { id: SystemId; initialPath?: 
   );
 }
 
-/** The page of the university view the learner looked at last (kept while the app is open). */
-let lastUniPage: string | null = null;
-
 /**
- * 1.16 (etapp 3, produktägarens beslut 17 december): Universitet. STEM, Humaniora and Samhälle lie side by side;
- * the learner swipes sideways between them or taps a tab. Each of them shows its own stigar (Naturvetenskap,
- * Matematik, Teknik & data …) as columns beside each other, with the next modules of each; a column opens the
- * whole drawn stig. Grundsvenska is a stig of its own (Kurser and the home screen) and is not shown here.
+ * 1.18.1 (produktägaren 18 december: "swipa mellan som en iPhone"): STEM, Humaniora and Samhälle as pages. The
+ * page follows the finger sideways and snaps to the next or back; a short flick is enough. Only one page is
+ * drawn (1.17.2: never a sideways scroller as tall as a stig), and the transform is only there during the swipe.
  */
-function UniversityView({ path, done, initialPath }: { path: TrackPath; done: Set<string>; initialPath?: string }) {
+function UniversityPages({ path, done, paths, page, setPage, newWordsOf, recId, hop }: {
+  path: TrackPath; done: Set<string>; paths: ReturnType<TrackPath['universityPaths']>; page: number; setPage: (i: number) => void;
+  newWordsOf: (id: string) => number; recId?: string; hop?: ReturnType<typeof useHop>;
+}) {
+  const box = useRef<HTMLDivElement>(null);
+  const drag = useRef<{ x: number; y: number; t: number; dx: number; on: boolean } | null>(null);
+  const enter = useRef<number>(0);
+  const clipOff = useRef<number | undefined>(undefined);
   const settings = useSettings();
   const repo = getContent();
-  const learned = useLearned();
-  const newWordsOf = (id: string) => (repo.getModule(id)?.words ?? []).filter((w) => !learned?.has(w.senseId)).length;
-  const recId = useRecommendedId();
-  const hop = useHop();
-  const paths = path.universityPaths();
-  const sys = path.systems.find((s) => s.id === 'universitet')!;
-  const [picking, setPicking] = useState(false);
-  const start = Math.max(0, paths.findIndex((p) => p.id === (initialPath ?? lastUniPage ?? settings.focusPath)));
-  const [page, setPage] = useState(start);
-  useEffect(() => { lastUniPage = paths[page]?.id ?? null; }, [page, paths]);
-  // 1.17.2: one page at a time, no sideways scroller. A scroller as tall as a whole stig was a surface tens of
-  // thousands of pixels tall that iOS Safari left blank or stopped between two pages. A swipe still turns the page.
-  const go = (i: number) => {
-    if (i < 0 || i >= paths.length || i === page) return;
-    setPage(i);
+  const set = (dx: number, ms = 0) => {
+    const el = box.current;
+    if (!el) return;
+    el.style.transition = ms ? `transform ${ms}ms cubic-bezier(0.22, 1, 0.36, 1), opacity ${ms}ms ease-out` : 'none';
+    el.style.transform = dx ? `translate3d(${dx}px, 0, 0)` : '';
+    el.style.opacity = dx ? String(Math.max(0.35, 1 - Math.abs(dx) / (el.clientWidth * 1.4))) : '';
+    // The frame clips the sides only while a page moves: a tall clipped layer at rest is what iOS left blank (1.17.2).
+    const frame = el.parentElement;
+    if (!frame) return;
+    clearTimeout(clipOff.current);
+    if (dx) frame.classList.add('moving');
+    else clipOff.current = window.setTimeout(() => frame.classList.remove('moving'), ms + 40);
   };
-  const swipe = useRef<{ x: number; y: number } | null>(null);
-  const onDown = (e: React.PointerEvent) => { swipe.current = { x: e.clientX, y: e.clientY }; };
-  const onUp = (e: React.PointerEvent) => {
-    const s0 = swipe.current;
-    swipe.current = null;
-    if (!s0) return;
-    const dx = e.clientX - s0.x, dy = e.clientY - s0.y;
-    if (Math.abs(dx) > 60 && Math.abs(dx) > 1.6 * Math.abs(dy)) go(page + (dx < 0 ? 1 : -1));
+  const turn = (to: number) => {
+    const el = box.current;
+    if (to < 0 || to >= paths.length || to === page || !el) { set(0, 220); return; }
+    const w = el.clientWidth || 360;
+    const dir = to > page ? 1 : -1;
+    if (reducedMotion()) { set(0); setPage(to); return; }
+    set(-dir * w, 200);
+    enter.current = dir;
+    setTimeout(() => setPage(to), 200);
   };
-  const focus = settings.focusPath;
-  const focusTitle = focus ? paths.find((p) => p.id === focus)?.titleSv : undefined;
+  // The new page comes in from the side it was swiped from.
+  useLayoutEffect(() => {
+    const dir = enter.current;
+    enter.current = 0;
+    const el = box.current;
+    if (!dir || !el) return;
+    set(dir * (el.clientWidth || 360) * 0.6);
+    void el.offsetWidth;
+    set(0, 260);
+    const t = setTimeout(() => { if (box.current) { box.current.style.transition = ''; box.current.style.opacity = ''; } }, 280);
+    return () => clearTimeout(t);
+  }, [page]);
+  const onDown = (e: React.PointerEvent) => { if (e.pointerType === 'mouse' && e.button !== 0) return; drag.current = { x: e.clientX, y: e.clientY, t: performance.now(), dx: 0, on: false }; };
+  const onMove = (e: React.PointerEvent) => {
+    const d = drag.current;
+    if (!d) return;
+    const dx = e.clientX - d.x, dy = e.clientY - d.y;
+    if (!d.on) {
+      if (Math.abs(dy) > 10 && Math.abs(dy) > Math.abs(dx)) { drag.current = null; return; }
+      if (Math.abs(dx) < 10) return;
+      d.on = true;
+    }
+    // Rubber band at the first and the last page.
+    const edge = (dx > 0 && page === 0) || (dx < 0 && page === paths.length - 1);
+    d.dx = edge ? dx * 0.3 : dx;
+    set(d.dx);
+  };
+  const onUp = () => {
+    const d = drag.current;
+    drag.current = null;
+    if (!d?.on) return;
+    const w = box.current?.clientWidth || 360;
+    const v = d.dx / Math.max(1, performance.now() - d.t);
+    if (d.dx < -w * 0.25 || v < -0.5) turn(page + 1);
+    else if (d.dx > w * 0.25 || v > 0.5) turn(page - 1);
+    else set(0, 220);
+  };
+  const sp = paths[page];
+  if (!sp) return null;
+  const mods = path.modulesOfPath(sp.id);
+  const n = mods.filter((m) => done.has(m)).length;
+  const ids = mods.filter((m) => repo.getModule(m));
   return (
-    <div className="stack uni-view">
-      <PageHeader title="Kurser" onBack={() => goBack({ name: 'explore' })} />
-      <header className="stack-sm">
-        <h1 className="system-title universitet">Universitet</h1>
-        <p className="small muted" style={{ margin: 0 }}>{sys.descriptionSv}</p>
-      </header>
-      <button className="card clickable focus-row row" onClick={() => setPicking(true)}>
-        <span className="grow small" style={{ textAlign: 'left' }}>Fokus: <strong>{focusTitle ?? 'inget'}</strong><br /><span className="xsmall muted">{focusTitle ? 'Får två av tre universitetsdagar' : 'Alla stigar turas om i ordningen'}</span></span>
-        <span className="small" style={{ color: 'var(--c-primary)', fontWeight: 700 }}>{focusTitle ? 'Ändra' : 'Välj'} ›</span>
-      </button>
-      {/* 1.17.1: the tabs sit on a band of their own at the top of the screen, never on top of the stigar. */}
-      <div className="uni-tabs-bar">
-      <div className="uni-tabs" role="tablist" aria-label="Stigar">
-        {paths.map((sp, i) => (
-          <button key={sp.id} role="tab" id={`uni-tab-${sp.id}`} aria-selected={i === page} aria-controls={`uni-page-${sp.id}`} className={`uni-tab tone-${sp.id}${i === page ? ' on' : ''}`} onClick={() => go(i)}>
-            {sp.titleSv}{focus === sp.id && <span aria-label=", i fokus"> ★</span>}
-          </button>
-        ))}
-      </div>
-      </div>
-      <div className="uni-pages" onPointerDown={onDown} onPointerUp={onUp} onPointerCancel={() => { swipe.current = null; }}>
-        {paths.map((sp, i) => {
-          if (i !== page) return null;
-          const mods = path.modulesOfPath(sp.id);
-          const n = mods.filter((m) => done.has(m)).length;
-          const ids = mods.filter((m) => repo.getModule(m));
-          return (
-            <section key={sp.id} className={`uni-page tone-${sp.id}`} role="tabpanel" id={`uni-page-${sp.id}`} aria-labelledby={`uni-tab-${sp.id}`}>
-              <div className="stack-sm">
-                <div className="row between">
-                  <span className="small muted">{sp.descriptionSv}</span>
-                  {focus === sp.id && <span className="badge focus">★ Fokus</span>}
-                </div>
-                <ProgressBar value={n} max={mods.length} label={`${sp.titleSv}: ${n} av ${mods.length}`} />
-                <span className="xsmall muted">{fmt(n)} av {fmt(mods.length)} moduler klara</span>
-              </div>
-              {/* 1.17.2 (produktägaren): Universitet has three stigar, STEM, Humaniora and Samhälle, with no further
-                  division – one stig each, in the order the modules come. */}
-              <StigView path={path} ids={ids} done={done} tone={sp.id} title={sp.titleSv} newWordsOf={newWordsOf} currentId={recId} hop={hop} page />
-            </section>
-          );
-        })}
-      </div>
-      {picking && <FocusSheet path={path} current={settings.focusPath} onClose={() => setPicking(false)} onSaved={(id) => { const i = paths.findIndex((p) => p.id === id); if (i >= 0) go(i); }} />}
+    <div className="uni-pages" onPointerDown={onDown} onPointerMove={onMove} onPointerUp={onUp} onPointerCancel={() => { drag.current = null; set(0, 220); }}>
+      <section ref={box} key={sp.id} className={`uni-page tone-${sp.id}`} role="tabpanel" id="uni-page" aria-labelledby={`uni-tab-${sp.id}`}>
+        <div className="stack-xs uni-page-head">
+          <span className="small muted">{sp.descriptionSv}{settings.focusPath === sp.id ? ' Fokus: får två av tre universitetsdagar.' : ''}</span>
+          <ProgressBar value={n} max={mods.length} label={`${sp.titleSv}: ${n} av ${mods.length}`} />
+          <span className="xsmall muted">{fmt(n)} av {fmt(mods.length)} moduler klara</span>
+        </div>
+        <StigView path={path} ids={ids} done={done} tone={sp.id} title={sp.titleSv} newWordsOf={newWordsOf} currentId={recId} hop={hop} page />
+      </section>
     </div>
   );
 }
@@ -306,6 +361,21 @@ function FocusSheet({ path, current, onClose, onSaved }: { path: TrackPath; curr
     </BottomSheet>
   );
 }
+
+/** 1.18.1: Universitet lives in Kurser now; the old address (the blue card, links) opens it there. */
+function UniversityRedirect({ initialPath }: { initialPath?: string }) {
+  useEffect(() => {
+    try {
+      localStorage.setItem('swechan.homeStig', 'universitet');
+      if (initialPath) localStorage.setItem('swechan.uniPage', initialPath);
+    } catch { /* private mode */ }
+    showStigarNext();
+    navigate({ name: 'explore' }, { replace: true });
+  }, [initialPath]);
+  return <PageSkeleton />;
+}
+
+const reducedMotion = () => document.documentElement.classList.contains('reduce-motion') || (!document.documentElement.classList.contains('full-motion') && !!window.matchMedia?.('(prefers-reduced-motion: reduce)').matches);
 
 /** A track of Vardagssvenska as a drawn stig (1.16: until 1.15 a list, six modules at a time). */
 export function TrackScreen({ system, track }: { system: SystemId; track: string }) {
@@ -369,7 +439,8 @@ function StigScreen({ path, back, onBack, title, art, ids, intro, tone }: { path
   const newWordsOf = (id: string) => (repo.getModule(id)?.words ?? []).filter((w) => !learned?.has(w.senseId)).length;
   return (
     <div className={`stack tone-${tone}`}>
-      <PageHeader title={back} onBack={onBack} />
+      {/* 1.18.1: the back arrow stays at the top while the stig scrolls. */}
+      <div className="stig-band"><PageHeader title={back} onBack={onBack} /></div>
       <header className="row" style={{ gap: 12 }}>
         <Art id={art} size={52} />
         <div className="grow stack-xs">

@@ -56,7 +56,10 @@ describe('Kurser (catalog navigation)', () => {
 
   it('search results are typed and paginated (max 8 per page)', async () => {
     wrap(<Explore />);
-    fireEvent.change(screen.getByLabelText('Global sökning'), { target: { value: 'och' } });
+    // 1.18.1: on the stigar the search is a tool in the band.
+    const tool = screen.queryByRole('button', { name: 'Sök moduler, ämnen och ord' });
+    if (tool) fireEvent.click(tool);
+    fireEvent.change(await screen.findByLabelText('Global sökning'), { target: { value: 'och' } });
     const planned = await screen.findByRole('region', { name: 'Planerade moduler' });
     expect(within(planned).getAllByRole('listitem').length).toBe(SEARCH_PAGE_SIZE);
     expect(within(planned).getByText(/Sida 1 av/)).toBeInTheDocument();

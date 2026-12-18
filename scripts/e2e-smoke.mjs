@@ -193,6 +193,12 @@ async function tallSurfaces(where) {
   assert(tall.length === 0, `1.17.2: nothing painted in ${where} is taller than 4 000 px (${tall.slice(0, 4).join(', ') || 'none'})`);
 }
 // 1.17.1: Kurser shows the stigar first; the topics and Min kö are one tap away.
+/** 1.18.1: on the stigar the search is a tool in the band at the top. */
+const openSearch = async () => {
+  const input = page.getByLabel('Global sökning');
+  if (!(await input.isVisible().catch(() => false))) await page.getByRole('button', { name: 'Sök moduler, ämnen och ord' }).click();
+  await input.waitFor();
+};
 const toTopics = () => page.getByRole('button', { name: 'Ämnen och Min kö' }).click();
 const homeReady = () => page.getByRole('heading', { name: 'Dagens repetition' }).waitFor();
 // 1.18 (del 1): one card for the day – the part is the card's button when it is next, otherwise its row.
@@ -388,7 +394,7 @@ try {
       await shot('06b-greeting');
       await click('Till dagens pass');
       await homeReady();
-      assert(await visible(page.getByText(/\d+ ord att repetera/)), 'day 2: review of yesterday\'s words (1.3: what is due, one card per word)');
+      assert(await visible(page.locator('.day-part').filter({ hasText: 'att repetera' }).getByText(/^\d+ ord$/)), 'day 2: review of yesterday\'s words (1.3: what is due, one card per word)');
       await shot('07-home-day2');
       await startReview();
       await runExercises('Dagens repetition är klar!');
@@ -409,21 +415,24 @@ try {
 
   // 1.6 (etapp 1): after a Vardagssvenska module the recommended module is in Universitetsord
   await toDay(4);
-  assert(await visible(page.locator('.day-card').getByText(/Dagens modul · Universitetsord/)), 'day 3: the recommended module is in Universitetsord');
+  assert(await visible(page.locator('.day-card').getByText(/Universitetsord ·/)), 'day 3: the recommended module is in Universitetsord');
   await shot('07b-home-university-day');
   // 1.17 (del 2): in Kurser the Vardagssvenska stig waits at its next module; the blue card leads to the university stigar
   await page.goto(`${BASE}#/explore`);
   assert(await visible(page.getByRole('region', { name: 'Stigen' }).getByRole('button', { name: /Vardagssvenska, nästa på stigen$/ })), 'day 3: the Vardagssvenska stig waits at its next module');
-  await page.locator('a.system-bar.universitet').click();
-  assert(await visible(page.getByRole('tablist', { name: 'Stigar' })), 'the blue card opens the university view');
-  // 1.16 (etapp 2–4), 1.17 (D3): the back arrow returns to where the learner came from, the columns are stigar
-  // of their own, and the module menu
+  await page.locator('button.system-bar.universitet').click();
+  assert(await visible(page.getByRole('tablist', { name: 'Universitetets stigar' })), '1.18.1: the Universitet button opens the university pages in place');
+  // 1.18.1 (produktägaren): the three stig buttons and the tools stay at the top however far the stig is scrolled,
+  // and "Nästa modul" leads back to Urara.
   {
-    await page.getByRole('button', { name: 'Tillbaka' }).click();
-    assert(await visible(page.getByRole('heading', { name: 'Kurser', level: 1 })), '1.16: Kurser → Universitet → tillbaka leads to Kurser');
-    await page.locator('a.system-bar.universitet').click();
-    // 1.17.2: three stigar in Universitet, one per tab, with no further division.
-    const uniStig = page.locator('#uni-page-stem').getByRole('region', { name: 'Stigen' });
+    await page.mouse.wheel(0, -8000);
+    await page.waitForTimeout(600);
+    assert(await visible(page.locator('button.system-bar.vardag')) && await visible(page.getByRole('button', { name: 'Sök moduler, ämnen och ord' })), '1.18.1: the stig buttons and the tools stay at the top while scrolling');
+    assert(await visible(page.getByRole('button', { name: 'Till nästa modul' })), '1.18.1: "Nästa modul" appears when Urara is off the screen');
+    await page.getByRole('button', { name: 'Till nästa modul' }).click();
+    await page.waitForTimeout(400);
+    // 1.17.2: three stigar in Universitet, one per page, with no further division.
+    const uniStig = page.locator('#uni-page.tone-stem').getByRole('region', { name: 'Stigen' });
     assert(await visible(uniStig.getByRole('button', { name: /nästa på stigen$/ })), '1.17.2: STEM is one stig with its next module');
     assert((await page.locator('.stig-columns').count()) === 0, '1.17.2: no columns inside STEM');
     await page.waitForTimeout(300);
@@ -431,11 +440,18 @@ try {
     await tallSurfaces('Universitet');
     await page.getByRole('tab', { name: /Samhälle/ }).click();
     await page.waitForTimeout(600);
-    assert((await page.locator('.uni-page').count()) === 1 && (await page.locator('#uni-page-samhalle').count()) === 1, '1.17.2: the Samhälle tab shows its page alone');
-    assert(await visible(page.locator('#uni-page-samhalle').getByRole('region', { name: 'Stigen' }).getByRole('button', { name: /nästa på stigen$/ })), '1.17.2: Samhälle is one stig with its next module');
+    assert((await page.locator('.uni-page').count()) === 1 && (await page.locator('#uni-page.tone-samhalle').count()) === 1, '1.17.2: the Samhälle tab shows its page alone');
+    assert(await visible(page.locator('#uni-page.tone-samhalle').getByRole('region', { name: 'Stigen' }).getByRole('button', { name: /nästa på stigen$/ })), '1.17.2: Samhälle is one stig with its next module');
     await shot('07d-university-samhalle');
-    await page.getByRole('button', { name: 'Tillbaka' }).click();
-    await page.getByRole('heading', { name: 'Kurser', level: 1 }).waitFor();
+    // 1.18.1: a swipe turns the page, like the iPhone's home screen.
+    {
+      const y = 420;
+      await page.mouse.move(80, y); await page.mouse.down();
+      for (let i = 1; i <= 12; i++) { await page.mouse.move(80 + i * 18, y); await page.waitForTimeout(16); }
+      await page.mouse.up();
+      await page.waitForTimeout(700);
+      assert((await page.locator('#uni-page.tone-humaniora').count()) === 1, '1.18.1: swiping right from Samhälle shows Humaniora');
+    }
     await page.getByRole('button', { name: /^Grundsvenska: / }).click();
     assert(await visible(page.getByRole('region', { name: 'Stigen' }).getByRole('button', { name: /Universitetsord, (nästa på stigen|rekommenderad i dag)$/ })), '1.16: Grundsvenska is drawn as a stig of its own');
     await page.getByRole('region', { name: 'Stigen' }).getByRole('button', { name: /(nästa på stigen|rekommenderad i dag)$/ }).click();
@@ -474,6 +490,7 @@ try {
 
   // Explore + dictionary tabs -------------------------------------------------
   await page.getByRole('link', { name: 'Kurser' }).click();
+  await openSearch();
   await page.getByLabel('Global sökning').fill('分子');
   assert(await visible(page.getByText('molekyl', { exact: true })), 'global search finds Swedish word from Japanese kanji');
   await page.getByRole('link', { name: 'Ordbok' }).click();
@@ -521,11 +538,11 @@ try {
 
   // Etapp 11: the university view, choosing a focus, and a module outside the order ----------------
   await page.goto(`${BASE}#/courses/universitet`);
-  assert(await visible(page.getByRole('tablist', { name: 'Stigar' })), 'Universitet shows its paths as tabs');
-  await page.getByText(/Fokus:/).first().click();
+  assert(await visible(page.getByRole('tablist', { name: 'Universitetets stigar' })), 'Universitet shows its paths as pages');
+  await page.getByRole('button', { name: /^Fokus: / }).click();
   await page.getByRole('radio', { name: /Humaniora/ }).click();
   await click('Spara');
-  assert(await visible(page.getByText('★ Fokus').first()), 'the focus path is marked');
+  assert(await visible(page.locator('.uni-dot-star').first()), 'the focus path is marked');
   await page.goto(`${BASE}#/courses/universitet/stig/stem`);
   assert(await visible(page.getByRole('tab', { name: /STEM/, selected: true })) && (await page.getByRole('list', { name: 'Kurser' }).count()) === 0, '1.17.2: a path opens its one stig, without courses');
   await page.goto(`${BASE}#/module/m.kvantmekanikens-grundideer`);
@@ -581,6 +598,7 @@ try {
   assert(await visible(page.getByText(/Vardagssvenska · /)), 'the module page shows its system and track');
   await doModule('Vanliga grönsaker', { promptIncludes: '- potatis – じゃがいも' });
   await page.goto(`${BASE}#/explore`);
+  await openSearch();
   await page.getByLabel('Global sökning').fill('Skära och hacka');
   await page.getByRole('link', { name: /Skära och hacka/ }).first().click();
   assert(await visible(page.getByRole('button', { name: /Starta: Lär dig orden/ })), 'another module is found by search and can be started');

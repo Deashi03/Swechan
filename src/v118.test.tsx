@@ -17,11 +17,15 @@ describe('1.18 del 1: startsidan', () => {
   beforeEach(async () => { await setupTestEnv(); clearLiveCache(); localStorage.clear(); });
   afterEach(async () => { cleanup(); await new Promise((r) => setTimeout(r, 300)); });
 
-  it('has one card for the day with exactly one Börja, and no time estimate or "I morgon"', async () => {
+  it('has one card for the day, the module and the review side by side, and no time estimate or "I morgon"', async () => {
     const { container } = render(<DictionarySheetProvider><Home /></DictionarySheetProvider>);
     await screen.findByText(/Dagens modul/, {}, { timeout: 4000 });
     expect(container.querySelectorAll('.day-card')).toHaveLength(1);
-    expect(container.querySelectorAll('.day-card .today-go')).toHaveLength(1);
+    // 1.18.1: two equal parts; on the first day only the module has a button (no words to review yet).
+    expect(container.querySelectorAll('.day-card .day-part')).toHaveLength(2);
+    for (const part of container.querySelectorAll('.day-card .day-part')) expect(part.querySelectorAll('.today-go').length).toBeLessThanOrEqual(1);
+    expect(container.querySelector('.day-part[data-state="open"] .today-go')).toBeTruthy();
+    expect(container.textContent).not.toMatch(/Samtalsövning/);
     expect(container.textContent).not.toMatch(/ungefär \d+ min|I morgon:|En av dem räcker/);
   });
 
@@ -45,7 +49,10 @@ describe('1.18 del 1: tillbaka till stigen', () => {
     expect(localStorage.getItem('swechan.homeStig')).toBe(grund!.id);
     const up = path.universityPaths().find((p) => !p.standalone)!;
     const mod = path.modulesOfPath(up.id).find((id) => getContent().getModule(id))!;
-    expect(stigRouteFor(path, mod)).toEqual({ name: 'studyPath', id: up.id });
+    // 1.18.1: Universitet is in Kurser, on the module's page.
+    expect(stigRouteFor(path, mod)).toEqual({ name: 'explore' });
+    expect(localStorage.getItem('swechan.homeStig')).toBe('universitet');
+    expect(localStorage.getItem('swechan.uniPage')).toBe(up.id);
   });
 });
 

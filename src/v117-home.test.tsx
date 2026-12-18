@@ -48,10 +48,13 @@ describe('1.17 del 2: stigarna i Kurser', () => {
     const { container } = render(<SystemsOverview />);
     await screen.findByRole('region', { name: 'Stigen' });
     expect(container.querySelector('.path-urara')).toBeTruthy();
-    expect(screen.getByRole('link', { name: /Öppna Universitet/ })).toBeTruthy();
     fireEvent.click(screen.getByRole('button', { name: /^Grundsvenska/ }));
     await waitFor(() => expect(container.querySelector('.path-panel.tone-grund')).toBeTruthy());
     expect(localStorage.getItem('swechan.homeStig')).toBe('studiesvenska');
+    // 1.18.1: Universitet opens in place, under the same three buttons.
+    fireEvent.click(screen.getByRole('button', { name: /^Universitet/ }));
+    expect(await screen.findByRole('tablist', { name: 'Universitetets stigar' })).toBeTruthy();
+    expect(screen.getByRole('button', { name: /^Vardagssvenska/ })).toBeTruthy();
   });
 });
 

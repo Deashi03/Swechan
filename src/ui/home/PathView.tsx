@@ -7,6 +7,7 @@
  * university day Urara waits at the next Vardagssvenska module; the blue card above leads to the university paths.
  */
 import { startTransition, useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
+import { createPortal } from 'react-dom';
 import { HOP, HOP_STAMP, hopScene, reduced } from '../../feedback/fx';
 import { getContent } from '../../content/repository';
 import type { SystemId, TrackPath } from '../../content/tracks';
@@ -114,9 +115,22 @@ export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, ti
     // 1.17.2: as a transition, so that React never holds up a frame of the scroll.
     if (v) startTransition(() => setView((old) => (!force && Math.abs(old.top - v.top) < STEP ? old : v)));
   };
+  // 1.18.1 (produktägaren: inget viktigt får bli oåtkomligt när man scrollar i en stig): on a page-long stig a
+  // round button above the tab bar leads back to Urara's module when it is off the screen. Set only when it
+  // changes, so a scroll does not render the stig again. In a portal, so a swiped page does not carry it along.
+  const [jump, setJump] = useState<'up' | 'down' | null>(null);
+  const curY = useRef<number | null>(null);
+  curY.current = current >= 0 ? pts[current]!.y : null;
+  const checkJump = () => {
+    if (!page) return;
+    const v = readView(canvasRef.current, null, true);
+    const cy = curY.current;
+    const next = !v || cy === null ? null : cy < v.top + 140 ? 'up' : cy > v.bottom - 160 ? 'down' : null;
+    setJump((o) => (o === next ? o : next));
+  };
   const onScroll = () => {
     if (frame.current) return;
-    frame.current = requestAnimationFrame(() => { frame.current = 0; sync(); });
+    frame.current = requestAnimationFrame(() => { frame.current = 0; sync(); checkJump(); });
   };
   useEffect(() => {
     if (!page) return () => cancelAnimationFrame(frame.current);
@@ -210,6 +224,11 @@ export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, ti
       style={hopping ? ({ '--hop-dx': `${hopping.dx}px`, '--hop-dy': `${hopping.dy}px`, '--hop-lag': `${hopping.lag}ms`, '--stamp-lag': `${hopping.lag - HOP_STAMP * 1000}ms` } as CSSProperties) : undefined}
       onPointerDownCapture={hopping ? () => setHopping(null) : undefined}
     >
+      {page && jump && current >= 0 && createPortal(
+        <div className="stig-jump">
+          <button type="button" className="stig-jump-btn primary" onClick={() => scrollToY(pts[current]!.y)} aria-label="Till nästa modul"><Icon name={jump} size={18} /><span>Nästa modul</span></button>
+        </div>, document.body,
+      )}
       <div className="path-scroll" ref={scroller} onScroll={page ? undefined : onScroll}>
         <div className={`path-sides${straight ? ' single' : ''}`} aria-hidden>
           {plain && title && !compact && <span className={`path-side ${tone ?? ''}`}>{title}</span>}
