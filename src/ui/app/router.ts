@@ -40,7 +40,10 @@ export type Route =
   | { name: 'course'; id: string }
   | { name: 'chapters' }
   | { name: 'reward' }
-  | { name: 'chapterTalk'; chapter: number };
+  | { name: 'chapterTalk'; chapter: number }
+  | { name: 'chapterTest'; chapter: number }
+  | { name: 'quickRound' }
+  | { name: 'bonus' };
 
 export function parseHash(hash: string): Route {
   const parts = hash.replace(/^#\/?/, '').split('/').filter(Boolean).map(decodeURIComponent);
@@ -59,6 +62,8 @@ export function parseHash(hash: string): Route {
       if (b === 'text') return { name: 'textReview' };
       if (b === 'words') return { name: 'wordPractice' };
       if (b === 'missed') return { name: 'missedDrill' };
+      if (b === 'quick') return { name: 'quickRound' };
+      if (b === 'bonus') return { name: 'bonus' };
       if (b === 'pair' && c && d) return { name: 'pairDrill', a: c, b: d };
       return { name: 'review' };
     case 'dictionary':
@@ -77,6 +82,7 @@ export function parseHash(hash: string): Route {
       return c ? { name: 'track', system: b, track: c } : { name: 'system', id: b };
     case 'chapters':
       if (b && /^\d+$/.test(b) && c === 'talk') return { name: 'chapterTalk', chapter: Number(b) };
+      if (b && /^\d+$/.test(b) && c === 'test') return { name: 'chapterTest', chapter: Number(b) };
       return { name: 'chapters' };
     case 'reward': return { name: 'reward' };
     case 'lists': return b ? { name: 'list', id: b } : { name: 'lists' };
@@ -106,6 +112,9 @@ export function href(r: Route): string {
     case 'studyPath': return `#/courses/universitet/stig/${e(r.id)}${r.section ? `/${e(r.section)}` : ''}`;
     case 'course': return `#/courses/kurs/${e(r.id)}`;
     case 'chapterTalk': return `#/chapters/${r.chapter}/talk`;
+    case 'chapterTest': return `#/chapters/${r.chapter}/test`;
+    case 'quickRound': return '#/review/quick';
+    case 'bonus': return '#/review/bonus';
     case 'dictionary': return r.tab === 'saved' ? '#/dictionary/saved' : r.entryId ? `#/dictionary/${e(r.entryId)}` : '#/dictionary';
     default: return `#/${r.name}`;
   }
@@ -172,5 +181,5 @@ export function useRoute(): Route {
 
 /** Routes that hide the tab bar so the learner can focus. */
 export function isFocusRoute(r: Route): boolean {
-  return ['learn', 'read', 'converse', 'reviewSession', 'textReview', 'personalLearn', 'wordPractice', 'pairDrill', 'missedDrill', 'placement', 'welcome', 'greeting', 'reward', 'chapterTalk'].includes(r.name);
+  return ['learn', 'read', 'converse', 'reviewSession', 'textReview', 'personalLearn', 'wordPractice', 'pairDrill', 'missedDrill', 'placement', 'welcome', 'greeting', 'reward', 'chapterTalk', 'chapterTest', 'quickRound', 'bonus'].includes(r.name);
 }

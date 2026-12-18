@@ -613,6 +613,15 @@ try {
   log(`next card → picture (ms): ${timings.join(', ')}; median ${median}`);
   assert(timings.length >= 3 && median < 150, `a card's picture is visible within 150 ms of "next" (median ${median} ms)`);
 
+  // 1.18 del 4 (R4): the quick round on learned words, from Repetition.
+  await page.goto(`${BASE}#/review`);
+  await page.getByRole('button', { name: /Snabbrunda på 60 sekunder/ }).click();
+  await click('Starta', { exact: true });
+  assert(await visible(page.getByText(/^\d+ s$/)), '1.18: the quick round counts down');
+  assert(await visible(page.locator('.option, .gender-btn, .match-grid').first()), '1.18: the quick round shows a question');
+  await shot('10-quick-round');
+  await page.goto(BASE);
+
   const relevantErrors = errors.filter((e) => !/favicon|speechSynthesis/i.test(e));
   assert(relevantErrors.length === 0, `no console/page errors (${relevantErrors.join(' | ')})`);
   console.log('\nE2E ACCEPTANCE FLOW PASSED');
