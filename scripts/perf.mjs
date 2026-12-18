@@ -51,10 +51,23 @@ await page.addInitScript(() => {
 });
 const cdp = await context.newCDPSession(page);
 
+/** 1.19: the first screen is the Christmas present in December (config/gift.ts), the welcome screen otherwise. */
+async function skipFirstStart(p) {
+  const parcel = p.getByRole('button', { name: 'Öppna paketet' });
+  const skip = p.getByRole('button', { name: 'Hoppa över' });
+  await Promise.race([parcel.waitFor({ timeout: 60000 }), skip.waitFor({ timeout: 60000 })]);
+  if (await parcel.isVisible().catch(() => false)) {
+    await parcel.click();
+    await p.getByRole('button', { name: /Öppna din julklapp/ }).click();
+    await p.locator('.tour').waitFor();
+  }
+  await skip.click();
+}
+
 const times = { answer: [], continue: [], next: [] };
 try {
   await page.goto(BASE);
-  await page.getByRole('button', { name: 'Hoppa över' }).click();
+  await skipFirstStart(page);
   await page.getByText('DAGENS PASS', { exact: true }).waitFor();
   await page.evaluate((m) => { location.hash = `#/module/${encodeURIComponent(m)}`; }, MODULE);
   await page.getByRole('button', { name: /Starta: Lär dig orden/ }).click();
