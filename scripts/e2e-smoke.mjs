@@ -425,10 +425,18 @@ try {
   // 1.18.1 (produktägaren): the three stig buttons and the tools stay at the top however far the stig is scrolled,
   // and "Nästa modul" leads back to Urara.
   {
-    await page.mouse.wheel(0, -8000);
-    await page.waitForTimeout(600);
+    // Wait until the page has drawn its stig and moved to Urara, then scroll far away from her (on a slow
+    // runner the first move to Urara can come after an early scroll).
+    await page.locator('#uni-page').getByRole('region', { name: 'Stigen' }).waitFor();
+    await page.waitForTimeout(800);
+    let jumpShown = false;
+    for (let i = 0; i < 3 && !jumpShown; i++) {
+      await page.mouse.wheel(0, -8000);
+      await page.waitForTimeout(600);
+      jumpShown = await visible(page.getByRole('button', { name: 'Till nästa modul' }), 3000);
+    }
     assert(await visible(page.locator('button.system-bar.vardag')) && await visible(page.getByRole('button', { name: 'Sök moduler, ämnen och ord' })), '1.18.1: the stig buttons and the tools stay at the top while scrolling');
-    assert(await visible(page.getByRole('button', { name: 'Till nästa modul' })), '1.18.1: "Nästa modul" appears when Urara is off the screen');
+    assert(jumpShown, '1.18.1: "Nästa modul" appears when Urara is off the screen');
     await page.getByRole('button', { name: 'Till nästa modul' }).click();
     await page.waitForTimeout(400);
     // 1.17.2: three stigar in Universitet, one per page, with no further division.
