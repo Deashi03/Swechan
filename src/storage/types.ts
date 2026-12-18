@@ -306,4 +306,5 @@ export type PlacementResult = {
 export type MetaKey = 'settings' | 'streak' | 'placement' | 'installDate' | 'restorePoint' | 'personalLearn' | 'onboarded' | 'appVersion' | 'dev' | 'resetNotice' | 'pronunciations' | 'acceptedAnswers'
   /** 1.5 */ | 'lastBackupAt' | 'moduleQueue' | 'excludedWords' | 'errorReports' | 'recentLookups'
   /** 1.17 (del 3) */ | 'wordPractice'
-  /** 1.18 */ | 'records' | 'wordNotes' | 'vacation' | 'reportsRemindedAt' | 'chapterTests' | 'quickBest' | 'bonusWeek';
+  /** 1.18 */ | 'records' | 'wordNotes' | 'vacation' | 'reportsRemindedAt' | 'chapterTests' | 'quickBest' | 'bonusWeek'
+  /** 1.19 (julklappen) */ | 'tour';

@@ -24,6 +24,8 @@ import { getMeta } from '../../storage/db';
 import type { Dimension, LearnSessionState, PlacementResult } from '../../storage/types';
 import { Icon } from '../components/Icon';
 import { ExerciseView } from '../exercises/ExerciseView';
+import { FirstTip } from '../tour/FirstTip';
+import { tipFor } from '../../tour/tips';
 import { WordIntro } from '../exercises/WordIntro';
 import { AnswerContext, type AnswerSession } from '../exercises/AnswerBox';
 import { exerciseSenseIds, preloadVisuals } from '../components/preloadVisual';
@@ -206,6 +208,7 @@ function LearnSessionInner({ state: initial, poolSenseIds, onSave, onExit: exitN
         {item?.kind === 'exercise' && !exercise && (
           <div className="stack"><p className="muted">Övningen kunde inte skapas för det här ordet.</p><FrameFoot><button className="btn block" onClick={() => advance('seen')}>Hoppa över</button></FrameFoot></div>
         )}
+        <FirstTip key={`tip-${state.index}`} tip={tipFor(item)} />
         {undo && (
           <div className="undo-bar" role="status">
             <span><strong lang="sv">{undo.word}</strong> {undo.excluded ? 'studeras inte.' : 'markerat som känt.'}</span>

@@ -100,7 +100,10 @@ describe('1.17: välkomsttexten', () => {
   it('says ten words (five in Grundsvenska), not 15–20', async () => {
     await setupTestEnv();
     const { WelcomeScreen } = await import('./ui/screens/Placement');
+    // 1.19: in the Christmas season the first screen is the present (config/gift.ts), so outside it.
+    vi.useFakeTimers({ toFake: ['Date'], now: new Date('2026-11-10T10:00:00') });
     const { container } = render(<WelcomeScreen />);
+    vi.useRealTimers();
     expect(container.textContent).toContain('tio nya ord (fem i Grundsvenska)');
     expect(container.textContent).not.toContain('15–20');
   });

@@ -273,6 +273,19 @@ async function answerQuestions(doneLabel) {
   await click(doneLabel);
 }
 
+/** 1.19: the first screen is the Christmas present in December (config/gift.ts), the welcome screen otherwise. */
+async function skipFirstStart(p) {
+  const parcel = p.getByRole('button', { name: 'Öppna paketet' });
+  const skip = p.getByRole('button', { name: 'Hoppa över' });
+  await Promise.race([parcel.waitFor({ timeout: 60000 }), skip.waitFor({ timeout: 60000 })]);
+  if (await parcel.isVisible().catch(() => false)) {
+    await parcel.click();
+    await p.getByRole('button', { name: /Öppna din julklapp/ }).click();
+    await p.locator('.tour').waitFor();
+  }
+  await skip.click();
+}
+
 try {
   // 1–2: first launch, placement test (skip-able) ------------------------
   await page.goto(BASE);
@@ -288,9 +301,36 @@ try {
   {
     const p2 = await context.browser().newContext({ ...devices['iPhone 13'], deviceScaleFactor: 1 }).then((c) => c.newPage());
     await p2.goto(BASE);
-    await p2.getByRole('button', { name: 'Hoppa över' }).click();
+    await skipFirstStart(p2);
     assert(await visible(p2.getByRole('heading', { name: 'Dagens repetition' })), '"Hoppa över" on the welcome screen leads to the home screen');
     await p2.context().close();
+  }
+
+  // 1.19 (julklappen): on Christmas Eve the first start is a present, then the guided tour to the first module.
+  {
+    const c3 = await context.browser().newContext({ ...devices['iPhone 13'], deviceScaleFactor: 1, locale: 'sv-SE', timezoneId: 'Europe/Stockholm' });
+    const p3 = await c3.newPage();
+    await p3.clock.install({ time: new Date('2026-12-24T15:30:00+01:00') });
+    await p3.goto(BASE);
+    await p3.getByRole('button', { name: 'Öppna paketet' }).click();
+    assert((await p3.getByText('Gör ett kort nivåtest').count()) === 0, '1.19: no placement test at the first start');
+    await p3.clock.runFor(1500);
+    await p3.getByRole('button', { name: /Öppna din julklapp/ }).click();
+    const seen = [];
+    for (let i = 0; i < 30; i++) {
+      await p3.clock.runFor(1200);
+      const tour = p3.locator('.tour[data-step]');
+      if (!(await tour.count())) break;
+      seen.push(await tour.getAttribute('data-step'));
+      const next = p3.locator('.tour-bubble .btn:not(.ghost)');
+      if (await next.count()) { await next.click(); continue; }
+      const ring = await p3.locator('.tour-ring').boundingBox();
+      if (ring) await p3.mouse.click(ring.x + ring.width / 2, ring.y + ring.height / 2);
+    }
+    assert(seen.includes('menu-rows') && seen.includes('dict') && seen.at(-1) === 'start', `1.19: the tour goes through every stop (${seen.join(', ')})`);
+    await p3.clock.runFor(1500);
+    assert(/#\/module\/.+\/learn/.test(p3.url()), `1.19: the tour ends in the first module (${p3.url()})`);
+    await c3.close();
   }
 
   // 3–4: home with streak + two tasks ------------------------------------

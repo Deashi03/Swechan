@@ -3,6 +3,7 @@ import { downloadJson, previewBackup, type BackupPreview } from '../../storage/b
 import { sendAllReports } from '../components/ReportSheet';
 import { VacationSetting } from '../components/VacationSetting';
 import { Ja } from '../components/Ja';
+import { startTour } from '../../tour/tourState';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useEffect, useRef, useState } from 'react';
 import { getSpeech } from '../../audio/speech';
@@ -21,7 +22,7 @@ import { getMeta, requestPersistentStorage } from '../../storage/db';
 import { updateSettings } from '../../storage/settings';
 import type { PlacementResult } from '../../storage/types';
 import { useSettings } from '../app/hooks';
-import { goBack, href } from '../app/router';
+import { goBack, href, navigate } from '../app/router';
 import { toast } from '../components/Toast';
 import { Icon } from '../components/Icon';
 import { DevToolsPanel } from './DevTools';
@@ -216,6 +217,10 @@ export function SettingsScreen() {
         <div className="row between">
           <span>Nivåtest<br /><span className="xsmall muted">{placement?.estimatedLevel ? `Uppskattad nivå: ungefär ${placement.estimatedLevel}` : placement?.skipped ? 'Överhoppat' : 'Inte gjort'}</span></span>
           <a className="btn secondary small" href={href({ name: 'placement' })}>{placement && !placement.skipped ? 'Gör om' : 'Gör testet'}</a>
+        </div>
+        <div className="row between">
+          <span>Rundtur i appen<br /><span className="xsmall muted">Jonathan visar dig runt i appen igen.</span></span>
+          <button className="btn secondary small" onClick={async () => { await startTour(); navigate({ name: 'home' }); }}>Visa rundturen igen</button>
         </div>
       </section>
 
