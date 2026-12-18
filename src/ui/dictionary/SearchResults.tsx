@@ -26,7 +26,7 @@ export function SearchResults({ hits, onOpen, selected, onToggle }: { hits: Dict
   const rows = hits.filter((h) => { const k = h.senseId ?? h.entryId; if (seen.has(h.entryId)) return false; seen.add(h.entryId); return !!k; });
   const senseOf = (h: DictionaryHit) => (h.senseId && repo.getLex(h.senseId)?.sense) || repo.getLexEntry(h.entryId)!.senses[0]!;
   const addable = useAddable(rows.map((h) => senseOf(h).id));
-  if (!rows.length) return <p className="muted small">Inga träffar.</p>;
+  if (!rows.length) return (hits as { pending?: boolean }).pending ? null : <p className="muted small">Inga träffar.</p>;
   return (
     <ul className="list" aria-label="Sökresultat">
       {rows.map((h) => {

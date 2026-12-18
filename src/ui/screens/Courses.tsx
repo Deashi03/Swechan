@@ -6,7 +6,7 @@
  */
 import { PageSkeleton } from '../components/Skeleton';
 import { useLiveQuery } from 'dexie-react-hooks';
-import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { startTransition, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import type { SystemId, TrackPath } from '../../content/tracks';
 import { getContent } from '../../content/repository';
 import { getDb } from '../../storage/db';
@@ -289,7 +289,7 @@ function UniversityPages({ path, done, paths, page, setPage, newWordsOf, recId, 
     if (reducedMotion()) { set(0); setPage(to); return; }
     set(-dir * w, 200);
     enter.current = dir;
-    setTimeout(() => setPage(to), 200);
+    setTimeout(() => startTransition(() => setPage(to)), 200);
   };
   // The new page comes in from the side it was swiped from.
   useLayoutEffect(() => {

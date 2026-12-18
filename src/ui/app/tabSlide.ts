@@ -9,6 +9,7 @@
 import { flushSync } from 'react-dom';
 import { reduced } from '../../feedback/fx';
 import { navigate, type Route } from './router';
+import { paneOf } from './tabActive';
 
 export const TABS: { route: Route; label: string; icon: string; match: Route['name'][] }[] = [
   // 1.17 (del 2, D2): Statistik is in Urara's menu on the home screen, so it belongs to Hem.
@@ -42,7 +43,9 @@ function settled(maxMs = 80): Promise<void> {
   const start = performance.now();
   return new Promise((resolve) => {
     const check = () => {
-      const main = document.querySelector('.screen');
+      // 1.18.3: the page that shows – a kept tab pane that is not hidden, or the page itself.
+      const screen = document.querySelector('.screen');
+      const main = screen?.querySelector(':scope > .tab-pane:not([hidden])') ?? screen;
       const loading = !main || main.childElementCount === 0 || !!main.querySelector('[aria-busy="true"]') || /Laddar…/.test(main.textContent ?? '');
       if (!loading || performance.now() - start > maxMs) resolve();
       else setTimeout(check, 16);
@@ -65,7 +68,9 @@ export function slideTo(current: Route, target: number): void {
   const route = routeOf.get(target) ?? TABS[target]!.route;
   const y = scrollOf.get(target) ?? 0;
   const go = () => { navigate(route, { viaTab: true }); window.scrollTo(0, y); };
-  const wait = !seen.has(target);
+  // 1.18.3: a tab that is kept, built ahead or visited, is already complete: nothing to wait for.
+  const kept = !!document.querySelector(`.screen > .tab-pane[data-pane="${paneOf(route) ?? ''}"]`);
+  const wait = !seen.has(target) && !kept;
   if (from >= 0) seen.add(from);
   seen.add(target);
   const doc = document as DocVT;

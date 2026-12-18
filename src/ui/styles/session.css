@@ -40,7 +40,7 @@
 .frame-menu {
   position: fixed; z-index: 45; top: calc(env(safe-area-inset-top) + 8px); right: 8px; left: 8px; max-width: 380px; margin-left: auto;
   background: var(--c-surface); border-radius: var(--r-lg); box-shadow: var(--shadow-md); padding: var(--sp-3);
-  display: flex; flex-direction: column; gap: 2px; animation: fx-drop 0.28s cubic-bezier(0.2, 1.1, 0.3, 1);
+  display: flex; flex-direction: column; gap: 2px; animation: fx-drop 0.28s var(--ease-pop);
 }
 .frame-menu-item { display: flex; align-items: center; gap: var(--sp-3); min-height: var(--tap-min); padding: var(--sp-2); border: 0; background: none; border-radius: var(--r-sm); font: inherit; color: inherit; text-align: left; cursor: pointer; }
 .frame-menu-item:active { background: var(--c-surface-2); }
@@ -53,7 +53,7 @@
   position: fixed; left: 50%; top: calc(env(safe-area-inset-top) + 64px); z-index: 50; display: flex; align-items: center; gap: 6px;
   padding: 6px 14px; border-radius: var(--r-pill); background: linear-gradient(135deg, #ff9f1a, #f0595e); color: #fff;
   font-size: var(--fs-sm); font-weight: var(--fw-bold); box-shadow: 0 4px 12px rgba(240, 100, 40, 0.3);
-  pointer-events: none; white-space: nowrap; animation: fx-toast 1.5s cubic-bezier(0.2, 1.4, 0.35, 1) var(--lag, 0ms) both;
+  pointer-events: none; white-space: nowrap; animation: fx-toast 1.5s var(--ease-pop) var(--lag, 0ms) both;
 }
 /* 1.4: var tionde rätt i rad håller Jonathan upp en skylt med antalet, under framstegsfältet. */
 .combo-sign { position: absolute; right: var(--sp-3); top: calc(env(safe-area-inset-top) + 74px); z-index: 40; pointer-events: none; animation: fx-sign 0.3s ease-out both; transition: opacity 0.3s ease; filter: drop-shadow(0 3px 8px rgba(40, 30, 20, 0.18)); }
@@ -83,7 +83,7 @@
   background: var(--c-primary-tint); color: var(--c-primary); font: inherit; font-weight: var(--fw-bold); font-size: var(--fs-sm);
 }
 .listen-btn.playing { animation: fx-pulse 1s ease-in-out infinite; }
-.retry-note { background: var(--c-warning-tint); border-radius: var(--r-md); padding: var(--sp-3) var(--sp-4); animation: fx-rise 0.3s cubic-bezier(0.2, 1.1, 0.3, 1); }
+.retry-note { background: var(--c-warning-tint); border-radius: var(--r-md); padding: var(--sp-3) var(--sp-4); animation: fx-rise 0.3s var(--ease-pop); }
 .typed-actions { gap: var(--sp-2); }
 
 /* ---- Svarsrutan ---- */
@@ -193,7 +193,7 @@
 
 /* ---- Uttalsrutan ---- */
 .say-backdrop { position: fixed; inset: 0; z-index: 60; background: var(--c-overlay); display: flex; align-items: flex-end; justify-content: center; animation: fx-fade 0.2s; }
-.say-dialog { width: 100%; max-width: var(--content-max); background: var(--c-surface); border-radius: var(--r-lg) var(--r-lg) 0 0; padding: var(--sp-5) var(--sp-4) calc(env(safe-area-inset-bottom) + var(--sp-5)); animation: fx-sheetin 0.35s cubic-bezier(0.2, 1.1, 0.3, 1); }
+.say-dialog { width: 100%; max-width: var(--content-max); background: var(--c-surface); border-radius: var(--r-lg) var(--r-lg) 0 0; padding: var(--sp-5) var(--sp-4) calc(env(safe-area-inset-bottom) + var(--sp-5)); animation: fx-sheetin 0.35s var(--ease-pop); }
 .say-list { list-style: none; margin: 0; padding: 0; }
 .say-list li + li { border-top: 1px solid var(--c-border); }
 
@@ -205,13 +205,13 @@
 @keyframes fx-spin-c { to { transform: translate(-50%, -50%) rotate(360deg); } }
 .summary > :not(.medal-wrap) { position: relative; z-index: 1; }
 .medal-wrap { position: relative; z-index: 0; width: 120px; height: 120px; display: grid; place-items: center; }
-.medal { width: 104px; height: 104px; border-radius: 50%; display: grid; place-items: center; color: #fff; background: radial-gradient(circle at 35% 30%, #ffe48a, #f5a524 60%, #d97f0e); box-shadow: 0 10px 30px rgba(245, 165, 36, 0.45), inset 0 -6px 0 rgba(0, 0, 0, 0.12); animation: fx-trophy 0.9s cubic-bezier(0.2, 1.4, 0.35, 1) backwards; }
+.medal { width: 104px; height: 104px; border-radius: 50%; display: grid; place-items: center; color: #fff; background: radial-gradient(circle at 35% 30%, #ffe48a, #f5a524 60%, #d97f0e); box-shadow: 0 10px 30px rgba(245, 165, 36, 0.45), inset 0 -6px 0 rgba(0, 0, 0, 0.12); animation: fx-trophy 0.9s var(--ease-pop) backwards; }
 .shock { position: absolute; inset: 6px; border-radius: 50%; border: 4px solid rgba(245, 165, 36, 0.55); opacity: 0; animation: fx-ripple 0.9s ease-out backwards; }
 .shock.big { border-width: 6px; animation-duration: 1.2s; }
 .done-title { margin: 0; text-align: center; }
-.done-title span { display: inline-block; animation: fx-letter 0.5s cubic-bezier(0.2, 1.6, 0.4, 1) backwards; }
+.done-title span { display: inline-block; animation: fx-letter 0.5s var(--ease-pop) backwards; }
 .summary-tiles { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-2); width: 100%; max-width: 420px; }
-.summary-tile { background: var(--c-surface); border: 1px solid var(--c-border); border-radius: var(--r-md); padding: var(--sp-3); display: flex; flex-direction: column; animation: fx-tilein 0.5s cubic-bezier(0.2, 1.3, 0.35, 1) backwards; }
+.summary-tile { background: var(--c-surface); border: 1px solid var(--c-border); border-radius: var(--r-md); padding: var(--sp-3); display: flex; flex-direction: column; animation: fx-tilein 0.5s var(--ease-pop) backwards; }
 .summary-tile strong { font-size: var(--fs-xl); }
 .summary-tile span { font-size: var(--fs-xs); color: var(--c-text-muted); font-weight: var(--fw-bold); }
 .summary .btn.block { max-width: 420px; }

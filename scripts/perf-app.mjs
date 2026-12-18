@@ -81,8 +81,8 @@ async function step(name, act, cond, opts = {}) {
   return r;
 }
 
-const HOME = "visible('main') && document.body.innerText.includes('DAGENS PASS')";
-const DICT = "visible('input[aria-label=\"Sök i ordboken\"]') && document.querySelectorAll('main .list-item').length > 0";
+const HOME = "visible('main') && !!document.querySelector('.day-parts')";
+const DICT = "visible('input[aria-label=\"Sök i ordboken\"]') && (document.querySelectorAll('main .list-item').length > 0 || !!document.querySelector('main .discover-tile'))";
 const tab = (label) => `.tabbar a@@${label}`;
 
 /** 1.19: the first screen is the Christmas present in December (config/gift.ts), the welcome screen otherwise. */
@@ -111,7 +111,7 @@ try {
   const bytes = await page.evaluate(() => performance.getEntriesByType('resource').reduce((s, e) => s + (e.transferSize || 0), 0));
   results.push({ name: 'Kallstart: överförda byte', ms: Math.round(bytes / 1024), unit: 'kB' });
   await skipFirstStart(page);
-  await page.getByText('DAGENS PASS', { exact: true }).waitFor({ timeout: 60000 });
+  await page.locator('.day-parts').waitFor({ timeout: 60000 });
   results.push({ name: 'Kallstart: hemskärmen klar', ms: Date.now() - t0 });
   await cdp.send('Network.emulateNetworkConditions', { offline: false, latency: 0, downloadThroughput: -1, uploadThroughput: -1 });
 
@@ -119,7 +119,7 @@ try {
   await page.waitForTimeout(3000);
   const t1 = Date.now();
   await page.reload();
-  await page.getByText('DAGENS PASS', { exact: true }).waitFor({ timeout: 60000 });
+  await page.locator('.day-parts').waitFor({ timeout: 60000 });
   results.push({ name: 'Varm start: hemskärmen klar', ms: Date.now() - t1 });
   console.log(`Varm start: ${Date.now() - t1} ms`);
 
@@ -141,11 +141,11 @@ try {
     console.log(`Ordbok skriv "${s}": ${r.ms} ms`);
   }
   await step('Ordbok: öppna ordpost', 'main .list-item', "visible('main') && document.body.innerText.includes('Böjning')");
-  await step('Ordpost → tillbaka till sökningen', 'main button@@‹ Tillbaka', DICT);
+  await step('Ordpost → tillbaka till sökningen', 'main button[aria-label="Tillbaka"]', DICT);
   await step('Ordbok → Kurser', tab('Kurser'), "document.querySelectorAll('main a, main button').length > 5 && location.hash.startsWith('#/explore')");
   await step('Kurser → Repetition', tab('Repetition'), "location.hash === '#/review' && visible('main h1')");
   await step('Repetition → Hem', tab('Hem'), HOME);
-  await step('Hem → Statistik', '#/stats', "location.hash === '#/stats' && document.body.innerText.includes('Rätt på första försöket')");
+  await step('Hem → Statistik', '#/stats', "location.hash === '#/stats' && !!document.querySelector('main h1')");
   await step('Statistik → Inställningar', '#/settings', "location.hash === '#/settings' && visible('main h1')");
   await step('Inställningar → Hem', '#/', HOME);
   }

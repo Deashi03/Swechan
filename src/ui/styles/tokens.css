@@ -106,6 +106,9 @@
   --t-normal: 200ms;
   --t-slow: 360ms;
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  /* 1.18.3 (system 10): one motion language. --ease-out for everything that arrives or leaves, --ease-pop for
+     what lands with a small overshoot (a check, a badge, a chosen option), --spring (global.css) for slides. */
+  --ease-pop: cubic-bezier(0.2, 1.35, 0.35, 1);
   --ease-spring: cubic-bezier(0.2, 1.4, 0.35, 1);
 
   /* Layout */

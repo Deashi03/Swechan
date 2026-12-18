@@ -599,9 +599,9 @@ html[data-theme='dark'] .path-side.vardag { color: var(--c-vardag); }
 .chest-content { width: 100%; text-align: left; border: 1px solid var(--c-accent); }
 .talk-link { display: inline-flex; gap: 6px; align-items: center; font-weight: 700; }
 .chest-art .chest-lid { transform-origin: 18px 46px; transform-box: view-box; }
-.chest-art.open .chest-lid { animation: chest-open 0.7s 0.3s cubic-bezier(0.3, 1.4, 0.5, 1) both; }
+.chest-art.open .chest-lid { animation: chest-open 0.7s 0.3s var(--ease-pop) both; }
 @keyframes chest-open { from { transform: rotate(0deg); } to { transform: rotate(-14deg); } }
-.trophy-art { animation: trophy-in 0.6s cubic-bezier(0.3, 1.4, 0.5, 1) both; }
+.trophy-art { animation: trophy-in 0.6s var(--ease-pop) both; }
 @keyframes trophy-in { from { transform: scale(0.6); opacity: 0; } to { transform: scale(1); opacity: 1; } }
 @media (prefers-reduced-motion: reduce) {
   html:not(.full-motion) .chest-art.open .chest-lid { animation: none; transform: rotate(-14deg); }
@@ -654,7 +654,7 @@ html.reduce-motion .trophy-art { animation: none; }
 :root {
   --c-grund: #1f9d6a; --c-grund-strong: #15784f; --c-grund-tint: #e2f5ec;
   --c-stem: #2a5bd7; --c-stem-tint: #e3ebfc; --c-humaniora: #8a4fc7; --c-humaniora-tint: #f0e6fb; --c-samhalle: #0f8f8a; --c-samhalle-tint: #dff4f3;
-  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out: var(--ease-out);
 }
 html[data-theme='dark'] { --c-grund-tint: #12301f; --c-stem-tint: #172647; --c-humaniora-tint: #2a1c3f; --c-samhalle-tint: #0f2c2b; }
 @media (prefers-color-scheme: dark) { html:not([data-theme='light']) { --c-grund-tint: #12301f; --c-stem-tint: #172647; --c-humaniora-tint: #2a1c3f; --c-samhalle-tint: #0f2c2b; } }
@@ -865,7 +865,7 @@ html.reduce-motion .module-menu > * { animation: none; }
   position: fixed; top: 0; left: 0; bottom: 0; z-index: 41; width: min(88vw, 360px); display: flex; flex-direction: column;
   background: var(--c-bg); border-radius: 0 var(--r-xl) var(--r-xl) 0; box-shadow: var(--shadow-md); outline: none;
   padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
-  transform-origin: top left; animation: drawer-in 0.28s cubic-bezier(0.22, 1, 0.36, 1) both; touch-action: pan-y;
+  transform-origin: top left; animation: drawer-in 0.28s var(--ease-out) both; touch-action: pan-y;
 }
 .drawer-head { display: flex; align-items: center; gap: var(--sp-2); padding: var(--sp-4) var(--sp-4) var(--sp-2); }
 .drawer-body { overflow-y: auto; padding: 0 var(--sp-4) var(--sp-6); -webkit-overflow-scrolling: touch; overscroll-behavior: contain; }
@@ -1125,12 +1125,12 @@ html.reduce-motion .gift-open { animation: none; }
 .dict-today-word { font-size: 1.2rem; }
 .btn.icon-only { padding: 8px; min-width: 40px; justify-content: center; }
 .discover-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-.discover-tile { display: grid; justify-items: center; gap: 4px; padding: 12px 8px 10px; border-radius: 16px; background: var(--c-surface); border: 1px solid var(--c-border); text-decoration: none; color: inherit; text-align: center; animation: discover-in 320ms cubic-bezier(0.22, 1, 0.36, 1) both; transition: transform 120ms ease-out; }
+.discover-tile { display: grid; justify-items: center; gap: 4px; padding: 12px 8px 10px; border-radius: 16px; background: var(--c-surface); border: 1px solid var(--c-border); text-decoration: none; color: inherit; text-align: center; animation: discover-in 320ms var(--ease-out) both; transition: transform 120ms ease-out; }
 .discover-tile:active { transform: scale(0.96); }
 .discover-tile strong { font-size: 1rem; }
 .discover-tile .ja-gloss { overflow: hidden; text-overflow: ellipsis; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
 @keyframes discover-in { from { opacity: 0; transform: translateY(8px) scale(0.97); } to { opacity: 1; transform: none; } }
-.dice { display: inline-flex; animation: dice-roll 420ms cubic-bezier(0.22, 1, 0.36, 1); }
+.dice { display: inline-flex; animation: dice-roll 420ms var(--ease-out); }
 @keyframes dice-roll { from { transform: rotate(-200deg) scale(0.7); } to { transform: none; } }
 .dict-tip { gap: 10px; align-items: flex-end; padding-top: var(--sp-2); }
 .dict-tip-bubble { position: relative; margin: 0 0 8px; padding: 10px 14px; border-radius: 16px 16px 16px 4px; background: var(--c-surface); border: 1px solid var(--c-border); }
@@ -1149,3 +1149,13 @@ html.reduce-motion .discover-tile, html.reduce-motion .dice { animation: none; }
 .uni-peek-next { display: grid; justify-items: center; gap: 4px; padding-top: 8px; text-align: center; }
 .uni-peek-kicker { font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--tone, var(--c-primary)); }
 .uni-peek.tone-stem { --tone: var(--c-stem); --tone-tint: var(--c-stem-tint); } .uni-peek.tone-humaniora { --tone: var(--c-humaniora); --tone-tint: var(--c-humaniora-tint); } .uni-peek.tone-samhalle { --tone: var(--c-samhalle); --tone-tint: var(--c-samhalle-tint); }
+
+/* 1.18.3 (system 3): everything you can press goes down the moment the finger lands and springs back when it
+   lifts, like the buttons of iOS. Elements that already move with their own transform keep their rules above. */
+:where(.list-item, a.card, .chip, .letter-btn, .uni-dot, .stig-tool, .choice-pill, .day-part .today-go, .dict-today .btn) {
+  transition: transform 280ms var(--spring), background-color 160ms ease-out, opacity 160ms ease-out;
+}
+:where(a.card, .chip, .letter-btn, .uni-dot, .choice-pill):active { transform: scale(0.97); transition-duration: 0s; }
+:where(.list-item):active { background: var(--c-surface-2); transition-duration: 0s; }
+.btn, .icon-btn, .tabbar a, .system-bar, .card.clickable, .discover-tile, .urara-face { transition-timing-function: var(--spring); }
+.entry-later { min-height: 160px; box-shadow: none; opacity: 0.4; }

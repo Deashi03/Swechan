@@ -12,7 +12,7 @@ import { excludeWord, getExcluded, includeWord } from '../../learning/excluded';
 import { addRecentLookup } from '../../learning/recentLookups';
 import { compoundParts } from '../../content/compounds';
 import { ReportSheet } from '../components/ReportSheet';
-import { useEffect, useState } from 'react';
+import { startTransition, useEffect, useState } from 'react';
 import { getDb } from '../../storage/db';
 import { getSettings } from '../../storage/settings';
 import { devConfig } from '../../config/appConfig';
@@ -140,6 +140,14 @@ export function EntryView({ entry, focusSenseId, onOpenSense }: { entry: Vocabul
   const infl = entry.inflection;
   const parts = compoundParts(entry, repo.lexicon);
   useEffect(() => { void addRecentLookup(entry.id); }, [entry.id]);
+  // 1.18.3 (system 5): the word, its picture and its first meaning are drawn first; the other meanings and the
+  // inflection follow right after, in a render that may be interrupted, so the page opens without a freeze.
+  const [full, setFull] = useState(false);
+  useEffect(() => {
+    setFull(false);
+    const t = setTimeout(() => startTransition(() => setFull(true)), 0);
+    return () => clearTimeout(t);
+  }, [entry.id]);
   return (
     <article className="stack" lang="sv">
       <header>
@@ -169,6 +177,7 @@ export function EntryView({ entry, focusSenseId, onOpenSense }: { entry: Vocabul
         </nav>
       )}
       {entry.senses.map((s, i) => {
+        if (i > 0 && !full) return <section key={s.id} className="card entry-later" aria-busy="true" />;
         const comparisons = repo.comparisonsForSense(s.id);
         return (
           <section key={s.id} className="card stack-sm" style={focusSenseId === s.id && entry.senses.length > 1 ? { borderColor: 'var(--c-primary-soft)', borderWidth: 2 } : undefined}>
@@ -243,7 +252,7 @@ export function EntryView({ entry, focusSenseId, onOpenSense }: { entry: Vocabul
         );
       })}
 
-      {forms.length > 0 && (
+      {forms.length > 0 && full && (
         <section className="card">
           <h3>Böjning</h3>
           <InflectionTable inflection={infl} senseId={entry.senses[0]?.id} />
