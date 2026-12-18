@@ -5,7 +5,7 @@
  * Every form can be tapped to hear it. The general notes are still there behind "Om böjningen", for
  * whoever wants them, but never shown by themselves.
  */
-import { useEffect, useRef, type CSSProperties, type ReactNode } from 'react';
+import { useEffect, useLayoutEffect, useRef, type CSSProperties, type ReactNode } from 'react';
 import { fx, reduced } from '../../feedback/fx';
 import { getSpeech } from '../../audio/speech';
 import { getContent } from '../../content/repository';
@@ -59,6 +59,34 @@ export function InflectionTable({ inflection, senseId, notes = true }: { inflect
     });
     return () => timers.forEach(clearTimeout);
   }, [senseId]);
+  // 1.18.3 (F1, system 8): the size from the length is a first guess. Before the table is shown, every form is
+  // measured, and the table steps down until the longest one fits its cell – no "beskrivning…" cut off, and no
+  // text that first shows too big and then shrinks. Measured again when the width changes (rotation, text size).
+  useLayoutEffect(() => {
+    const el = root.current;
+    const table = el?.querySelector<HTMLElement>('[role="table"]');
+    if (!el || !table) return;
+    const fit = () => {
+      const forms = [...table.querySelectorAll<HTMLElement>('.infl-form')];
+      const over = () => forms.some((f) => f.scrollWidth > f.clientWidth + 0.5 || (f.parentElement && f.parentElement.scrollWidth > f.parentElement.clientWidth + 0.5));
+      const shrink = (floor: number) => {
+        let scale = 1;
+        table.style.removeProperty('--infl-fit');
+        while (over() && scale > floor) { scale = Math.round((scale - 0.04) * 100) / 100; table.style.setProperty('--infl-fit', String(scale)); }
+        return !over();
+      };
+      // First at a size that is still easy to read; if that is not enough (a narrow phone, a long word), the row
+      // names move above their forms so the forms get the whole width, and only then smaller.
+      delete table.dataset.stack;
+      if (shrink(0.84)) return;
+      table.dataset.stack = '1';
+      shrink(0.7);
+    };
+    fit();
+    const ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(() => fit()) : null;
+    ro?.observe(el);
+    return () => ro?.disconnect();
+  }, [inflection]);
   const forms = inflectionForms(inflection);
   if (forms.length < 2 && inflection.kind !== 'adjective') return null;
   const by = (k: string) => forms.find((f) => f.key === k);

@@ -1159,3 +1159,9 @@ html.reduce-motion .discover-tile, html.reduce-motion .dice { animation: none; }
 :where(.list-item):active { background: var(--c-surface-2); transition-duration: 0s; }
 .btn, .icon-btn, .tabbar a, .system-bar, .card.clickable, .discover-tile, .urara-face { transition-timing-function: var(--spring); }
 .entry-later { min-height: 160px; box-shadow: none; opacity: 0.4; }
+/* 1.18.3 (system 9): photos fade in once decoded; animations and their placeholders cross over softly. */
+.word-image.photo { opacity: 0; transition: opacity 160ms ease-out; }
+.word-image.photo.ready { opacity: 1; }
+.word-image.anim { animation: img-in 160ms ease-out both; }
+@keyframes img-in { from { opacity: 0; } }
+html.reduce-motion .word-image.photo { transition: none; }

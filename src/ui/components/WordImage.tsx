@@ -22,12 +22,26 @@ function Illustration({ motif, size, aria, play = false }: { motif: string; size
     : <span className="word-image loading" role="img" aria-label={aria} style={style} />;
 }
 
+/** 1.18.3 (system 9): a photo is decoded before it shows and then fades in, instead of appearing line by line. */
+function Photo({ src, size, alt }: { src: string; size: number; alt: string }) {
+  const [ready, setReady] = useState(false);
+  return (
+    <img
+      ref={(el) => { if (el?.complete && el.naturalWidth && !ready) setReady(true); }}
+      className={`word-image photo${ready ? ' ready' : ''}`} src={src} width={size} height={size} alt={alt} loading="lazy" decoding="async"
+      style={{ width: size, height: size }}
+      onLoad={(e) => { const el = e.currentTarget; void (el.decode?.() ?? Promise.resolve()).catch(() => {}).then(() => setReady(true)); }}
+      onError={() => setReady(true)}
+    />
+  );
+}
+
 export function WordImage({ senseId, size = 160, label, mode = 'still' }: { senseId: string; size?: number; label?: string; mode?: 'intro' | 'once' | 'still' }) {
   const img = imageFor(senseId);
   if (!img) return null;
   const aria = label ?? 'Bild';
   if (img.kind === 'photo') {
-    return <img className="word-image photo" src={photoUrl(img.file)} width={size} height={size} alt={aria} loading="lazy" decoding="async" style={{ width: size, height: size }} />;
+    return <Photo src={photoUrl(img.file)} size={size} alt={aria} />;
   }
   if (img.kind === 'animation') {
     const fallback = img.fallbackMotif ? <Illustration motif={img.fallbackMotif} size={size} aria={aria} /> : null;

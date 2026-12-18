@@ -181,22 +181,23 @@ export function App() {
   }, [focusNow, activePane]);
   useEffect(() => {
     if (focusNow || !onboarded) return;
-    let cancelled = false;
+    // Built only while the learner is not touching the app (two quiet seconds), one tab at a time, so the
+    // work never lands on a tap or a scroll.
+    let lastInput = performance.now();
+    const touch = () => { lastInput = performance.now(); };
+    const evs = ['pointerdown', 'click', 'keydown', 'input', 'scroll', 'wheel'] as const;
+    evs.forEach((e) => window.addEventListener(e, touch, { passive: true, capture: true }));
     const order: PaneKey[] = ['explore', 'dictionary', 'review'];
-    const idle = (cb: () => void) => {
-      const w = window as Window & { requestIdleCallback?: (cb: () => void, o?: { timeout: number }) => number };
-      if (w.requestIdleCallback) w.requestIdleCallback(cb, { timeout: 3000 }); else setTimeout(cb, 200);
+    let timer = 0;
+    const tick = () => {
+      if (!order.length) return;
+      if (performance.now() - lastInput < 2000 || document.visibilityState === 'hidden') { timer = window.setTimeout(tick, 500); return; }
+      const k = order.shift()!;
+      startTransition(() => setKept((cur) => (cur.includes(k) ? cur : [...cur, k])));
+      timer = window.setTimeout(tick, 800);
     };
-    const t = setTimeout(function next() {
-      const k = order.shift();
-      if (!k || cancelled) return;
-      idle(() => {
-        if (cancelled) return;
-        startTransition(() => setKept((cur) => (cur.includes(k) ? cur : [...cur, k])));
-        setTimeout(next, 600);
-      });
-    }, 2500);
-    return () => { cancelled = true; clearTimeout(t); };
+    timer = window.setTimeout(tick, 2500);
+    return () => { clearTimeout(timer); evs.forEach((e) => window.removeEventListener(e, touch, { capture: true })); };
   }, [focusNow, onboarded]);
 
   if (onboarded === undefined) return null;

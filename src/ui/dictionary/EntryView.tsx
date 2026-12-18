@@ -12,7 +12,7 @@ import { excludeWord, getExcluded, includeWord } from '../../learning/excluded';
 import { addRecentLookup } from '../../learning/recentLookups';
 import { compoundParts } from '../../content/compounds';
 import { ReportSheet } from '../components/ReportSheet';
-import { startTransition, useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { getDb } from '../../storage/db';
 import { getSettings } from '../../storage/settings';
 import { devConfig } from '../../config/appConfig';
@@ -145,8 +145,11 @@ export function EntryView({ entry, focusSenseId, onOpenSense }: { entry: Vocabul
   const [full, setFull] = useState(false);
   useEffect(() => {
     setFull(false);
-    const t = setTimeout(() => startTransition(() => setFull(true)), 0);
-    return () => clearTimeout(t);
+    // After the first part has been painted (one frame), not as a transition: a transition could wait for
+    // other background work, such as a tab being built ahead.
+    let t = 0;
+    const f = requestAnimationFrame(() => { t = window.setTimeout(() => setFull(true), 0); });
+    return () => { cancelAnimationFrame(f); clearTimeout(t); };
   }, [entry.id]);
   return (
     <article className="stack" lang="sv">

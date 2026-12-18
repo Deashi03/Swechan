@@ -38,7 +38,7 @@ const page = await context.newPage();
 await page.addInitScript(() => {
   window.__long = [];
   new PerformanceObserver((l) => { for (const e of l.getEntries()) window.__long.push({ at: e.startTime, ms: e.duration }); }).observe({ type: 'longtask', buffered: true });
-  const visible = (sel) => { const el = document.querySelector(sel); if (!el) return false; const r = el.getBoundingClientRect(); return r.width > 0 && r.height > 0; };
+  const visible = (sel) => [...document.querySelectorAll(sel)].some((el) => { const r = el.getBoundingClientRect(); return r.width > 0 && r.height > 0; });
   window.__visible = visible;
   /**
    * Run `act` (a selector to click, a hash to navigate to, or null) and resolve when `cond` (JS source of a
@@ -140,7 +140,9 @@ try {
     results.push({ name: `Ordbok: skriv bokstav ${i + 1} ("${s}")`, ...r });
     console.log(`Ordbok skriv "${s}": ${r.ms} ms`);
   }
-  await step('Ordbok: öppna ordpost', 'main .list-item', "visible('main') && document.body.innerText.includes('Böjning')");
+  await step('Ordbok: öppna ordpost (ordet syns)', 'main .list-item', "visible('main article h1')");
+  await step('Ordpost → tillbaka till sökningen', 'main button[aria-label=\"Tillbaka\"]', DICT);
+  await step('Ordbok: öppna ordpost igen (hela)', 'main .list-item', "visible('main') && document.body.innerText.includes('Böjning')");
   await step('Ordpost → tillbaka till sökningen', 'main button[aria-label="Tillbaka"]', DICT);
   await step('Ordbok → Kurser', tab('Kurser'), "document.querySelectorAll('main a, main button').length > 5 && location.hash.startsWith('#/explore')");
   await step('Kurser → Repetition', tab('Repetition'), "location.hash === '#/review' && visible('main h1')");

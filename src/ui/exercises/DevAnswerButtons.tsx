@@ -12,10 +12,12 @@ import { getDevState } from '../../dev/devTools';
 
 export const devAnswerButtonsOn = () => devConfig.toolsEnabled && getDevState().answerButtons;
 
-export function DevAnswerButtons({ onRight, onWrong }: { onRight: () => void; onWrong: () => void }) {
+/** 1.18.3 (system 8): the row keeps its place for the whole question, `off` only hides it, so nothing in the
+ *  question moves when the buttons become usable or the answer is given. */
+export function DevAnswerButtons({ onRight, onWrong, off = false }: { onRight: () => void; onWrong: () => void; off?: boolean }) {
   if (!devAnswerButtonsOn()) return null;
   return (
-    <div className="row dev-answer" role="group" aria-label="Testknappar (utvecklare)" style={{ gap: 8, justifyContent: 'center' }}>
+    <div className="row dev-answer" role="group" aria-label="Testknappar (utvecklare)" aria-hidden={off || undefined} inert={off} style={{ gap: 8, justifyContent: 'center', visibility: off ? 'hidden' : undefined }}>
       <button type="button" className="btn ghost small" style={{ border: '1px dashed var(--c-border, #bbb)' }} onPointerDown={(e) => e.preventDefault()} onClick={onRight}>Test: rätt</button>
       <button type="button" className="btn ghost small" style={{ border: '1px dashed var(--c-border, #bbb)' }} onPointerDown={(e) => e.preventDefault()} onClick={onWrong}>Test: fel</button>
     </div>

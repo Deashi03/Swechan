@@ -254,10 +254,10 @@
 .infl-ja { font-size: 10px; font-weight: 500; color: var(--c-ja-ruby); }
 .infl-cell { background: var(--c-surface, #fff); border: 1px solid var(--c-border, #e3e6ee); border-radius: 12px; padding: 8px 10px; min-height: 2.6em; display: flex; align-items: center; flex-wrap: nowrap; white-space: nowrap; min-width: 0; overflow: hidden; }
 .infl-cell.empty { justify-content: center; color: var(--c-text-faint); }
-.infl-form { all: unset; cursor: pointer; font-size: var(--infl-size, var(--fs-md, 1.05rem)); min-width: 0; overflow: hidden; text-overflow: ellipsis; font-weight: 700; color: var(--c-text); }
+.infl-form { all: unset; cursor: pointer; font-size: calc(var(--infl-size, var(--fs-md, 1.05rem)) * var(--infl-fit, 1)); min-width: 0; overflow: hidden; text-overflow: ellipsis; font-weight: 700; color: var(--c-text); }
 .infl-form:focus-visible { outline: 2px solid var(--c-primary); border-radius: 4px; }
 .infl-end { color: var(--c-primary); }
-.infl-art { color: var(--c-text-muted); font-weight: 600; margin-right: 0.25em; font-size: var(--infl-size, inherit); flex: none; }
+.infl-art { color: var(--c-text-muted); font-weight: 600; margin-right: 0.25em; font-size: calc(var(--infl-size, 1em) * var(--infl-fit, 1)); flex: none; }
 .infl-gender { justify-self: start; padding: 2px 8px; border-radius: 999px; font-size: var(--fs-xs); font-weight: 800; color: #fff; }
 .infl-gender.en { background: #3f6fb5; }
 .infl-gender.ett { background: #4f9d69; }
@@ -307,3 +307,18 @@ html.reduce-motion .draw-check path { animation: none; stroke-dashoffset: 0; }
 /* 1.18 (del 2, A6): the ending glides in from the right, one box at a time. */
 .infl-end.glide-in { display: inline-block; animation: infl-glide 0.36s var(--ease-out, ease-out) calc(0.25s + var(--n, 0) * 0.18s) both; }
 @keyframes infl-glide { from { opacity: 0; transform: translateX(10px); color: var(--c-text-muted); } }
+
+/* 1.18.3 (system 8): the options stand in their place from the start. While a question is read aloud they are
+   invisible; then they fade in one after the other, without moving anything around them. */
+.options-hidden { visibility: hidden; }
+.options:not(.options-hidden) .option:not(.wrong):not(.dim) { animation: opt-in 220ms ease-out calc(var(--i, 0) * 35ms) both; }
+@keyframes opt-in { from { opacity: 0; } }
+html.reduce-motion .options .option:not(.wrong) { animation: none; }
+@media (prefers-reduced-motion: reduce) { html:not(.full-motion) .options .option:not(.wrong) { animation: none; } }
+
+/* 1.18.3 (F1): a narrow table – the row names stand above their forms, and the forms get the whole width. */
+.infl-noun[data-stack] .infl-head, .infl-noun[data-stack] .infl-row { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); row-gap: 3px; }
+.infl-noun[data-stack] .infl-head > :first-child, .infl-noun[data-stack] .infl-rowhead { grid-column: 1 / -1; }
+.infl-noun[data-stack] .infl-rowhead { display: flex; gap: 6px; align-items: baseline; margin-top: 4px; }
+.infl-noun[data-stack] .infl-cell { padding: 8px; }
+.infl-line[data-stack] { grid-template-columns: minmax(0, 1fr) !important; }

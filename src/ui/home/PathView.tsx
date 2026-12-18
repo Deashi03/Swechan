@@ -179,7 +179,8 @@ export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, ti
   const [hopping, setHopping] = useState<{ dx: number; dy: number; lag: number } | null>(null);
   const hopKey = canHop ? `${hop!.from}>${currentId}` : '';
   useEffect(() => {
-    if (!hopKey || !hop) return;
+    // 1.18.3: a stig built ahead in a hidden tab keeps the hop for when it is shown.
+    if (!hopKey || !hop || !active) return;
     hop.onStart?.();
     if (reduced()) { hop.onLand?.(); return; }
     const a = pts[hopFrom]!, b = pts[current]!;
@@ -194,7 +195,7 @@ export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, ti
     const end = setTimeout(() => setHopping(null), HOP.end * 1000 + lag + 80);
     return () => { clearTimeout(land); clearTimeout(end); };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [hopKey]);
+  }, [hopKey, active]);
 
   const curve = (from: number, to: number) => {
     let d = '';

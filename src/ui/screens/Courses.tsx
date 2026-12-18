@@ -80,6 +80,17 @@ export function SystemsOverview({ onSearch, onTopics }: { onSearch?: () => void;
   const hop = useHop();
   const [uniPage, setUniPage] = useState<string | null>(() => { try { return localStorage.getItem('swechan.uniPage'); } catch { return null; } });
   const [picking, setPicking] = useState(false);
+  // 1.18.3: a link to a stig (a university path, a finished module) chooses it here even while Kurser is kept open.
+  useEffect(() => {
+    const on = () => {
+      try {
+        setStig(localStorage.getItem('swechan.homeStig') ?? 'vardag');
+        setUniPage(localStorage.getItem('swechan.uniPage'));
+      } catch { /* private mode */ }
+    };
+    window.addEventListener('swechan:stigar', on);
+    return () => window.removeEventListener('swechan:stigar', on);
+  }, []);
   // The tools work before the stigar are read, so Ämnen and the search are never waiting on them.
   if (!path || !done) return (
     <section className="stack-sm" aria-label="Tre stigar">
