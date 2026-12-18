@@ -2,7 +2,7 @@ import { BonusScreen, ChapterTestScreen, QuickRoundScreen } from '../screens/Cha
 import { useLiveQuery } from 'dexie-react-hooks';
 import { TourOverlay } from '../tour/TourOverlay';
 import { loadTour } from '../../tour/tourState';
-import { useEffect, useRef, useState } from 'react';
+import { memo, startTransition, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { getMeta, requestPersistentStorage } from '../../storage/db';
 import { DictionarySheetProvider } from '../dictionary/DictionarySheet';
 import { TabBar } from '../components/TabBar';
@@ -35,6 +35,7 @@ import { MissedDrillScreen } from '../screens/MissedDrill';
 import { CourseScreen, PathScreen, SystemScreen, TrackScreen } from '../screens/Courses';
 import { ChapterTalk, ChaptersScreen, RewardScreen } from '../screens/Rewards';
 import { isFocusRoute, navigate, useRoute, type Route } from './router';
+import { PANES, paneOf, TabActiveContext, type PaneKey } from './tabActive';
 
 function Screen({ route }: { route: Route }) {
   switch (route.name) {
@@ -72,6 +73,28 @@ function Screen({ route }: { route: Route }) {
     case 'chapterTalk': return <ChapterTalk key={route.chapter} chapter={route.chapter} />;
   }
 }
+
+/** Scroll position of each kept pane, so coming back (a tab, or back from a module) shows it where it was. */
+const paneScroll = new Map<PaneKey, number>();
+
+/** 1.18.3 (system 1): one kept first page of a tab. Hidden and inert while another page shows. */
+const Pane = memo(function Pane({ k, route, active }: { k: PaneKey; route: Route; active: boolean }) {
+  useLayoutEffect(() => {
+    if (!active) return;
+    const y = paneScroll.get(k);
+    if (y !== undefined) window.scrollTo(0, y);
+    const on = () => paneScroll.set(k, window.scrollY);
+    window.addEventListener('scroll', on, { passive: true });
+    return () => { window.removeEventListener('scroll', on); };
+  }, [active, k]);
+  return (
+    <div className="tab-pane" data-pane={k} hidden={!active} inert={!active}>
+      <TabActiveContext.Provider value={active}>
+        <ErrorBoundary resetKey={k}><Screen route={route} /></ErrorBoundary>
+      </TabActiveContext.Provider>
+    </div>
+  );
+});
 
 export function App() {
   const route = useRoute();
@@ -146,13 +169,45 @@ export function App() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [onboarded, today]);
 
+  // 1.18.3 (systems 1 and 2): the kept panes. A pane joins when it is shown, and Kurser, Repetition and Ordbok
+  // are built ahead, hidden, a moment after the start (interruptible, so a tap is never kept waiting). A focus
+  // page (a session) lets them all go: the day has changed when it ends, and nothing works in the background.
+  const focusNow = isFocusRoute(route);
+  const activePane = focusNow ? null : paneOf(route);
+  const [kept, setKept] = useState<PaneKey[]>([]);
+  useEffect(() => {
+    if (focusNow) { setKept((k) => (k.length ? [] : k)); return; }
+    if (activePane) setKept((k) => (k.includes(activePane) ? k : [...k, activePane]));
+  }, [focusNow, activePane]);
+  useEffect(() => {
+    if (focusNow || !onboarded) return;
+    // Built only while the learner is not touching the app (two quiet seconds), one tab at a time, so the
+    // work never lands on a tap or a scroll.
+    let lastInput = performance.now();
+    const touch = () => { lastInput = performance.now(); };
+    const evs = ['pointerdown', 'click', 'keydown', 'input', 'scroll', 'wheel'] as const;
+    evs.forEach((e) => window.addEventListener(e, touch, { passive: true, capture: true }));
+    const order: PaneKey[] = ['explore', 'dictionary', 'review'];
+    let timer = 0;
+    const tick = () => {
+      if (!order.length) return;
+      if (performance.now() - lastInput < 2000 || document.visibilityState === 'hidden') { timer = window.setTimeout(tick, 500); return; }
+      const k = order.shift()!;
+      startTransition(() => setKept((cur) => (cur.includes(k) ? cur : [...cur, k])));
+      timer = window.setTimeout(tick, 800);
+    };
+    timer = window.setTimeout(tick, 2500);
+    return () => { clearTimeout(timer); evs.forEach((e) => window.removeEventListener(e, touch, { capture: true })); };
+  }, [focusNow, onboarded]);
+
   if (onboarded === undefined) return null;
-  const focus = isFocusRoute(route);
+  const focus = focusNow;
   return (
     <DictionarySheetProvider>
       <div className="app">
         <main className={`screen ${focus ? 'focus-mode' : ''}`}>
-          <ErrorBoundary resetKey={JSON.stringify(route)}><Screen route={route} /></ErrorBoundary>
+          {PANES.filter((p) => kept.includes(p.key) || p.key === activePane).map((p) => <Pane key={p.key} k={p.key} route={p.route} active={p.key === activePane} />)}
+          {!activePane && <ErrorBoundary resetKey={JSON.stringify(route)}><Screen route={route} /></ErrorBoundary>}
         </main>
         {!focus && updateReady && (
           <div className="update-bar" role="status">

@@ -75,7 +75,7 @@ export function MatchView({ ex, onDone }: { ex: MatchExercise; onDone: (r: Exerc
   return (
     <div className="exercise">
       <Instruction sv={ex.instructionSv} ja={ex.instructionJa} />
-      {!finished && <DevAnswerButtons onRight={devRight} onWrong={devWrong} />}
+      <DevAnswerButtons off={finished} onRight={devRight} onWrong={devWrong} />
       <div className="match-grid">
         <div className="match-col" role="group" aria-label="Svenska ord">
           {ex.words.map((w, i) => {

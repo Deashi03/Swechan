@@ -8,6 +8,7 @@
  */
 import { startTransition, useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
 import { createPortal } from 'react-dom';
+import { useTabActive } from '../app/tabActive';
 import { HOP, HOP_STAMP, hopScene, reduced } from '../../feedback/fx';
 import { getContent } from '../../content/repository';
 import type { SystemId, TrackPath } from '../../content/tracks';
@@ -132,13 +133,18 @@ export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, ti
     if (frame.current) return;
     frame.current = requestAnimationFrame(() => { frame.current = 0; sync(); checkJump(); });
   };
+  // 1.18.3: a stig in a hidden tab neither listens to the window nor scrolls it.
+  const active = useTabActive();
+  const pendingScroll = useRef<number | null>(null);
   useEffect(() => {
-    if (!page) return () => cancelAnimationFrame(frame.current);
+    if (!page || !active) return () => cancelAnimationFrame(frame.current);
+    if (pendingScroll.current !== null) { const y = pendingScroll.current; pendingScroll.current = null; requestAnimationFrame(() => scrollToY(y)); }
+    onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
     window.addEventListener('resize', onScroll);
     return () => { window.removeEventListener('scroll', onScroll); window.removeEventListener('resize', onScroll); cancelAnimationFrame(frame.current); };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [page]);
+  }, [page, active]);
   // The recommended module starts in the middle of the panel or the screen (no animation: instant scroll).
   const currentId = current >= 0 ? steps[current]!.moduleId : undefined;
   const scrollToY = (y: number) => {
@@ -160,6 +166,7 @@ export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, ti
     // as the layout change can leave layers blank in iOS Safari (WebKit 310087).
     setView(around(y));
     if (!page) { scrollToY(y); return; }
+    if (!active) { pendingScroll.current = y; return; }
     const f = requestAnimationFrame(() => scrollToY(y));
     return () => cancelAnimationFrame(f);
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -172,7 +179,8 @@ export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, ti
   const [hopping, setHopping] = useState<{ dx: number; dy: number; lag: number } | null>(null);
   const hopKey = canHop ? `${hop!.from}>${currentId}` : '';
   useEffect(() => {
-    if (!hopKey || !hop) return;
+    // 1.18.3: a stig built ahead in a hidden tab keeps the hop for when it is shown.
+    if (!hopKey || !hop || !active) return;
     hop.onStart?.();
     if (reduced()) { hop.onLand?.(); return; }
     const a = pts[hopFrom]!, b = pts[current]!;
@@ -187,7 +195,7 @@ export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, ti
     const end = setTimeout(() => setHopping(null), HOP.end * 1000 + lag + 80);
     return () => { clearTimeout(land); clearTimeout(end); };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [hopKey]);
+  }, [hopKey, active]);
 
   const curve = (from: number, to: number) => {
     let d = '';
@@ -224,7 +232,7 @@ export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, ti
       style={hopping ? ({ '--hop-dx': `${hopping.dx}px`, '--hop-dy': `${hopping.dy}px`, '--hop-lag': `${hopping.lag}ms`, '--stamp-lag': `${hopping.lag - HOP_STAMP * 1000}ms` } as CSSProperties) : undefined}
       onPointerDownCapture={hopping ? () => setHopping(null) : undefined}
     >
-      {page && jump && current >= 0 && createPortal(
+      {page && active && jump && current >= 0 && createPortal(
         <div className="stig-jump">
           <button type="button" className="stig-jump-btn primary" onClick={() => scrollToY(pts[current]!.y)} aria-label="Till nästa modul"><Icon name={jump} size={18} /><span>Nästa modul</span></button>
         </div>, document.body,

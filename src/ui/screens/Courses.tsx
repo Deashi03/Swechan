@@ -6,7 +6,7 @@
  */
 import { PageSkeleton } from '../components/Skeleton';
 import { useLiveQuery } from 'dexie-react-hooks';
-import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { startTransition, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import type { SystemId, TrackPath } from '../../content/tracks';
 import { getContent } from '../../content/repository';
 import { getDb } from '../../storage/db';
@@ -80,6 +80,17 @@ export function SystemsOverview({ onSearch, onTopics }: { onSearch?: () => void;
   const hop = useHop();
   const [uniPage, setUniPage] = useState<string | null>(() => { try { return localStorage.getItem('swechan.uniPage'); } catch { return null; } });
   const [picking, setPicking] = useState(false);
+  // 1.18.3: a link to a stig (a university path, a finished module) chooses it here even while Kurser is kept open.
+  useEffect(() => {
+    const on = () => {
+      try {
+        setStig(localStorage.getItem('swechan.homeStig') ?? 'vardag');
+        setUniPage(localStorage.getItem('swechan.uniPage'));
+      } catch { /* private mode */ }
+    };
+    window.addEventListener('swechan:stigar', on);
+    return () => window.removeEventListener('swechan:stigar', on);
+  }, []);
   // The tools work before the stigar are read, so Ämnen and the search are never waiting on them.
   if (!path || !done) return (
     <section className="stack-sm" aria-label="Tre stigar">
@@ -238,6 +249,8 @@ function UniversityPages({ path, done, paths, page, setPage, newWordsOf, recId, 
   const settings = useSettings();
   const repo = getContent();
   const win = useRef<HTMLDivElement>(null);
+  const peeks = useRef<HTMLDivElement>(null);
+  const [peeking, setPeeking] = useState(false);
   const unwindow = useRef<(() => void) | null>(null);
   /**
    * 1.18.2: a moving page is first put in a window the size of the screen. iOS paints a transformed layer as
@@ -270,10 +283,14 @@ function UniversityPages({ path, done, paths, page, setPage, newWordsOf, recId, 
     if (!w) return;
     clearTimeout(clipOff.current);
     if (dx) openWindow();
-    w.style.transition = ms ? `transform ${ms}ms cubic-bezier(0.22, 1, 0.36, 1), opacity ${ms}ms ease-out` : 'none';
+    const tr = ms ? `transform ${ms}ms cubic-bezier(0.22, 1, 0.36, 1)` : 'none';
+    w.style.transition = tr;
     w.style.transform = dx ? `translate3d(${dx}px, 0, 0)` : '';
-    w.style.opacity = dx ? String(Math.max(0.35, 1 - Math.abs(dx) / ((box.current?.clientWidth || 360) * 1.4))) : '';
-    if (!dx) clipOff.current = window.setTimeout(() => unwindow.current?.(), ms + 40);
+    // 1.18.3: the neighbouring pages follow the finger, like the home screens of an iPhone.
+    const pk = peeks.current;
+    if (pk) { pk.style.transition = tr; pk.style.transform = dx ? `translate3d(${dx}px, 0, 0)` : ''; }
+    if (dx) setPeeking(true);
+    else clipOff.current = window.setTimeout(() => { unwindow.current?.(); setPeeking(false); }, ms + 40);
   };
   const turn = (to: number) => {
     const el = box.current;
@@ -283,7 +300,7 @@ function UniversityPages({ path, done, paths, page, setPage, newWordsOf, recId, 
     if (reducedMotion()) { set(0); setPage(to); return; }
     set(-dir * w, 200);
     enter.current = dir;
-    setTimeout(() => setPage(to), 200);
+    setTimeout(() => startTransition(() => setPage(to)), 200);
   };
   // The new page comes in from the side it was swiped from.
   useLayoutEffect(() => {
@@ -291,9 +308,8 @@ function UniversityPages({ path, done, paths, page, setPage, newWordsOf, recId, 
     enter.current = 0;
     const el = box.current;
     if (!dir || !el) return;
-    set(dir * (el.clientWidth || 360) * 0.6);
-    void el.offsetWidth;
-    set(0, 260);
+    // The neighbour's peek has already slid in, so the real page takes its place at rest.
+    set(0);
   }, [page]);
   const onDown = (e: React.PointerEvent) => { if (e.pointerType === 'mouse' && e.button !== 0) return; drag.current = { x: e.clientX, y: e.clientY, t: performance.now(), dx: 0, on: false }; };
   const onMove = (e: React.PointerEvent) => {
@@ -336,6 +352,35 @@ function UniversityPages({ path, done, paths, page, setPage, newWordsOf, recId, 
         </div>
         <StigView path={path} ids={ids} done={done} tone={sp.id} title={sp.titleSv} newWordsOf={newWordsOf} currentId={recId} hop={hop} page />
       </section>
+      </div>
+      <div ref={peeks} className="uni-peeks" aria-hidden hidden={!peeking}>
+        {page > 0 && <PagePeek path={path} done={done} sp={paths[page - 1]!} side="prev" />}
+        {page < paths.length - 1 && <PagePeek path={path} done={done} sp={paths[page + 1]!} side="next" />}
+      </div>
+    </div>
+  );
+}
+
+/** 1.18.3: what the neighbouring university page looks like while it is swiped in: its name, progress and next module. */
+function PagePeek({ path, done, sp, side }: { path: TrackPath; done: Set<string>; sp: ReturnType<TrackPath['universityPaths']>[number]; side: 'prev' | 'next' }) {
+  const repo = getContent();
+  const mods = path.modulesOfPath(sp.id);
+  const n = mods.filter((m) => done.has(m)).length;
+  const next = mods.find((m) => !done.has(m) && repo.getModule(m));
+  const mod = next ? repo.getModule(next) : undefined;
+  return (
+    <div className={`uni-peek ${side} tone-${sp.id}`}>
+      <div className="uni-peek-card">
+        <strong className="uni-peek-title">{sp.titleSv}</strong>
+        <span className="small muted">{sp.descriptionSv}</span>
+        <ProgressBar value={n} max={mods.length} label={`${sp.titleSv}: ${n} av ${mods.length}`} />
+        {mod && (
+          <span className="uni-peek-next">
+            <Art id={mod.id} size={88} />
+            <span className="xsmall uni-peek-kicker">Nästa på stigen</span>
+            <strong>{mod.titleSv}</strong>
+          </span>
+        )}
       </div>
     </div>
   );

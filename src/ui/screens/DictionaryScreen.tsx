@@ -19,6 +19,7 @@ import { startSelecting, toggleSelected, useSelection } from '../dictionary/sele
 import { getWordPractice } from '../../modules/wordPractice';
 import { wordOfTheDay } from '../../daily/wordOfTheDay';
 import { useSettings, useToday } from '../app/hooks';
+import { useTabActive } from '../app/tabActive';
 import { allWordImages, imageFor } from '../../content/images';
 import { WordImage } from '../components/WordImage';
 import { getSpeech } from '../../audio/speech';
@@ -189,11 +190,13 @@ export function DictionaryScreen({ entryId, tab }: { entryId?: string; tab?: 'sa
   const hits = useQuickSearch(q, 40);
   useEffect(() => { warmDictionaryIndex(); }, []);
   // Restore the scroll position of the list after coming back from a word.
+  const active = useTabActive();
   useLayoutEffect(() => {
-    if (!isList) return;
+    // 1.18.3: the kept dictionary tab keeps its own scroll position; this is for the list behind a word.
+    if (!isList || !active) return;
     window.scrollTo(0, remembered.scrollY);
     return () => { remembered.scrollY = window.scrollY; };
-  }, [isList]);
+  }, [isList, active]);
   const saved = useLiveQuery(() => getDb().savedWords.orderBy('savedAt').reverse().toArray(), [], []);
   const sel = useSelection();
   if (entryId && repo.getLexEntry(entryId)) {

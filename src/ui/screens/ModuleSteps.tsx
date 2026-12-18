@@ -18,7 +18,19 @@ export function ModuleLearnScreen({ id }: { id: string }) {
   const waiting = !!loaded && !!today && learnPartWaiting(progress, today);
   // 1.12 (etapp 9): a locked blandmodul is not started (a link straight to the step leads here).
   const locked = !!loaded?.locked && !state;
-  useEffect(() => { if (m && loaded && !loaded.locked && today && !waiting && !state) startOrResumeLearn(id).then(setState); }, [id, m, loaded, today, waiting, state]);
+  // 1.18.3 (system 7): the session is prepared at once, side by side with the page's own reading of the
+  // progress, instead of after it – the first card comes one database round sooner.
+  useEffect(() => {
+    if (!m || !today || state) return;
+    let alive = true;
+    void (async () => {
+      const [p, lock] = await Promise.all([getModuleProgress(id), moduleLock(id)]);
+      if (!alive || lock.locked || learnPartWaiting(p, today)) return;
+      const s = await startOrResumeLearn(id);
+      if (alive) setState(s);
+    })();
+    return () => { alive = false; };
+  }, [id, m, today, state]);
   if (!m) return <p>Modulen finns inte.</p>;
   if (locked) {
     return (

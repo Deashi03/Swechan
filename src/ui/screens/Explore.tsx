@@ -138,7 +138,11 @@ function OverallLine({ ids, progress }: { ids: string[]; progress: Map<string, M
 /** 1.17.1: which part of Kurser was shown last (kept while the app is open). */
 let lastView: 'stigar' | 'amnen' = 'stigar';
 /** 1.18 (del 1, B1): coming back from a finished module always shows the stigar. */
-export function showStigarNext() { lastView = 'stigar'; }
+export function showStigarNext() {
+  lastView = 'stigar';
+  // 1.18.3: Kurser may be kept open in the background (varma flikar); it hears this and shows the chosen stig.
+  window.dispatchEvent(new Event('swechan:stigar'));
+}
 
 export function Explore({ categoryId }: { categoryId?: string }) {
   const { catalog, error, retry } = useCatalog();
@@ -149,6 +153,11 @@ export function Explore({ categoryId }: { categoryId?: string }) {
   const items = catalog ? catalog.menuItems(validCategory) : [];
   const [view, setView] = useState<'stigar' | 'amnen'>(lastView);
   const chooseView = (v: 'stigar' | 'amnen') => { lastView = v; setView(v); window.scrollTo(0, 0); };
+  useEffect(() => {
+    const on = () => setView('stigar');
+    window.addEventListener('swechan:stigar', on);
+    return () => window.removeEventListener('swechan:stigar', on);
+  }, []);
   const searchRef = useRef<HTMLInputElement>(null);
   const [focusSearch, setFocusSearch] = useState(false);
   useEffect(() => { if (focusSearch) { searchRef.current?.focus(); setFocusSearch(false); } }, [focusSearch]);

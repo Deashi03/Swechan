@@ -55,7 +55,7 @@ export function GenderView({ ex, onDone }: { ex: GenderExercise; onDone: (r: Exe
   return (
     <div className="exercise">
       <Instruction sv={ex.instructionSv} ja={ex.instructionJa} />
-      {!finished && <DevAnswerButtons onRight={() => devAnswer(false)} onWrong={() => devAnswer(true)} />}
+      <DevAnswerButtons off={finished} onRight={() => devAnswer(false)} onWrong={() => devAnswer(true)} />
       <div className="gender-list" role="group" aria-label="Substantiv">
         {ex.words.map((w, i) => {
           const p = picked[w.senseId];

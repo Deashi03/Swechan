@@ -184,9 +184,7 @@ function ChoiceView({ ex, onDone, onUndo }: ViewProps<ChoiceExercise>) {
   return (
     <div className="exercise">
       <Instruction sv={ex.instructionSv} ja={ex.instructionJa} />
-      {state === 'answering' && optionsReady && (
-        <DevAnswerButtons onRight={() => choose(ex.correctIndex)} onWrong={() => choose(ex.options.findIndex((_, i) => i !== ex.correctIndex && !wrong.includes(i)))} />
-      )}
+      <DevAnswerButtons off={state !== 'answering' || !optionsReady} onRight={() => choose(ex.correctIndex)} onWrong={() => choose(ex.options.findIndex((_, i) => i !== ex.correctIndex && !wrong.includes(i)))} />
       <div className="ex-prompt">
         {ex.listen && <ListenPrompt text={ex.listen} onReady={() => setOptionsReady(true)} />}
         {ex.image && <div className="picture-prompt"><WordImage senseId={ex.image} size={180} mode={pictureMode(ex.type)} /></div>}
@@ -200,8 +198,10 @@ function ChoiceView({ ex, onDone, onUndo }: ViewProps<ChoiceExercise>) {
           </div>
         )}
       </div>
-      {optionsReady ? (
-        <div className={`options ${pictures ? 'image-grid' : ''}`} role="group" aria-label="Svarsalternativ">
+      {/* 1.18.3 (system 8): while the question is read aloud, the options are laid out but invisible, so the
+          question does not move when they appear – they fade in where they already stand. */}
+      {(
+        <div className={`options ${pictures ? 'image-grid' : ''}${optionsReady ? '' : ' options-hidden'}`} role="group" aria-label="Svarsalternativ" aria-hidden={!optionsReady || undefined} inert={!optionsReady}>
           {ex.options.map((o, i) => {
             const cls = (state !== 'answering' && i === ex.correctIndex) ? 'correct' : wrong.includes(i) ? 'wrong' : state !== 'answering' ? 'dim' : '';
             const answered = state !== 'answering' || wrong.includes(i);
@@ -221,7 +221,7 @@ function ChoiceView({ ex, onDone, onUndo }: ViewProps<ChoiceExercise>) {
             );
           })}
         </div>
-      ) : <div className="options-wait" aria-hidden />}
+      )}
       <FrameFoot>
         {state === 'answering' && wrong.length > 0 && (
           <RetryNote>
@@ -341,7 +341,7 @@ function TypedView({ ex, onDone, onUndo, tallyAtStart }: ViewProps<TypedExercise
   return (
     <div className="exercise">
       <Instruction sv={ex.instructionSv} ja={ex.instructionJa} />
-      {state === 'answering' && <DevAnswerButtons onRight={() => submit(ex.accepted[0]!)} onWrong={() => submit('qqqqq')} />}
+      <DevAnswerButtons off={state !== 'answering'} onRight={() => submit(ex.accepted[0]!)} onWrong={() => submit('qqqqq')} />
       <div className="ex-prompt">
         {ex.listen && <ListenPrompt text={ex.listen} onReady={() => undefined} />}
         {ex.image && <div className="picture-prompt"><WordImage senseId={ex.image} size={150} /></div>}
