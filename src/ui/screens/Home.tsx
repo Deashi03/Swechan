@@ -41,6 +41,8 @@ import { UraraMenu } from '../home/UraraMenu';
 import { WordImage } from '../components/WordImage';
 import { imageFor } from '../../content/images';
 import { fx } from '../../feedback/fx';
+import { getSpeech } from '../../audio/speech';
+import { useSettings } from '../app/hooks';
 
 const MARK_SV = { completed: 'klar', frozen: 'skyddad av freeze', missed: 'missad', today: 'idag, inte klar än', 'today-done': 'idag, klar', future: 'kommande', 'before-start': 'före start' } as const;
 const DATE_FMT = new Intl.DateTimeFormat('sv-SE', { weekday: 'long', day: 'numeric', month: 'long' });
@@ -116,33 +118,11 @@ export function Home() {
   const installedAt = installDate ? new Date(`${installDate}T12:00:00`).getTime() : undefined;
   const showBackup = !!backup && !backupLater && backupDue(backup.at, installedAt, now.getTime());
 
-  // ONE primary action: continue with whatever comes next. 1.5 (Q3): once the day is done, the other part is
-  // offered as optional.
   const reviewRoute: Route = { name: 'reviewSession', mode: 'daily' };
   const moduleRoute: Route | null = rec && !waiting ? { name: nextModuleStep(recProgress), id: rec.id } : null;
   const reviewOpen = !reviewDone && !day?.noReviewMaterial;
   // 1.6: the day in three parts – the word review, the text review, the recommended module.
   const textRoute: Route = { name: 'textReview' };
-  const textLabel = text && text.index > 0 ? 'Fortsätt med dagens text' : 'Läs dagens text (3 frågor)';
-  const moduleLabel = recProgress ? 'Fortsätt med modulen' : 'Starta dagens modul';
-  const nextBase: { label: string; route: Route } | null = !allDone
-    ? reviewOpen
-      ? { label: (day?.reviewIndex ?? 0) > 0 ? 'Fortsätt där du slutade' : 'Starta dagens pass', route: reviewRoute }
-      : textOpen ? { label: textLabel, route: textRoute }
-      : moduleRoute ? { label: moduleLabel, route: moduleRoute } : null
-    : reviewOpen
-      ? { label: (day?.reviewIndex ?? 0) > 0 ? 'Fortsätt med repetitionen' : 'Repetera också (frivilligt)', route: reviewRoute }
-      : textOpen ? { label: textLabel, route: textRoute }
-      : !moduleDone && !partDone && moduleRoute ? { label: moduleLabel, route: moduleRoute } : null;
-  // 1.7 (etapp 4): the button also says what it leads to.
-  const next = nextBase && {
-    ...nextBase,
-    sub: nextBase.route === moduleRoute && rec
-      ? `${rec.titleSv} · ${recPlace?.systemTitle ? `${recPlace.systemTitle} · ` : ''}${newWordsOf(rec.id)} nya ord`
-      : nextBase.route === reviewRoute ? `Repetition · ${day?.reviewTarget ?? 0} ord`
-      : text ? `${getContent().getModule(text.moduleId)?.titleSv ?? ''}` : undefined,
-  };
-
   // 1.18 (del 1, B3 + U2 + U3): what the card shows. No time estimate (produktägaren).
   const reviewLeft = Math.max(0, (day?.reviewTarget ?? 0) - (day?.reviewIndex ?? 0));
   const partLabel = learnPartLabel(recProgress);
@@ -170,29 +150,23 @@ export function Home() {
   const hour = now.getHours();
   const hello = hour >= 3 && hour < 10 ? 'God morgon' : hour < 18 && hour >= 10 ? 'Hej' : 'God kväll';
 
-  // The parts of the day as rows. The one that is next becomes the large part of the card with the one button.
-  type Part = { key: 'module' | 'review' | 'text'; title: string; sub: string; state: 'done' | 'open' | 'wait'; route: Route | null; art?: string; count?: number };
-  const parts: Part[] = [];
-  if (moduleDone && doneModule) parts.push({ key: 'module', title: doneModule.titleSv, sub: 'Dagens modul är klar', state: 'done', route: null, art: doneModule.id });
-  else if (rec) parts.push({
-    key: 'module', title: rec.titleSv, art: rec.id, route: moduleRoute,
-    state: partDone || waiting ? 'done' : 'open',
-    sub: partDone || waiting
-      ? `Dagens ord är klara${waiting ? ' · nästa del i morgon' : ''}`
-      : `Dagens modul${recPlace?.systemTitle ? ` · ${recPlace.systemTitle}` : ''} · ${newWordsOf(rec.id)} nya ord${partLabel ? ` · del ${partLabel.part} av ${partLabel.parts}` : ''}`,
-  });
-  parts.push({
-    key: 'review', title: 'Dagens repetition', route: reviewOpen ? reviewRoute : null, count: reviewOpen ? reviewLeft : undefined,
+  // 1.18.1: the two parts of the day, equal. Each has its own button while it is open; a finished part says so.
+  type Part = { key: 'module' | 'review'; kicker: string; title: string; sub: string; state: 'done' | 'open' | 'wait'; route: Route | null; go: string; art?: string };
+  const modulePart: Part | null = moduleDone && doneModule
+    ? { key: 'module', kicker: 'Dagens modul', title: doneModule.titleSv, sub: 'Klar för i dag', state: 'done', route: null, go: '', art: doneModule.id }
+    : rec ? {
+      key: 'module', kicker: 'Dagens modul', title: rec.titleSv, art: rec.id,
+      state: partDone || waiting ? 'done' : 'open', route: partDone || waiting ? null : moduleRoute,
+      sub: partDone || waiting ? `Dagens ord är klara${waiting ? ' · nästa del i morgon' : ''}` : `${recPlace?.systemTitle ? `${recPlace.systemTitle} · ` : ''}${newWordsOf(rec.id)} nya ord${partLabel ? ` · del ${partLabel.part} av ${partLabel.parts}` : ''}`,
+      go: recProgress ? 'Fortsätt' : 'Börja',
+    } : null;
+  const reviewPart: Part = {
+    key: 'review', kicker: 'Dagens repetition', title: !day ? 'Dagens repetition' : day.noReviewMaterial ? 'Inga ord än' : reviewDone ? 'Klar för i dag' : `${reviewLeft} ord`, route: reviewOpen ? reviewRoute : null,
     state: !day || day.noReviewMaterial ? 'wait' : reviewDone ? 'done' : 'open',
-    sub: !day ? 'Förbereds …' : day.noReviewMaterial ? 'Börjar när du har lärt dig dina första ord' : reviewDone ? `Klar · ${day.reviewTarget ?? 0} ord` : `${reviewLeft} ord att repetera`,
-  });
-  if (text) parts.push({
-    key: 'text', title: 'Dagens text', route: textOpen ? textRoute : null, state: text.completedAt ? 'done' : 'open',
-    sub: `${getContent().getModule(text.moduleId)?.titleSv ?? ''} · ${Object.keys(text.answers).length} av ${text.questionIds.length} frågor`,
-  });
-  const lead = next ? parts.find((p) => p.route && p.route === next.route) : undefined;
-  const rest = parts.filter((p) => p !== lead);
-  const goLabel = !next ? '' : next.label.startsWith('Fortsätt') ? 'Fortsätt' : allDone ? next.label : 'Börja';
+    sub: !day ? 'Förbereds …' : day.noReviewMaterial ? 'Börjar när du har lärt dig dina första ord' : reviewDone ? `${day.reviewTarget ?? 0} ord repeterade` : 'att repetera',
+    go: (day?.reviewIndex ?? 0) > 0 ? 'Fortsätt' : 'Börja',
+  };
+  const textSub = text ? `${getContent().getModule(text.moduleId)?.titleSv ?? ''} · ${Object.keys(text.answers).length} av ${text.questionIds.length} frågor` : '';
 
   return (
     <div className="stack home">
@@ -209,6 +183,7 @@ export function Home() {
           <span className="pill streak" aria-label={`Streak: ${streak.current} ${streak.current === 1 ? 'dag' : 'dagar'}`}><Icon name="flame" size={16} />{streak.current}</span>
         )}
       </header>
+      {wotd && <WordOfDayCard key={wotd.sense.id} senseId={wotd.sense.id} lemma={wotd.entry.lemma} ja={wotd.sense.ja} onOpen={() => dict.open({ senseId: wotd.sense.id })} />}
       {/* 1.18 (Q3): vacation mode is shown, with a way back. */}
       {away && today && today >= away.from && (
         <a className="home-away small" href={href({ name: 'settings' })}><Icon name="snow" size={14} /> Semesterläge till och med {dateSv(away.until)} · sviten står kvar</a>
@@ -235,46 +210,34 @@ export function Home() {
           </button>
         )}
         <span id="day-card-title" className="xsmall muted today-kicker">Dagens pass</span>
-        {lead ? (
-          <div className="day-lead">
-            <div className="today-row">
-              {lead.art ? <a className="today-art" href={href({ name: 'module', id: lead.art })} aria-label={`Om modulen ${lead.title}`}><Art id={lead.art} size={52} /></a>
-                : <span className="icon-circle big" aria-hidden><Icon name={lead.key === 'review' ? 'review' : 'book'} size={22} /></span>}
-              <span className="grow">
-                <h2 id={lead.key === 'module' ? 'module-title' : 'review-title'} className="today-card-title">{lead.title}</h2>
-                <span className="xsmall muted">{lead.sub}</span>
+        {/* 1.18.1 (produktägaren 18 december): the module and the review side by side, equal, each with its own
+            button – no order is suggested. They grow to fill the screen together. */}
+        <div className="day-parts">
+          {[modulePart, reviewPart].map((p) => p && (
+            <div key={p.key} className={`day-part ${p.state}`} data-state={p.state}>
+              <span className="day-part-art" aria-hidden={!p.art}>
+                {p.art
+                  ? <a className="today-art" href={href({ name: 'module', id: p.art })} aria-label={`Om modulen ${p.title}`}><Art id={p.art} size={64} /></a>
+                  : <span className={`icon-circle big${p.state === 'done' ? ' done' : ''}`}><Icon name={p.state === 'wait' ? 'clock' : 'review'} size={26} /></span>}
+                {p.state === 'done' && <span className="day-part-check"><Icon name="check" size={14} /></span>}
               </span>
+              <h2 id={p.key === 'module' ? 'module-title' : 'review-title'} className="day-part-kicker">{p.kicker}</h2>
+              <strong className="today-card-title day-part-title">{p.title}</strong>
+              <span className="xsmall muted day-part-sub">{p.sub}</span>
+              {p.route
+                ? <button className={`btn block today-go${p.state === 'done' ? ' secondary' : ''}`} data-part={p.key} onClick={() => navigate(p.route!)}><span className="today-go-main">{p.go}</span></button>
+                : <span className="day-part-done xsmall">{p.state === 'done' ? 'Klar' : p.state === 'wait' ? 'Väntar' : ''}</span>}
             </div>
-            <button className="btn block today-go" data-part={lead.key} onClick={() => navigate(lead.route!)}><span className="today-go-main">{goLabel}</span></button>
-          </div>
-        ) : (
-          <div className="today-row day-done">
-            <span className="icon-circle big done" aria-hidden><Icon name="check" size={22} /></span>
-            <span className="grow"><h2 className="today-card-title">{allDone ? 'Bra jobbat!' : 'Inget mer i dag'}</h2><span className="xsmall muted">{allDone ? 'Sviten är räddad. Vill du göra mer finns det kvar nedan.' : 'Alla moduler är klara.'}</span></span>
-          </div>
-        )}
-        {rest.length > 0 && (
+          ))}
+        </div>
+        {text && (
           <ul className="day-rows" aria-label="Resten av dagen">
-            {rest.map((p) => {
-              const body = (
-                <>
-                  <span className={`day-mark ${p.state}`} aria-hidden>
-                    {p.state === 'done' ? <Icon name="check" size={13} /> : p.state === 'wait' ? <Icon name="clock" size={13} /> : p.count ? p.count : <Icon name="book" size={13} />}
-                  </span>
-                  <span className="grow small"><strong id={p.key === 'module' ? 'module-title' : p.key === 'review' ? 'review-title' : undefined} role={p.key === 'review' ? 'heading' : undefined} aria-level={p.key === 'review' ? 2 : undefined}>{p.title}</strong><br /><span className="xsmall muted">{p.sub}</span></span>
-                  {p.route && <Icon name="chevron" size={16} />}
-                </>
-              );
-              return <li key={p.key}>{p.route ? <a className="day-row" data-part={p.key} href={href(p.route)} aria-label={`${p.title}: ${p.sub}`}>{body}</a> : <div className="day-row">{body}</div>}</li>;
-            })}
+            <li>
+              {textOpen
+                ? <a className="day-row" data-part="text" href={href(textRoute)} aria-label={`Dagens text: ${textSub}`}><span className="day-mark open" aria-hidden><Icon name="book" size={13} /></span><span className="grow small"><strong>Dagens text</strong><br /><span className="xsmall muted">{textSub}</span></span><Icon name="chevron" size={16} /></a>
+                : <div className="day-row"><span className="day-mark done" aria-hidden><Icon name="check" size={13} /></span><span className="grow small"><strong>Dagens text</strong><br /><span className="xsmall muted">{textSub}</span></span></div>}
+            </li>
           </ul>
-        )}
-        {moduleDone && doneModule && (
-          <a className="day-row day-extra" href={href({ name: 'converse', id: doneModule.id })}>
-            <span className="day-mark extra" aria-hidden><Icon name="chat" size={13} /></span>
-            <span className="grow small">Samtalsövning <span className="muted">· frivillig</span></span>
-            <Icon name="chevron" size={16} />
-          </a>
         )}
         {load && load.debt > 0 && reviewDone && (
           <a className="day-row day-extra" href={href({ name: 'review' })}>
@@ -295,37 +258,39 @@ export function Home() {
         </section>
       )}
 
-      {wotd && <WordOfDayCard key={wotd.sense.id} senseId={wotd.sense.id} lemma={wotd.entry.lemma} ja={wotd.sense.ja} onOpen={() => dict.open({ senseId: wotd.sense.id })} />}
     </div>
   );
 }
 
-/** 1.18 (del 1, A8): Dagens ord as a card that turns over – the Swedish word, and on the back the Japanese, the
- *  picture and an example. The full sense is loaded only when the card is turned. */
+/** 1.18 (del 1, A8) and 1.18.1 (produktägaren: mindre, lekfullt men synligt): Dagens ord is something Urara says –
+ *  a small speech bubble under her face. A tap turns it over to the Japanese, says the word aloud and shows a tiny
+ *  picture; "Öppna i ordboken" opens the whole entry. The full sense is loaded only when it is turned. */
 function WordOfDayCard({ senseId, lemma, ja, onOpen }: { senseId: string; lemma: string; ja: string; onOpen: () => void }) {
   const [flipped, setFlipped] = useState(false);
   const [, setLoaded] = useState(0);
   const repo = getContent();
+  const settings = useSettings();
   useEffect(() => { if (flipped && !repo.getSense(senseId)) repo.ensureSenses([senseId]).then(() => setLoaded((n) => n + 1)).catch(() => {}); }, [flipped, senseId, repo]);
-  const ex = repo.getSense(senseId)?.sense.examples[0];
+  const turn = () => {
+    const next = !flipped;
+    setFlipped(next);
+    fx.tap();
+    if (next) getSpeech().speak(lemma, { rate: settings.ttsRate });
+  };
   return (
-    <section className={`wotd${flipped ? ' flipped' : ''}`} aria-label="Dagens ord">
-      <button type="button" className="wotd-inner" onClick={() => { setFlipped(!flipped); fx.tap(); }} aria-pressed={flipped} aria-label={flipped ? `Dagens ord ${lemma}: ${ja}. Vänd tillbaka` : `Dagens ord: ${lemma}. Vänd kortet`}>
+    <section className={`wotd wotd-bubble${flipped ? ' flipped' : ''}`} aria-label="Dagens ord">
+      <button type="button" className="wotd-inner" onClick={turn} aria-pressed={flipped} aria-label={flipped ? `Dagens ord ${lemma}: ${ja}. Vänd tillbaka` : `Dagens ord: ${lemma}. Vänd kortet`}>
         <span className="wotd-face wotd-front">
-          <span className="xsmall muted today-kicker">Dagens ord</span>
+          <span className="wotd-kicker">Dagens ord</span>
           <strong className="wotd-lemma" lang="sv">{lemma}</strong>
-          <span className="xsmall muted">Tryck för att vända</span>
+          <span className="wotd-turn" aria-hidden><Icon name="review" size={14} /></span>
         </span>
         <span className="wotd-face wotd-back" aria-hidden={!flipped}>
-          {flipped && imageFor(senseId) && <span className="wotd-art"><WordImage senseId={senseId} size={64} /></span>}
-          <span className="wotd-text">
-            <strong className="small" lang="sv">{lemma}</strong>
-            <Ja text={ja} className="ja-gloss" />
-            {ex && <span className="xsmall wotd-ex" lang="sv">{ex.sv}</span>}
-          </span>
+          {flipped && imageFor(senseId) && <span className="wotd-art"><WordImage senseId={senseId} size={32} /></span>}
+          <Ja text={ja} className="ja-gloss wotd-ja" />
         </span>
       </button>
-      {flipped && <button type="button" className="btn ghost small wotd-open" onClick={onOpen}>Öppna i ordboken</button>}
+      {flipped && <button type="button" className="wotd-open" onClick={onOpen} aria-label="Öppna i ordboken"><Icon name="book" size={16} /></button>}
     </section>
   );
 }

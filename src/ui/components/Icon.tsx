@@ -12,6 +12,10 @@ const PATHS: Record<string, string> = {
   bookmark: 'M6 3h12v18l-6-4-6 4z',
   back: 'M15 5l-7 7 7 7',
   chevron: 'M9 5l7 7-7 7',
+  /* 1.18.1: the jump buttons on a long stig */
+  up: 'M12 19V5M6 11l6-6 6 6',
+  down: 'M12 5v14M6 13l6 6 6-6',
+  star: 'M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z',
   copy: 'M9 9h10v12H9zM5 15V3h10',
   external: 'M14 4h6v6M20 4l-9 9M18 14v6H4V6h6',
   chart: 'M4 20V10M10 20V4M16 20v-7M22 20H2',

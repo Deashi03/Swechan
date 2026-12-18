@@ -42,6 +42,10 @@ export function stigRouteFor(path: TrackPath, moduleId: string): Route {
     try { localStorage.setItem('swechan.homeStig', st.id); } catch { /* private mode */ }
     return { name: 'explore' };
   }
+  // 1.18.1: Universitet is in Kurser too, on the page of the module's path.
   const up = path.universityPaths().find((p) => path.modulesOfPath(p.id).includes(moduleId));
-  return up ? { name: 'studyPath', id: up.id } : { name: 'explore' };
+  if (up) {
+    try { localStorage.setItem('swechan.homeStig', 'universitet'); localStorage.setItem('swechan.uniPage', up.id); } catch { /* private mode */ }
+  }
+  return { name: 'explore' };
 }
