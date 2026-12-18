@@ -994,10 +994,41 @@ html.dark .wotd-face, .dark .wotd-face { border-color: transparent; }
 .tour-sv { margin: 0; font-weight: 700; line-height: 1.35; }
 .tour-ja { margin: 0; }
 .tour-foot { white-space: nowrap; gap: 8px; margin-top: 8px; align-items: center; }
-.tour-dots { display: inline-flex; gap: 4px; }
-.tour-dots span { width: 6px; height: 6px; border-radius: 50%; background: var(--c-border); }
+.tour-dots { display: inline-flex; gap: 3px; flex: 1 1 auto; min-width: 0; overflow: hidden; }
+.tour-dots span { flex: none; width: 6px; height: 6px; border-radius: 50%; background: var(--c-border); }
 .tour-dots span.done { background: var(--c-text-muted); }
 .tour-dots span.on { background: var(--c-primary); width: 14px; border-radius: 3px; }
 @keyframes tour-in { from { opacity: 0; translate: 0 8px; } to { opacity: 1; translate: 0 0; } }
 @media (prefers-reduced-motion: reduce) { html:not(.full-motion) .tour-ring, html:not(.full-motion) .tour-bubble { animation: none; } }
 html.reduce-motion .tour-ring, html.reduce-motion .tour-bubble { animation: none; }
+
+/* 1.19 (julklappen): the Christmas greeting at the first start (ui/gift/GiftScreen.tsx). */
+.gift { position: relative; min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; padding: 24px 16px calc(24px + env(safe-area-inset-bottom)); text-align: center; overflow: hidden; background: linear-gradient(180deg, #1d2b52 0%, #2f4a7a 55%, #3f6fb5 100%); color: #fff; margin: calc(-1 * var(--sp-4)); }
+.gift .muted { color: rgba(255, 255, 255, 0.78); }
+.gift-title { margin: 0; color: #fff; font-size: var(--fs-xl, 1.6rem); }
+.gift-top, .gift-card, .gift-open, .gift-hint { position: relative; z-index: 1; }
+.gift-open { background: none; border: 0; padding: 0; cursor: pointer; animation: gift-wobble 2.8s ease-in-out infinite; -webkit-tap-highlight-color: transparent; }
+.gift[data-stage='opening'] .gift-open { animation: none; }
+@keyframes gift-wobble { 0%, 78%, 100% { transform: rotate(0); } 82% { transform: rotate(-4deg); } 86% { transform: rotate(4deg); } 90% { transform: rotate(-2deg); } 94% { transform: rotate(1deg); } }
+.gift-parcel .gift-lid { transform-box: view-box; transform-origin: 110px 90px; transition: transform 0.9s cubic-bezier(0.2, 0.8, 0.3, 1.2), opacity 0.9s ease-in; }
+.gift-parcel.open .gift-lid { transform: translate(40px, -120px) rotate(24deg); opacity: 0; }
+.gift-parcel .gift-box { transition: transform 0.3s ease-out; transform-box: view-box; transform-origin: 110px 204px; }
+.gift-parcel.open .gift-box { transform: scale(1.04, 0.96); }
+.gift-snow { position: absolute; inset: 0; pointer-events: none; }
+.gift-snow span { position: absolute; top: -12px; border-radius: 50%; background: #fff; opacity: 0.85; animation: gift-snow linear infinite; }
+@keyframes gift-snow { from { transform: translate(0, -10px); } to { transform: translate(var(--drift), 105vh); } }
+.gift-card { width: min(420px, 100%); background: var(--c-surface); color: var(--c-text); border-radius: 24px; padding: 18px 18px 16px; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35); animation: gift-card-in 0.5s cubic-bezier(0.2, 0.8, 0.3, 1.1) both; }
+.gift-card .gift-title { color: var(--c-text); }
+@keyframes gift-card-in { from { opacity: 0; transform: translateY(40px) scale(0.92); } to { opacity: 1; transform: none; } }
+.gift-photo { display: flex; justify-content: center; align-items: center; min-height: 200px; }
+.gift-photo img { width: 100%; max-height: 46vh; object-fit: cover; border-radius: 16px; }
+.gift-dots { display: flex; justify-content: center; gap: 6px; }
+.gift-dots button { width: 8px; height: 8px; padding: 0; border: 0; border-radius: 50%; background: var(--c-border); }
+.gift-dots button.on { background: var(--c-primary); }
+.gift-greeting, .gift-greeting-ja { text-align: left; }
+.gift-greeting { margin: 0; line-height: 1.45; }
+.gift-greeting-ja { margin: 0; }
+.gift-sign { margin: 0; font-weight: 800; text-align: right; }
+@media (prefers-reduced-motion: reduce) { html:not(.full-motion) .gift-snow { display: none; } html:not(.full-motion) .gift-open { animation: none; } }
+html.reduce-motion .gift-snow { display: none; }
+html.reduce-motion .gift-open { animation: none; }

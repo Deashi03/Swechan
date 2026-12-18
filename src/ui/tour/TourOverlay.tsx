@@ -121,7 +121,6 @@ function TourStepView({ step, index, route }: { step: TourStep; index: number; r
           <span className="tour-dots" aria-label={`Steg ${index + 1} av ${TOUR_STEPS.length}`}>
             {TOUR_STEPS.map((s, i) => <span key={s.id} className={i === index ? 'on' : i < index ? 'done' : ''} />)}
           </span>
-          <span className="grow" />
           <button className="btn ghost small" onClick={() => void endTour(true)}>Hoppa över</button>
           {showNext && <button className="btn small" onClick={next}>{step.nextLabel ?? 'Nästa'}</button>}
         </div>
