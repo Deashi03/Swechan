@@ -30,8 +30,6 @@ const PAD_BOTTOM = 110;
 const COMPACT = { row: 78, above: 8, below: 46, top: 40, bottom: 90 };
 /** 1.17 (del 2, punkt 1): only the steps within this distance (px) of the visible part are drawn. */
 const BUFFER = 2600;
-/** 1.18.5: what a still stig (the neighbouring page during a swipe) draws around the screen, above and below (px). */
-const PEEK_BUFFER = 500;
 /** 1.18.6: no "Nästa modul" button this long (ms) after a stig is shown. */
 const JUMP_QUIET = 450;
 /** 1.18.6: the longest way (px) the "Nästa modul" button glides; a longer way is shortened to this first. */
@@ -67,7 +65,7 @@ export function compactRoomBelow(nextIndex: number): number {
 
 export const inDaysSv = (n: number) => (n <= 1 ? 'I morgon' : `Om ${n} dagar`);
 
-export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, title, above, below, hop, compact, page = false, alignBelow, autoScroll = true, peek = false }: {
+export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, title, above, below, hop, compact, page = false, alignBelow, autoScroll = true, pager = false, shown = true }: {
   path: TrackPath; steps: PathStep[]; newWordsOf: (moduleId: string) => number; urara?: { name: AvatarName; play: boolean; label: string }; only?: SystemId;
   /** 1.16 (etapp 3): a stig that is a plain list of modules (a university stig, Grundsvenska): straight, no days. */
   plain?: boolean;
@@ -87,9 +85,11 @@ export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, ti
   alignBelow?: number;
   /** Scroll so that Urara's module is in the middle when the stig opens (default). */
   autoScroll?: boolean;
-  /** 1.18.5: a still picture of the stig around Urara's module (the neighbouring page during a swipe): no scroll,
-   *  no listeners, only the steps near her module drawn. The canvas carries her module's y in `data-current-y`. */
-  peek?: boolean;
+  /** 1.18.10: a page of a sideways pager (Universitet): the stig scrolls in its own box, the height of the screen,
+   *  and has the "Nästa modul" button like a page-long stig. */
+  pager?: boolean;
+  /** 1.18.10: the pager page that is on the screen (only it shows "Nästa modul"). */
+  shown?: boolean;
 }) {
   const repo = getContent();
   const scroller = useRef<HTMLDivElement>(null);
@@ -142,22 +142,23 @@ export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, ti
   // a frame after a swipe or a tab change.
   const quietUntil = useRef(0);
   const checkJump = () => {
-    if (!page || performance.now() < quietUntil.current) return;
-    const v = readView(canvasRef.current, null, true);
+    if (!(page || pager) || performance.now() < quietUntil.current) return;
+    const v = readView(canvasRef.current, scroller.current, page);
     const cy = curY.current;
-    const next = !v || cy === null ? null : cy < v.top + 140 ? 'up' : cy > v.bottom - 160 ? 'down' : null;
+    // A pager page ends above the tab bar, so Urara's module is off its box sooner than off the screen.
+    const [upM, downM] = pager ? [30, 50] : [140, 160];
+    const next = !v || cy === null ? null : cy < v.top + upM ? 'up' : cy > v.bottom - downM ? 'down' : null;
     setJump((o) => (o === next ? o : next));
   };
   const onScroll = () => {
-    // 1.18.6: a page being swiped away is not drawn again for the scroll that places the next page.
-    if (frame.current || document.documentElement.dataset.pageTurn) return;
+    if (frame.current) return;
     frame.current = requestAnimationFrame(() => { frame.current = 0; sync(); checkJump(); });
   };
   // 1.18.3: a stig in a hidden tab neither listens to the window nor scrolls it.
   const active = useTabActive();
   const pendingScroll = useRef<number | null>(null);
   useEffect(() => {
-    if (!page || !active || peek) return () => cancelAnimationFrame(frame.current);
+    if (!page || !active) return () => cancelAnimationFrame(frame.current);
     quietUntil.current = performance.now() + JUMP_QUIET;
     const recheck = window.setTimeout(checkJump, JUMP_QUIET + 20);
     if (pendingScroll.current !== null) {
@@ -173,6 +174,15 @@ export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, ti
     return () => { clearTimeout(recheck); setJump(null); window.removeEventListener('scroll', onScroll); window.removeEventListener('resize', onScroll); cancelAnimationFrame(frame.current); };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [page, active]);
+  // 1.18.10: a pager page scrolls to Urara when its tab is first shown, and checks "Nästa modul" when it is shown.
+  useEffect(() => {
+    if (!pager || !active) return;
+    if (pendingScroll.current !== null) { const y = pendingScroll.current; pendingScroll.current = null; requestAnimationFrame(() => { scrollToY(y); sync(true); }); }
+    if (!shown) { setJump(null); return; }
+    quietUntil.current = 0;
+    checkJump();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [pager, active, shown]);
   // The recommended module starts in the middle of the panel or the screen (no animation: instant scroll).
   const currentId = current >= 0 ? steps[current]!.moduleId : undefined;
   const scrollToY = (y: number) => {
@@ -183,7 +193,7 @@ export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, ti
       window.scrollTo(0, Math.max(0, top + y - (window.innerHeight || FALLBACK_VIEW) / 2));
     } else {
       const el = scroller.current;
-      if (el) el.scrollTop = Math.max(0, y - (el.clientHeight || FALLBACK_VIEW) / 2 - 20);
+      if (el) el.scrollTop = Math.max(0, (canvasRef.current?.offsetTop ?? 0) + y - (el.clientHeight || FALLBACK_VIEW) / 2 - 20);
     }
   };
   /**
@@ -195,13 +205,16 @@ export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, ti
   const glide = useRef(0);
   const glideToY = (y: number) => {
     const canvas = canvasRef.current;
-    if (!page || !canvas) { scrollToY(y); return; }
-    const h = window.innerHeight || FALLBACK_VIEW;
-    const max = document.documentElement.scrollHeight - h;
-    const to = Math.min(max, Math.max(0, canvas.getBoundingClientRect().top + window.scrollY + y - h / 2));
-    let from = window.scrollY;
-    if (reduced() || Math.abs(to - from) < 2) { window.scrollTo(0, to); return; }
-    if (Math.abs(to - from) > GLIDE_MAX) { from = to - Math.sign(to - from) * GLIDE_MAX; window.scrollTo(0, from); }
+    const el = scroller.current;
+    if (!canvas || (!page && !(pager && el))) { scrollToY(y); return; }
+    // 1.18.10: a pager page glides its own box; a page-long stig glides the window.
+    const h = page ? window.innerHeight || FALLBACK_VIEW : el!.clientHeight || FALLBACK_VIEW;
+    const max = page ? document.documentElement.scrollHeight - h : el!.scrollHeight - h;
+    const to = Math.min(max, Math.max(0, page ? canvas.getBoundingClientRect().top + window.scrollY + y - h / 2 : canvas.offsetTop + y - h / 2));
+    const scrollTo = (v: number) => { if (page) window.scrollTo(0, v); else el!.scrollTop = v; };
+    let from = page ? window.scrollY : el!.scrollTop;
+    if (reduced() || Math.abs(to - from) < 2) { scrollTo(to); return; }
+    if (Math.abs(to - from) > GLIDE_MAX) { from = to - Math.sign(to - from) * GLIDE_MAX; scrollTo(from); }
     const dist = to - from;
     const ms = Math.min(600, 280 + Math.abs(dist) / 10);
     const t0 = performance.now();
@@ -213,7 +226,7 @@ export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, ti
     const stepFrame = (now: number) => {
       const k = Math.min(1, (now - t0) / ms);
       // ease-out quint: quick start, long soft stop
-      window.scrollTo(0, from + dist * (1 - Math.pow(1 - k, 5)));
+      scrollTo(from + dist * (1 - Math.pow(1 - k, 5)));
       if (k < 1) glide.current = requestAnimationFrame(stepFrame); else { glide.current = 0; off(); }
     };
     glide.current = requestAnimationFrame(stepFrame);
@@ -222,12 +235,15 @@ export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, ti
   useLayoutEffect(() => {
     if (current < 0) return;
     const y = pts[current]!.y;
-    if (peek) return;
     if (!autoScroll) { const v = readView(canvasRef.current, scroller.current, page); setView(v ?? around(y)); return; }
     // Draw around Urara's module, and scroll there in the next frame (1.17.2): a window.scrollTo in the same task
     // as the layout change can leave layers blank in iOS Safari (WebKit 310087).
     setView(around(y));
-    if (!page) { scrollToY(y); return; }
+    if (!page) {
+      // 1.18.10: a pager page in a hidden tab has no height yet; it scrolls to Urara when the tab is shown.
+      if (pager && !active) { pendingScroll.current = y; return; }
+      scrollToY(y); return;
+    }
     if (!active) { pendingScroll.current = y; return; }
     const f = requestAnimationFrame(() => scrollToY(y));
     return () => cancelAnimationFrame(f);
@@ -272,7 +288,7 @@ export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, ti
   };
   // The drawn part: indices lo..hi (index 0 is the lowest step). Urara's module and the hop are always drawn.
   let lo = n, hi = -1;
-  const buffer = peek ? PEEK_BUFFER : BUFFER;
+  const buffer = BUFFER;
   for (let i = 0; i < n; i++) {
     const y = pts[i]!.y;
     if (y >= view.top - buffer && y <= view.bottom + buffer) { if (i < lo) lo = i; if (i > hi) hi = i; }
@@ -295,7 +311,7 @@ export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, ti
       style={hopping ? ({ '--hop-dx': `${hopping.dx}px`, '--hop-dy': `${hopping.dy}px`, '--hop-lag': `${hopping.lag}ms`, '--stamp-lag': `${hopping.lag - HOP_STAMP * 1000}ms` } as CSSProperties) : undefined}
       onPointerDownCapture={hopping ? () => setHopping(null) : undefined}
     >
-      {page && active && !peek && jump && current >= 0 && createPortal(
+      {(page || pager) && active && shown && jump && current >= 0 && createPortal(
         <div className="stig-jump">
           <button type="button" className="stig-jump-btn primary" onClick={() => glideToY(pts[current]!.y)} aria-label="Till nästa modul"><Icon name={jump} size={18} /><span>Nästa modul</span></button>
         </div>, document.body,
@@ -307,7 +323,7 @@ export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, ti
           {!plain && (!only || only === 'universitet') && <span className="path-side universitet">{path.systems.find((s) => s.id === 'universitet')?.titleSv ?? 'Universitetsord'}</span>}
         </div>
         {above}
-        <div className="path-canvas" ref={canvasRef} style={{ height }} data-current-y={peek && current >= 0 ? pts[current]!.y : undefined}>
+        <div className="path-canvas" ref={canvasRef} style={{ height }}>
           {/* 1.17.1: the road is drawn only around the drawn steps, so no layer is tens of thousands of pixels tall
               (iOS Safari can leave such a layer blank). */}
           <svg className="path-road" viewBox={`0 ${roadTop} 100 ${roadH}`} preserveAspectRatio="none" width="100%" height={roadH} style={{ top: roadTop, height: roadH, bottom: 'auto' }} aria-hidden>

@@ -896,10 +896,6 @@ html.reduce-motion .drawer, html.reduce-motion .drawer-backdrop { animation: non
 .home a.home-week { display: flex; align-items: center; gap: 12px; text-decoration: none; color: inherit; padding: 12px 16px; }
 .home a.home-week .week { flex: 1; min-width: 0; max-width: none; }
 .home a.home-week > svg { flex: none; }
-/* 1.17.2: Universitet shows one page at a time (no animation: a moving page as tall as a stig would be one huge
-   layer for iOS to paint). */
-.uni-pages { touch-action: pan-y; }
-.uni-pages .uni-page { padding: 0; }
 
 /* 1.18 (del 1, B3): the home screen – the week under the greeting, one card for the day, Dagens ord that turns. */
 .home a.home-week { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; text-align: center; text-decoration: none; color: var(--c-text-muted); font-size: var(--fs-xs); padding: 0 2px; }
@@ -1029,8 +1025,6 @@ html[data-theme='dark'] .uni-dots.tone-stem, html.dark .uni-dots.tone-stem { --t
 .uni-dot.on .uni-dot-mark { width: 18px; opacity: 1; background: var(--tone, var(--c-uni)); }
 .uni-dot.tone-stem { --tone: var(--c-stem); } .uni-dot.tone-humaniora { --tone: var(--c-humaniora); } .uni-dot.tone-samhalle { --tone: var(--c-samhalle); }
 .uni-dot-star { color: var(--c-accent, #ffd54a); font-size: 10px; }
-.kurser-stigar .uni-pages { touch-action: pan-y; margin: 0 calc(-1 * var(--sp-4)); }
-.kurser-stigar .uni-page { padding: 0 var(--sp-4); }
 .uni-page-head { padding-top: 2px; }
 .stig-band { position: sticky; top: env(safe-area-inset-top); z-index: 6; margin: 0 calc(-1 * var(--sp-4)); padding: 4px var(--sp-4) 6px; background: var(--c-bg); }
 /* 1.18.1 (produktägaren 18 december): the home screen – the module and the review equal, side by side, filling
@@ -1144,14 +1138,6 @@ html.reduce-motion .gift-open { animation: none; }
 @media (prefers-reduced-motion: reduce) { html:not(.full-motion) .discover-tile, html:not(.full-motion) .dice { animation: none; } }
 html.reduce-motion .discover-tile, html.reduce-motion .dice { animation: none; }
 
-/* 1.18.3: the neighbouring university pages follow the finger while swiping. */
-.uni-peeks { position: fixed; top: 0; bottom: 0; left: 0; width: 100%; z-index: 1; pointer-events: none; overflow: visible; }
-/* 1.18.5: built ahead but not shown until a swipe; still laid out, so the stigar can be placed before they slide in. */
-.uni-peeks:not(.on) { visibility: hidden; }
-.uni-peek { position: absolute; top: 0; bottom: 0; width: 100%; overflow: hidden; }
-.uni-peek.next { left: 100%; }
-.uni-peek.prev { right: 100%; }
-.uni-peek > .uni-page { position: absolute; left: 0; right: 0; top: 0; }
 
 /* 1.18.3 (system 3): everything you can press goes down the moment the finger lands and springs back when it
    lifts, like the buttons of iOS. Elements that already move with their own transform keep their rules above. */
@@ -1244,3 +1230,12 @@ rt { letter-spacing: -0.03em; }
 .dict-lists > .row { min-height: 32px; margin-bottom: var(--sp-1); }
 .review-head { align-items: center; gap: var(--sp-3); }
 .review-head .avatar, .review-head > :last-child { flex: none; }
+
+/* 1.18.10 (produktägaren: bygg om svepet): Universitet's pages are the browser's own sideways scroller with scroll
+   snap. Each page is as tall as the room down to the tab bar and scrolls its stig in its own box. */
+.uni-pager { display: flex; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scrollbar-width: none; margin: 0 calc(-1 * var(--sp-4)); height: calc(100svh - 220px); }
+.uni-pager::-webkit-scrollbar { display: none; }
+.uni-pager > .uni-page { flex: 0 0 100%; min-width: 0; height: 100%; scroll-snap-align: start; scroll-snap-stop: always; padding: 0 var(--sp-4) var(--sp-2); display: block; box-sizing: border-box; }
+.uni-pager .path-panel { height: 100%; }
+.uni-pager .path-scroll { height: 100%; overflow-x: hidden; overscroll-behavior: auto contain; touch-action: pan-x pan-y; }
+.uni-pager .uni-page-head { padding: 10px 14px 0; }
