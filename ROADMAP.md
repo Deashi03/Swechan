@@ -296,6 +296,9 @@ Julhälsningen och rundturen, provstopp efter varje kapitel (innehållet kommer 
 ## v1.19.2 – Tryck och svep svarar direkt (klar)
 Svaret och Fortsätt kommer i samma ögonblick som trycket, snabba tryck i följd tappas inte, och `npm run e2e:taps` mäter varje knapp i en emulerad telefon.
 
+## v1.19.3 – Modulerna utan hack (klar)
+Sex orsaker till väntan och hack i en modul är borta, och `npm run perf:module` mäter varje tryck i en hel modul i en emulerad telefon (`docs/perf-module.md`).
+
 ## Senare: repetitionsmotorn, resten (hette tidigare 1.6, 1.5 och 1.4)
 - Repetitionsbördan: minnesmål och längre intervall (produktägaren 12 december: skjuts till en senare uppdatering).
 - Böjning utan grundform.

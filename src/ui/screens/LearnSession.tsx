@@ -59,7 +59,7 @@ type Props = {
  */
 export function LearnSession(props: Props) {
   const ids = useMemo(() => [...new Set(props.state.plan.flatMap((it) => [it.senseId, ...(it.kind === 'exercise' ? it.partners ?? [] : [])]))], [props.state]);
-  // 1.19.x (prestanda i modulerna): every saved answer changes the module's progress, and the page around the
+  // 1.19.3 (prestanda i modulerna): every saved answer changes the module's progress, and the page around the
   // session reads that progress live, so it was drawn again after every answer, and the whole card on the screen
   // with it (a new list of words and new callbacks each time), a moment after the tap, in the middle of the next
   // card's entrance. The session now gets the same list and the same callbacks every time and is left alone.
@@ -115,7 +115,7 @@ const LearnSessionInner = memo(function LearnSessionInner({ state: initial, pool
     return { done, current: cur >= 0 ? cur + 1 : Math.min(ids.length, done.filter(Boolean).length + 1) };
   }, [state.plan, state.index, item]);
 
-  // 1.19.x (prestanda i modulerna): the next exercise is made ahead, in a quiet moment after the card has been
+  // 1.19.3 (prestanda i modulerna): the next exercise is made ahead, in a quiet moment after the card has been
   // drawn, and kept, so the tap that shows it only has to draw it. `made` holds at most the current and the next.
   const made = useRef(new Map<string, ReturnType<typeof generateExercise>>());
   const genFor = (it: typeof item, index: number) => {

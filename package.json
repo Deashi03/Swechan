@@ -1,7 +1,7 @@
 {
   "name": "swechan",
   "private": true,
-  "version": "1.19.2",
+  "version": "1.19.3",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -39,7 +39,8 @@
     "scenes:build": "vite-node scripts/scenes/build.ts --",
     "faces:build": "vite-node scripts/faces/build.ts --",
     "perf": "node scripts/perf.mjs",
-    "perf:app": "node scripts/perf-app.mjs"
+    "perf:app": "node scripts/perf-app.mjs",
+    "perf:module": "node scripts/perf-module.mjs"
   },
   "dependencies": {
     "dexie": "4.0.11",

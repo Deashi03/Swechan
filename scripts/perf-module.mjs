@@ -1,5 +1,5 @@
 /**
- * Module timing (1.19.x): every tap of a whole module, from the home screen to "Modulen är klar!".
+ * Module timing (1.19.3): every tap of a whole module, from the home screen to "Modulen är klar!".
  *
  *   npm run build && npm run perf:module [-- --throttle 4] [--json out.json] [--module m.x] [--no-write]
  *

@@ -1,5 +1,5 @@
 /**
- * The rewrite behind the build plugin `swechan-lazy-motifs` (vite.config.ts; 1.19.x, prestanda i modulerna).
+ * The rewrite behind the build plugin `swechan-lazy-motifs` (vite.config.ts; 1.19.3, prestanda i modulerna).
  * Turns the tables of word motifs into tables whose drawings are made on first use (src/ui/wordArt/lazyMotifs.ts):
  *   const X: Record<string, Svg> = { 'a': draw(), … }   →   __lazyMotifs({ 'a': () => (draw()), … })
  *   const X: Record<string, Svg> = { ...M1, ...M2 }      →   __mergeMotifs(M1, M2)

@@ -29,7 +29,7 @@ describe('the settings are read once for the whole app', () => {
     const get = vi.spyOn(meta, 'get');
     render(<>{Array.from({ length: 12 }, (_, i) => <Rate key={i} id={`r${i}`} />)}</>);
     await act(async () => { await new Promise((r) => setTimeout(r, 50)); });
-    const reads = get.mock.calls.filter((c) => c[0] === 'settings').length;
+    const reads = get.mock.calls.filter((c) => (c[0] as unknown) === 'settings').length;
     expect(reads).toBeLessThanOrEqual(2);
     await act(async () => { await updateSettings({ ttsRate: 0.7 }); await new Promise((r) => setTimeout(r, 50)); });
     for (let i = 0; i < 12; i++) expect(screen.getByTestId(`r${i}`).textContent).toBe('0.7');

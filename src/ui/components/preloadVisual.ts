@@ -57,7 +57,7 @@ export function preloadVisuals(senseIds: Iterable<string | null | undefined>): v
 }
 
 /**
- * 1.19.x (prestanda i modulerna): the visuals of a whole session or module, one at a time and each in a quiet
+ * 1.19.3 (prestanda i modulerna): the visuals of a whole session or module, one at a time and each in a quiet
  * moment. Loaded all at once, the parts with the drawings arrived together and were run in the middle of the
  * first cards (40–70 ms each on a slow phone), which was felt as a stop right after a tap. The card on the
  * screen and the next one are still loaded at once with `preloadVisuals`.

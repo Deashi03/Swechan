@@ -1,6 +1,6 @@
 # Projektstatus – nuläge
 
-**Version:** 1.19.2 (2026-12-19) · **Senast uppdaterad:** 2026-12-19 · **Gren:** `main` (publiceras via GitHub Pages)
+**Version:** 1.19.3 (2026-12-19) · **Senast uppdaterad:** 2026-12-19 · **Gren:** `main` (publiceras via GitHub Pages)
 
 Läs den här filen först. Historik: `changelog/` (en fil per release eller etapp; läs bara den du behöver) och arkivet `CHANGELOG.md` (till och med 2026-11-18; läs aldrig hela).
 
@@ -30,6 +30,7 @@ Läs den här filen först. Historik: `changelog/` (en fil per release eller eta
 
 ## Nästa steg
 
+- **1.19.3 (modulerna utan hack):** mät med `npm run build && npm run perf:module` (scripts/perf-module.mjs, rapporten `docs/perf-module.md`) efter ändringar i övningsramen, ordkortet, böjningstabellen eller ordbilderna; reglerna står i `ARCHITECTURE.md` beslut 68. Kvar: det som nu tar tid efter ett tryck är webbläsarens egen layout av det nya kortet (störst vid passets första kort); minnet (uppslagsdelen och modulindexet ger en hög på cirka 100 MB, och skräpsamlingen stannar sidan 25–70 ms några gånger per modul i mätningen); repetitionspasset (`ReviewSession`) är inte genomgånget på samma sätt; några få ordbildsfiler (med gemensam räknare eller annan typ) ritar fortfarande allt vid laddning. Inget är mätt på en riktig iPhone.
 - **1.19.2 (tryck och svep):** svaret syns och Fortsätt går att trycka på direkt, utan att vänta på ljudets fördröjning (`--lag`); det ändrar ljudsynken från 1.5, och produktägaren har fått frågan på ett beslutskort 19 december (väljs "vänta in ljudet som förut" ställs `--lag` tillbaka på `.answer-box` i `session.css` och `.option.correct, .option.wrong` i `global.css`). Mät med `npm run build && npm run e2e:taps` (scripts/tap-audit.mjs) efter ändringar i övningsramen, flikarna eller stigarna. Kvar: prova på en riktig iPhone (snabba tryck på Nästa och Fortsätt, svep i Universitet direkt efter att stigen har rullat). Effekten i `LearnSession.tsx` som genererar nästa övning körs i samma uppgift som trycket och är nästa ställe att korta.
 
 0. **1.19 är slipningen** (dokumentet "Swechan: slipning efter de 50 senaste uppdateringarna", produktägarens beslut 19 december): varje sammanslagen uppdatering får från och med nu ett eget nummer (1.19.1, 1.19.2 …) och *Osläppt* används inte längre. Kvar från slipningen: scrollminnet i `App.tsx` (`paneScroll`) och `tabSlide.ts` (`scrollOf`) är fortfarande två mekanismer; en gemensam kräver test på iPhone. Ljudet i "Öva de orden du missade" och "Jämför ord" är inte provlyssnat på en telefon.
