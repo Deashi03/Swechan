@@ -79,6 +79,9 @@ export function Instruction({ sv, ja }: { sv: string; ja: string }) {
   );
 }
 
+/** 1.20.4: the pause between the end of the reading and the options of a listening question (was a full second). */
+export const LISTEN_PAUSE_MS = 350;
+
 /** Wall-clock time; injectable through vi.useFakeTimers (Date.now). */
 const clock = () => Date.now();
 
@@ -99,8 +102,8 @@ function ListenPrompt({ text, onReady }: { text: string; onReady: () => void }) 
       rate,
       onEnd: () => {
         setPlaying(false);
-        // The options appear a second after the reading, so that the learner listens first (japanska appen).
-        if (!ready.current) setTimeout(() => { ready.current = true; onReady(); }, 1000);
+        // The options appear a moment after the reading, so that the learner listens first (japanska appen).
+        if (!ready.current) setTimeout(() => { ready.current = true; onReady(); }, LISTEN_PAUSE_MS);
       },
     });
   };

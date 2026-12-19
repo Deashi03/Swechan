@@ -77,7 +77,7 @@ function SenseStatus({ senseId, word }: { senseId: string; word: string }) {
         </button>
       )}
       {data.level && <span className="chip done">{LEVEL_SV[data.level]}</span>}
-      <button className="btn secondary small" aria-pressed={!!data.saved} onClick={async () => { const on = await toggleSaved(senseId); if (on) fx.save(); else fx.unsave(); toast(on ? 'Ordet sparades' : 'Borttaget från sparade ord'); }}>
+      <button className="btn secondary small" aria-pressed={!!data.saved} onClick={async () => { /* 1.20.4: the sound comes with the tap, not after the word has been written to the database */ if (data.saved) fx.unsave(); else fx.save(); const on = await toggleSaved(senseId); toast(on ? 'Ordet sparades' : 'Borttaget från sparade ord'); }}>
         <Icon name="bookmark" size={16} /> {data.saved ? 'Sparat' : 'Spara ord'}
       </button>
       {data.excluded ? (

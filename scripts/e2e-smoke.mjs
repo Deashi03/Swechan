@@ -823,6 +823,11 @@ try {
   await shot('zz-failure').catch(() => {});
   console.error(e);
   console.error('page errors:', errors);
+  // 1.20.4: what the screen showed when the flow stopped (CI keeps no screenshots), so a failure that only
+  // happens there can be read from the log.
+  console.error('at:', page.url());
+  console.error('screen:', await page.evaluate(() => document.body.innerText.replace(/\s+/g, ' ').slice(0, 900)).catch((x) => `unreadable (${x})`));
+  console.error('day:', await page.evaluate(() => new Date().toISOString()).catch(() => '?'));
   process.exitCode = 1;
 } finally {
   await browser.close();
