@@ -1,6 +1,7 @@
 /**
  * Developer tools panel. Hidden until switched on with seven taps on the version row (dev/devSwitch.ts).
  */
+import { introConfig, introEveryStart } from '../../config/intro';
 import { useEffect, useState } from 'react';
 import { previewGift } from '../../config/gift';
 import { navigate } from '../app/router';
@@ -21,6 +22,7 @@ export function DevToolsPanel() {
   const shown = useDevToolsOn();
   const [st, setSt] = useState<DevState>(getDevState());
   const [today, setToday] = useState('');
+  const [introOn, setIntroOn] = useState(introEveryStart);
   useEffect(() => { todayStudyDate(now()).then(setToday); }, [st.clockOffsetDays]);
   if (!shown) return null;
   const run = async (label: string, fn: () => Promise<unknown>) => { await fn(); toast(label); };
@@ -45,6 +47,12 @@ export function DevToolsPanel() {
         <span>Testknappar i frågorna (Test: rätt / Test: fel)</span>
         <input type="checkbox" className="switch" checked={st.answerButtons} onChange={async (e) => setSt(await updateDevState({ answerButtons: e.target.checked }))} />
       </label>
+      {!introConfig.released && (
+        <label className="row between small">
+          <span>Visa introduktionen vid varje start<br /><span className="xsmall muted">Den går inte att hoppa över. Slå av här när du vill använda appen som vanligt.</span></span>
+          <input type="checkbox" className="switch" checked={introOn} onChange={(e) => { try { localStorage.setItem('swechan.intro', e.target.checked ? 'on' : 'off'); } catch { /* private mode */ } setIntroOn(e.target.checked); }} />
+        </label>
+      )}
       <button className="btn secondary small" onClick={() => { previewGift(true); navigate({ name: 'welcome' }); }}>Visa julhälsningen (förhandsvisning)</button>
       <PerfMeter />
       <SimulateButtons />

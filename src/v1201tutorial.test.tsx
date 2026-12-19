@@ -5,7 +5,7 @@ import { isLearnSessionDone, advanceLearnSession } from './learning/learnPlan';
 import { getDb, getMeta } from './storage/db';
 import { setupTestEnv } from './test/helpers';
 import { TOUR_STEPS } from './tour/steps';
-import { getTour, loadTour, nextTourStep, pauseTourForLater, resetTourForTests, resumeTourAfterTutorial, startTour } from './tour/tourState';
+import { getTour, loadTour, nextTourStep, resetTourForTests, resumeTourAfterTutorial, startTour } from './tour/tourState';
 import {
   ALL_MARKS, LETTER, LETTER_QUESTIONS, LATER_TYPES, TUTORIAL_POOL, TUTORIAL_WORDS, buildTutorialPlan, coachFor,
   finishTutorial, finishTutorialLearn, startOrResumeTutorial,
@@ -88,7 +88,7 @@ describe('1.20.1: the tutorial module', () => {
     expect(await getDb().cards.count()).toBe(0);
   });
 
-  it('sits between the overview and the rest of the tour, which can wait until the next start', async () => {
+  it('sits between the overview and the rest of the tour, which goes on where it was at the next start', async () => {
     const at = TOUR_STEPS.findIndex((s) => s.id === 'tutorial');
     expect(TOUR_STEPS[at]).toMatchObject({ act: 2, open: { name: 'tutorial' } });
     expect(TOUR_STEPS[at - 1]!.act).toBe(1);
@@ -97,10 +97,8 @@ describe('1.20.1: the tutorial module', () => {
     for (let i = 0; i < at; i++) await nextTourStep();
     await resumeTourAfterTutorial();
     expect(getTour()).toMatchObject({ active: true, step: at + 1 });
-    await pauseTourForLater();
-    expect(getTour()).toMatchObject({ paused: true, step: at + 1 });
     resetTourForTests();
-    expect(await loadTour()).toMatchObject({ active: true, paused: false, step: at + 1 });
+    expect(await loadTour()).toMatchObject({ active: true, step: at + 1 });
   });
 
   it('1.20.2: shows the rest of the app as eight stations, each of which can be shown again by itself', async () => {
@@ -129,5 +127,14 @@ describe('1.20.1: the tutorial module', () => {
     await nextTourStep();
     expect(getTour()).toMatchObject({ active: false, skipped: false });
     expect(getTour().until).toBeUndefined();
+  });
+
+  it('1.20.3: every bubble is short – at most two sentences and 64 characters without the readings', async () => {
+    const { ALL_MARKS } = await import('./tour/tutorial');
+    for (const m of [...TOUR_STEPS.map((s) => ({ key: s.id, ja: s.ja })), ...ALL_MARKS()]) {
+      const bare = m.ja.replace(/\{([^|}]+)\|[^}]+\}/g, '$1');
+      expect(bare.length, `${m.key}: ${bare}`).toBeLessThanOrEqual(64);
+      expect((bare.match(/。/g) ?? []).length, `${m.key}: ${bare}`).toBeLessThanOrEqual(2);
+    }
   });
 });

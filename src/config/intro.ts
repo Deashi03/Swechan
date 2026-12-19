@@ -26,3 +26,12 @@ export function introEveryStart(): boolean {
   if (introConfig.released) return false;
   try { return localStorage.getItem('swechan.intro') !== 'off'; } catch { return true; }
 }
+
+/**
+ * 1.20.3: the introduction cannot be skipped in the app. The scripts that drive the built app for other things
+ * (e2e, measurements) open the parcel without it with localStorage `swechan.tour = "off"`.
+ */
+export function tourOffForScripts(): boolean {
+  if (import.meta.env.MODE === 'test') return false;
+  try { return localStorage.getItem('swechan.tour') === 'off'; } catch { return false; }
+}
