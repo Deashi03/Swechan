@@ -38,8 +38,9 @@ describe('the guided tour (1.19)', () => {
   it('1.20: has a short overview (act 1) before the rest of the systems (act 3), with furigana on every kanji', async () => {
     const { actSteps } = await import('./steps');
     expect(actSteps(1).map((s) => s.id)).toEqual(['hello', 'day', 'tabs', 'face']);
-    expect(TOUR_STEPS.findIndex((s) => s.act === 3)).toBe(actSteps(1).length);
-    expect(actSteps(1).length + actSteps(3).length).toBe(TOUR_STEPS.length);
+    expect(actSteps(2).map((s) => s.id)).toEqual(['tutorial']);
+    expect(TOUR_STEPS.findIndex((s) => s.act === 3)).toBe(actSteps(1).length + 1);
+    expect(actSteps(1).length + 1 + actSteps(3).length).toBe(TOUR_STEPS.length);
     const kanji = /[\u4e00-\u9fff]/;
     for (const s of TOUR_STEPS) {
       const bare = s.ja.replace(/\{[^|}]+\|[^}]+\}/g, '');

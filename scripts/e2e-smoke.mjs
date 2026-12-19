@@ -324,19 +324,57 @@ try {
       assert((await p4.locator('.tour-main[lang="ja"]').count()) === 1, `1.20: the bubble speaks Japanese (${round})`);
       assert((await p4.locator('.tour-dev-sv').count()) === 1, `1.20: the Swedish line is shown while the introduction is developed (${round})`);
     }
+    // The overview (act 1), the whole tutorial module with its pauses (act 2), and on to act 3.
     const seen4 = [];
-    for (let i = 0; i < 6; i++) {
+    const typed = new Map();
+    const vis = (l) => l.first().isVisible().catch(() => false);
+    const b4 = (name) => p4.getByRole('button', { name, exact: true });
+    const tap = (l) => l.first().click({ timeout: 1500 }).catch(() => {});
+    for (let i = 0; i < 300 && seen4.at(-1) !== 'wotd'; i++) {
+      await p4.waitForTimeout(200);
       const tour = p4.locator('.tour[data-step]');
-      const id = await tour.getAttribute('data-step');
-      if (seen4.at(-1) !== id) seen4.push(id);
-      if (id === 'wotd') break;
-      const next = p4.locator('.tour-bubble .btn:not(.ghost)');
-      if (await next.count()) await next.click();
-      else { const ring = await p4.locator('.tour-ring').boundingBox(); if (ring) await p4.mouse.click(ring.x + ring.width / 2, ring.y + ring.height / 2); }
-      await p4.waitForTimeout(500);
+      if (await tour.count()) {
+        const id = await tour.first().getAttribute('data-step');
+        if (seen4.at(-1) !== id) seen4.push(id);
+        if (id === 'wotd') break;
+        const next = p4.locator('.tour-bubble .btn:not(.ghost)');
+        if (await next.count()) { await tap(next); continue; }
+        const ring = await p4.locator('.tour-ring').boundingBox({ timeout: 300 }).catch(() => null);
+        if (ring) await p4.mouse.click(ring.x + ring.width / 2, ring.y + ring.height * 0.7);
+        continue;
+      }
+      let went = false;
+      for (const label of ['Börja: Lär dig orden', 'Nästa', 'Öva på ordet', 'Vidare', 'Vidare till läsningen', 'Jag har läst texten – till frågorna', 'Klar med läsningen', 'Visa resten nu']) {
+        if (await vis(b4(label))) { await tap(b4(label)); went = true; break; }
+      }
+      if (went) continue;
+      if (await vis(p4.locator('.match-grid'))) {
+        const word = p4.locator('.match-chip.word:not([disabled])').first();
+        if (!(await vis(word))) { await tap(b4('Fortsätt')); continue; }
+        const meanings = p4.locator('.match-chip.meaning:not([disabled])');
+        const n = await meanings.count();
+        for (let k = 0; k < n; k++) { await tap(word); await tap(meanings.nth(k)); await p4.waitForTimeout(80); if (!(await word.isVisible().catch(() => false)) || (await word.isDisabled().catch(() => true))) break; }
+        continue;
+      }
+      if (await vis(p4.getByLabel('Ditt svar')) && !(await p4.locator('.answer-box').count())) {
+        const key = (await p4.locator('.exercise').innerText()).slice(0, 80);
+        const known = typed.get(key);
+        await p4.getByLabel('Ditt svar').fill(known ?? 'xyz').catch(() => {});
+        await tap(b4('Kontrollera'));
+        if (!known && await vis(b4('Jag vet inte'))) await tap(b4('Jag vet inte'));
+        await p4.waitForTimeout(300);
+        if (!known) { const lemma = await p4.locator('.answer-lemma').first().innerText().catch(() => ''); if (lemma) typed.set(key, lemma.trim()); }
+        continue;
+      }
+      const opt = p4.locator('.option:not([disabled])');
+      if (await vis(opt) && !(await p4.locator('.answer-box, .feedback').count())) { await tap(opt); continue; }
+      if (await vis(b4('Fortsätt'))) await tap(b4('Fortsätt'));
     }
-    assert(seen4.join(',') === 'hello,day,tabs,face,wotd', `1.20: the overview is four steps (${seen4.join(', ')})`);
-    if (SHOTS) await p4.screenshot({ path: `${SHOTS}/intro-act1.png` });
+    assert(seen4.slice(0, 6).join(',') === 'hello,day,tabs,face,tutorial,module-steps', `1.20: the overview is four steps, then the tutorial module (${seen4.slice(0, 6).join(', ')})`);
+    for (const k of ['card-speak', 'choice', 'answer', 'match', 'frame-menu-items', 'typed', 'letter-word', 'questions', 'talk']) assert(seen4.includes(k), `1.20.1: the tutorial module pauses at ${k}`);
+    assert(seen4.at(-1) === 'wotd', `1.20.1: after the module the tour goes on with the rest of the app (${seen4.at(-1)})`);
+    const cards4 = await p4.evaluate(() => new Promise((res) => { const r = indexedDB.open('swechan'); r.onsuccess = () => { const q = r.result.transaction('cards').objectStore('cards').getAll(); q.onsuccess = () => res(q.result.map((c) => c.senseId).sort()); }; }));
+    assert(cards4.join(',') === 's.god-jul.1,s.jag-älskar-dig.1,s.välkommen-hem.1', `1.20.1: the three words of the tutorial module are review cards (${cards4.join(', ')})`);
     await c4.close();
   }
 
@@ -352,17 +390,24 @@ try {
     await p3.clock.runFor(1500);
     await p3.getByRole('button', { name: /Öppna din julklapp/ }).click();
     const seen = [];
-    for (let i = 0; i < 30; i++) {
+    for (let i = 0; i < 45; i++) {
       await p3.clock.runFor(1200);
       const tour = p3.locator('.tour[data-step]');
-      if (!(await tour.count())) break;
+      if (!(await tour.count())) {
+        // 1.20.1: act 2 is the tutorial module; here it is skipped, and the rest of the tour is asked for.
+        const skipModule = p3.getByRole('button', { name: 'Hoppa över modulen' });
+        const rest = p3.getByRole('button', { name: 'Visa resten nu' });
+        if (await skipModule.isVisible().catch(() => false)) { await skipModule.click(); continue; }
+        if (await rest.isVisible().catch(() => false)) { await rest.click(); continue; }
+        break;
+      }
       seen.push(await tour.getAttribute('data-step'));
       const next = p3.locator('.tour-bubble .btn:not(.ghost)');
       if (await next.count()) { await next.click(); continue; }
       const ring = await p3.locator('.tour-ring').boundingBox();
       if (ring) await p3.mouse.click(ring.x + ring.width / 2, ring.y + ring.height / 2);
     }
-    assert(seen.includes('menu-rows') && seen.includes('dict') && seen.at(-1) === 'start', `1.19: the tour goes through every stop (${seen.join(', ')})`);
+    assert(seen.includes('tutorial') && seen.includes('menu-rows') && seen.includes('dict') && seen.at(-1) === 'start', `1.19: the tour goes through every stop (${seen.join(', ')})`);
     await p3.clock.runFor(1500);
     assert(/#\/module\/.+\/learn/.test(p3.url()), `1.19: the tour ends in the first module (${p3.url()})`);
     await c3.close();

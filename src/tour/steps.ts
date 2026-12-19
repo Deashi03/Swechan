@@ -14,7 +14,7 @@ export type TourStep = {
    * 1.20: the act of the introduction the step belongs to. 1 = the overview (a minute, before the tutorial module),
    * 3 = the rest of the app's systems (after it). Act 2 is the tutorial module itself.
    */
-  act: 1 | 3;
+  act: 1 | 2 | 3;
   /** The screen the step is shown on. The engine goes there if the tap before did not. */
   route: Route;
   /** CSS selectors for the element in the spotlight, the first that exists wins. None = a bubble in the middle. */
@@ -36,6 +36,8 @@ export type TourStep = {
   advance: 'next' | 'tap' | 'pass';
   /** Text of the button for 'next' (Japanese). */
   nextLabel?: string;
+  /** 1.20.1: the button opens this screen instead of going to the next step (the tutorial module). */
+  open?: Route;
 };
 
 const tab = (hash: string) => [`.tabbar a[href="${hash}"]`];
@@ -62,8 +64,14 @@ export const TOUR_STEPS: TourStep[] = [
     ja: 'この{顔|かお}の{奥|おく}があなたのページ。{単語|たんご}リストや{統計|とうけい}、{設定|せってい}はここにあります。',
     sv: 'Bakom ansiktet finns din egen sida: ordlistor, statistik och inställningar.',
   },
-  // Act 3: the rest of the systems. (Etapp 2 puts the tutorial module between the acts, etapp 3 rebuilds these
-  // steps as eight stations.)
+  // Act 2: the tutorial module (tour/tutorial.ts, ui/screens/Tutorial.tsx). The tour waits on this step while
+  // she does it; left half-way, the step is where she finds her way back in.
+  {
+    id: 'tutorial', act: 2, route: { name: 'home' }, avatar: 'jonathan-stolt', advance: 'next', nextLabel: '{始|はじ}める', open: { name: 'tutorial' },
+    ja: 'まずは{一緒|いっしょ}にやってみよう。{言葉|ことば}３つの{小|ちい}さなモジュールを{用意|ようい}しました。',
+    sv: 'Nu provar vi tillsammans. Jag har gjort en liten modul med tre ord.',
+  },
+  // Act 3: the rest of the systems. (Etapp 3 rebuilds these steps as eight stations.)
   {
     id: 'wotd', act: 3, route: { name: 'home' }, target: ['.wotd'], avatar: 'jonathan-funderar', advance: 'pass',
     ja: '「Dagens ord」は{今日|きょう}の{言葉|ことば}。カードを{押|お}して{裏返|うらがえ}してみて。',

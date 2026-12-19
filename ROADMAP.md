@@ -291,7 +291,7 @@ Fyra delar samt 1.17.1 och 1.17.2 (scrollning utan flimmer, tre universitetsstig
 Startsidan, övningarna, ordboken och läsningen, belöningarna, trygghet och data. Därefter 1.18.1–1.18.11: svepet i Universitet, varma flikar, flikbytet, Uraras sida och ordbokens verktyg.
 
 ## v1.20 – Introduktionen på japanska (pågår)
-Planen "Plan för introduktion och tutorial i Swechan" (19 december): tre akter på japanska. Etapp 1 (klar): introduktionen visas vid varje start tills den släpps, bubblorna talar japanska, översikten i fyra steg. Etapp 2: tutorialmodulen med *god jul*, *jag älskar dig* och *välkommen hem*, brevet och pauserna i övningarna. Etapp 3: de åtta stationerna och sidan *Hjälp*.
+Planen "Plan för introduktion och tutorial i Swechan" (19 december): tre akter på japanska. Etapp 1 (klar, 1.20): introduktionen visas vid varje start tills den släpps, bubblorna talar japanska, översikten i fyra steg. Etapp 2 (klar, 1.20.1): tutorialmodulen med *god jul*, *jag älskar dig* och *välkommen hem*, brevet och pauserna i övningarna. Etapp 3: de åtta stationerna och sidan *Hjälp*.
 
 ## v1.19 – Julklappen, kapitelprov på stigen och slipningen (klar)
 Julhälsningen och rundturen, provstopp efter varje kapitel (innehållet kommer senare), och slipningen efter de 50 senaste uppdateringarna: dolda utvecklarverktyg, rättade texter, död kod borttagen och dokumentationen i ordning. Från 1.19 får varje sammanslagen uppdatering ett eget versionsnummer.
