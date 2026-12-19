@@ -80,7 +80,7 @@ export function InflectionTable({ inflection, senseId, notes = true }: { inflect
       delete table.dataset.stack;
       // A row of forms (verbs, adjectives, phrases) keeps its columns longer than the noun grid does: one column
       // for five forms makes the word card too tall for a small phone.
-      if (shrink(table.classList.contains('infl-line') ? 0.72 : 0.88)) return;
+      if (shrink(table.classList.contains('infl-line') ? 0.62 : 0.88)) return;
       table.dataset.stack = '1';
       shrink(0.54);
     };
