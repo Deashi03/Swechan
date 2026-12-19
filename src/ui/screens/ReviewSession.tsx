@@ -33,7 +33,7 @@ import { Avatar } from '../avatar/Avatar';
 import { ExerciseView } from '../exercises/ExerciseView';
 import { TYPED_TYPES } from '../../learning/exercises/types';
 import { AnswerContext, type AnswerSession, type NextInfo } from '../exercises/AnswerBox';
-import { exerciseSenseIds, preloadVisuals } from '../components/preloadVisual';
+import { exerciseSenseIds, preloadVisuals, preloadVisualsIdle } from '../components/preloadVisual';
 import { useSensesReady } from '../app/useSenses';
 import { FrameFoot, SessionFrame } from '../session/SessionFrame';
 import { SessionSummary } from '../session/SessionSummary';
@@ -156,7 +156,7 @@ export function ReviewSession({ mode, words }: { mode: 'daily' | 'extra' | 'word
     getDb().cards.bulkGet(planKey.split(',')).then((cards) => {
       if (!alive) return;
       const senses = cards.map((c) => c?.senseId).filter((s): s is string => !!s);
-      preloadVisuals(senses);
+      preloadVisualsIdle(senses);
       getContent().ensureSenses(senses).catch(() => undefined); // the whole session's entries (A4b)
     }).catch(() => undefined);
     return () => { alive = false; };

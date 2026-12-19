@@ -164,6 +164,8 @@ ui  ──►  daily / modules / dictionary / conversation / stats / audio / fee
 
 67. **En övningsrunda startar sitt eget ljud** (1.19) – varje skärm som visar `ExerciseView` anropar `startSessionFx()` när den öppnas och `endSessionFx()` när den stängs (`feedback/sessionFx.ts`). "Öva de orden du missade" och "Jämför ord" saknade det och var tysta till 1.19.
 
+68. **Inget arbete i tryckets uppgift som inte hör till trycket** (1.20.5, `docs/perf-module.md`) – React kör ett trycks effekter i samma uppgift som trycket, så allt en effekt gör fördröjer bilden. Reglerna: (a) det som bara förbereder nästa steg går genom `whenIdle` (`src/lib/idle.ts`); (b) inställningarna läses av en gemensam fråga (`useSettings` i `ui/app/hooks.ts`, `useSyncExternalStore`), aldrig av en `useLiveQuery` per komponent; (c) ett pass får samma lista och samma återanrop varje gång (`LearnSession` håller dem i en ref och `LearnSessionInner` är `memo`), så att sidan runt passet kan ritas om efter varje sparat svar utan att kortet ritas om; (d) ordbildernas tabeller skrivs om i bygget, i utvecklingsservern och i testerna (insticket `swechan-lazy-motifs` i `vite.config.ts`, logiken i `content/tools/lazyMotifSource.ts`) så att en bild ritas när den först används (`ui/wordArt/lazyMotifs.ts`), inte när filen laddas; (e) en mätning av layouten görs en gång och räknar ut svaret (böjningstabellens `fit`), i stället för att stega och mäta om. Mät med `npm run build && npm run perf:module`.
+
 ## Praktiska lärdomar (kod)
 
 - Kör `npm run content:index` efter varje ändring i en modulfil. Modulindexet är genererat.
