@@ -1248,3 +1248,7 @@ rt { letter-spacing: -0.03em; }
 .uni-pager .path-panel { height: 100%; }
 .uni-pager .path-scroll { height: 100%; overflow-x: hidden; overscroll-behavior: auto contain; touch-action: pan-x pan-y; }
 .uni-pager .uni-page-head { padding: 10px 14px 0; }
+/* 1.18.11 (produktägaren): the subject's name is already in the band at the top, so not again in the stig; and room
+   below the lowest module, so its label is not cut by the panel's rounded corner. */
+.uni-pager .path-sides { display: none; }
+.uni-pager .path-canvas { margin-bottom: 36px; }

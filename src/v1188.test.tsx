@@ -105,3 +105,13 @@ describe('1.18.9: feedback after 1.18.8', () => {
     expect(window.location.hash).toBe('#/review');
   });
 });
+
+describe('1.18.11: en or ett in front of a written answer', () => {
+  it('is never an error, and a typo after it is still a near miss', async () => {
+    const { checkTypedAnswer } = await import('./learning/answerCheck');
+    const p = ['att', 'en', 'ett'];
+    expect(checkTypedAnswer('en dammsugare', ['dammsugare'], [], p).correct).toBe(true);
+    expect(checkTypedAnswer('ett hus', ['hus'], [], p).correct).toBe(true);
+    expect(checkTypedAnswer('en damsugare', ['dammsugare'], [], p)).toMatchObject({ correct: false, nearMiss: 'typo' });
+  });
+});

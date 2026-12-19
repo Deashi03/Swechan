@@ -63,7 +63,6 @@ function SoundSettings() {
     <section className="card stack-sm">
       <h2>Ljud och övningar</h2>
       <SettingSwitch label="Ljudeffekter" hint="Rätt, fel, svit och avslutning. Skapas i appen, inga ljudfiler." checked={s.sound} onChange={(v) => updateSettings({ sound: v })} />
-      <SettingSwitch label="Vibration" hint="På telefoner som stöder det." checked={s.haptics} onChange={(v) => updateSettings({ haptics: v })} />
       <SettingSlider label={<>Ljudfördröjning: {s.audioLag} ms</>} hint="Om ljudet kommer efter animationen (till exempel med Bluetooth-hörlurar) väntar animationerna så här mycket extra." min={0} max={300} step={20} value={s.audioLag} onChange={(v) => updateSettings({ audioLag: v })} ariaLabel="Ljudfördröjning" />
       <SettingSwitch label="Instruktion på japanska" hint="En rad på japanska under uppgiften i övningarna." checked={s.jaInstruction} onChange={(v) => updateSettings({ jaInstruction: v })} />
       <div className="stack-sm">
