@@ -73,6 +73,8 @@ export function slideTo(current: Route, target: number): void {
   const wait = !seen.has(target) && !kept;
   if (from >= 0) seen.add(from);
   seen.add(target);
+  // 1.18.7: between two kept panes the real pages move, not pictures of them (see slidePanes).
+  if (!wait && !reduced() && slidePanes(from >= 0 && target > from ? 'left' : 'right', route, go)) return;
   const doc = document as DocVT;
   if (!doc.startViewTransition) { go(); return; }
   const html = document.documentElement;
@@ -88,4 +90,81 @@ export function slideTo(current: Route, target: number): void {
     delete html.dataset.tabSlide;
     go();
   }
+}
+
+/** The slide in progress, finished at once if another one starts. */
+let finishSlide: (() => void) | null = null;
+
+/**
+ * 1.18.7 (produktägaren: saker "flippar" efter menybyte – Dagens ord, och stigknapparna går från suddiga till
+ * klara): Safari draws a page transition with pictures of the pages, and the pictures are softer and paler than
+ * the page, and show the back of a turned card. So between two kept panes the panes themselves move. Each is
+ * put in a fixed box the size of the screen that is scrolled as far as the window was, with the screen's padding,
+ * so it looks exactly as before; only the screen-sized boxes move (never a layer as tall as a stig, 1.18.2).
+ * The window keeps its scroll the whole time, and when the new pane goes back into the page it lands where the
+ * window already is – no scroll and no layout change in the same frame.
+ */
+function slidePanes(dir: 'left' | 'right', route: Route, go: () => void): boolean {
+  const screen = document.querySelector<HTMLElement>('.screen');
+  const key = paneOf(route);
+  const oldEl = screen?.querySelector<HTMLElement>(':scope > .tab-pane:not([hidden])');
+  const newEl = key ? screen?.querySelector<HTMLElement>(`:scope > .tab-pane[data-pane="${key}"]`) : null;
+  if (!screen || !oldEl || !newEl || oldEl === newEl || typeof oldEl.animate !== 'function') return false;
+  finishSlide?.();
+  const html = document.documentElement;
+  const sr = screen.getBoundingClientRect();
+  const cs = getComputedStyle(screen);
+  const h = window.innerHeight;
+  // The box is scrolled, not padded, as far as it can be: a sticky band inside sticks to the box's padding
+  // edge, so padding above the pane would hold the stig buttons too low.
+  const box = (el: HTMLElement) => {
+    const ref = el.firstElementChild as HTMLElement | null;
+    const before = ref?.getBoundingClientRect().top ?? 0;
+    const top = el.getBoundingClientRect().top + window.scrollY;
+    const scroll = window.scrollY;
+    Object.assign(el.style, {
+      display: 'block', position: 'fixed', top: '0', left: `${sr.left}px`, width: `${sr.width}px`, height: `${h}px`,
+      boxSizing: 'border-box', paddingTop: `${Math.max(0, top - scroll)}px`, paddingLeft: cs.paddingLeft, paddingRight: cs.paddingRight,
+      // the room above the pane is added below, so the box can be scrolled exactly as far as the window
+      paddingBottom: `calc(${cs.paddingBottom} + ${Math.min(top, scroll) + 64}px)`, overflow: 'hidden', zIndex: '1', background: 'var(--c-bg)',
+    });
+    el.scrollTop = Math.max(0, scroll - top);
+    // A margin that collapsed through the pane in the page does not collapse in the box: measure and even out.
+    const shift = (ref?.getBoundingClientRect().top ?? 0) - before;
+    if (shift) el.scrollTop += shift;
+  };
+  const unbox = (el: HTMLElement) => {
+    for (const k of ['display', 'position', 'top', 'left', 'width', 'height', 'boxSizing', 'paddingTop', 'paddingLeft', 'paddingRight', 'paddingBottom', 'overflow', 'zIndex', 'background', 'transform'] as const) el.style[k] = '';
+  };
+  html.dataset.paneSlide = dir;
+  // The old pane is held where it is while the new one is shown in the page and scrolled to its place.
+  screen.style.minHeight = `${document.documentElement.scrollHeight}px`;
+  box(oldEl);
+  // go() scrolls to the tab's place; a stig shown for the first time then scrolls to Urara (PathView).
+  flushSync(go);
+  screen.style.minHeight = '';
+  // Then the new pane too goes into a box, and the page keeps its height, so the window stays at its scroll.
+  screen.style.minHeight = `${screen.offsetHeight}px`;
+  const at = window.scrollY;
+  box(newEl);
+  const w = window.innerWidth || sr.width;
+  const sign = dir === 'left' ? 1 : -1;
+  const timing = { duration: 340, easing: getComputedStyle(html).getPropertyValue('--spring').trim() || 'cubic-bezier(0.22, 1, 0.36, 1)', fill: 'both' as const };
+  const a = oldEl.animate([{ transform: 'translate3d(0, 0, 0)' }, { transform: `translate3d(${-sign * w}px, 0, 0)` }], timing);
+  const b = newEl.animate([{ transform: `translate3d(${sign * w}px, 0, 0)` }, { transform: 'translate3d(0, 0, 0)' }], timing);
+  let done = false;
+  const finish = () => {
+    if (done) return;
+    done = true;
+    finishSlide = null;
+    a.cancel(); b.cancel();
+    unbox(oldEl); unbox(newEl);
+    screen.style.minHeight = '';
+    if (Math.abs(window.scrollY - at) > 1) window.scrollTo(0, at);
+    delete html.dataset.paneSlide;
+    window.dispatchEvent(new Event('scroll'));
+  };
+  finishSlide = finish;
+  b.finished.then(finish, finish);
+  return true;
 }
