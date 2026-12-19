@@ -19,6 +19,11 @@ export type PathStep = {
    * (Urara waits there; the day itself is unchanged).
    */
   next?: true;
+  /**
+   * Kapitel per underämne (2026-12-19): a chapter test stop instead of a module. `moduleId` is then
+   * `prov:<chapter id>` and names no module; `open` when every module of the chapter is done.
+   */
+  test?: { chapterId: string; titleSv: string; open: boolean };
 };
 
 export type PathWindowInput = {

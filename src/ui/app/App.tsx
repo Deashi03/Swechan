@@ -1,4 +1,5 @@
 import { BonusScreen, ChapterTestScreen, QuickRoundScreen } from '../screens/ChapterTest';
+import { SubjectTestScreen } from '../screens/SubjectTest';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { TourOverlay } from '../tour/TourOverlay';
 import { loadTour } from '../../tour/tourState';
@@ -58,6 +59,7 @@ function Screen({ route }: { route: Route }) {
     case 'pairDrill': return <PairDrillScreen key={`${route.a}|${route.b}`} a={route.a} b={route.b} />;
     case 'missedDrill': return <MissedDrillScreen />;
     case 'chapterTest': return <ChapterTestScreen key={route.chapter} chapter={route.chapter} />;
+    case 'subjectTest': return <SubjectTestScreen key={route.id} id={route.id} />;
     case 'quickRound': return <QuickRoundScreen />;
     case 'bonus': return <BonusScreen />;
     case 'dictionary': return route.tool ? <DictToolScreen key={route.tool} tool={route.tool} /> : <DictionaryScreen key={`${route.entryId}${route.tab}`} entryId={route.entryId} tab={route.tab} />;

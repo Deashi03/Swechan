@@ -16,6 +16,7 @@ import { addToModuleQueue, getModuleQueue } from '../../modules/moduleQueue';
 import { getModuleProgress, isStepUnlocked, learnPartWaiting } from '../../modules/moduleService';
 import type { StepId } from '../../storage/types';
 import { useToday } from '../app/hooks';
+import { chapterLabelSv } from '../../content/chapters';
 import { navigate } from '../app/router';
 import { morphFromCircle } from '../app/artMorph';
 import { Art } from '../art/LazyArt';
@@ -40,6 +41,7 @@ export function ModuleMenu({ target, path, newWords, tone, onClose }: { target: 
   const repo = getContent();
   const m = repo.getModule(target.moduleId);
   const place = path.placeOf(target.moduleId);
+  const chapter = path.chapters?.placeOf(target.moduleId);
   const ref = useRef<HTMLDivElement>(null);
   const [pos, setPos] = useState<{ left: number; top: number; ox: number; oy: number } | null>(null);
   const [closing, setClosing] = useState(false);
@@ -110,6 +112,7 @@ export function ModuleMenu({ target, path, newWords, tone, onClose }: { target: 
           <div className="grow">
             <strong className="menu-title">{m.titleSv}</strong>
             {place && <div className="xsmall muted">{place.systemTitle} · {place.trackTitle}</div>}
+            {chapter && <div className="xsmall chapter-mark">{chapterLabelSv(chapter)}</div>}
           </div>
           <button className="icon-btn" onClick={close} aria-label="Stäng"><Icon name="close" size={18} /></button>
         </div>

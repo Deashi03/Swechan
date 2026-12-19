@@ -7,6 +7,7 @@
  */
 import { useMemo } from 'react';
 import { getContent } from '../../content/repository';
+import { chapterTitleSv } from '../../content/chapters';
 import type { TrackPath } from '../../content/tracks';
 import type { PathStep } from '../../modules/pathWindow';
 import type { AvatarName } from '../avatar/moments';
@@ -18,6 +19,14 @@ export function stigNextIndex(mods: readonly string[], done: ReadonlySet<string>
   if (rec >= 0) return rec;
   const i = mods.findIndex((id) => !done.has(id));
   return i < 0 ? mods.length - 1 : i;
+}
+
+/** Kapitel per underämne (2026-12-19): a module that ends a chapter is followed by the chapter's test. */
+export function withChapterTest(step: PathStep, path: TrackPath, done: ReadonlySet<string>): PathStep[] {
+  const c = path.chapters?.endingWith(step.moduleId);
+  if (!c || !path.chapters) return [step];
+  const open = path.chapters.isOpen(c, done);
+  return [step, { moduleId: `prov:${c.id}`, state: 'upcoming', systemId: step.systemId, test: { chapterId: c.id, titleSv: chapterTitleSv(path.chapters.titleOf(c), c), open } }];
 }
 
 export function StigView({ path, ids, done, tone, title, newWordsOf, hop, currentId, urara, compact, page, alignBelow, autoScroll, pager, shown, above }: {
@@ -41,7 +50,7 @@ export function StigView({ path, ids, done, tone, title, newWordsOf, hop, curren
     if (done.has(id)) return { moduleId: id, state: 'done' as const, systemId };
     if (i === nextIndex && id === currentId) return { moduleId: id, state: 'current' as const, systemId };
     return { moduleId: id, state: 'upcoming' as const, systemId, ...(i === nextIndex && !allDone ? { next: true as const } : {}) };
-  }), [mods, done, nextIndex, allDone, path, currentId]);
+  }).flatMap((step) => withChapterTest(step, path, done)), [mods, done, nextIndex, allDone, path, currentId]);
   if (!mods.length) return null;
   return <PathView path={path} steps={steps} newWordsOf={newWordsOf} plain tone={tone} title={title} hop={hop} urara={urara} compact={compact} page={page} alignBelow={alignBelow} autoScroll={autoScroll} pager={pager} shown={shown} above={above} />;
 }

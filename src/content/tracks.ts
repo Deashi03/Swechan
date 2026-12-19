@@ -8,6 +8,7 @@
  * the catalogue order, and published `m.*` IDs never change.
  */
 import { z } from 'zod';
+import type { ChapterIndex } from './chapters';
 
 const TopicCode = z.string().regex(/^T\d\d$/);
 
@@ -250,6 +251,8 @@ export type ModulePlace = {
 /** The recommended path at runtime: lookups and "which module is next". */
 export class TrackPath {
   readonly systems: TrackSystem[];
+  /** Kapitel per underämne (2026-12-19): set by the runtime loader; null in tools and tests that do not load it. */
+  chapters: ChapterIndex | null = null;
   private readonly lists: Record<SystemId, string[]>;
   private readonly places = new Map<string, ModulePlace>();
 
