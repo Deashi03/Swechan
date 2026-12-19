@@ -239,7 +239,14 @@ export type PathSection = { key: string; pathId: string; titleSv: string; art: s
 
 export type ModulePlace = {
   systemId: SystemId;
+  /**
+   * The name of the stig the learner sees the module under (1.19): "Vardagssvenska", "Grundsvenska" (a standalone
+   * path is a stig of its own and never called Universitet) or "Universitet · STEM".
+   */
   systemTitle: string;
+  /** 1.19: the module's 1-based place in its own stig and the stig's length, for a module of a study path. */
+  stigPosition?: number;
+  stigOf?: number;
   trackId: string;
   trackTitle: string;
   /** 1-based place in the system's order. */
@@ -332,6 +339,14 @@ export class TrackPath {
       // The stig inside the path: the subject's own if the path has one, else the track's, else the first.
       const sec = (area ? sectionOf.get(`${pid}/a/${area}`) : undefined) ?? sectionOf.get(`${pid}/t/${trackId}`) ?? this.sections.get(pid)?.[0];
       sec?.ids.push(id);
+    }
+    // 1.19: a module is presented under its own stig. Only the names and the shown count; the order is untouched.
+    for (const sp of this.studyPaths) {
+      const list = this.pathLists.get(sp.id)!;
+      list.forEach((id, i) => {
+        const p = this.places.get(id)!;
+        this.places.set(id, { ...p, systemTitle: sp.standalone ? sp.titleSv : `${uni?.titleSv ?? 'Universitet'} · ${sp.titleSv}`, stigPosition: i + 1, stigOf: list.length });
+      });
     }
     this.nonLead = this.lists.universitet.filter((id) => !this.leadPath || this.pathOfModule.get(id) !== this.leadPath.id);
     for (const sp of this.studyPaths) {

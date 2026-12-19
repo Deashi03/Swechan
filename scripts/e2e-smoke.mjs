@@ -354,7 +354,7 @@ try {
   {
     const pathRegion = page.getByRole('region', { name: 'Stigen' });
     assert(await visible(pathRegion.getByRole('button', { name: /Vardagssvenska, rekommenderad i dag$/ })), 'Kurser: the stig shows the recommended module in Vardagssvenska');
-    assert((await pathRegion.getByRole('button', { name: /Universitetsord/ }).count()) === 0, 'the Vardagssvenska stig has no university modules');
+    assert((await pathRegion.getByRole('button', { name: /, (Grundsvenska|Universitet)/ }).count()) === 0, 'the Vardagssvenska stig has no university modules');
     await pathRegion.getByRole('button', { name: /Vardagssvenska, kommande$/ }).first().click();
     const sheet = page.getByRole('dialog');
     assert(await visible(sheet.getByText('Förhandsord')), 'a coming module opens its sheet with fore-words');
@@ -461,7 +461,7 @@ try {
 
   // 1.6 (etapp 1): after a Vardagssvenska module the recommended module is in Universitetsord
   await toDay(4);
-  assert(await visible(page.locator('.day-card').getByText(/Universitetsord ·/)), 'day 3: the recommended module is in Universitetsord');
+  assert(await visible(page.locator('.day-card').getByText(/^Grundsvenska ·/)), 'day 3: the recommended module is in Grundsvenska, under its own name (1.19)');
   await shot('07b-home-university-day');
   // 1.17 (del 2): in Kurser the Vardagssvenska stig waits at its next module; the blue card leads to the university stigar
   await page.goto(`${BASE}#/explore`);
@@ -508,7 +508,7 @@ try {
     assert((await page.locator('#uni-page.tone-humaniora').count()) === 1, '1.18.1: swiping right from Samhälle shows Humaniora');
     assert(await pager.evaluate((el) => Math.abs(el.scrollLeft - el.clientWidth) < 2), '1.18.10: the swipe snaps to a whole page');
     await page.getByRole('button', { name: /^Grundsvenska: / }).click();
-    assert(await visible(page.getByRole('region', { name: 'Stigen' }).getByRole('button', { name: /Universitetsord, (nästa på stigen|rekommenderad i dag)$/ })), '1.16: Grundsvenska is drawn as a stig of its own');
+    assert(await visible(page.getByRole('region', { name: 'Stigen' }).getByRole('button', { name: /, Grundsvenska, (nästa på stigen|rekommenderad i dag)$/ })), '1.16: Grundsvenska is drawn as a stig of its own');
     await page.getByRole('region', { name: 'Stigen' }).getByRole('button', { name: /(nästa på stigen|rekommenderad i dag)$/ }).click();
     const menu = page.getByRole('dialog');
     assert(await visible(menu.getByRole('button', { name: 'Mer om modulen' })), '1.16: a module on a stig opens the module menu');

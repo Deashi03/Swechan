@@ -107,7 +107,7 @@ export function ModuleOverview({ id }: { id: string }) {
         <Ja text={m.titleJa} className="muted" as="div" />
         <p className="small" style={{ marginTop: 8 }}>{m.descriptionSv}</p>
         <Ja text={m.descriptionJa} as="p" className="small muted" />
-        {place && <div className="small muted" style={{ marginBottom: 6 }}><strong>{place.systemTitle}</strong> · {place.trackTitle} · modul {place.position} av {place.of}</div>}
+        {place && <div className="small muted" style={{ marginBottom: 6 }}><strong>{place.systemTitle}</strong> · {place.trackTitle} · modul {place.stigPosition ?? place.position} av {place.stigOf ?? place.of}</div>}
         <div className="row wrap" style={{ gap: 6 }}>
           <span className="badge">Nivå {m.level}</span>
           <span className="badge">{m.words.length} ord</span>

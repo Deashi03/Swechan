@@ -61,7 +61,13 @@ describe('etapp 1: two systems on alternate days', () => {
 
   it('the runtime loader gives the same path', async () => {
     const tp = await loadTrackPath();
-    expect(tp.placeOf(path.modulesOf('universitet')[0]!)?.systemTitle).toBe('Universitetsord');
+    // 1.19: a module is named after its own stig. Grundsvenska is never called Universitet, and counts within itself.
+    const first = tp.placeOf(path.modulesOf('universitet')[0]!)!;
+    expect(first.systemTitle).toBe('Grundsvenska');
+    expect([first.stigPosition, first.stigOf]).toEqual([1, tp.modulesOfPath('studiesvenska').length]);
+    const names = new Set(path.modulesOf('universitet').map((id) => tp.placeOf(id)!.systemTitle));
+    expect([...names].sort()).toEqual(['Grundsvenska', 'Universitet · Humaniora', 'Universitet · STEM', 'Universitet · Samhälle']);
+    expect(tp.placeOf(path.modulesOf('vardag')[0]!)?.systemTitle).toBe('Vardagssvenska');
   });
 });
 
