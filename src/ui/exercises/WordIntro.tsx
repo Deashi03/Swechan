@@ -79,7 +79,7 @@ function useFitPage(total: number, offset: number, resetKey: string, body: () =>
   useEffect(() => {
     const el = body();
     if (!el || typeof ResizeObserver === 'undefined') return;
-    // 1.19.2: the observer's first report only repeats what the layout effect below has just measured. Acting on
+    // 1.20.3: the observer's first report only repeats what the layout effect below has just measured. Acting on
     // it laid the page out and rendered it once more after every tap on Nästa, before the new part was drawn.
     let first = true;
     const ro = new ResizeObserver(() => {

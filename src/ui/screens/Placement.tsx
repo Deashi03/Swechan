@@ -12,7 +12,7 @@ import { FrameFoot, SessionFrame } from '../session/SessionFrame';
 import { Avatar } from '../avatar/Avatar';
 import { Ja } from '../components/Ja';
 import type { PlacementResult } from '../../storage/types';
-import { isChristmasEve, isGiftPreview } from '../../config/gift';
+import { giftDue, isGiftPreview } from '../../config/gift';
 import { GiftScreen } from '../gift/GiftScreen';
 
 /** 1.17: the first start greets with the welcome screen, so no daily greeting comes right after it. */
@@ -127,7 +127,7 @@ export function WelcomeScreen() {
   useNoGreetingToday();
   // 1.19 (julklappen): on Christmas Eve the first screen is a present instead, and no placement test.
   if (isGiftPreview()) return <GiftScreen preview />;
-  if (isChristmasEve()) return <GiftScreen />;
+  if (giftDue()) return <GiftScreen />;
   return (
     <div className="stack celebrate">
       <Avatar name="jonathan-valkommen" size={184} className="avatar-welcome" label="Jonathan vinkar och säger hej" />

@@ -1,5 +1,5 @@
 /**
- * Ljud (1.19.2): kommer varje ljud direkt efter trycket?
+ * Ljud (1.20.3): kommer varje ljud direkt efter trycket?
  *
  *   npm run build && npm run e2e:sound [-- --throttle 4] [--json out.json]
  *

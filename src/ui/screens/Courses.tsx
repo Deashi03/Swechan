@@ -78,7 +78,7 @@ export function SystemsOverview({ onSearch, onTopics }: { onSearch?: () => void;
   const [stig, setStig] = useState<string>(() => { try { return localStorage.getItem('swechan.homeStig') ?? 'vardag'; } catch { return 'vardag'; } });
   const choose = (id: string) => {
     if (id === stig) { window.scrollTo({ top: 0, behavior: 'smooth' }); return; }
-    // 1.19.2: the stig is drawn as a transition, so the button answers at once (StigButtons) and a second tap
+    // 1.20.3: the stig is drawn as a transition, so the button answers at once (StigButtons) and a second tap
     // on another stig is never kept waiting behind the first one's drawing.
     startTransition(() => setStig(id));
     try { localStorage.setItem('swechan.homeStig', id); } catch { /* private mode */ }
@@ -147,7 +147,7 @@ export function SystemsOverview({ onSearch, onTopics }: { onSearch?: () => void;
 }
 
 /**
- * The three stig buttons. 1.19.2 (produktägaren: varje knapp ska svara direkt): the button you tap is marked in
+ * The three stig buttons. 1.20.3 (produktägaren: varje knapp ska svara direkt): the button you tap is marked in
  * the same frame, on its own, while the stig it opens (up to three pages of a thousand modules) is drawn after it.
  */
 export function StigButtons({ stigar, shownId, path, done, choose }: { stigar: ReturnType<typeof homeStigar>; shownId: string; path: TrackPath; done: Set<string>; choose: (id: string) => void }) {
@@ -310,7 +310,7 @@ function UniversityPages({ path, done, paths, page, setPage, newWordsOf, recId, 
     if (el0?.clientWidth) setLiveUni(Math.max(0, Math.min(paths.length - 1, Math.round(el0.scrollLeft / el0.clientWidth))));
     settle();
   };
-  // 1.19.2: while a finger holds the pager the page is not settled, however still it is held. Settling there
+  // 1.20.3: while a finger holds the pager the page is not settled, however still it is held. Settling there
   // rendered the stigar and scrolled the pager to the nearest page under the finger, and the swipe that
   // followed started late.
   const touching = useRef(false);

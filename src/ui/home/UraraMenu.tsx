@@ -115,6 +115,13 @@ export function UraraPage() {
             <Icon name="chevron" size={18} />
           </a>
         </li>
+        <li>
+          <a className="list-item" href={href({ name: 'help' })}>
+            <span className="icon-circle" aria-hidden><Icon name="sparkle" size={18} /></span>
+            <span className="grow"><strong>Hjälp</strong><br /><span className="xsmall muted">Se introduktionen igen, en del i taget</span></span>
+            <Icon name="chevron" size={18} />
+          </a>
+        </li>
       </ul>
     </div>
   );

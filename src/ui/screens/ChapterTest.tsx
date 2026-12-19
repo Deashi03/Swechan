@@ -198,7 +198,7 @@ export function BonusScreen() {
             const ok = r.outcome !== 'failed';
             setResult(ok);
             void markBonusDone(today);
-            // 1.19.2: the fanfare starts with the tap (it waited 0.4 s).
+            // 1.20.3: the fanfare starts with the tap (it waited 0.4 s).
             if (ok) { fx.complete(); confetti(); }
           }} />
         </div>

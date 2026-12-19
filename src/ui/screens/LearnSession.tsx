@@ -8,7 +8,7 @@
  */
 import { excludeWord, includeWord } from '../../learning/excluded';
 import { useLiveQuery } from 'dexie-react-hooks';
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { getContent } from '../../content/repository';
 import { getSpeech } from '../../audio/speech';
 import { fx } from '../../feedback/fx';
@@ -21,7 +21,7 @@ import { now, todayStudyDate } from '../../lib/clock';
 import { applyProbe, logLearnEvent } from '../../repetition/reviewService';
 import { getSettings } from '../../storage/settings';
 import { getMeta } from '../../storage/db';
-import type { Dimension, LearnSessionState, PlacementResult } from '../../storage/types';
+import type { Dimension, LearnPlanItem, LearnSessionState, PlacementResult } from '../../storage/types';
 import { Icon } from '../components/Icon';
 import { ExerciseView } from '../exercises/ExerciseView';
 import { FirstTip } from '../tour/FirstTip';
@@ -50,6 +50,8 @@ type Props = {
   onExit: () => void;
   onFinished: () => void;
   finishedLabel: string;
+  /** 1.20.1: the tutorial module's pauses for the step that is shown, instead of the first-time tips. */
+  overlay?: (item: LearnPlanItem | undefined) => ReactNode;
 };
 
 /**
@@ -73,7 +75,7 @@ const learnAnswers: AnswerSession = {
     : { text: 'Repeteras från i morgon' },
 };
 
-function LearnSessionInner({ state: initial, poolSenseIds, onSave, onExit: exitNow, onFinished: finishNow, finishedLabel }: Props) {
+function LearnSessionInner({ state: initial, poolSenseIds, onSave, onExit: exitNow, onFinished: finishNow, finishedLabel, overlay }: Props) {
   const [state, setState] = useState(initial);
   // Kvalitetsplanen A3: the next card is shown at once; answers are saved in the background, in order.
   const saves = useMemo(() => createSaveQueue(), []);
@@ -208,7 +210,7 @@ function LearnSessionInner({ state: initial, poolSenseIds, onSave, onExit: exitN
         {item?.kind === 'exercise' && !exercise && (
           <div className="stack"><p className="muted">Övningen kunde inte skapas för det här ordet.</p><FrameFoot><button className="btn block" onClick={() => advance('seen')}>Hoppa över</button></FrameFoot></div>
         )}
-        <FirstTip key={`tip-${state.index}`} tip={tipFor(item)} />
+        {overlay ? overlay(item) : <FirstTip key={`tip-${state.index}`} tip={tipFor(item)} />}
         {undo && (
           <div className="undo-bar" role="status">
             <span><strong lang="sv">{undo.word}</strong> {undo.excluded ? 'studeras inte.' : 'markerat som känt.'}</span>
