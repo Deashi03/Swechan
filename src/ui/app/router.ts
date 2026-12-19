@@ -5,6 +5,10 @@ import { markNavigation } from '../../dev/perfMeter';
 import { useSyncExternalStore } from 'react';
 import { resolveModuleAlias } from '../../content/moduleAliases';
 
+/** 1.18.8: the dictionary's four tools. */
+export type DictTool = 'inflect' | 'compare' | 'gender' | 'phrases';
+export const DICT_TOOLS: DictTool[] = ['inflect', 'compare', 'gender', 'phrases'];
+
 export type Route =
   | { name: 'home' }
   | { name: 'explore'; categoryId?: string }
@@ -24,7 +28,9 @@ export type Route =
   | { name: 'pairDrill'; a: string; b: string }
   /* 1.18 (del 2, Q8) */
   | { name: 'missedDrill' }
-  | { name: 'dictionary'; entryId?: string; tab?: 'saved' }
+  | { name: 'dictionary'; entryId?: string; tab?: 'saved'; /** 1.18.8: one of the dictionary's tools. */ tool?: DictTool }
+  /* 1.18.8: Urara's page (until 1.18.8 a side drawer) */
+  | { name: 'urara' }
   | { name: 'settings' }
   | { name: 'stats' }
   | { name: 'placement' }
@@ -68,6 +74,7 @@ export function parseHash(hash: string): Route {
       return { name: 'review' };
     case 'dictionary':
       if (b === 'saved') return { name: 'dictionary', tab: 'saved' };
+      if (b === 'tool') return c && (DICT_TOOLS as string[]).includes(c) ? { name: 'dictionary', tool: c as DictTool } : { name: 'dictionary' };
       return b ? { name: 'dictionary', entryId: b } : { name: 'dictionary' };
     case 'catalog': return b ? { name: 'catalogModule', id: b } : { name: 'explore' };
     case 'settings': return { name: 'settings' };
@@ -86,6 +93,7 @@ export function parseHash(hash: string): Route {
       return { name: 'chapters' };
     case 'reward': return { name: 'reward' };
     case 'lists': return b ? { name: 'list', id: b } : { name: 'lists' };
+    case 'urara': return { name: 'urara' };
     default: return { name: 'home' };
   }
 }
@@ -115,7 +123,7 @@ export function href(r: Route): string {
     case 'chapterTest': return `#/chapters/${r.chapter}/test`;
     case 'quickRound': return '#/review/quick';
     case 'bonus': return '#/review/bonus';
-    case 'dictionary': return r.tab === 'saved' ? '#/dictionary/saved' : r.entryId ? `#/dictionary/${e(r.entryId)}` : '#/dictionary';
+    case 'dictionary': return r.tool ? `#/dictionary/tool/${r.tool}` : r.tab === 'saved' ? '#/dictionary/saved' : r.entryId ? `#/dictionary/${e(r.entryId)}` : '#/dictionary';
     default: return `#/${r.name}`;
   }
 }

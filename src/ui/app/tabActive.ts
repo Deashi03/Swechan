@@ -32,6 +32,6 @@ export const PANES: { key: PaneKey; route: Route }[] = [
 export function paneOf(r: Route): PaneKey | null {
   if (r.name === 'home' || r.name === 'review') return r.name;
   if (r.name === 'explore' && !r.categoryId) return 'explore';
-  if (r.name === 'dictionary' && !r.entryId && !r.tab) return 'dictionary';
+  if (r.name === 'dictionary' && !r.entryId && !r.tab && !r.tool) return 'dictionary';
   return null;
 }

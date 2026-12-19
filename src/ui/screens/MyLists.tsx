@@ -22,7 +22,7 @@ import { ContinuePractice } from './DictionaryScreen';
 
 const words = (n: number) => `${n} ord`;
 
-async function practise(senseIds: string[], listId: string) {
+export async function practise(senseIds: string[], listId: string) {
   const wp = await startWordPractice(senseIds, listId);
   if (!wp) { toast('Orden i listan är borttagna ur repetitionen och kan inte övas'); return; }
   navigate({ name: 'wordPractice' });

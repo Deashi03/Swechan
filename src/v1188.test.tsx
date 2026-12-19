@@ -1,0 +1,68 @@
+/**
+ * 1.18.8: produktägarens val ur planen "ordboken, startsidan och Uraras meny" – the dictionary's tools,
+ * Urara's page and their addresses.
+ */
+import { cleanup, fireEvent, render, screen, waitFor } from '@testing-library/react';
+import { afterEach, beforeEach, describe, expect, it } from 'vitest';
+import { getContent } from './content/repository';
+import { onDictionaryIndexReady } from './dictionary/dictionaryService';
+import { setupTestEnv } from './test/helpers';
+import { href, parseHash } from './ui/app/router';
+import { paneOf } from './ui/app/tabActive';
+import { tabIndexOf } from './ui/app/tabSlide';
+import { DictToolScreen, hitEntries, nounLine } from './ui/screens/DictTools';
+
+describe('1.18.8: addresses', () => {
+  it('the tools and Urara\'s page have addresses of their own, and are not warm tabs', () => {
+    for (const tool of ['inflect', 'compare', 'gender', 'phrases'] as const) {
+      const r = { name: 'dictionary' as const, tool };
+      expect(href(r)).toBe(`#/dictionary/tool/${tool}`);
+      expect(parseHash(href(r))).toEqual(r);
+      expect(paneOf(r)).toBeNull();
+      expect(tabIndexOf(r)).toBe(3);
+    }
+    expect(parseHash('#/dictionary/tool/nope')).toEqual({ name: 'dictionary' });
+    expect(parseHash('#/urara')).toEqual({ name: 'urara' });
+    expect(tabIndexOf({ name: 'urara' })).toBe(0);
+  });
+});
+
+describe('1.18.8: the dictionary\'s tools', () => {
+  // The tools search forms and Japanese, which the full index finds (the quick search before it finds only headwords).
+  beforeEach(async () => { await setupTestEnv(); await new Promise<void>((r) => onDictionaryIndexReady(r)); }, 30_000);
+  afterEach(cleanup);
+
+  it('nounLine says all four forms with the gender', () => {
+    expect(nounLine({ kind: 'noun', gender: 'ett', indefSg: 'hus', defSg: 'huset', indefPl: 'hus', defPl: 'husen' })).toBe('ett hus – huset – hus – husen');
+    expect(nounLine({ kind: 'noun', gender: 'en', indefSg: 'mjölk', defSg: 'mjölken', indefPl: null, defPl: null })).toBe('en mjölk – mjölken');
+  });
+
+  it('hitEntries keeps each entry once and only those that pass', () => {
+    const e = getContent().lexicon.find((x) => x.inflection?.kind === 'noun')!;
+    const hits = [{ entryId: e.id, kind: 'lemma', matchedKey: e.lemma, quality: 0 }, { entryId: e.id, kind: 'form', matchedKey: e.lemma, quality: 1 }] as Parameters<typeof hitEntries>[0];
+    expect(hitEntries(hits).length).toBe(1);
+    expect(hitEntries(hits, (x) => x.pos === 'verb').length).toBe(0);
+  });
+
+  it('en eller ett shows the gender of a noun large', async () => {
+    const e = getContent().lexicon.find((x) => x.inflection?.kind === 'noun' && x.lemma === 'kök') ?? getContent().lexicon.find((x) => x.inflection?.kind === 'noun')!;
+    render(<DictToolScreen tool="gender" />);
+    fireEvent.change(screen.getByLabelText('Substantiv'), { target: { value: e.lemma } });
+    const inf = e.inflection as { gender: string };
+    await waitFor(() => expect(screen.getByRole('list', { name: 'Genus' }).querySelector('.gender-word')?.textContent).toBe(inf.gender));
+  });
+
+  it('Böjning finds the base word from a form and shows its table', async () => {
+    const v = getContent().lexicon.find((x) => x.inflection?.kind === 'verb' && x.inflection.past !== x.lemma && x.inflection.past.length > 3)!;
+    render(<DictToolScreen tool="inflect" />);
+    fireEvent.change(screen.getByLabelText('Form att slå upp'), { target: { value: (v.inflection as { past: string }).past } });
+    expect(await screen.findByRole('region', { name: /^Böjning av / })).toBeTruthy();
+  });
+
+  it('Fraser lists only phrases', () => {
+    const { container } = render(<DictToolScreen tool="phrases" />);
+    const phrases = getContent().lexicon.filter((x) => x.pos === 'phrase').length;
+    expect(screen.getByText(`${phrases.toLocaleString('sv-SE')} fraser`)).toBeTruthy();
+    expect(container.querySelectorAll('.list-item').length).toBe(Math.min(60, phrases));
+  });
+});

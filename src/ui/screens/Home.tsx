@@ -22,9 +22,8 @@ import { toast } from '../components/Toast';
 import { wordOfTheDay } from '../../daily/wordOfTheDay';
 import { getModuleProgress, isStepUnlocked, learnPartLabel, learnPartWaiting, recommendedModule } from '../../modules/moduleService';
 import { modulePlace } from '../../content/trackPathRuntime';
-import { chapterState } from '../../rewards/chapters';
 import { getPendingRewards, unlockedMoments } from '../../rewards/rewards';
-import { ensureTextReview, getTextReview } from '../../daily/textReview';
+import { ensureTextReview } from '../../daily/textReview';
 import { calendarDays } from '../../streak/streak';
 import { getDb, getMeta } from '../../storage/db';
 import type { ModuleProgressRecord, StepId } from '../../storage/types';
@@ -37,7 +36,6 @@ import { Ja } from '../components/Ja';
 import { useDictionarySheet } from '../dictionary/DictionarySheet';
 import { Avatar } from '../avatar/Avatar';
 import { Art } from '../art/LazyArt';
-import { UraraMenu } from '../home/UraraMenu';
 import { WordImage } from '../components/WordImage';
 import { imageFor } from '../../content/images';
 import { fx } from '../../feedback/fx';
@@ -80,7 +78,6 @@ export function Home() {
   // 1.6 (etapp 3): the day's text review is chosen once the word review is done (outside the live query: it writes).
   const reviewFinished = !!day?.reviewCompletedAt || !!day?.noReviewMaterial;
   useEffect(() => { if (ready && reviewFinished) void ensureTextReview(); }, [ready, reviewFinished]);
-  const text = useCachedLiveQuery('home.text', () => (today ? getTextReview(today) : undefined), [today, reviewFinished]);
   // 1.3.2: read-only inside the live query – the day's session is created in the effect above.
   const load = useCachedLiveQuery('home.load', () => (ready && day ? reviewLoad(clockNow(), day) : undefined), [ready, day]);
   // The session can disappear (developer tools plan the day again): create it again outside the query.
@@ -89,8 +86,7 @@ export function Home() {
   // 1.7 (etapp 4): data for the path.
   const progressList = useCachedLiveQuery('home.progress', () => getDb().moduleProgress.toArray(), []);
   const learnedSenses = useCachedLiveQuery('home.learned', async () => new Set((await getDb().cards.orderBy('senseId').uniqueKeys()) as string[]), [day?.reviewIndex, day?.learnPartsDone?.length, day?.modulesCompleted.length]);
-  // 1.11 (etapp 8): the chapter (ten completed modules) and rewards that are due.
-  const chapter = progressList ? chapterState(progressList.filter((p) => p.status === 'completed').length) : null;
+  // 1.11 (etapp 8): rewards that are due.
   const pending = useCachedLiveQuery('home.pending', () => (path ? getPendingRewards(path) : []), [path, progressList]);
   const newWordsOf = (id: string) => (getContent().getModule(id)?.words ?? []).filter((w) => !learnedSenses?.has(w.senseId)).length;
 
@@ -98,7 +94,6 @@ export function Home() {
   const moduleDone = (day?.modulesCompleted.length ?? 0) > 0;
   const partDone = !moduleDone && (day?.learnPartsDone?.length ?? 0) > 0;
   const waiting = !!today && learnPartWaiting(recProgress, today);
-  const textOpen = !!text && !text.completedAt;
   const allDone = !!day?.completedAt;
   // 1.4: the avatar in the header (Urara from 1.4.1). The moment is chosen once per visit, when the day's session is known.
   const [moment, setMoment] = useState<HomeMoment | null>(null);
@@ -121,12 +116,17 @@ export function Home() {
   const reviewRoute: Route = { name: 'reviewSession', mode: 'daily' };
   const moduleRoute: Route | null = rec && !waiting ? { name: nextModuleStep(recProgress), id: rec.id } : null;
   const reviewOpen = !reviewDone && !day?.noReviewMaterial;
-  // 1.6: the day in three parts – the word review, the text review, the recommended module.
-  const textRoute: Route = { name: 'textReview' };
   // 1.18 (del 1, B3 + U2 + U3): what the card shows. No time estimate (produktägaren).
   const reviewLeft = Math.max(0, (day?.reviewTarget ?? 0) - (day?.reviewIndex ?? 0));
   const partLabel = learnPartLabel(recProgress);
-  const [menuOpen, setMenuOpen] = useState(false);
+  // 1.18.8 (produktägarens val 1): the review shows the words themselves – the first three that wait (or, when the
+  // review is done, the first three of the day) with a picture, fanned out like cards, as big as the module's.
+  const reviewFan = (() => {
+    if (!day || day.noReviewMaterial) return undefined;
+    const ids = reviewDone ? day.reviewPlan : day.reviewPlan.slice(day.reviewIndex);
+    const pics = ids.filter((id) => !!imageFor(id)).slice(0, 3);
+    return pics.length ? pics : undefined;
+  })();
   // 1.18 (L3): the day after a missed day that a freeze saved, a short sound of ice, once.
   const vacation = useLiveQuery(() => getVacation(), []);
   const away = today ? activeVacation(vacation, today) : undefined;
@@ -151,7 +151,7 @@ export function Home() {
   const hello = hour >= 3 && hour < 10 ? 'God morgon' : hour < 18 && hour >= 10 ? 'Hej' : 'God kväll';
 
   // 1.18.1: the two parts of the day, equal. Each has its own button while it is open; a finished part says so.
-  type Part = { key: 'module' | 'review'; kicker: string; title: string; sub: string; state: 'done' | 'open' | 'wait'; route: Route | null; go: string; art?: string };
+  type Part = { key: 'module' | 'review'; kicker: string; title: string; sub: string; state: 'done' | 'open' | 'wait'; route: Route | null; go: string; art?: string; fan?: string[] };
   const modulePart: Part | null = moduleDone && doneModule
     ? { key: 'module', kicker: 'Dagens modul', title: doneModule.titleSv, sub: 'Klar för i dag', state: 'done', route: null, go: '', art: doneModule.id }
     : rec ? {
@@ -165,14 +165,14 @@ export function Home() {
     state: !day || day.noReviewMaterial ? 'wait' : reviewDone ? 'done' : 'open',
     sub: !day ? 'Förbereds …' : day.noReviewMaterial ? 'Börjar när du har lärt dig dina första ord' : reviewDone ? `${day.reviewTarget ?? 0} ord repeterade` : 'att repetera',
     go: (day?.reviewIndex ?? 0) > 0 ? 'Fortsätt' : 'Börja',
+    fan: reviewFan,
   };
-  const textSub = text ? `${getContent().getModule(text.moduleId)?.titleSv ?? ''} · ${Object.keys(text.answers).length} av ${text.questionIds.length} frågor` : '';
 
   return (
     <div className="stack home">
       {/* 1.18 (del 1, B3): one card for the day with one button, the week right under the greeting, Dagens ord last. */}
       <header className="home-head">
-        <button type="button" className="urara-face" onClick={() => setMenuOpen(true)} aria-label="Uraras meny: Statistik, Kapitel och pokaler, Inställningar" aria-haspopup="dialog">
+        <button type="button" className="urara-face" onClick={() => navigate({ name: 'urara' })} aria-label="Uraras sida: Mina listor, Statistik, Kapitel och pokaler, Inställningar">
           <Avatar name={moment?.name ?? 'urara'} size={56} play={moment?.play ?? false} always label={HOME_LABEL[moment?.name ?? 'urara'] ?? 'Urara'} />
         </button>
         <div className="home-hello" aria-live="polite">
@@ -188,13 +188,12 @@ export function Home() {
       {away && today && today >= away.from && (
         <a className="home-away small" href={href({ name: 'settings' })}><Icon name="snow" size={14} /> Semesterläge till och med {dateSv(away.until)} · sviten står kvar</a>
       )}
-      {menuOpen && <UraraMenu chapter={chapter} onClose={() => setMenuOpen(false)} />}
 
       {streak && today && (
         <a className="home-week" href={href({ name: 'stats' })} aria-label={`Veckans streak: ${streak.current} ${streak.current === 1 ? 'dag' : 'dagar'}. Statistik`}>
           {calendarDays(streak, weekOf(today), today, installDate ?? today).map((d) => (
             <span key={d.date} className="day">
-              <span className={`dot ${d.mark}`} aria-label={`${d.date}: ${MARK_SV[d.mark]}`}>{d.mark === 'frozen' ? <Icon name="snow" size={12} /> : d.mark === 'completed' || d.mark === 'today-done' ? <Icon name="check" size={12} /> : ''}</span>
+              <span className={`dot ${d.mark}`} aria-label={`${d.date}: ${MARK_SV[d.mark]}`}>{d.mark === 'frozen' ? <Icon name="snow" size={12} /> : d.mark === 'completed' || d.mark === 'today-done' ? <Icon name="check" size={12} /> : <span className="dot-date">{Number(d.date.slice(8))}</span>}</span>
               {weekdayShortSv(d.date)}
             </span>
           ))}
@@ -205,8 +204,8 @@ export function Home() {
         {pending && pending.length > 0 && (
           <button className="day-reward row" onClick={() => navigate({ name: 'reward' })}>
             <span className="icon-circle chest-circle" aria-hidden><Icon name={pending[0]!.kind === 'chapter' ? 'chest' : 'trophy'} size={18} /></span>
-            <span className="grow small"><strong>{pending[0]!.kind === 'chapter' ? `Kapitel ${pending[0]!.number} är klart!` : `${pending[0]!.course.titleSv} är klar!`}</strong> <span className="muted">{pending[0]!.kind === 'chapter' ? 'Öppna kistan' : 'Hämta pokalen'}</span></span>
-            <Icon name="chevron" size={16} />
+            <span className="grow small"><strong>{pending[0]!.kind === 'chapter' ? `Kapitel ${pending[0]!.number} är klart` : `${pending[0]!.course.titleSv} är klar`}</strong><br /><span className="xsmall muted">{pending[0]!.kind === 'chapter' ? 'En kista väntar på dig' : 'En pokal väntar på dig'}</span></span>
+            <span className="day-reward-go">Öppna</span>
           </button>
         )}
         <span id="day-card-title" className="xsmall muted today-kicker">Dagens pass</span>
@@ -218,6 +217,7 @@ export function Home() {
               <span className="day-part-art" aria-hidden={!p.art}>
                 {p.art
                   ? <a className="today-art" href={href({ name: 'module', id: p.art })} aria-label={`Om modulen ${p.title}`}><Art id={p.art} size={64} /></a>
+                  : p.fan ? <span className={`review-fan n${p.fan.length}`} aria-hidden>{p.fan.map((id) => <span key={id} className="review-fan-card"><WordImage senseId={id} size={40} mode="still" /></span>)}</span>
                   : <span className={`icon-circle big${p.state === 'done' ? ' done' : ''}`}><Icon name={p.state === 'wait' ? 'clock' : 'review'} size={26} /></span>}
                 {p.state === 'done' && <span className="day-part-check"><Icon name="check" size={14} /></span>}
               </span>
@@ -230,15 +230,8 @@ export function Home() {
             </div>
           ))}
         </div>
-        {text && (
-          <ul className="day-rows" aria-label="Resten av dagen">
-            <li>
-              {textOpen
-                ? <a className="day-row" data-part="text" href={href(textRoute)} aria-label={`Dagens text: ${textSub}`}><span className="day-mark open" aria-hidden><Icon name="book" size={13} /></span><span className="grow small"><strong>Dagens text</strong><br /><span className="xsmall muted">{textSub}</span></span><Icon name="chevron" size={16} /></a>
-                : <div className="day-row"><span className="day-mark done" aria-hidden><Icon name="check" size={13} /></span><span className="grow small"><strong>Dagens text</strong><br /><span className="xsmall muted">{textSub}</span></span></div>}
-            </li>
-          </ul>
-        )}
+        {/* 1.18.8 (produktägaren): Dagens text has no row here – the text belongs to the modules; its questions are
+            under Dagens repetition in the Repetition tab. */}
         {load && load.debt > 0 && reviewDone && (
           <a className="day-row day-extra" href={href({ name: 'review' })}>
             <span className="day-mark extra" aria-hidden>+</span>

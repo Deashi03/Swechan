@@ -39,7 +39,7 @@ export function TabBar({ current }: { current: Route }) {
               slideTo(current, i);
             }}
           >
-            <Icon name={t.icon} />
+            <span className="tab-ic" aria-hidden><Icon name={t.icon} /></span>
             {t.label}
           </a>
         ))}

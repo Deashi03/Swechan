@@ -8,7 +8,8 @@ import { confusedPairs, difficultItems } from '../../learning/knowledge';
 import { pendingPersonalWords } from '../../modules/savedWords';
 import { getDb } from '../../storage/db';
 import { sessionConfig } from '../../config/appConfig';
-import { navigate } from '../app/router';
+import { href, navigate } from '../app/router';
+import { ensureTextReview, getTextReview } from '../../daily/textReview';
 import { Ja } from '../components/Ja';
 import { DevReviewTools } from './DevTools';
 import { ProgressBar } from '../components/Progress';
@@ -42,11 +43,14 @@ export function ReviewHub() {
     const pairs = confusedPairs(events);
     // Kvalitetsplanen A4b: the pairs show definitions – load their full entries first.
     await getContent().ensureSenses(pairs.flatMap((p) => [p.a, p.b])).catch(() => undefined);
-    return { day, load: await reviewLoad(undefined, day), difficult: difficultItems(cards).slice(0, 12), pairs, pending: await pendingPersonalWords(), cardCount: cards.length };
+    return { day, text: await getTextReview(today), load: await reviewLoad(undefined, day), difficult: difficultItems(cards).slice(0, 12), pairs, pending: await pendingPersonalWords(), cardCount: cards.length };
   }, [today, ready]);
   useEffect(() => { if (data === null) void ensureDailySession(); }, [data]);
+  // 1.18.8: the day's text questions live here now (Hem has no Dagens text row); chosen once the word review is done.
+  const reviewFinished = !!data?.day.reviewCompletedAt || !!data?.day.noReviewMaterial;
+  useEffect(() => { if (ready && reviewFinished) void ensureTextReview(); }, [ready, reviewFinished]);
   if (!data) return <PageSkeleton />;
-  const { day, load, difficult, pairs, pending } = data;
+  const { day, load, difficult, pairs, pending, text } = data;
 
   return (
     <div className="stack">
@@ -67,6 +71,14 @@ export function ReviewHub() {
           </>
         )}
       </section>
+
+      {text && (
+        <a className="card row" href={href({ name: 'textReview' })} style={{ gap: 12, textDecoration: 'none', color: 'inherit' }} aria-label="Dagens textfrågor">
+          <span className={`icon-circle${text.completedAt ? ' done' : ''}`} aria-hidden><Icon name={text.completedAt ? 'check' : 'book'} size={18} /></span>
+          <span className="grow"><strong>Dagens textfrågor</strong><br /><span className="xsmall muted">{repo.getModule(text.moduleId)?.titleSv ?? ''} · {Object.keys(text.answers).length} av {text.questionIds.length} frågor</span></span>
+          <Icon name="chevron" size={18} />
+        </a>
+      )}
 
       {data.cardCount > 0 && (
         <section className="card stack-sm">

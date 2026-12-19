@@ -1181,3 +1181,60 @@ html.reduce-motion .word-image.photo { transition: none; }
 .input.dict-search-input:focus { border-color: var(--c-primary); box-shadow: 0 0 0 4px var(--c-primary-tint, rgba(42, 91, 215, 0.15)); }
 .input.dict-search-input::-webkit-search-cancel-button { display: none; }
 .dict-search-clear { position: absolute; right: calc(var(--sp-4) + 10px); top: 50%; transform: translateY(-50%); width: 30px; height: 30px; border-radius: 50%; border: 0; background: var(--c-surface-2); color: var(--c-text-muted); display: grid; place-items: center; cursor: pointer; }
+
+/* ===== 1.18.8: produktägarens val ur planen "ordboken, startsidan och Uraras meny" ===== */
+/* Startsidan (val 1): the words of the review as a small fan of cards, as big as the module's picture. */
+.review-fan { position: relative; display: block; width: 64px; height: 64px; flex: none; }
+.review-fan-card { position: absolute; top: 12px; left: 12px; width: 40px; height: 40px; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 0 rgba(0, 0, 0, 0.18), 0 0 0 2px var(--c-surface-2); transform-origin: 50% 90%; }
+.review-fan-card .word-image { border-radius: 10px; }
+.review-fan.n2 .review-fan-card:nth-child(1), .review-fan.n3 .review-fan-card:nth-child(1) { transform: translate(-9px, 2px) rotate(-12deg); }
+.review-fan.n2 .review-fan-card:nth-child(2) { transform: translate(9px, -1px) rotate(9deg); }
+.review-fan.n3 .review-fan-card:nth-child(2) { transform: translateY(-4px); z-index: 1; }
+.review-fan.n3 .review-fan-card:nth-child(3) { transform: translate(10px, 2px) rotate(12deg); z-index: 2; }
+.day-part.done .review-fan { opacity: 0.7; }
+/* Förbättring 2: the week shows the date in each day that is not done. */
+.dot-date { font-size: 11px; font-weight: 700; line-height: 1; }
+.dot.today .dot-date { color: var(--c-primary); font-weight: 800; }
+/* Förbättring 3: the chest row is calm – no gold frame around the whole width, a small Öppna instead. */
+.day-reward { border: 0; background: var(--c-surface-2); padding: 8px 10px 8px 8px; }
+.day-reward .chest-circle { background: var(--c-accent-soft, #fff4cc); color: var(--c-accent-ink, #8a6400); }
+.day-reward-go { flex: none; padding: 6px 12px; border-radius: 999px; background: var(--c-accent, #ffd54a); color: #3a2c00; font-weight: 800; font-size: var(--fs-xs); }
+/* Förbättring 4: furigana that is wider than its kanji hangs over it instead of pushing the kanji apart. */
+ruby { ruby-align: center; }
+rt { letter-spacing: -0.03em; }
+/* Förbättring 7: a name under a circle wraps in a narrow column instead of being cut by the edge. */
+.path-panel.compact .path-label.below { max-width: min(180px, 44vw); white-space: normal; }
+.path-label.below strong { text-wrap: balance; }
+/* Förbättring 9: the three path buttons in Kurser are low – the name and a thin bar; the number is in the stig. */
+.stig-bar .system-bars.three .system-bar { padding: 6px 9px 7px; gap: 4px; }
+.stig-bar .system-bars.three .system-bar > .xsmall { display: none; }
+.stig-bar .system-bar .progress { height: 4px; }
+/* Förbättring 10: the chosen tab has a soft pill behind its icon. */
+.tabbar a .tab-ic { display: grid; place-items: center; width: 52px; height: 28px; border-radius: 999px; transition: background-color var(--t-fast) var(--ease-out); }
+.tabbar a[aria-current='page'] .tab-ic { background: var(--c-primary-tint); }
+/* Uraras sida (val 9). */
+.urara-hero { display: grid; justify-items: center; gap: 8px; text-align: center; }
+.urara-page .urara-profile-pic { width: 132px; height: 132px; }
+.urara-hero .urara-says { text-align: left; max-width: 360px; }
+.urara-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.urara-stat { display: grid; justify-items: center; gap: 2px; padding: 10px 4px; border-radius: 14px; background: var(--c-surface); border: 1px solid var(--c-border); text-decoration: none; color: inherit; }
+.urara-stat strong { font-size: var(--fs-lg); line-height: 1.1; }
+.urara-stat.streak strong { color: var(--c-streak); }
+.urara-stat.words strong { color: var(--c-primary); }
+.urara-stat.chapter strong { color: var(--c-success); }
+.urara-page .backup-row { width: 100%; border: 0; background: none; font: inherit; color: inherit; cursor: pointer; }
+.backup-due { width: 10px; height: 10px; border-radius: 50%; background: var(--c-accent, #ffd54a); flex: none; }
+/* Ordboken (val 6): four tools and Mina listor. */
+.dict-tools { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.dict-tool { display: grid; gap: 4px; align-content: start; padding: 12px; border-radius: 16px; background: var(--c-surface); border: 1px solid var(--c-border); text-decoration: none; color: inherit; transition: transform 120ms ease-out; }
+.dict-tool:active { transform: scale(0.97); }
+.dict-tool .icon-circle { margin-bottom: 4px; font-weight: 800; font-size: 14px; }
+.dict-tool strong { font-size: var(--fs-md, 1rem); }
+.dict-lists .list-item { gap: 12px; }
+.dict-head-btn .dict-head-label { font-weight: 700; }
+.tool-result { display: grid; gap: 10px; }
+.gender-big { display: flex; align-items: baseline; gap: 10px; font-size: 2rem; font-weight: 800; }
+.gender-big .gender-word { color: var(--c-primary); }
+.compare-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; align-items: start; }
+.compare-col { display: grid; gap: 6px; min-width: 0; }
+.compare-pick { display: grid; gap: 6px; }
