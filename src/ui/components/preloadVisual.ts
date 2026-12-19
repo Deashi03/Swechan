@@ -4,6 +4,7 @@
  * the picture options of the next exercise) while the current card is shown.
  */
 import { imageFor, photoUrl, sceneUrl } from '../../content/images';
+import { idle } from '../../lib/idle';
 
 type RenderModule = typeof import('../wordArt/render');
 let rendererPromise: Promise<RenderModule> | null = null;
@@ -20,30 +21,64 @@ export function loadRenderer(motif: string): Promise<void> {
 
 const started = new Set<string>();
 
-/** Start loading everything needed to show the visual of `senseId`. Safe to call repeatedly. */
-export function preloadVisual(senseId: string | null | undefined): void {
-  if (!senseId || started.has(senseId)) return;
-  started.add(senseId);
+/** Everything needed to show the visual of `senseId`, as one promise (never rejects). */
+function load(senseId: string): Promise<unknown> {
   const img = imageFor(senseId);
-  if (!img) return;
+  if (!img) return Promise.resolve();
   const fail = () => { started.delete(senseId); };
-  if (img.kind === 'illustration') loadRenderer(img.motif).catch(fail);
-  else if (img.kind === 'animation') {
-    fetch(sceneUrl(img.file)).catch(fail);
-    import('./AnimatedWordVisual').catch(fail);
-    if (img.fallbackMotif) loadRenderer(img.fallbackMotif).catch(() => undefined);
-  } else if (img.kind === 'face') {
-    import('./AnimatedFace').catch(fail);
-    if (img.fallbackMotif) loadRenderer(img.fallbackMotif).catch(() => undefined);
-  } else if (img.kind === 'photo') {
+  if (img.kind === 'illustration') return loadRenderer(img.motif).catch(fail);
+  if (img.kind === 'animation') {
+    return Promise.all([
+      fetch(sceneUrl(img.file)).catch(fail),
+      import('./AnimatedWordVisual').catch(fail),
+      img.fallbackMotif ? loadRenderer(img.fallbackMotif).catch(() => undefined) : null,
+    ]);
+  }
+  if (img.kind === 'face') {
+    return Promise.all([import('./AnimatedFace').catch(fail), img.fallbackMotif ? loadRenderer(img.fallbackMotif).catch(() => undefined) : null]);
+  }
+  if (img.kind === 'photo') {
     const el = new Image();
     el.decoding = 'async';
     el.src = photoUrl(img.file);
   }
+  return Promise.resolve();
+}
+
+/** Start loading everything needed to show the visual of `senseId`. Safe to call repeatedly. */
+export function preloadVisual(senseId: string | null | undefined): void {
+  if (!senseId || started.has(senseId)) return;
+  started.add(senseId);
+  void load(senseId);
 }
 
 export function preloadVisuals(senseIds: Iterable<string | null | undefined>): void {
   for (const id of senseIds) preloadVisual(id);
+}
+
+/**
+ * 1.19.x (prestanda i modulerna): the visuals of a whole session or module, one at a time and each in a quiet
+ * moment. Loaded all at once, the parts with the drawings arrived together and were run in the middle of the
+ * first cards (40–70 ms each on a slow phone), which was felt as a stop right after a tap. The card on the
+ * screen and the next one are still loaded at once with `preloadVisuals`.
+ */
+const waiting: string[] = [];
+let pumping = false;
+export function preloadVisualsIdle(senseIds: Iterable<string | null | undefined>): void {
+  for (const id of senseIds) if (id && !started.has(id) && !waiting.includes(id)) waiting.push(id);
+  if (pumping) return;
+  pumping = true;
+  void (async () => {
+    try {
+      while (waiting.length) {
+        await idle(1500);
+        const id = waiting.shift()!;
+        if (started.has(id)) continue;
+        started.add(id);
+        await load(id);
+      }
+    } finally { pumping = false; }
+  })();
 }
 
 /** Every sense an exercise may show a picture for: the target and the options. */
@@ -53,4 +88,4 @@ export function exerciseSenseIds(ex: { senseId: string; options?: { senseId: str
 }
 
 /** For tests. */
-export function resetPreloadForTests(): void { started.clear(); }
+export function resetPreloadForTests(): void { started.clear(); waiting.length = 0; }

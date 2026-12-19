@@ -1,5 +1,6 @@
+import { liveQuery } from 'dexie';
 import { useLiveQuery } from 'dexie-react-hooks';
-import { useEffect, useState } from 'react';
+import { useEffect, useState, useSyncExternalStore } from 'react';
 import { getMeta } from '../../storage/db';
 import { DEFAULT_SETTINGS, getSettings } from '../../storage/settings';
 import type { Settings, StreakState } from '../../storage/types';
@@ -33,10 +34,36 @@ export async function primeStart(): Promise<void> {
   primedOnboarded = o ?? false;
 }
 export const startOnboarded = (): boolean | undefined => primedOnboarded;
+/**
+ * 1.19.x (prestanda i modulerna): the settings are read by one live query for the whole app, shared by every
+ * component that uses them. Until now each component had a query of its own: a word card with a table of forms
+ * and a few speaker buttons opened a dozen database reads when it appeared, and every one of them drew its
+ * component a second time when it answered. The query runs while at least one component listens.
+ */
+const settingsListeners = new Set<() => void>();
+let settingsQuery: { unsubscribe: () => void } | null = null;
+const sameSettings = (a: Settings, b: Settings) => {
+  const ka = Object.keys(a) as (keyof Settings)[];
+  return ka.length === Object.keys(b).length && ka.every((k) => a[k] === b[k]);
+};
+function subscribeSettings(l: () => void): () => void {
+  settingsListeners.add(l);
+  settingsQuery ??= liveQuery(() => getSettings()).subscribe({
+    next: (s) => {
+      if (sameSettings(s, lastSettings)) return;
+      lastSettings = s;
+      settingsListeners.forEach((f) => f());
+    },
+    error: () => undefined,
+  });
+  return () => {
+    settingsListeners.delete(l);
+    if (!settingsListeners.size) { settingsQuery?.unsubscribe(); settingsQuery = null; }
+  };
+}
+const settingsNow = () => lastSettings;
 export function useSettings(): Settings {
-  const s = useLiveQuery(() => getSettings(), [], lastSettings);
-  lastSettings = s;
-  return s;
+  return useSyncExternalStore(subscribeSettings, settingsNow);
 }
 
 export function useStreak(): StreakState | undefined {

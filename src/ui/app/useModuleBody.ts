@@ -1,4 +1,4 @@
-import { preloadVisuals } from '../components/preloadVisual';
+import { preloadVisualsIdle } from '../components/preloadVisual';
 import { useEffect, useState } from 'react';
 import { markModuleOffline } from '../../content/offlineModules';
 import { getContent } from '../../content/repository';
@@ -38,5 +38,5 @@ export function prefetchModuleVisuals(moduleId: string): void {
   const m = getContent().getModule(moduleId);
   if (!m) return;
   // Kvalitetsplanen A3: every word's visual (illustrations too, not only animations).
-  preloadVisuals(m.words.map((w) => w.senseId));
+  preloadVisualsIdle(m.words.map((w) => w.senseId));
 }

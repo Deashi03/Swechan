@@ -1,6 +1,7 @@
-import { useEffect, useRef, useState } from 'react';
+import { useRef } from 'react';
 import { getSpeech } from '../../audio/speech';
 import { useSettings } from '../app/hooks';
+import { useSpeechReady } from '../session/useSpeechReady';
 import { toast } from './Toast';
 import { Icon } from './Icon';
 
@@ -20,10 +21,9 @@ export function useSlowPress(play: (rate: number) => void, rate: number) {
 
 /** Pronunciation button – only rendered if a Swedish voice is available (no fake functionality). */
 export function SpeakButton({ text, label = 'Lyssna' }: { text: string; label?: string }) {
-  const [ok, setOk] = useState(false);
+  const ok = useSpeechReady();
   const settings = useSettings();
   const press = useSlowPress((rate) => getSpeech().speak(text, { rate }), settings.ttsRate);
-  useEffect(() => { let alive = true; getSpeech().isAvailable().then((v) => alive && setOk(v)); return () => { alive = false; }; }, []);
   if (!ok) return null;
   return (
     <button className="icon-btn" {...press} aria-label={`${label}: ${text} (håll inne för långsamt)`}>
