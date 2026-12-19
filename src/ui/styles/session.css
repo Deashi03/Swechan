@@ -322,3 +322,29 @@ html.reduce-motion .options .option:not(.wrong) { animation: none; }
 .infl-noun[data-stack] .infl-rowhead { display: flex; gap: 6px; align-items: baseline; margin-top: 4px; }
 .infl-noun[data-stack] .infl-cell { padding: 8px; }
 .infl-line[data-stack] { grid-template-columns: minmax(0, 1fr) !important; }
+
+/* 1.18.11 (produktägaren: belöningsskärmen täcker inte hela skärmen): the summary is the whole screen on every
+   iPhone – from under the status bar to under the home indicator – with the content spread over the height and
+   kept clear of both by the safe areas. A short screen (iPhone SE) scrolls instead of cutting anything. */
+.summary {
+  position: fixed; inset: 0; z-index: 30; margin: 0; background: var(--c-bg);
+  justify-content: space-evenly; overflow-x: hidden; overflow-y: auto; overscroll-behavior: contain;
+  padding: calc(env(safe-area-inset-top) + var(--sp-4)) var(--sp-4) calc(env(safe-area-inset-bottom) + var(--sp-4));
+}
+.summary > .btn.block, .summary-tiles { flex: none; }
+
+/* 1.18.11 (produktägaren: i skrivövningen syns inte vad man skriver): with the keyboard up the written exercise is
+   compact, as in the Japanese app – the picture and the listen button small, the Japanese instruction line and the
+   word class away – so the question, the field and å ä ö fit above the keyboard. */
+.frame { top: 0; bottom: auto; height: 100dvh; will-change: transform; }
+.frame.kb .frame-combo { display: none; }
+.frame.kb .frame-body { padding-top: var(--sp-1); }
+.frame.kb .exercise { gap: var(--sp-2); }
+.frame.kb .ex-instruction-ja, .frame.kb .ex-wordclass { display: none; }
+.frame.kb .ex-subprompt { font-size: var(--fs-xs); }
+.frame.kb .ex-instruction-sv { font-size: var(--fs-md); margin: 0; }
+.frame.kb .picture-prompt .word-image { width: 64px !important; height: 64px !important; }
+.frame.kb .picture-prompt :is(svg, img) { width: 100%; height: 100%; }
+.frame.kb .listen-btn { width: 72px; height: 72px; padding: 0; }
+.frame.kb .listen-btn > span { display: none; }
+.frame.kb .picture-prompt + .prompt-ja { line-height: 1.6; }

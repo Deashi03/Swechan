@@ -533,9 +533,6 @@ export function prepareHarp() {
   setTimeout(() => idle(() => next(0)), 400)
 }
 
-function vibrate(pattern: number | number[]) {
-  if (getSnap().settings.haptics) navigator.vibrate?.(pattern)
-}
 
 /** Klockton: grundton med ostämda övertoner och lång efterklang. */
 function bell(freq: number, start: number, dur = 0.9, gain = 0.12) {
@@ -627,7 +624,6 @@ export const fx = {
       sparkle(deg(root + 12), top + 0.05, 5, 0.06)
       noise(top - 0.05, 0.4, { from: 2500, to: 8000, gain: 0.03 })
     }
-    vibrate(fifth ? [15, 40, 25] : 15)
   },
   /** Fel svar – mjuk, dov och kort, så att det inte känns som ett straff. */
   wrong() {
@@ -635,7 +631,6 @@ export const fx = {
     tone(233, 0, 0.2, { type: 'triangle', gain: 0.32, slideTo: 196 })
     tone(155, 0.13, 0.34, { type: 'triangle', gain: 0.3, slideTo: 123 })
     noise(0, 0.07, { from: 300, gain: 0.12, type: 'lowpass' })
-    vibrate([40, 60, 40])
   },
   /** 1.18 (L6): a wrong typed answer, letter by letter: a marimba note for every right letter in a rising run, a
    *  muted note for a wrong one, then a soft low note. Long answers get a faster run (see letters.ts). */
@@ -650,13 +645,11 @@ export const fx = {
     })
     const end = marks.length * step + 0.05
     tone(185, end, 0.22, { type: 'triangle', gain: 0.22, slideTo: 150 })
-    vibrate([30, 40, 30])
   },
   /** 1.18 (L8): a wrong drag – a soft thud at 150 Hz, 60 ms. Not the wrong-answer melody. */
   nudge() {
     syncLog.sound()
     tone(150, 0, 0.06, { type: 'sine', gain: 0.32, slideTo: 130 })
-    vibrate(10)
   },
   /** 1.18 (L7): a wooden click at 800 Hz, a step higher for each box (`i`). */
   click(i = 0) {
@@ -669,7 +662,6 @@ export const fx = {
     noise(0, 0.015, { from: 3000, gain: 0.07 })
     mallet(note(7), 0.03, 0.12, 0.16)
     mallet(note(14), 0.09, 0.2, 0.16)
-    vibrate(8)
   },
   unsave() {
     syncLog.sound()
@@ -691,7 +683,6 @@ export const fx = {
     tone(140, 0, 0.25, { type: 'sawtooth', gain: 0.025, slideTo: 95 })
     ;[0, 2, 4, 7, 9, 12].forEach((d, i) => mallet(note(d + 12), 0.45 + i * 0.07, 0.4, 0.12))
     sparkle(note(31), 0.9, 4, 0.04)
-    vibrate([12, 420, 10])
   },
   /** 1.18 (L5): the trophy – three bells G, C, E rising over 0.8 s with a bass under the last. */
   trophy() {
@@ -702,7 +693,6 @@ export const fx = {
     bell(note(16), 0.6, 1.6, 0.13); mallet(note(16), 0.6, 0.9, 0.2)
     bass(note(-12), 0.6, 1.2, 0.22)
     sparkle(note(28), 0.75, 5, 0.05)
-    vibrate([15, 285, 15, 285, 30])
   },
   /** 1.18 (L9): the day's greeting – three pentatonic notes in a second, rising in the morning, falling and lower at night. */
   greeting(evening = false) {
@@ -716,7 +706,6 @@ export const fx = {
     const f = deg(i + 2)
     tone(f, 0, 0.14, { gain: 0.26, slideTo: f * 1.5, attack: 0.003 })
     mallet(f * 1.5, 0.06, 0.3, 0.16)
-    vibrate(8)
   },
   /** Knapptryck. */
   tap() {
@@ -770,7 +759,6 @@ export const fx = {
     sparkle(note(36), t + 0.9, 5, 0.035)
     // Efterklang: harpan faller mjukt tillbaka.
     ;[24, 19, 16, 12, 7, 4, 0].forEach((semi, i) => harp(note(semi), t + 1.1 + i * 0.11, 0.09))
-    vibrate([20, 560, 20, 560, 20, 560, 30, 560, 80])
   },
 }
 
@@ -1015,7 +1003,6 @@ function hopSound(o = 0) {
     if (i === 2) bell(note(semi + 12), o + HOP.land + 0.05 + i * 0.075, 1.1, 0.07)
   })
   sparkle(note(28), o + HOP.land + 0.3, 4, 0.045)
-  vibrate([10, Math.round(o + HOP.land * 1000) - 10, 22])
 }
 
 /** Spelar hoppets ljud och returnerar hur många millisekunder bilden ska vänta för att gå i takt. */

@@ -44,6 +44,9 @@ type ViewProps<E> = { ex: E; onDone: (r: ExerciseResult) => void; onUndo: () => 
  * Ångra (1.1, japanska appen): an answer is only saved when Fortsätt is pressed, so undoing it shows the
  * same question again from the start and puts the combo back. Nothing in the schedule has changed yet.
  */
+/** 1.18.11: the words that may stand in front of a written answer. */
+const TYPED_PREFIXES = ['att', 'en', 'ett'];
+
 export function ExerciseView({ exercise, onDone }: Props) {
   const [round, setRound] = useState(0);
   const tallyAtStart = useRef(getTally());
@@ -297,7 +300,9 @@ function TypedView({ ex, onDone, onUndo, tallyAtStart }: ViewProps<TypedExercise
   const submit = (answer = value) => {
     if (state !== 'answering' || !answer.trim()) return;
     if (answer !== value) setValue(answer);
-    const r = checkTypedAnswer(answer, [...ex.accepted, ...getAcceptedAnswers(key)], ex.otherForms, ex.optionalPrefixes);
+    // 1.18.11 (produktägaren: en eller ett ska inte bestraffas): att, en or ett in front is never an error, in every
+    // written exercise (until now only in Stava).
+    const r = checkTypedAnswer(answer, [...ex.accepted, ...getAcceptedAnswers(key)], ex.otherForms, ex.optionalPrefixes ?? TYPED_PREFIXES);
     if (r.correct) { setAttempts((a) => a + 1); end('correct'); emit({ type: 'answer_correct', senseId: ex.senseId, firstTry: !wrongOnce }); return; }
     setNear(r.nearMiss);
     wrongAnswers.current.push(answer.trim());
