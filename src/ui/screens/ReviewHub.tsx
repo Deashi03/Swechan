@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react';
 import { useToday } from '../app/hooks';
 import { getContent } from '../../content/repository';
 import { ensureDailySession, reviewLoad } from '../../daily/dailySession';
-import { confusedPairs, difficultItems } from '../../learning/knowledge';
+import { confusedPairs } from '../../learning/knowledge';
 import { pendingPersonalWords } from '../../modules/savedWords';
 import { getDb } from '../../storage/db';
 import { sessionConfig } from '../../config/appConfig';
@@ -21,7 +21,6 @@ import { isBonusDue } from '../../rewards/bonus';
 import { getMeta } from '../../storage/db';
 import { useTabVisit } from '../app/tabActive';
 
-const SKILL_SV: Record<string, string> = { text: 'betydelse', listen: 'hörförståelse', write: 'stavning', inflect: 'böjning' };
 
 export function ReviewHub() {
   const repo = getContent();
@@ -43,18 +42,23 @@ export function ReviewHub() {
     const pairs = confusedPairs(events);
     // Kvalitetsplanen A4b: the pairs show definitions – load their full entries first.
     await getContent().ensureSenses(pairs.flatMap((p) => [p.a, p.b])).catch(() => undefined);
-    return { day, text: await getTextReview(today), load: await reviewLoad(undefined, day), difficult: difficultItems(cards).slice(0, 12), pairs, pending: await pendingPersonalWords(), cardCount: cards.length };
+    return { day, text: await getTextReview(today), load: await reviewLoad(undefined, day), pairs, pending: await pendingPersonalWords(), cardCount: cards.length };
   }, [today, ready]);
   useEffect(() => { if (data === null) void ensureDailySession(); }, [data]);
   // 1.18.8: the day's text questions live here now (Hem has no Dagens text row); chosen once the word review is done.
   const reviewFinished = !!data?.day.reviewCompletedAt || !!data?.day.noReviewMaterial;
   useEffect(() => { if (ready && reviewFinished) void ensureTextReview(); }, [ready, reviewFinished]);
   if (!data) return <PageSkeleton />;
-  const { day, load, difficult, pairs, pending, text } = data;
+  const { day, load, pairs, pending, text } = data;
 
   return (
     <div className="stack">
-      <h1>Repetition</h1>
+      {/* 1.18.9 (produktägaren: Uraras ansikte ska finnas kvar på repetitionssidan): Urara beside the title, thinking
+          each time the tab is opened. When there is nothing to review she is in the card instead. */}
+      <div className="row review-head">
+        <h1 className="grow" style={{ margin: 0 }}>Repetition</h1>
+        {!data.day.noReviewMaterial && <Avatar key={tab.visit} name="urara-tanker" size={64} play={tab.active} label="Urara tänker" />}
+      </div>
       <section className="card tint-review stack-sm">
         <strong>Dagens repetition</strong>
         {day.noReviewMaterial ? (
@@ -117,27 +121,7 @@ export function ReviewHub() {
         </section>
       )}
 
-      <section>
-        <div className="section-title">Svåra ord</div>
-        {difficult.length === 0 ? <p className="small muted">Inga svåra ord just nu. Ord som du ofta svarar fel på visas här, med det du missade senast: betydelse, hörförståelse, stavning eller böjning.</p> : (
-          <ul className="list card" style={{ padding: '0 16px' }}>
-            {difficult.map((d) => {
-              const ref = repo.getLex(d.senseId);
-              if (!ref) return null;
-              return (
-                <li key={d.senseId}>
-                  <button className="list-item" onClick={() => dict.open({ senseId: d.senseId })}>
-                    <span className="grow"><strong lang="sv">{ref.entry.lemma}</strong> <Ja text={ref.sense.ja} className="small ja-gloss" /></span>
-                    {d.skill && <span className="badge">{SKILL_SV[d.skill]}</span>}
-                    <span className="xsmall muted">glömt {d.failures} av {d.total}</span>
-                  </button>
-                </li>
-              );
-            })}
-          </ul>
-        )}
-        {difficult.length > 0 && <p className="xsmall faint">Svåra ord kommer tillbaka inom tre dagar tills du har klarat dem tre gånger i rad, och du ser ordkortet igen innan omprovet.</p>}
-      </section>
+      {/* 1.18.9 (produktägaren): the list of difficult words is gone from here; they still come back sooner. */}
 
       {pairs.length > 0 && (
         <section className="stack-sm">

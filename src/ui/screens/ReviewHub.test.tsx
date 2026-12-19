@@ -18,14 +18,14 @@ describe('Repetition (1.3.2)', () => {
     window.addEventListener('error', onError);
     render(<DictionarySheetProvider><ReviewHub /></DictionarySheetProvider>);
     await wait(800);
-    expect(await screen.findByText('Svåra ord', {}, { timeout: 8000 })).toBeTruthy();
+    expect(await screen.findByRole('heading', { name: 'Repetition' }, { timeout: 8000 })).toBeTruthy();
     await act(async () => { await simulateStudyHistory({ days: 6, seed: 2 }); });
     await wait(800);
     await act(async () => { await getDb().dailySessions.clear(); });
     await wait(800);
     window.removeEventListener('error', onError);
     expect(errors.filter((e) => /ReadOnlyError|Readwrite transaction/.test(e))).toEqual([]);
-    expect(await screen.findByText('Svåra ord', {}, { timeout: 8000 })).toBeTruthy();
+    expect(await screen.findByRole('heading', { name: 'Repetition' }, { timeout: 8000 })).toBeTruthy();
     expect(await getDb().dailySessions.count()).toBe(1);
   }, 30_000);
 
