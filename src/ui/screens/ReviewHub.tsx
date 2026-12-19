@@ -18,12 +18,15 @@ import { Icon } from '../components/Icon';
 import { Avatar } from '../avatar/Avatar';
 import { isBonusDue } from '../../rewards/bonus';
 import { getMeta } from '../../storage/db';
+import { useTabVisit } from '../app/tabActive';
 
 const SKILL_SV: Record<string, string> = { text: 'betydelse', listen: 'hörförståelse', write: 'stavning', inflect: 'böjning' };
 
 export function ReviewHub() {
   const repo = getContent();
   const dict = useDictionarySheet();
+  // 1.18.8: Urara's idea plays each time the tab is opened (the warm tab had played it while hidden).
+  const tab = useTabVisit();
   // 1.3.2: the day's session is created outside the live query (writes are not allowed inside one, and
   // creating it there gave a white screen after "Simulera studier"); the query only reads.
   const today = useToday();
@@ -52,7 +55,7 @@ export function ReviewHub() {
         <strong>Dagens repetition</strong>
         {day.noReviewMaterial ? (
           <div className="empty-state" style={{ padding: 0 }}>
-            <Avatar name="urara-tanker" size={96} label="Urara tänker" />
+            <Avatar key={tab.visit} name="urara-tanker" size={96} play={tab.active} label="Urara tänker" />
             <p className="small muted" style={{ margin: 0 }}>Inga ord att repetera ännu. Orden från dagens modul kommer hit i morgon.</p>
             <button className="btn secondary small" onClick={() => navigate({ name: 'home' })}>Till dagens modul</button>
           </div>

@@ -19,7 +19,7 @@ import { startSelecting, toggleSelected, useSelection } from '../dictionary/sele
 import { getWordPractice } from '../../modules/wordPractice';
 import { wordOfTheDay } from '../../daily/wordOfTheDay';
 import { useSettings, useToday } from '../app/hooks';
-import { useTabActive } from '../app/tabActive';
+import { useTabActive, useTabVisit } from '../app/tabActive';
 import { allWordImages, imageFor } from '../../content/images';
 import { WordImage } from '../components/WordImage';
 import { getSpeech } from '../../audio/speech';
@@ -144,9 +144,10 @@ function Discover() {
 
 function UraraTip() {
   const [i] = useState(() => Math.floor(Math.random() * TIPS.length));
+  const tab = useTabVisit();
   return (
     <div className="row dict-tip">
-      <Avatar name="urara-tanker" size={56} label="Urara" />
+      <Avatar key={tab.visit} name="urara-tanker" size={56} play={tab.active} label="Urara" />
       <p className="dict-tip-bubble small">{TIPS[i]}</p>
     </div>
   );

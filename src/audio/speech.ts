@@ -42,6 +42,10 @@ export const isAppleMobile = () =>
 
 /** 1.18 (B5): how long an utterance may take to start before it is tried again. */
 export const START_WATCH_MS = 1200;
+/** 1.18.8: a second tap on the same text within this time does not restart the reading. */
+export const REPEAT_TAP_MS = 400;
+/** 1.18.8: the longest wait for a stop to settle before the next reading starts. */
+const SETTLE_MAX_MS = 300;
 /** Browsers that fire `onstart` (all real ones). The test stubs without it are left alone. */
 const canWatch = (u: object) => 'onstart' in u;
 /** The screen, for the log. */
@@ -122,17 +126,39 @@ class BrowserSpeech implements SpeechService {
     this.speakAll([text], { ...opts, gapMs: 0 });
   }
 
+  /** 1.18.8: every timer of the current reading, cleared when a new reading takes over (no stale callbacks). */
+  private timers = new Set<ReturnType<typeof setTimeout>>();
+  /** 1.18.8: a stop has been asked for and has not settled yet: later taps wait in the same slot. */
+  private settling = false;
+  /** 1.18.8: the last request, to recognise a second tap on the same button right after the first. */
+  private last: { key: string; at: number } | null = null;
+
+  private later(fn: () => void, ms: number) {
+    const t = setTimeout(() => { this.timers.delete(t); fn(); }, ms);
+    this.timers.add(t);
+    return t;
+  }
+  private clearTimers() { for (const t of this.timers) clearTimeout(t); this.timers.clear(); }
+
   speakAll(texts: string[], opts: SpeakOptions & { gapMs?: number; onItem?: (i: number) => void } = {}) {
     const queue = texts.filter((t) => t && t.trim());
+    const rate = opts.rate ?? 0.9;
+    // 1.18.8 (resilience): a second tap on the same text within REPEAT_TAP_MS is the same wish – the reading that
+    // has just begun goes on instead of being cut and restarted (which on iPhone could drop or garble it).
+    const key = `${rate}|${opts.raw ? 1 : 0}|${queue.join('\n')}`;
+    const t0 = Date.now();
+    if (this.last && this.last.key === key && t0 - this.last.at < REPEAT_TAP_MS && (this.current || this.settling)) return;
+    this.last = { key, at: t0 };
     const run = ++this.run;
+    this.clearTimers();
     if (!this.voice) this.pick();
-    if ((!this.voice && !this.langOnly) || !queue.length) { opts.onEnd?.(); return; }
+    if ((!this.voice && !this.langOnly) || !queue.length) { this.settling = false; opts.onEnd?.(); return; }
     const synth = window.speechSynthesis;
     // 1.18 (del 1, B5): Safari on iPhone can drop an utterance that is spoken right after cancel(). When something
-    // was playing (the learner tapped on before the reading ended), wait until the stop has settled, at most 250 ms.
-    const busy = synth.speaking || synth.pending;
-    if (busy) synth.cancel();
-    const rate = opts.rate ?? 0.9;
+    // was playing (the learner tapped on before the reading ended), wait until the stop has settled.
+    // 1.18.8: one cancel per settle – taps during the wait only replace what is read once it has settled.
+    const busy = this.settling || synth.speaking || synth.pending;
+    if (busy && !this.settling) { this.current = null; synth.cancel(); }
     const next = (i: number) => {
       if (run !== this.run) return;
       if (i >= queue.length) { this.current = null; opts.onEnd?.(); return; }
@@ -142,11 +168,11 @@ class BrowserSpeech implements SpeechService {
       let guard: ReturnType<typeof setTimeout> | undefined;
       let watch: ReturnType<typeof setTimeout> | undefined;
       const after = () => {
-        if (done) return;
+        if (done || run !== this.run) return;
         done = true;
         clearTimeout(guard);
         clearTimeout(watch);
-        if (i + 1 < queue.length) setTimeout(() => next(i + 1), opts.gapMs ?? 1500);
+        if (i + 1 < queue.length) this.later(() => next(i + 1), opts.gapMs ?? 1500);
         else next(i + 1);
       };
       const say = (attempt: number) => {
@@ -162,7 +188,7 @@ class BrowserSpeech implements SpeechService {
           if (run === this.run || (why !== 'interrupted' && why !== 'canceled')) audioLog.add(`uppläsning fel: ${why} (${where()})`);
           if (this.current === u) after();
         };
-        u.onstart = () => { started = true; this.started++; if (this.current === u) opts.onItem?.(i); };
+        u.onstart = () => { if (this.current !== u) return; started = true; this.started++; opts.onItem?.(i); };
         this.current = u;
         this.spoken++;
         if (synth.paused) synth.resume();
@@ -170,31 +196,42 @@ class BrowserSpeech implements SpeechService {
         if (!watchable) opts.onItem?.(i);
         // 1.18 (B5): an utterance that never starts is tried once more, and every one that is lost is logged.
         clearTimeout(watch);
-        if (watchable) watch = setTimeout(() => {
+        if (watchable) watch = this.later(() => {
           if (started || done || run !== this.run) return;
+          // 1.18.8: the voice is talking although onstart never came: it is heard, so it is not cut and said again
+          // (that gave the doubled, confused reading after quick taps).
+          if (synth.speaking && !synth.pending) { started = true; return; }
           if (attempt === 0) {
             audioLog.add(`uppläsningen startade inte, försöker igen (${where()})`);
             this.retried++;
             if (synth.speaking || synth.pending) synth.cancel();
-            setTimeout(() => { if (run === this.run && !done) say(1); }, 120);
+            this.later(() => { if (run === this.run && !done) say(1); }, 120);
           } else { audioLog.add(`uppläsningen uteblev (${where()})`); this.lost++; }
         }, START_WATCH_MS);
       };
-      guard = setTimeout(after, guardMs(text, rate) + START_WATCH_MS);
+      guard = this.later(after, guardMs(text, rate) + START_WATCH_MS);
       say(0);
     };
     if (!busy) { next(0); return; }
-    const t0 = Date.now();
+    this.settling = true;
+    const settle = Date.now();
     const wait = () => {
       if (run !== this.run) return;
-      if ((!synth.speaking && !synth.pending) || Date.now() - t0 >= 250) next(0);
-      else setTimeout(wait, 25);
+      const quiet = !synth.speaking && !synth.pending;
+      if (quiet || Date.now() - settle >= SETTLE_MAX_MS) {
+        // A short breath after the stop on iPhone, where speak() right after the queue empties can be swallowed.
+        const go = () => { if (run !== this.run) return; this.settling = false; next(0); };
+        if (quiet && isAppleMobile()) this.later(go, 30); else go();
+      } else this.later(wait, 25);
     };
-    setTimeout(wait, 40);
+    this.later(wait, 40);
   }
 
   stop() {
     this.run++;
+    this.clearTimers();
+    this.settling = false;
+    this.last = null;
     this.current = null;
     if (typeof window !== 'undefined' && 'speechSynthesis' in window) window.speechSynthesis.cancel();
   }

@@ -80,8 +80,23 @@ export async function ensureDailySession(at: Date = clockNow()): Promise<DailySe
   const today = await todayStudyDate(at);
   await loadStreak(today);
   const existing = await db.dailySessions.get(today);
-  if (existing) return existing;
+  if (existing && !existing.noReviewMaterial) return existing;
   const settings = await getSettings();
+  // 1.18.8: a day that began without words to review gets its review as soon as words fall due the same day
+  // (the developer clock moved, a simulated history, a backup restored). Before, the card said "Inga ord än"
+  // all day while the words waited under "förfallna ord".
+  if (existing) {
+    const again = await planReview(at, today, settings.dailyReviewCount);
+    if (again.cardIds.length === 0) return existing;
+    return db.transaction('rw', db.dailySessions, async () => {
+      const cur = await db.dailySessions.get(today);
+      if (!cur || !cur.noReviewMaterial) return cur ?? existing;
+      const { reviewCompletedAt: _done, ...rest } = cur;
+      const up: DailySessionRecord = { ...rest, reviewTarget: again.cardIds.length, reviewPlan: again.cardIds, reviewIndex: 0, noReviewMaterial: false, retryPlan: [], retryIndex: 0 };
+      await db.dailySessions.put(up);
+      return up;
+    });
+  }
   // 1.18 (Q3): the first day back after a vacation spreads the words that fell due over a week.
   await spreadAfterVacation(today, at.getTime());
   const sel = await planReview(at, today, settings.dailyReviewCount);

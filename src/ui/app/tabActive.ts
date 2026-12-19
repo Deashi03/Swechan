@@ -3,11 +3,22 @@
  * another page shows, so a tab switch starts its slide at once and each tab stays where you left it.
  * A component that listens to the window or scrolls it asks `useTabActive()` first: a hidden tab does neither.
  */
-import { createContext, useContext } from 'react';
+import { createContext, useContext, useEffect, useState } from 'react';
 import type { Route } from './router';
 
 export const TabActiveContext = createContext(true);
 export const useTabActive = (): boolean => useContext(TabActiveContext);
+/**
+ * 1.18.8: a number that grows each time the tab is shown again. A warm tab stays mounted, so an avatar that
+ * plays once on mount had played while the tab was hidden and showed only its last picture: key the avatar
+ * on this (and play it only while active) so it plays every time the tab is opened.
+ */
+export function useTabVisit(): { active: boolean; visit: number } {
+  const active = useTabActive();
+  const [visit, setVisit] = useState(0);
+  useEffect(() => { if (active) setVisit((v) => v + 1); }, [active]);
+  return { active, visit };
+}
 
 export type PaneKey = 'home' | 'explore' | 'review' | 'dictionary';
 export const PANES: { key: PaneKey; route: Route }[] = [

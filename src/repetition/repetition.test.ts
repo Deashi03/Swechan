@@ -48,6 +48,19 @@ describe('repetition engine', () => {
     expect(day.reviewCompletedAt).toBeDefined();
   });
 
+  it('1.18.8: a day that began without words gets its review when words fall due the same day', async () => {
+    const env = await setupTestEnv();
+    const first = await ensureDailySession();
+    expect(first.noReviewMaterial).toBe(true);
+    // Words from an earlier day appear (a simulated history, a restored backup, the developer clock).
+    await addWordsToReview(senses().slice(0, 4).map((s) => word(s)), 'module', new Date(env.now().getTime() - 86_400_000), '2026-03-01');
+    const again = await ensureDailySession();
+    expect(again.noReviewMaterial).toBe(false);
+    expect(again.reviewCompletedAt).toBeUndefined();
+    expect(again.reviewPlan.length).toBe(4);
+    expect((await getDb().dailySessions.get(again.date))?.reviewTarget).toBe(4);
+  });
+
   it('words learned today are not reviewed today, but are available tomorrow', async () => {
     const env = await setupTestEnv();
     await addWordsToReview(senses().slice(0, 10).map((s) => word(s)), 'module', env.now(), '2026-03-02');

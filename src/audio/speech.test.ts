@@ -96,3 +96,54 @@ describe('1.18 (B5): a reading that is dropped is not lost', () => {
     expect(sp.state?.().lost).toBe(1);
   });
 });
+
+describe('1.18.8: quick taps on the speaker do not confuse the reading', () => {
+  afterEach(() => { vi.unstubAllGlobals(); vi.useRealTimers(); vi.resetModules(); });
+
+  async function setup() {
+    vi.useFakeTimers();
+    const st = stubSpeech(true);
+    let cancels = 0;
+    vi.stubGlobal('SpeechSynthesisUtterance', class { lang = ''; rate = 1; voice: unknown = null; volume = 1; onend: unknown; onerror: unknown; onstart: (() => void) | null = null; constructor(public text: string) {} });
+    const synth = window.speechSynthesis as unknown as { speaking: boolean; pending: boolean; cancel: () => void; speak: (u: { text: string; lang: string; onstart: (() => void) | null }) => void };
+    synth.cancel = () => { cancels++; };
+    synth.speak = (u) => { st.spoken.push(u); synth.speaking = true; u.onstart?.(); };
+    const { getSpeech, REPEAT_TAP_MS, START_WATCH_MS } = await import('./speech');
+    const sp = getSpeech();
+    const ok = sp.isAvailable();
+    await vi.advanceTimersByTimeAsync(1600);
+    expect(await ok).toBe(true);
+    return { st, synth, sp, cancels: () => cancels, REPEAT_TAP_MS, START_WATCH_MS };
+  }
+
+  it('a second tap on the same word right after the first lets the reading go on', async () => {
+    const { st, sp, cancels, REPEAT_TAP_MS } = await setup();
+    sp.speak('kök', { raw: true });
+    sp.speak('kök', { raw: true });
+    await vi.advanceTimersByTimeAsync(REPEAT_TAP_MS - 100);
+    sp.speak('kök', { raw: true });
+    expect(st.spoken.map((u) => u.text)).toEqual(['kök']);
+    expect(cancels()).toBe(0);
+  });
+
+  it('taps while a stop settles cancel once, and only the last one is read', async () => {
+    const { st, synth, sp, cancels } = await setup();
+    sp.speak('ett', { raw: true });
+    await vi.advanceTimersByTimeAsync(500);
+    sp.speak('två', { raw: true });
+    sp.speak('tre', { raw: true });
+    sp.speak('fyra', { raw: true });
+    expect(cancels()).toBe(1);
+    synth.speaking = false;
+    await vi.advanceTimersByTimeAsync(120);
+    expect(st.spoken.map((u) => u.text)).toEqual(['ett', 'fyra']);
+  });
+
+  it('a reading that is heard without onstart is not cut and said again', async () => {
+    const { st, synth, sp, START_WATCH_MS } = await setup();
+    synth.speak = (u) => { st.spoken.push(u); synth.speaking = true; };
+    sp.speak('hej', { raw: true });
+    await vi.advanceTimersByTimeAsync(START_WATCH_MS + 300);
+    expect(st.spoken.map((u) => u.text)).toEqual(['hej']);
+  });
+});
