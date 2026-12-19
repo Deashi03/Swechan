@@ -5,6 +5,7 @@ import type { Tip } from '../../tour/tips';
 import { getTour, markTipSeen, subscribeTour, tipDue } from '../../tour/tourState';
 import { Avatar } from '../avatar/Avatar';
 import { Ja } from '../components/Ja';
+import { introEveryStart } from '../../config/intro';
 
 export function FirstTip({ tip }: { tip: Tip | null }) {
   useSyncExternalStore(subscribeTour, getTour);
@@ -16,11 +17,11 @@ export function FirstTip({ tip }: { tip: Tip | null }) {
         <div className="row" style={{ gap: 10, alignItems: 'flex-end' }}>
           <span className="tour-avatar"><Avatar name={tip.avatar} size={76} always label="Jonathan ger ett tips" /></span>
           <div className="grow stack-sm tour-text">
-            <p className="tour-sv" lang="sv">{tip.sv}</p>
-            <Ja as="p" className="tour-ja small muted" text={tip.ja} />
+            <Ja as="p" className="tour-main" text={tip.ja} />
+            {introEveryStart() && <p className="tour-dev-sv xsmall muted" lang="sv">{tip.sv}</p>}
           </div>
         </div>
-        <div className="row tour-foot"><span className="grow xsmall muted">Tryck var som helst för att fortsätta</span><button className="btn small">Okej</button></div>
+        <div className="row tour-foot"><Ja className="grow xsmall muted" text="どこでも{押|お}すと{続|つづ}きます" /><button className="btn small" lang="ja" aria-label="Okej">OK</button></div>
       </div>
     </div>
   );

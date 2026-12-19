@@ -32,8 +32,11 @@ await new Promise((resolve, reject) => {
 });
 
 const browser = await chromium.launch();
+/** 1.20: the introduction is shown at every start while it is developed (config/intro.ts); the scripts turn that off. */
+const introOff = () => { try { localStorage.setItem('swechan.intro', 'off'); } catch { /* no storage */ } };
 // Reduced motion: CSS animations off, so Playwright's stability checks don't wait for every shake and slide (1.0 has many).
 const context = await browser.newContext({ ...devices['iPhone 13'], deviceScaleFactor: 1, reducedMotion: 'reduce', locale: 'sv-SE', timezoneId: 'Europe/Stockholm', acceptDownloads: true });
+await context.addInitScript(introOff);
 await context.grantPermissions(['clipboard-read', 'clipboard-write']);
 const page = await context.newPage();
 const errors = [];
@@ -299,16 +302,48 @@ try {
 
   // Skipping onboarding must also work (regression: 0.1 bounced back to welcome)
   {
-    const p2 = await context.browser().newContext({ ...devices['iPhone 13'], deviceScaleFactor: 1 }).then((c) => c.newPage());
+    const c2 = await context.browser().newContext({ ...devices['iPhone 13'], deviceScaleFactor: 1 });
+    await c2.addInitScript(introOff);
+    const p2 = await c2.newPage();
     await p2.goto(BASE);
     await skipFirstStart(p2);
     assert(await visible(p2.getByRole('heading', { name: 'Dagens repetition' })), '"Hoppa över" on the welcome screen leads to the home screen');
     await p2.context().close();
   }
 
+  // 1.20: while the introduction is developed it is the first screen at every start, any day, and it speaks
+  // Japanese. The progress of a phone that has been started before is left alone.
+  {
+    const c4 = await context.browser().newContext({ ...devices['iPhone 13'], deviceScaleFactor: 1, reducedMotion: 'reduce', locale: 'sv-SE', timezoneId: 'Europe/Stockholm' });
+    const p4 = await c4.newPage();
+    for (const round of ['first start', 'second start']) {
+      await p4.goto(BASE);
+      await p4.getByRole('button', { name: 'Öppna paketet' }).click();
+      await p4.getByRole('button', { name: /Öppna din julklapp/ }).click();
+      await p4.locator('.tour[data-step="hello"]').waitFor();
+      assert((await p4.locator('.tour-main[lang="ja"]').count()) === 1, `1.20: the bubble speaks Japanese (${round})`);
+      assert((await p4.locator('.tour-dev-sv').count()) === 1, `1.20: the Swedish line is shown while the introduction is developed (${round})`);
+    }
+    const seen4 = [];
+    for (let i = 0; i < 6; i++) {
+      const tour = p4.locator('.tour[data-step]');
+      const id = await tour.getAttribute('data-step');
+      if (seen4.at(-1) !== id) seen4.push(id);
+      if (id === 'wotd') break;
+      const next = p4.locator('.tour-bubble .btn:not(.ghost)');
+      if (await next.count()) await next.click();
+      else { const ring = await p4.locator('.tour-ring').boundingBox(); if (ring) await p4.mouse.click(ring.x + ring.width / 2, ring.y + ring.height / 2); }
+      await p4.waitForTimeout(500);
+    }
+    assert(seen4.join(',') === 'hello,day,tabs,face,wotd', `1.20: the overview is four steps (${seen4.join(', ')})`);
+    if (SHOTS) await p4.screenshot({ path: `${SHOTS}/intro-act1.png` });
+    await c4.close();
+  }
+
   // 1.19 (julklappen): on Christmas Eve the first start is a present, then the guided tour to the first module.
   {
     const c3 = await context.browser().newContext({ ...devices['iPhone 13'], deviceScaleFactor: 1, locale: 'sv-SE', timezoneId: 'Europe/Stockholm' });
+    await c3.addInitScript(introOff);
     const p3 = await c3.newPage();
     await p3.clock.install({ time: new Date('2026-12-24T15:30:00+01:00') });
     await p3.goto(BASE);

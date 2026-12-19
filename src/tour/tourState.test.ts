@@ -34,6 +34,19 @@ describe('the guided tour (1.19)', () => {
       if (s.advance !== 'next') expect(s.target?.length).toBeGreaterThan(0);
     }
   });
+
+  it('1.20: has a short overview (act 1) before the rest of the systems (act 3), with furigana on every kanji', async () => {
+    const { actSteps } = await import('./steps');
+    expect(actSteps(1).map((s) => s.id)).toEqual(['hello', 'day', 'tabs', 'face']);
+    expect(TOUR_STEPS.findIndex((s) => s.act === 3)).toBe(actSteps(1).length);
+    expect(actSteps(1).length + actSteps(3).length).toBe(TOUR_STEPS.length);
+    const kanji = /[\u4e00-\u9fff]/;
+    for (const s of TOUR_STEPS) {
+      const bare = s.ja.replace(/\{[^|}]+\|[^}]+\}/g, '');
+      expect(kanji.test(bare), `${s.id}: kanji without furigana in "${bare}"`).toBe(false);
+      if (s.nextLabel) expect(kanji.test(s.nextLabel.replace(/\{[^|}]+\|[^}]+\}/g, ''))).toBe(false);
+    }
+  });
 });
 
 describe('first-time tips (1.19, B7)', () => {

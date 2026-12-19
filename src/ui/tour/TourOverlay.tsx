@@ -1,12 +1,13 @@
 /**
  * 1.19 (julklappen, B5 A): the guided tour on the real screens. The screen darkens except for a hole around the
  * thing that is shown (an SVG path with an even-odd hole, so taps in the hole reach the real element and taps on
- * the dark part reach nothing). Jonathan stands in a speech bubble above or below the hole. The steps are data
+ * the dark part reach nothing). Jonathan stands in a speech bubble above or below the hole, and speaks Japanese (1.20, beslut B1). The steps are data
  * (tour/steps.ts) and the place in the tour is saved (tour/tourState.ts).
  */
 import { useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore } from 'react';
 import { fx } from '../../feedback/fx';
-import { TOUR_STEPS, tourText, type TourStep } from '../../tour/steps';
+import { TOUR_STEPS, actSteps, tourText, type TourStep } from '../../tour/steps';
+import { introEveryStart } from '../../config/intro';
 import { isChristmasEve } from '../../config/gift';
 import { now } from '../../lib/clock';
 import { endTour, getTour, nextTourStep, subscribeTour } from '../../tour/tourState';
@@ -35,10 +36,10 @@ export function TourOverlay({ route }: { route: Route }) {
   if (!tour.active || isFocusRoute(route)) return null;
   const step = TOUR_STEPS[tour.step];
   if (!step) return null;
-  return <TourStepView key={step.id} step={step} index={tour.step} route={route} again={!!tour.again} />;
+  return <TourStepView key={step.id} step={step} route={route} again={!!tour.again} />;
 }
 
-function TourStepView({ step, index, route, again }: { step: TourStep; index: number; route: Route; again: boolean }) {
+function TourStepView({ step, route, again }: { step: TourStep; route: Route; again: boolean }) {
   const text = tourText(step, { again, christmas: isChristmasEve(now()) });
   const [box, setBox] = useState<Box | null>(null);
   const [lost, setLost] = useState(false);
@@ -98,6 +99,10 @@ function TourStepView({ step, index, route, again }: { step: TourStep; index: nu
   };
   const showNext = step.advance === 'next' || lost || (!!step.target && !box && !onRoute);
 
+  // 1.20: the dots count the steps of the act, not of the whole introduction.
+  const act = actSteps(step.act);
+  const inAct = act.indexOf(step);
+
   const vw = typeof window === 'undefined' ? 390 : window.innerWidth;
   const vh = typeof window === 'undefined' ? 844 : window.innerHeight;
   const hole = box ? `M${box.x + 14} ${box.y}h${box.w - 28}a14 14 0 0 1 14 14v${box.h - 28}a14 14 0 0 1 -14 14h${-(box.w - 28)}a14 14 0 0 1 -14 -14v${-(box.h - 28)}a14 14 0 0 1 14 -14z` : '';
@@ -116,16 +121,16 @@ function TourStepView({ step, index, route, again }: { step: TourStep; index: nu
         <div className="row" style={{ gap: 10, alignItems: 'flex-end' }}>
           <span className="tour-avatar"><Avatar name={step.avatar} size={76} always label="Jonathan visar dig runt" /></span>
           <div className="grow stack-sm tour-text">
-            <p className="tour-sv" lang="sv">{text.sv}</p>
-            <Ja as="p" className="tour-ja small muted" text={text.ja} />
+            <Ja as="p" className="tour-main" text={text.ja} />
+            {introEveryStart() && <p className="tour-dev-sv xsmall muted" lang="sv">{text.sv}</p>}
           </div>
         </div>
         <div className="row tour-foot">
-          <span className="tour-dots" aria-label={`Steg ${index + 1} av ${TOUR_STEPS.length}`}>
-            {TOUR_STEPS.map((s, i) => <span key={s.id} className={i === index ? 'on' : i < index ? 'done' : ''} />)}
+          <span className="tour-dots" aria-label={`Steg ${inAct + 1} av ${act.length}`}>
+            {act.map((s, i) => <span key={s.id} className={i === inAct ? 'on' : i < inAct ? 'done' : ''} />)}
           </span>
-          <button className="btn ghost small" onClick={() => void endTour(true)}>Hoppa över</button>
-          {showNext && <button className="btn small" onClick={next}>{step.nextLabel ?? 'Nästa'}</button>}
+          <button className="btn ghost small" lang="ja" aria-label="Hoppa över" onClick={() => void endTour(true)}>スキップ</button>
+          {showNext && <button className="btn small" lang="ja" aria-label="Nästa" onClick={next}><Ja text={step.nextLabel ?? '{次|つぎ}へ'} /></button>}
         </div>
       </div>
     </div>

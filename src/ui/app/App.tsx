@@ -21,6 +21,8 @@ import { WordPracticeScreen } from '../screens/WordPractice';
 import { ListScreen, ListsScreen } from '../screens/MyLists';
 import { GreetingScreen, PlacementScreen, WelcomeScreen } from '../screens/Placement';
 import { greetingDue, markGreeted } from '../avatar/greeting';
+import { introEveryStart } from '../../config/intro';
+import { previewGift } from '../../config/gift';
 import { ReadStep } from '../screens/ReadStep';
 import { ReviewHub } from '../screens/ReviewHub';
 import { ReviewSession } from '../screens/ReviewSession';
@@ -140,7 +142,8 @@ export function App() {
     return () => mq?.removeEventListener?.('change', sync);
   }, [settings.theme]);
 
-  useEffect(() => { void loadAcceptedAnswers(); void loadTour(); }, []);
+  // 1.20: while the introduction is shown at every start it also begins from its first step every time.
+  useEffect(() => { void loadAcceptedAnswers(); if (!introEveryStart()) void loadTour(); }, []);
   useEffect(() => { setFxSettings({ sound: settings.sound, audioLag: settings.audioLag }); }, [settings.sound, settings.audioLag]);
 
   useEffect(() => { requestPersistentStorage(); prefetchAfterStart(); }, []);
@@ -162,6 +165,13 @@ export function App() {
   useEffect(() => {
     if (onboarded === undefined || onboardingChecked.current) return;
     onboardingChecked.current = true;
+    // 1.20 (config/intro.ts): under development the introduction is the first screen at every start. A phone that
+    // has been started before sees it as a preview, so its progress and onboarding are left alone.
+    if (introEveryStart()) {
+      if (onboarded) previewGift(true);
+      if (route.name !== 'welcome') navigate({ name: 'welcome' }, { replace: true });
+      return;
+    }
     if (!onboarded && route.name !== 'welcome' && route.name !== 'placement') navigate({ name: 'welcome' }, { replace: true });
   }, [onboarded, route.name]);
 
@@ -170,7 +180,7 @@ export function App() {
   const today = useToday();
   useEffect(() => {
     if (!onboarded || !today || document.visibilityState === 'hidden') return;
-    if (route.name === 'welcome' || route.name === 'placement') { markGreeted(today); return; }
+    if (route.name === 'welcome' || route.name === 'placement' || introEveryStart()) { markGreeted(today); return; }
     if (greetingDue(today) && !isFocusRoute(route)) navigate({ name: 'greeting' });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [onboarded, today]);

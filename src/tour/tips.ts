@@ -11,7 +11,7 @@ export const TIPS: Record<string, Tip> = {
   wordcard: {
     key: 'wordcard', avatar: 'jonathan-vinkar',
     sv: 'Ett nytt ord. Det läses upp, och högtalaren läser det igen. Nästa visar fler delar av kortet, som exempel och böjning. Kan du ordet redan: ⋯ nere till vänster.',
-    ja: '{新|あたら}しい{言葉|ことば}。{読|よ}み{上|あ}げられます。スピーカーでもう{一度|いちど}。「Nästa」で{例文|れいぶん}や{活用|かつよう}が{見|み}られます。もう{知|し}っている{言葉|ことば}なら{左下|ひだりした}の⋯から。',
+    ja: '{新|あたら}しい{言葉|ことば}。{読|よ}み{上|あ}げられます。スピーカーでもう{一度|いちど}。「Nästa」（{次|つぎ}へ）で{例文|れいぶん}や{活用|かつよう}が{見|み}られます。もう{知|し}っている{言葉|ことば}なら{左下|ひだりした}の⋯から。',
   },
   choice: {
     key: 'choice', avatar: 'jonathan-funderar',

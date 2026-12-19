@@ -1,6 +1,6 @@
 # Projektstatus – nuläge
 
-**Version:** 1.19 (2026-12-19) · **Senast uppdaterad:** 2026-12-19 · **Gren:** `main` (publiceras via GitHub Pages)
+**Version:** 1.20 (2026-12-19) · **Senast uppdaterad:** 2026-12-19 · **Gren:** `main` (publiceras via GitHub Pages)
 
 Läs den här filen först. Historik: `changelog/` (en fil per release eller etapp; läs bara den du behöver) och arkivet `CHANGELOG.md` (till och med 2026-11-18; läs aldrig hela).
 
@@ -14,6 +14,7 @@ Läs den här filen först. Historik: `changelog/` (en fil per release eller eta
   - Fyra flikar: Hem (dagens modul och dagens repetition som två lika kort, veckan med sviten, Dagens ord), Kurser, Repetition och Ordbok. Statistik, Mina listor, Kapitel och pokaler, säkerhetskopia och Inställningar ligger på Uraras sida.
   - Övningarna har en gemensam ram med ljud, svit, Jonathan och Urara; repetitionen är ett kort per ord där färdigheterna turas om (FSRS).
   - Julklappen: på julafton är första skärmen ett paket med hälsning, följt av rundturen (kan visas igen från Inställningar).
+  - **Introduktionen är under utveckling (1.20):** `introConfig.released = false` i `src/config/intro.ts` gör att paketet och rundturen visas vid VARJE start, vilken dag som helst, och att en svensk rad visas under den japanska i bubblorna. Sätt `released = true` först när produktägaren säger att appen ska göras redo för att ges; då visas introduktionen en gång och aldrig igen. Skripten (e2e, mätningar) stänger av läget med `localStorage swechan.intro = "off"`.
   - Utvecklarverktygen är dolda från 1.19: sju tryck på versionsraden längst ner i Inställningar visar eller döljer dem (`src/dev/devSwitch.ts`).
   - **Versionshistoriken** (en rad per version, nyast först) står i `docs/VERSION_HISTORY.md`, detaljerna i `changelog/`.
   - Arkitekturen beskrivs i `ARCHITECTURE.md`.
@@ -29,6 +30,8 @@ Läs den här filen först. Historik: `changelog/` (en fil per release eller eta
 - **Progressionen behålls mellan versioner** från 1.5 (`devConfig.resetProgressOnUpdate = false`, produktägarens beslut 12 december). "Nollställ all progression" finns i Utvecklarverktyg och sparar en återställningspunkt (från 1.19 behålls egna listor och anteckningar). Utvecklarverktygen är dolda från 1.19 (sju tryck på versionsraden i Inställningar).
 
 ## Nästa steg
+
+00. **Introduktionen (planen "Plan för introduktion och tutorial i Swechan", produktägaren 19 december: bygg den):** etapp 1 är inlagd i 1.20 (läget *visas vid varje start*, japanska bubblor, översikten i fyra steg). **Nästa: etapp 2**, tutorialmodulen (*god jul*, *jag älskar dig*, *välkommen hem*, fast övningsföljd, pauser med strålkastare i övningsramen, ordkortet och läsningen, brevet och de två frågorna, kortet *Kommer senare*). Därefter etapp 3 (åtta stationer, *Visa resten nu* eller *Senare*, sidan *Hjälp*, paketets kort) och efter jul bubblorna för *första gången något händer*. Beslutsfrågorna B1–B8 står i plandokumentet; läs av produktägarens svar där före varje etapp (obesvarade följer rekommendationen). B8 (hemskärmen på iPhone) är inte byggd och väntar på hans svar.
 
 0. **1.19 är slipningen** (dokumentet "Swechan: slipning efter de 50 senaste uppdateringarna", produktägarens beslut 19 december): varje sammanslagen uppdatering får från och med nu ett eget nummer (1.19.1, 1.19.2 …) och *Osläppt* används inte längre. Kvar från slipningen: scrollminnet i `App.tsx` (`paneScroll`) och `tabSlide.ts` (`scrollOf`) är fortfarande två mekanismer; en gemensam kräver test på iPhone. Ljudet i "Öva de orden du missade" och "Jämför ord" är inte provlyssnat på en telefon.
    - **1.17 är klar** (planen "Plan för Swechan 1.17", produktägarens beslut D1–D6 17 december): del 1–4 är inlagda. Kvar efter del 4: betydelserna som läsarna saknade (`quality/uncertainties.md`, "Rätt ord i texterna"), därefter `npm run links:annotate` enligt `docs/LINKS.md`. Testa Välj ord, Öva på valda ord och Mina listor på iPhone, och scrollningen i stigarna (1.17.1).

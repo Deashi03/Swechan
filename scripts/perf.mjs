@@ -31,6 +31,7 @@ await new Promise((resolve, reject) => {
 
 const browser = await chromium.launch();
 const context = await browser.newContext({ ...devices['iPhone 13'], deviceScaleFactor: 1, locale: 'sv-SE', timezoneId: 'Europe/Stockholm' });
+await context.addInitScript(() => { try { localStorage.setItem('swechan.intro', 'off'); } catch { /* no storage */ } }); // 1.20: config/intro.ts
 const page = await context.newPage();
 await page.addInitScript(() => {
   window.__long = [];
