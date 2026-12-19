@@ -49,11 +49,30 @@ function useViewportFit(ref: React.RefObject<HTMLDivElement | null>) {
     const vv = window.visualViewport;
     const el = ref.current;
     if (!vv || !el) return;
+    // 1.18.11 (produktägaren: man såg inte vad man skrev, och vyn hoppade när tangentbordet kom upp): as in the
+    // Japanese app the frame is always placed with a transform (no jump between "none" and a translate), the
+    // exercise is made compact while the keyboard is up, and the field you write in is scrolled into the visible
+    // part of the exercise – inside the frame, never by moving the page.
+    let raf = 0;
     const fit = () => {
       el.style.height = `${vv.height}px`;
-      el.style.transform = vv.offsetTop ? `translateY(${vv.offsetTop}px)` : '';
-      el.classList.toggle('kb', vv.height < window.innerHeight - 120);
+      el.style.transform = `translate3d(0, ${vv.offsetTop}px, 0)`;
+      const kb = vv.height < window.innerHeight - 120;
+      el.classList.toggle('kb', kb);
+      cancelAnimationFrame(raf);
+      if (kb) raf = requestAnimationFrame(showField);
     };
+    const showField = () => {
+      const f = document.activeElement;
+      const body = el.querySelector<HTMLElement>('.frame-body');
+      if (!(f instanceof HTMLInputElement || f instanceof HTMLTextAreaElement) || !body || !body.contains(f)) return;
+      const b = body.getBoundingClientRect(), r = f.getBoundingClientRect();
+      // The field and the row of å ä ö under it stay in view, with a little air.
+      const below = r.bottom + 64 - b.bottom, above = b.top + 8 - r.top;
+      if (below > 0) body.scrollTop += below; else if (above > 0) body.scrollTop -= above;
+    };
+    const onFocus = (e: FocusEvent) => { if (el.classList.contains('kb') && el.contains(e.target as Node)) { cancelAnimationFrame(raf); raf = requestAnimationFrame(showField); } };
+    el.addEventListener('focusin', onFocus);
     const keepTop = () => { if (window.scrollY) window.scrollTo(0, 0); };
     fit();
     vv.addEventListener('resize', fit);
@@ -63,6 +82,8 @@ function useViewportFit(ref: React.RefObject<HTMLDivElement | null>) {
       vv.removeEventListener('resize', fit);
       vv.removeEventListener('scroll', fit);
       window.removeEventListener('scroll', keepTop);
+      el.removeEventListener('focusin', onFocus);
+      cancelAnimationFrame(raf);
       el.style.height = '';
       el.style.transform = '';
     };
@@ -196,9 +217,6 @@ function FrameMenu({ onClose, devItems, listening }: { onClose: () => void; devI
         <button ref={first} className="frame-menu-item" onClick={() => { onClose(); dict.open(); }}><Icon name="book" /> <span>Öppna ordboken</span></button>
         <label className="frame-menu-item">
           <input type="checkbox" checked={s.sound} onChange={(e) => void updateSettings({ sound: e.target.checked })} /> <span>Ljud</span>
-        </label>
-        <label className="frame-menu-item">
-          <input type="checkbox" checked={s.haptics} onChange={(e) => void updateSettings({ haptics: e.target.checked })} /> <span>Vibration</span>
         </label>
         {listening && (
           <label className="frame-menu-item">

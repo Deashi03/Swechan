@@ -147,6 +147,20 @@ Varje kö genereras av `npm run audit:content -- --backlog` till `quality/backlo
 
 ---
 
+## Del C. Flervalsfrågor där flera svar är rimliga (produktägaren 2026-12-19)
+
+Exempel: *Vi ___ maten på morgonen.* med alternativen *slänger, förbereder, tvättar, diskar*. Rätt svar är *förbereder*, men *slänger* är inte orimligt. Det är ett betydelsefel som de automatiska kontrollerna inte ser. Felet finns främst i `context_choice` (ordet som passar i meningen) och kan finnas i `reverse_choice` och `synonym_choice`.
+
+- [ ] **C1. Regel i generatorn:** ett alternativ i en luckmening får inte vara ett ord som kan styra samma objekt (*maten*, *disken*) eller som står i ordets `confusableWith`. Distraktorer tas i första hand från en annan ordklass eller ett annat ämne än målordet, men har samma böjningsform så att formen inte avslöjar svaret.
+- [ ] **C2. Data per exempelmening:** fältet `alsoFits` (ord som också passar) på exempelmeningen. Generatorn tar aldrig ett sådant ord som alternativ. Det fylls av språkgranskningen, en ämnesgrupp i taget, med samma metod som B6–B7.
+- [ ] **C3. Granskningsskript:** `npm run audit:choices` skriver för varje modul de luckmeningar där ett alternativ ur poolen kan passa, så att en granskare (en oberoende session) avgör varje fall. Resultatet går in som `alsoFits`.
+- [ ] **C4. Mått:** `quality/metrics.json` får måttet "luckmeningar granskade för flera rimliga svar", och det får inte bli sämre.
+- [ ] **C5. I appen tills C2 är klar:** "Jag hade rätt" finns också på flervalsfrågor i luckmeningar. Svaret registreras då som rätt och meningen rapporteras lokalt, så att den kommer först i C3.
+
+**Klart när** varje publicerad luckmening har granskats och ingen generator skapar ett alternativ som står i `alsoFits` (test med flera slumpfrön, som för bildfrågorna).
+
+---
+
 ## Ny produktion
 
 Startar igen efter A7 och B1–B4 med *Datorer & internet* (R07-A01), enligt den nya briefen och som `standard: 2`. Efter varje nytt överämne: en etapp ur B5–B7. **Klar 2026-11-29 (0.66):** hela katalogen (R07–R08 enligt standard 2) är publicerad; därefter är B6–B7 huvudspåret tills produktägaren beslutar om ny produktion. Före verklig användning återstår som tidigare: stäng av `devConfig.resetProgressOnUpdate` och testa på fysisk iPhone.

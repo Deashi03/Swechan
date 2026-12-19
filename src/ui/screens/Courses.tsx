@@ -6,7 +6,7 @@
  */
 import { PageSkeleton } from '../components/Skeleton';
 import { useLiveQuery } from 'dexie-react-hooks';
-import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
 import { useTabActive } from '../app/tabActive';
 import type { SystemId, TrackPath } from '../../content/tracks';
 import { getContent } from '../../content/repository';
@@ -110,7 +110,6 @@ export function SystemsOverview({ onSearch, onTopics }: { onSearch?: () => void;
   const page = Math.max(0, paths.findIndex((p) => p.id === (uniPage ?? settings.focusPath)));
   const setPage = (i: number) => { const id = paths[i]?.id ?? null; setUniPage(id); try { if (id) localStorage.setItem('swechan.uniPage', id); } catch { /* private mode */ } };
   const focus = settings.focusPath;
-  const pageId = paths[page]?.id;
   return (
     <section className="stack-sm" aria-label="Tre stigar">
       <div className="stig-bar">
@@ -131,16 +130,7 @@ export function SystemsOverview({ onSearch, onTopics }: { onSearch?: () => void;
       </div>
       <div className="stig-tools">
         {uni ? (
-          <div className={`uni-dots tone-${pageId}`}>
-            <strong className="uni-dots-name" aria-live="polite">{paths[page]?.titleSv}{focus === pageId && <span className="uni-dot-star" aria-label=", i fokus"> ★</span>}</strong>
-            <span role="tablist" aria-label="Universitetets stigar" className="uni-dots-row">
-              {paths.map((sp, i) => (
-                <button key={sp.id} type="button" role="tab" id={`uni-tab-${sp.id}`} aria-selected={i === page} aria-controls="uni-page" aria-label={sp.titleSv} className={`uni-dot tone-${sp.id}${i === page ? ' on' : ''}`} onClick={() => setPage(i)}>
-                  <span className="uni-dot-mark" aria-hidden />
-                </button>
-              ))}
-            </span>
-          </div>
+          <UniDots paths={paths} page={page} focus={focus} setPage={setPage} />
         ) : (
           <a className="stig-tool-link xsmall" href={href(shown.route)}>Kurser och spår <Icon name="chevron" size={12} /></a>
         )}
@@ -240,6 +230,34 @@ export function SystemScreen({ id, initialPath }: { id: SystemId; initialPath?: 
  * drawn (1.17.2: never a sideways scroller as tall as a stig), and the transform is only there during the swipe.
  */
 /**
+ * 1.18.11 (produktägaren: rubriken ändras en halv sekund efter svepet): the page the pager is over right now, while
+ * the finger moves – the name and the dots follow it at once, the way the dots of the iPhone's home screen do. Kept
+ * outside React state, so a swipe renders only the dots, never the stigar.
+ */
+let liveUni = -1;
+const liveSubs = new Set<() => void>();
+function setLiveUni(i: number): void { if (i !== liveUni) { liveUni = i; liveSubs.forEach((f) => f()); } }
+const subscribeLive = (f: () => void) => { liveSubs.add(f); return () => { liveSubs.delete(f); }; };
+
+function UniDots({ paths, page, focus, setPage }: { paths: ReturnType<TrackPath['universityPaths']>; page: number; focus?: string | null; setPage: (i: number) => void }) {
+  const live = useSyncExternalStore(subscribeLive, () => liveUni);
+  const at = live >= 0 && live < paths.length ? live : page;
+  const id = paths[at]?.id;
+  return (
+    <div className={`uni-dots tone-${id}`}>
+      <strong className="uni-dots-name" aria-live="polite">{paths[at]?.titleSv}{focus === id && <span className="uni-dot-star" aria-label=", i fokus"> ★</span>}</strong>
+      <span role="tablist" aria-label="Universitetets stigar" className="uni-dots-row">
+        {paths.map((sp, i) => (
+          <button key={sp.id} type="button" role="tab" id={`uni-tab-${sp.id}`} aria-selected={i === at} aria-controls="uni-page" aria-label={sp.titleSv} className={`uni-dot tone-${sp.id}${i === at ? ' on' : ''}`} onClick={() => setPage(i)}>
+            <span className="uni-dot-mark" aria-hidden />
+          </button>
+        ))}
+      </span>
+    </div>
+  );
+}
+
+/**
  * 1.18.10 (produktägaren: "bygg om det med en annan metod"): STEM, Humaniora and Samhälle are pages of the browser's
  * own sideways scroller with scroll snap, as web.dev recommends for carousels and pagers. The finger moves the pages
  * natively, so no script runs during a swipe and nothing is built when it ends: all three pages are always drawn.
@@ -273,7 +291,10 @@ function UniversityPages({ path, done, paths, page, setPage, newWordsOf, recId, 
   }, [active]);
   // The page the scroller has come to rest on is the page (the dots and the name follow it).
   const settling = useRef(0);
+  useEffect(() => { setLiveUni(-1); return () => setLiveUni(-1); }, []);
   const onScroll = () => {
+    const el0 = pager.current;
+    if (el0?.clientWidth) setLiveUni(Math.max(0, Math.min(paths.length - 1, Math.round(el0.scrollLeft / el0.clientWidth))));
     clearTimeout(settling.current);
     settling.current = window.setTimeout(() => {
       const el = pager.current;
