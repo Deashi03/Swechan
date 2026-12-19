@@ -11,7 +11,7 @@ Läs den här filen först. Historik: `changelog/` (en fil per release eller eta
   - Modulerna har tre steg: ord, lästext och samtalsprompt.
   - Övrigt: streak med freezes, ordbok med sökning på svenska, japanska och kana, sparade och egna ord, nivåtest, export och import med återställningspunkt, och offlineläge.
   - Tre stigar under Kurser: Vardagssvenska, Grundsvenska och Universitet (STEM, Humaniora och Samhälle som svepbara sidor, med valfritt fokus). Appen rekommenderar en modul om dagen och stigarna turas om; högst tio nya ord om dagen (fem i Grundsvenska).
-  - **1.20.6:** ett långt tryck på tom yta markerar inte hela skärmen (body är omarkerbar, text med `p`, rubriker, `lang` m.fl. är markerbar, knappar aldrig), och varje bildalternativ i `image_pick` visar japanskan (`ChoiceOption.ja`). Markeringen är inte prövad på iPhone.
+  - **1.20.6:** ett långt tryck på tom yta markerar inte hela skärmen (body är omarkerbar, text med `p`, rubriker, `lang` m.fl. är markerbar, knappar aldrig), och varje bildalternativ i `image_pick` visar japanskan (`ChoiceOption.ja`). Regel i hela appen: ingen övning visar en bild utan japanska (`src/v1206pictures.test.ts`). Markeringen är inte prövad på iPhone.
   - Fyra flikar: Hem (dagens modul och dagens repetition som två lika kort, veckan med sviten, Dagens ord), Kurser, Repetition och Ordbok. Statistik, Mina listor, Kapitel och pokaler, säkerhetskopia och Inställningar ligger på Uraras sida.
   - Övningarna har en gemensam ram med ljud, svit, Jonathan och Urara; repetitionen är ett kort per ord där färdigheterna turas om (FSRS).
   - Julklappen: på julafton är första skärmen ett paket med hälsning, följt av rundturen (kan visas igen från Inställningar).

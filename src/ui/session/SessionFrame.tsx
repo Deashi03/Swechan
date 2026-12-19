@@ -153,19 +153,25 @@ export function SessionFrame({ onExit, exitLabel = 'Pausa och gå tillbaka', pro
     if (!el || typeof ResizeObserver === 'undefined') return;
     let least = Infinity;
     const fit = () => {
-      const pic = el.querySelector<HTMLElement>('.picture-prompt .word-image');
+      // 1.20.6: in "which picture fits the word?" the pictures are the options (two rows, each with its Japanese
+      // word under it), so each picture shrinks by half of what is cut off.
+      const prompt = el.querySelector<HTMLElement>('.picture-prompt .word-image');
+      const pic = prompt ?? el.querySelector<HTMLElement>('.image-option .word-image');
+      const prop = prompt ? '--pic-fit' : '--opt-fit';
       el.style.removeProperty('--pic-fit');
+      el.style.removeProperty('--opt-fit');
       if (!pic || root.current?.classList.contains('kb')) return;
       const over = el.scrollHeight - el.clientHeight;
+      const rows = prompt ? 1 : Math.ceil(el.querySelectorAll('.image-option').length / 2);
       // Within one question the picture only gets smaller: it never grows back when the foot changes after an answer.
-      if (over > 0) least = Math.min(least, Math.max(96, Math.floor(pic.offsetHeight - over)));
-      if (least < Infinity) el.style.setProperty('--pic-fit', `${least}px`);
+      if (over > 0) least = Math.min(least, Math.max(prompt ? 96 : 72, Math.floor(pic.offsetHeight - over / rows)));
+      if (least < Infinity) el.style.setProperty(prop, `${least}px`);
     };
     fit();
     const ro = new ResizeObserver(fit);
     ro.observe(el);
     for (const c of el.children) ro.observe(c);
-    return () => { ro.disconnect(); el.style.removeProperty('--pic-fit'); };
+    return () => { ro.disconnect(); el.style.removeProperty('--pic-fit'); el.style.removeProperty('--opt-fit'); };
   }, [stepKey]);
   return (
     <InFrame.Provider value={true}>

@@ -334,7 +334,7 @@ a.list-item { text-decoration: none; color: inherit; }
 .option.image-option .word-image { width: 100% !important; height: auto !important; aspect-ratio: 1; max-width: 150px; }
 .option.image-option .opt-label { font-weight: 700; font-size: var(--fs-sm); }
 /* 1.20.4: the Japanese word under every picture option (no option is a picture alone). */
-.option.image-option .opt-ja { display: block; text-align: center; font-size: var(--fs-sm); line-height: 1.9; }
+.option.image-option .opt-ja { display: block; text-align: center; font-size: var(--fs-sm); line-height: 1.7; word-break: keep-all; overflow-wrap: anywhere; }
 .intro-picture { display: flex; flex-direction: column; align-items: center; gap: 4px; }
 
 /* 1.2: the dictionary's letter row (the word list shows one letter at a time). */
