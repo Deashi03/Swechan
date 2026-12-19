@@ -93,8 +93,11 @@
   padding: var(--sp-4) var(--sp-4) calc(env(safe-area-inset-bottom) + var(--sp-4));
   border-radius: var(--r-lg) var(--r-lg) 0 0; display: flex; flex-direction: column; gap: var(--sp-3);
   max-height: 60dvh;
-  animation: fx-sheetin 0.22s ease-out var(--lag, 0ms) backwards;
+  /* 1.19.2: the box is in place at once, so Fortsätt can be tapped the moment the answer is given. Until now it
+     waited below the screen for the sound's delay (--lag) and then slid up for 0.22 s. */
+  animation: answer-in 0.16s ease-out;
 }
+@keyframes answer-in { from { opacity: 0; transform: translateY(14px); } }
 /* 1.3.1: the answer box lies over the bottom of the screen instead of pushing the middle up, so the
    picture and the question never move after an answer. */
 .frame-foot .answer-box {
