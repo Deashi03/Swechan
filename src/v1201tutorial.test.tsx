@@ -102,4 +102,32 @@ describe('1.20.1: the tutorial module', () => {
     resetTourForTests();
     expect(await loadTour()).toMatchObject({ active: true, paused: false, step: at + 1 });
   });
+
+  it('1.20.2: shows the rest of the app as eight stations, each of which can be shown again by itself', async () => {
+    const { STATIONS, tourRange } = await import('./tour/steps');
+    const { startTourPart } = await import('./tour/tourState');
+    const act3 = TOUR_STEPS.filter((s) => s.act === 3);
+    expect([...new Set(act3.map((s) => s.station))]).toEqual([1, 2, 3, 4, 5, 6, 7, 8]);
+    expect(STATIONS.map((s) => s.n)).toEqual([1, 2, 3, 4, 5, 6, 7, 8]);
+    for (const s of [...act3.map((x) => x.ja), ...STATIONS.map((x) => x.ja)]) expect(KANJI.test(bare(s)), s).toBe(false);
+    // Every station is one unbroken run of steps, and the very last step (start the first module) is not replayed.
+    let covered = 0;
+    for (const st of STATIONS) {
+      const r = tourRange({ station: st.n });
+      expect(r.until).toBeGreaterThan(r.from);
+      expect(TOUR_STEPS.slice(r.from, r.until).every((s) => s.station === st.n && s.id !== 'start')).toBe(true);
+      covered += r.until - r.from;
+    }
+    expect(covered).toBe(act3.length - 1);
+    expect(tourRange({ act: 1 })).toEqual({ from: 0, until: 4 });
+
+    const r = tourRange({ station: 6 });
+    await startTourPart(r);
+    expect(getTour()).toMatchObject({ active: true, step: r.from, again: true });
+    for (let i = r.from; i < r.until - 1; i++) await nextTourStep();
+    expect(getTour().active).toBe(true);
+    await nextTourStep();
+    expect(getTour()).toMatchObject({ active: false, skipped: false });
+    expect(getTour().until).toBeUndefined();
+  });
 });

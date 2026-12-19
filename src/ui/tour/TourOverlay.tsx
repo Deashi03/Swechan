@@ -40,7 +40,8 @@ function TourStepView({ step, route, again }: { step: TourStep; route: Route; ag
     void nextTourStep();
   };
   // 1.20: the dots count the steps of the act, not of the whole introduction.
-  const act = actSteps(step.act);
+  // 1.20.2: in act 3 they count the steps of the station.
+  const act = step.station ? TOUR_STEPS.filter((s) => s.station === step.station) : actSteps(step.act);
   const inAct = act.indexOf(step);
 
   return (

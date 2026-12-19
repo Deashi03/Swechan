@@ -24,6 +24,7 @@ import { greetingDue, markGreeted } from '../avatar/greeting';
 import { introEveryStart } from '../../config/intro';
 import { previewGift } from '../../config/gift';
 import { TutorialScreen } from '../screens/Tutorial';
+import { HelpScreen } from '../screens/Help';
 import { ReadStep } from '../screens/ReadStep';
 import { ReviewHub } from '../screens/ReviewHub';
 import { ReviewSession } from '../screens/ReviewSession';
@@ -58,6 +59,7 @@ function Screen({ route }: { route: Route }) {
     case 'textReview': return <TextReviewScreen />;
     case 'personalLearn': return <PersonalLearnScreen />;
     case 'tutorial': return <TutorialScreen />;
+    case 'help': return <HelpScreen />;
     case 'wordPractice': return <WordPracticeScreen />;
     case 'lists': return <ListsScreen />;
     case 'list': return <ListScreen key={route.id} id={route.id} />;

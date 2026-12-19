@@ -8,7 +8,8 @@ import { TOUR_STEPS } from './steps';
 /** tips (B7): the first-time tips in the exercises already shown. */
 /** again (1.19): the tour has been shown before ("Visa rundturen igen"). */
 /** paused (1.20.1): she chose to see the rest later, after the tutorial module; it goes on at the next start. */
-export type TourState = { step: number; active: boolean; doneAt?: number; skipped?: boolean; tips?: string[]; again?: boolean; paused?: boolean };
+export type TourState = { step: number; active: boolean; doneAt?: number; skipped?: boolean; tips?: string[]; again?: boolean; paused?: boolean;
+  /** 1.20.2: a part shown again from the help page ends before this step. */ until?: number };
 
 let state: TourState = { step: 0, active: false };
 const listeners = new Set<() => void>();
@@ -32,7 +33,10 @@ export async function loadTour(): Promise<TourState> {
 
 export const startTour = () => save({ step: 0, active: true, tips: [], again: !!state.doneAt || !!state.again });
 export const nextTourStep = () =>
-  state.step + 1 >= TOUR_STEPS.length ? endTour(false) : save({ ...state, step: state.step + 1 });
+  state.step + 1 >= (state.until ?? TOUR_STEPS.length) ? endTour(false) : save({ ...state, step: state.step + 1 });
+/** 1.20.2 (the help page): one part of the tour again – the overview or a station. */
+export const startTourPart = (range: { from: number; until: number }) =>
+  save({ step: range.from, until: range.until, active: true, tips: state.tips, again: true, ...(state.doneAt ? { doneAt: state.doneAt } : {}) });
 /** 1.20.1: after the tutorial module – "Senare": the rest of the tour (act 3) waits for the next start of the app. */
 export const pauseTourForLater = () => {
   const at = TOUR_STEPS.findIndex((s) => s.act === 3);
@@ -43,7 +47,7 @@ export const resumeTourAfterTutorial = () => {
   const at = TOUR_STEPS.findIndex((s) => s.act === 3);
   return state.active && at >= 0 ? save({ ...state, step: at, paused: false }) : Promise.resolve();
 };
-export const endTour = (skipped: boolean) => save({ ...state, step: 0, active: false, doneAt: Date.now(), skipped });
+export const endTour = (skipped: boolean) => save({ ...state, step: 0, until: undefined, active: false, doneAt: Date.now(), skipped });
 
 /** B7: tips are shown to someone who has had the tour (the first start at Christmas, or "Visa rundturen igen"). */
 export const tipDue = (key: string): boolean => !!state.tips && !state.tips.includes(key);

@@ -23,6 +23,8 @@ export type Route =
   | { name: 'personalLearn' }
   /* 1.20.1: the tutorial module of the introduction */
   | { name: 'tutorial' }
+  /* 1.20.2: the help page, where every part of the introduction can be shown again */
+  | { name: 'help' }
   /* 1.17 (del 3, punkt 12): "Öva på valda ord" and Mina listor */
   | { name: 'wordPractice' }
   | { name: 'lists' }
@@ -62,6 +64,7 @@ export function parseHash(hash: string): Route {
     case undefined: return { name: 'home' };
     case 'explore': return b ? { name: 'explore', categoryId: b } : { name: 'explore' };
     case 'tutorial': return { name: 'tutorial' };
+    case 'help': return { name: 'help' };
     case 'module':
       if (!b) return { name: 'explore' };
       // 1.9: an old module ID (etapp 6) opens the module that teaches its words now
@@ -116,6 +119,7 @@ export function href(r: Route): string {
     case 'reviewSession': return `#/review/session/${r.mode}`;
     case 'personalLearn': return '#/review/personal';
     case 'tutorial': return '#/tutorial';
+    case 'help': return '#/help';
     case 'textReview': return '#/review/text';
     case 'wordPractice': return '#/review/words';
     case 'missedDrill': return '#/review/missed';

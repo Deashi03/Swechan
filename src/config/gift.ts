@@ -9,9 +9,6 @@ import { introEveryStart } from './intro';
 export const giftConfig = {
   /** The animation that comes out of the parcel: Jonathan gives Urara a present (built in the avatar thread, 18 December). */
   avatar: 'tillsammans-julklapp' as AvatarName,
-  greetingSv: 'God jul, Urara! Den här julklappen är en app jag har byggt till dig, så att du kan lära dig svenska lite varje dag.',
-  greetingJa: 'メリークリスマス、ウララ！このプレゼントは、{毎日|まいにち}{少|すこ}しずつスウェーデン{語|ご}を{学|まな}べるように、あなたのために{作|つく}ったアプリです。',
-  signature: 'Jonathan',
 };
 
 /**
