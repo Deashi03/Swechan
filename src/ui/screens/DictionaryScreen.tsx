@@ -1,6 +1,6 @@
 import { Avatar } from '../avatar/Avatar';
 import { useLiveQuery } from 'dexie-react-hooks';
-import { useEffect, useLayoutEffect, useMemo, useState } from 'react';
+import { useEffect, useLayoutEffect, useState } from 'react';
 import { getContent } from '../../content/repository';
 import type { LexEntry } from '../../content/repository';
 import { warmDictionaryIndex } from '../../dictionary/dictionaryService';
@@ -19,8 +19,11 @@ import { startSelecting, toggleSelected, useSelection } from '../dictionary/sele
 import { getWordPractice } from '../../modules/wordPractice';
 import { wordOfTheDay } from '../../daily/wordOfTheDay';
 import { useSettings, useToday } from '../app/hooks';
-import { useTabActive } from '../app/tabActive';
-import { allWordImages, imageFor } from '../../content/images';
+import { useTabActive, useTabVisit } from '../app/tabActive';
+import { imageFor } from '../../content/images';
+import { DICT_TOOLS } from '../app/router';
+import { TOOL_INFO } from './DictTools';
+import { practise } from './MyLists';
 import { WordImage } from '../components/WordImage';
 import { getSpeech } from '../../audio/speech';
 
@@ -98,55 +101,70 @@ const TIPS = [
   'Med ”Välj ord” kan du öva på precis de ord du vill.',
 ];
 
-/** 1.18.2: four words with pictures to discover, shuffled with the dice. Only words in the dictionary. */
-function Discover() {
-  const repo = getContent();
-  const pool = useMemo(() => (repo.lexiconReady ? allWordImages().filter((i) => !!repo.getLex(i.senseId)) : []), [repo.lexiconReady, repo]);
-  const [seed, setSeed] = useState(() => Math.random());
-  const [spin, setSpin] = useState(0);
-  if (pool.length < 4) return null;
-  const picks: string[] = [];
-  let x = Math.floor(seed * pool.length);
-  const step = 7919 % pool.length || 1;
-  while (picks.length < 4) {
-    const id = pool[x % pool.length]!.senseId;
-    if (!picks.includes(id)) picks.push(id);
-    x += step;
-  }
-  const random = () => {
-    const r = pool[Math.floor(Math.random() * pool.length)]!;
-    navigate({ name: 'dictionary', entryId: repo.getLex(r.senseId)!.entry.id });
-  };
+/** 1.18.8 (produktägarens val 6): four tools instead of chance – each opens a page that looks things up for real. */
+function DictToolsGrid() {
   return (
-    <section className="stack-sm dict-discover" aria-labelledby="dict-discover-title">
+    <section className="stack-sm" aria-labelledby="dict-tools-title">
+      <h2 id="dict-tools-title" className="section-title" style={{ margin: 0 }}>Verktyg</h2>
+      <div className="dict-tools">
+        {DICT_TOOLS.map((t) => (
+          <a key={t} className="dict-tool" href={href({ name: 'dictionary', tool: t })}>
+            <span className="icon-circle" aria-hidden>{TOOL_INFO[t].mark}</span>
+            <strong>{TOOL_INFO[t].title}</strong>
+            <span className="xsmall muted">{TOOL_INFO[t].sub}</span>
+          </a>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+/**
+ * 1.18.8 (produktägaren: listorna man sätter ihop ur ordboken ska synas tydligare i ordboken): Mina listor as a part
+ * of the dictionary's start – Sparade ord, every list with its own Öva, and Ny lista, which starts choosing words.
+ */
+function DictLists({ savedCount }: { savedCount: number }) {
+  const lists = useLiveQuery(() => getDb().wordLists.orderBy('updatedAt').reverse().toArray(), [], []);
+  return (
+    <section className="stack-sm dict-lists" aria-labelledby="dict-lists-title">
       <div className="row between">
-        <h2 id="dict-discover-title" className="section-title" style={{ margin: 0 }}>Upptäck ord</h2>
-        <button type="button" className="btn ghost small" onClick={() => { setSeed(Math.random()); setSpin((n) => n + 1); }} aria-label="Blanda nya ord">
-          <span className="dice" key={spin}><Icon name="dice" size={18} /></span> Blanda
-        </button>
+        <h2 id="dict-lists-title" className="section-title" style={{ margin: 0 }}>Mina listor</h2>
+        {lists.length > 0 && <a className="btn ghost small" href={href({ name: 'lists' })}>Alla</a>}
       </div>
-      <div className="discover-grid" key={seed}>
-        {picks.map((id, i) => {
-          const ref = repo.getLex(id)!;
-          return (
-            <a key={id} className="discover-tile" href={href({ name: 'dictionary', entryId: ref.entry.id })} style={{ animationDelay: `${i * 50}ms` }}>
-              <WordImage senseId={id} size={72} label={ref.entry.lemma} />
-              <strong lang="sv">{ref.entry.lemma}</strong>
-              <Ja text={ref.sense.ja} className="xsmall ja-gloss" />
+      <ul className="list card" style={{ padding: '0 12px' }}>
+        <li>
+          <a className="list-item" href={href({ name: 'dictionary', tab: 'saved' })}>
+            <span className="icon-circle" aria-hidden><Icon name="star" size={18} /></span>
+            <span className="grow"><strong>Sparade ord</strong><br /><span className="xsmall muted">{savedCount ? `${savedCount} ord` : 'Tryck på ”Spara ord” i en ordpost'}</span></span>
+            <Icon name="chevron" size={18} />
+          </a>
+        </li>
+        {lists.slice(0, 5).map((l) => (
+          <li key={l.id} className="row" style={{ gap: 8 }}>
+            <a className="list-item grow" href={href({ name: 'list', id: l.id })}>
+              <span className="icon-circle" aria-hidden><Icon name="bookmark" size={18} /></span>
+              <span className="grow"><strong>{l.name}</strong><br /><span className="xsmall muted">{l.senseIds.length} ord</span></span>
             </a>
-          );
-        })}
-      </div>
-      <button type="button" className="btn secondary block" onClick={random}><Icon name="dice" size={18} /> Slumpa ett ord</button>
+            <button className="btn small" disabled={!l.senseIds.length} onClick={() => void practise(l.senseIds, l.id)} aria-label={`Öva på ${l.name}`}>Öva</button>
+          </li>
+        ))}
+        <li>
+          <button type="button" className="list-item" aria-label="Ny lista: välj ord och spara dem som en lista" onClick={() => { startSelecting(); window.scrollTo({ top: 0 }); }}>
+            <span className="icon-circle" aria-hidden><Icon name="plus" size={18} /></span>
+            <span className="grow" style={{ textAlign: 'left' }}><strong>Ny lista</strong><br /><span className="xsmall muted">Välj ord och spara dem som en lista att öva på</span></span>
+          </button>
+        </li>
+      </ul>
     </section>
   );
 }
 
 function UraraTip() {
   const [i] = useState(() => Math.floor(Math.random() * TIPS.length));
+  const tab = useTabVisit();
   return (
     <div className="row dict-tip">
-      <Avatar name="urara-tanker" size={56} label="Urara" />
+      <Avatar key={tab.visit} name="urara-tanker" size={56} play={tab.active} label="Urara" />
       <p className="dict-tip-bubble small">{TIPS[i]}</p>
     </div>
   );
@@ -168,7 +186,7 @@ function WordList() {
         ))}
       </div>
       <div className="section-title">{letter === '#' ? 'Övriga' : letter.toUpperCase()} · {fmt(words.length)} av {fmt(repo.lexicon.length)} ord</div>
-      <ul className="list card" style={{ padding: '0 16px' }}>
+      <ul className="list card word-list" style={{ padding: '0 16px' }} aria-label="Orden A–Ö">
         {words.slice(0, shown).map((e) => {
           const label = <span className="grow word-row"><strong lang="sv">{e.lemma}</strong><Ja text={e.senses[0]!.ja} className="small ja-gloss" /></span>;
           if (!sel.active) return <li key={e.id}><a className="list-item" href={href({ name: 'dictionary', entryId: e.id })}>{label}</a></li>;
@@ -219,7 +237,7 @@ export function DictionaryScreen({ entryId, tab }: { entryId?: string; tab?: 'sa
         <nav className="row dict-head-tools" role="tablist" aria-label="Ordboken">
           {tab === 'saved'
             ? <a role="tab" aria-selected={false} className="dict-head-btn" href={href({ name: 'dictionary' })}><Icon name="search" size={18} /> Sök</a>
-            : <a role="tab" aria-selected={false} className="dict-head-btn" href={href({ name: 'dictionary', tab: 'saved' })} aria-label={`Sparade ord (${saved.length})`}><Icon name="bookmark" size={18} /><span className="dict-head-count">{saved.length}</span></a>}
+            : <a role="tab" aria-selected={false} className="dict-head-btn" href={href({ name: 'dictionary', tab: 'saved' })} aria-label={`Sparade ord (${saved.length})`}><Icon name="star" size={18} /><span className="dict-head-label">Sparade</span><span className="dict-head-count">· {saved.length}</span></a>}
           {!sel.active && <button type="button" className="dict-head-btn" onClick={() => startSelecting()} aria-label="Välj ord"><Icon name="check" size={18} /> Välj</button>}
         </nav>
       </div>
@@ -261,16 +279,10 @@ export function DictionaryScreen({ entryId, tab }: { entryId?: string; tab?: 'sa
             <>
               <RecentLookups />
               <TodaysWord />
-              {!sel.active && saved.length > 0 && (
-                <a className="card row" href={href({ name: 'dictionary', tab: 'saved' })} style={{ gap: 12, textDecoration: 'none', color: 'inherit' }}>
-                  <span className="icon-circle" aria-hidden><Icon name="bookmark" size={18} /></span>
-                  <span className="grow"><strong>Sparade ord</strong><br /><span className="xsmall muted">{saved.length} ord</span></span>
-                  <Icon name="chevron" size={18} />
-                </a>
-              )}
+              {!sel.active && <DictToolsGrid />}
+              {!sel.active && <DictLists savedCount={saved.length} />}
               {browse || sel.active ? <WordList /> : (
                 <>
-                  <Discover />
                   <button className="btn secondary block" onClick={() => { remembered.browse = true; setBrowse(true); }}>Bläddra A–Ö · {fmt(repo.lexicon.length)} ord</button>
                   <UraraTip />
                 </>

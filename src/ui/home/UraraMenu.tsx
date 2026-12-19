@@ -8,13 +8,14 @@ import { useLiveQuery } from 'dexie-react-hooks';
 import { getDb, getMeta } from '../../storage/db';
 import { saveBackupFile } from '../../storage/backup';
 import { toast } from '../components/Toast';
-import { href, navigate, type Route } from '../app/router';
+import { goBack, href, type Route } from '../app/router';
 import { Avatar } from '../avatar/Avatar';
-import { SideDrawer } from '../components/SideDrawer';
+import { PageHeader } from '../components/PageHeader';
+import { chapterState } from '../../rewards/chapters';
 import { Icon } from '../components/Icon';
 import { Ja } from '../components/Ja';
 import { useRef, useState } from 'react';
-import { useToday, useSettings } from '../app/hooks';
+import { useStreak, useToday, useSettings } from '../app/hooks';
 import { getContent } from '../../content/repository';
 import { wordOfTheDay } from '../../daily/wordOfTheDay';
 import { getSpeech } from '../../audio/speech';
@@ -26,17 +27,6 @@ export function backupAgeSv(last: number | undefined, now = Date.now()): string 
   const days = Math.floor((now - last) / 86_400_000);
   return `Senaste kopia: ${days <= 0 ? 'i dag' : days === 1 ? 'i går' : `för ${days} dagar sedan`}`;
 }
-function BackupRow() {
-  const last = useLiveQuery(() => getMeta<number>('lastBackupAt'), []);
-  const [busy, setBusy] = useState(false);
-  return (
-    <button type="button" className="card row backup-row" disabled={busy} onClick={async () => { setBusy(true); try { if (await saveBackupFile()) toast('Säkerhetskopian är sparad'); } finally { setBusy(false); } }}>
-      <span className="icon-circle" aria-hidden><Icon name="share" size={18} /></span>
-      <span className="grow" style={{ textAlign: 'left' }}><strong>Säkerhetskopia</strong><br /><span className="xsmall muted">{backupAgeSv(last)} · Spara nu</span></span>
-    </button>
-  );
-}
-
 /** 1.18 (R10): a hidden thing – five quick taps on Urara and she says a Swedish sentence with today's word. */
 function UraraSays() {
   const today = useToday();
@@ -58,7 +48,7 @@ function UraraSays() {
   };
   return (
     <>
-      <button type="button" className="urara-profile-pic" onClick={() => void tap()} aria-label="Uraras profilbild"><Avatar name="urara" size={84} play={!!said} always label="Uraras profilbild" /></button>
+      <button type="button" className="urara-profile-pic" onClick={() => void tap()} aria-label="Uraras profilbild"><Avatar name="urara" size={126} play={!!said} always label="Uraras profilbild" /></button>
       {said && (
         <div className="urara-says card small" role="status">
           <span lang="sv">{said.sv}</span>
@@ -69,38 +59,63 @@ function UraraSays() {
   );
 }
 
-export function UraraMenu({ chapter, onClose }: { chapter: { chapter: number; done: number } | null; onClose: () => void }) {
+/**
+ * 1.18.8 (produktägarens val 9 ur planen "ordboken, startsidan och Uraras meny"): Urara's menu is a page of its own
+ * with a back arrow – her big picture (five quick taps and she says a sentence), three numbers about the learner
+ * and one list in one style. Until 1.18.8 it was a side drawer with her name twice and the backup in a card apart.
+ */
+export function UraraPage() {
   const lists = useLiveQuery(() => getDb().wordLists.count(), [], 0);
-  const go = (r: Route) => (e: React.MouseEvent) => { e.preventDefault(); onClose(); navigate(r); };
+  const learned = useLiveQuery(() => getDb().cards.count(), [], 0);
+  const streak = useStreak();
+  const progress = useLiveQuery(() => getDb().moduleProgress.toArray(), [], []);
+  const chapter = chapterState(progress.filter((p) => p.status === 'completed').length);
+  const last = useLiveQuery(() => getMeta<number>('lastBackupAt'), []);
+  const [busy, setBusy] = useState(false);
+  const days = streak?.current ?? 0;
   const rows: { route: Route; icon: string; title: string; sub: string }[] = [
     { route: { name: 'lists' }, icon: 'bookmark', title: 'Mina listor', sub: lists ? `${lists} ${lists === 1 ? 'lista' : 'listor'} · öva på dina egna ord` : 'Välj ord i ordboken och spara dem som en lista' },
     { route: { name: 'stats' }, icon: 'chart', title: 'Statistik', sub: 'Dagens siffror, prognosen och historiken' },
-    { route: { name: 'chapters' }, icon: 'chest', title: 'Kapitel och pokaler', sub: chapter ? `Kapitel ${chapter.chapter} · modul ${chapter.done + 1} av 10` : 'En kista efter var tionde modul' },
-    { route: { name: 'settings' }, icon: 'gear', title: 'Inställningar', sub: 'Ljud, figurer, repetition, säkerhetskopia och nivåtest' },
+    { route: { name: 'chapters' }, icon: 'chest', title: 'Kapitel och pokaler', sub: `Kapitel ${chapter.chapter} · modul ${Math.min(10, chapter.done + 1)} av 10` },
   ];
+  const backup = async () => { setBusy(true); try { if (await saveBackupFile()) toast('Säkerhetskopian är sparad'); } finally { setBusy(false); } };
   return (
-    <SideDrawer title="Urara" onClose={onClose}>
-      <div className="stack urara-menu">
-        <div className="row urara-profile" style={{ gap: 14 }}>
-          <UraraSays />
-          <span className="grow">
-            <strong className="urara-name">Urara</strong><br />
-            <Ja text="{今日|きょう}も{一緒|いっしょ}にがんばろう！" className="small muted" />
-          </span>
-        </div>
-        <BackupRow />
-        <ul className="list card" style={{ padding: '0 12px' }} aria-label="Uraras meny">
-          {rows.map((r) => (
-            <li key={r.title}>
-              <a className="list-item" href={href(r.route)} onClick={go(r.route)}>
-                <span className="icon-circle" aria-hidden><Icon name={r.icon} size={18} /></span>
-                <span className="grow"><strong>{r.title}</strong><br /><span className="xsmall muted">{r.sub}</span></span>
-                <Icon name="chevron" size={18} />
-              </a>
-            </li>
-          ))}
-        </ul>
+    <div className="stack urara-page">
+      <PageHeader title="Urara" onBack={() => goBack({ name: 'home' })} />
+      <div className="urara-hero">
+        <UraraSays />
+        <Ja text="{今日|きょう}も{一緒|いっしょ}にがんばろう！" className="small muted" as="div" />
       </div>
-    </SideDrawer>
+      <div className="urara-stats" role="list" aria-label="Dina siffror">
+        <a role="listitem" className="urara-stat streak" href={href({ name: 'stats' })}><strong>{days}</strong><span className="xsmall muted">{days === 1 ? 'dag i rad' : 'dagar i rad'}</span></a>
+        <a role="listitem" className="urara-stat words" href={href({ name: 'stats' })}><strong>{learned.toLocaleString('sv-SE')}</strong><span className="xsmall muted">inlärda ord</span></a>
+        <a role="listitem" className="urara-stat chapter" href={href({ name: 'chapters' })}><strong>{Math.min(10, chapter.done)}/10</strong><span className="xsmall muted">kapitel {chapter.chapter}</span></a>
+      </div>
+      <ul className="list card" style={{ padding: '0 12px' }} aria-label="Uraras meny">
+        {rows.map((r) => (
+          <li key={r.title}>
+            <a className="list-item" href={href(r.route)}>
+              <span className="icon-circle" aria-hidden><Icon name={r.icon} size={18} /></span>
+              <span className="grow"><strong>{r.title}</strong><br /><span className="xsmall muted">{r.sub}</span></span>
+              <Icon name="chevron" size={18} />
+            </a>
+          </li>
+        ))}
+        <li>
+          <button type="button" className="list-item backup-row" disabled={busy} onClick={() => void backup()}>
+            <span className="icon-circle" aria-hidden><Icon name="share" size={18} /></span>
+            <span className="grow" style={{ textAlign: 'left' }}><strong>Säkerhetskopia</strong><br /><span className="xsmall muted">{backupAgeSv(last)} · Spara nu</span></span>
+            {!last && <span className="backup-due" aria-label="Ingen kopia sparad" />}
+          </button>
+        </li>
+        <li>
+          <a className="list-item" href={href({ name: 'settings' })}>
+            <span className="icon-circle" aria-hidden><Icon name="gear" size={18} /></span>
+            <span className="grow"><strong>Inställningar</strong><br /><span className="xsmall muted">Ljud, figurer, repetition och nivåtest</span></span>
+            <Icon name="chevron" size={18} />
+          </a>
+        </li>
+      </ul>
+    </div>
   );
 }

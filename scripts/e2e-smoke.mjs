@@ -342,10 +342,13 @@ try {
   assert((await page.getByRole('region', { name: 'Stigen' }).count()) === 0, '1.17: the home screen has no stig');
   assert(await visible(page.locator('.day-card [data-part="module"]').getByText('Börja')), '1.18: the day\'s card has one "Börja", for the module on day 1');
   assert((await page.locator('.day-card .today-go').count()) === 1, '1.18: exactly one button on the day\'s card');
-  await page.getByRole('button', { name: /^Uraras meny/ }).click();
-  assert(await visible(page.getByRole('list', { name: 'Uraras meny' }).getByRole('link', { name: /Inställningar/ })), '1.17: Urara\'s menu has Statistik, Kapitel och pokaler, Inställningar');
-  await shot('02a-urara-menu');
-  await page.getByRole('button', { name: 'Stäng' }).click();
+  // 1.18.8 (val 9): Urara's face opens her own page instead of a drawer.
+  await page.getByRole('button', { name: /^Uraras sida/ }).click();
+  assert(await visible(page.getByRole('list', { name: 'Uraras meny' }).getByRole('link', { name: /Inställningar/ })), '1.18.8: Urara\'s page has Statistik, Kapitel och pokaler, Inställningar');
+  assert(await visible(page.getByRole('list', { name: 'Dina siffror' })), '1.18.8: Urara\'s page shows the numbers');
+  await shot('02a-urara-page');
+  await page.getByRole('button', { name: 'Tillbaka' }).click();
+  await homeReady();
   // 1.7 (etapp 4), 1.17: the stig is in Kurser – the recommended module, and a coming module's menu
   await page.getByRole('navigation', { name: 'Huvudnavigering' }).getByRole('link', { name: 'Kurser' }).click();
   {
@@ -523,21 +526,27 @@ try {
   await runExercises('Dagens repetition är klar!');
   await click('Till startsidan');
   // 1.6 (etapp 3): the text review comes after the word review
-  await page.locator('.day-card [data-part="text"]').first().click();
+  // 1.18.8 (val 1): the text questions are in the Repetition tab, not on the home screen.
+  assert(!(await page.locator('.day-card').getByText(/Dagens text/).isVisible().catch(() => false)), '1.18.8: no text row on the home screen');
+  await page.getByRole('navigation', { name: 'Huvudnavigering' }).getByRole('link', { name: 'Repetition' }).click();
+  await page.getByRole('link', { name: 'Dagens textfrågor' }).click();
   await page.getByRole('heading', { level: 1 }).first().waitFor();
   await shot('08a-text-review');
   await click(/Jag har läst texten/);
   await answerQuestions('Klar med textrepetitionen');
   assert(await visible(page.getByText('Textrepetitionen är klar!')), 'the text review is done after three questions');
   await click('Till startsidan');
-  assert(await visible(page.locator('.day-card').getByText(/Dagens text/)), 'the home screen shows the day\'s text');
+  await page.getByRole('navigation', { name: 'Huvudnavigering' }).getByRole('link', { name: 'Repetition' }).click();
+  assert(await visible(page.getByRole('link', { name: 'Dagens textfrågor' }).getByText(/3 av 3 frågor/)), '1.18.8: the Repetition tab shows the day\'s text questions as done');
+  await page.goto(BASE);
+  await homeReady();
   await startModule();
   await doModule('Ordklasser');
 
   // 1.17 (D2): Statistik opens from Urara's menu; switching tabs glides without errors.
   await page.goto(BASE);
   await homeReady();
-  await page.getByRole('button', { name: /^Uraras meny/ }).click();
+  await page.getByRole('button', { name: /^Uraras sida/ }).click();
   await page.getByRole('list', { name: 'Uraras meny' }).getByRole('link', { name: /Statistik/ }).click();
   assert(await visible(page.getByRole('heading', { name: 'Statistik' })), 'Statistik tab opens');
   await shot('08b-stats');
@@ -585,7 +594,7 @@ try {
   await click('Pausa');
   await page.goto(BASE);
   await homeReady();
-  await page.getByRole('button', { name: /^Uraras meny/ }).click();
+  await page.getByRole('button', { name: /^Uraras sida/ }).click();
   await page.getByRole('list', { name: 'Uraras meny' }).getByRole('link', { name: /Mina listor/ }).click();
   assert(await visible(page.getByRole('list', { name: 'Mina listor' }).getByText('Kemi')), '1.17: Mina listor in Urara\'s menu has the list');
   assert(await visible(page.getByText('Fortsätt öva')), '1.17: the paused round can be continued');

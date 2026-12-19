@@ -31,6 +31,8 @@ import { startOnboarded, useSettings, useToday } from './hooks';
 import { ErrorBoundary } from './ErrorBoundary';
 import { prefetchAfterStart } from './prefetch';
 import { PairDrillScreen } from '../screens/PairDrill';
+import { DictToolScreen } from '../screens/DictTools';
+import { UraraPage } from '../home/UraraMenu';
 import { MissedDrillScreen } from '../screens/MissedDrill';
 import { CourseScreen, PathScreen, SystemScreen, TrackScreen } from '../screens/Courses';
 import { ChapterTalk, ChaptersScreen, RewardScreen } from '../screens/Rewards';
@@ -58,7 +60,8 @@ function Screen({ route }: { route: Route }) {
     case 'chapterTest': return <ChapterTestScreen key={route.chapter} chapter={route.chapter} />;
     case 'quickRound': return <QuickRoundScreen />;
     case 'bonus': return <BonusScreen />;
-    case 'dictionary': return <DictionaryScreen key={`${route.entryId}${route.tab}`} entryId={route.entryId} tab={route.tab} />;
+    case 'dictionary': return route.tool ? <DictToolScreen key={route.tool} tool={route.tool} /> : <DictionaryScreen key={`${route.entryId}${route.tab}`} entryId={route.entryId} tab={route.tab} />;
+    case 'urara': return <UraraPage />;
     case 'settings': return <SettingsScreen />;
     case 'stats': return <StatsScreen />;
     case 'placement': return <PlacementScreen />;

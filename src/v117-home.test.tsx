@@ -15,6 +15,7 @@ import { themeWordFor } from './ui/art/themeWord';
 import { greetingDue, markGreeted } from './ui/avatar/greeting';
 import { DictionarySheetProvider } from './ui/dictionary/DictionarySheet';
 import { Home } from './ui/screens/Home';
+import { UraraPage } from './ui/home/UraraMenu';
 import { SystemsOverview } from './ui/screens/Courses';
 
 describe('1.17 del 2: startsidan', () => {
@@ -30,10 +31,18 @@ describe('1.17 del 2: startsidan', () => {
     expect(container.querySelector('.path-panel')).toBeNull();
     expect(container.querySelector('.system-bars')).toBeNull();
     expect(screen.queryByRole('link', { name: 'Inställningar' })).toBeNull();
-    fireEvent.click(screen.getByRole('button', { name: /^Uraras meny/ }));
+    // 1.18.8 (val 9): her face opens her own page.
+    fireEvent.click(screen.getByRole('button', { name: /^Uraras sida/ }));
+    expect(location.hash).toBe('#/urara');
+  });
+
+  it('1.18.8: Urara\'s page has her picture, three numbers and one list with the backup in it', async () => {
+    render(<UraraPage />);
     const menu = await screen.findByRole('list', { name: 'Uraras meny' });
-    expect([...menu.querySelectorAll('strong')].map((s) => s.textContent)).toEqual(['Mina listor', 'Statistik', 'Kapitel och pokaler', 'Inställningar']);
+    expect([...menu.querySelectorAll('strong')].map((s) => s.textContent)).toEqual(['Mina listor', 'Statistik', 'Kapitel och pokaler', 'Säkerhetskopia', 'Inställningar']);
     expect(screen.getByRole('img', { name: 'Uraras profilbild' })).toBeTruthy();
+    expect(screen.getByRole('list', { name: 'Dina siffror' }).textContent).toContain('inlärda ord');
+    expect(screen.getAllByText('Urara').length).toBe(1);
   });
 
   it('the tab bar is Hem, Kurser, Repetition, Ordbok (D2)', () => {

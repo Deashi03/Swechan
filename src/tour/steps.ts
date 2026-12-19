@@ -58,12 +58,12 @@ export const TOUR_STEPS: TourStep[] = [
     ja: 'ここがあなたのメニュー。{自分|じぶん}の{顔|かお}を{押|お}してね。',
   },
   {
-    id: 'menu-rows', route: { name: 'home' }, target: ['ul[aria-label="Uraras meny"]'], avatar: 'jonathan-applad', advance: 'next', nextLabel: 'Nästa',
-    sv: 'Statistik, kapitel och pokaler (en kista efter var tionde modul), dina egna ordlistor och inställningarna.',
-    ja: '{統計|とうけい}、{章|しょう}とトロフィー（10モジュールごとに{宝箱|たからばこ}）、{自分|じぶん}の{単語|たんご}リスト、そして{設定|せってい}。',
+    id: 'menu-rows', route: { name: 'urara' }, target: ['ul[aria-label="Uraras meny"]'], avatar: 'jonathan-applad', advance: 'next', nextLabel: 'Nästa',
+    sv: 'Dina egna ordlistor, statistik, kapitel och pokaler (en kista efter var tionde modul), säkerhetskopian och inställningarna.',
+    ja: '{自分|じぶん}の{単語|たんご}リスト、{統計|とうけい}、{章|しょう}とトロフィー（10モジュールごとに{宝箱|たからばこ}）、バックアップ、そして{設定|せってい}。',
   },
   {
-    id: 'courses-tab', route: { name: 'home' }, target: tab('#/explore'), avatar: 'jonathan', advance: 'pass',
+    id: 'courses-tab', route: { name: 'urara' }, target: tab('#/explore'), avatar: 'jonathan', advance: 'pass',
     sv: 'Kurser. Tryck här.',
     ja: 'コース。ここを{押|お}して。',
   },
@@ -91,6 +91,11 @@ export const TOUR_STEPS: TourStep[] = [
     id: 'dict', route: { name: 'dictionary' }, target: ['input[aria-label="Sök i ordboken"]'], avatar: 'jonathan-funderar', advance: 'next', nextLabel: 'Nästa',
     sv: 'Sök på svenska, japanska eller kana. Spara ord du vill komma ihåg.',
     ja: 'スウェーデン{語|ご}、{日本語|にほんご}、かなで{検索|けんさく}できます。{覚|おぼ}えたい{言葉|ことば}は{保存|ほぞん}しよう。',
+  },
+  {
+    id: 'dict-tools', route: { name: 'dictionary' }, target: ['.dict-tools'], avatar: 'jonathan-applad', advance: 'next', nextLabel: 'Nästa',
+    sv: 'Fyra verktyg: böjning, jämför ord, en eller ett och fraser. Under dem ligger dina sparade ord och listor.',
+    ja: '４つの{道具|どうぐ}：{活用|かつよう}、{言葉|ことば}の{比較|ひかく}、en か ett か、フレーズ。その{下|した}に{保存|ほぞん}した{言葉|ことば}とリストがあります。',
   },
   {
     id: 'home-tab', route: { name: 'dictionary' }, target: tab('#/'), avatar: 'jonathan', advance: 'pass',

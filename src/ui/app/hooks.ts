@@ -4,7 +4,7 @@ import { getMeta } from '../../storage/db';
 import { DEFAULT_SETTINGS, getSettings } from '../../storage/settings';
 import type { Settings, StreakState } from '../../storage/types';
 import { getDb } from '../../storage/db';
-import { now, todayStudyDate } from '../../lib/clock';
+import { now, onClockChange, todayStudyDate } from '../../lib/clock';
 import { loadTrackPath, trackPathIfLoaded } from '../../content/trackPathRuntime';
 import type { TrackPath } from '../../content/tracks';
 
@@ -55,7 +55,8 @@ export function useToday(): string | null {
     update();
     const id = setInterval(update, 60_000);
     document.addEventListener('visibilitychange', update);
-    return () => { alive = false; clearInterval(id); document.removeEventListener('visibilitychange', update); };
+    const off = onClockChange(update);
+    return () => { alive = false; clearInterval(id); off(); document.removeEventListener('visibilitychange', update); };
   }, [settings.timeZone]);
   return today;
 }
