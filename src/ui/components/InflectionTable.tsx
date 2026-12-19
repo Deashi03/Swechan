@@ -78,7 +78,9 @@ export function InflectionTable({ inflection, senseId, notes = true }: { inflect
       // First at a size that is still easy to read; if that is not enough (a narrow phone, a long word), the row
       // names move above their forms so the forms get the whole width, and only then smaller.
       delete table.dataset.stack;
-      if (shrink(0.88)) return;
+      // A row of forms (verbs, adjectives, phrases) keeps its columns longer than the noun grid does: one column
+      // for five forms makes the word card too tall for a small phone.
+      if (shrink(table.classList.contains('infl-line') ? 0.72 : 0.88)) return;
       table.dataset.stack = '1';
       shrink(0.54);
     };
