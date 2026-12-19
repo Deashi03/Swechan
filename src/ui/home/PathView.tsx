@@ -11,6 +11,7 @@ import { createPortal } from 'react-dom';
 import { useTabActive } from '../app/tabActive';
 import { HOP, HOP_STAMP, hopScene, reduced } from '../../feedback/fx';
 import { getContent } from '../../content/repository';
+import { navigate } from '../app/router';
 import type { SystemId, TrackPath } from '../../content/tracks';
 import type { PathStep } from '../../modules/pathWindow';
 import { Avatar } from '../avatar/Avatar';
@@ -335,6 +336,21 @@ export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, ti
           <ol className="path-steps">
             {steps.map((s, i) => {
               if (i < lo || i > hi) return null;
+              if (s.test) {
+                const tp = pts[i]!;
+                const tLeft = straight ? i % 2 === 1 : tp.x > 50;
+                return (
+                  <li key={s.moduleId} className={`path-step path-test ${s.test.open ? 'open' : 'locked'} ${s.systemId ?? 'other'}`} style={{ top: tp.y, left: `${tp.x}%` }}>
+                    <button className="path-node test-node" aria-label={`Kapitelprov: ${s.test.titleSv}, ${s.test.open ? 'öppet' : 'öppnas när kapitlets moduler är klara'}`} onClick={() => navigate({ name: 'subjectTest', id: s.test!.chapterId })}>
+                      <Icon name={s.test.open ? 'star' : 'lock'} size={compact ? 16 : 20} />
+                    </button>
+                    {!compact && <span className={`path-label ${tLeft ? 'left' : 'right'}`} aria-hidden>
+                      <strong>Kapitelprov</strong>
+                      <span className="path-sub"><span className="path-sub-text">{s.test.titleSv}</span></span>
+                    </span>}
+                  </li>
+                );
+              }
               const m = repo.getModule(s.moduleId);
               if (!m) return null;
               const place = path.placeOf(s.moduleId);

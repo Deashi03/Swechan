@@ -9,17 +9,19 @@
  */
 import { getSettings } from '../storage/settings';
 import { getContent } from './repository';
+import type { ChapterIndex } from './chapters';
 import type { MixedFile, ModulePlace, TrackConfig, TrackOrderFile, TrackPath } from './tracks';
 
-type Loaded = { t: typeof import('./tracks'); config: TrackConfig; order: TrackOrderFile; mixed: MixedFile };
+type Loaded = { t: typeof import('./tracks'); config: TrackConfig; order: TrackOrderFile; mixed: MixedFile; chapters: ChapterIndex };
 
 let loading: Promise<Loaded> | null = null;
 const paths = new Map<string, TrackPath>();
 let last: TrackPath | null = null;
 
 function loadData(): Promise<Loaded> {
-  loading ??= Promise.all([import('./tracks'), import('./data/tracks/systems.json'), import('./data/tracks/order.json'), import('./data/tracks/mixed.json')]).then(([t, config, order, mixed]) => ({
+  loading ??= Promise.all([import('./tracks'), import('./data/tracks/systems.json'), import('./data/tracks/order.json'), import('./data/tracks/mixed.json'), import('./data/tracks/chapters.json'), import('./chapters')]).then(([t, config, order, mixed, chapters, ch]) => ({
     t, config: t.TrackConfig.parse(config.default), order: t.TrackOrderFile.parse(order.default), mixed: t.MixedFile.parse(mixed.default),
+    chapters: new ch.ChapterIndex(ch.ChapterFile.parse(chapters.default)),
   }));
   return loading;
 }
@@ -30,11 +32,12 @@ const areaOf = (id: string) => getContent().getModule(id)?.categoryId.slice(0, 7
 /** The path for a focus (etapp 11: a path id; `undefined`: the learner's own, from the settings). */
 export async function loadTrackPath(focus?: string | null): Promise<TrackPath> {
   const f = focus === undefined ? (await getSettings()).focusPath : focus;
-  const { t, config, order, mixed } = await loadData();
+  const { t, config, order, mixed, chapters } = await loadData();
   const key = f ?? '';
   let path = paths.get(key);
   if (!path) {
     path = new t.TrackPath(config, order, f, mixed, areaOf);
+    path.chapters = chapters;
     paths.set(key, path);
   }
   if (focus === undefined) last = path;

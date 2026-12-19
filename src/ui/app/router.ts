@@ -48,6 +48,8 @@ export type Route =
   | { name: 'reward' }
   | { name: 'chapterTalk'; chapter: number }
   | { name: 'chapterTest'; chapter: number }
+  /* Kapitel per underämne (2026-12-19): the chapter test of a subject chapter, "R06-A03.1" */
+  | { name: 'subjectTest'; id: string }
   | { name: 'quickRound' }
   | { name: 'bonus' };
 
@@ -92,6 +94,7 @@ export function parseHash(hash: string): Route {
       if (b && /^\d+$/.test(b) && c === 'test') return { name: 'chapterTest', chapter: Number(b) };
       return { name: 'chapters' };
     case 'reward': return { name: 'reward' };
+    case 'prov': return b ? { name: 'subjectTest', id: b } : { name: 'explore' };
     case 'lists': return b ? { name: 'list', id: b } : { name: 'lists' };
     case 'urara': return { name: 'urara' };
     default: return { name: 'home' };
@@ -121,6 +124,7 @@ export function href(r: Route): string {
     case 'course': return `#/courses/kurs/${e(r.id)}`;
     case 'chapterTalk': return `#/chapters/${r.chapter}/talk`;
     case 'chapterTest': return `#/chapters/${r.chapter}/test`;
+    case 'subjectTest': return `#/prov/${e(r.id)}`;
     case 'quickRound': return '#/review/quick';
     case 'bonus': return '#/review/bonus';
     case 'dictionary': return r.tool ? `#/dictionary/tool/${r.tool}` : r.tab === 'saved' ? '#/dictionary/saved' : r.entryId ? `#/dictionary/${e(r.entryId)}` : '#/dictionary';

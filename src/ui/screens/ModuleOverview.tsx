@@ -17,7 +17,8 @@ import { getContent } from '../../content/repository';
 import type { ModuleMeta as Module } from '../../content/schema';
 import { getModuleProgress, isStepUnlocked, learnPartLabel, learnPartWaiting } from '../../modules/moduleService';
 import { modulePlace } from '../../content/trackPathRuntime';
-import { useToday } from '../app/hooks';
+import { useToday, useTrackPath } from '../app/hooks';
+import { chapterLabelSv } from '../../content/chapters';
 import { getDb } from '../../storage/db';
 import type { ModuleProgressRecord, StepId } from '../../storage/types';
 import { goBack, href, navigate } from '../app/router';
@@ -78,6 +79,8 @@ export function ModuleOverview({ id }: { id: string }) {
   const [place, setPlace] = useState<Awaited<ReturnType<typeof modulePlace>>>(null);
   useEffect(() => { modulePlace(id).then(setPlace).catch(() => setPlace(null)); }, [id]);
   const today = useToday();
+  // Kapitel per underämne (2026-12-19): "Fysik · kap. 1 · modul 3 av 10".
+  const chapter = useTrackPath()?.chapters?.placeOf(id);
   const dict = useDictionarySheet();
   const mixed = useMixedState(id);
   const order = useOrderInfo(id);
@@ -99,6 +102,7 @@ export function ModuleOverview({ id }: { id: string }) {
     <div className="stack">
       <PageHeader title={catPath[catPath.length - 1]?.titleSv ?? 'Kurser'} onBack={() => { const parent = catPath[catPath.length - 1]; goBack(parent ? { name: 'explore', categoryId: parent.catalogCategoryId } : { name: 'explore' }); }} />
       <header>
+        {chapter && <div className="chapter-mark">{chapterLabelSv(chapter)}</div>}
         <h1>{m.titleSv}</h1>
         <Ja text={m.titleJa} className="muted" as="div" />
         <p className="small" style={{ marginTop: 8 }}>{m.descriptionSv}</p>
