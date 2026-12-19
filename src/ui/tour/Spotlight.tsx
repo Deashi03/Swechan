@@ -1,0 +1,177 @@
+/**
+ * 1.20.1: the spotlight and Jonathan's bubble, shared by the tour on the app's screens (TourOverlay.tsx) and the
+ * pauses inside the tutorial module (CoachMarks below). The screen darkens except for a hole around the thing that
+ * is shown (an SVG path with an even-odd hole, so taps in the hole reach the real element and taps on the dark part
+ * reach nothing). The bubble stands above or below the hole and speaks Japanese; the Swedish line is shown only
+ * while the introduction is being developed (config/intro.ts).
+ */
+import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react';
+import { introEveryStart } from '../../config/intro';
+import { fx } from '../../feedback/fx';
+import type { CoachMark } from '../../tour/tutorial';
+import { Avatar } from '../avatar/Avatar';
+import type { AvatarName } from '../avatar/moments';
+import { Ja } from '../components/Ja';
+
+type Box = { x: number; y: number; w: number; h: number };
+const PAD = 8;
+
+function findTarget(selectors: readonly string[] | undefined): HTMLElement | null {
+  for (const sel of selectors ?? []) {
+    for (const el of Array.from(document.querySelectorAll<HTMLElement>(sel))) {
+      const r = el.getBoundingClientRect();
+      if (r.width > 0 && r.height > 0) return el;
+    }
+  }
+  return null;
+}
+
+const sameBox = (a: Box | null, b: Box | null) =>
+  a === b || (!!a && !!b && Math.abs(a.x - b.x) < 0.5 && Math.abs(a.y - b.y) < 0.5 && Math.abs(a.w - b.w) < 0.5 && Math.abs(a.h - b.h) < 0.5);
+
+export type SpotlightProps = {
+  id: string;
+  target?: readonly string[];
+  /** false: the target is not looked for yet (the step's screen is not shown). */
+  ready?: boolean;
+  /**
+   * 'next': a button in the bubble (nothing in the spotlight can be tapped); 'tap': a tap on the spotlit element,
+   * which does nothing else; 'pass': a tap on it, which also does what it always does.
+   */
+  advance: 'next' | 'tap' | 'pass';
+  ja: string;
+  sv: string;
+  avatar: AvatarName;
+  /** Japanese text of the button for 'next'. */
+  nextLabel?: string;
+  /** The mark stays unseen until its target is on the screen. */
+  wait?: boolean;
+  dots?: ReactNode;
+  label: string;
+  onAdvance: () => void;
+  onSkip?: () => void;
+};
+
+export function Spotlight({ id, target: selectors, ready = true, advance, ja, sv, avatar, nextLabel, wait, dots, label, onAdvance, onSkip }: SpotlightProps) {
+  const [box, setBox] = useState<Box | null>(null);
+  const [lost, setLost] = useState(false);
+  const target = useRef<HTMLElement | null>(null);
+  const go = useRef(onAdvance);
+  go.current = onAdvance;
+
+  // Follow the target: it can scroll, slide in with its tab or appear late (the drawer, the answer box).
+  useLayoutEffect(() => {
+    if (!selectors) return;
+    let raf = 0;
+    let scrolled = false;
+    let last: Box | null = null;
+    const started = performance.now();
+    const tick = () => {
+      const el = ready ? findTarget(selectors) : null;
+      target.current = el;
+      let next: Box | null = null;
+      if (el) {
+        const r = el.getBoundingClientRect();
+        if (!scrolled && (r.top < 60 || r.bottom > window.innerHeight - 90)) { el.scrollIntoView({ block: 'center', behavior: 'smooth' }); }
+        scrolled = true;
+        // A target taller than the screen (a whole exercise) is lit only where it shows.
+        const top = Math.max(r.top - PAD, 4);
+        const bottom = Math.min(r.bottom + PAD, window.innerHeight - 4);
+        next = { x: Math.max(r.left - PAD, 2), y: top, w: Math.min(r.width + PAD * 2, window.innerWidth - 4), h: Math.max(bottom - top, 28) };
+      }
+      if (!sameBox(next, last)) { last = next; setBox(next); }
+      if (!el && !wait && performance.now() - started > 2500) setLost(true);
+      raf = requestAnimationFrame(tick);
+    };
+    raf = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(raf);
+  }, [selectors, ready, wait]);
+
+  // A tap on the target moves on. 'tap' keeps the tap from doing anything else.
+  useEffect(() => {
+    if (advance === 'next' || !selectors) return;
+    const onClick = (e: MouseEvent) => {
+      const el = target.current;
+      if (!el || !(e.target instanceof Node) || !el.contains(e.target)) return;
+      if (advance === 'tap') { e.preventDefault(); e.stopPropagation(); fx.tap(); }
+      go.current();
+    };
+    document.addEventListener('click', onClick, true);
+    return () => document.removeEventListener('click', onClick, true);
+  }, [advance, selectors]);
+
+  // The bubble's own height decides where it fits (measured after it is drawn; 200 until then).
+  const bubble = useRef<HTMLDivElement>(null);
+  const [bubbleH, setBubbleH] = useState(200);
+  useLayoutEffect(() => {
+    const h = bubble.current?.offsetHeight;
+    if (h && Math.abs(h - bubbleH) > 1) setBubbleH(h);
+  });
+
+  if (wait && selectors && !box) return null;
+
+  const showNext = advance === 'next' || lost || (!!selectors && !box && !ready);
+  const vw = typeof window === 'undefined' ? 390 : window.innerWidth;
+  const vh = typeof window === 'undefined' ? 844 : window.innerHeight;
+  const hole = box ? `M${box.x + 14} ${box.y}h${box.w - 28}a14 14 0 0 1 14 14v${box.h - 28}a14 14 0 0 1 -14 14h${-(box.w - 28)}a14 14 0 0 1 -14 -14v${-(box.h - 28)}a14 14 0 0 1 14 -14z` : '';
+  // The bubble goes where it fits without covering the target: under it, else over it. When neither fits (a
+  // target that fills most of the screen) it lies over the half of the target that is farthest from its middle.
+  const gapBelow = box ? vh - (box.y + box.h) - 24 : 0;
+  const gapAbove = box ? box.y - 24 : 0;
+  const place: 'center' | 'below' | 'above' | 'bottom' | 'top' = !box ? 'center'
+    : gapBelow >= bubbleH ? 'below' : gapAbove >= bubbleH ? 'above' : box.y + box.h / 2 < vh / 2 ? 'bottom' : 'top';
+  const bubbleStyle: React.CSSProperties = place === 'center' ? { top: '50%', transform: 'translateY(-50%)' }
+    : place === 'below' ? { top: box!.y + box!.h + 12 }
+    : place === 'above' ? { bottom: vh - box!.y + 12 }
+    : place === 'bottom' ? { bottom: 16 } : { top: 16 };
+
+  return (
+    <div className="tour" role="dialog" aria-modal="true" aria-label={label} data-step={id}>
+      <svg className="tour-dim" width={vw} height={vh} viewBox={`0 0 ${vw} ${vh}`} aria-hidden>
+        <path d={`M0 0H${vw}V${vh}H0Z${hole}`} fillRule="evenodd" />
+      </svg>
+      {box && <div className={`tour-ring ${advance === 'next' ? 'still' : ''}`} style={{ left: box.x, top: box.y, width: box.w, height: box.h }} />}
+      {box && advance === 'next' && <div className="tour-block" style={{ left: box.x, top: box.y, width: box.w, height: box.h }} />}
+      <div ref={bubble} className={`tour-bubble ${place === 'center' ? 'center' : place === 'below' || place === 'top' ? 'below' : 'above'}`} style={bubbleStyle}>
+        <div className="row" style={{ gap: 10, alignItems: 'flex-end' }}>
+          <span className="tour-avatar"><Avatar name={avatar} size={76} always label="Jonathan visar dig" /></span>
+          <div className="grow stack-sm tour-text">
+            <Ja as="p" className="tour-main" text={ja} />
+            {introEveryStart() && <p className="tour-dev-sv xsmall muted" lang="sv">{sv}</p>}
+          </div>
+        </div>
+        <div className="row tour-foot">
+          <span className="tour-dots">{dots}</span>
+          {onSkip && <button className="btn ghost small" lang="ja" aria-label="Hoppa över" onClick={onSkip}>スキップ</button>}
+          {showNext && <button className="btn small" lang="ja" aria-label="Nästa" onClick={() => { fx.tap(); onAdvance(); }}><Ja text={nextLabel ?? '{次|つぎ}へ'} /></button>}
+        </div>
+      </div>
+    </div>
+  );
+}
+
+/**
+ * The pauses of one screen of the tutorial module, one at a time. `seen` are the keys already shown; `onSeen` is
+ * called when a mark is left.
+ */
+export function CoachMarks({ marks, seen, onSeen }: { marks: readonly CoachMark[]; seen: readonly string[]; onSeen: (key: string) => void }) {
+  const mark = marks.find((m) => !seen.includes(m.key));
+  if (!mark) return null;
+  return (
+    <Spotlight
+      key={mark.key}
+      id={mark.key}
+      label="Så fungerar det"
+      target={mark.target}
+      advance={mark.advance}
+      ja={mark.ja}
+      sv={mark.sv}
+      avatar={mark.avatar}
+      wait={mark.wait}
+      onAdvance={() => {
+        if (mark.escape) window.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape' }));
+        onSeen(mark.key);
+      }}
+    />
+  );
+}

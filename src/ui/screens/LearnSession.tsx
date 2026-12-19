@@ -8,7 +8,7 @@
  */
 import { excludeWord, includeWord } from '../../learning/excluded';
 import { useLiveQuery } from 'dexie-react-hooks';
-import { memo, useEffect, useMemo, useRef, useState } from 'react';
+import { memo, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { getContent } from '../../content/repository';
 import { getSpeech } from '../../audio/speech';
 import { fx } from '../../feedback/fx';
@@ -21,7 +21,7 @@ import { now, todayStudyDate } from '../../lib/clock';
 import { applyProbe, logLearnEvent } from '../../repetition/reviewService';
 import { getSettings } from '../../storage/settings';
 import { getMeta } from '../../storage/db';
-import type { Dimension, LearnSessionState, PlacementResult } from '../../storage/types';
+import type { Dimension, LearnPlanItem, LearnSessionState, PlacementResult } from '../../storage/types';
 import { Icon } from '../components/Icon';
 import { ExerciseView } from '../exercises/ExerciseView';
 import { FirstTip } from '../tour/FirstTip';
@@ -51,6 +51,8 @@ type Props = {
   onExit: () => void;
   onFinished: () => void;
   finishedLabel: string;
+  /** 1.20.1: the tutorial module's pauses for the step that is shown, instead of the first-time tips. */
+  overlay?: (item: LearnPlanItem | undefined) => ReactNode;
 };
 
 /**
@@ -59,7 +61,7 @@ type Props = {
  */
 export function LearnSession(props: Props) {
   const ids = useMemo(() => [...new Set(props.state.plan.flatMap((it) => [it.senseId, ...(it.kind === 'exercise' ? it.partners ?? [] : [])]))], [props.state]);
-  // 1.19.3 (prestanda i modulerna): every saved answer changes the module's progress, and the page around the
+  // 1.20.4 (prestanda i modulerna): every saved answer changes the module's progress, and the page around the
   // session reads that progress live, so it was drawn again after every answer, and the whole card on the screen
   // with it (a new list of words and new callbacks each time), a moment after the tap, in the middle of the next
   // card's entrance. The session now gets the same list and the same callbacks every time and is left alone.
@@ -72,7 +74,7 @@ export function LearnSession(props: Props) {
   }), []);
   const poolKey = props.poolSenseIds.join('|');
   const pool = useMemo(() => props.poolSenseIds, [poolKey]); // eslint-disable-line react-hooks/exhaustive-deps
-  return <SensesGate ids={ids}><LearnSessionInner state={props.state} poolSenseIds={pool} finishedLabel={props.finishedLabel} {...calls} /></SensesGate>;
+  return <SensesGate ids={ids}><LearnSessionInner state={props.state} poolSenseIds={pool} finishedLabel={props.finishedLabel} overlay={props.overlay} {...calls} /></SensesGate>;
 }
 
 const UNDO_MS = 6000;
@@ -87,7 +89,7 @@ const learnAnswers: AnswerSession = {
     : { text: 'Repeteras från i morgon' },
 };
 
-const LearnSessionInner = memo(function LearnSessionInner({ state: initial, poolSenseIds, onSave, onExit: exitNow, onFinished: finishNow, finishedLabel }: Props) {
+const LearnSessionInner = memo(function LearnSessionInner({ state: initial, poolSenseIds, onSave, onExit: exitNow, onFinished: finishNow, finishedLabel, overlay }: Props) {
   const [state, setState] = useState(initial);
   // Kvalitetsplanen A3: the next card is shown at once; answers are saved in the background, in order.
   const saves = useMemo(() => createSaveQueue(), []);
@@ -115,7 +117,7 @@ const LearnSessionInner = memo(function LearnSessionInner({ state: initial, pool
     return { done, current: cur >= 0 ? cur + 1 : Math.min(ids.length, done.filter(Boolean).length + 1) };
   }, [state.plan, state.index, item]);
 
-  // 1.19.3 (prestanda i modulerna): the next exercise is made ahead, in a quiet moment after the card has been
+  // 1.20.4 (prestanda i modulerna): the next exercise is made ahead, in a quiet moment after the card has been
   // drawn, and kept, so the tap that shows it only has to draw it. `made` holds at most the current and the next.
   const made = useRef(new Map<string, ReturnType<typeof generateExercise>>());
   const genFor = (it: typeof item, index: number) => {
@@ -235,7 +237,7 @@ const LearnSessionInner = memo(function LearnSessionInner({ state: initial, pool
         {item?.kind === 'exercise' && !exercise && (
           <div className="stack"><p className="muted">Övningen kunde inte skapas för det här ordet.</p><FrameFoot><button className="btn block" onClick={() => advance('seen')}>Hoppa över</button></FrameFoot></div>
         )}
-        <FirstTip key={`tip-${state.index}`} tip={tipFor(item)} />
+        {overlay ? overlay(item) : <FirstTip key={`tip-${state.index}`} tip={tipFor(item)} />}
         {undo && (
           <div className="undo-bar" role="status">
             <span><strong lang="sv">{undo.word}</strong> {undo.excluded ? 'studeras inte.' : 'markerat som känt.'}</span>

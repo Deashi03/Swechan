@@ -1,5 +1,5 @@
 /**
- * Motifs that are drawn when they are first asked for (1.19.3, prestanda i modulerna).
+ * Motifs that are drawn when they are first asked for (1.20.4, prestanda i modulerna).
  *
  * A file of word motifs is a table `{ 'id': drawing, … }` with 100–200 drawings, and every drawing is put
  * together from the kit when the file is loaded. A word card needs one of them, but loading its file drew them

@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { getSpeech } from '../../audio/speech';
 
 /**
- * 1.19.3 (prestanda i modulerna): a Swedish voice that has been found is remembered, so the speaker buttons of
+ * 1.20.4 (prestanda i modulerna): a Swedish voice that has been found is remembered, so the speaker buttons of
  * the next card are there in its first drawing. Until now every button asked again, drew nothing, and appeared
  * a moment later in a second drawing. A missing voice is still asked for each time (on iPhone it can come late).
  */

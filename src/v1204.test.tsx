@@ -1,5 +1,5 @@
 /**
- * 1.19.3 (produktägaren 19 december: allt i modulerna ska ske utan hack eller avbrott). Mätningen görs i en
+ * 1.20.4 (produktägaren 19 december: allt i modulerna ska ske utan hack eller avbrott). Mätningen görs i en
  * emulerad telefon med `npm run perf:module` (scripts/perf-module.mjs); här hålls reglerna som mätningen ledde till.
  */
 import { act, fireEvent, render, screen } from '@testing-library/react';

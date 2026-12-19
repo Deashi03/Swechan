@@ -46,6 +46,15 @@ export const START_WATCH_MS = 1200;
 export const REPEAT_TAP_MS = 400;
 /** 1.18.8: the longest wait for a stop to settle before the next reading starts. */
 const SETTLE_MAX_MS = 300;
+/** 1.20.3: how soon after a stop the voice is first asked if it is quiet, and how often after that (were 40 and
+ *  25 ms). The reading that replaces another one starts as soon as the voice has fallen silent. */
+export const SETTLE_FIRST_MS = 12;
+export const SETTLE_POLL_MS = 10;
+/** 1.20.3: how long after its start a reading may go on past its expected length before the app moves on
+ *  without the voice's own "finished" (which iPhone sometimes never sends). */
+export const END_MARGIN_MS = 700;
+/** How long a Swedish text takes to read aloud, roughly (ms). */
+export const spokenMs = (text: string, rate = 0.9) => Math.round((text.length * 85) / rate);
 /** Browsers that fire `onstart` (all real ones). The test stubs without it are left alone. */
 const canWatch = (u: object) => 'onstart' in u;
 /** The screen, for the log. */
@@ -188,7 +197,15 @@ class BrowserSpeech implements SpeechService {
           if (run === this.run || (why !== 'interrupted' && why !== 'canceled')) audioLog.add(`uppläsning fel: ${why} (${where()})`);
           if (this.current === u) after();
         };
-        u.onstart = () => { if (this.current !== u) return; started = true; this.started++; opts.onItem?.(i); };
+        u.onstart = () => {
+          if (this.current !== u) return;
+          started = true; this.started++; opts.onItem?.(i);
+          // 1.20.3: once the voice has started, the guard only has to cover the reading itself. Until now it also
+          // kept the 1.5 s and the start watch, so a reading whose end was never reported held up what came
+          // after it (the options of a listening question, the next sentence) for about 2.5 s more.
+          clearTimeout(guard);
+          guard = this.later(after, spokenMs(text, rate) + END_MARGIN_MS);
+        };
         this.current = u;
         this.spoken++;
         if (synth.paused) synth.resume();
@@ -222,9 +239,9 @@ class BrowserSpeech implements SpeechService {
         // A short breath after the stop on iPhone, where speak() right after the queue empties can be swallowed.
         const go = () => { if (run !== this.run) return; this.settling = false; next(0); };
         if (quiet && isAppleMobile()) this.later(go, 30); else go();
-      } else this.later(wait, 25);
+      } else this.later(wait, SETTLE_POLL_MS);
     };
-    this.later(wait, 40);
+    this.later(wait, SETTLE_FIRST_MS);
   }
 
   stop() {

@@ -39,7 +39,7 @@ describe('1.17 del 2: startsidan', () => {
   it('1.18.8: Urara\'s page has her picture, three numbers and one list with the backup in it', async () => {
     render(<UraraPage />);
     const menu = await screen.findByRole('list', { name: 'Uraras meny' });
-    expect([...menu.querySelectorAll('strong')].map((s) => s.textContent)).toEqual(['Mina listor', 'Statistik', 'Prov, kistor och pokaler', 'Säkerhetskopia', 'Inställningar']);
+    expect([...menu.querySelectorAll('strong')].map((s) => s.textContent)).toEqual(['Mina listor', 'Statistik', 'Prov, kistor och pokaler', 'Säkerhetskopia', 'Inställningar', 'Hjälp']); // 1.20.2: Hjälp
     expect(screen.getByRole('img', { name: 'Uraras profilbild' })).toBeTruthy();
     expect(screen.getByRole('list', { name: 'Dina siffror' }).textContent).toContain('inlärda ord');
     expect(screen.getAllByText('Urara').length).toBe(1);

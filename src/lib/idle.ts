@@ -1,5 +1,5 @@
 /**
- * Work that must not land on a tap (1.19.3, prestanda i modulerna). `whenIdle` runs `fn` after the screen has
+ * Work that must not land on a tap (1.20.4, prestanda i modulerna). `whenIdle` runs `fn` after the screen has
  * been drawn, in a quiet moment of the browser (at the latest after `timeout` ms), and returns a function that
  * cancels it. React runs the effects of a tap in the same task as the tap, so anything an effect does directly
  * delays the picture the learner is waiting for; an effect that only prepares the next step goes through here.

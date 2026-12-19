@@ -328,7 +328,7 @@ export function loadMotif(motifId: string): Promise<void> {
   const g = groupOf(motifId);
   if (!g) return Promise.resolve();
   let p = pending.get(g);
-  // 1.19.3: the drawings are passed on as they are (made on first use, see lazyMotifs.ts), not read out here.
+  // 1.20.4: the drawings are passed on as they are (made on first use, see lazyMotifs.ts), not read out here.
   if (!p) { p = GROUPS[g]!().then((m) => { Object.defineProperties(loaded, Object.getOwnPropertyDescriptors(m)); }); pending.set(g, p); }
   return p;
 }

@@ -5,7 +5,7 @@ import { loadAllMotifs, loadMotif, renderWordArt } from './render';
 import { NONVERBAL_MOTIFS } from './nonverbal';
 import { ADVENTURE_MOTIFS } from './adventures';
 
-describe('lazy word motifs (1.19.3)', () => {
+describe('lazy word motifs (1.20.4)', () => {
   it('draws a motif on first use and keeps it', () => {
     let calls = 0;
     const t = lazyMotifs({ a: () => { calls++; return '<a/>'; }, b: () => { calls++; return '<b/>'; } });

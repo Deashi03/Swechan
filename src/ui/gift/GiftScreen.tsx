@@ -99,10 +99,9 @@ export function GiftScreen({ preview = false }: { preview?: boolean }) {
         <div className="gift-photo">
           <Avatar name={giftConfig.avatar} size={250} always label="Jonathan ger Urara en julklapp" />
         </div>
-        <h1 className="gift-title">God jul!</h1>
-        <p className="gift-greeting">{giftConfig.greetingSv}</p>
-        <Ja as="p" className="gift-greeting-ja" text={giftConfig.greetingJa} />
-        <p className="gift-sign">{giftConfig.signature}</p>
+        {/* 1.20.2 (beslut B3 i introduktionsplanen): only the wish here – the letter is said once, in the tutorial module. */}
+        <h1 className="gift-title">God jul, Urara!</h1>
+        <Ja as="p" className="gift-greeting-ja" text="メリークリスマス、ウララ！" />
         <button className="btn block" onClick={begin}>Öppna din julklapp: Swechan</button>
       </div>
     </div>

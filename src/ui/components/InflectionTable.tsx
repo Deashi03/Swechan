@@ -71,7 +71,7 @@ export function InflectionTable({ inflection, senseId, notes = true }: { inflect
     if (!el || !table) return;
     const fit = () => {
       const forms = [...table.querySelectorAll<HTMLElement>('.infl-form')];
-      // 1.19.3: how much of the needed width the tightest form has (1 = everything fits). Until now the table went
+      // 1.20.4: how much of the needed width the tightest form has (1 = everything fits). Until now the table went
       // down one step at a time and was laid out again after each step, up to thirty times for a long word on a
       // narrow phone, while the tap that showed it waited. The width of a form follows its text size, so one
       // measurement says which step is needed; it is set at once and checked (a few layouts in all).
@@ -121,12 +121,12 @@ export function InflectionTable({ inflection, senseId, notes = true }: { inflect
       shrink(0.54);
     };
     fit();
-    // 1.19.2: measured again only when the width has changed. The observer also reports the table's own height
+    // 1.20.3: measured again only when the width has changed. The observer also reports the table's own height
     // changes (and once when it starts), and each report measured every form again while a tap waited.
     let width = el.clientWidth;
     const ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(() => { const w = el.clientWidth; if (w === width) return; width = w; fit(); }) : null;
     ro?.observe(el);
-    // Measured once more when the fonts arrive, if they had not when the table was shown (1.19.3: when they were
+    // Measured once more when the fonts arrive, if they had not when the table was shown (1.20.4: when they were
     // already there, this measured every table a second time).
     let live = true;
     if (document.fonts && document.fonts.status !== 'loaded') void document.fonts.ready.then(() => { if (live) fit(); });

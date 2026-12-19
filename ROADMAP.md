@@ -290,13 +290,16 @@ Fyra delar samt 1.17.1 och 1.17.2 (scrollning utan flimmer, tre universitetsstig
 ## v1.18 – Rättningar och godkända förslag i fem delar (klar)
 Startsidan, övningarna, ordboken och läsningen, belöningarna, trygghet och data. Därefter 1.18.1–1.18.11: svepet i Universitet, varma flikar, flikbytet, Uraras sida och ordbokens verktyg.
 
+## v1.20 – Introduktionen på japanska (byggd, under utveckling tills den släpps)
+Planen "Plan för introduktion och tutorial i Swechan" (19 december): tre akter på japanska. 1.20: introduktionen visas vid varje start tills den släpps, bubblorna talar japanska, översikten i fyra steg. 1.20.1: tutorialmodulen med *god jul*, *jag älskar dig* och *välkommen hem*, brevet och pauserna i övningarna. 1.20.2: de åtta stationerna och sidan *Hjälp*. Kvar: bilder för de två nya orden, hemskärmen på iPhone (B8), bubblorna för *första gången något händer*, och att släppa introduktionen (`introConfig.released`) när produktägaren säger till.
+
 ## v1.19 – Julklappen, kapitelprov på stigen och slipningen (klar)
 Julhälsningen och rundturen, provstopp efter varje kapitel (innehållet kommer senare), och slipningen efter de 50 senaste uppdateringarna: dolda utvecklarverktyg, rättade texter, död kod borttagen och dokumentationen i ordning. Från 1.19 får varje sammanslagen uppdatering ett eget versionsnummer.
 
-## v1.19.2 – Tryck och svep svarar direkt (klar)
+## v1.20.3 – Tryck och svep svarar direkt (klar)
 Svaret och Fortsätt kommer i samma ögonblick som trycket, snabba tryck i följd tappas inte, och `npm run e2e:taps` mäter varje knapp i en emulerad telefon.
 
-## v1.19.3 – Modulerna utan hack (klar)
+## v1.20.4 – Modulerna utan hack (klar)
 Sex orsaker till väntan och hack i en modul är borta, och `npm run perf:module` mäter varje tryck i en hel modul i en emulerad telefon (`docs/perf-module.md`).
 
 ## Senare: repetitionsmotorn, resten (hette tidigare 1.6, 1.5 och 1.4)

@@ -307,4 +307,5 @@ export type MetaKey = 'settings' | 'streak' | 'placement' | 'installDate' | 'res
   /** 1.17 (del 3) */ | 'wordPractice'
   /** 1.18 */ | 'records' | 'wordNotes' | 'vacation' | 'reportsRemindedAt' | 'chapterTests' | 'quickBest' | 'bonusWeek'
   /** 1.19 (julklappen) */ | 'tour'
+  /** 1.20.1 (introduktionen) */ | 'tutorial'
   /** Kapitelprov per underämne (2026-12-19) */ | 'subjectTests' | 'testReminders';

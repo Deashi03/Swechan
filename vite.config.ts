@@ -61,7 +61,7 @@ const stripBlindTests: Plugin = {
 };
 
 /**
- * 1.19.3 (prestanda i modulerna): the tables of word motifs in src/ui/wordArt are rewritten so that a drawing is
+ * 1.20.4 (prestanda i modulerna): the tables of word motifs in src/ui/wordArt are rewritten so that a drawing is
  * made when it is first used instead of when its file is loaded (src/ui/wordArt/lazyMotifs.ts):
  *   const X: Record<string, Svg> = { 'a': draw(), … }   →   lazyMotifs({ 'a': () => (draw()), … })
  *   const X: Record<string, Svg> = { ...M1, ...M2 }      →   mergeMotifs(M1, M2)
