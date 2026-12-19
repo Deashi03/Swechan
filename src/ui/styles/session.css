@@ -253,10 +253,10 @@
 .infl-ja { font-size: 10px; font-weight: 500; color: var(--c-ja-ruby); }
 .infl-cell { background: var(--c-surface, #fff); border: 1px solid var(--c-border, #e3e6ee); border-radius: 12px; padding: 8px 10px; min-height: 2.6em; display: flex; align-items: center; flex-wrap: nowrap; white-space: nowrap; min-width: 0; overflow: hidden; }
 .infl-cell.empty { justify-content: center; color: var(--c-text-faint); }
-.infl-form { all: unset; cursor: pointer; font-size: calc(var(--infl-size, var(--fs-md, 1.05rem)) * var(--infl-fit, 1)); min-width: 0; overflow: hidden; text-overflow: ellipsis; font-weight: 700; color: var(--c-text); }
+.infl-form { all: unset; cursor: pointer; font-size: calc(var(--fs-md, 1.05rem) * var(--infl-fit, 1)); min-width: 0; overflow: hidden; text-overflow: ellipsis; font-weight: 700; color: var(--c-text); }
 .infl-form:focus-visible { outline: 2px solid var(--c-primary); border-radius: 4px; }
 .infl-end { color: var(--c-primary); }
-.infl-art { color: var(--c-text-muted); font-weight: 600; margin-right: 0.25em; font-size: calc(var(--infl-size, 1em) * var(--infl-fit, 1)); flex: none; }
+.infl-art { color: var(--c-text-muted); font-weight: 600; margin-right: 0.25em; font-size: calc(var(--fs-md, 1.05rem) * var(--infl-fit, 1)); flex: none; }
 .infl-gender { justify-self: start; padding: 2px 8px; border-radius: 999px; font-size: var(--fs-xs); font-weight: 800; color: #fff; }
 .infl-gender.en { background: #3f6fb5; }
 .infl-gender.ett { background: #4f9d69; }
@@ -347,3 +347,7 @@ html.reduce-motion .options .option:not(.wrong) { animation: none; }
 .frame.kb .listen-btn { width: 72px; height: 72px; padding: 0; }
 .frame.kb .listen-btn > span { display: none; }
 .frame.kb .picture-prompt + .prompt-ja { line-height: 1.6; }
+/* 1.19.1: the picture of a question shrinks to what the screen has room for (SessionFrame sets --pic-fit), so the
+   last option is never cut off at the bottom. */
+.frame:not(.kb) .frame-body[style*="--pic-fit"] .picture-prompt .word-image { width: var(--pic-fit) !important; height: var(--pic-fit) !important; }
+.frame-body[style*="--pic-fit"] .picture-prompt :is(svg, img) { width: 100%; height: 100%; }
