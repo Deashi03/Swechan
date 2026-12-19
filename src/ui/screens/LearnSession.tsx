@@ -8,7 +8,7 @@
  */
 import { excludeWord, includeWord } from '../../learning/excluded';
 import { useLiveQuery } from 'dexie-react-hooks';
-import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+import { memo, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { getContent } from '../../content/repository';
 import { getSpeech } from '../../audio/speech';
 import { fx } from '../../feedback/fx';
@@ -28,7 +28,8 @@ import { FirstTip } from '../tour/FirstTip';
 import { tipFor } from '../../tour/tips';
 import { WordIntro } from '../exercises/WordIntro';
 import { AnswerContext, type AnswerSession } from '../exercises/AnswerBox';
-import { exerciseSenseIds, preloadVisuals } from '../components/preloadVisual';
+import { exerciseSenseIds, preloadVisuals, preloadVisualsIdle } from '../components/preloadVisual';
+import { whenIdle } from '../../lib/idle';
 import { createSaveQueue } from '../../lib/saveQueue';
 import { SensesGate } from '../app/useSenses';
 import { SessionFrame, FrameFoot } from '../session/SessionFrame';
@@ -60,7 +61,20 @@ type Props = {
  */
 export function LearnSession(props: Props) {
   const ids = useMemo(() => [...new Set(props.state.plan.flatMap((it) => [it.senseId, ...(it.kind === 'exercise' ? it.partners ?? [] : [])]))], [props.state]);
-  return <SensesGate ids={ids}><LearnSessionInner {...props} /></SensesGate>;
+  // 1.20.5 (prestanda i modulerna): every saved answer changes the module's progress, and the page around the
+  // session reads that progress live, so it was drawn again after every answer, and the whole card on the screen
+  // with it (a new list of words and new callbacks each time), a moment after the tap, in the middle of the next
+  // card's entrance. The session now gets the same list and the same callbacks every time and is left alone.
+  const latest = useRef(props);
+  latest.current = props;
+  const calls = useMemo(() => ({
+    onSave: (s: LearnSessionState) => latest.current.onSave(s),
+    onExit: () => latest.current.onExit(),
+    onFinished: () => latest.current.onFinished(),
+  }), []);
+  const poolKey = props.poolSenseIds.join('|');
+  const pool = useMemo(() => props.poolSenseIds, [poolKey]); // eslint-disable-line react-hooks/exhaustive-deps
+  return <SensesGate ids={ids}><LearnSessionInner state={props.state} poolSenseIds={pool} finishedLabel={props.finishedLabel} overlay={props.overlay} {...calls} /></SensesGate>;
 }
 
 const UNDO_MS = 6000;
@@ -75,7 +89,7 @@ const learnAnswers: AnswerSession = {
     : { text: 'Repeteras från i morgon' },
 };
 
-function LearnSessionInner({ state: initial, poolSenseIds, onSave, onExit: exitNow, onFinished: finishNow, finishedLabel, overlay }: Props) {
+const LearnSessionInner = memo(function LearnSessionInner({ state: initial, poolSenseIds, onSave, onExit: exitNow, onFinished: finishNow, finishedLabel, overlay }: Props) {
   const [state, setState] = useState(initial);
   // Kvalitetsplanen A3: the next card is shown at once; answers are saved in the background, in order.
   const saves = useMemo(() => createSaveQueue(), []);
@@ -103,21 +117,34 @@ function LearnSessionInner({ state: initial, poolSenseIds, onSave, onExit: exitN
     return { done, current: cur >= 0 ? cur + 1 : Math.min(ids.length, done.filter(Boolean).length + 1) };
   }, [state.plan, state.index, item]);
 
+  // 1.20.5 (prestanda i modulerna): the next exercise is made ahead, in a quiet moment after the card has been
+  // drawn, and kept, so the tap that shows it only has to draw it. `made` holds at most the current and the next.
+  const made = useRef(new Map<string, ReturnType<typeof generateExercise>>());
   const genFor = (it: typeof item, index: number) => {
     if (!it || it.kind !== 'exercise') return null;
-    return generateExercise(it.exerciseType as never, it.senseId, { repo, poolSenseIds, seed: state.seed + index * 7919, canListen, partners: it.partners });
+    const key = `${index}|${state.seed}|${canListen}|${it.exerciseType}|${it.senseId}|${it.partners?.join(",") ?? ""}`;
+    const hit = made.current.get(key);
+    if (hit !== undefined) return hit;
+    const ex = generateExercise(it.exerciseType as never, it.senseId, { repo, poolSenseIds, seed: state.seed + index * 7919, canListen, partners: it.partners });
+    if (made.current.size > 3) made.current.clear();
+    made.current.set(key, ex);
+    return ex;
   };
   const exercise = useMemo(() => genFor(item, state.index), [item, repo, poolSenseIds, state.seed, state.index, canListen]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  // Preload every word's visual when the session starts, and the next card's (with its picture options).
-  useEffect(() => { preloadVisuals(initial.plan.map((it) => it.senseId)); }, [initial]);
+  // Every word's visual is loaded during the session, one at a time in quiet moments. The card on the screen
+  // (with its picture options) is loaded at once, and the next card's right after this one has been drawn:
+  // React runs a tap's effects in the same task as the tap, so nothing here may do work of its own.
+  useEffect(() => { preloadVisualsIdle(initial.plan.map((it) => it.senseId)); }, [initial]);
   useEffect(() => { preloadVisuals(exerciseSenseIds(exercise)); }, [exercise]);
   useEffect(() => {
     const nx = state.plan[state.index + 1];
     if (!nx) return;
-    if (nx.kind !== 'exercise') { preloadVisuals([nx.senseId]); return; }
-    try { preloadVisuals(exerciseSenseIds(genFor(nx, state.index + 1))); } catch { preloadVisuals([nx.senseId]); }
-  }, [state.plan, state.index, state.seed, repo, poolSenseIds]); // eslint-disable-line react-hooks/exhaustive-deps
+    return whenIdle(() => {
+      if (nx.kind !== 'exercise') { preloadVisuals([nx.senseId]); return; }
+      try { preloadVisuals(exerciseSenseIds(genFor(nx, state.index + 1))); } catch { preloadVisuals([nx.senseId]); }
+    }, 300);
+  }, [state.plan, state.index, state.seed, repo, poolSenseIds, canListen]); // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => {
     if (!undo) return;
@@ -220,5 +247,4 @@ function LearnSessionInner({ state: initial, poolSenseIds, onSave, onExit: exitN
       </SessionFrame>
     </AnswerContext.Provider>
   );
-}
-
+});

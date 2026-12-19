@@ -45,6 +45,9 @@ function Cell({ f, base, say }: { f: FormInfo | undefined; base: string; say?: s
   );
 }
 
+/** The table's text size goes down in steps of this share (`--infl-fit`). */
+const FIT_STEP = 0.03;
+
 export function InflectionTable({ inflection, senseId, notes = true }: { inflection: Inflection; senseId?: string; notes?: boolean }) {
   // 1.18 (del 2, A6 + L7): the stems stand still and the endings glide into place in colour, one box at a time,
   // each with a wooden click a step higher. Once per table shown; under reduced motion they are simply there.
@@ -68,12 +71,45 @@ export function InflectionTable({ inflection, senseId, notes = true }: { inflect
     if (!el || !table) return;
     const fit = () => {
       const forms = [...table.querySelectorAll<HTMLElement>('.infl-form')];
-      const over = () => forms.some((f) => f.scrollWidth > f.clientWidth + 0.5 || (f.parentElement && f.parentElement.scrollWidth > f.parentElement.clientWidth + 0.5));
+      // 1.20.5: how much of the needed width the tightest form has (1 = everything fits). Until now the table went
+      // down one step at a time and was laid out again after each step, up to thirty times for a long word on a
+      // narrow phone, while the tap that showed it waited. The width of a form follows its text size, so one
+      // measurement says which step is needed; it is set at once and checked (a few layouts in all).
+      const room = () => {
+        let r = 1;
+        for (const f of forms) {
+          if (f.scrollWidth > f.clientWidth + 0.5) r = Math.min(r, f.clientWidth / f.scrollWidth);
+          const cell = f.parentElement;
+          if (cell && cell.scrollWidth > cell.clientWidth + 0.5) r = Math.min(r, cell.clientWidth / cell.scrollWidth);
+        }
+        return r;
+      };
       const shrink = (floor: number) => {
-        let scale = 1;
         table.style.removeProperty('--infl-fit');
-        while (over() && scale > floor) { scale = Math.round((scale - 0.03) * 100) / 100; table.style.setProperty('--infl-fit', String(scale)); }
-        return !over();
+        const last = Math.ceil((1 - floor) / FIT_STEP - 1e-9); // the same last step as when stepping down to `floor`
+        const set = (k: number) => table.style.setProperty('--infl-fit', String(Math.round((1 - k * FIT_STEP) * 100) / 100));
+        let k = 0;
+        let r = room();
+        while (r < 1 && k < last) {
+          const want = (1 - k * FIT_STEP) * r; // the size at which the tightest form would fit exactly
+          const to = Math.min(last, Math.max(k + 1, Math.ceil((1 - want) / FIT_STEP - 1e-9)));
+          set(to);
+          r = room();
+          // The boxes' padding does not shrink with the text, so the measurement can ask for a step or two too
+          // many: go back up while the forms still fit, so the result is the largest size that fits, as before.
+          if (r >= 1) {
+            let up = to;
+            while (up - 1 > k) {
+              set(up - 1);
+              if (room() >= 1) up--;
+              else { set(up); break; }
+            }
+            k = up;
+            break;
+          }
+          k = to;
+        }
+        return r >= 1;
       };
       // First at a size that is still easy to read; if that is not enough (a narrow phone, a long word), the row
       // names move above their forms so the forms get the whole width, and only then smaller.
@@ -90,8 +126,10 @@ export function InflectionTable({ inflection, senseId, notes = true }: { inflect
     let width = el.clientWidth;
     const ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(() => { const w = el.clientWidth; if (w === width) return; width = w; fit(); }) : null;
     ro?.observe(el);
+    // Measured once more when the fonts arrive, if they had not when the table was shown (1.20.5: when they were
+    // already there, this measured every table a second time).
     let live = true;
-    document.fonts?.ready?.then(() => { if (live) fit(); });
+    if (document.fonts && document.fonts.status !== 'loaded') void document.fonts.ready.then(() => { if (live) fit(); });
     return () => { live = false; ro?.disconnect(); };
   }, [inflection]);
   const forms = inflectionForms(inflection);

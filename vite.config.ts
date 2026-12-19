@@ -7,6 +7,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import crypto from 'node:crypto';
 import { buildLexicon } from './src/content/lexicon';
+import { lazyMotifSource } from './src/content/tools/lazyMotifSource';
 
 
 /**
@@ -60,6 +61,27 @@ const stripBlindTests: Plugin = {
 };
 
 /**
+ * 1.20.5 (prestanda i modulerna): the tables of word motifs in src/ui/wordArt are rewritten so that a drawing is
+ * made when it is first used instead of when its file is loaded (src/ui/wordArt/lazyMotifs.ts):
+ *   const X: Record<string, Svg> = { 'a': draw(), … }   →   lazyMotifs({ 'a': () => (draw()), … })
+ *   const X: Record<string, Svg> = { ...M1, ...M2 }      →   mergeMotifs(M1, M2)
+ * Only top-level tables with that exact type and nothing but plain entries (or nothing but spreads) are touched;
+ * a file with a top-level `let` (a counter the drawings share) is left alone. Used by the build, the dev server
+ * and the tests alike, so the tests draw through the same code as the app.
+ */
+const LAZY_MOTIFS = path.resolve(path.dirname(fileURLToPath(import.meta.url)), 'src/ui/wordArt/lazyMotifs.ts').split(path.sep).join('/');
+const lazyMotifs: Plugin = {
+  name: 'swechan-lazy-motifs',
+  enforce: 'pre',
+  transform(code, id) {
+    const file = id.split('?')[0]!.split(path.sep).join('/');
+    if (!/\/src\/ui\/wordArt\/[^/]+\.ts$/.test(file) || /\.test\.ts$|\/lazyMotifs\.ts$/.test(file)) return null;
+    const out = lazyMotifSource(code, LAZY_MOTIFS);
+    return out ? { code: out, map: null } : null;
+  },
+};
+
+/**
  * 1.5 (buggrapporten 6): a short fingerprint of every avatar strip. The strips keep fixed names in public/avatar,
  * so the app asks for `<name>.webp?v=<fingerprint>`: a replaced strip gets a new address and is never played
  * with the timing list of another version.
@@ -79,7 +101,7 @@ function avatarHashes(): Record<string, string> {
 export default defineConfig(({ command }) => ({
   base: './',
   define: { __AVATAR_HASHES__: JSON.stringify(avatarHashes()) },
-  plugins: [react(), assetList, lexicon, stripBlindTests],
+  plugins: [react(), assetList, lexicon, stripBlindTests, lazyMotifs],
   // 1.2: large JSON (module index, word pictures, content) is emitted as JSON.parse("…"), which the
   // browser parses much faster than the same data as a JavaScript object literal.
   json: { stringify: true },
