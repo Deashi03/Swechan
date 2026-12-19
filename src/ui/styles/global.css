@@ -927,6 +927,12 @@ html.reduce-motion .drawer, html.reduce-motion .drawer-backdrop { animation: non
 .wotd-art { width: 64px; height: 64px; }
 .wotd-ex { color: var(--c-text-muted); }
 .wotd-open { justify-self: end; margin-top: 4px; float: right; }
+/* 1.18.7: the face turned away is also hidden (half-way through the turn), so a picture of the page – which
+   may ignore backface-visibility – never shows the back mirrored. */
+.wotd-back { visibility: hidden; transition: visibility 0s linear 0.22s; }
+.wotd.flipped .wotd-back { visibility: visible; transition-delay: 0s; }
+.wotd-front { transition: visibility 0s; }
+.wotd.flipped .wotd-front { visibility: hidden; transition: visibility 0s linear 0.22s; }
 html.reduce-motion .wotd-inner { transition: none; }
 @media (prefers-reduced-motion: reduce) { html:not(.full-motion) .wotd-inner { transition: none; } }
 html.dark .wotd-face, .dark .wotd-face { border-color: transparent; }

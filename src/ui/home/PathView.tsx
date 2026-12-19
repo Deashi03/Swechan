@@ -165,12 +165,12 @@ export function PathView({ path, steps, newWordsOf, urara, only, plain, tone, ti
       pendingScroll.current = null;
       // 1.18.4: inside a tab slide the stig is at Urara before the browser takes its picture, so it does not jump
       // after the slide. Otherwise in the next frame (the iOS layer bug, 1.17.2).
-      if (document.documentElement.dataset.tabSlide) scrollToY(y); else requestAnimationFrame(() => scrollToY(y));
+      if (document.documentElement.dataset.tabSlide || document.documentElement.dataset.paneSlide) scrollToY(y); else requestAnimationFrame(() => scrollToY(y));
     }
     sync(false, false);
     window.addEventListener('scroll', onScroll, { passive: true });
     window.addEventListener('resize', onScroll);
-    return () => { clearTimeout(recheck); window.removeEventListener('scroll', onScroll); window.removeEventListener('resize', onScroll); cancelAnimationFrame(frame.current); };
+    return () => { clearTimeout(recheck); setJump(null); window.removeEventListener('scroll', onScroll); window.removeEventListener('resize', onScroll); cancelAnimationFrame(frame.current); };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [page, active]);
   // The recommended module starts in the middle of the panel or the screen (no animation: instant scroll).
