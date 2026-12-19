@@ -5,6 +5,7 @@
  * done (S1); the module counts as completed (and counts for the day) when
  * steps 1 and 2 are done. The conversation is optional (product owner, 10 December).
  */
+import { blockedModules, getSubjectTests } from '../rewards/subjectTestState';
 import { openModuleQueue } from './moduleQueue';
 import { excludedSet } from '../learning/excluded';
 import { getContent } from '../content/repository';
@@ -193,7 +194,9 @@ export async function pathState(without?: string): Promise<{ path: import('../co
   const done = new Set(completed.map((p) => p.moduleId));
   const last = path.lastRecommended(completed);
   const counters = path.countersFrom(completed, settings.focusPathSince);
-  const pick = path.recommend(done, last, (id) => !!repo.getModule(id), 0, counters);
+  // Kapitelprov per underämne (B6): a subject whose chapter test is open or failed waits in the recommendation.
+  const blocked = path.chapters ? blockedModules(path.chapters, done, await getSubjectTests()) : new Set<string>();
+  const pick = path.recommend(done, last, (id) => !!repo.getModule(id) && !blocked.has(id), 0, counters);
   return { path, done, last, counters, pick };
 }
 

@@ -59,8 +59,8 @@ export const TOUR_STEPS: TourStep[] = [
   },
   {
     id: 'menu-rows', route: { name: 'urara' }, target: ['ul[aria-label="Uraras meny"]'], avatar: 'jonathan-applad', advance: 'next', nextLabel: 'Nästa',
-    sv: 'Dina egna ordlistor, statistik, kapitel och pokaler (en kista efter var tionde modul), säkerhetskopian och inställningarna.',
-    ja: '{自分|じぶん}の{単語|たんご}リスト、{統計|とうけい}、{章|しょう}とトロフィー（10モジュールごとに{宝箱|たからばこ}）、バックアップ、そして{設定|せってい}。',
+    sv: 'Dina egna ordlistor, statistik, kapitelproven, kistorna (en efter var tionde modul), pokalerna, säkerhetskopian och inställningarna.',
+    ja: '{自分|じぶん}の{単語|たんご}リスト、{統計|とうけい}、{章|しょう}のテスト、{宝箱|たからばこ}（10モジュールごとに1つ）、トロフィー、バックアップ、そして{設定|せってい}。',
   },
   {
     id: 'courses-tab', route: { name: 'urara' }, target: tab('#/explore'), avatar: 'jonathan', advance: 'pass',

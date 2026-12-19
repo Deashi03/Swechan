@@ -13,10 +13,12 @@ export type ExerciseType = 'meaning_choice' | 'reverse_choice' | 'context_choice
   /** 1.5 (P3, P5, P6): hear the word and write it; write the missing word of a sentence; en or ett for one noun. */
   | 'dictation' | 'sentence_write' | 'article_choice'
   /** 1.18 (del 2, P6): the preposition the word goes with ("på golvet", "tänka på"). */
-  | 'preposition_choice';
+  | 'preposition_choice'
+  /** Plan 19 december (B11): see the Swedish word and write its Japanese translation (repetition only, mature words). */
+  | 'meaning_write';
 
 /** 1.5: typed exercises (a text field instead of options). */
-export const TYPED_TYPES: ExerciseType[] = ['spelling', 'inflection', 'dictation', 'sentence_write'];
+export const TYPED_TYPES: ExerciseType[] = ['spelling', 'inflection', 'dictation', 'sentence_write', 'meaning_write'];
 
 /** Practice exercises over several words (1.0, 1.1): they never count as evidence for a word's first rating. */
 export const PRACTICE_TYPES: ExerciseType[] = ['match', 'gender_choice'];
@@ -62,7 +64,9 @@ export type ChoiceExercise = Base & {
 };
 
 export type TypedExercise = Base & {
-  type: 'spelling' | 'inflection' | 'dictation' | 'sentence_write';
+  type: 'spelling' | 'inflection' | 'dictation' | 'sentence_write' | 'meaning_write';
+  /** The language the answer is written in (default Swedish). Japanese answers are compared kana-insensitively. */
+  answerLang?: 'sv' | 'ja';
   /** 1.5 (P3): dictation – this Swedish text is read aloud and is the prompt. */
   listen?: string;
   /** Sense id whose picture is shown with the prompt. */
@@ -132,6 +136,7 @@ export const DIMENSION_OF: Record<ExerciseType, Dimension> = {
   sentence_write: 'spelling',
   article_choice: 'inflection',
   preposition_choice: 'meaning',
+  meaning_write: 'meaning',
 };
 
 export type Outcome = 'first' | 'retry' | 'failed';

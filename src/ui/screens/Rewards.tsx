@@ -33,6 +33,8 @@ import { ProgressBar } from '../components/Progress';
 import { toast } from '../components/Toast';
 import { fx } from '../../feedback/fx';
 import { getChapterTests, SKILL_SV } from '../../rewards/chapterTest';
+import { dueTests, getSubjectTests, type SubjectTests } from '../../rewards/subjectTestState';
+import { chapterTitleSv, type ChapterIndex } from '../../content/chapters';
 
 const fmt = (n: number) => n.toLocaleString('sv-SE');
 const NUM_SV = ['inga', 'ett', 'två', 'tre', 'fyra', 'fem', 'sex', 'sju', 'åtta', 'nio', 'tio'];
@@ -129,7 +131,7 @@ export function RewardScreen() {
       <div className="celebrate stack reward-screen">
         <Avatar name="urara-jubel" size={150} label="Urara jublar" />
         <Chest />
-        <h1>Kapitel {current.number} klart!</h1>
+        <h1>Kista {current.number}!</h1>
         <p className="muted" style={{ margin: 0 }}>
           Tio moduler{tracks > 1 ? ` från ${num(tracks)} spår` : ''} på {num(current.days)} {current.days === 1 ? 'dag' : 'dagar'}.
         </p>
@@ -141,9 +143,9 @@ export function RewardScreen() {
           </div>
         )}
         {shown && <TalkLink rec={shown} />}
-        {shown && <a className="talk-link small" href={href({ name: 'chapterTest', chapter: current.number })}><Icon name="check" size={18} /> Kapitelprov: 15 frågor <span className="faint">frivilligt</span></a>}
+        {shown && <a className="talk-link small" href={href({ name: 'chapterTest', chapter: current.number })}><Icon name="check" size={18} /> Övningsprov: 15 frågor <span className="faint">frivilligt</span></a>}
         <button className="btn block today-go" onClick={goOn}>
-          <span className="today-go-main">{more ? 'Vidare' : `Vidare till kapitel ${current.number + 1}`}</span>
+          <span className="today-go-main">{more ? 'Vidare' : 'Vidare'}</span>
           {!more && next && <span className="today-go-sub">Nästa: {next.titleSv}</span>}
         </button>
       </div>
@@ -159,7 +161,7 @@ export function RewardScreen() {
       <Trophy />
       <h1>{c.titleSv} är klar!</h1>
       <Ja as="p" className="small muted" text={`${c.titleJa}{修了|しゅうりょう}！`} />
-      <p className="muted" style={{ margin: 0 }}>Du har gjort alla {fmt(count)} moduler i {c.titleSv} i {sys?.titleSv ?? 'systemet'}. Pokalen står under Kapitel och pokaler.</p>
+      <p className="muted" style={{ margin: 0 }}>Du har gjort alla {fmt(count)} moduler i {c.titleSv} i {sys?.titleSv ?? 'systemet'}. Pokalen står under Prov, kistor och pokaler.</p>
       {shown && <Figures items={[{ n: count, label: 'moduler' }, { n: shown.words, label: 'nya ord' }, { n: shown.streak, label: shown.streak === 1 ? 'dag i rad' : 'dagar i rad' }]} />}
       <button className="btn block today-go" onClick={goOn}>
         <span className="today-go-main">{more ? 'Vidare' : after ? `Vidare till ${after.titleSv}` : 'Till startsidan'}</span>
@@ -174,6 +176,7 @@ export function ChaptersScreen() {
     done: completedInOrder(await getDb().moduleProgress.toArray()),
     rewards: await getDb().rewards.toArray(),
     tests: await getChapterTests(),
+    subject: await getSubjectTests(),
   }), []);
   const [page, setPage] = useState(0);
   if (!data) return <PageSkeleton />;
@@ -187,13 +190,14 @@ export function ChaptersScreen() {
   return (
     <div className="stack">
       <PageHeader title="Startsidan" onBack={() => goBack({ name: 'home' })} />
-      <h1>Kapitel och pokaler</h1>
-      <section className="card stack-sm" aria-label={`Kapitel ${st.chapter}`}>
-        <div className="row between"><strong>Kapitel {st.chapter}</strong><span className="small muted">{st.done} av {CHAPTER_SIZE} moduler</span></div>
-        <ProgressBar value={st.done} max={CHAPTER_SIZE} label={`Kapitel ${st.chapter}`} />
-        <span className="xsmall muted">{st.done === 0 ? 'Kapitlet börjar med nästa modul.' : inChapter.map((m) => m!.titleSv).join(' · ')}</span>
+      <h1>Prov, kistor och pokaler</h1>
+      <section className="card stack-sm" aria-label={`Kista ${st.chapter}`}>
+        <div className="row between"><strong>Nästa kista</strong><span className="small muted">{st.done} av {CHAPTER_SIZE} moduler</span></div>
+        <ProgressBar value={st.done} max={CHAPTER_SIZE} label={`Kista ${st.chapter}`} />
+        <span className="xsmall muted">{st.done === 0 ? 'Räkningen börjar med nästa modul.' : inChapter.map((m) => m!.titleSv).join(' · ')}</span>
         <span className="xsmall muted">Efter tio moduler öppnas en kista.</span>
       </section>
+      {path?.chapters && <SubjectTestList index={path.chapters} done={new Set(data.done.map((d) => d.moduleId))} tests={data.subject} />}
       <section className="stack-sm" aria-label="Pokaler">
         <div className="section-title" style={{ marginTop: 0 }}>Pokaler</div>
         {trophies.length ? (
@@ -216,15 +220,15 @@ export function ChaptersScreen() {
                 <li key={r.id} className="list-item chapter-row">
                   <span className="icon-circle chest-circle" aria-hidden><Icon name="chest" size={18} /></span>
                   <span className="grow">
-                    <strong>Kapitel {r.number}</strong><br />
+                    <strong>Kista {r.number}</strong><br />
                     <span className="xsmall muted">{r.seeded ? 'Klart före 1.11' : `${fmt(r.words)} nya ord · ${new Date(r.openedAt).toLocaleDateString('sv-SE')}`}</span>
                     {data.tests[r.number] && <><br /><span className="xsmall muted">Prov: {(['understand', 'listen', 'spell', 'inflect'] as const).filter((k) => data.tests[r.number]!.skills[k]).map((k) => `${SKILL_SV[k]} ${data.tests[r.number]!.skills[k]!.right}/${data.tests[r.number]!.skills[k]!.total}`).join(' · ')}</span></>}
                   </span>
                   {/* 1.18 (P10): the chapter test, with the best result per skill. */}
-                  <a className="xsmall chapter-test-link" href={href({ name: 'chapterTest', chapter: r.number })} aria-label={data.tests[r.number] ? `Kapitelprov ${r.number}: ${data.tests[r.number]!.right} av ${data.tests[r.number]!.total} rätt. Gör om` : `Gör kapitelprovet för kapitel ${r.number}`}>
+                  <a className="xsmall chapter-test-link" href={href({ name: 'chapterTest', chapter: r.number })} aria-label={data.tests[r.number] ? `Övningsprov ${r.number}: ${data.tests[r.number]!.right} av ${data.tests[r.number]!.total} rätt. Gör om` : `Gör övningsprovet för kista ${r.number}`}>
                     {data.tests[r.number] ? `${data.tests[r.number]!.right}/${data.tests[r.number]!.total}` : 'Prov'}
                   </a>
-                  <a className="xsmall" href={href({ name: 'chapterTalk', chapter: r.number })} aria-label={`Prata om orden i kapitel ${r.number}${r.talkDoneAt ? ', gjort' : ', frivilligt'}`}>
+                  <a className="xsmall" href={href({ name: 'chapterTalk', chapter: r.number })} aria-label={`Prata om orden i kista ${r.number}${r.talkDoneAt ? ', gjort' : ', frivilligt'}`}>
                     <Icon name="chat" size={16} /> {r.talkDoneAt ? 'Gjort' : 'Prata'}
                   </a>
                 </li>
@@ -241,6 +245,36 @@ export function ChaptersScreen() {
         ) : <p className="small muted" style={{ margin: 0 }}>Den första kistan öppnas efter tio moduler.</p>}
       </section>
     </div>
+  );
+}
+
+/** Kapitelprov: open and failed tests first, then every test taken, best grade, always retakeable. */
+function SubjectTestList({ index, done, tests }: { index: ChapterIndex; done: ReadonlySet<string>; tests: SubjectTests }) {
+  const due = dueTests(index, done, tests);
+  const taken = Object.keys(tests).map((id) => index.get(id)).filter((c) => !!c && !due.failed.includes(c));
+  const rows = [...due.failed, ...due.open, ...taken.sort((a, b) => tests[b!.id]!.last.at - tests[a!.id]!.last.at)].filter((c) => !!c);
+  return (
+    <section className="stack-sm" aria-label="Kapitelprov">
+      <div className="section-title" style={{ marginTop: 0 }}>Kapitelprov</div>
+      {rows.length ? (
+        <ul className="list card" style={{ padding: '0 16px' }}>
+          {rows.map((c) => {
+            const rec = tests[c!.id];
+            const title = chapterTitleSv(index.titleOf(c!), c!);
+            const failed = rec && rec.best.grade === 'F';
+            return (
+              <li key={c!.id} className="list-item">
+                <span className={`grade-badge small${rec ? ` grade-${rec.best.grade}` : ''}`} aria-hidden>{rec ? rec.best.grade : '?'}</span>
+                <span className="grow"><strong>{title}</strong><br />
+                  <span className="xsmall muted">{rec ? `Bästa: ${rec.best.pct} % · ${rec.attempts} försök${failed ? ' · måste göras om' : ''}` : 'Väntar på dig'}</span>
+                </span>
+                <a className="xsmall" href={href({ name: 'subjectTest', id: c!.id })} aria-label={rec ? `Gör om ${title}` : `Gör ${title}`}>{rec ? 'Gör om' : 'Gör provet'}</a>
+              </li>
+            );
+          })}
+        </ul>
+      ) : <p className="small muted" style={{ margin: 0 }}>Efter tio moduler i ett ämne kommer ett kapitelprov. Du kan alltid göra om gamla prov för att höja betyget.</p>}
+    </section>
   );
 }
 
@@ -263,7 +297,7 @@ export function ChapterTalk({ chapter }: { chapter: number }) {
   const [copied, setCopied] = useState(false);
   const back = () => navigate({ name: 'chapters' });
   if (rec === undefined) return <PageSkeleton />;
-  if (!rec || !rec.moduleIds.length) return <div className="stack"><p>Kapitlet är inte klart än.</p><button className="btn secondary" onClick={back}>Till kapitlen</button></div>;
+  if (!rec || !rec.moduleIds.length) return <div className="stack"><p>Kistan är inte öppnad än.</p><button className="btn secondary" onClick={back}>Till kistorna</button></div>;
   if (bodies === 'error') return <div className="stack"><p>Modulerna kunde inte laddas just nu.</p><button className="btn secondary" onClick={() => setBodies(null)}>Försök igen</button></div>;
   if (!prompt) return <PageSkeleton />;
   const copy = async () => {
@@ -275,7 +309,7 @@ export function ChapterTalk({ chapter }: { chapter: number }) {
     <div className="stack">
       <div className="session-bar">
         <button className="icon-btn" onClick={back} aria-label="Tillbaka"><Icon name="close" /></button>
-        <strong className="grow">Kapitel {chapter} · Prata om orden</strong>
+        <strong className="grow">Kista {chapter} · Prata om orden</strong>
       </div>
       <div className="card tint-converse stack-sm">
         <h2>Prata om kapitlets ord med ChatGPT</h2>

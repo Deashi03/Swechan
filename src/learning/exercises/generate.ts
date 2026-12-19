@@ -318,6 +318,43 @@ export function genSpelling(ref: SenseRef, ctx: GenContext): TypedExercise {
   };
 }
 
+/**
+ * Plan 19 december (B11, "en rak översättning som japanskan-appen"): the Swedish word is shown and its Japanese
+ * translation is written. Every alternative of the gloss counts, in kanji or in kana (the reading in the
+ * furigana), without the parenthesised notes.
+ */
+export function genMeaningWrite(ref: SenseRef, ctx: GenContext): TypedExercise | null {
+  void ctx;
+  const accepted = japaneseAnswers(ref.sense.ja);
+  if (!accepted.length) return null;
+  const e = ref.entry;
+  const first = glossAlternatives(ref.sense.ja)[0]!;
+  return {
+    type: 'meaning_write', senseId: ref.sense.id, dimension: 'meaning', pos: e.pos, answerLang: 'ja',
+    prompt: e.inflection.kind === 'noun' ? `${e.inflection.gender} ${e.lemma}` : e.inflection.kind === 'verb' ? `att ${e.lemma}` : e.lemma, promptLang: 'sv',
+    instructionSv: 'Skriv ordet på japanska.',
+    instructionJa: '{日本語|にほんご}で{書|か}いてください。',
+    accepted,
+    otherForms: [],
+    optionalPrefixes: [],
+    hint: `Börjar på ”${first.kana.slice(0, 1)}” · ${[...first.kana].length} kana`,
+    explanation: { text: ref.sense.ja, lang: 'ja' },
+  };
+}
+
+/** The alternatives of a Japanese gloss ("{険|けわ}しい、{急|きゅう}な（{坂|さか}）"), each in kanji and in kana. */
+export function glossAlternatives(ja: string): { kanji: string; kana: string }[] {
+  return ja
+    .replace(/[（(][^）)]*[）)]/g, '')
+    .split(/[、，,；;／/]/)
+    .map((part) => ({ kanji: part.replace(/\{([^|}]*)\|[^}]*\}/g, '$1').trim(), kana: part.replace(/\{[^|}]*\|([^}]*)\}/g, '$1').trim() }))
+    .filter((a) => a.kanji.length > 0);
+}
+
+export function japaneseAnswers(ja: string): string[] {
+  return [...new Set(glossAlternatives(ja).flatMap((a) => [a.kanji, a.kana]))];
+}
+
 type InflectionTarget = { key: string; frame: [string, string] };
 
 /**
@@ -718,6 +755,7 @@ const GENERATORS: Record<ExerciseType, (ref: SenseRef, ctx: GenContext) => Exerc
   sentence_write: genSentenceWrite,
   article_choice: genArticleChoice,
   preposition_choice: genPrepositionChoice,
+  meaning_write: genMeaningWrite,
 };
 
 const FALLBACK: ExerciseType[] = ['reverse_choice', 'meaning_choice'];
@@ -733,6 +771,7 @@ export function generateExercise(type: ExerciseType, senseId: string, ctx: GenCo
   if (first) return first;
   // 1.5: a writing or inflection variant that does not apply falls back to its plain form, not to a choice.
   if (type === 'dictation' || type === 'sentence_write') return GENERATORS.spelling(ref, seeded);
+  if (type === 'meaning_write') { const x = GENERATORS.reverse_choice(ref, seeded); if (x) return x; }
   if (type === 'article_choice') { const x = GENERATORS.inflection(ref, seeded); if (x) return x; }
   for (const fb of LISTEN_TYPES.includes(type) ? LISTEN_FALLBACK : FALLBACK) {
     const x = GENERATORS[fb](ref, seeded);
