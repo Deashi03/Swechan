@@ -14,7 +14,7 @@ import { markBonusDone } from '../../rewards/bonus';
 import { useToday } from '../app/hooks';
 import { buildChapterTest, saveChapterTest, scoreTest, SKILL_SV, type ChapterTestResult, type Skill } from '../../rewards/chapterTest';
 import { getDb, getMeta, setMeta } from '../../storage/db';
-import { navigate } from '../app/router';
+import { leaveTo } from '../app/router';
 import { ExerciseView } from '../exercises/ExerciseView';
 import { FrameFoot, SessionFrame } from '../session/SessionFrame';
 import { useSpeechReady } from '../session/useSpeechReady';
@@ -53,7 +53,7 @@ export function ChapterTestScreen({ chapter }: { chapter: number }) {
   const items = useMemo(() => (ready && voice !== null ? buildChapterTest(ids, repo, { seed: chapter * 131 + Date.now() % 997, canListen: !!voice && !noListen }) : []), [ready, voice]); // eslint-disable-line react-hooks/exhaustive-deps
   const [answers, setAnswers] = useState<boolean[]>([]);
   const [result, setResult] = useState<{ r: ChapterTestResult; best: boolean } | null>(null);
-  const exit = () => navigate({ name: 'chapters' }, { replace: true });
+  const exit = () => leaveTo({ name: 'chapters' });
   const index = answers.length;
   useEffect(() => {
     if (!items.length || index < items.length || result) return;
@@ -126,7 +126,7 @@ export function QuickRoundScreen() {
     }
     return null;
   }, [order, i, repo]);
-  const exit = () => navigate({ name: 'review' }, { replace: true });
+  const exit = () => leaveTo({ name: 'review' });
   if (pool === null || (pool.length > 0 && !ready)) return <PageSkeleton />;
   if (pool.length < 4 || !exercise) return <div className="stack"><p>Snabbrundan använder ord du redan har lärt dig. Lär dig några ord först.</p><button className="btn secondary" onClick={exit}>Tillbaka</button></div>;
   if (startAt === null) {
@@ -186,7 +186,7 @@ export function BonusScreen() {
     }
     return null;
   }, [pool, ready, today, repo]);
-  const exit = () => navigate({ name: 'review' }, { replace: true });
+  const exit = () => leaveTo({ name: 'review' });
   if (pool === null || (pool.length > 0 && !ready)) return <PageSkeleton />;
   if (!exercise || !today) return <div className="stack"><p>Bonusfrågan kommer när du har lärt dig några ord.</p><button className="btn secondary" onClick={exit}>Tillbaka</button></div>;
   return (

@@ -27,7 +27,7 @@ import { logRetryEvent, previewDue } from '../../repetition/reviewService';
 import { saveWordPractice, type WordPractice } from '../../modules/wordPractice';
 import { getDb } from '../../storage/db';
 import type { ReviewCardRecord } from '../../storage/types';
-import { navigate } from '../app/router';
+import { leaveTo } from '../app/router';
 import { useSettings } from '../app/hooks';
 import { Avatar } from '../avatar/Avatar';
 import { ExerciseView } from '../exercises/ExerciseView';
@@ -215,7 +215,7 @@ export function ReviewSession({ mode, words }: { mode: 'daily' | 'extra' | 'word
     }
   };
 
-  const leave = () => (mode === 'words' && words ? words.onExit() : navigate({ name: mode === 'daily' ? 'home' : 'review' }));
+  const leave = () => (mode === 'words' && words ? words.onExit() : leaveTo({ name: mode === 'daily' ? 'home' : 'review' }));
 
   if (!date || (mode === 'daily' && !day) || (mode !== 'daily' && !extra)) return <PageSkeleton />;
   if (!currentId) {
@@ -224,7 +224,7 @@ export function ReviewSession({ mode, words }: { mode: 'daily' | 'extra' | 'word
         <div className="celebrate stack">
           <Avatar name="urara-vilar" size={132} label="Urara vilar" />
           <h1>Inget att repetera just nu</h1>
-          <button className="btn block" onClick={() => navigate({ name: 'home' })}>Till startsidan</button>
+          <button className="btn block" onClick={() => leaveTo({ name: 'home' })}>Till startsidan</button>
         </div>
       );
     }
@@ -241,7 +241,7 @@ export function ReviewSession({ mode, words }: { mode: 'daily' | 'extra' | 'word
         ]}
         note={<><p className="muted">{ids.length} ord repeterade.</p><RecordLines run={tally.best} answered={s.answered} first={s.first} /></>}
         doneLabel="Till startsidan"
-        onDone={() => navigate({ name: 'home' })}
+        onDone={() => leaveTo({ name: 'home' })}
         actions={<>
           {/* 1.18 (del 2, Q8): the words that went wrong, once more – voluntary, and the schedule is not touched. */}
           {retries.length > 0 && <button className="btn secondary block" onClick={() => startMissedDrill([...new Set(retries)])}>Öva de {new Set(retries).size} orden du missade en gång till</button>}
@@ -262,7 +262,7 @@ export function ReviewSession({ mode, words }: { mode: 'daily' | 'extra' | 'word
       >
         {showCard ? <WordIntro key={`${stepKey}-card`} senseId={card!.senseId} compact={false} onNext={() => setSeenCard(stepKey)} />
           : exercise ? <ExerciseView key={`${currentId}-${step}`} exercise={exercise} onDone={onDone} />
-          : card && card.id === currentId && senseReady ? <div className="stack"><p className="muted">Det här ordet finns inte längre i innehållet och kan inte visas.</p><FrameFoot><button className="btn block" onClick={() => navigate({ name: 'home' })}>Till startsidan</button></FrameFoot></div>
+          : card && card.id === currentId && senseReady ? <div className="stack"><p className="muted">Det här ordet finns inte längre i innehållet och kan inte visas.</p><FrameFoot><button className="btn block" onClick={() => leaveTo({ name: 'home' })}>Till startsidan</button></FrameFoot></div>
           : <PageSkeleton />}
       </SessionFrame>
     </AnswerContext.Provider>

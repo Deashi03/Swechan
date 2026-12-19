@@ -8,6 +8,7 @@
  */
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { imageFor } from '../../content/images';
 import { foreWords } from '../../content/newWords';
 import { getContent } from '../../content/repository';
@@ -37,13 +38,41 @@ export type MenuTarget = {
 const inDaysSv = (n: number) => (n <= 1 ? 'I morgon' : `Om ${n} dagar`);
 const MARGIN = 12;
 
+/**
+ * 1.20.7 (produktägaren: "Börja" hamnade utanför skärmen): the part of the screen the menu may use – the visible
+ * viewport (iPhone's toolbars and the keyboard excluded) above the tab bar.
+ */
+export function menuArea(): { top: number; bottom: number } {
+  const vv = window.visualViewport;
+  const top = (vv?.offsetTop ?? 0) + MARGIN;
+  let bottom = (vv ? vv.offsetTop + vv.height : window.innerHeight) - MARGIN;
+  const bar = document.querySelector('.tabbar');
+  if (bar) { const r = bar.getBoundingClientRect(); if (r.height > 0 && r.top > top) bottom = Math.min(bottom, r.top - MARGIN); }
+  return { top, bottom: Math.max(bottom, top + 120) };
+}
+
+/**
+ * Where the menu goes: below the module when it fits, otherwise above, otherwise as low as it fits. It is never
+ * taller than the area (the rest scrolls, and the buttons stay at its bottom edge), so it can never reach under
+ * the tab bar or off the screen.
+ */
+export function placeMenu(anchor: MenuTarget['anchor'], w: number, h: number, vw: number, area: { top: number; bottom: number }): { left: number; top: number; maxH: number } {
+  const maxH = area.bottom - area.top;
+  const hh = Math.min(h, maxH);
+  const left = Math.max(MARGIN, Math.min(anchor.x - w / 2, vw - w - MARGIN));
+  const below = anchor.y + anchor.r + 10;
+  const above = anchor.y - anchor.r - 10 - hh;
+  const top = below >= area.top && below + hh <= area.bottom ? below : above >= area.top && above + hh <= area.bottom ? above : Math.max(area.top, area.bottom - hh);
+  return { left, top, maxH };
+}
+
 export function ModuleMenu({ target, path, newWords, tone, onClose }: { target: MenuTarget; path: TrackPath; newWords: number; tone?: string; onClose: () => void }) {
   const repo = getContent();
   const m = repo.getModule(target.moduleId);
   const place = path.placeOf(target.moduleId);
   const chapter = path.chapters?.placeOf(target.moduleId);
   const ref = useRef<HTMLDivElement>(null);
-  const [pos, setPos] = useState<{ left: number; top: number; ox: number; oy: number } | null>(null);
+  const [pos, setPos] = useState<{ left: number; top: number; maxH: number; ox: number; oy: number } | null>(null);
   const [closing, setClosing] = useState(false);
   const today = useToday();
   const progress = useLiveQuery(() => getModuleProgress(target.moduleId), [target.moduleId]);
@@ -59,16 +88,22 @@ export function ModuleMenu({ target, path, newWords, tone, onClose }: { target: 
   }, [target.moduleId, target.state]);
 
   // Place the menu below the module when there is room, otherwise above; it grows from the module's centre.
+  // 1.20.7: placed again whenever its size or the visible screen changes (pictures, fonts, the iPhone's toolbars).
   useLayoutEffect(() => {
     const el = ref.current;
     if (!el) return;
-    const w = el.offsetWidth, h = el.offsetHeight;
-    const vw = window.innerWidth, vh = window.innerHeight;
-    const left = Math.min(Math.max(MARGIN, target.anchor.x - w / 2), vw - w - MARGIN);
-    const below = target.anchor.y + target.anchor.r + 10;
-    const above = target.anchor.y - target.anchor.r - 10 - h;
-    const top = below + h <= vh - MARGIN ? below : above >= MARGIN ? above : Math.max(MARGIN, vh - h - MARGIN);
-    setPos({ left, top, ox: target.anchor.x - left, oy: Math.min(Math.max(target.anchor.y - top, 0), h) });
+    const place = () => {
+      const p = placeMenu(target.anchor, el.offsetWidth, el.scrollHeight, window.innerWidth, menuArea());
+      const hh = Math.min(el.scrollHeight, p.maxH);
+      setPos((old) => (old && old.left === p.left && old.top === p.top && old.maxH === p.maxH ? old : { ...p, ox: target.anchor.x - p.left, oy: Math.min(Math.max(target.anchor.y - p.top, 0), hh) }));
+    };
+    place();
+    const ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(place) : null;
+    ro?.observe(el);
+    const vv = window.visualViewport;
+    vv?.addEventListener('resize', place);
+    window.addEventListener('resize', place);
+    return () => { ro?.disconnect(); vv?.removeEventListener('resize', place); window.removeEventListener('resize', place); };
   }, [target]);
 
   const close = () => {
@@ -98,14 +133,16 @@ export function ModuleMenu({ target, path, newWords, tone, onClose }: { target: 
   const started = !!progress && progress.status !== 'completed';
   const stateChip = target.state === 'done' ? 'Klar' : target.state === 'current' ? 'I dag' : target.inDays !== undefined ? inDaysSv(target.inDays) : started ? 'Påbörjad' : null;
 
-  return (
+  // 1.20.7: in a portal on <body>, so that no scrolling stig or swiped page around it can clip it or put it
+  // under the tab bar (on iPhone a scroll container can trap a fixed element).
+  return createPortal(
     <>
       <div className={`menu-backdrop${closing ? ' closing' : ''}`} onClick={close} />
       <div
         ref={ref}
         className={`module-menu ${tone ?? place?.systemId ?? ''}${closing ? ' closing' : ''}`}
         role="dialog" aria-modal="true" aria-label={m.titleSv} tabIndex={-1}
-        style={pos ? { left: pos.left, top: pos.top, transformOrigin: `${pos.ox}px ${pos.oy}px` } : { visibility: 'hidden' }}
+        style={pos ? { left: pos.left, top: pos.top, maxHeight: pos.maxH, transformOrigin: `${pos.ox}px ${pos.oy}px` } : { visibility: 'hidden' }}
       >
         <div className="menu-head">
           <span className={`path-node sheet-art ${place?.systemId ?? 'other'}${mixed ? ` mixed ${mixedClasses(path, m.id)}` : ''}`} aria-hidden><Art id={m.id} size={40} /></span>
@@ -149,6 +186,7 @@ export function ModuleMenu({ target, path, newWords, tone, onClose }: { target: 
           {target.state !== 'done' && <button className="btn ghost block small" onClick={() => go('module')}>Mer om modulen</button>}
         </div>
       </div>
-    </>
+    </>,
+    document.body,
   );
 }
