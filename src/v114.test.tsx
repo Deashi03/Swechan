@@ -14,7 +14,6 @@ import { getContent } from './content/repository';
 import { loadTrackPath } from './content/trackPathRuntime';
 import { MixedFile, NO_COUNTERS, TrackConfig, TrackOrderFile, TrackPath, type CompletedModule } from './content/tracks';
 import { completeStep, outsideOrder, recommendedModule } from './modules/moduleService';
-import { pathWindow } from './modules/pathWindow';
 import { pendingRewards } from './rewards/chapters';
 import { exportBackup, migrateBackup } from './storage/backup';
 import { DATA_VERSION, getDb, migrateFocusSettings, SwechanDB } from './storage/db';
@@ -188,19 +187,6 @@ describe('etapp 11: free study, the recommended flag and the app', () => {
     let state = { done: new Set([V[0]!, ahead]), last: V[0] as string | undefined, c: NO_COUNTERS };
     for (let i = 0; i < 6; i++) { const s = p.step(state.done, state.last, undefined, state.c)!; seq.add(s.pick); state = { done: new Set([...state.done, s.pick]), last: s.pick, c: s.counters }; }
     expect(seq.has(ahead)).toBe(false);
-  });
-
-  it('the path window follows the recommended modules only', () => {
-    const p = focused('stem');
-    const steps = pathWindow(p, {
-      completed: [{ moduleId: V[0]!, completedAt: 1 }, { moduleId: U[30]!, completedAt: 2, recommended: false }],
-      current: p.recommend(new Set([V[0]!, U[30]!]), V[0], undefined, 0, p.countersFrom([{ moduleId: V[0]!, completedAt: 1 }], 0)),
-      currentDays: 1, queue: [], exists: () => true, daysOf: () => 1, focusSince: 0,
-    });
-    const cur = steps.find((s) => s.state === 'current')!;
-    expect(cur.systemId).toBe('universitet');
-    expect(p.isLeadModule(cur.moduleId)).toBe(true);
-    expect(steps.filter((s) => s.state === 'upcoming').slice(0, 4).map((s) => s.systemId)).toEqual(['vardag', 'universitet', 'vardag', 'universitet']);
   });
 
   it('"Rekommenderad före denna": the not-done modules that teach the words, earliest on the path first', () => {

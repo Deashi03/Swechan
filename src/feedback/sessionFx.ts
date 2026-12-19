@@ -1,6 +1,6 @@
 /**
  * Ljud, svit och firande under ett pass (1.0). Övningarna skickar bara händelser (events.ts);
- * här blir de ljud, vibration, svitetikett, toast var femte rätt och fyrverkeri var tionde.
+ * här blir de ljud, svitetikett, toast var femte rätt och fyrverkeri var tionde.
  * Regel (beslut 2 december): bara rätt på första försöket ökar sviten. Rätt på andra försöket
  * får ett enkelt rätt-ljud, och ett fel nollställer sviten.
  */

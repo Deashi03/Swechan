@@ -4,7 +4,7 @@
 import { excludedSet } from '../learning/excluded';
 import { getDb } from '../storage/db';
 import type { ExercisePhase, Rating, ReviewCardRecord, ReviewEventRecord } from '../storage/types';
-import type { ExerciseResult, ExerciseType, Outcome } from '../learning/exercises/types';
+import type { ExerciseResult } from '../learning/exercises/types';
 import { toStudyDate, type StudyDate } from '../lib/date';
 import { dimensionOf, firstDue, recordReview, ruledDue, skillOf } from './engine';
 import { getScheduler } from './fsrsScheduler';
@@ -12,35 +12,7 @@ import { getScheduler } from './fsrsScheduler';
 /** 1.3: one card per sense – the card id is the senseId. */
 export const cardId = (senseId: string) => senseId;
 
-export function outcomeToRating(o: Outcome): Rating {
-  return o === 'first' ? 'good' : o === 'retry' ? 'hard' : 'again';
-}
 
-/**
- * Response time per exercise type: [fast, slow] in ms (1.0, after the Japanese app's srs.ts). 1.5: only a
- * reference for statistics; the rating no longer uses it (see ratingFor).
- * Typing has no "slow": how fast someone types on a phone says nothing about how well they know
- * the word (the Japanese app's mistake in 0.3).
- */
-export const PACE: Record<ExerciseType, [number, number]> = {
-  meaning_choice: [3000, 12000],
-  reverse_choice: [3000, 12000],
-  image_choice: [3000, 12000],
-  image_pick: [3000, 12000],
-  context_choice: [5000, 20000],
-  synonym_choice: [6000, 25000],
-  listen_choice: [5000, 15000],
-  listen_sentence: [7000, 25000],
-  match: [0, Infinity],
-  gender_choice: [0, Infinity],
-  spelling: [8000, Infinity],
-  inflection: [8000, Infinity],
-  dictation: [8000, Infinity],
-  sentence_write: [8000, Infinity],
-  article_choice: [2000, 8000],
-  preposition_choice: [4000, 15000],
-  meaning_write: [8000, Infinity],
-};
 
 /**
  * The rating of a review answer (docs/REPETITION_PLAN_1.3.md 5.3):

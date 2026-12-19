@@ -6,7 +6,8 @@ import { getMeta, setMeta } from '../storage/db';
 import { TOUR_STEPS } from './steps';
 
 /** tips (B7): the first-time tips in the exercises already shown. */
-export type TourState = { step: number; active: boolean; doneAt?: number; skipped?: boolean; tips?: string[] };
+/** again (1.19): the tour has been shown before ("Visa rundturen igen"). */
+export type TourState = { step: number; active: boolean; doneAt?: number; skipped?: boolean; tips?: string[]; again?: boolean };
 
 let state: TourState = { step: 0, active: false };
 const listeners = new Set<() => void>();
@@ -28,7 +29,7 @@ export async function loadTour(): Promise<TourState> {
   return state;
 }
 
-export const startTour = () => save({ step: 0, active: true, tips: [] });
+export const startTour = () => save({ step: 0, active: true, tips: [], again: !!state.doneAt || !!state.again });
 export const nextTourStep = () =>
   state.step + 1 >= TOUR_STEPS.length ? endTour(false) : save({ ...state, step: state.step + 1 });
 export const endTour = (skipped: boolean) => save({ ...state, step: 0, active: false, doneAt: Date.now(), skipped });

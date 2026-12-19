@@ -149,9 +149,6 @@ export function isLearnSessionDone(state: LearnSessionState): boolean {
   return state.index >= state.plan.length;
 }
 
-export function learnProgress(state: LearnSessionState): { done: number; total: number } {
-  return { done: Math.min(state.index, state.plan.length), total: state.plan.length };
-}
 
 /**
  * Progress inside the current part (batch of ~5 words). 1.0 shows one bar for the whole session

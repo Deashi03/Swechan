@@ -1,4 +1,5 @@
 import { Avatar } from '../avatar/Avatar';
+import { fmt } from '../../lib/format';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useEffect, useLayoutEffect, useState } from 'react';
 import { getContent } from '../../content/repository';
@@ -48,8 +49,9 @@ export function ContinuePractice() {
 
 /** Rows shown at a time in the word list (1.2: never all 19 000 words at once). */
 export const LIST_PAGE = 60;
+/** 1.19: the words of the A–Ö list lie in cards of this many rows (about 2 500 px each). */
+const CARD_ROWS = 30;
 const LETTERS = 'abcdefghijklmnopqrstuvwxyzåäö#'.split('');
-const fmt = (n: number) => n.toLocaleString('sv-SE');
 
 /** 1.5 (Q10): the words looked up most recently, as one tap each. */
 function RecentLookups() {
@@ -186,14 +188,17 @@ function WordList() {
         ))}
       </div>
       <div className="section-title">{letter === '#' ? 'Övriga' : letter.toUpperCase()} · {fmt(words.length)} av {fmt(repo.lexicon.length)} ord</div>
-      <ul className="list card word-list" style={{ padding: '0 16px' }} aria-label="Orden A–Ö">
-        {words.slice(0, shown).map((e) => {
+      {/* 1.19: one card per CARD_ROWS words, so no painted surface is taller than 4 000 px (ARCHITECTURE.md, beslut 61). */}
+      {Array.from({ length: Math.ceil(Math.min(shown, words.length) / CARD_ROWS) }, (_, c) => (
+      <ul key={c} className="list card word-list" style={{ padding: '0 16px' }} aria-label={c === 0 ? 'Orden A–Ö' : `Orden A–Ö, del ${c + 1}`}>
+        {words.slice(c * CARD_ROWS, Math.min(shown, (c + 1) * CARD_ROWS)).map((e) => {
           const label = <span className="grow word-row"><strong lang="sv">{e.lemma}</strong><Ja text={e.senses[0]!.ja} className="small ja-gloss" /></span>;
           if (!sel.active) return <li key={e.id}><a className="list-item" href={href({ name: 'dictionary', entryId: e.id })}>{label}</a></li>;
           const on = sel.ids.includes(e.senses[0]!.id);
           return <li key={e.id}><button type="button" className="list-item" aria-pressed={on} onClick={() => toggleSelected(e.senses[0]!.id)}><PickMark on={on} />{label}</button></li>;
         })}
       </ul>
+      ))}
       {shown < words.length && <button className="btn secondary block" onClick={() => setShown((n) => n + LIST_PAGE)}>Visa fler ({words.length - shown} kvar)</button>}
     </section>
   );

@@ -3,7 +3,6 @@ import { useEffect, useState } from 'react';
 import { getMeta } from '../../storage/db';
 import { DEFAULT_SETTINGS, getSettings } from '../../storage/settings';
 import type { Settings, StreakState } from '../../storage/types';
-import { getDb } from '../../storage/db';
 import { now, onClockChange, todayStudyDate } from '../../lib/clock';
 import { loadTrackPath, trackPathIfLoaded } from '../../content/trackPathRuntime';
 import type { TrackPath } from '../../content/tracks';
@@ -61,10 +60,6 @@ export function useToday(): string | null {
   return today;
 }
 
-export function useSavedSet(): Set<string> {
-  const rows = useLiveQuery(() => getDb().savedWords.toArray(), [], []);
-  return new Set(rows.map((r) => r.senseId));
-}
 
 /** 1.11 (etapp 8): the learner's path, rebuilt when the inriktning changes. null while it loads. */
 export function useTrackPath(): TrackPath | null {

@@ -1,4 +1,4 @@
-## Osläppt – 2026-12-18: julklappen, rundturen och tipsen
+## 1.19 – 2026-12-18: julklappen, rundturen och tipsen
 
 Produktägarens beslut B2 i "Swechan: checklista dagen före julafton" och planen "Plan: julhälsning och rundtur i Swechan": inget nivåtest vid första starten, i stället en julhälsning följd av en rundtur som i ett spel.
 

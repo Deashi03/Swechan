@@ -1,5 +1,5 @@
 /**
- * Ljud, vibration och partiklar (1.0). Kopierat från japanska appen (Japanskan- 0.15, src/fx.ts)
+ * Ljud och partiklar (1.0; vibrationen användes aldrig och togs bort i 1.19). Kopierat från japanska appen (Japanskan- 0.15, src/fx.ts)
  * med så få ändringar som möjligt, så att samma fil kan följa med mellan repona:
  *  - filen importerar inget ur appen; inställningarna sätts med `setFxSettings` (se fxBridge.ts),
  *  - uppläsning och tema är borttagna (Swechan har egen talmotor i src/audio/speech.ts),
@@ -8,10 +8,10 @@
 import { noteStep } from './letters'
 import { milestoneLevel, streakTier } from './combo'
 
-export type FxSettings = { sound: boolean; haptics: boolean; audioLag: number }
-let fxSettings: FxSettings = { sound: true, haptics: true, audioLag: 0 }
+export type FxSettings = { sound: boolean; audioLag: number }
+let fxSettings: FxSettings = { sound: true, audioLag: 0 }
 const getSnap = () => ({ settings: fxSettings })
-/** Inställningarna för ljud och vibration. Anropas när användaren ändrar dem. */
+/** Inställningarna för ljud. Anropas när användaren ändrar dem. */
 export function setFxSettings(s: FxSettings) {
   fxSettings = s
   if (!s.sound && engine?.ctx.state === 'running') void engine.ctx.suspend()
@@ -575,20 +575,6 @@ const FLOURISH = [
   [4, 5, 7, 5, 7, 9, 10],
 ]
 
-/** Renderar ljud offline till ljudspår (vänster, höger) utan att något spelas upp. Används för
- *  att mäta ljuden – toppnivå, tonläge, variation – och för att göra ljudprov. */
-export async function renderOffline(seconds: number, schedule: () => void, sampleRate = 44100): Promise<Float32Array[]> {
-  const ctx = new OfflineAudioContext(2, Math.ceil(seconds * sampleRate), sampleRate)
-  const previous = override
-  override = build(ctx as unknown as AudioContext)
-  try {
-    schedule()
-  } finally {
-    override = previous
-  }
-  const rendered = await ctx.startRendering()
-  return [rendered.getChannelData(0), rendered.getChannelData(1)]
-}
 
 export const fx = {
   /** Rätt svar. `n` är hur många rätt i rad det här var (1 för det första). Varje rätt i rad får

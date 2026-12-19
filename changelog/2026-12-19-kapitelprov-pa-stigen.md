@@ -1,4 +1,4 @@
-## Osläppt – 2026-12-19: kapitelproven på stigen, kapitel per underämne
+## 1.19 – 2026-12-19: kapitelproven på stigen, kapitel per underämne
 
 Produktägarens beslut 19 december (planen "Kapitelprov per underämne: nuläge och förutsägelse"): kapitelproven följer underämnena (Fysik, Religion & idéhistoria …) och ska finnas på stigen nu. Innehållet fylls på från 24 december.
 

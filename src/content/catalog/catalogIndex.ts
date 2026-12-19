@@ -24,7 +24,6 @@ export type MenuItem =
   | { kind: 'planned'; id: string; titleSv: string; titleJa: string | null; targetWordCount: number }
   | { kind: 'published'; id: string; catalogId: string | null };
 
-export type PublishedInfo = { titleSv: string };
 
 export class CatalogIndex {
   readonly categories: CatalogCategory[];

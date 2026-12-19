@@ -2,7 +2,7 @@
  * Central, non-UI configuration. Pedagogical and gamification rules live
  * here (or in user settings) — never hard-coded inside components.
  */
-export const APP_VERSION = '1.18';
+export const APP_VERSION = '1.19';
 
 /**
  * Development-phase switches (decided with the product owner in 0.3.1).
@@ -38,7 +38,7 @@ export const sessionConfig = {
   /** Review debt (due cards not covered by today's session) above which we suggest adjusting pace. */
   debtWarningThreshold: 40,
   /**
-   * 1.0: a study day starts at 04:00 local time, not at midnight (as in the Japanese app). Practising
+   * 1.0: a study day starts at `dayStartHour` local time (04:00 in 1.0, 03:00 since 1.18), not at midnight (as in the Japanese app). Practising
    * at 01:00 still counts for the evening before, for the streak, the daily session and "i morgon".
    * 1.17 (del 2, D4): 03:00, the same hour as the daily greeting – one rule for everything.
    */

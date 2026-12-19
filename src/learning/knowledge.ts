@@ -14,7 +14,6 @@ import { isProblem } from '../repetition/engine';
 import type { ReviewCardRecord, ReviewEventRecord, Skill, SkillEvidence } from '../storage/types';
 
 export type KnowledgeLevel = 'introduced' | 'understood' | 'active' | 'consolidated';
-export const KNOWLEDGE_ORDER: KnowledgeLevel[] = ['introduced', 'understood', 'active', 'consolidated'];
 
 const proven = (e?: SkillEvidence) => !!e?.ok && (!e.miss || e.ok > e.miss);
 

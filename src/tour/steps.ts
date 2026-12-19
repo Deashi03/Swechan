@@ -49,8 +49,8 @@ export const TOUR_STEPS: TourStep[] = [
   },
   {
     id: 'streak', route: { name: 'home' }, target: ['.home-week', '.pill.streak'], avatar: 'jonathan-peppar', advance: 'tap',
-    sv: 'Sviten. Varje dag du gör passet växer flamman. Missar du en dag räddar en freeze sviten.',
-    ja: '{連続|れんぞく}{記録|きろく}。{毎日|まいにち}レッスンをすると{炎|ほのお}が{大|おお}きくなります。{休|やす}んだ{日|ひ}はフリーズが{記録|きろく}を{守|まも}ってくれます。',
+    sv: 'Sviten. Varje dag du gör passet fylls en prick, och sviten växer. Missar du en dag räddar en freeze sviten.',
+    ja: '{連続|れんぞく}{記録|きろく}。{毎日|まいにち}レッスンをすると{丸|まる}がひとつ{埋|う}まって、{記録|きろく}が{伸|の}びます。{休|やす}んだ{日|ひ}はフリーズが{記録|きろく}を{守|まも}ってくれます。',
   },
   {
     id: 'menu', route: { name: 'home' }, target: ['.urara-face'], avatar: 'jonathan', advance: 'pass',
@@ -104,7 +104,18 @@ export const TOUR_STEPS: TourStep[] = [
   },
   {
     id: 'start', route: { name: 'home' }, target: ['.today-go'], avatar: 'jonathan-stolt', advance: 'pass',
-    sv: 'Nu börjar vi! Tryck här för din första modul. God jul!',
-    ja: 'さあ、{始|はじ}めよう！ここを{押|お}して{最初|さいしょ}のモジュールへ。メリークリスマス！',
+    sv: 'Nu börjar vi! Tryck här för din första modul.',
+    ja: 'さあ、{始|はじ}めよう！ここを{押|お}して{最初|さいしょ}のモジュールへ。',
   },
 ];
+
+/**
+ * 1.19: the words of a step for this showing. The last step says "din första modul" the first time and "dagens
+ * modul" when the tour is shown again, and wishes a merry Christmas only on Christmas Eve.
+ */
+export function tourText(step: TourStep, when: { again: boolean; christmas: boolean }): { sv: string; ja: string } {
+  if (step.id !== 'start') return { sv: step.sv, ja: step.ja };
+  const sv = when.again ? 'Nu börjar vi! Tryck här för dagens modul.' : step.sv;
+  const ja = when.again ? 'さあ、{始|はじ}めよう！ここを{押|お}して{今日|きょう}のモジュールへ。' : step.ja;
+  return when.christmas ? { sv: `${sv} God jul!`, ja: `${ja}メリークリスマス！` } : { sv, ja };
+}

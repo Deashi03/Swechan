@@ -9,7 +9,6 @@
  *   S4  a problem word is kept on an interval of at most three days until it has passed three times in a row.
  * Everything here is pure, so that the simulator (repetition/sim) runs exactly the app's rules.
  */
-import { sessionConfig } from '../config/appConfig';
 import { addDays, toStudyDate, type StudyDate } from '../lib/date';
 import { hashString } from '../lib/random';
 import type { ExerciseType } from '../learning/exercises/types';
@@ -182,5 +181,3 @@ export function firstDue(at: Date, today: StudyDate, timeZone: string | null): n
   return dueOnStudyDay(at, today, 1, timeZone);
 }
 
-/** Days are counted from the study day start; exported for tests of the 04:00 rule. */
-export const DAY_START_HOUR = sessionConfig.dayStartHour;

@@ -19,4 +19,3 @@ export function isModuleAlias(id: string): boolean {
   return id in aliases;
 }
 
-export const MODULE_ALIASES = aliases;

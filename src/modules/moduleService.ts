@@ -227,8 +227,3 @@ export async function moduleLock(moduleId: string): Promise<{ locked: boolean; u
   return { locked: unmet.length > 0, unmet };
 }
 
-/** Recommended prerequisites of a module that are not yet completed. */
-export function missingPrerequisites(m: Module, completed: Set<string>): Module[] {
-  const repo = getContent();
-  return m.prerequisites.filter((id) => !completed.has(id)).map((id) => repo.getModule(id)).filter((x): x is Module => !!x);
-}

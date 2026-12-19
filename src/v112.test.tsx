@@ -12,7 +12,6 @@ import { MixedFile, TrackConfig, TrackOrderFile, TrackPath } from './content/tra
 import { MIXED_MIN_WORDS } from './content/tools/mixedModules';
 import { moduleLock, recommendedModule } from './modules/moduleService';
 import { addToModuleQueue } from './modules/moduleQueue';
-import { pathWindow } from './modules/pathWindow';
 import { getDb } from './storage/db';
 import type { ModuleProgressRecord } from './storage/types';
 import { setupTestEnv } from './test/helpers';
@@ -105,11 +104,6 @@ describe('etapp 9: requirements and the lock (pure)', () => {
     expect(path.isLocked(first, new Set(seq.slice(0, n! - 1)))).toBe(true);
     expect(path.modulesUntilOpen(first, seen, seq[n! - 1])).toBe(0);
   });
-
-  it('the path window skips a locked blandmodul in the queue', () => {
-    const steps = pathWindow(path, { completed: [], current: path.modulesOf('vardag')[0], currentDays: 1, queue: [first], exists: () => true, daysOf: () => 1, after: 5 });
-    expect(steps.map((s) => s.moduleId)).not.toContain(first);
-  });
 });
 
 describe('etapp 9: the app', () => {
@@ -139,7 +133,7 @@ describe('etapp 9: the app', () => {
     render(<ModuleOverview id={first} />);
     await waitFor(() => expect(screen.getByLabelText('Blandmodul')).toBeTruthy(), { timeout: 5000 });
     expect(screen.getByText('Låst')).toBeTruthy();
-    expect((screen.getByRole('button', { name: 'Starta: Lär dig orden' }) as HTMLButtonElement).disabled).toBe(true);
+    expect((screen.getByRole('button', { name: 'Börja: Lär dig orden' }) as HTMLButtonElement).disabled).toBe(true);
     expect(screen.queryByText('Lägg i min kö')).toBeNull();
   });
 });

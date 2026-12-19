@@ -15,7 +15,8 @@ import { ReportSheet } from '../components/ReportSheet';
 import { useEffect, useState } from 'react';
 import { getDb } from '../../storage/db';
 import { getSettings } from '../../storage/settings';
-import { devConfig } from '../../config/appConfig';
+import { devToolsOn } from '../../dev/devSwitch';
+import { askConfirm } from '../components/Confirm';
 import { describeCard } from '../../dev/devTools';
 import { href } from '../app/router';
 import { Icon } from '../components/Icon';
@@ -56,7 +57,7 @@ function SenseStatus({ senseId, word }: { senseId: string; word: string }) {
   const picked = sel.active && sel.ids.includes(senseId);
   // 1.5 (Q8): taking a word out of the review is a real loss (the word may be forgotten), so it asks first.
   const remove = async () => {
-    if (!confirm(`Ta bort ”${word}” ur repetitionen? Du repeterar inte ordet längre och kan glömma det. Du kan ångra under Inställningar.`)) return;
+    if (!(await askConfirm(`Ta bort ”${word}” ur repetitionen? Du repeterar inte ordet längre och kan glömma det. Du kan ångra under Inställningar.`, { confirmLabel: 'Ta bort', danger: true }))) return;
     await excludeWord(senseId);
     toast('Borttaget ur repetitionen');
   };
@@ -98,7 +99,7 @@ function SenseStatus({ senseId, word }: { senseId: string; word: string }) {
       {!noting && <button className="btn ghost small" onClick={() => setNoting(true)}><Icon name="pencil" size={16} /> {data.note ? 'Ändra anteckning' : 'Anteckning'}</button>}
       <button className="btn ghost small" onClick={() => setReporting(true)}><Icon name="flag" size={16} /> Rapportera fel</button>
       {reporting && <ReportSheet senseId={senseId} word={word} onClose={() => setReporting(false)} />}
-      {devConfig.toolsEnabled && data.card && <div className="xsmall muted" style={{ flexBasis: '100%' }} data-testid="dev-card">Utvecklare: {describeCard(data.card, data.timeZone)}</div>}
+      {devToolsOn() && data.card && <div className="xsmall muted" style={{ flexBasis: '100%' }} data-testid="dev-card">Utvecklare: {describeCard(data.card, data.timeZone)}</div>}
     </div>
     </>
   );

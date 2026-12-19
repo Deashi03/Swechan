@@ -135,7 +135,7 @@ export function QuickRoundScreen() {
         <span className="icon-circle" aria-hidden><Icon name="flame" size={28} /></span>
         <h1>Snabbrunda</h1>
         <p className="muted">Så många rätt som möjligt på en minut: en eller ett, ord till bild och betydelser. Bara ord du har lärt dig. Påverkar inte din repetition.</p>
-        <button className="btn block" onClick={() => setStartAt(Date.now())}>Starta</button>
+        <button className="btn block" onClick={() => setStartAt(Date.now())}>Börja</button>
         <button className="btn ghost block" onClick={exit}>Tillbaka</button>
       </div>
     );

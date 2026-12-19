@@ -1,7 +1,7 @@
 /**
- * The bottom menu. 1.5: Statistik is a tab of its own (U5), a sub-page outside the five marks no tab (U3), and
- * switching tabs slides the pages sideways like the pages of the iPhone home screen (1.4.4 punkt 4, see
- * `slideTo` in app/tabSlide.ts). Tapping the tab you are on goes to its first page, or scrolls to the top.
+ * The bottom menu: Hem, Kurser, Repetition and Ordbok. A sub-page keeps its tab marked (Statistik and
+ * Inställningar belong to Hem), and switching tabs slides the pages sideways like the pages of the iPhone home
+ * screen (`slideTo` in app/tabSlide.ts). Tapping the tab you are on goes to its first page, or scrolls to the top.
  */
 import { useEffect, useRef, useState } from 'react';
 import { href, type Route } from '../app/router';

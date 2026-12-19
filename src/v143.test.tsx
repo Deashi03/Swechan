@@ -6,6 +6,7 @@
 import { act, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { updateDevState } from './dev/devTools';
+import { setDevToolsOn } from './dev/devSwitch';
 import type { GenderExercise, MatchExercise } from './learning/exercises/types';
 import { DEFAULT_SETTINGS } from './storage/settings';
 import { avatarAllowed, celebrationFor, fifthMoment } from './ui/avatar/moments';
@@ -53,8 +54,8 @@ describe('Urara at five in a row', () => {
 
 describe('developer buttons in the drag and en/ett questions', () => {
   // 1.19 (B10): the test buttons are off by default.
-  beforeEach(async () => { await updateDevState({ answerButtons: true }); });
-  afterEach(async () => { await updateDevState({ answerButtons: false }); });
+  beforeEach(async () => { setDevToolsOn(true); await updateDevState({ answerButtons: true }); });
+  afterEach(async () => { await updateDevState({ answerButtons: false }); setDevToolsOn(false); });
   it('"Test: rätt" puts every pair in place', async () => {
     const ex: MatchExercise = {
       type: 'match', senseId: 's.springa.1', dimension: 'meaning', instructionSv: 'Dra', instructionJa: '選んで',

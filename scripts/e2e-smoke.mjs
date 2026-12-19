@@ -214,7 +214,7 @@ const isoDay = () => `2026-11-${String(day).padStart(2, '0')}`;
 async function doModule(moduleTitleRe, { checks = false, promptIncludes = null, onPart = null } = {}) {
   // Step 1
   // Home's primary button goes straight into the next step; from a module page, start step 1.
-  const startBtn = page.getByRole('button', { name: /Starta: Lär dig orden|Fortsätt: Lär dig orden/ });
+  const startBtn = page.getByRole('button', { name: /Börja: Lär dig orden|Fortsätt: Lär dig orden/ });
   if (await startBtn.isVisible().catch(() => false)) await startBtn.click();
   for (let part = 1; ; part++) {
     const n = await runExercises('Bra jobbat!', { dictCheckAt: checks && part === 1 ? 8 : -1, drawerCheck: checks && part === 1 });
@@ -292,7 +292,7 @@ try {
   await page.getByText('Välkommen till Swechan, Urara!').waitFor();
   await shot('01-welcome');
   await click('Gör ett kort nivåtest');
-  await click('Starta testet');
+  await click('Börja testet');
   for (let i = 0; i < 15; i++) await click('Vet inte', { exact: true });
   assert(await visible(page.getByText('inte en officiell eller validerad CEFR-bedömning')), 'placement result shown with honest disclaimer');
   await click('Till Swechan');
@@ -354,7 +354,7 @@ try {
   {
     const pathRegion = page.getByRole('region', { name: 'Stigen' });
     assert(await visible(pathRegion.getByRole('button', { name: /Vardagssvenska, rekommenderad i dag$/ })), 'Kurser: the stig shows the recommended module in Vardagssvenska');
-    assert((await pathRegion.getByRole('button', { name: /Universitetsord/ }).count()) === 0, 'the Vardagssvenska stig has no university modules');
+    assert((await pathRegion.getByRole('button', { name: /, (Grundsvenska|Universitet)/ }).count()) === 0, 'the Vardagssvenska stig has no university modules');
     await pathRegion.getByRole('button', { name: /Vardagssvenska, kommande$/ }).first().click();
     const sheet = page.getByRole('dialog');
     assert(await visible(sheet.getByText('Förhandsord')), 'a coming module opens its sheet with fore-words');
@@ -461,7 +461,7 @@ try {
 
   // 1.6 (etapp 1): after a Vardagssvenska module the recommended module is in Universitetsord
   await toDay(4);
-  assert(await visible(page.locator('.day-card').getByText(/Universitetsord ·/)), 'day 3: the recommended module is in Universitetsord');
+  assert(await visible(page.locator('.day-card').getByText(/^Grundsvenska ·/)), 'day 3: the recommended module is in Grundsvenska, under its own name (1.19)');
   await shot('07b-home-university-day');
   // 1.17 (del 2): in Kurser the Vardagssvenska stig waits at its next module; the blue card leads to the university stigar
   await page.goto(`${BASE}#/explore`);
@@ -508,7 +508,7 @@ try {
     assert((await page.locator('#uni-page.tone-humaniora').count()) === 1, '1.18.1: swiping right from Samhälle shows Humaniora');
     assert(await pager.evaluate((el) => Math.abs(el.scrollLeft - el.clientWidth) < 2), '1.18.10: the swipe snaps to a whole page');
     await page.getByRole('button', { name: /^Grundsvenska: / }).click();
-    assert(await visible(page.getByRole('region', { name: 'Stigen' }).getByRole('button', { name: /Universitetsord, (nästa på stigen|rekommenderad i dag)$/ })), '1.16: Grundsvenska is drawn as a stig of its own');
+    assert(await visible(page.getByRole('region', { name: 'Stigen' }).getByRole('button', { name: /, Grundsvenska, (nästa på stigen|rekommenderad i dag)$/ })), '1.16: Grundsvenska is drawn as a stig of its own');
     await page.getByRole('region', { name: 'Stigen' }).getByRole('button', { name: /(nästa på stigen|rekommenderad i dag)$/ }).click();
     const menu = page.getByRole('dialog');
     assert(await visible(menu.getByRole('button', { name: 'Mer om modulen' })), '1.16: a module on a stig opens the module menu');
@@ -611,6 +611,18 @@ try {
   assert(await visible(page.getByText('Rekommenderad före denna').first()), 'and lists the modules recommended before it');
   await shot('10-outside-order');
 
+  // 1.19: the same rule as in Kurser (1.17.2) on the other long pages: nothing painted is taller than 4 000 px.
+  for (const [hash, where] of [['#/stats', 'Statistik'], ['#/lists', 'Mina listor'], ['#/settings', 'Inställningar']]) {
+    await page.goto(`${BASE}${hash}`);
+    await page.waitForTimeout(400);
+    await tallSurfaces(where);
+  }
+  await page.goto(`${BASE}#/dictionary`);
+  const browseAll = page.getByRole('button', { name: /Bläddra A–Ö/ });
+  if (await visible(browseAll)) await browseAll.click();
+  await page.getByRole('list', { name: 'Orden A–Ö', exact: true }).waitFor({ timeout: 15000 });
+  await tallSurfaces('Ordbok A–Ö');
+
   // 22: export -----------------------------------------------------------------
   await page.goto(`${BASE}#/settings`);
   const [dl] = await Promise.all([page.waitForEvent('download'), click('Spara säkerhetskopia')]);
@@ -646,7 +658,7 @@ try {
   await page.getByRole('link', { name: /Naturupplevelser & reseliv/ }).first().click();
   await page.getByRole('link', { name: /Friluftsliv/ }).first().click();
   await page.getByRole('link', { name: /^Vandringsutrustning/ }).first().click();
-  await page.getByRole('button', { name: /Starta: Lär dig orden/ }).waitFor({ timeout: 15000 });
+  await page.getByRole('button', { name: /Börja: Lär dig orden/ }).waitFor({ timeout: 15000 });
   assert(!(await page.getByText('Planerad').first().isVisible().catch(() => false)), 'the last catalog area is published, not planned');
   await page.goto(`${BASE}#/explore`);
   await toTopics();
@@ -655,14 +667,14 @@ try {
   await page.getByRole('link', { name: /Råvaror & skafferi/ }).first().click();
   await page.getByRole('link', { name: /Vanliga grönsaker/ }).first().click();
   await shot('10-module-gronsaker');
-  await page.getByRole('button', { name: /Starta: Lär dig orden/ }).waitFor({ timeout: 15000 }); // CI is slower than local runs
+  await page.getByRole('button', { name: /Börja: Lär dig orden/ }).waitFor({ timeout: 15000 }); // CI is slower than local runs
   assert(await visible(page.getByText(/Vardagssvenska · /)), 'the module page shows its system and track');
   await doModule('Vanliga grönsaker', { promptIncludes: '- potatis – じゃがいも' });
   await page.goto(`${BASE}#/explore`);
   await openSearch();
   await page.getByLabel('Global sökning').fill('Skära och hacka');
   await page.getByRole('link', { name: /Skära och hacka/ }).first().click();
-  assert(await visible(page.getByRole('button', { name: /Starta: Lär dig orden/ })), 'another module is found by search and can be started');
+  assert(await visible(page.getByRole('button', { name: /Börja: Lär dig orden/ })), 'another module is found by search and can be started');
   await toDay(day + 1);
   await page.goto(BASE);
   await startReview();
@@ -678,7 +690,7 @@ try {
   // picture chunks (Matematik & naturvetenskap). Budget: median under 150 ms once the session has
   // preloaded its pictures.
   await page.goto(`${BASE}#/module/${encodeURIComponent('m.arbete-och-energi')}`);
-  await click(/Starta: Lär dig orden|Fortsätt: Lär dig orden/);
+  await click(/Börja: Lär dig orden|Fortsätt: Lär dig orden/);
   await page.getByRole('button', { name: 'Nästa', exact: true }).first().waitFor();
   await page.waitForTimeout(2500); // the learner reads the first card; preloading runs meanwhile
   const timings = [];
@@ -706,7 +718,7 @@ try {
   // 1.18 del 4 (R4): the quick round on learned words, from Repetition.
   await page.goto(`${BASE}#/review`);
   await page.getByRole('button', { name: /Snabbrunda på 60 sekunder/ }).click();
-  await click('Starta', { exact: true });
+  await click('Börja', { exact: true });
   assert(await visible(page.getByText(/^\d+ s$/)), '1.18: the quick round counts down');
   assert(await visible(page.locator('.option, .gender-btn, .match-grid').first()), '1.18: the quick round shows a question');
   await shot('10-quick-round');

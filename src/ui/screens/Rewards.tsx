@@ -9,6 +9,7 @@
  *   anything: not the module, the chapter, the day or the streak.
  */
 import { PageSkeleton } from '../components/Skeleton';
+import { fmt } from '../../lib/format';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { getContent } from '../../content/repository';
@@ -36,7 +37,6 @@ import { getChapterTests, SKILL_SV } from '../../rewards/chapterTest';
 import { dueTests, getSubjectTests, type SubjectTests } from '../../rewards/subjectTestState';
 import { chapterTitleSv, type ChapterIndex } from '../../content/chapters';
 
-const fmt = (n: number) => n.toLocaleString('sv-SE');
 const NUM_SV = ['inga', 'ett', 'två', 'tre', 'fyra', 'fem', 'sex', 'sju', 'åtta', 'nio', 'tio'];
 const num = (n: number) => (n <= 10 ? NUM_SV[n]! : fmt(n));
 

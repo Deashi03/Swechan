@@ -7,6 +7,7 @@ import { PageSkeleton } from '../components/Skeleton';
 import { useEffect, useMemo, useState } from 'react';
 import { getContent } from '../../content/repository';
 import { genPairDrill } from '../../learning/exercises/generate';
+import { endSessionFx, startSessionFx } from '../../feedback/sessionFx';
 import { navigate } from '../app/router';
 import { ExerciseView } from '../exercises/ExerciseView';
 import { FrameFoot, SessionFrame } from '../session/SessionFrame';
@@ -18,6 +19,8 @@ export function PairDrillScreen({ a, b }: { a: string; b: string }) {
   const [index, setIndex] = useState(0);
   const [right, setRight] = useState(0);
   const [round, setRound] = useState(0);
+  // 1.19: the drill is a session of its own, so it starts the sound for right and wrong answers itself.
+  useEffect(() => { startSessionFx(); return () => endSessionFx(1500); }, []);
   useEffect(() => { void repo.ensureSenses([a, b]).catch(() => undefined).then(() => setReady(true)); }, [a, b, repo]);
   const items = useMemo(() => (ready ? genPairDrill(a, b, repo) : []), [ready, a, b, repo, round]);
   const exit = () => navigate({ name: 'review' });

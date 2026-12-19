@@ -4,6 +4,7 @@
  * progress, how many modules remain, about when it opens on the path, and the words from the other track.
  */
 import { useLiveQuery } from 'dexie-react-hooks';
+import { fmt } from '../../lib/format';
 import { useEffect, useState } from 'react';
 import { getContent } from '../../content/repository';
 import { loadTrackPath } from '../../content/trackPathRuntime';
@@ -36,7 +37,6 @@ export function useMixedState(moduleId: string): MixedState | null {
   return { path, done, last, counters, locked: state.lock.locked, unmet: state.lock.unmet };
 }
 
-const fmt = (n: number) => n.toLocaleString('sv-SE');
 
 export function MixedPanel({ moduleId, state }: { moduleId: string; state: MixedState }) {
   const { path, done, last, counters, locked } = state;

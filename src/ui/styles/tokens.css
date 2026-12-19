@@ -107,9 +107,21 @@
   --t-slow: 360ms;
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
   /* 1.18.3 (system 10): one motion language. --ease-out for everything that arrives or leaves, --ease-pop for
-     what lands with a small overshoot (a check, a badge, a chosen option), --spring (global.css) for slides. */
+     what lands with a small overshoot (a check, a badge, a chosen option), --spring for slides. */
   --ease-pop: cubic-bezier(0.2, 1.35, 0.35, 1);
-  --ease-spring: cubic-bezier(0.2, 1.4, 0.35, 1);
+  /* 1.19: the layers of the app, lowest first. Everything that lies over the page takes its place from here.
+     (A session's own layers, session.css, are counted inside the session frame.) */
+  --z-float: 19;            /* bars that float just above the tab bar */
+  --z-tabbar: 20;
+  --z-jump: 30;             /* "Nästa modul" */
+  --z-backdrop: 40;         /* the dimming behind a sheet or a menu */
+  --z-sheet: 41;            /* bottom sheets and the module menu */
+  --z-confirm-backdrop: 50;
+  --z-confirm: 51;          /* the confirmation sheet, above other sheets */
+  --z-toast: 60;
+  --z-tour: 70;             /* the guided tour, above everything */
+  /* The spring for slides and presses (moved here from global.css in 1.19). */
+  --spring: linear(0, 0.067, 0.2057, 0.3589, 0.5005, 0.6204, 0.7168, 0.7917, 0.8486, 0.8909, 0.922, 0.9446, 0.9609, 0.9725, 0.9808, 0.9866, 0.9907, 0.9935, 0.9955, 0.9969, 1);
 
   /* Layout */
   --content-max: 560px;

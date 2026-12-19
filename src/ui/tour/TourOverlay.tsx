@@ -6,7 +6,9 @@
  */
 import { useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore } from 'react';
 import { fx } from '../../feedback/fx';
-import { TOUR_STEPS, type TourStep } from '../../tour/steps';
+import { TOUR_STEPS, tourText, type TourStep } from '../../tour/steps';
+import { isChristmasEve } from '../../config/gift';
+import { now } from '../../lib/clock';
 import { endTour, getTour, nextTourStep, subscribeTour } from '../../tour/tourState';
 import { isFocusRoute, navigate, type Route } from '../app/router';
 import { Avatar } from '../avatar/Avatar';
@@ -33,10 +35,11 @@ export function TourOverlay({ route }: { route: Route }) {
   if (!tour.active || isFocusRoute(route)) return null;
   const step = TOUR_STEPS[tour.step];
   if (!step) return null;
-  return <TourStepView key={step.id} step={step} index={tour.step} route={route} />;
+  return <TourStepView key={step.id} step={step} index={tour.step} route={route} again={!!tour.again} />;
 }
 
-function TourStepView({ step, index, route }: { step: TourStep; index: number; route: Route }) {
+function TourStepView({ step, index, route, again }: { step: TourStep; index: number; route: Route; again: boolean }) {
+  const text = tourText(step, { again, christmas: isChristmasEve(now()) });
   const [box, setBox] = useState<Box | null>(null);
   const [lost, setLost] = useState(false);
   const target = useRef<HTMLElement | null>(null);
@@ -113,8 +116,8 @@ function TourStepView({ step, index, route }: { step: TourStep; index: number; r
         <div className="row" style={{ gap: 10, alignItems: 'flex-end' }}>
           <span className="tour-avatar"><Avatar name={step.avatar} size={76} always label="Jonathan visar dig runt" /></span>
           <div className="grow stack-sm tour-text">
-            <p className="tour-sv" lang="sv">{step.sv}</p>
-            <Ja as="p" className="tour-ja small muted" text={step.ja} />
+            <p className="tour-sv" lang="sv">{text.sv}</p>
+            <Ja as="p" className="tour-ja small muted" text={text.ja} />
           </div>
         </div>
         <div className="row tour-foot">

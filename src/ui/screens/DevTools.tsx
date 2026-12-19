@@ -1,5 +1,5 @@
 /**
- * Developer tools panel (development phase only, devConfig.toolsEnabled).
+ * Developer tools panel. Hidden until switched on with seven taps on the version row (dev/devSwitch.ts).
  */
 import { useEffect, useState } from 'react';
 import { previewGift } from '../../config/gift';
@@ -10,22 +10,25 @@ import {
 } from '../../dev/devTools';
 import { now, todayStudyDate } from '../../lib/clock';
 import { toast } from '../components/Toast';
+import { askConfirm } from '../components/Confirm';
+import { useDevToolsOn } from '../../dev/devSwitch';
 import { audioLog, audioState, fx, rebuildAudio, syncLog, type SyncEntry } from '../../feedback/fx';
 import { getSpeech } from '../../audio/speech';
 import { useSettings } from '../app/hooks';
 import { PERF_BUDGET, perf, perfReport, perfSummary, resetPerf } from '../../dev/perfMeter';
 
 export function DevToolsPanel() {
+  const shown = useDevToolsOn();
   const [st, setSt] = useState<DevState>(getDevState());
   const [today, setToday] = useState('');
   useEffect(() => { todayStudyDate(now()).then(setToday); }, [st.clockOffsetDays]);
-  if (!devConfig.toolsEnabled) return null;
+  if (!shown) return null;
   const run = async (label: string, fn: () => Promise<unknown>) => { await fn(); toast(label); };
   const shift = async (d: number) => setSt(await updateDevState({ clockOffsetDays: st.clockOffsetDays + d }));
   return (
     <section className="card stack-sm" style={{ borderStyle: 'dashed' }}>
       <h2>Utvecklarverktyg</h2>
-      <p className="xsmall muted">Bara under utvecklingen. {devConfig.resetProgressOnUpdate ? 'Vid varje ny version nollställs all progression automatiskt; en återställningspunkt sparas (Säkerhetskopia → Ångra).' : 'Progressionen behålls mellan versioner. Nollställ den med knappen längst ner (en återställningspunkt sparas).'}</p>
+      <p className="xsmall muted">Dolda tills de slås på med sju tryck på versionsraden längst ner. {devConfig.resetProgressOnUpdate ? 'Vid varje ny version nollställs all progression automatiskt; en återställningspunkt sparas (Säkerhetskopia → Ångra).' : 'Progressionen behålls mellan versioner. Nollställ den med knappen längst ner (en återställningspunkt sparas).'}</p>
       <div className="row between small">
         <span>Simulerat datum<br /><strong>{today}</strong>{st.clockOffsetDays !== 0 && <span className="muted"> ({st.clockOffsetDays > 0 ? '+' : ''}{st.clockOffsetDays} d)</span>}</span>
         <span className="row">
@@ -51,7 +54,7 @@ export function DevToolsPanel() {
       <button className="btn secondary small" onClick={() => run('Alla repetitionskort är förfallna', makeAllCardsDue)}>Gör alla repetitionskort förfallna nu</button>
       <button className="btn secondary small" onClick={() => run('Dagens repetition är planerad på nytt', recreateTodaysReview)}>Planera dagens repetition på nytt</button>
       <button className="btn secondary small" onClick={() => run('Dagens repetition markerad som klar', completeTodaysReviewInstantly)}>Slutför dagens repetition direkt</button>
-      <button className="btn secondary small" style={{ color: 'var(--c-error)' }} onClick={async () => { if (confirm('Nollställa all progression nu? (En återställningspunkt sparas.)')) { await resetAllProgress('Progressionen nollställdes manuellt.'); location.reload(); } }}>Nollställ all progression</button>
+      <button className="btn secondary small" style={{ color: 'var(--c-error)' }} onClick={async () => { if (await askConfirm('Nollställa all progression nu? En återställningspunkt sparas.', { confirmLabel: 'Nollställ', danger: true })) { await resetAllProgress('Progressionen nollställdes manuellt.'); location.reload(); } }}>Nollställ all progression</button>
       <p className="xsmall faint">Version {APP_VERSION}</p>
     </section>
   );
@@ -83,10 +86,11 @@ function SimulateButtons() {
  * travel in time and make cards due, without going to Settings.
  */
 export function DevReviewTools() {
+  const shown = useDevToolsOn();
   const [st, setSt] = useState<DevState>(getDevState());
   const [today, setToday] = useState('');
   useEffect(() => { todayStudyDate(now()).then(setToday); }, [st.clockOffsetDays]);
-  if (!devConfig.toolsEnabled) return null;
+  if (!shown) return null;
   const shift = async (d: number) => { setSt(await updateDevState({ clockOffsetDays: st.clockOffsetDays + d })); await recreateTodaysReview(); toast(d > 0 ? 'En dag framåt' : 'En dag bakåt'); };
   return (
     <section className="card stack-sm" style={{ borderStyle: 'dashed' }} aria-label="Utvecklarverktyg för repetitionen">

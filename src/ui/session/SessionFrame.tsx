@@ -10,7 +10,7 @@
  */
 import { createContext, useContext, useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react';
 import { createPortal } from 'react-dom';
-import { devConfig } from '../../config/appConfig';
+import { devToolsOn } from '../../dev/devSwitch';
 import { fx } from '../../feedback/fx';
 import { clearToast, useTally } from '../../feedback/sessionFx';
 import { updateSettings } from '../../storage/settings';
@@ -228,7 +228,7 @@ function FrameMenu({ onClose, devItems, listening }: { onClose: () => void; devI
           <input type="checkbox" checked={s.jaInstruction} onChange={(e) => void updateSettings({ jaInstruction: e.target.checked })} />
           <span>Instruktion på japanska<small>Visar en rad på japanska under uppgiften.</small></span>
         </label>
-        {devConfig.toolsEnabled && devItems?.map((d) => (
+        {devToolsOn() && devItems?.map((d) => (
           <button key={d.label} className="frame-menu-item dev" onClick={() => { onClose(); d.onSelect(); }} aria-label={d.label}><Icon name="chevron" size={18} /> <span>{d.label}</span></button>
         ))}
         <button className="btn block" onClick={onClose}>Stäng</button>

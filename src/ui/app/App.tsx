@@ -9,6 +9,7 @@ import { DictionarySheetProvider } from '../dictionary/DictionarySheet';
 import { TabBar } from '../components/TabBar';
 import { Icon } from '../components/Icon';
 import { ToastHost } from '../components/Toast';
+import { ConfirmHost } from '../components/Confirm';
 import { ConverseStep } from '../screens/ConverseStep';
 import { DictionaryScreen } from '../screens/DictionaryScreen';
 import { CatalogModuleView, Explore } from '../screens/Explore';
@@ -140,7 +141,7 @@ export function App() {
   }, [settings.theme]);
 
   useEffect(() => { void loadAcceptedAnswers(); void loadTour(); }, []);
-  useEffect(() => { setFxSettings({ sound: settings.sound, haptics: settings.haptics, audioLag: settings.audioLag }); }, [settings.sound, settings.haptics, settings.audioLag]);
+  useEffect(() => { setFxSettings({ sound: settings.sound, audioLag: settings.audioLag }); }, [settings.sound, settings.audioLag]);
 
   useEffect(() => { requestPersistentStorage(); prefetchAfterStart(); }, []);
 
@@ -224,6 +225,7 @@ export function App() {
         {!focus && <TabBar current={route} />}
         <TourOverlay route={route} />
         <ToastHost />
+        <ConfirmHost />
       </div>
     </DictionarySheetProvider>
   );

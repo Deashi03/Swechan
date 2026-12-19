@@ -1,4 +1,4 @@
-# 2026-12-19 – Kapitelprovens mekanik, svenska → japanska och kistorna
+## 1.19 – 2026-12-19: kapitelprovens mekanik, svenska → japanska och kistorna
 
 Produktägarens beslut: allt som beslutats om kapitelproven ska in nu, utom provtexterna med läsfrågor och de tio exempelmeningarna per ord (de kommer 24 december).
 

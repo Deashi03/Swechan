@@ -7,6 +7,7 @@ import { getContent } from '../../content/repository';
 import { generateExercise } from '../../learning/exercises/generate';
 import type { ExerciseInstance } from '../../learning/exercises/types';
 import { checkRecords } from '../../rewards/records';
+import { endSessionFx, startSessionFx } from '../../feedback/sessionFx';
 import { navigate } from '../app/router';
 import { ExerciseView } from '../exercises/ExerciseView';
 import { FrameFoot, SessionFrame } from '../session/SessionFrame';
@@ -25,6 +26,8 @@ export function MissedDrillScreen() {
   const [ready, setReady] = useState(false);
   const [index, setIndex] = useState(0);
   const [right, setRight] = useState(0);
+  // 1.19: the drill is a session of its own, so it starts the sound for right and wrong answers itself.
+  useEffect(() => { startSessionFx(); return () => endSessionFx(1500); }, []);
   useEffect(() => { void repo.ensureSenses(ids).catch(() => undefined).then(() => setReady(true)); }, [ids, repo]);
   const items = useMemo(() => (ready ? ids.map((id, i) => generateExercise(i % 2 ? 'meaning_choice' : 'reverse_choice', id, { repo, poolSenseIds: ids, seed: 77 + i, canListen: false })).filter((x): x is ExerciseInstance => !!x) : []), [ready, ids, repo]);
   const exit = () => navigate({ name: 'review' }, { replace: true });

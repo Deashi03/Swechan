@@ -21,4 +21,3 @@ export function toggleSelected(senseId: string): void {
   const has = state.ids.includes(senseId);
   set({ ...state, ids: has ? state.ids.filter((x) => x !== senseId) : [...state.ids, senseId] });
 }
-export function clearSelected(): void { set({ ...state, ids: [] }); }
