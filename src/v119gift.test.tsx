@@ -44,7 +44,7 @@ describe('1.19: the Christmas present at the first start', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Öppna paketet' }));
     act(() => { vi.advanceTimersByTime(1200); });
     vi.useRealTimers();
-    expect(screen.getByText('God jul!')).toBeTruthy();
+    expect(screen.getByText('God jul, Urara!')).toBeTruthy(); // 1.20.2: only the wish; the letter is in the tutorial module
     await act(async () => { fireEvent.click(screen.getByRole('button', { name: /Öppna din julklapp/ })); });
     await vi.waitFor(async () => expect(await getMeta('onboarded')).toBe(true));
     expect(await getMeta('placement')).toMatchObject({ skipped: true });
