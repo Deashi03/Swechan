@@ -10,7 +10,7 @@ import { getContent } from './content/repository';
 import type { TrackPath } from './content/tracks';
 import { genReverseChoice } from './learning/exercises/generate';
 import { DictionarySheetProvider } from './ui/dictionary/DictionarySheet';
-import { ExerciseView } from './ui/exercises/ExerciseView';
+import { ExerciseView, LISTEN_PAUSE_MS } from './ui/exercises/ExerciseView';
 import { WordIntro } from './ui/exercises/WordIntro';
 import { StigButtons } from './ui/screens/Courses';
 
@@ -108,5 +108,12 @@ describe('the stig buttons in Kurser', () => {
     rerender(<StigButtons stigar={stigar} shownId="universitet" path={{} as TrackPath} done={new Set()} choose={() => undefined} />);
     rerender(<StigButtons stigar={stigar} shownId="vardag" path={{} as TrackPath} done={new Set()} choose={() => undefined} />);
     expect(screen.getByRole('button', { name: /Vardagssvenska/ }).getAttribute('aria-pressed')).toBe('true');
+  });
+});
+
+describe('sounds come at once', () => {
+  it('the options of a listening question come a moment after the reading, not a full second', () => {
+    expect(LISTEN_PAUSE_MS).toBeLessThanOrEqual(400);
+    expect(LISTEN_PAUSE_MS).toBeGreaterThanOrEqual(200);
   });
 });

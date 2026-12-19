@@ -242,8 +242,25 @@ function unlock(gesture: boolean) {
     audioLog.add(`fel i ljudstarten: ${err instanceof Error ? err.message : String(err)}`)
   }
 }
-/** Hur länge ljudet hålls vaket utanför ett pass efter senaste tryckningen. */
-const IDLE_SLEEP_MS = 60_000
+/** Hur länge ljudet hålls vaket utanför ett pass efter senaste tryckningen.
+ *  1.19.2: fem minuter (förut en). Efter en minuts läsning hade utgången somnat, och ljudet till nästa
+ *  tryck kom först när den hade vaknat. */
+export const IDLE_SLEEP_MS = 300_000
+
+/** 1.19.2: bygger ljudmotorn i förväg (vid start och när appen visas igen), utan att starta den. Förut byggdes
+ *  den i det första trycket, som då fick vänta på bygget. Den startas som förut bara av en riktig tryckning. */
+export function prebuildAudio() {
+  if (engine || !getSnap().settings.sound || typeof window === 'undefined') return
+  if (typeof document !== 'undefined' && document.visibilityState === 'hidden') return
+  if (!(window.AudioContext ?? (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext)) return
+  try {
+    engine = newEngine()
+    gestureStarted = false
+  } catch (err) {
+    engine = null
+    audioLog.add(`motorn kunde inte byggas i förväg: ${err instanceof Error ? err.message : String(err)}`)
+  }
+}
 
 if (typeof window !== 'undefined') {
   // 1.5: pointerdown wakes an engine early, so it runs when the answer is counted on release. 1.5.1: the engine
@@ -253,13 +270,20 @@ if (typeof window !== 'undefined') {
   document.addEventListener('visibilitychange', () => {
     audioLog.add(`appen ${document.visibilityState === 'hidden' ? 'göms' : 'visas'}`)
     if (document.visibilityState === 'hidden') dropEngine('appen göms')
+    else idleRun(prebuildAudio, 300)
   })
   // 1.5.1: a page restored from the back/forward cache, or frozen without a visibility change, starts afresh too.
   window.addEventListener('pagehide', () => dropEngine('sidan lämnas'))
-  window.addEventListener('pageshow', (e) => { if ((e as PageTransitionEvent).persisted) dropEngine('sidan återställd') })
+  window.addEventListener('pageshow', (e) => { if ((e as PageTransitionEvent).persisted) { dropEngine('sidan återställd'); idleRun(prebuildAudio, 300) } })
   // 1.5: the echo's noise is computed when the browser is idle after start, not in the first tap.
+  idleRun(() => { noiseData(48000); prebuildAudio() }, 1500)
+}
+
+/** Kör när webbläsaren har en ledig stund (Safari före 18: efter `ms`). */
+function idleRun(run: () => void, ms: number) {
   const ric = (window as unknown as { requestIdleCallback?: (cb: () => void, o?: { timeout: number }) => void }).requestIdleCallback
-  ;(ric ?? ((cb: () => void) => setTimeout(cb, 1500)))(() => noiseData(48000), { timeout: 5000 })
+  if (ric) ric(run, { timeout: 5000 })
+  else setTimeout(run, ms)
 }
 
 /** One tap fires up to four events; once the engine runs and was started by a real tap, the later ones have
@@ -387,7 +411,9 @@ function audio(): Engine | null {
   if (override) return override
   if (!getSnap().settings.sound) return null
   // A sound that is not played right after a tap (a timer, the end of a reading) may only wake the engine.
-  if (!engine) return null
+  // 1.19.2: nor may it use an engine that was built ahead and that no tap has started yet: its clock stands
+  // still, so the sound would be kept and heard at the first tap instead.
+  if (!engine || !gestureStarted) return null
   if (engine.ctx.state !== 'running') void engine.ctx.resume().catch(() => {})
   return engine
 }
