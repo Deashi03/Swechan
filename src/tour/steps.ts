@@ -46,7 +46,7 @@ export const TOUR_STEPS: TourStep[] = [
   // Act 1: the overview. Four steps, nothing in depth.
   {
     id: 'hello', act: 1, route: { name: 'home' }, avatar: 'jonathan-vinkar', advance: 'next',
-    ja: 'これがSwechan。あなたのスウェーデン{語|ご}アプリです。',
+    ja: 'これがSwechan。スウェーデン{語|ご}のアプリです。',
     sv: 'Det här är Swechan, din app för svenska.',
   },
   {
@@ -68,7 +68,7 @@ export const TOUR_STEPS: TourStep[] = [
   // she does it; left half-way, the step is where she finds her way back in.
   {
     id: 'tutorial', act: 2, route: { name: 'home' }, avatar: 'jonathan-stolt', advance: 'next', open: { name: 'tutorial' },
-    ja: 'まずは{一緒|いっしょ}にやってみよう。{言葉|ことば}３つの{小|ちい}さなモジュールです。',
+    ja: 'まずは{一緒|いっしょ}にやってみよう。{言葉|ことば}３つのモジュールです。',
     sv: 'Nu provar vi tillsammans: en liten modul med tre ord.',
   },
   // Act 3: the rest of the systems, as eight stations on the real screens (1.20.2). The order follows the tabs
@@ -87,12 +87,12 @@ export const TOUR_STEPS: TourStep[] = [
   // Station 2 – Hem: sviten.
   {
     id: 'streak', act: 3, station: 2, route: { name: 'home' }, target: ['.home-week', '.pill.streak'], avatar: 'jonathan-peppar', advance: 'next',
-    ja: '{連続|れんぞく}{記録|きろく}。{毎日|まいにち}やると{丸|まる}がひとつ{埋|う}まります。',
+    ja: '{連続|れんぞく}{記録|きろく}。{毎日|まいにち}やると、{丸|まる}がひとつ{埋|う}まります。',
     sv: 'Sviten. Varje dag du gör passet fylls en prick.',
   },
   {
     id: 'vacation', act: 3, station: 2, route: { name: 'home' }, avatar: 'jonathan', advance: 'next',
-    ja: '{休|やす}んだ{日|ひ}はフリーズが{記録|きろく}を{守|まも}ります。{長|なが}く{休|やす}むときは「Semester」（{休暇|きゅうか}）で{止|と}められます。',
+    ja: '{休|やす}んだ{日|ひ}は、フリーズが{記録|きろく}を{守|まも}ります。{長|なが}い{休|やす}みは、「Semester」で{止|と}められます。',
     sv: 'Missar du en dag räddar en freeze sviten. Är du borta länge pausar du den med Semester.',
   },
   // Station 3 – Kurser: stigarna.
@@ -108,7 +108,7 @@ export const TOUR_STEPS: TourStep[] = [
   },
   {
     id: 'path', act: 3, station: 3, route: { name: 'explore' }, target: ['.path-scroll', '.path-panel'], avatar: 'jonathan', advance: 'next',
-    ja: 'これが{道|みち}で、{丸|まる}ひとつがモジュールひとつ。{好|す}きなモジュールを{選|えら}んでも{大丈夫|だいじょうぶ}。',
+    ja: 'これが{道|みち}で、{丸|まる}ひとつがモジュールひとつ。{好|す}きなモジュールも{選|えら}べます。',
     sv: 'Det här är stigen. En cirkel är en modul. Du får välja vilken du vill.',
   },
   // Station 4 – Kurser: ämnena.
@@ -119,13 +119,13 @@ export const TOUR_STEPS: TourStep[] = [
   },
   {
     id: 'subjects-swipe', act: 3, station: 4, route: { name: 'explore' }, target: ['.path-sides'], avatar: 'jonathan-funderar', advance: 'next',
-    ja: '{分野|ぶんや}は３つ：「STEM」「Humaniora」「Samhälle」。{横|よこ}にスワイプで{切|き}り{替|か}えます。',
+    ja: '{分野|ぶんや}は３つ：「STEM」、「Humaniora」、「Samhälle」。{横|よこ}にスワイプで{切|き}り{替|か}えます。',
     sv: 'Tre områden: STEM, Humaniora och Samhälle. Svep i sidled för att byta.',
   },
   // Station 5 – Kurser: prov och belöningar.
   {
     id: 'tests', act: 3, station: 5, route: { name: 'explore' }, avatar: 'jonathan-peppar', advance: 'next',
-    ja: '{章|しょう}の{最後|さいご}に「Kapitelprov」（テスト）があります。{成績|せいせき}はAからF。',
+    ja: '{章|しょう}の{最後|さいご}は、テスト「Kapitelprov」です。{成績|せいせき}はAからF。',
     sv: 'Sist i varje kapitel finns ett kapitelprov. Betygen går från A till F.',
   },
   {
@@ -183,12 +183,12 @@ export const TOUR_STEPS: TourStep[] = [
   },
   {
     id: 'menu-rows', act: 3, station: 8, route: { name: 'urara' }, target: ['ul[aria-label="Uraras meny"]'], avatar: 'jonathan-applad', advance: 'next',
-    ja: 'リスト、{統計|とうけい}、{設定|せってい}など。この{案内|あんない}は「Hjälp」（ヘルプ）でまた{見|み}られます。',
+    ja: 'リスト、{統計|とうけい}、{設定|せってい}など。この{案内|あんない}は、「Hjälp」でまた{見|み}られます。',
     sv: 'Listor, statistik, inställningar med mera. Introduktionen kan du se igen under Hjälp.',
   },
   {
     id: 'backup', act: 3, station: 8, route: { name: 'urara' }, target: ['.backup-row'], avatar: 'jonathan-funderar', advance: 'next',
-    ja: '{大事|だいじ}：{記録|きろく}はこのスマホの{中|なか}だけ。ときどき「Säkerhetskopia」で{保存|ほぞん}してね。',
+    ja: '{大事|だいじ}：{記録|きろく}はこのスマホの{中|なか}だけ。ときどき、「Säkerhetskopia」で{保存|ほぞん}を。',
     sv: 'Viktigt: allt sparas bara på den här telefonen. Spara en säkerhetskopia ibland.',
   },
   {
@@ -199,7 +199,7 @@ export const TOUR_STEPS: TourStep[] = [
   {
     id: 'start', act: 3, station: 8, route: { name: 'home' }, target: ['.today-go'], avatar: 'jonathan-stolt', advance: 'pass',
     sv: 'Nu börjar vi! Tryck här för din första modul.',
-    ja: 'さあ、{始|はじ}めよう！ここを{押|お}して{最初|さいしょ}のモジュールへ。',
+    ja: 'さあ、{始|はじ}めよう！ここを{押|お}して、{最初|さいしょ}のモジュールへ。',
   },
 ];
 
@@ -213,7 +213,7 @@ export const actSteps = (act: TourStep['act']): TourStep[] => TOUR_STEPS.filter(
 export function tourText(step: TourStep, when: { again: boolean; christmas: boolean }): { sv: string; ja: string } {
   if (step.id !== 'start') return { sv: step.sv, ja: step.ja };
   const sv = when.again ? 'Nu börjar vi! Tryck här för dagens modul.' : step.sv;
-  const ja = when.again ? 'さあ、{始|はじ}めよう！ここを{押|お}して{今日|きょう}のモジュールへ。' : step.ja;
+  const ja = when.again ? 'さあ、{始|はじ}めよう！ここを{押|お}して、{今日|きょう}のモジュールへ。' : step.ja;
   return when.christmas ? { sv: `${sv} God jul!`, ja: `${ja}メリークリスマス！` } : { sv, ja };
 }
 

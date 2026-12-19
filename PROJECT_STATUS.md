@@ -1,6 +1,6 @@
 # Projektstatus – nuläge
 
-**Version:** 1.20.5 (2026-12-19) · **Senast uppdaterad:** 2026-12-19 · **Gren:** `main` (publiceras via GitHub Pages)
+**Version:** 1.20.6 (2026-12-19) · **Senast uppdaterad:** 2026-12-19 · **Gren:** `main` (publiceras via GitHub Pages)
 
 Läs den här filen först. Historik: `changelog/` (en fil per release eller etapp; läs bara den du behöver) och arkivet `CHANGELOG.md` (till och med 2026-11-18; läs aldrig hela).
 
