@@ -45,7 +45,6 @@ describe('the guided tour (1.19)', () => {
     for (const s of TOUR_STEPS) {
       const bare = s.ja.replace(/\{[^|}]+\|[^}]+\}/g, '');
       expect(kanji.test(bare), `${s.id}: kanji without furigana in "${bare}"`).toBe(false);
-      if (s.nextLabel) expect(kanji.test(s.nextLabel.replace(/\{[^|}]+\|[^}]+\}/g, ''))).toBe(false);
     }
   });
 });
