@@ -468,15 +468,19 @@ try {
   assert(await visible(page.getByRole('region', { name: 'Stigen' }).getByRole('button', { name: /Vardagssvenska, nästa på stigen$/ })), 'day 3: the Vardagssvenska stig waits at its next module');
   await page.locator('button.system-bar.universitet').click();
   assert(await visible(page.getByRole('tablist', { name: 'Universitetets stigar' })), '1.18.1: the Universitet button opens the university pages in place');
-  // 1.18.1 (produktägaren): the three stig buttons and the tools stay at the top however far the stig is scrolled,
-  // and "Nästa modul" leads back to Urara.
+  // 1.18.10 (produktägaren: bygg om svepet): the university pages are the browser's own sideways scroller with scroll
+  // snap; each page scrolls its stig in its own box, and "Nästa modul" leads back to Urara.
   {
-    // Wait until the page has drawn its stig and moved to Urara, then scroll far away from her (on a slow
-    // runner the first move to Urara can come after an early scroll).
+    const pager = page.locator('.uni-pager');
     await page.locator('#uni-page').getByRole('region', { name: 'Stigen' }).waitFor();
     await page.waitForTimeout(800);
+    assert((await page.locator('.uni-pager > .uni-page').count()) === 3, '1.18.10: the three university pages are drawn side by side');
+    const fits = await page.evaluate(() => document.documentElement.scrollHeight - window.innerHeight);
+    assert(fits <= 120, `1.18.10: the pager fits the screen, the window hardly scrolls (${fits} px)`);
+    const box = await pager.boundingBox();
     let jumpShown = false;
     for (let i = 0; i < 3 && !jumpShown; i++) {
+      await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2);
       await page.mouse.wheel(0, -8000);
       await page.waitForTimeout(600);
       jumpShown = await visible(page.getByRole('button', { name: 'Till nästa modul' }), 3000);
@@ -484,31 +488,25 @@ try {
     assert(await visible(page.locator('button.system-bar.vardag')) && await visible(page.getByRole('button', { name: 'Sök moduler, ämnen och ord' })), '1.18.1: the stig buttons and the tools stay at the top while scrolling');
     assert(jumpShown, '1.18.1: "Nästa modul" appears when Urara is off the screen');
     await page.getByRole('button', { name: 'Till nästa modul' }).click();
-    await page.waitForTimeout(400);
-    // 1.17.2: three stigar in Universitet, one per page, with no further division.
+    await page.waitForTimeout(900);
     const uniStig = page.locator('#uni-page.tone-stem').getByRole('region', { name: 'Stigen' });
     assert(await visible(uniStig.getByRole('button', { name: /nästa på stigen$/ })), '1.17.2: STEM is one stig with its next module');
+    assert(!(await page.getByRole('button', { name: 'Till nästa modul' }).isVisible().catch(() => false)), '1.18.10: "Nästa modul" goes away when Urara is back');
     assert((await page.locator('.stig-columns').count()) === 0, '1.17.2: no columns inside STEM');
-    await page.waitForTimeout(300);
     await shot('07c-university-stig');
     await tallSurfaces('Universitet');
     await page.getByRole('tab', { name: /Samhälle/ }).click();
-    await page.waitForTimeout(600);
-    // 1.18.5: the neighbouring stigar are drawn still beside it (hidden until a swipe); the page itself is alone.
-    assert((await page.locator('.uni-window .uni-page').count()) === 1 && (await page.locator('#uni-page.tone-samhalle').count()) === 1, '1.17.2: the Samhälle tab shows its page alone');
+    await page.waitForTimeout(900);
+    assert((await page.locator('#uni-page.tone-samhalle').count()) === 1, '1.17.2: the Samhälle tab shows its page');
+    assert(await pager.evaluate((el) => Math.abs(el.scrollLeft - 2 * el.clientWidth) < 2), '1.18.10: the dot scrolls the pager to Samhälle');
     assert(await visible(page.locator('#uni-page.tone-samhalle').getByRole('region', { name: 'Stigen' }).getByRole('button', { name: /nästa på stigen$/ })), '1.17.2: Samhälle is one stig with its next module');
     await shot('07d-university-samhalle');
-    // 1.18.1: a swipe turns the page, like the iPhone's home screen.
-    {
-      const y = 420;
-      await page.mouse.move(80, y); await page.mouse.down();
-      for (let i = 1; i <= 12; i++) { await page.mouse.move(80 + i * 18, y); await page.waitForTimeout(16); }
-      // 1.18.5 (produktägaren: "Direkt till stigen"): mid-swipe, the page coming in is the real stig, not a card.
-      assert(await visible(page.locator('.uni-peeks.on .uni-peek.prev .uni-page.tone-humaniora [data-current-y]')) && (await page.locator('.uni-peek-card').count()) === 0, '1.18.5: mid-swipe the neighbouring page is its real stig');
-      await page.mouse.up();
-      await page.waitForTimeout(700);
-      assert((await page.locator('#uni-page.tone-humaniora').count()) === 1, '1.18.1: swiping right from Samhälle shows Humaniora');
-    }
+    // A sideways swipe (here the wheel) snaps to the neighbouring page, which is already drawn.
+    await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2);
+    await page.mouse.wheel(-200, 0);
+    await page.waitForTimeout(900);
+    assert((await page.locator('#uni-page.tone-humaniora').count()) === 1, '1.18.1: swiping right from Samhälle shows Humaniora');
+    assert(await pager.evaluate((el) => Math.abs(el.scrollLeft - el.clientWidth) < 2), '1.18.10: the swipe snaps to a whole page');
     await page.getByRole('button', { name: /^Grundsvenska: / }).click();
     assert(await visible(page.getByRole('region', { name: 'Stigen' }).getByRole('button', { name: /Universitetsord, (nästa på stigen|rekommenderad i dag)$/ })), '1.16: Grundsvenska is drawn as a stig of its own');
     await page.getByRole('region', { name: 'Stigen' }).getByRole('button', { name: /(nästa på stigen|rekommenderad i dag)$/ }).click();

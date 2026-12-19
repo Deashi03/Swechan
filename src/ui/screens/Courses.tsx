@@ -6,8 +6,8 @@
  */
 import { PageSkeleton } from '../components/Skeleton';
 import { useLiveQuery } from 'dexie-react-hooks';
-import { startTransition, useEffect, useMemo, useRef, useState } from 'react';
-import { flushSync } from 'react-dom';
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { useTabActive } from '../app/tabActive';
 import type { SystemId, TrackPath } from '../../content/tracks';
 import { getContent } from '../../content/repository';
 import { getDb } from '../../storage/db';
@@ -239,215 +239,80 @@ export function SystemScreen({ id, initialPath }: { id: SystemId; initialPath?: 
  * page follows the finger sideways and snaps to the next or back; a short flick is enough. Only one page is
  * drawn (1.17.2: never a sideways scroller as tall as a stig), and the transform is only there during the swipe.
  */
-/** 1.18.9: how long (ms) the slid-in picture stays after the new page's second frame. */
-const HOLD_MS = 120;
-
+/**
+ * 1.18.10 (produktägaren: "bygg om det med en annan metod"): STEM, Humaniora and Samhälle are pages of the browser's
+ * own sideways scroller with scroll snap, as web.dev recommends for carousels and pagers. The finger moves the pages
+ * natively, so no script runs during a swipe and nothing is built when it ends: all three pages are always drawn.
+ * Each page scrolls its stig in its own box, the height of the screen, so no layer is taller than the screen
+ * (WebKit draws a moving layer tens of thousands of pixels tall blank for a moment, bug 241458) and each page keeps
+ * Urara in the middle by itself. Before 1.18.10 the page was moved by hand with transforms, a window and pictures
+ * of the neighbouring pages (1.18.1–1.18.9); all of that is gone.
+ */
 function UniversityPages({ path, done, paths, page, setPage, newWordsOf, recId, hop }: {
   path: TrackPath; done: Set<string>; paths: ReturnType<TrackPath['universityPaths']>; page: number; setPage: (i: number) => void;
   newWordsOf: (id: string) => number; recId?: string; hop?: ReturnType<typeof useHop>;
 }) {
-  const box = useRef<HTMLDivElement>(null);
-  const drag = useRef<{ x: number; y: number; t: number; dx: number; on: boolean } | null>(null);
-  const clipOff = useRef<number | undefined>(undefined);
+  const pager = useRef<HTMLDivElement>(null);
   const settings = useSettings();
   const repo = getContent();
-  const win = useRef<HTMLDivElement>(null);
-  const peeks = useRef<HTMLDivElement>(null);
-  const [peeking, setPeeking] = useState(false);
-  // 1.18.5 (produktägaren: "Direkt till stigen"): the neighbouring pages are the real stigar, built a moment
-  // after a page has settled (or at once when a swipe starts before that), never a card in their place.
-  const [peeksFor, setPeeksFor] = useState(-1);
-  useEffect(() => {
-    const t = window.setTimeout(() => startTransition(() => setPeeksFor(page)), 350);
-    return () => clearTimeout(t);
-  }, [page]);
-  const unwindow = useRef<((keepPeeks?: boolean) => void) | null>(null);
-  const resetPeeks = () => { if (peeks.current) for (const k of ['transform', 'transition', 'left', 'width'] as const) peeks.current.style[k] = ''; };
-  /** 1.18.9: the neighbour's still picture stays over the new page until that page has been painted. */
-  const holdOff = useRef(0);
-  const endHold = () => { if (!holdOff.current) return; clearTimeout(holdOff.current); holdOff.current = 0; resetPeeks(); setPeeking(false); };
-  /**
-   * 1.18.2: a moving page is first put in a window the size of the screen. iOS paints a transformed layer as
-   * tall as the whole stig (tens of thousands of pixels) blank for a moment, so only the screen-sized window moves.
-   * The page keeps its place on the screen inside it, and the frame keeps its height so nothing scrolls.
-   */
-  const openWindow = () => {
-    const w = win.current, frame = w?.parentElement;
-    if (!w || !frame) return;
-    const place = () => { const el = box.current; if (el) el.style.top = `${frame.getBoundingClientRect().top}px`; };
-    if (!unwindow.current) {
-      const fr = frame.getBoundingClientRect();
-      placePeeks(fr); // while the page still lies in its ordinary place
-      frame.style.minHeight = `${fr.height}px`;
-      Object.assign(w.style, { position: 'fixed', top: '0', bottom: '0', left: `${fr.left}px`, width: `${fr.width}px`, overflow: 'hidden', zIndex: '1' });
-      window.addEventListener('scroll', place, { passive: true });
-      unwindow.current = (keepPeeks = false) => {
-        window.removeEventListener('scroll', place);
-        for (const k of ['position', 'top', 'bottom', 'left', 'width', 'overflow', 'zIndex', 'transform', 'transition', 'opacity'] as const) w.style[k] = '';
-        frame.style.minHeight = '';
-        if (box.current) { box.current.style.position = ''; box.current.style.top = ''; }
-        if (!keepPeeks) resetPeeks();
-        unwindow.current = null;
-      };
-    }
-    const el = box.current;
-    if (el) { el.style.position = 'relative'; place(); }
+  const active = useTabActive();
+  // The pager fills the screen from where it starts down to the tab bar, so the window itself does not scroll.
+  const [height, setHeight] = useState<number | undefined>(undefined);
+  useLayoutEffect(() => {
+    if (!active) return;
+    const measure = () => {
+      const el = pager.current;
+      if (!el) return;
+      const top = el.getBoundingClientRect().top + window.scrollY;
+      const bar = document.querySelector<HTMLElement>('.tabbar')?.offsetHeight ?? 0;
+      setHeight(Math.max(320, Math.round((window.innerHeight || 700) - top - bar)));
+    };
+    measure();
+    window.addEventListener('resize', measure);
+    return () => window.removeEventListener('resize', measure);
+  }, [active]);
+  // The page the scroller has come to rest on is the page (the dots and the name follow it).
+  const settling = useRef(0);
+  const onScroll = () => {
+    clearTimeout(settling.current);
+    settling.current = window.setTimeout(() => {
+      const el = pager.current;
+      if (!el || !el.clientWidth) return;
+      const i = Math.round(el.scrollLeft / el.clientWidth);
+      if (i !== page && i >= 0 && i < paths.length) setPage(i);
+    }, 90);
   };
-  /**
-   * 1.18.5: each neighbouring stig is placed where it will stand when it has been swiped in – with Urara's module
-   * in the middle of the screen, as the stig scrolls itself when it opens – so the page that slides in is the
-   * page you land on. The layer is as wide as the frame and lies right beside it, so there is no gap.
-   */
-  const landing = useRef<{ prev?: number; next?: number }>({});
-  const placePeeks = (fr: DOMRect) => {
-    const pk = peeks.current, cur = box.current;
-    if (!pk || !cur) return;
-    Object.assign(pk.style, { left: `${fr.left}px`, width: `${fr.width}px` });
-    const h = window.innerHeight || 800;
-    const docTop = cur.getBoundingClientRect().top + window.scrollY;
-    // What lies below the stig on the page now (the rest of the panel, the room for the tab bar) lies below the
-    // neighbour's stig too, so the neighbour stops where the page will stop scrolling.
-    const ownCanvas = cur.querySelector<HTMLElement>('.path-canvas');
-    const below = ownCanvas ? Math.max(0, document.documentElement.scrollHeight - (ownCanvas.getBoundingClientRect().bottom + window.scrollY)) : 0;
-    landing.current = {};
-    for (const sec of pk.querySelectorAll<HTMLElement>('.uni-peek > .uni-page')) {
-      sec.style.top = '0px';
-      const canvas = sec.querySelector<HTMLElement>('[data-current-y]');
-      if (!canvas) continue;
-      const off = canvas.getBoundingClientRect().top - sec.getBoundingClientRect().top;
-      const y = off + Number(canvas.dataset.currentY);
-      const max = Math.max(0, docTop + off + canvas.offsetHeight + below - h);
-      const scroll = Math.min(max, Math.max(0, docTop + y - h / 2));
-      sec.style.top = `${docTop - scroll}px`;
-      landing.current[sec.parentElement!.classList.contains('prev') ? 'prev' : 'next'] = scroll;
-    }
-  };
-  useEffect(() => () => { clearTimeout(clipOff.current); clearTimeout(holdOff.current); unwindow.current?.(); }, []);
-  const set = (dx: number, ms = 0) => {
-    const w = win.current;
-    if (!w) return;
-    clearTimeout(clipOff.current);
-    if (holdOff.current) { clearTimeout(holdOff.current); holdOff.current = 0; resetPeeks(); }
-    if (dx) openWindow();
-    const tr = ms ? `transform ${ms}ms cubic-bezier(0.22, 1, 0.36, 1)` : 'none';
-    w.style.transition = tr;
-    w.style.transform = dx ? `translate3d(${dx}px, 0, 0)` : '';
-    // 1.18.3: the neighbouring pages follow the finger, like the home screens of an iPhone.
-    const pk = peeks.current;
-    if (pk) { pk.style.transition = tr; pk.style.transform = dx ? `translate3d(${dx}px, 0, 0)` : ''; }
-    if (dx) setPeeking(true);
-    else clipOff.current = window.setTimeout(() => { unwindow.current?.(); setPeeking(false); }, ms + 40);
-  };
-  const turn = (to: number) => {
-    const el = box.current;
-    if (to < 0 || to >= paths.length || to === page || !el) { set(0, 220); return; }
-    const w = el.clientWidth || 360;
-    const dir = to > page ? 1 : -1;
-    if (reducedMotion()) { set(0); setPage(to); return; }
-    set(-dir * w, 200);
-    // 1.18.4: when the neighbour's preview has slid in, the screen-sized window is put away first and the new page
-    // is then built at once, in the same task, in its ordinary place on the page. No frame in between is drawn,
-    // so the preview is replaced by the real page – never by an empty page or the wrong preview – and the new
-    // stig scrolls to Urara on the real page, not inside the window.
-    // 1.18.6 (produktägaren: skärmen blixtrade till efter svepet): the page is first scrolled to where the new
-    // stig will stand, while only the neighbour's still picture is on the screen, and the new page is built in
-    // the next frame. So the document never shrinks under the scroll in the same frame as the new page is laid
-    // out (iOS then drew the sticky stig buttons blank for a frame).
-    setTimeout(() => {
-      clearTimeout(clipOff.current);
-      const y = landing.current[dir > 0 ? 'next' : 'prev'];
-      const frame = win.current?.parentElement;
-      document.documentElement.dataset.pageTurn = '1';
-      if (y !== undefined && frame) {
-        const need = y + (window.innerHeight || 800) - (frame.getBoundingClientRect().top + window.scrollY);
-        frame.style.minHeight = `${Math.max(frame.offsetHeight, Math.ceil(need))}px`;
-        window.scrollTo(0, y);
-      }
-      requestAnimationFrame(() => {
-        // 1.18.9 (produktägaren: efter svepet blixtrar skärmen blå och sedan grön): the new page is built under the
-        // neighbour's still picture, which stays where it slid in until Safari has painted the new stig (its empty
-        // panel came first, then the steps). Then the picture goes, and the same stig lies under it.
-        unwindow.current?.(true);
-        flushSync(() => setPage(to));
-        delete document.documentElement.dataset.pageTurn;
-        window.dispatchEvent(new Event('scroll'));
-        requestAnimationFrame(() => requestAnimationFrame(() => { holdOff.current = window.setTimeout(endHold, HOLD_MS); }));
-      });
-    }, 200);
-  };
-  const onDown = (e: React.PointerEvent) => { if (e.pointerType === 'mouse' && e.button !== 0) return; drag.current = { x: e.clientX, y: e.clientY, t: performance.now(), dx: 0, on: false }; };
-  const onMove = (e: React.PointerEvent) => {
-    const d = drag.current;
-    if (!d) return;
-    const dx = e.clientX - d.x, dy = e.clientY - d.y;
-    if (!d.on) {
-      if (Math.abs(dy) > 10 && Math.abs(dy) > Math.abs(dx)) { drag.current = null; return; }
-      if (Math.abs(dx) < 10) return;
-      d.on = true;
-      if (peeksFor !== page) flushSync(() => setPeeksFor(page));
-    }
-    // Rubber band at the first and the last page.
-    const edge = (dx > 0 && page === 0) || (dx < 0 && page === paths.length - 1);
-    d.dx = edge ? dx * 0.3 : dx;
-    set(d.dx);
-  };
-  const onUp = () => {
-    const d = drag.current;
-    drag.current = null;
-    if (!d?.on) return;
-    const w = box.current?.clientWidth || 360;
-    const v = d.dx / Math.max(1, performance.now() - d.t);
-    if (d.dx < -w * 0.25 || v < -0.5) turn(page + 1);
-    else if (d.dx > w * 0.25 || v > 0.5) turn(page - 1);
-    else set(0, 220);
-  };
-  const sp = paths[page];
-  if (!sp) return null;
-  const mods = path.modulesOfPath(sp.id);
-  const n = mods.filter((m) => done.has(m)).length;
-  const ids = mods.filter((m) => repo.getModule(m));
+  useEffect(() => () => clearTimeout(settling.current), []);
+  // A tap on a dot, the focus or a link scrolls the pager to the page (at once the first time).
+  const placed = useRef(false);
+  useLayoutEffect(() => {
+    const el = pager.current;
+    if (!el || !el.clientWidth) return;
+    const left = page * el.clientWidth;
+    if (Math.abs(el.scrollLeft - left) < 2) { placed.current = true; return; }
+    el.scrollTo({ left, behavior: placed.current && !reducedMotion() ? 'smooth' : 'auto' });
+    placed.current = true;
+  }, [page, height, active]);
   return (
-    <div className="uni-pages" onPointerDown={onDown} onPointerMove={onMove} onPointerUp={onUp} onPointerCancel={() => { drag.current = null; set(0, 220); }}>
-      <div ref={win} className="uni-window">
-      <section ref={box} key={sp.id} className={`uni-page tone-${sp.id}`} role="tabpanel" id="uni-page" aria-labelledby={`uni-tab-${sp.id}`}>
-        <div className="stack-xs uni-page-head">
-          <span className="small muted">{sp.descriptionSv}{settings.focusPath === sp.id ? ' Fokus: får två av tre universitetsdagar.' : ''}</span>
-          <ProgressBar value={n} max={mods.length} label={`${sp.titleSv}: ${n} av ${mods.length}`} />
-          <span className="xsmall muted">{fmt(n)} av {fmt(mods.length)} moduler klara</span>
-        </div>
-        <StigView path={path} ids={ids} done={done} tone={sp.id} title={sp.titleSv} newWordsOf={newWordsOf} currentId={recId} hop={hop} page />
-      </section>
-      </div>
-      <div ref={peeks} className={`uni-peeks${peeking ? ' on' : ''}`} aria-hidden inert>
-        {/* 1.18.9: drawn for the page they were built for, so the one that slid in stays while the new page is painted. */}
-        {peeksFor >= 0 && peeksFor > 0 && <PagePeek path={path} done={done} sp={paths[peeksFor - 1]!} side="prev" newWordsOf={newWordsOf} recId={recId} />}
-        {peeksFor >= 0 && peeksFor < paths.length - 1 && <PagePeek path={path} done={done} sp={paths[peeksFor + 1]!} side="next" newWordsOf={newWordsOf} recId={recId} />}
-      </div>
-    </div>
-  );
-}
-
-/** 1.18.5: the neighbouring university page while it is swiped in: the same head and stig as the page itself,
- *  drawn still around Urara's module (placed by `placePeeks`). */
-function PagePeek({ path, done, sp, side, newWordsOf, recId }: {
-  path: TrackPath; done: Set<string>; sp: ReturnType<TrackPath['universityPaths']>[number]; side: 'prev' | 'next';
-  newWordsOf: (id: string) => number; recId?: string;
-}) {
-  const repo = getContent();
-  const settings = useSettings();
-  const mods = path.modulesOfPath(sp.id);
-  const n = mods.filter((m) => done.has(m)).length;
-  const ids = useMemo(() => mods.filter((m) => repo.getModule(m)), [mods, repo]);
-  return (
-    <div className={`uni-peek ${side}`}>
-      <section className={`uni-page tone-${sp.id}`}>
-        <div className="stack-xs uni-page-head">
-          <span className="small muted">{sp.descriptionSv}{settings.focusPath === sp.id ? ' Fokus: får två av tre universitetsdagar.' : ''}</span>
-          <ProgressBar value={n} max={mods.length} label={`${sp.titleSv}: ${n} av ${mods.length}`} />
-          <span className="xsmall muted">{fmt(n)} av {fmt(mods.length)} moduler klara</span>
-        </div>
-        <StigView path={path} ids={ids} done={done} tone={sp.id} title={sp.titleSv} newWordsOf={newWordsOf} currentId={recId} page peek />
-      </section>
+    <div ref={pager} className="uni-pager" style={height ? { height } : undefined} onScroll={onScroll}>
+      {paths.map((sp, i) => {
+        const mods = path.modulesOfPath(sp.id);
+        const n = mods.filter((m) => done.has(m)).length;
+        const ids = mods.filter((m) => repo.getModule(m));
+        const on = i === page;
+        return (
+          <section key={sp.id} className={`uni-page tone-${sp.id}${on ? ' on' : ''}`} role="tabpanel" id={on ? 'uni-page' : undefined} aria-labelledby={`uni-tab-${sp.id}`} aria-hidden={on ? undefined : true}>
+            <StigView path={path} ids={ids} done={done} tone={sp.id} title={sp.titleSv} newWordsOf={newWordsOf} currentId={recId} hop={on ? hop : undefined} pager shown={on}
+              above={(
+                <div className="stack-xs uni-page-head">
+                  <span className="small muted">{sp.descriptionSv}{settings.focusPath === sp.id ? ' Fokus: får två av tre universitetsdagar.' : ''}</span>
+                  <ProgressBar value={n} max={mods.length} label={`${sp.titleSv}: ${n} av ${mods.length}`} />
+                  <span className="xsmall muted">{fmt(n)} av {fmt(mods.length)} moduler klara</span>
+                </div>
+              )} />
+          </section>
+        );
+      })}
     </div>
   );
 }
