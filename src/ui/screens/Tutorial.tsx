@@ -10,7 +10,7 @@ import { emit } from '../../feedback/events';
 import { endSessionFx, startSessionFx } from '../../feedback/sessionFx';
 import { fx } from '../../feedback/fx';
 import { TIPS } from '../../tour/tips';
-import { getTour, markAllTipsSeen, pauseTourForLater, resumeTourAfterTutorial } from '../../tour/tourState';
+import { getTour, markAllTipsSeen, resumeTourAfterTutorial } from '../../tour/tourState';
 import {
   DONE_MARKS, LATER_TYPES, LETTER, LETTER_MARKS, LETTER_QUESTIONS, MODULE_MARKS, QUESTION_MARKS, TUTORIAL_POOL, coachFor,
   finishTutorial, finishTutorialLearn, restartTutorial, saveTutorial, startOrResumeTutorial, type TutorialState,
@@ -54,7 +54,6 @@ export function TutorialScreen() {
         <div className="session-bar">
           <button className="icon-btn" onClick={leave} aria-label="Stäng"><Icon name="close" /></button>
           <strong className="grow">Modul</strong>
-          <button className="btn ghost small" lang="ja" aria-label="Hoppa över modulen" onClick={async () => set(await finishTutorial(cur.current ?? st, { skipped: true }))}>スキップ</button>
         </div>
         <h1 style={{ margin: 0 }}>Så fungerar en modul</h1>
         <Ja as="p" className="muted" text="モジュールのしくみ：{言葉|ことば}３つで{試|ため}してみよう" />
@@ -116,7 +115,7 @@ export function TutorialScreen() {
     );
   }
 
-  // done: the module is finished (or skipped). The rest of the app now, or later.
+  // done: the module is finished. The rest of the app follows (1.20.3: nothing is skipped or put off).
   const touring = getTour().active;
   return (
     <div className="celebrate stack tutorial">
@@ -125,9 +124,8 @@ export function TutorialScreen() {
       <Ja as="p" text="モジュール{完了|かんりょう}！これがSwechanの{毎日|まいにち}のレッスンです。" />
       {touring ? (
         <>
-          <Ja as="p" className="muted" text="アプリの{残|のこ}りも{見|み}てみる？３{分|ぷん}くらいです。" />
-          <button className="btn block" lang="ja" aria-label="Visa resten nu" onClick={async () => { await resumeTourAfterTutorial(); leave(); }}><Ja text="{今|いま}{見|み}る" /></button>
-          <button className="btn ghost block" lang="ja" aria-label="Senare" onClick={async () => { await pauseTourForLater(); leave(); }}><Ja text="あとで" /></button>
+          <Ja as="p" className="muted" text="{次|つぎ}はアプリの{残|のこ}りを{案内|あんない}します。" />
+          <button className="btn block" onClick={async () => { await resumeTourAfterTutorial(); leave(); }}>Fortsätt</button>
         </>
       ) : <button className="btn block" onClick={leave}>Till startsidan</button>}
       {marks(DONE_MARKS)}

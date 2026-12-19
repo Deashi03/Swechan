@@ -1,5 +1,5 @@
 /**
- * Tryck och svep (1.20.3): svarar varje knapp direkt, också när man trycker snabbt flera gånger?
+ * Tryck och svep (1.20.4): svarar varje knapp direkt, också när man trycker snabbt flera gånger?
  *
  *   npm run build && npm run e2e:taps [-- --throttle 4] [--gap 90] [--json out.json]
  *

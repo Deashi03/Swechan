@@ -147,7 +147,7 @@ describe('1.18.8: quick taps on the speaker do not confuse the reading', () => {
     expect(st.spoken.map((u) => u.text)).toEqual(['hej']);
   });
 
-  // 1.20.3 (produktägaren: ljuden ska komma direkt).
+  // 1.20.4 (produktägaren: ljuden ska komma direkt).
   it('a reading that replaces another starts as soon as the voice is quiet', async () => {
     const { st, synth, sp } = await setup();
     const { SETTLE_FIRST_MS } = await import('./speech');

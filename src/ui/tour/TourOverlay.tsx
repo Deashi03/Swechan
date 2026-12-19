@@ -8,7 +8,7 @@ import { useEffect, useSyncExternalStore } from 'react';
 import { TOUR_STEPS, actSteps, tourText, type TourStep } from '../../tour/steps';
 import { isChristmasEve } from '../../config/gift';
 import { now } from '../../lib/clock';
-import { endTour, getTour, nextTourStep, subscribeTour } from '../../tour/tourState';
+import { getTour, nextTourStep, subscribeTour } from '../../tour/tourState';
 import { isFocusRoute, navigate, type Route } from '../app/router';
 import { Spotlight } from './Spotlight';
 
@@ -54,10 +54,8 @@ function TourStepView({ step, route, again }: { step: TourStep; route: Route; ag
       ja={text.ja}
       sv={text.sv}
       avatar={step.avatar}
-      nextLabel={step.nextLabel}
       dots={<span aria-label={`Steg ${inAct + 1} av ${act.length}`} style={{ display: 'contents' }}>{act.map((s, i) => <span key={s.id} className={i === inAct ? 'on' : i < inAct ? 'done' : ''} />)}</span>}
       onAdvance={advance}
-      onSkip={() => void endTour(true)}
     />
   );
 }

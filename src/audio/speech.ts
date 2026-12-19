@@ -46,11 +46,11 @@ export const START_WATCH_MS = 1200;
 export const REPEAT_TAP_MS = 400;
 /** 1.18.8: the longest wait for a stop to settle before the next reading starts. */
 const SETTLE_MAX_MS = 300;
-/** 1.20.3: how soon after a stop the voice is first asked if it is quiet, and how often after that (were 40 and
+/** 1.20.4: how soon after a stop the voice is first asked if it is quiet, and how often after that (were 40 and
  *  25 ms). The reading that replaces another one starts as soon as the voice has fallen silent. */
 export const SETTLE_FIRST_MS = 12;
 export const SETTLE_POLL_MS = 10;
-/** 1.20.3: how long after its start a reading may go on past its expected length before the app moves on
+/** 1.20.4: how long after its start a reading may go on past its expected length before the app moves on
  *  without the voice's own "finished" (which iPhone sometimes never sends). */
 export const END_MARGIN_MS = 700;
 /** How long a Swedish text takes to read aloud, roughly (ms). */
@@ -200,7 +200,7 @@ class BrowserSpeech implements SpeechService {
         u.onstart = () => {
           if (this.current !== u) return;
           started = true; this.started++; opts.onItem?.(i);
-          // 1.20.3: once the voice has started, the guard only has to cover the reading itself. Until now it also
+          // 1.20.4: once the voice has started, the guard only has to cover the reading itself. Until now it also
           // kept the 1.5 s and the start watch, so a reading whose end was never reported held up what came
           // after it (the options of a listening question, the next sentence) for about 2.5 s more.
           clearTimeout(guard);

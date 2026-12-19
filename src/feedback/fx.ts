@@ -243,11 +243,11 @@ function unlock(gesture: boolean) {
   }
 }
 /** Hur länge ljudet hålls vaket utanför ett pass efter senaste tryckningen.
- *  1.20.3: fem minuter (förut en). Efter en minuts läsning hade utgången somnat, och ljudet till nästa
+ *  1.20.4: fem minuter (förut en). Efter en minuts läsning hade utgången somnat, och ljudet till nästa
  *  tryck kom först när den hade vaknat. */
 export const IDLE_SLEEP_MS = 300_000
 
-/** 1.20.3: bygger ljudmotorn i förväg (vid start och när appen visas igen), utan att starta den. Förut byggdes
+/** 1.20.4: bygger ljudmotorn i förväg (vid start och när appen visas igen), utan att starta den. Förut byggdes
  *  den i det första trycket, som då fick vänta på bygget. Den startas som förut bara av en riktig tryckning. */
 export function prebuildAudio() {
   if (engine || !getSnap().settings.sound || typeof window === 'undefined') return
@@ -411,7 +411,7 @@ function audio(): Engine | null {
   if (override) return override
   if (!getSnap().settings.sound) return null
   // A sound that is not played right after a tap (a timer, the end of a reading) may only wake the engine.
-  // 1.20.3: nor may it use an engine that was built ahead and that no tap has started yet: its clock stands
+  // 1.20.4: nor may it use an engine that was built ahead and that no tap has started yet: its clock stands
   // still, so the sound would be kept and heard at the first tap instead.
   if (!engine || !gestureStarted) return null
   if (engine.ctx.state !== 'running') void engine.ctx.resume().catch(() => {})

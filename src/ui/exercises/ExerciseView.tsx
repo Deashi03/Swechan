@@ -78,7 +78,7 @@ export function Instruction({ sv, ja }: { sv: string; ja: string }) {
   );
 }
 
-/** 1.20.3: the pause between the end of the reading and the options of a listening question (was a full second). */
+/** 1.20.4: the pause between the end of the reading and the options of a listening question (was a full second). */
 export const LISTEN_PAUSE_MS = 350;
 
 /** Wall-clock time; injectable through vi.useFakeTimers (Date.now). */

@@ -34,6 +34,8 @@ await new Promise((resolve, reject) => {
 const browser = await chromium.launch();
 /** 1.20: the introduction is shown at every start while it is developed (config/intro.ts); the scripts turn that off. */
 const introOff = () => { try { localStorage.setItem('swechan.intro', 'off'); } catch { /* no storage */ } };
+// 1.20.3: the introduction cannot be skipped in the app; the contexts that test other things open the parcel without it.
+const tourOff = () => { try { localStorage.setItem('swechan.tour', 'off'); } catch { /* no storage */ } };
 // Reduced motion: CSS animations off, so Playwright's stability checks don't wait for every shake and slide (1.0 has many).
 const context = await browser.newContext({ ...devices['iPhone 13'], deviceScaleFactor: 1, reducedMotion: 'reduce', locale: 'sv-SE', timezoneId: 'Europe/Stockholm', acceptDownloads: true });
 await context.addInitScript(introOff);
@@ -276,67 +278,21 @@ async function answerQuestions(doneLabel) {
   await click(doneLabel);
 }
 
-/** 1.19: the first screen is the Christmas present in December (config/gift.ts), the welcome screen otherwise. */
-async function skipFirstStart(p) {
-  const parcel = p.getByRole('button', { name: 'Öppna paketet' });
-  const skip = p.getByRole('button', { name: 'Hoppa över' });
-  await Promise.race([parcel.waitFor({ timeout: 60000 }), skip.waitFor({ timeout: 60000 })]);
-  if (await parcel.isVisible().catch(() => false)) {
-    await parcel.click();
-    await p.getByRole('button', { name: /Öppna din julklapp/ }).click();
-    await p.locator('.tour').waitFor();
-  }
-  await skip.click();
-}
-
-try {
-  // 1–2: first launch, placement test (skip-able) ------------------------
-  await page.goto(BASE);
-  await page.getByText('Välkommen till Swechan, Urara!').waitFor();
-  await shot('01-welcome');
-  await click('Gör ett kort nivåtest');
-  await click('Börja testet');
-  for (let i = 0; i < 15; i++) await click('Vet inte', { exact: true });
-  assert(await visible(page.getByText('inte en officiell eller validerad CEFR-bedömning')), 'placement result shown with honest disclaimer');
-  await click('Till Swechan');
-
-  // Skipping onboarding must also work (regression: 0.1 bounced back to welcome)
-  {
-    const c2 = await context.browser().newContext({ ...devices['iPhone 13'], deviceScaleFactor: 1 });
-    await c2.addInitScript(introOff);
-    const p2 = await c2.newPage();
-    await p2.goto(BASE);
-    await skipFirstStart(p2);
-    assert(await visible(p2.getByRole('heading', { name: 'Dagens repetition' })), '"Hoppa över" on the welcome screen leads to the home screen');
-    await p2.context().close();
-  }
-
-  // 1.20: while the introduction is developed it is the first screen at every start, any day, and it speaks
-  // Japanese. The progress of a phone that has been started before is left alone.
-  {
-    const c4 = await context.browser().newContext({ ...devices['iPhone 13'], deviceScaleFactor: 1, reducedMotion: 'reduce', locale: 'sv-SE', timezoneId: 'Europe/Stockholm' });
-    const p4 = await c4.newPage();
-    for (const round of ['first start', 'second start']) {
-      await p4.goto(BASE);
-      await p4.getByRole('button', { name: 'Öppna paketet' }).click();
-      await p4.getByRole('button', { name: /Öppna din julklapp/ }).click();
-      await p4.locator('.tour[data-step="hello"]').waitFor();
-      assert((await p4.locator('.tour-main[lang="ja"]').count()) === 1, `1.20: the bubble speaks Japanese (${round})`);
-      assert((await p4.locator('.tour-dev-sv').count()) === 1, `1.20: the Swedish line is shown while the introduction is developed (${round})`);
-    }
-    // The overview (act 1), the whole tutorial module with its pauses (act 2), and on to act 3.
+/** Walks the introduction as she would: Fortsätt in every bubble, and the tutorial module's exercises. */
+async function walkIntro(p4, done) {
     const seen4 = [];
     const typed = new Map();
     const vis = (l) => l.first().isVisible().catch(() => false);
     const b4 = (name) => p4.getByRole('button', { name, exact: true });
     const tap = (l) => l.first().click({ timeout: 1500 }).catch(() => {});
-    for (let i = 0; i < 300 && seen4.at(-1) !== 'today'; i++) {
+    for (let i = 0; i < 700; i++) {
+      if (await done(seen4)) break;
       await p4.waitForTimeout(200);
       const tour = p4.locator('.tour[data-step]');
       if (await tour.count()) {
         const id = await tour.first().getAttribute('data-step');
         if (seen4.at(-1) !== id) seen4.push(id);
-        if (id === 'today') break;
+        if (await done(seen4)) break;
         const next = p4.locator('.tour-bubble .btn:not(.ghost)');
         if (await next.count()) { await tap(next); continue; }
         const ring = await p4.locator('.tour-ring').boundingBox({ timeout: 300 }).catch(() => null);
@@ -344,7 +300,7 @@ try {
         continue;
       }
       let went = false;
-      for (const label of ['Börja: Lär dig orden', 'Nästa', 'Öva på ordet', 'Vidare', 'Vidare till läsningen', 'Jag har läst texten – till frågorna', 'Klar med läsningen', 'Visa resten nu']) {
+      for (const label of ['Börja: Lär dig orden', 'Nästa', 'Öva på ordet', 'Vidare', 'Vidare till läsningen', 'Jag har läst texten – till frågorna', 'Klar med läsningen']) {
         if (await vis(b4(label))) { await tap(b4(label)); went = true; break; }
       }
       if (went) continue;
@@ -370,13 +326,70 @@ try {
       if (await vis(opt) && !(await p4.locator('.answer-box, .feedback').count())) { await tap(opt); continue; }
       if (await vis(b4('Fortsätt'))) await tap(b4('Fortsätt'));
     }
+    return seen4;
+}
+
+/** 1.19: the first screen is the Christmas present in December (config/gift.ts), the welcome screen otherwise. */
+async function skipFirstStart(p) {
+  const parcel = p.getByRole('button', { name: 'Öppna paketet' });
+  const skip = p.getByRole('button', { name: 'Hoppa över' });
+  await Promise.race([parcel.waitFor({ timeout: 60000 }), skip.waitFor({ timeout: 60000 })]);
+  if (await parcel.isVisible().catch(() => false)) {
+    await parcel.click();
+    await p.getByRole('button', { name: /Öppna din julklapp/ }).click();
+    return;
+  }
+  await skip.click();
+}
+
+try {
+  // 1–2: first launch, placement test (skip-able) ------------------------
+  await page.goto(BASE);
+  await page.getByText('Välkommen till Swechan, Urara!').waitFor();
+  await shot('01-welcome');
+  await click('Gör ett kort nivåtest');
+  await click('Börja testet');
+  for (let i = 0; i < 15; i++) await click('Vet inte', { exact: true });
+  assert(await visible(page.getByText('inte en officiell eller validerad CEFR-bedömning')), 'placement result shown with honest disclaimer');
+  await click('Till Swechan');
+
+  // Skipping onboarding must also work (regression: 0.1 bounced back to welcome)
+  {
+    const c2 = await context.browser().newContext({ ...devices['iPhone 13'], deviceScaleFactor: 1 });
+    await c2.addInitScript(introOff);
+    await c2.addInitScript(tourOff);
+    const p2 = await c2.newPage();
+    await p2.goto(BASE);
+    await skipFirstStart(p2);
+    assert(await visible(p2.getByRole('heading', { name: 'Dagens repetition' })), '"Hoppa över" on the welcome screen leads to the home screen');
+    await p2.context().close();
+  }
+
+  // 1.20: while the introduction is developed it is the first screen at every start, any day, and it speaks
+  // Japanese. The progress of a phone that has been started before is left alone.
+  {
+    const c4 = await context.browser().newContext({ ...devices['iPhone 13'], deviceScaleFactor: 1, reducedMotion: 'reduce', locale: 'sv-SE', timezoneId: 'Europe/Stockholm' });
+    const p4 = await c4.newPage();
+    for (const round of ['first start', 'second start']) {
+      await p4.goto(BASE);
+      await p4.getByRole('button', { name: 'Öppna paketet' }).click();
+      await p4.getByRole('button', { name: /Öppna din julklapp/ }).click();
+      await p4.locator('.tour[data-step="hello"]').waitFor();
+      assert((await p4.locator('.tour-main[lang="ja"]').count()) === 1, `1.20: the bubble speaks Japanese (${round})`);
+      assert((await p4.locator('.tour-dev-sv').count()) === 0 && (await p4.locator('.tour-sv-btn').count()) === 1, `1.20.3: the Swedish line is behind the SV switch while the introduction is developed (${round})`);
+      assert((await p4.locator('.tour-bubble .btn').count()) === 1 && (await p4.locator('.tour-bubble .btn').innerText()) === 'Fortsätt', `1.20.3: the bubble has one button, Fortsätt, and no way to skip (${round})`);
+    }
+    // The overview (act 1), the whole tutorial module with its pauses (act 2), and on to act 3.
+    const seen4 = await walkIntro(p4, (seen) => seen.at(-1) === 'today');
     assert(seen4.slice(0, 6).join(',') === 'hello,day,tabs,face,tutorial,module-steps', `1.20: the overview is four steps, then the tutorial module (${seen4.slice(0, 6).join(', ')})`);
     for (const k of ['card-speak', 'choice', 'answer', 'match', 'frame-menu-items', 'typed', 'letter-word', 'questions', 'talk']) assert(seen4.includes(k), `1.20.1: the tutorial module pauses at ${k}`);
     assert(seen4.at(-1) === 'today', `1.20.1: after the module the tour goes on with the rest of the app (${seen4.at(-1)})`);
     const cards4 = await p4.evaluate(() => new Promise((res) => { const r = indexedDB.open('swechan'); r.onsuccess = () => { const q = r.result.transaction('cards').objectStore('cards').getAll(); q.onsuccess = () => res(q.result.map((c) => c.senseId).sort()); }; }));
     assert(cards4.join(',') === 's.god-jul.1,s.jag-älskar-dig.1,s.välkommen-hem.1', `1.20.1: the three words of the tutorial module are review cards (${cards4.join(', ')})`);
+    // 1.20.3: nothing skips the rest; it is walked to its end, the first module.
+    const rest4 = await walkIntro(p4, async (seen) => seen.includes('start') && !(await p4.locator('.tour[data-step]').count()));
+    assert(rest4.at(-1) === 'start', `1.20.3: the rest of the introduction is walked with Fortsätt to its last step (${rest4.at(-1)})`);
     // 1.20.2: the help page shows one part again – station 6 is three steps and then ends.
-    await p4.locator('.tour-bubble .btn.ghost').click();
     await p4.goto(`${BASE}#/help`);
     await p4.getByRole('button', { name: /^Repetition/ }).click();
     const seen5 = [];
@@ -386,7 +399,7 @@ try {
       if (!(await tour.count())) break;
       seen5.push(await tour.first().getAttribute('data-step'));
       const next = p4.locator('.tour-bubble .btn:not(.ghost)');
-      if (await next.count()) { await tap(next); continue; }
+      if (await next.count()) { await next.first().click({ timeout: 1500 }).catch(() => {}); continue; }
       const ring = await p4.locator('.tour-ring').boundingBox({ timeout: 300 }).catch(() => null);
       if (ring) await p4.mouse.click(ring.x + ring.width / 2, ring.y + ring.height * 0.7);
     }
@@ -405,24 +418,7 @@ try {
     assert((await p3.getByText('Gör ett kort nivåtest').count()) === 0, '1.19: no placement test at the first start');
     await p3.clock.runFor(1500);
     await p3.getByRole('button', { name: /Öppna din julklapp/ }).click();
-    const seen = [];
-    for (let i = 0; i < 75; i++) {
-      await p3.clock.runFor(1200);
-      const tour = p3.locator('.tour[data-step]');
-      if (!(await tour.count())) {
-        // 1.20.1: act 2 is the tutorial module; here it is skipped, and the rest of the tour is asked for.
-        const skipModule = p3.getByRole('button', { name: 'Hoppa över modulen' });
-        const rest = p3.getByRole('button', { name: 'Visa resten nu' });
-        if (await skipModule.isVisible().catch(() => false)) { await skipModule.click(); continue; }
-        if (await rest.isVisible().catch(() => false)) { await rest.click(); continue; }
-        break;
-      }
-      seen.push(await tour.getAttribute('data-step'));
-      const next = p3.locator('.tour-bubble .btn:not(.ghost)');
-      if (await next.count()) { await next.click(); continue; }
-      const ring = await p3.locator('.tour-ring').boundingBox();
-      if (ring) await p3.mouse.click(ring.x + ring.width / 2, ring.y + ring.height / 2);
-    }
+    const seen = await walkIntro(p3, async (seen) => seen.includes('start') && !(await p3.locator('.tour[data-step]').count()));
     assert(seen.includes('tutorial') && seen.includes('subjects-swipe') && seen.includes('menu-rows') && seen.includes('dict') && seen.includes('backup') && seen.at(-1) === 'start', `1.19: the tour goes through every stop (${seen.join(', ')})`);
     await p3.clock.runFor(1500);
     assert(/#\/module\/.+\/learn/.test(p3.url()), `1.19: the tour ends in the first module (${p3.url()})`);
@@ -827,7 +823,7 @@ try {
   await shot('zz-failure').catch(() => {});
   console.error(e);
   console.error('page errors:', errors);
-  // 1.20.3: what the screen showed when the flow stopped (CI keeps no screenshots), so a failure that only
+  // 1.20.4: what the screen showed when the flow stopped (CI keeps no screenshots), so a failure that only
   // happens there can be read from the log.
   console.error('at:', page.url());
   console.error('screen:', await page.evaluate(() => document.body.innerText.replace(/\s+/g, ' ').slice(0, 900)).catch((x) => `unreadable (${x})`));

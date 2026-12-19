@@ -107,7 +107,7 @@ describe('starting the sound on iPhone', () => {
     expect(contexts).toHaveLength(0);
   });
 
-  // 1.20.3 (produktägaren: ljuden ska komma direkt).
+  // 1.20.4 (produktägaren: ljuden ska komma direkt).
   it('an engine built ahead is not started, plays nothing, and is started by the next tap without being rebuilt', () => {
     fx.prebuildAudio();
     expect(contexts).toHaveLength(1);
