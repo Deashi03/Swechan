@@ -35,7 +35,7 @@ export async function primeStart(): Promise<void> {
 }
 export const startOnboarded = (): boolean | undefined => primedOnboarded;
 /**
- * 1.20.4 (prestanda i modulerna): the settings are read by one live query for the whole app, shared by every
+ * 1.20.5 (prestanda i modulerna): the settings are read by one live query for the whole app, shared by every
  * component that uses them. Until now each component had a query of its own: a word card with a table of forms
  * and a few speaker buttons opened a dozen database reads when it appeared, and every one of them drew its
  * component a second time when it answered. The query runs while at least one component listens.

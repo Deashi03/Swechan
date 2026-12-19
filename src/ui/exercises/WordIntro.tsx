@@ -83,7 +83,7 @@ function useFitPage(total: number, offset: number, resetKey: string, body: () =>
     // it laid the page out and rendered it once more after every tap on Nästa, before the new part was drawn.
     let first = true;
     const ro = new ResizeObserver(() => {
-      // 1.20.4: unless the page scrolls. A picture or a speaker button that arrives between the layout effect and
+      // 1.20.5: unless the page scrolls. A picture or a speaker button that arrives between the layout effect and
       // this first report has already made the page taller, and nothing else reports it (found by e2e:wordcards
       // when the card stopped being rendered a second time for the settings).
       if (first) { first = false; if (overflows(el)) setTick((t) => t + 1); return; }
