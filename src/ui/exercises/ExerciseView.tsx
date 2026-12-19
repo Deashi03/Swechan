@@ -20,7 +20,7 @@ import { emit } from '../../feedback/events';
 import { getTally, restoreTally, type Tally } from '../../feedback/sessionFx';
 import { acceptedKey, addAcceptedAnswer, getAcceptedAnswers } from '../../learning/acceptedAnswers';
 import { getSpeech } from '../../audio/speech';
-import { checkTypedAnswer, type NearMiss } from '../../learning/answerCheck';
+import { checkJapaneseAnswer, checkTypedAnswer, type NearMiss } from '../../learning/answerCheck';
 import { posJa, posSv } from '../../learning/exercises/generate';
 import { isChoice, isGender, isMatch, type ChoiceExercise, type ExerciseInstance, type ExerciseResult, type TypedExercise } from '../../learning/exercises/types';
 import { useSettings } from '../app/hooks';
@@ -302,12 +302,14 @@ function TypedView({ ex, onDone, onUndo, tallyAtStart }: ViewProps<TypedExercise
     if (answer !== value) setValue(answer);
     // 1.18.11 (produktägaren: en eller ett ska inte bestraffas): att, en or ett in front is never an error, in every
     // written exercise (until now only in Stava).
-    const r = checkTypedAnswer(answer, [...ex.accepted, ...getAcceptedAnswers(key)], ex.otherForms, ex.optionalPrefixes ?? TYPED_PREFIXES);
+    const r = ex.answerLang === 'ja'
+      ? checkJapaneseAnswer(answer, [...ex.accepted, ...getAcceptedAnswers(key)])
+      : checkTypedAnswer(answer, [...ex.accepted, ...getAcceptedAnswers(key)], ex.otherForms, ex.optionalPrefixes ?? TYPED_PREFIXES);
     if (r.correct) { setAttempts((a) => a + 1); end('correct'); emit({ type: 'answer_correct', senseId: ex.senseId, firstTry: !wrongOnce }); return; }
     setNear(r.nearMiss);
     wrongAnswers.current.push(answer.trim());
     setWrongOnce(true);
-    emit({ type: 'answer_incorrect', senseId: ex.senseId, letters: letterMarks(answer, ex.accepted) });
+    emit({ type: 'answer_incorrect', senseId: ex.senseId, ...(ex.answerLang === 'ja' ? {} : { letters: letterMarks(answer, ex.accepted) }) });
     const used = r.nearMiss === 'other-form' ? attempts : attempts + 1; // right word, wrong form: free retry
     setAttempts(used);
     if (used >= learnConfig.maxAttempts) end('revealed');
@@ -366,7 +368,7 @@ function TypedView({ ex, onDone, onUndo, tallyAtStart }: ViewProps<TypedExercise
             value={value}
             onChange={(e) => setValue(e.target.value)}
             readOnly={state !== 'answering'}
-            lang="sv"
+            lang={ex.answerLang ?? 'sv'}
             autoCapitalize="off"
             autoCorrect="off"
             autoComplete="off"
@@ -376,7 +378,7 @@ function TypedView({ ex, onDone, onUndo, tallyAtStart }: ViewProps<TypedExercise
           />
           {ex.frame?.[1] && <span style={{ fontSize: 'var(--fs-lg)' }}>{ex.frame[1]}</span>}
         </div>
-        {state === 'answering' && (
+        {state === 'answering' && ex.answerLang !== 'ja' && (
           <div className="keys" aria-label="Svenska bokstäver">
             {/* Buttons must not take the focus from the text field (the iPhone keyboard would close). */}
             {['å', 'ä', 'ö'].map((ch) => <button type="button" key={ch} className="key" onPointerDown={(e) => e.preventDefault()} onClick={() => insert(ch)} aria-label={`Skriv ${ch}`}>{ch}</button>)}

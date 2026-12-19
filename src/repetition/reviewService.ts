@@ -39,6 +39,7 @@ export const PACE: Record<ExerciseType, [number, number]> = {
   sentence_write: [8000, Infinity],
   article_choice: [2000, 8000],
   preposition_choice: [4000, 15000],
+  meaning_write: [8000, Infinity],
 };
 
 /**
