@@ -5,7 +5,7 @@
  * Every form can be tapped to hear it. The general notes are still there behind "Om böjningen", for
  * whoever wants them, but never shown by themselves.
  */
-import { useEffect, useLayoutEffect, useRef, type CSSProperties, type ReactNode } from 'react';
+import { useEffect, useLayoutEffect, useRef, type ReactNode } from 'react';
 import { fx, reduced } from '../../feedback/fx';
 import { getSpeech } from '../../audio/speech';
 import { getContent } from '../../content/repository';
@@ -59,9 +59,9 @@ export function InflectionTable({ inflection, senseId, notes = true }: { inflect
     });
     return () => timers.forEach(clearTimeout);
   }, [senseId]);
-  // 1.18.3 (F1, system 8): the size from the length is a first guess. Before the table is shown, every form is
-  // measured, and the table steps down until the longest one fits its cell – no "beskrivning…" cut off, and no
-  // text that first shows too big and then shrinks. Measured again when the width changes (rotation, text size).
+  // 1.19.1: the forms are shown at full size and only made smaller when a form really does not fit its box. Before,
+  // the size was guessed from the number of letters, and a long word stayed tiny even where there was room.
+  // Measured before the table is shown and again when the width changes (rotation, text size, the font arriving).
   useLayoutEffect(() => {
     const el = root.current;
     const table = el?.querySelector<HTMLElement>('[role="table"]');
@@ -72,15 +72,17 @@ export function InflectionTable({ inflection, senseId, notes = true }: { inflect
       const shrink = (floor: number) => {
         let scale = 1;
         table.style.removeProperty('--infl-fit');
-        while (over() && scale > floor) { scale = Math.round((scale - 0.04) * 100) / 100; table.style.setProperty('--infl-fit', String(scale)); }
+        while (over() && scale > floor) { scale = Math.round((scale - 0.03) * 100) / 100; table.style.setProperty('--infl-fit', String(scale)); }
         return !over();
       };
       // First at a size that is still easy to read; if that is not enough (a narrow phone, a long word), the row
       // names move above their forms so the forms get the whole width, and only then smaller.
       delete table.dataset.stack;
-      if (shrink(0.84)) return;
+      // A row of forms (verbs, adjectives, phrases) keeps its columns longer than the noun grid does: one column
+      // for five forms makes the word card too tall for a small phone.
+      if (shrink(table.classList.contains('infl-line') ? 0.62 : 0.88)) return;
       table.dataset.stack = '1';
-      shrink(0.7);
+      shrink(0.54);
     };
     fit();
     // 1.19.2: measured again only when the width has changed. The observer also reports the table's own height
@@ -88,24 +90,22 @@ export function InflectionTable({ inflection, senseId, notes = true }: { inflect
     let width = el.clientWidth;
     const ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(() => { const w = el.clientWidth; if (w === width) return; width = w; fit(); }) : null;
     ro?.observe(el);
-    return () => ro?.disconnect();
+    let live = true;
+    document.fonts?.ready?.then(() => { if (live) fit(); });
+    return () => { live = false; ro?.disconnect(); };
   }, [inflection]);
   const forms = inflectionForms(inflection);
   if (forms.length < 2 && inflection.kind !== 'adjective') return null;
   const by = (k: string) => forms.find((f) => f.key === k);
   const variants = 'variants' in inflection && inflection.variants ? Object.values(inflection.variants).flat() : [];
   const grammar = notes && senseId ? getContent().grammarNotesFor(senseId) : [];
-  // 1.5 (U1): every cell keeps its form on one line (the article with the noun); long forms get a smaller size
-  // for the whole table instead of breaking, so the columns stay equal.
-  const shown = inflection.kind === 'noun' ? [`${inflection.gender} ${inflection.indefSg}`, ...forms.filter((f) => f.key !== 'indefSg').map((f) => f.form)] : forms.map((f) => (f.key === 'supine' ? `har ${f.form}` : f.form));
-  const longest = shown.reduce((m, f) => Math.max(m, [...f].length), 0);
-  const size = longest <= 10 ? undefined : longest <= 13 ? '0.95rem' : longest <= 16 ? '0.85rem' : '0.78rem';
-  const fit = { ...(size ? { '--infl-size': size } : {}) } as CSSProperties;
+  // 1.5 (U1): every cell keeps its form on one line (the article with the noun); the whole table steps down
+  // together instead of breaking a form, so the columns stay equal (the measuring above).
   let body: ReactNode;
   if (inflection.kind === 'noun') {
     const base = inflection.indefSg;
     body = (
-      <div className="infl-noun" role="table" aria-label="Böjning" style={fit}>
+      <div className="infl-noun" role="table" aria-label="Böjning">
         <div className="infl-head" role="row">
           <span className={`infl-gender ${inflection.gender}`} role="columnheader">{inflection.gender}-ord</span>
           <span role="columnheader">obestämd<Ja text="{未知形|みちけい}" className="infl-ja" as="div" /></span>
@@ -133,7 +133,7 @@ export function InflectionTable({ inflection, senseId, notes = true }: { inflect
     const base = inflection.kind === 'verb' ? inflection.infinitive.replace(/a$/, '') : inflection.kind === 'adjective' ? inflection.common : '';
     const list = inflection.kind === 'verb' ? forms.filter((f) => f.key !== 'pastParticiple') : forms;
     body = (
-      <div className="infl-line" role="table" aria-label="Böjning" style={{ ...fit, gridTemplateColumns: `repeat(${list.length <= 3 ? list.length : 2}, minmax(0, 1fr))` }}>
+      <div className="infl-line" role="table" aria-label="Böjning" style={{ gridTemplateColumns: `repeat(${list.length <= 3 ? list.length : 2}, minmax(0, 1fr))` }}>
         {list.map((f) => (
           <div key={f.key} className="infl-item" role="row">
             <span className="infl-label" role="rowheader">{f.labelSv}<Ja text={f.labelJa} className="infl-ja" as="div" /></span>
