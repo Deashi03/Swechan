@@ -51,6 +51,7 @@ const Daily = z.object({
   completedAt: z.number().optional(), extraReviewsDone: z.number(),
   retryPlan: z.array(z.string()), retryIndex: z.number(),
   learnPartsDone: z.array(z.string()).optional(),
+  testsDone: z.array(z.string()).optional(),
 });
 const TextReview = z.object({
   date: z.string(), moduleId: z.string(), questionIds: z.array(z.string()), index: z.number(), answers: z.record(z.boolean()),

@@ -190,7 +190,7 @@ describe('etapp 8: routes and screens', () => {
     await setupTestEnv();
     await getDb().moduleProgress.bulkPut(done(path.modulesOf('vardag').slice(0, 10)));
     render(<RewardScreen />);
-    await screen.findByText('Kapitel 1 klart!');
+    await screen.findByText('Kista 1!');
     await screen.findByText('I kistan');
     expect(screen.getByText('nya ord')).toBeTruthy();
     expect(screen.getByText(/Prata om kapitlets ord/)).toBeTruthy();

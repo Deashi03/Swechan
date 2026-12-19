@@ -18,5 +18,5 @@ export type PathStep = {
    * Kapitel per underämne (2026-12-19): a chapter test stop instead of a module. `moduleId` is then
    * `prov:<chapter id>` and names no module; `open` when every module of the chapter is done.
    */
-  test?: { chapterId: string; titleSv: string; open: boolean };
+  test?: { chapterId: string; titleSv: string; open: boolean; state: 'locked' | 'open' | 'failed' | 'passed'; grade?: string };
 };

@@ -101,7 +101,8 @@ function typesFor(skill: Skill, stability: number, hasPicture: boolean, canListe
   if (skill === 'listen') return stability < 21 ? ['listen_choice'] : ['listen_sentence', 'listen_choice'];
   if (stability < 7) return ['meaning_choice', ...(hasPicture ? (['image_choice'] as ExerciseType[]) : [])];
   if (stability < 21) return ['reverse_choice', 'context_choice', ...(hasPicture ? (['image_pick'] as ExerciseType[]) : [])];
-  return ['context_choice', 'synonym_choice', 'reverse_choice'];
+  // Plan 19 december (B11): from three weeks the Japanese translation is also written.
+  return ['context_choice', 'synonym_choice', 'reverse_choice', 'meaning_write'];
 }
 
 /**

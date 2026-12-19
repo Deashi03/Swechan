@@ -7,7 +7,9 @@
  */
 import { useMemo } from 'react';
 import { getContent } from '../../content/repository';
+import { useLiveQuery } from 'dexie-react-hooks';
 import { chapterTitleSv } from '../../content/chapters';
+import { getSubjectTests, testState, type SubjectTests } from '../../rewards/subjectTestState';
 import type { TrackPath } from '../../content/tracks';
 import type { PathStep } from './pathStep';
 import type { AvatarName } from '../avatar/moments';
@@ -22,11 +24,12 @@ export function stigNextIndex(mods: readonly string[], done: ReadonlySet<string>
 }
 
 /** Kapitel per underämne (2026-12-19): a module that ends a chapter is followed by the chapter's test. */
-export function withChapterTest(step: PathStep, path: TrackPath, done: ReadonlySet<string>): PathStep[] {
+export function withChapterTest(step: PathStep, path: TrackPath, done: ReadonlySet<string>, tests: SubjectTests = {}): PathStep[] {
   const c = path.chapters?.endingWith(step.moduleId);
   if (!c || !path.chapters) return [step];
-  const open = path.chapters.isOpen(c, done);
-  return [step, { moduleId: `prov:${c.id}`, state: 'upcoming', systemId: step.systemId, test: { chapterId: c.id, titleSv: chapterTitleSv(path.chapters.titleOf(c), c), open } }];
+  const state = testState(path.chapters, c, done, tests);
+  const grade = tests[c.id]?.best.grade;
+  return [step, { moduleId: `prov:${c.id}`, state: state === 'passed' ? 'done' : 'upcoming', systemId: step.systemId, test: { chapterId: c.id, titleSv: chapterTitleSv(path.chapters.titleOf(c), c), open: state !== 'locked', state, ...(grade ? { grade } : {}) } }];
 }
 
 export function StigView({ path, ids, done, tone, title, newWordsOf, hop, currentId, urara, page, pager, shown, above }: {
@@ -41,6 +44,7 @@ export function StigView({ path, ids, done, tone, title, newWordsOf, hop, curren
   pager?: boolean; shown?: boolean; above?: React.ReactNode;
 }) {
   const repo = getContent();
+  const tests = useLiveQuery(() => getSubjectTests(), []);
   const mods = useMemo(() => ids.filter((id) => repo.getModule(id)), [ids, repo]);
   const nextIndex = useMemo(() => stigNextIndex(mods, done, currentId), [mods, done, currentId]);
   const allDone = mods.length > 0 && mods.every((id) => done.has(id));
@@ -49,7 +53,7 @@ export function StigView({ path, ids, done, tone, title, newWordsOf, hop, curren
     if (done.has(id)) return { moduleId: id, state: 'done' as const, systemId };
     if (i === nextIndex && id === currentId) return { moduleId: id, state: 'current' as const, systemId };
     return { moduleId: id, state: 'upcoming' as const, systemId, ...(i === nextIndex && !allDone ? { next: true as const } : {}) };
-  }).flatMap((step) => withChapterTest(step, path, done)), [mods, done, nextIndex, allDone, path, currentId]);
+  }).flatMap((step) => withChapterTest(step, path, done, tests ?? {})), [mods, done, nextIndex, allDone, path, currentId, tests]);
   if (!mods.length) return null;
   return <PathView path={path} steps={steps} newWordsOf={newWordsOf} tone={tone} title={title} hop={hop} urara={urara} page={page} pager={pager} shown={shown} above={above} />;
 }

@@ -34,6 +34,20 @@ export function levenshtein(a: string, b: string): number {
  * @param otherForms forms of the right word that are not what was asked (e.g. inflected form when the base form was asked)
  * @param optionalPrefixes words that may stand in front of the answer without making it wrong (1.4.1: att, en, ett)
  */
+/**
+ * Plan 19 december (B11): Japanese answers. Width (NFKC), katakana vs hiragana, spaces, ・ and 〜, and a final
+ * だ, な, する or の (an adjective or verb gloss written as a dictionary form or as a noun) do not matter.
+ */
+export function normalizeJa(s: string): string {
+  return s.normalize('NFKC').replace(/[\s・〜~。！？!?]/g, '').replace(/[\u30a1-\u30f6]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60)).replace(/(する|だ|な|の)$/, '');
+}
+
+export function checkJapaneseAnswer(input: string, accepted: string[]): CheckResult {
+  const n = normalizeJa(input);
+  const ok = n.length > 0 && accepted.some((a) => normalizeJa(a) === n);
+  return { correct: ok, nearMiss: null, normalized: input.trim() };
+}
+
 export function checkTypedAnswer(input: string, accepted: string[], otherForms: string[] = [], optionalPrefixes: string[] = []): CheckResult {
   const full = normalizeAnswer(input);
   const acc = accepted.map(normalizeAnswer);

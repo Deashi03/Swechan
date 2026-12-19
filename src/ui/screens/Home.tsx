@@ -18,9 +18,11 @@ import { wordOfTheDay } from '../../daily/wordOfTheDay';
 import { getModuleProgress, isStepUnlocked, learnPartLabel, learnPartWaiting, recommendedModule } from '../../modules/moduleService';
 import { modulePlace } from '../../content/trackPathRuntime';
 import { getPendingRewards, unlockedMoments } from '../../rewards/rewards';
+import { dueTests, getSubjectTests } from '../../rewards/subjectTestState';
+import { chapterTitleSv } from '../../content/chapters';
 import { ensureTextReview } from '../../daily/textReview';
 import { calendarDays } from '../../streak/streak';
-import { getDb, getMeta } from '../../storage/db';
+import { getDb, getMeta, setMeta } from '../../storage/db';
 import type { ModuleProgressRecord, StepId } from '../../storage/types';
 import { addDays, weekOf, weekdayShortSv } from '../../lib/date';
 import { href, navigate, type Route } from '../app/router';
@@ -83,9 +85,17 @@ export function Home() {
   const learnedSenses = useCachedLiveQuery('home.learned', async () => new Set((await getDb().cards.orderBy('senseId').uniqueKeys()) as string[]), [day?.reviewIndex, day?.learnPartsDone?.length, day?.modulesCompleted.length]);
   // 1.11 (etapp 8): rewards that are due.
   const pending = useCachedLiveQuery('home.pending', () => (path ? getPendingRewards(path) : []), [path, progressList]);
+  // Kapitelprov per underämne: an open test is the day's step; a test with F gets a soft reminder (once a day, can be hidden for the day).
+  const subjectTests = useCachedLiveQuery('home.subjectTests', () => getSubjectTests(), []);
+  const hiddenReminders = useCachedLiveQuery('home.testReminders', async () => (await getMeta<Record<string, string>>('testReminders')) ?? {}, []);
+  const due = path?.chapters && progressList && subjectTests ? dueTests(path.chapters, new Set(progressList.filter((p) => p.status === 'completed').map((p) => p.moduleId)), subjectTests) : null;
+  const openTest = due?.open[0];
+  const reminder = due?.failed.find((c) => hiddenReminders?.[c.id] !== today);
+  const testTitle = (id: string) => { const c = path?.chapters?.get(id); return c && path?.chapters ? chapterTitleSv(path.chapters.titleOf(c), c) : id; };
   const newWordsOf = (id: string) => (getContent().getModule(id)?.words ?? []).filter((w) => !learnedSenses?.has(w.senseId)).length;
 
   const reviewDone = !!day?.reviewCompletedAt;
+  const testDone = (day?.testsDone?.length ?? 0) > 0;
   const moduleDone = (day?.modulesCompleted.length ?? 0) > 0;
   const partDone = !moduleDone && (day?.learnPartsDone?.length ?? 0) > 0;
   const waiting = !!today && learnPartWaiting(recProgress, today);
@@ -146,9 +156,12 @@ export function Home() {
   const hello = hour >= 3 && hour < 10 ? 'God morgon' : hour < 18 && hour >= 10 ? 'Hej' : 'God kväll';
 
   // 1.18.1: the two parts of the day, equal. Each has its own button while it is open; a finished part says so.
-  type Part = { key: 'module' | 'review'; kicker: string; title: string; sub: string; state: 'done' | 'open' | 'wait'; route: Route | null; go: string; art?: string; fan?: string[] };
+  type Part = { key: 'module' | 'review'; kicker: string; title: string; sub: string; state: 'done' | 'open' | 'wait'; route: Route | null; go: string; art?: string; fan?: string[]; icon?: string };
   const modulePart: Part | null = moduleDone && doneModule
     ? { key: 'module', kicker: 'Dagens modul', title: doneModule.titleSv, sub: 'Klar för i dag', state: 'done', route: null, go: '', art: doneModule.id }
+    : testDone ? { key: 'module', kicker: 'Dagens kapitelprov', title: testTitle(day!.testsDone![0]!), sub: 'Klart för i dag', state: 'done', route: null, go: '', icon: 'star' }
+    // The test comes naturally, like a module: once the chapter's modules are done it is the day's step.
+    : openTest && path?.chapters && !partDone ? { key: 'module', kicker: 'Dagens kapitelprov', title: testTitle(openTest.id), sub: 'Kapitlets ord · betyg A–F', state: 'open', route: { name: 'subjectTest', id: openTest.id }, go: 'Börja', icon: 'star' }
     : rec ? {
       key: 'module', kicker: 'Dagens modul', title: rec.titleSv, art: rec.id,
       state: partDone || waiting ? 'done' : 'open', route: partDone || waiting ? null : moduleRoute,
@@ -167,7 +180,7 @@ export function Home() {
     <div className="stack home">
       {/* 1.18 (del 1, B3): one card for the day with one button, the week right under the greeting, Dagens ord last. */}
       <header className="home-head">
-        <button type="button" className="urara-face" onClick={() => navigate({ name: 'urara' })} aria-label="Uraras sida: Mina listor, Statistik, Kapitel och pokaler, Inställningar">
+        <button type="button" className="urara-face" onClick={() => navigate({ name: 'urara' })} aria-label="Uraras sida: Mina listor, Statistik, Prov, kistor och pokaler, Inställningar">
           <Avatar name={moment?.name ?? 'urara'} size={56} play={moment?.play ?? false} always label={HOME_LABEL[moment?.name ?? 'urara'] ?? 'Urara'} />
         </button>
         <div className="home-hello" aria-live="polite">
@@ -199,9 +212,16 @@ export function Home() {
         {pending && pending.length > 0 && (
           <button className="day-reward row" onClick={() => navigate({ name: 'reward' })}>
             <span className="icon-circle chest-circle" aria-hidden><Icon name={pending[0]!.kind === 'chapter' ? 'chest' : 'trophy'} size={18} /></span>
-            <span className="grow small"><strong>{pending[0]!.kind === 'chapter' ? `Kapitel ${pending[0]!.number} är klart` : `${pending[0]!.course.titleSv} är klar`}</strong><br /><span className="xsmall muted">{pending[0]!.kind === 'chapter' ? 'En kista väntar på dig' : 'En pokal väntar på dig'}</span></span>
+            <span className="grow small"><strong>{pending[0]!.kind === 'chapter' ? `Kista ${pending[0]!.number}` : `${pending[0]!.course.titleSv} är klar`}</strong><br /><span className="xsmall muted">{pending[0]!.kind === 'chapter' ? 'En kista väntar på dig' : 'En pokal väntar på dig'}</span></span>
             <span className="day-reward-go">Öppna</span>
           </button>
+        )}
+        {reminder && (
+          <div className="day-reward row test-reminder">
+            <span className="icon-circle" aria-hidden><Icon name="star" size={18} /></span>
+            <a className="grow small" href={href({ name: 'subjectTest', id: reminder.id })}><strong>{testTitle(reminder.id)} väntar på ett nytt försök</strong><br /><span className="xsmall muted">Gör om provet när du vill</span></a>
+            <button type="button" className="icon-btn" aria-label="Dölj för i dag" onClick={async () => { await setMeta('testReminders', { ...(hiddenReminders ?? {}), [reminder.id]: today! }); }}><Icon name="close" size={16} /></button>
+          </div>
         )}
         <span id="day-card-title" className="xsmall muted today-kicker">Dagens pass</span>
         {/* 1.18.1 (produktägaren 18 december): the module and the review side by side, equal, each with its own
@@ -213,7 +233,7 @@ export function Home() {
                 {p.art
                   ? <a className="today-art" href={href({ name: 'module', id: p.art })} aria-label={`Om modulen ${p.title}`}><Art id={p.art} size={64} /></a>
                   : p.fan ? <span className={`review-fan n${p.fan.length}`} aria-hidden>{p.fan.map((id) => <span key={id} className="review-fan-card"><WordImage senseId={id} size={40} mode="still" /></span>)}</span>
-                  : <span className={`icon-circle big${p.state === 'done' ? ' done' : ''}`}><Icon name={p.state === 'wait' ? 'clock' : 'review'} size={26} /></span>}
+                  : <span className={`icon-circle big${p.state === 'done' ? ' done' : ''}`}><Icon name={p.icon ?? (p.state === 'wait' ? 'clock' : 'review')} size={26} /></span>}
                 {p.state === 'done' && <span className="day-part-check"><Icon name="check" size={14} /></span>}
               </span>
               <h2 id={p.key === 'module' ? 'module-title' : 'review-title'} className="day-part-kicker">{p.kicker}</h2>

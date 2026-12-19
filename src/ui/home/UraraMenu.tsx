@@ -76,7 +76,7 @@ export function UraraPage() {
   const rows: { route: Route; icon: string; title: string; sub: string }[] = [
     { route: { name: 'lists' }, icon: 'bookmark', title: 'Mina listor', sub: lists ? `${lists} ${lists === 1 ? 'lista' : 'listor'} · öva på dina egna ord` : 'Välj ord i ordboken och spara dem som en lista' },
     { route: { name: 'stats' }, icon: 'chart', title: 'Statistik', sub: 'Dagens siffror, prognosen och historiken' },
-    { route: { name: 'chapters' }, icon: 'chest', title: 'Kapitel och pokaler', sub: `Kapitel ${chapter.chapter} · modul ${Math.min(10, chapter.done + 1)} av 10` },
+    { route: { name: 'chapters' }, icon: 'chest', title: 'Prov, kistor och pokaler', sub: `Nästa kista om ${10 - chapter.done} ${10 - chapter.done === 1 ? 'modul' : 'moduler'}` },
   ];
   const backup = async () => { setBusy(true); try { if (await saveBackupFile()) toast('Säkerhetskopian är sparad'); } finally { setBusy(false); } };
   return (
@@ -89,7 +89,7 @@ export function UraraPage() {
       <div className="urara-stats" role="list" aria-label="Dina siffror">
         <a role="listitem" className="urara-stat streak" href={href({ name: 'stats' })}><strong>{days}</strong><span className="xsmall muted">{days === 1 ? 'dag i rad' : 'dagar i rad'}</span></a>
         <a role="listitem" className="urara-stat words" href={href({ name: 'stats' })}><strong>{learned.toLocaleString('sv-SE')}</strong><span className="xsmall muted">inlärda ord</span></a>
-        <a role="listitem" className="urara-stat chapter" href={href({ name: 'chapters' })}><strong>{Math.min(10, chapter.done)}/10</strong><span className="xsmall muted">kapitel {chapter.chapter}</span></a>
+        <a role="listitem" className="urara-stat chapter" href={href({ name: 'chapters' })}><strong>{Math.min(10, chapter.done)}/10</strong><span className="xsmall muted">till kistan</span></a>
       </div>
       <ul className="list card" style={{ padding: '0 12px' }} aria-label="Uraras meny">
         {rows.map((r) => (

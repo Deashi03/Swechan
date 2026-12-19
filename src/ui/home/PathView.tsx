@@ -55,6 +55,8 @@ function readView(canvas: HTMLElement | null, el: HTMLElement | null, page: bool
   return { top, bottom: top + el.clientHeight };
 }
 
+const TEST_STATE_SV = { locked: 'öppnas när kapitlets moduler är klara', open: 'öppet', failed: 'betyg F, görs om', passed: 'godkänt' } as const;
+
 export const inDaysSv = (n: number) => (n <= 1 ? 'I morgon' : `Om ${n} dagar`);
 
 export function PathView({ path, steps, newWordsOf, urara, tone, title, above, hop, page = false, pager = false, shown = true }: {
@@ -317,11 +319,12 @@ export function PathView({ path, steps, newWordsOf, urara, tone, title, above, h
                 const tp = pts[i]!;
                 const tLeft = i % 2 === 1;
                 return (
-                  <li key={s.moduleId} className={`path-step path-test ${s.test.open ? 'open' : 'locked'} ${s.systemId ?? 'other'}`} style={{ top: tp.y, left: `${tp.x}%` }}>
-                    <button className="path-node test-node" aria-label={`Kapitelprov: ${s.test.titleSv}, ${s.test.open ? 'öppet' : 'öppnas när kapitlets moduler är klara'}`} onClick={() => navigate({ name: 'subjectTest', id: s.test!.chapterId })}>
-                      <Icon name={s.test.open ? 'star' : 'lock'} size={20} />
+                  <li key={s.moduleId} className={`path-step path-test ${s.test.state} ${s.systemId ?? 'other'}`} style={{ top: tp.y, left: `${tp.x}%` }}>
+                    <button className="path-node test-node" aria-label={`Kapitelprov: ${s.test.titleSv}, ${TEST_STATE_SV[s.test.state]}${s.test.grade ? `, betyg ${s.test.grade}` : ''}`} onClick={() => navigate({ name: 'subjectTest', id: s.test!.chapterId })}>
+                      {s.test.state === 'passed' && s.test.grade ? <span className="test-grade">{s.test.grade}</span> : <Icon name={s.test.state === 'locked' ? 'lock' : s.test.state === 'failed' ? 'review' : 'star'} size={20} />}
                     </button>
                     <span className={`path-label ${tLeft ? 'left' : 'right'}`} aria-hidden>
+                      {s.test.state === 'failed' && <span className="path-rec">Gör om provet</span>}
                       <strong>Kapitelprov</strong>
                       <span className="path-sub"><span className="path-sub-text">{s.test.titleSv}</span></span>
                     </span>

@@ -168,6 +168,8 @@ export type DailySessionRecord = {
   retryIndex: number;
   /** 1.6 (etapp 2): modules of which a day's part of step 1 (at most ten new words) was done on this date. Counts for the day like a module. */
   learnPartsDone?: string[];
+  /** Kapitelprov per underämne (2026-12-19): chapter tests taken today (chapter ids). A test counts as the day's module. */
+  testsDone?: string[];
 };
 
 /**
@@ -304,4 +306,5 @@ export type MetaKey = 'settings' | 'streak' | 'placement' | 'installDate' | 'res
   /** 1.5 */ | 'lastBackupAt' | 'moduleQueue' | 'excludedWords' | 'errorReports' | 'recentLookups'
   /** 1.17 (del 3) */ | 'wordPractice'
   /** 1.18 */ | 'records' | 'wordNotes' | 'vacation' | 'reportsRemindedAt' | 'chapterTests' | 'quickBest' | 'bonusWeek'
-  /** 1.19 (julklappen) */ | 'tour';
+  /** 1.19 (julklappen) */ | 'tour'
+  /** Kapitelprov per underämne (2026-12-19) */ | 'subjectTests' | 'testReminders';

@@ -12,6 +12,7 @@ const DYNAMIC = [
   'tone-', // StigView/PathView, Courses, Rewards: the stig's or the reward's colour
   'trk-',  // MixedPanel.mixedClasses: the track's colour
   'n3',    // Home: `review-fan n${cards}`
+  'grade-', // SubjectTest: the grade's colour (A–F)
 ];
 
 function files(dir: string, out: string[] = []): string[] {

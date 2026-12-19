@@ -61,22 +61,22 @@ export function ChapterTestScreen({ chapter }: { chapter: number }) {
     void saveChapterTest(chapter, r).then((best) => { setResult({ r, best }); fx.complete(); });
   }, [index, items, answers, chapter, result]);
   if (rec === undefined || (rec && (!ready || voice === null))) return <PageSkeleton />;
-  if (!rec || !ids.length) return <div className="stack"><p>Kapitlet är inte klart än.</p><button className="btn secondary" onClick={exit}>Till kapitlen</button></div>;
+  if (!rec || !ids.length) return <div className="stack"><p>Kistan är inte öppnad än.</p><button className="btn secondary" onClick={exit}>Till kistorna</button></div>;
   return (
     <SessionFrame onExit={exit} exitLabel="Avsluta provet" progress={items.length ? index / items.length : 1} stepKey={index} menu={false}>
       {index < items.length ? (
         <div className="stack-sm">
-          <div className="xsmall muted">Kapitelprov · fråga {index + 1} av {items.length} · {SKILL_SV[items[index]!.skill]}</div>
+          <div className="xsmall muted">Övningsprov · fråga {index + 1} av {items.length} · {SKILL_SV[items[index]!.skill]}</div>
           <ExerciseView key={index} exercise={items[index]!.exercise} onDone={(r) => setAnswers((a) => [...a, r.outcome === 'first'])} />
         </div>
       ) : !result ? <PageSkeleton /> : (
         <div className="stack celebrate" style={{ alignItems: 'stretch' }}>
-          <h2 style={{ margin: 0, textAlign: 'center' }}>Kapitel {chapter}: {result.r.right} av {result.r.total} rätt</h2>
+          <h2 style={{ margin: 0, textAlign: 'center' }}>Övningsprov {chapter}: {result.r.right} av {result.r.total} rätt</h2>
           <SkillScores r={result.r} />
           <p className="small muted" style={{ margin: 0, textAlign: 'center' }}>
-            Bara första svaret räknas. Provet påverkar inte din repetition.{result.best ? ' Resultatet står vid kistan under Kapitel och pokaler.' : ' Ditt bästa resultat står kvar vid kistan.'}
+            Bara första svaret räknas. Provet påverkar inte din repetition.{result.best ? ' Resultatet står vid kistan under Prov, kistor och pokaler.' : ' Ditt bästa resultat står kvar vid kistan.'}
           </p>
-          <FrameFoot><button className="btn block" onClick={exit}>Till kapitlen</button></FrameFoot>
+          <FrameFoot><button className="btn block" onClick={exit}>Till kistorna</button></FrameFoot>
         </div>
       )}
     </SessionFrame>
