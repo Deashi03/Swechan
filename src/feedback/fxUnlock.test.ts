@@ -24,6 +24,7 @@ class FakeCtx {
   createGain() { return Object.assign(new FakeNode(), { gain: new FakeParam() }); }
   createDynamicsCompressor() { return Object.assign(new FakeNode(), { threshold: new FakeParam(), ratio: new FakeParam(), attack: new FakeParam(), release: new FakeParam() }); }
   createConvolver() { return Object.assign(new FakeNode(), { buffer: null }); }
+  createBiquadFilter() { return Object.assign(new FakeNode(), { type: '', Q: new FakeParam(), frequency: new FakeParam() }); }
 }
 
 const fire = (type: string) => window.dispatchEvent(new Event(type));
@@ -104,5 +105,43 @@ describe('starting the sound on iPhone', () => {
   it('a sound without a tap does not build an engine', () => {
     fx.fx.tap();
     expect(contexts).toHaveLength(0);
+  });
+
+  // 1.20.4 (produktägaren: ljuden ska komma direkt).
+  it('an engine built ahead is not started, plays nothing, and is started by the next tap without being rebuilt', () => {
+    fx.prebuildAudio();
+    expect(contexts).toHaveLength(1);
+    expect(contexts[0]!.resumes).toBe(0);
+    expect(fx.audioState().startedByTap).toBe(false);
+    // A sound from a timer (a greeting, a figure) must not be kept in the sleeping engine and heard at the first tap.
+    let sources = 0;
+    const make = contexts[0]!.createBufferSource.bind(contexts[0]!);
+    contexts[0]!.createBufferSource = () => { sources++; return make(); };
+    fx.fx.whoosh();
+    expect(sources).toBe(0);
+    expect(contexts[0]!.resumes).toBe(0);
+    fire('pointerup');
+    expect(contexts).toHaveLength(1);
+    expect(contexts[0]!.resumes).toBe(1);
+    expect(fx.audioState().startedByTap).toBe(true);
+    fx.fx.whoosh();
+    expect(sources).toBeGreaterThan(0);
+  });
+
+  it('builds nothing ahead while the app is hidden or the sound is off', () => {
+    hide(true);
+    contexts = [];
+    fx.prebuildAudio();
+    expect(contexts).toHaveLength(0);
+    hide(false);
+    contexts = [];
+    fx.setFxSettings({ sound: false, audioLag: 0 });
+    fx.prebuildAudio();
+    expect(contexts).toHaveLength(0);
+    fx.setFxSettings({ sound: true, audioLag: 0 });
+  });
+
+  it('the output is kept awake for five minutes after the last tap outside a session', () => {
+    expect(fx.IDLE_SLEEP_MS).toBe(300_000);
   });
 });

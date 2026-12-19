@@ -146,4 +146,29 @@ describe('1.18.8: quick taps on the speaker do not confuse the reading', () => {
     await vi.advanceTimersByTimeAsync(START_WATCH_MS + 300);
     expect(st.spoken.map((u) => u.text)).toEqual(['hej']);
   });
+
+  // 1.20.4 (produktägaren: ljuden ska komma direkt).
+  it('a reading that replaces another starts as soon as the voice is quiet', async () => {
+    const { st, synth, sp } = await setup();
+    const { SETTLE_FIRST_MS } = await import('./speech');
+    sp.speak('ett', { raw: true });
+    await vi.advanceTimersByTimeAsync(500);
+    sp.speak('två', { raw: true });
+    synth.speaking = false;
+    // On iPhone (as stubbed here) there is a 30 ms breath after the voice has fallen silent.
+    await vi.advanceTimersByTimeAsync(SETTLE_FIRST_MS + 30 + 1);
+    expect(st.spoken.map((u) => u.text)).toEqual(['ett', 'två']);
+    expect(SETTLE_FIRST_MS).toBeLessThanOrEqual(15);
+  });
+
+  it('a reading whose end is never reported lets the app go on soon after its expected length', async () => {
+    const { sp } = await setup();
+    const { spokenMs, END_MARGIN_MS } = await import('./speech');
+    const onEnd = vi.fn();
+    sp.speak('en tvättmaskin', { raw: true, rate: 1, onEnd }); // the stub starts it and never ends it
+    await vi.advanceTimersByTimeAsync(spokenMs('en tvättmaskin', 1) + END_MARGIN_MS - 20);
+    expect(onEnd).not.toHaveBeenCalled();
+    await vi.advanceTimersByTimeAsync(40);
+    expect(onEnd).toHaveBeenCalledTimes(1);
+  });
 });

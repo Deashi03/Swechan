@@ -296,6 +296,9 @@ Planen "Plan för introduktion och tutorial i Swechan" (19 december): tre akter 
 ## v1.19 – Julklappen, kapitelprov på stigen och slipningen (klar)
 Julhälsningen och rundturen, provstopp efter varje kapitel (innehållet kommer senare), och slipningen efter de 50 senaste uppdateringarna: dolda utvecklarverktyg, rättade texter, död kod borttagen och dokumentationen i ordning. Från 1.19 får varje sammanslagen uppdatering ett eget versionsnummer.
 
+## v1.20.4 – Tryck och svep svarar direkt (klar)
+Svaret och Fortsätt kommer i samma ögonblick som trycket, snabba tryck i följd tappas inte, och `npm run e2e:taps` mäter varje knapp i en emulerad telefon.
+
 ## Senare: repetitionsmotorn, resten (hette tidigare 1.6, 1.5 och 1.4)
 - Repetitionsbördan: minnesmål och längre intervall (produktägaren 12 december: skjuts till en senare uppdatering).
 - Böjning utan grundform.
