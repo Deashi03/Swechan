@@ -10,7 +10,7 @@ import { setupTestEnv } from './test/helpers';
 import { href, parseHash } from './ui/app/router';
 import { paneOf } from './ui/app/tabActive';
 import { tabIndexOf } from './ui/app/tabSlide';
-import { DictToolScreen, hitEntries, nounLine } from './ui/screens/DictTools';
+import { DictToolScreen, hitEntries, nounLine, resetDictTools } from './ui/screens/DictTools';
 
 describe('1.18.8: addresses', () => {
   it('the tools and Urara\'s page have addresses of their own, and are not warm tabs', () => {
@@ -64,5 +64,44 @@ describe('1.18.8: the dictionary\'s tools', () => {
     const phrases = getContent().lexicon.filter((x) => x.pos === 'phrase').length;
     expect(screen.getByText(`${phrases.toLocaleString('sv-SE')} fraser`)).toBeTruthy();
     expect(container.querySelectorAll('.list-item').length).toBe(Math.min(60, phrases));
+  });
+});
+
+describe('1.18.9: feedback after 1.18.8', () => {
+  beforeEach(async () => { await setupTestEnv(); resetDictTools(); await new Promise<void>((r) => onDictionaryIndexReady(r)); }, 30_000);
+  afterEach(cleanup);
+
+  it('Jämför ord keeps both words when you come back from a word card', async () => {
+    const [x, y] = getContent().lexicon.filter((e) => e.pos === 'adjective').slice(0, 2);
+    const first = render(<DictToolScreen tool="compare" />);
+    fireEvent.change(screen.getByLabelText('Första ordet'), { target: { value: x!.lemma } });
+    fireEvent.click((await screen.findAllByRole('button', { name: new RegExp(`^${x!.lemma}`) }))[0]!);
+    fireEvent.change(screen.getByLabelText('Andra ordet'), { target: { value: y!.lemma } });
+    fireEvent.click((await screen.findAllByRole('button', { name: new RegExp(`^${y!.lemma}`) }))[0]!);
+    first.unmount();
+    render(<DictToolScreen tool="compare" />);
+    expect(screen.queryByLabelText('Första ordet')).toBeNull();
+    expect(screen.getAllByRole('button', { name: 'Byt' }).length).toBe(2);
+  });
+
+  it('a touch on the tab bar that moves is a swipe, not a tap', async () => {
+    const { TabBar } = await import('./ui/components/TabBar');
+    // jsdom has no PointerEvent: one with pointerType and the mouse's coordinates.
+    if (!('PointerEvent' in window)) {
+      class PE extends MouseEvent { pointerType: string; constructor(t: string, init: PointerEventInit = {}) { super(t, init); this.pointerType = init.pointerType ?? 'mouse'; } }
+      (window as unknown as { PointerEvent: typeof PE }).PointerEvent = PE;
+    }
+    window.location.hash = '#/explore';
+    render(<TabBar current={{ name: 'explore' }} />);
+    const rep = screen.getByRole('link', { name: 'Repetition' });
+    fireEvent.pointerDown(rep, { pointerType: 'touch', button: 0, clientX: 200, clientY: 800 });
+    fireEvent.pointerMove(rep, { pointerType: 'touch', clientX: 120, clientY: 790 });
+    fireEvent.pointerUp(rep, { pointerType: 'touch' });
+    await new Promise((r) => setTimeout(r, 50));
+    expect(window.location.hash).toBe('#/explore');
+    fireEvent.pointerDown(rep, { pointerType: 'touch', button: 0, clientX: 200, clientY: 800 });
+    fireEvent.pointerUp(rep, { pointerType: 'touch' });
+    await new Promise((r) => setTimeout(r, 400));
+    expect(window.location.hash).toBe('#/review');
   });
 });

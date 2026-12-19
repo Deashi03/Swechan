@@ -64,6 +64,20 @@ function SearchBox({ value, onChange, placeholder, label, autoFocus }: { value: 
 
 const open = (entryId: string) => navigate({ name: 'dictionary', entryId });
 
+/**
+ * 1.18.9 (produktägaren: efter ett ordkort i Jämför ord var det andra ordet borta): what each tool holds is kept
+ * while the app is open, so going back from a word card finds the tool as it was.
+ */
+const kept: { inflect: string; gender: string; phrases: string; a: string | null; b: string | null } = { inflect: '', gender: '', phrases: '', a: null, b: null };
+function useKept<K extends 'inflect' | 'gender' | 'phrases'>(k: K): [string, (v: string) => void] {
+  const [v, setV] = useState(kept[k]);
+  return [v, (n: string) => { kept[k] = n; setV(n); }];
+}
+function useKeptEntry(k: 'a' | 'b'): [LexEntry | null, (e: LexEntry | null) => void] {
+  const [v, setV] = useState<LexEntry | null>(() => (kept[k] ? getContent().getLexEntry(kept[k]!) ?? null : null));
+  return [v, (e: LexEntry | null) => { kept[k] = e?.id ?? null; setV(e); }];
+}
+
 function EntryRow({ entry, hit, right }: { entry: LexEntry; hit?: DictionaryHit; right?: React.ReactNode }) {
   return (
     <li>
@@ -80,14 +94,14 @@ function EntryRow({ entry, hit, right }: { entry: LexEntry; hit?: DictionaryHit;
 }
 
 function InflectTool() {
-  const [q, setQ] = useState('');
+  const [q, setQ] = useKept('inflect');
   const hits = useQuickSearch(q, 30);
   const found = hitEntries(hits, (e) => !!e.inflection && e.inflection.kind !== 'none');
   const first = found[0];
   return (
     <>
       <p className="small muted" style={{ margin: 0 }}>Skriv en böjd form, till exempel <em>sprang</em>, <em>husen</em> eller <em>större</em>, så visas grundordet och alla former.</p>
-      <SearchBox value={q} onChange={setQ} placeholder="En form, t.ex. sprang" label="Form att slå upp" autoFocus />
+      <SearchBox value={q} onChange={setQ} placeholder="En form, t.ex. sprang" label="Form att slå upp" autoFocus={!q} />
       {q.trim() && !found.length && !hits.pending && <p className="muted small">Inget ord med böjning hittades.</p>}
       {first && (
         <section className="card tool-result" aria-label={`Böjning av ${first.entry.lemma}`}>
@@ -109,13 +123,13 @@ function InflectTool() {
 }
 
 function GenderTool() {
-  const [q, setQ] = useState('');
+  const [q, setQ] = useKept('gender');
   const hits = useQuickSearch(q, 30);
   const nouns = hitEntries(hits, (e) => e.inflection?.kind === 'noun').slice(0, 8);
   return (
     <>
       <p className="small muted" style={{ margin: 0 }}>Skriv ett substantiv på svenska eller japanska. Du ser om det heter <strong>en</strong> eller <strong>ett</strong>, och hur det böjs.</p>
-      <SearchBox value={q} onChange={setQ} placeholder="Ett substantiv, t.ex. hus eller 猫" label="Substantiv" autoFocus />
+      <SearchBox value={q} onChange={setQ} placeholder="Ett substantiv, t.ex. hus eller 猫" label="Substantiv" autoFocus={!q} />
       {q.trim() && !nouns.length && !hits.pending && <p className="muted small">Inget substantiv hittades.</p>}
       <ul className="stack-sm" style={{ listStyle: 'none', margin: 0, padding: 0 }} aria-label="Genus">
         {nouns.map(({ entry, hit }) => {
@@ -178,8 +192,8 @@ function Picker({ label, value, onPick }: { label: string; value: LexEntry | nul
 
 function CompareTool() {
   const repo = getContent();
-  const [a, setA] = useState<LexEntry | null>(null);
-  const [b, setB] = useState<LexEntry | null>(null);
+  const [a, setA] = useKeptEntry('a');
+  const [b, setB] = useKeptEntry('b');
   // A written comparison that holds a sense of each word, when there is one.
   const cmp = useMemo(() => {
     if (!a || !b) return undefined;
@@ -207,7 +221,7 @@ function CompareTool() {
 const PHRASE_PAGE = 60;
 function PhrasesTool() {
   const repo = getContent();
-  const [q, setQ] = useState('');
+  const [q, setQ] = useKept('phrases');
   const [shown, setShown] = useState(PHRASE_PAGE);
   const all = useMemo(() => repo.lexicon.filter((e) => e.pos === 'phrase').sort((x, y) => x.lemma.localeCompare(y.lemma, 'sv')), [repo]);
   const needle = q.trim().toLowerCase();
@@ -222,6 +236,9 @@ function PhrasesTool() {
     </>
   );
 }
+
+/** For tests: forget what the tools hold. */
+export function resetDictTools(): void { Object.assign(kept, { inflect: '', gender: '', phrases: '', a: null, b: null }); }
 
 export function DictToolScreen({ tool }: { tool: DictTool }) {
   const info = TOOL_INFO[tool];

@@ -1238,3 +1238,9 @@ rt { letter-spacing: -0.03em; }
 .compare-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; align-items: start; }
 .compare-col { display: grid; gap: 6px; min-width: 0; }
 .compare-pick { display: grid; gap: 6px; }
+
+/* 1.18.9 (produktägaren: rubriken Mina listor låg för nära resten): the same air around Mina listor as around Verktyg. */
+.dict-lists { margin-top: var(--sp-3); }
+.dict-lists > .row { min-height: 32px; margin-bottom: var(--sp-1); }
+.review-head { align-items: center; gap: var(--sp-3); }
+.review-head .avatar, .review-head > :last-child { flex: none; }

@@ -23,7 +23,14 @@ function rootOf(id: string): string | undefined {
  * Illustration for a root area, a sub-area (överämne, e.g. R01-A01), a topic
  * group (ämnesgrupp, e.g. R01-A01-T01), a catalog module or a published m.* module.
  */
+/** 1.18.9: artFor is asked for every step of a stig each time it is drawn; the answer never changes. */
+const artCache = new Map<string, { motif: string; hue: number } | null>();
 export function artFor(id: string): { motif: string; hue: number } | null {
+  let a = artCache.get(id);
+  if (a === undefined) { a = artForUncached(id); artCache.set(id, a); }
+  return a;
+}
+function artForUncached(id: string): { motif: string; hue: number } | null {
   const root = rootOf(id);
   const hue = root ? ROOT_HUE[root] : undefined;
   if (hue === undefined) return null;

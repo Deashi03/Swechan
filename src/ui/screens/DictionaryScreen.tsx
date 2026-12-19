@@ -233,6 +233,8 @@ export function DictionaryScreen({ entryId, tab }: { entryId?: string; tab?: 'sa
       {/* 1.18.4: the search is the page. The title shares its row with two small buttons, Sparade ord and
           Välj ord, and the search box below is large and stays at the top while the page scrolls. */}
       <div className="row dict-head">
+        {/* 1.18.9 (produktägaren): Sparade ord has a back button, like the dictionary's other pages. */}
+        {tab === 'saved' && <button type="button" className="icon-btn" onClick={() => goBack({ name: 'dictionary' })} aria-label="Tillbaka till ordboken"><Icon name="back" /></button>}
         <h1 className="grow" style={{ margin: 0 }}>{tab === 'saved' ? 'Sparade ord' : 'Ordbok'}</h1>
         <nav className="row dict-head-tools" role="tablist" aria-label="Ordboken">
           {tab === 'saved'

@@ -239,6 +239,9 @@ export function SystemScreen({ id, initialPath }: { id: SystemId; initialPath?: 
  * page follows the finger sideways and snaps to the next or back; a short flick is enough. Only one page is
  * drawn (1.17.2: never a sideways scroller as tall as a stig), and the transform is only there during the swipe.
  */
+/** 1.18.9: how long (ms) the slid-in picture stays after the new page's second frame. */
+const HOLD_MS = 120;
+
 function UniversityPages({ path, done, paths, page, setPage, newWordsOf, recId, hop }: {
   path: TrackPath; done: Set<string>; paths: ReturnType<TrackPath['universityPaths']>; page: number; setPage: (i: number) => void;
   newWordsOf: (id: string) => number; recId?: string; hop?: ReturnType<typeof useHop>;
@@ -258,7 +261,11 @@ function UniversityPages({ path, done, paths, page, setPage, newWordsOf, recId, 
     const t = window.setTimeout(() => startTransition(() => setPeeksFor(page)), 350);
     return () => clearTimeout(t);
   }, [page]);
-  const unwindow = useRef<(() => void) | null>(null);
+  const unwindow = useRef<((keepPeeks?: boolean) => void) | null>(null);
+  const resetPeeks = () => { if (peeks.current) for (const k of ['transform', 'transition', 'left', 'width'] as const) peeks.current.style[k] = ''; };
+  /** 1.18.9: the neighbour's still picture stays over the new page until that page has been painted. */
+  const holdOff = useRef(0);
+  const endHold = () => { if (!holdOff.current) return; clearTimeout(holdOff.current); holdOff.current = 0; resetPeeks(); setPeeking(false); };
   /**
    * 1.18.2: a moving page is first put in a window the size of the screen. iOS paints a transformed layer as
    * tall as the whole stig (tens of thousands of pixels) blank for a moment, so only the screen-sized window moves.
@@ -274,12 +281,12 @@ function UniversityPages({ path, done, paths, page, setPage, newWordsOf, recId, 
       frame.style.minHeight = `${fr.height}px`;
       Object.assign(w.style, { position: 'fixed', top: '0', bottom: '0', left: `${fr.left}px`, width: `${fr.width}px`, overflow: 'hidden', zIndex: '1' });
       window.addEventListener('scroll', place, { passive: true });
-      unwindow.current = () => {
+      unwindow.current = (keepPeeks = false) => {
         window.removeEventListener('scroll', place);
         for (const k of ['position', 'top', 'bottom', 'left', 'width', 'overflow', 'zIndex', 'transform', 'transition', 'opacity'] as const) w.style[k] = '';
         frame.style.minHeight = '';
         if (box.current) { box.current.style.position = ''; box.current.style.top = ''; }
-        if (peeks.current) for (const k of ['transform', 'transition', 'left', 'width'] as const) peeks.current.style[k] = '';
+        if (!keepPeeks) resetPeeks();
         unwindow.current = null;
       };
     }
@@ -315,11 +322,12 @@ function UniversityPages({ path, done, paths, page, setPage, newWordsOf, recId, 
       landing.current[sec.parentElement!.classList.contains('prev') ? 'prev' : 'next'] = scroll;
     }
   };
-  useEffect(() => () => { clearTimeout(clipOff.current); unwindow.current?.(); }, []);
+  useEffect(() => () => { clearTimeout(clipOff.current); clearTimeout(holdOff.current); unwindow.current?.(); }, []);
   const set = (dx: number, ms = 0) => {
     const w = win.current;
     if (!w) return;
     clearTimeout(clipOff.current);
+    if (holdOff.current) { clearTimeout(holdOff.current); holdOff.current = 0; resetPeeks(); }
     if (dx) openWindow();
     const tr = ms ? `transform ${ms}ms cubic-bezier(0.22, 1, 0.36, 1)` : 'none';
     w.style.transition = tr;
@@ -356,10 +364,14 @@ function UniversityPages({ path, done, paths, page, setPage, newWordsOf, recId, 
         window.scrollTo(0, y);
       }
       requestAnimationFrame(() => {
-        unwindow.current?.();
-        flushSync(() => { setPeeking(false); setPage(to); });
+        // 1.18.9 (produktägaren: efter svepet blixtrar skärmen blå och sedan grön): the new page is built under the
+        // neighbour's still picture, which stays where it slid in until Safari has painted the new stig (its empty
+        // panel came first, then the steps). Then the picture goes, and the same stig lies under it.
+        unwindow.current?.(true);
+        flushSync(() => setPage(to));
         delete document.documentElement.dataset.pageTurn;
         window.dispatchEvent(new Event('scroll'));
+        requestAnimationFrame(() => requestAnimationFrame(() => { holdOff.current = window.setTimeout(endHold, HOLD_MS); }));
       });
     }, 200);
   };
@@ -407,8 +419,9 @@ function UniversityPages({ path, done, paths, page, setPage, newWordsOf, recId, 
       </section>
       </div>
       <div ref={peeks} className={`uni-peeks${peeking ? ' on' : ''}`} aria-hidden inert>
-        {peeksFor === page && page > 0 && <PagePeek path={path} done={done} sp={paths[page - 1]!} side="prev" newWordsOf={newWordsOf} recId={recId} />}
-        {peeksFor === page && page < paths.length - 1 && <PagePeek path={path} done={done} sp={paths[page + 1]!} side="next" newWordsOf={newWordsOf} recId={recId} />}
+        {/* 1.18.9: drawn for the page they were built for, so the one that slid in stays while the new page is painted. */}
+        {peeksFor >= 0 && peeksFor > 0 && <PagePeek path={path} done={done} sp={paths[peeksFor - 1]!} side="prev" newWordsOf={newWordsOf} recId={recId} />}
+        {peeksFor >= 0 && peeksFor < paths.length - 1 && <PagePeek path={path} done={done} sp={paths[peeksFor + 1]!} side="next" newWordsOf={newWordsOf} recId={recId} />}
       </div>
     </div>
   );
