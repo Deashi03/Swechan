@@ -308,6 +308,8 @@ describe('etapp 11: screens', () => {
     }
     render(<PathScreen id="studiesvenska" />);
     await screen.findByRole('heading', { name: 'Grundsvenska' });
-    expect((await screen.findByRole('region', { name: 'Stigen' })).querySelectorAll('.path-step.next')).toHaveLength(1);
+    // The next step is marked once the recommended module has been read, which can be after the stig is drawn.
+    const stig = await screen.findByRole('region', { name: 'Stigen' });
+    await waitFor(() => expect(stig.querySelectorAll('.path-step.next')).toHaveLength(1));
   });
 });
