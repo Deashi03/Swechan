@@ -10,7 +10,7 @@ import { foreWords, isNotYetLearned, loadCoreLemmas, newWordContext } from './co
 import { getContent } from './content/repository';
 import { TrackConfig, TrackOrderFile, TrackPath } from './content/tracks';
 import { getModuleQueue } from './modules/moduleQueue';
-import { pathWindow, type PathWindowInput } from './modules/pathWindow';
+import type { PathStep } from './ui/home/pathStep';
 import { getDb } from './storage/db';
 import { setupTestEnv } from './test/helpers';
 import { PathView } from './ui/home/PathView';
@@ -19,44 +19,6 @@ const repo = getContent();
 const path = new TrackPath(TrackConfig.parse(configJson), TrackOrderFile.parse(orderJson));
 const V = path.modulesOf('vardag');
 const U = path.modulesOf('universitet');
-const base = (over: Partial<PathWindowInput> = {}): PathWindowInput => ({
-  completed: [], current: V[0], currentDays: 2, queue: [], exists: (id) => !!repo.getModule(id), daysOf: () => 2, ...over,
-});
-
-describe('etapp 4: the part of the path on the home screen', () => {
-  it('at the start: the recommended module, then fifteen coming modules taking turns between the systems', () => {
-    const steps = pathWindow(path, base());
-    expect(steps[0]).toMatchObject({ moduleId: V[0], state: 'current', systemId: 'vardag' });
-    const ahead = steps.slice(1);
-    expect(ahead).toHaveLength(15);
-    expect(ahead.every((s) => s.state === 'upcoming')).toBe(true);
-    expect(ahead.slice(0, 4).map((s) => s.moduleId)).toEqual([U[0], V[1], U[1], V[2]]);
-    // the current module needs two more days, every coming module two days
-    expect(ahead.slice(0, 3).map((s) => s.inDays)).toEqual([2, 4, 6]);
-  });
-
-  it('completed modules lie below (at most four, oldest first), and the path continues in the other system', () => {
-    const completed = [V[0], U[0], V[1], U[1], V[2]].map((moduleId, i) => ({ moduleId: moduleId!, completedAt: 1000 + i }));
-    const steps = pathWindow(path, base({ completed: [...completed].reverse(), current: U[2], currentDays: 1 }));
-    expect(steps.slice(0, 4).map((s) => [s.moduleId, s.state])).toEqual([[U[0], 'done'], [V[1], 'done'], [U[1], 'done'], [V[2], 'done']]);
-    expect(steps[4]).toMatchObject({ moduleId: U[2], state: 'current' });
-    expect(steps[5]).toMatchObject({ moduleId: V[3], state: 'upcoming', inDays: 1 });
-    expect(steps.length).toBe(4 + 1 + 15);
-  });
-
-  it('the learner\'s own queue comes first among the coming modules', () => {
-    const steps = pathWindow(path, base({ queue: [V[40]!, V[0]!] }));
-    expect(steps[1]!.moduleId).toBe(V[40]);
-    // the current module is not repeated, and after the queued Vardagssvenska module comes Universitetsord
-    expect(steps.filter((s) => s.moduleId === V[0])).toHaveLength(1);
-    expect(steps[2]!.moduleId).toBe(U[0]);
-  });
-
-  it('with nothing recommended (all done) only the completed modules are shown', () => {
-    const steps = pathWindow(path, base({ current: undefined, completed: [{ moduleId: V[0]!, completedAt: 1 }] }));
-    expect(steps.map((s) => s.state)).toEqual(['done']);
-  });
-});
 
 describe('etapp 4: words not learned yet', () => {
   beforeEach(async () => { await setupTestEnv(); });
@@ -95,17 +57,21 @@ describe('etapp 4: the path view', () => {
   beforeEach(async () => { await setupTestEnv(); });
 
   it('lists every step as a button with its state, and a coming module opens its menu', async () => {
-    const steps = pathWindow(path, base({ completed: [{ moduleId: V[0]!, completedAt: 1 }], current: U[0], after: 3 }));
+    const steps: PathStep[] = [
+      { moduleId: V[0]!, state: 'done', systemId: 'vardag' },
+      { moduleId: V[1]!, state: 'current', systemId: 'vardag' },
+      { moduleId: V[2]!, state: 'upcoming', systemId: 'vardag', inDays: 2 },
+    ];
     render(<PathView path={path} steps={steps} newWordsOf={() => 10} />);
     const list = screen.getByRole('region', { name: 'Stigen' });
     expect(list).toBeTruthy();
     const title = (id: string) => repo.getModule(id)!.titleSv;
     expect(screen.getByRole('button', { name: new RegExp(`^${title(V[0]!)}, Vardagssvenska, klar$`) })).toBeTruthy();
-    const cur = screen.getByRole('button', { name: new RegExp(`^${title(U[0]!)}, Universitetsord, rekommenderad i dag$`) });
+    const cur = screen.getByRole('button', { name: new RegExp(`^${title(V[1]!)}, Vardagssvenska, rekommenderad i dag$`) });
     expect(cur.getAttribute('aria-current')).toBe('step');
-    const next = screen.getByRole('button', { name: new RegExp(`^${title(V[1]!)}, Vardagssvenska, om 2 dagar$`) });
+    const next = screen.getByRole('button', { name: new RegExp(`^${title(V[2]!)}, Vardagssvenska, om 2 dagar$`) });
     fireEvent.click(next);
-    const dialog = await screen.findByRole('dialog', { name: title(V[1]!) });
+    const dialog = await screen.findByRole('dialog', { name: title(V[2]!) });
     // 1.16 (etapp 4): the module menu (förslag 1A) replaces the sheet.
     expect(dialog.textContent).toContain('10 nya ord');
     expect(dialog.textContent).toContain('Om 2 dagar');
@@ -113,6 +79,6 @@ describe('etapp 4: the path view', () => {
     expect(screen.getByRole('button', { name: 'Gör den här nu' })).toBeTruthy();
     expect(screen.getByRole('button', { name: 'Mer om modulen' })).toBeTruthy();
     fireEvent.click(screen.getByRole('button', { name: 'Lägg i Min kö' }));
-    await waitFor(async () => expect(await getModuleQueue()).toEqual([V[1]]));
+    await waitFor(async () => expect(await getModuleQueue()).toEqual([V[2]]));
   });
 });

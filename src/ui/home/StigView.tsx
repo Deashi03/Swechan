@@ -9,7 +9,7 @@ import { useMemo } from 'react';
 import { getContent } from '../../content/repository';
 import { chapterTitleSv } from '../../content/chapters';
 import type { TrackPath } from '../../content/tracks';
-import type { PathStep } from '../../modules/pathWindow';
+import type { PathStep } from './pathStep';
 import type { AvatarName } from '../avatar/moments';
 import { PathView } from './PathView';
 
@@ -29,15 +29,14 @@ export function withChapterTest(step: PathStep, path: TrackPath, done: ReadonlyS
   return [step, { moduleId: `prov:${c.id}`, state: 'upcoming', systemId: step.systemId, test: { chapterId: c.id, titleSv: chapterTitleSv(path.chapters.titleOf(c), c), open } }];
 }
 
-export function StigView({ path, ids, done, tone, title, newWordsOf, hop, currentId, urara, compact, page, alignBelow, autoScroll, pager, shown, above }: {
+export function StigView({ path, ids, done, tone, title, newWordsOf, hop, currentId, urara, page, pager, shown, above }: {
   path: TrackPath; ids: readonly string[]; done: ReadonlySet<string>; tone: string; title?: string; newWordsOf: (id: string) => number;
   hop?: { from: string; onStart?: () => void; onLand?: () => void };
   /** 1.17: today's recommended module; drawn as "Rekommenderad i dag" when it is on this stig. */
   currentId?: string;
   urara?: { name: AvatarName; play: boolean; label: string };
-  compact?: boolean;
   /** 1.17.1: see PathView. */
-  page?: boolean; alignBelow?: number; autoScroll?: boolean;
+  page?: boolean;
   /** 1.18.10: see PathView. `above` lies above the stig, inside its scroller. */
   pager?: boolean; shown?: boolean; above?: React.ReactNode;
 }) {
@@ -52,5 +51,5 @@ export function StigView({ path, ids, done, tone, title, newWordsOf, hop, curren
     return { moduleId: id, state: 'upcoming' as const, systemId, ...(i === nextIndex && !allDone ? { next: true as const } : {}) };
   }).flatMap((step) => withChapterTest(step, path, done)), [mods, done, nextIndex, allDone, path, currentId]);
   if (!mods.length) return null;
-  return <PathView path={path} steps={steps} newWordsOf={newWordsOf} plain tone={tone} title={title} hop={hop} urara={urara} compact={compact} page={page} alignBelow={alignBelow} autoScroll={autoScroll} pager={pager} shown={shown} above={above} />;
+  return <PathView path={path} steps={steps} newWordsOf={newWordsOf} tone={tone} title={title} hop={hop} urara={urara} page={page} pager={pager} shown={shown} above={above} />;
 }

@@ -43,15 +43,15 @@ describe('Kurser (catalog navigation)', () => {
     expect(items.length).toBe(5);
     expect(screen.getAllByText('Planerad').length).toBeGreaterThanOrEqual(4);
     expect(screen.getByText('Vandringsutrustning')).toBeInTheDocument();
-    expect(screen.queryByRole('button', { name: /Starta/ })).toBeNull();
+    expect(screen.queryByRole('button', { name: /Starta|Börja/ })).toBeNull();
   });
 
   it('a planned module has an information view without a start button', async () => {
     wrap(<CatalogModuleView id="SWC-KUL-06-01-01" />);
     expect(await screen.findByText('Vandringsutrustning')).toBeInTheDocument();
     expect(screen.getByText(/inte färdig än/)).toBeInTheDocument();
-    expect(screen.queryByRole('button', { name: /Starta/ })).toBeNull();
-    expect(screen.queryByRole('link', { name: /Starta/ })).toBeNull();
+    expect(screen.queryByRole('button', { name: /Starta|Börja/ })).toBeNull();
+    expect(screen.queryByRole('link', { name: /Starta|Börja/ })).toBeNull();
   });
 
   it('search results are typed and paginated (max 8 per page)', async () => {

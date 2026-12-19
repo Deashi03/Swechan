@@ -3,9 +3,9 @@
 ## Vad du läser
 - **Alltid:** `PROJECT_STATUS.md`. Den beskriver nuläget, nästa steg, öppna osäkerheter och regler att komma ihåg.
 - **Vid ändringar i kod, datamodell eller lagring:** `ARCHITECTURE.md`.
-- **Vid nytt innehåll (moduler, ord, bilder):** `CONTENT_GUIDELINES.md`.
+- **Vid nytt innehåll (moduler, ord, bilder):** `CONTENT_GUIDELINES.md`, och före integration av ämnesgrupper `docs/PRODUCTION_NOTES.md`.
 - **Under kvalitetsarbetet:** `docs/QUALITY_PLAN.md`. Ta nästa obockade etapp. Ingen ny modulproduktion förrän planen säger det.
-- **Ändringslogg:** en fil per release eller etapp i `changelog/` (läs bara den du behöver). `CHANGELOG.md` är ett arkiv: läs aldrig hela filen.
+- **Ändringslogg:** en fil per release eller etapp i `changelog/` (läs bara den du behöver), en rad per version i `docs/VERSION_HISTORY.md`. Varje sammanslagen uppdatering får ett eget versionsnummer (1.19.1 …); skriv aldrig *Osläppt*. `CHANGELOG.md` är ett arkiv: läs aldrig hela filen.
 - **Agenter som skriver moduler och bilder:** läs bara `docs/PRODUCTION_BRIEF.md` och filerna för din egen ämnesgrupp.
 
 ## Regler
@@ -25,7 +25,8 @@
 4. Ändrar du lagrade användardata:
    - lägg till en ny `db.version(n)` med `upgrade()`
    - uppdatera `migrateBackup` och `DATA_MODEL.md`
-5. Uppdatera `PROJECT_STATUS.md` och skriv en ny fil i `changelog/` (se `changelog/README.md`) efter varje betydelsefull etapp.
+5. Uppdatera `PROJECT_STATUS.md`, lägg en rad överst i `docs/VERSION_HISTORY.md` och skriv en ny fil i `changelog/` (se `changelog/README.md`) efter varje betydelsefull etapp.
+   - Texter i gränssnittet följer ordlistan i `CONTENT_GUIDELINES.md` (*Ordlista för gränssnittet*).
 6. Användargränssnittet är på svenska. Japanska texter med kanji ska alltid ha furigana via `{漢字|かんじ}`-markering och renderas med `<Ja>`.
 7. Katalogen `planning/catalog/swechan-catalog.v2.json` har 407 kategorier och 2 109 **planerade** moduler (version 2 från 2026-12-12: Studiesvenska, R08-A07, med 28 tiomoduler; etapp 6 lade till sex ämnesgrupper T07 för Grundkursens tiomoduler; etapp 7 Kompissvenska, R02-A07, och Småord & sambandsord, R02-A08, med 65 tiomoduler och 21 ämnesgrupper T07/T08 för Vardag 1; etapp 10 lade till 15 ämnesgrupper T07/T08 för Fortsättningens, Fördjupningens och Vardag 2–4:s tiomoduler; etapp 11c gjorde Studiesvenska till Grundsvenska med 56 femordsmoduler och delade dess fyra ämnesgrupper i åtta, T01–T08). Använd den verkliga filen, och syntetisk data bara i isolerade tester.
    - Planerade katalogposter hålls skilda från färdiga `Module`-lektioner.

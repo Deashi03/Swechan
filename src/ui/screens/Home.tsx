@@ -1,14 +1,9 @@
 /**
- * Home ("Hem") – Fjord layout (0.3):
- *   header (Urara + greeting) → "Dagens pass" hero card with both parts and ONE primary action →
- *   tomorrow's forecast → week (the streak) → "Dagens svenska ord".
- * 1.5: either part completes the day (Q3); the forecast for tomorrow (Q2); a backup reminder every 60 days
- * (Q5); the version badge and the reset notice moved to Inställningar, the streak is shown once, no emoji (U4, U10).
- * 11c: the path is Vardagssvenska only, straight; the blue Universitetssvenska card opens the university paths.
- * 1.17 (del 2, punkt 9 och 10): the home screen is the day's routine in one place – Urara's face (a button that
- * opens her menu), today's review and today's module as two cards with one "Börja" each, and after every pass
- * the learner comes back here with the next step on top. The stigar moved to Kurser; the gear and the chapter
- * pill are in Urara's menu.
+ * Home ("Hem"): the day's routine in one place.
+ *   header (Urara's face, a button to her page, and the greeting) → the week with the streak → the day's card
+ *   with its two equal parts, today's module and today's review, each with its own "Börja" → "Dagens ord".
+ * Either part completes the day (1.5, Q3). After every pass the learner comes back here. The stigar are under
+ * Kurser (1.17); settings, lists, statistics and trophies are on Urara's page.
  */
 import { useLiveQuery } from 'dexie-react-hooks';
 import { activeVacation, getVacation, isAway } from '../../daily/vacation';
@@ -42,7 +37,7 @@ import { fx } from '../../feedback/fx';
 import { getSpeech } from '../../audio/speech';
 import { useSettings } from '../app/hooks';
 
-const MARK_SV = { completed: 'klar', frozen: 'skyddad av freeze', missed: 'missad', today: 'idag, inte klar än', 'today-done': 'idag, klar', future: 'kommande', 'before-start': 'före start' } as const;
+const MARK_SV = { completed: 'klar', frozen: 'skyddad av freeze', missed: 'missad', today: 'i dag, inte klar än', 'today-done': 'i dag, klar', future: 'kommande', 'before-start': 'före start' } as const;
 const DATE_FMT = new Intl.DateTimeFormat('sv-SE', { weekday: 'long', day: 'numeric', month: 'long' });
 
 const HOME_LABEL: Partial<Record<HomeMoment['name'], string>> = {
@@ -157,7 +152,7 @@ export function Home() {
     : rec ? {
       key: 'module', kicker: 'Dagens modul', title: rec.titleSv, art: rec.id,
       state: partDone || waiting ? 'done' : 'open', route: partDone || waiting ? null : moduleRoute,
-      sub: partDone || waiting ? `Dagens ord är klara${waiting ? ' · nästa del i morgon' : ''}` : `${recPlace?.systemTitle ? `${recPlace.systemTitle} · ` : ''}${newWordsOf(rec.id)} nya ord${partLabel ? ` · del ${partLabel.part} av ${partLabel.parts}` : ''}`,
+      sub: partDone || waiting ? `Dagens ord är klara${waiting ? ' · nästa del i morgon' : ''}` : `${recPlace?.systemTitle ? `${recPlace.systemTitle} · ` : ''}${newWordsOf(rec.id) > 0 ? `${newWordsOf(rec.id)} nya ord` : 'Orden kan du redan'}${partLabel ? ` · del ${partLabel.part} av ${partLabel.parts}` : ''}`,
       go: recProgress ? 'Fortsätt' : 'Börja',
     } : null;
   const reviewPart: Part = {

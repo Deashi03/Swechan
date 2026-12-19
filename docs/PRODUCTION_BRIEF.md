@@ -1,6 +1,6 @@
 # Produktionsinstruktion: moduler och ordbilder
 
-För agenter som skriver en ämnesgrupp (sju moduler). Läs bara den här filen, exemplet och din grupps filer.
+För agenter som skriver en ämnesgrupp (sju moduler). Läs bara den här filen, exemplet och din grupps filer. (Integratören läser också `docs/PRODUCTION_NOTES.md`: lärdomar från tidigare omgångar.)
 
 Varje ny modul har `"standard": 2` och ska uppfylla kvalitetskontraktet (`quality/contract.json`, K1–K10 och TEXT). `tools/production/check.sh` stoppar modulen annars. Det som en grind kontrollerar står här bara med en rad.
 

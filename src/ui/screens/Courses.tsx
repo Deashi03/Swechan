@@ -1,10 +1,14 @@
 /**
- * 1.11 (etapp 8): the two systems under Kurser (docs/TRACKS_PLAN.md, skiss 10). Kurser shows one card per system
- * with the course the learner is in; a system shows its courses (a trophy for each finished one) and its tracks
- * with the next module, and Universitetsord also the inriktning. A track lists its modules in the order they
- * come, a page at a time. Every screen keeps to at most eight choices.
+ * Kurser: the three stigar (Vardagssvenska, Grundsvenska, Universitet) and the screens under them.
+ * - SystemsOverview: the three stig buttons on the Kurser tab, with the chosen stig drawn below as part of the page.
+ * - UniversityPages: STEM, Humaniora and Samhälle as pages of a sideways scroll-snap pager (1.18.10), each with its
+ *   own stig; FocusSheet chooses which of them is in focus.
+ * - SystemScreen, CourseScreen, TrackScreen and PathScreen: a system, a course, a track or a study path as a stig.
+ * A stig is drawn by StigView/PathView. History: 1.11 (etapp 8) introduced the two systems, 1.16 the drawn stigar.
  */
 import { PageSkeleton } from '../components/Skeleton';
+import { reduced } from '../../feedback/fx';
+import { fmt } from '../../lib/format';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useEffect, useLayoutEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
 import { useTabActive } from '../app/tabActive';
@@ -26,14 +30,13 @@ import { homeStigar } from '../home/stigar';
 import { recommendedModule } from '../../modules/moduleService';
 import { showStigarNext } from './Explore';
 
-const fmt = (n: number) => n.toLocaleString('sv-SE');
 
 function useDone(): Set<string> | undefined {
   return useLiveQuery(async () => new Set((await getDb().moduleProgress.where('status').equals('completed').toArray()).map((p) => p.moduleId)), []);
 }
 
 /** The senses the learner has cards for (learned words). */
-export function useLearned(): Set<string> | undefined {
+function useLearned(): Set<string> | undefined {
   return useLiveQuery(async () => new Set((await getDb().cards.orderBy('senseId').uniqueKeys()) as string[]), []);
 }
 
@@ -225,11 +228,6 @@ export function SystemScreen({ id, initialPath }: { id: SystemId; initialPath?: 
 }
 
 /**
- * 1.18.1 (produktägaren 18 december: "swipa mellan som en iPhone"): STEM, Humaniora and Samhälle as pages. The
- * page follows the finger sideways and snaps to the next or back; a short flick is enough. Only one page is
- * drawn (1.17.2: never a sideways scroller as tall as a stig), and the transform is only there during the swipe.
- */
-/**
  * 1.18.11 (produktägaren: rubriken ändras en halv sekund efter svepet): the page the pager is over right now, while
  * the finger moves – the name and the dots follow it at once, the way the dots of the iPhone's home screen do. Kept
  * outside React state, so a swipe renders only the dots, never the stigar.
@@ -245,10 +243,10 @@ function UniDots({ paths, page, focus, setPage }: { paths: ReturnType<TrackPath[
   const id = paths[at]?.id;
   return (
     <div className={`uni-dots tone-${id}`}>
-      <strong className="uni-dots-name" aria-live="polite">{paths[at]?.titleSv}{focus === id && <span className="uni-dot-star" aria-label=", i fokus"> ★</span>}</strong>
+      <strong className="uni-dots-name" aria-live="polite">{paths[at]?.titleSv}{focus === id && <span className="uni-dot-star" aria-hidden> ★</span>}</strong>
       <span role="tablist" aria-label="Universitetets stigar" className="uni-dots-row">
         {paths.map((sp, i) => (
-          <button key={sp.id} type="button" role="tab" id={`uni-tab-${sp.id}`} aria-selected={i === at} aria-controls="uni-page" aria-label={sp.titleSv} className={`uni-dot tone-${sp.id}${i === at ? ' on' : ''}`} onClick={() => setPage(i)}>
+          <button key={sp.id} type="button" role="tab" id={`uni-tab-${sp.id}`} aria-selected={i === at} aria-controls="uni-page" aria-label={focus === sp.id ? `${sp.titleSv}, i fokus` : sp.titleSv} className={`uni-dot tone-${sp.id}${i === at ? ' on' : ''}`} onClick={() => setPage(i)}>
             <span className="uni-dot-mark" aria-hidden />
           </button>
         ))}
@@ -311,7 +309,7 @@ function UniversityPages({ path, done, paths, page, setPage, newWordsOf, recId, 
     if (!el || !el.clientWidth) return;
     const left = page * el.clientWidth;
     if (Math.abs(el.scrollLeft - left) < 2) { placed.current = true; return; }
-    el.scrollTo({ left, behavior: placed.current && !reducedMotion() ? 'smooth' : 'auto' });
+    el.scrollTo({ left, behavior: placed.current && !reduced() ? 'smooth' : 'auto' });
     placed.current = true;
   }, [page, height, active]);
   return (
@@ -322,7 +320,7 @@ function UniversityPages({ path, done, paths, page, setPage, newWordsOf, recId, 
         const ids = mods.filter((m) => repo.getModule(m));
         const on = i === page;
         return (
-          <section key={sp.id} className={`uni-page tone-${sp.id}${on ? ' on' : ''}`} role="tabpanel" id={on ? 'uni-page' : undefined} aria-labelledby={`uni-tab-${sp.id}`} aria-hidden={on ? undefined : true}>
+          <section key={sp.id} className={`uni-page tone-${sp.id}${on ? ' on' : ''}`} role="tabpanel" id={on ? 'uni-page' : undefined} aria-labelledby={`uni-tab-${sp.id}`} aria-hidden={on ? undefined : true} inert={!on}>
             <StigView path={path} ids={ids} done={done} tone={sp.id} title={sp.titleSv} newWordsOf={newWordsOf} currentId={recId} hop={on ? hop : undefined} pager shown={on}
               above={(
                 <div className="stack-xs uni-page-head">
@@ -397,7 +395,6 @@ function UniversityRedirect({ initialPath }: { initialPath?: string }) {
   return <PageSkeleton />;
 }
 
-const reducedMotion = () => document.documentElement.classList.contains('reduce-motion') || (!document.documentElement.classList.contains('full-motion') && !!window.matchMedia?.('(prefers-reduced-motion: reduce)').matches);
 
 /** A track of Vardagssvenska as a drawn stig (1.16: until 1.15 a list, six modules at a time). */
 export function TrackScreen({ system, track }: { system: SystemId; track: string }) {
@@ -410,8 +407,8 @@ export function TrackScreen({ system, track }: { system: SystemId; track: string
 }
 
 /**
- * Etapp 11: a path of Universitetssvenska. 1.16 (etapp 3): Grundsvenska is a drawn stig of its own; STEM, Humaniora
- * and Samhälle open the university view on their page, and a stig inside them (`section`) is drawn whole.
+ * A study path. Grundsvenska is a drawn stig of its own; STEM, Humaniora and Samhälle open the university view
+ * on their page. `section` is kept for old links to a stig inside them (removed in 1.17.2).
  */
 export function PathScreen({ id, section }: { id: string; section?: string }) {
   const path = useTrackPath();

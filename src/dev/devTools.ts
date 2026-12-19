@@ -3,7 +3,9 @@
  * They make progress-gated systems testable without waiting days:
  * version reset, time travel, unlocking, and shortcuts.
  */
-import { APP_VERSION, devConfig } from '../config/appConfig';
+import { APP_VERSION, devConfig, streakConfig } from '../config/appConfig';
+import { initialStreak, recordCompletion } from '../streak/streak';
+import { devToolsOn } from './devSwitch';
 import { getContent } from '../content/repository';
 import { dimensionsForWord } from '../learning/learnPlan';
 import { addDays, toStudyDate } from '../lib/date';
@@ -13,7 +15,7 @@ import { isDue } from '../repetition/selection';
 import { hasInflectionExercise } from '../learning/exercises/generate';
 import type { ExerciseResult } from '../learning/exercises/types';
 import { getSettings } from '../storage/settings';
-import type { Rating, ReviewCardRecord } from '../storage/types';
+import type { Rating, ReviewCardRecord, StreakState } from '../storage/types';
 import { now, setClockOffsetDays, todayStudyDate } from '../lib/clock';
 import { addWordsToReview, reviewedCard } from '../repetition/reviewService';
 import { getDb, getMeta, setMeta, USER_TABLES } from '../storage/db';
@@ -26,10 +28,10 @@ const DEFAULT_DEV: DevState = { clockOffsetDays: 0, unlockAllSteps: false, answe
 let devState: DevState = { ...DEFAULT_DEV };
 
 export const getDevState = () => devState;
-export const isUnlockAll = () => devConfig.toolsEnabled && devState.unlockAllSteps;
+export const isUnlockAll = () => devToolsOn() && devState.unlockAllSteps;
 
 export async function loadDevState(): Promise<DevState> {
-  devState = devConfig.toolsEnabled ? { ...DEFAULT_DEV, ...((await getMeta<DevState>('dev')) ?? {}) } : { ...DEFAULT_DEV };
+  devState = devToolsOn() ? { ...DEFAULT_DEV, ...((await getMeta<DevState>('dev')) ?? {}) } : { ...DEFAULT_DEV };
   setClockOffsetDays(devState.clockOffsetDays);
   return devState;
 }
@@ -41,13 +43,14 @@ export async function updateDevState(patch: Partial<DevState>): Promise<DevState
   return devState;
 }
 
-/** Wipe all learning progress (keeps settings and onboarding). A restore point is saved first. */
+/** Wipe all learning progress. Settings, onboarding and what the learner has written herself are kept (1.19: her
+ *  word lists and word notes too). A restore point is saved first. */
 export async function resetAllProgress(reason: string): Promise<void> {
   const db = getDb();
   const backup = await exportBackup(now());
-  const keep = await db.meta.where('key').anyOf(['settings', 'onboarded', 'pronunciations', 'acceptedAnswers']).toArray();
+  const keep = await db.meta.where('key').anyOf(['settings', 'onboarded', 'pronunciations', 'acceptedAnswers', 'wordNotes']).toArray();
   await db.transaction('rw', USER_TABLES.map((t) => db.table(t)), async () => {
-    for (const t of USER_TABLES) await db.table(t).clear();
+    for (const t of USER_TABLES) if (t !== 'wordLists') await db.table(t).clear();
     await db.meta.bulkPut(keep);
     await db.meta.put({ key: 'restorePoint', value: { createdAt: Date.now(), data: backup.data } });
     await db.meta.put({ key: 'appVersion', value: APP_VERSION });
@@ -133,10 +136,11 @@ export async function completeTodaysReviewInstantly(): Promise<void> {
 /**
  * 1.3.1: "Simulera studier" – fills the review pool with a realistic history so that the repetition
  * engine can be tested right away: over the last `days` simulated days a module is learned every
- * `moduleEvery` days (in recommended order, marked as completed) and the due cards are reviewed each
+ * `moduleEvery` days (the module the app would recommend that day, marked as completed) and the due cards are reviewed each
  * day with answers that are right with probability `accuracy` (writing a little less often). The answers
  * go through the app's own rules (`reviewedCard`) and are logged like real reviews, so cards end up with
- * different skills, intervals and problem words, and today's review has due words. Streak and daily
+ * different skills, intervals and problem words, and today's review has due words. 1.19: the simulated days are
+ * written to the streak when no real study day has been counted yet (a real streak is never replaced). Daily
  * sessions of past days are not touched.
  */
 export async function simulateStudyHistory(opts: { days?: number; moduleEvery?: number; accuracy?: number; seed?: number } = {}): Promise<{ modules: number; cards: number; reviews: number; dueToday: number }> {
@@ -148,7 +152,9 @@ export async function simulateStudyHistory(opts: { days?: number; moduleEvery?: 
   const db = getDb();
   const { timeZone, dailyReviewCount } = await getSettings();
   const done = new Set((await db.moduleProgress.toArray()).map((p) => p.moduleId));
-  const queue = [...repo.modules].sort((a, b) => a.recommendedOrder - b.recommendedOrder).filter((m) => !done.has(m.id));
+  const fallback = [...repo.modules].sort((a, b) => a.recommendedOrder - b.recommendedOrder).filter((m) => !done.has(m.id));
+  const { recommendedModule } = await import('../modules/moduleService');
+  const studied: string[] = [];
   const inflects = (senseId: string) => { const ref = repo.getLex(senseId); return !!ref && hasInflectionExercise(ref.entry); };
   let modules = 0;
   let reviews = 0;
@@ -173,8 +179,12 @@ export async function simulateStudyHistory(opts: { days?: number; moduleEvery?: 
       });
       reviews++;
     }
-    if ((days - d) % moduleEvery === 0 && queue.length) {
-      const m = queue.shift()!;
+    if (due.length) studied.push(today);
+    // 1.19: the module the app itself would recommend (the stigar taking turns), not the old flat order.
+    const m = (days - d) % moduleEvery === 0 ? (await recommendedModule()) ?? fallback.find((x) => !done.has(x.id)) : undefined;
+    if (m && !done.has(m.id)) {
+      done.add(m.id);
+      if (!due.length) studied.push(today);
       const words = m.words.filter((w) => dimensionsForWord(w, repo).length).map((w) => {
         const u = rng();
         return { senseId: w.senseId, track: w.active ? 'active' as const : 'passive' as const, rating: (u < 0.7 ? 'good' : u < 0.9 ? 'hard' : 'again') as Rating };
@@ -186,6 +196,14 @@ export async function simulateStudyHistory(opts: { days?: number; moduleEvery?: 
       });
       modules++;
     }
+  }
+  const stored = await getMeta<StreakState>('streak');
+  if (studied.length && !stored?.totalCompletedDays) {
+    let streak = initialStreak(studied[0]!, streakConfig);
+    for (const date of studied) streak = recordCompletion(streak, date, streakConfig).state;
+    await setMeta('streak', streak);
+    const install = await getMeta<string>('installDate');
+    if (!install || install > studied[0]!) await setMeta('installDate', studied[0]!);
   }
   await recreateTodaysReview();
   const realToday = await todayStudyDate();

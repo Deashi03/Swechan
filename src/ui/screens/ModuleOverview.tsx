@@ -137,8 +137,8 @@ export function ModuleOverview({ id }: { id: string }) {
             ) : status === 'completed' ? (
               <span className="chip done">Klar</span>
             ) : (
-              <button className="btn small" disabled={!unlocked || (s.id === 'learn' && waiting)} onClick={() => navigate({ name: s.id, id })} aria-label={`${status === 'in_progress' ? 'Fortsätt' : 'Starta'}: ${s.sv}`}>
-                {status === 'in_progress' ? 'Fortsätt' : 'Starta'}
+              <button className="btn small" disabled={!unlocked || (s.id === 'learn' && waiting)} onClick={() => navigate({ name: s.id, id })} aria-label={`${status === 'in_progress' ? 'Fortsätt' : 'Börja'}: ${s.sv}`}>
+                {status === 'in_progress' ? 'Fortsätt' : 'Börja'}
               </button>
             )}
           </div>

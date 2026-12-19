@@ -119,7 +119,7 @@ export function ModuleMenu({ target, path, newWords, tone, onClose }: { target: 
         <div className="menu-chips">
           {stateChip && <span className={`chip ${target.state === 'done' ? 'ok' : ''}`}>{stateChip}</span>}
           <span className="chip">Nivå {m.level}</span>
-          <span className="chip">{target.state === 'done' ? `${m.words.length} ord` : `${newWords} nya ord`}</span>
+          <span className="chip">{target.state === 'done' ? `${m.words.length} ord` : newWords > 0 ? `${newWords} nya ord` : 'Orden kan du redan'}</span>
           {mixed && <span className="chip">Blandmodul</span>}
         </div>
         {pictures.length > 0 && (
@@ -140,7 +140,7 @@ export function ModuleMenu({ target, path, newWords, tone, onClose }: { target: 
               ? <button className="btn block" disabled><Icon name="lock" size={16} /> Låst tills kraven är nådda</button>
               : waiting
                 ? <button className="btn block" disabled>Nästa del kommer i morgon</button>
-                : <button className="btn block" onClick={() => go(nextStep)}>{started ? 'Fortsätt' : target.state === 'current' ? 'Starta' : 'Gör den här nu'}</button>}
+                : <button className="btn block" onClick={() => go(nextStep)}>{started ? 'Fortsätt' : target.state === 'current' ? 'Börja' : 'Gör den här nu'}</button>}
           {target.state === 'upcoming' && (
             <button className="btn secondary block" disabled={!!queued || locked} onClick={async () => { await addToModuleQueue(m.id); toast('Modulen ligger i Min kö'); onClose(); }}>
               {queued ? 'Ligger i Min kö' : 'Lägg i Min kö'}

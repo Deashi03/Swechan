@@ -3,7 +3,7 @@
  *
  * A "study date" is a calendar date string `YYYY-MM-DD` in the user's study
  * time zone (device local time by default, or a fixed IANA zone from
- * settings). 1.0: the study day starts at `sessionConfig.dayStartHour` (04:00)
+ * settings). 1.0: the study day starts at `sessionConfig.dayStartHour` (03:00 since 1.18; 04:00 before)
  * local time, so 01:30 on 3 March belongs to the study date 2 March. All day arithmetic is done on these strings via UTC-noon
  * anchors, so daylight-saving transitions can never make a day 23 or 25 hours
  * long or skip/duplicate a date.
@@ -12,11 +12,7 @@ import { sessionConfig } from '../config/appConfig';
 
 export type StudyDate = string; // YYYY-MM-DD
 
-const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 
-export function isStudyDate(value: string): value is StudyDate {
-  return DATE_RE.test(value);
-}
 
 const formats = new Map<string, Intl.DateTimeFormat>();
 function formatFor(timeZone?: string | null): Intl.DateTimeFormat {
@@ -32,7 +28,7 @@ function formatFor(timeZone?: string | null): Intl.DateTimeFormat {
 /**
  * The study date of `instant` in `timeZone` (undefined/null = device local zone). Before
  * `dayStartHour` local time the instant still belongs to the previous date. The local hour is read
- * from the calendar, so the boundary stays at 04:00 also on the nights the clocks change.
+ * from the calendar, so the boundary stays at the day start hour also on the nights the clocks change.
  */
 export function toStudyDate(instant: Date, timeZone?: string | null, dayStartHour: number = sessionConfig.dayStartHour): StudyDate {
   const parts = formatFor(timeZone).formatToParts(instant);

@@ -24,6 +24,9 @@ import type { PlacementResult } from '../../storage/types';
 import { useSettings } from '../app/hooks';
 import { goBack, href, navigate } from '../app/router';
 import { toast } from '../components/Toast';
+import { askConfirm } from '../components/Confirm';
+import { DEV_SWITCH_TAPS, devToolsOn, setDevToolsOn } from '../../dev/devSwitch';
+import { loadDevState } from '../../dev/devTools';
 import { Icon } from '../components/Icon';
 import { DevToolsPanel } from './DevTools';
 import { measureReport, resetMeasure } from '../../dev/measure';
@@ -56,6 +59,8 @@ function OfflineDownload() {
 
 function SoundSettings() {
   const s = useSettings();
+  const [voice, setVoice] = useState<string | null | undefined>(undefined);
+  useEffect(() => { void getSpeech().isAvailable().then((ok) => setVoice(ok ? getSpeech().voiceName : null)); }, []);
   const says = usePronunciationMap();
   useEffect(() => { void loadPronunciations(); }, []);
   const words = Object.entries(says);
@@ -64,6 +69,11 @@ function SoundSettings() {
       <h2>Ljud och övningar</h2>
       <SettingSwitch label="Ljudeffekter" hint="Rätt, fel, svit och avslutning. Skapas i appen, inga ljudfiler." checked={s.sound} onChange={(v) => updateSettings({ sound: v })} />
       <SettingSlider label={<>Ljudfördröjning: {s.audioLag} ms</>} hint="Om ljudet kommer efter animationen (till exempel med Bluetooth-hörlurar) väntar animationerna så här mycket extra." min={0} max={300} step={20} value={s.audioLag} onChange={(v) => updateSettings({ audioLag: v })} ariaLabel="Ljudfördröjning" />
+      <div className="row between">
+        <span>Uppläsning (svensk röst)<br /><span className="xsmall muted">{voice === undefined ? 'Kontrollerar…' : voice ? `Röst: ${voice}` : 'Ingen svensk röst hittades på enheten'}</span></span>
+        {voice && <button className="btn secondary small" onClick={() => getSpeech().speak('Hej! Välkommen till Swechan.', { rate: s.ttsRate })}>Testa</button>}
+      </div>
+      <SettingSlider label={<>Taltempo: {Math.round(s.ttsRate * 100)} %</>} min={0.6} max={1.2} step={0.1} value={s.ttsRate} onChange={(v) => updateSettings({ ttsRate: v })} ariaLabel="Taltempo" />
       <SettingSwitch label="Instruktion på japanska" hint="En rad på japanska under uppgiften i övningarna." checked={s.jaInstruction} onChange={(v) => updateSettings({ jaInstruction: v })} />
       <div className="stack-sm">
         <span>Egna uttal<br /><span className="xsmall muted">Rätta ett ord med ”Fel uttal?” vid ordet. Rättningen gäller överallt där ordet läses upp och följer med i säkerhetskopian.</span></span>
@@ -107,7 +117,6 @@ function ExcludedWords() {
   );
 }
 
-/** 1.5 (P10): the learner's error reports, ready to copy into a message. */
 /** 1.18 (del 1): the measurement report – what the phone has measured, as text to copy and send. */
 function MeasureReport() {
   const s = useSettings();
@@ -123,18 +132,21 @@ function MeasureReport() {
   const copy = async () => { try { await navigator.clipboard.writeText(await make()); toast('Rapporten är kopierad'); } catch { toast('Kunde inte kopiera'); } };
   const share = async () => { const text = await make(); try { if (navigator.share) await navigator.share({ title: 'Swechan mätrapport', text }); else { await navigator.clipboard.writeText(text); toast('Rapporten är kopierad'); } } catch { /* cancelled */ } };
   return (
-    <section className="card stack-sm" aria-label="Mätrapport">
-      <h2>Mätrapport</h2>
-      <p className="xsmall muted" style={{ margin: 0 }}>Telefonen mäter hur snabb appen är medan du använder den: starten, varje sidbyte, scrollningen, fel och uppläsningen. Inget skickas av sig självt. Kopiera eller dela rapporten och skicka den till Claude när något känns långsamt eller fel.</p>
+    <details className="card small" aria-label="Mätrapport">
+      <summary><strong>Mätrapport</strong></summary>
+      <div className="stack-sm" style={{ marginTop: 8 }}>
+      <p className="xsmall muted" style={{ margin: 0 }}>Telefonen mäter hur snabb appen är medan du använder den: starten, varje sidbyte, scrollningen, fel och uppläsningen. Inget skickas av sig självt. Kopiera eller dela rapporten och skicka den till Jonathan när något känns långsamt eller fel.</p>
       <div className="row" style={{ gap: 8 }}>
         <button className="btn small grow" onClick={() => void share()}>Dela rapporten</button>
         <button className="btn secondary small" onClick={() => void copy()}>Kopiera</button>
         <button className="btn ghost small" onClick={() => { resetMeasure(); toast('Mätningen börjar om'); }}>Börja om</button>
       </div>
-    </section>
+      </div>
+    </details>
   );
 }
 
+/** 1.5 (P10): the learner's error reports, ready to copy into a message. */
 function ErrorReports() {
   const list = useLiveQuery(() => getReports(), []);
   if (!list?.length) return null;
@@ -162,15 +174,32 @@ function ErrorReports() {
   );
 }
 
+/**
+ * 1.19: the version row is also the hidden switch for the developer tools. Seven taps in a row show them, seven
+ * more hide them again (and the simulated date goes back to the real one).
+ */
+function VersionRow() {
+  const taps = useRef({ n: 0, at: 0 });
+  const tap = async () => {
+    const t = Date.now();
+    taps.current = { n: t - taps.current.at < 1500 ? taps.current.n + 1 : 1, at: t };
+    if (taps.current.n < DEV_SWITCH_TAPS) return;
+    taps.current = { n: 0, at: 0 };
+    setDevToolsOn(!devToolsOn());
+    await loadDevState();
+    toast(devToolsOn() ? 'Utvecklarverktygen visas' : 'Utvecklarverktygen är dolda');
+  };
+  return <div data-testid="version-row" onClick={() => void tap()}>Swechan {APP_VERSION}</div>;
+}
+
 export function SettingsScreen() {
   const s = useSettings();
   const placement = useLiveQuery(() => getMeta<PlacementResult>('placement'), []);
   const restore = useLiveQuery(() => hasRestorePoint(), []);
-  const [voice, setVoice] = useState<string | null | undefined>(undefined);
   const [persisted, setPersisted] = useState<boolean | null>(null);
   const [importMsg, setImportMsg] = useState<string | null>(null);
   const file = useRef<HTMLInputElement>(null);
-  useEffect(() => { getSpeech().isAvailable().then((ok) => setVoice(ok ? getSpeech().voiceName : null)); navigator.storage?.persisted?.().then(setPersisted).catch(() => setPersisted(null)); }, []);
+  useEffect(() => { navigator.storage?.persisted?.().then(setPersisted).catch(() => setPersisted(null)); }, []);
 
   const exportStudyData = async () => {
     const repo = getContent();
@@ -240,11 +269,6 @@ export function SettingsScreen() {
         </div>
         <SettingSwitch label="Jonathans animationer" hint="Skylten vid tio i rad, firandet och de andra ställena där han visas." checked={s.avatarJonathan} onChange={(v) => updateSettings({ avatarJonathan: v })} />
         <SettingSwitch label="Uraras animationer" hint="Jublet vid fem i rad, firandet och hälsningarna. Avstängt står hon still på startsidan." checked={s.avatarUrara} onChange={(v) => updateSettings({ avatarUrara: v })} />
-        <div className="row between">
-          <span>Uppläsning (svensk röst)<br /><span className="xsmall muted">{voice === undefined ? 'Kontrollerar…' : voice ? `Röst: ${voice}` : 'Ingen svensk röst hittades på enheten'}</span></span>
-          {voice && <button className="btn secondary small" onClick={() => getSpeech().speak('Hej! Välkommen till Swechan.', { rate: s.ttsRate })}>Testa</button>}
-        </div>
-        <SettingSlider label={<>Taltempo: {Math.round(s.ttsRate * 100)} %</>} min={0.6} max={1.2} step={0.1} value={s.ttsRate} onChange={(v) => updateSettings({ ttsRate: v })} ariaLabel="Taltempo" />
         <div className="xsmall muted">Studiedatum: enhetens lokala tid{s.timeZone ? ` (fast tidszon: ${s.timeZone})` : ''}. En ny studiedag börjar klockan 0{sessionConfig.dayStartHour}.00, så att öva efter midnatt räknas till kvällen innan.</div>
       </section>
 
@@ -286,7 +310,7 @@ export function SettingsScreen() {
         </details>
         <button className="btn ghost small" onClick={() => void exportStudyData()}>Exportera studiedata (för analys, utan personuppgifter)</button>
         {restore && (
-          <button className="btn ghost small" onClick={async () => { if (confirm('Ångra senaste importen och återställ datan som fanns innan?')) { await undoLastImport(); toast('Återställt'); } }}>
+          <button className="btn ghost small" onClick={async () => { if (await askConfirm('Ångra senaste importen och återställ datan som fanns innan?', { confirmLabel: 'Ångra importen' })) { await undoLastImport(); toast('Återställt'); } }}>
             Ångra senaste import ({new Date(restore).toLocaleString('sv-SE')})
           </button>
         )}
@@ -319,9 +343,9 @@ export function SettingsScreen() {
       </details>
 
       <section className="small muted stack-sm">
-        <div>Swechan {APP_VERSION}</div>
+        <VersionRow />
         <div>Repetitionsalgoritm: {getScheduler().name}</div>
-        <div>Innehållet i version 0.1 är framtaget med AI-stöd och har ännu inte granskats av en mänsklig språkgranskare.</div>
+        <div>Innehållet är framtaget med AI-stöd och har ännu inte granskats av en mänsklig språkgranskare.</div>
       </section>
     </div>
   );

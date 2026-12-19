@@ -9,7 +9,6 @@ import type { StudyDate } from '../lib/date';
 
 /** Knowledge dimensions that are scheduled separately. */
 export type Dimension = 'meaning' | 'spelling' | 'inflection';
-export const DIMENSIONS: readonly Dimension[] = ['meaning', 'spelling', 'inflection'];
 
 export type Rating = 'again' | 'hard' | 'good' | 'easy';
 
@@ -36,7 +35,6 @@ export type SchedulerState = {
  *   inflect – writes the right form in a sentence (active words that inflect)
  */
 export type Skill = 'text' | 'listen' | 'write' | 'inflect';
-export const SKILLS: readonly Skill[] = ['text', 'listen', 'write', 'inflect'];
 
 /** When a skill was last proven (`ok`) and last missed (`miss`) in a real review (ms epoch). */
 export type SkillEvidence = { ok?: number; miss?: number };
@@ -103,7 +101,6 @@ export type ReviewEventRecord = {
 };
 
 export type StepId = 'learn' | 'read' | 'converse';
-export const STEP_IDS: readonly StepId[] = ['learn', 'read', 'converse'];
 export type StepStatus = 'not_started' | 'in_progress' | 'completed';
 
 export type LearnPlanItem =
@@ -270,7 +267,7 @@ export type Settings = {
   ttsRate: number;
   /** 1.0: sound effects (Web Audio, no files). */
   sound: boolean;
-  /** 1.0: vibration with the sounds, on phones that support it. */
+  /** 1.0: vibration with the sounds. Never used by the app (1.19); the field stays so stored settings and backups keep their shape. */
   haptics: boolean;
   /** 1.0: extra delay (ms) for animations so that they land with the sound; added to the device's own latency. */
   audioLag: number;

@@ -15,6 +15,7 @@ import { Ja } from '../components/Ja';
 import { PageHeader } from '../components/PageHeader';
 import { PageSkeleton } from '../components/Skeleton';
 import { toast } from '../components/Toast';
+import { askConfirm } from '../components/Confirm';
 import { WordImage } from '../components/WordImage';
 import { ListNameSheet } from '../dictionary/SelectionBar';
 import { startSelecting } from '../dictionary/selection';
@@ -99,7 +100,7 @@ export function ListScreen({ id }: { id: string }) {
     );
   }
   const remove = async () => {
-    if (!confirm(`Ta bort listan ”${list.name}”? Orden ligger kvar i ordboken och i din repetition.`)) return;
+    if (!(await askConfirm(`Ta bort listan ”${list.name}”? Orden ligger kvar i ordboken och i din repetition.`, { confirmLabel: 'Ta bort listan', danger: true }))) return;
     await deleteWordList(list.id);
     toast('Listan är borttagen');
     navigate({ name: 'lists' }, { replace: true });

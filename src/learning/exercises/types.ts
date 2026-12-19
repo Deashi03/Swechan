@@ -25,8 +25,6 @@ export const isPractice = (t: string) => (PRACTICE_TYPES as string[]).includes(t
 /** Listening exercises (1.0): the word or a sentence is read aloud; they start as meaning exercises. */
 export const LISTEN_TYPES: ExerciseType[] = ['listen_choice', 'listen_sentence'];
 
-/** Picture exercises (0.6): picture → word, word → picture. */
-export const IMAGE_TYPES: ExerciseType[] = ['image_choice', 'image_pick'];
 
 /** `image`: sense id whose picture is the option (image_pick); the label is revealed with the result. */
 export type ChoiceOption = { senseId: string | null; label: string; lang: 'sv' | 'ja'; image?: string };

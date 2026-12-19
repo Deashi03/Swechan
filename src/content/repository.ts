@@ -386,5 +386,3 @@ export function getContent(): ContentRepository {
   return instance;
 }
 
-/** Test hook. */
-export function setContentForTests(repo: ContentRepository | null) { instance = repo; }

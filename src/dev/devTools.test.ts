@@ -8,9 +8,11 @@ import { getDb, getMeta, setMeta } from '../storage/db';
 import { getSettings, updateSettings } from '../storage/settings';
 import { setupTestEnv } from '../test/helpers';
 import { addAllWordsToReview, applyVersionReset, applyVersionResetWith, completeTodaysReviewInstantly, loadDevState, makeAllCardsDue, updateDevState } from './devTools';
+import { setDevToolsOn } from './devSwitch';
 
 describe('development tools', () => {
-  afterEach(async () => { await updateDevState({ clockOffsetDays: 0, unlockAllSteps: false }); });
+  beforeEach(() => setDevToolsOn(true));
+  afterEach(async () => { await updateDevState({ clockOffsetDays: 0, unlockAllSteps: false }); setDevToolsOn(false); });
 
   it('a new app version resets all progress but keeps settings, with a restore point', async () => {
     const env = await setupTestEnv();

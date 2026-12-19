@@ -6,6 +6,7 @@
 import { act, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { updateDevState } from './dev/devTools';
+import { setDevToolsOn } from './dev/devSwitch';
 import { checkTypedAnswer } from './learning/answerCheck';
 import type { ChoiceExercise, TypedExercise } from './learning/exercises/types';
 import { homeMoment } from './ui/avatar/moments';
@@ -56,8 +57,8 @@ const choice: ChoiceExercise = {
 
 describe('the question', () => {
   // 1.19 (B10): the test buttons are off by default.
-  beforeEach(async () => { await updateDevState({ answerButtons: true }); });
-  afterEach(async () => { await updateDevState({ answerButtons: false }); });
+  beforeEach(async () => { setDevToolsOn(true); await updateDevState({ answerButtons: true }); });
+  afterEach(async () => { await updateDevState({ answerButtons: false }); setDevToolsOn(false); });
   it('shows the word class', () => {
     render(<ExerciseView exercise={typed} onDone={() => {}} />);
     expect(screen.getByLabelText('Ordklass: verb')).toBeTruthy();

@@ -281,6 +281,18 @@ Kontrollerat ordförråd med automatisk kontroll, inlärningskedjor med två gru
 ## v1.15 – Etapp 11c, innehållet och startsidan (klar)
 - `docs/TRACKS_PLAN_ETAPP11.md` avsnitt 3, 4.2 och 7: Grundsvenska i 56 femordsmoduler med fler exempel och två övningsomgångar, omsorgspasset (0 texter över gränsen i fokusstigarna) och startsidan som en rak Vardagssvenska-stig.
 
+## v1.16 – UI, animationer och prestanda (klar)
+Tre stigar (Vardagssvenska, Grundsvenska, Universitet), modulmenyn, Uraras hopp, ny ikon. Se `docs/VERSION_HISTORY.md`.
+
+## v1.17 – Startsidan som dagens rutin, stigarna i Kurser, ordbokens listor (klar)
+Fyra delar samt 1.17.1 och 1.17.2 (scrollning utan flimmer, tre universitetsstigar).
+
+## v1.18 – Rättningar och godkända förslag i fem delar (klar)
+Startsidan, övningarna, ordboken och läsningen, belöningarna, trygghet och data. Därefter 1.18.1–1.18.11: svepet i Universitet, varma flikar, flikbytet, Uraras sida och ordbokens verktyg.
+
+## v1.19 – Julklappen, kapitelprov på stigen och slipningen (klar)
+Julhälsningen och rundturen, provstopp efter varje kapitel (innehållet kommer senare), och slipningen efter de 50 senaste uppdateringarna: dolda utvecklarverktyg, rättade texter, död kod borttagen och dokumentationen i ordning. Från 1.19 får varje sammanslagen uppdatering ett eget versionsnummer.
+
 ## Senare: repetitionsmotorn, resten (hette tidigare 1.6, 1.5 och 1.4)
 - Repetitionsbördan: minnesmål och längre intervall (produktägaren 12 december: skjuts till en senare uppdatering).
 - Böjning utan grundform.

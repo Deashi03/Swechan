@@ -67,7 +67,7 @@ export function PlacementScreen() {
         <h1>Kort nivåtest</h1>
         <p>{items.length} snabba frågor om ordförråd, stavning och böjning på olika nivåer. Det tar ungefär 3 minuter. Gissa inte – välj ”Vet inte” om du inte vet.</p>
         <Ja as="p" className="muted small" text="{語彙|ごい}・つづり・{語形変化|ごけいへんか}の{短|みじか}いテストです（{約|やく}3{分|ぷん}）。わからないときは「Vet inte」を{押|お}してください。" />
-        <button className="btn block" onClick={() => setIndex(0)}>Starta testet</button>
+        <button className="btn block" onClick={() => setIndex(0)}>Börja testet</button>
         <button className="btn ghost block" onClick={skip}>Hoppa över</button>
       </div>
     );

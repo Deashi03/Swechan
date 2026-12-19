@@ -106,7 +106,6 @@ export async function resetDbForTests(): Promise<SwechanDB> {
 }
 
 export const USER_TABLES = ['meta', 'cards', 'reviewEvents', 'moduleProgress', 'dailySessions', 'savedWords', 'textReviews', 'readTexts', 'rewards', 'wordLists'] as const;
-export type UserTable = (typeof USER_TABLES)[number];
 
 export async function getMeta<T>(key: MetaKey): Promise<T | undefined> {
   return (await getDb().meta.get(key))?.value as T | undefined;

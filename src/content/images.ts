@@ -65,8 +65,6 @@ const bySense = new Map<string, WordImage>(parsed.images.map((i) => [i.senseId, 
 
 export function allWordImages(): readonly WordImage[] { return parsed.images; }
 export function imageFor(senseId: string): WordImage | undefined { return bySense.get(senseId); }
-/** Same as imageFor (0.12 name: a visual can be an animation, an illustration or a photo). */
-export const visualFor = imageFor;
 /** The image if it may be used in picture exercises. */
 export function quizImageFor(senseId: string): WordImage | undefined {
   const i = bySense.get(senseId);

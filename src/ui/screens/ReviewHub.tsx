@@ -69,9 +69,9 @@ export function ReviewHub() {
           </div>
         ) : (
           <>
-            <div className="small">{day.reviewIndex}/{day.reviewTarget} uppgifter</div>
+            <div className="small">{day.reviewIndex}/{day.reviewTarget} ord</div>
             <ProgressBar value={day.reviewIndex} max={day.reviewTarget} label="Dagens repetition" />
-            {day.reviewCompletedAt ? <span className="chip done"><Icon name="check" size={14} /> Klar</span> : <button className="btn block" onClick={() => navigate({ name: 'reviewSession', mode: 'daily' })}>{day.reviewIndex ? 'Fortsätt' : 'Starta'}</button>}
+            {day.reviewCompletedAt ? <span className="chip done"><Icon name="check" size={14} /> Klar</span> : <button className="btn block" onClick={() => navigate({ name: 'reviewSession', mode: 'daily' })}>{day.reviewIndex ? 'Fortsätt' : 'Börja'}</button>}
           </>
         )}
       </section>
@@ -87,7 +87,7 @@ export function ReviewHub() {
       {data.cardCount > 0 && (
         <section className="card stack-sm">
           <strong>Extra repetition (frivilligt)</strong>
-          <div className="small">Förfallna ord idag: {load.dueToday}. {load.debt > 0 ? `${load.debt} ryms inte i dagens obligatoriska repetition.` : 'Alla förfallna ord ryms i dagens repetition.'}</div>
+          <div className="small">Förfallna ord i dag: {load.dueToday}. {load.debt > 0 ? `${load.debt} ryms inte i dagens obligatoriska repetition.` : 'Alla förfallna ord ryms i dagens repetition.'}</div>
           {load.warn && (
             <div className="card tint-warning small" style={{ boxShadow: 'none' }}>
               Repetitionsskulden växer. Du kan göra extra repetitioner, höja det dagliga antalet i inställningarna, eller ta en dag med färre nya ord. Swechan ändrar aldrig din takt utan ditt godkännande.

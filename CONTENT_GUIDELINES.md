@@ -164,6 +164,21 @@ Kontrollen känner igen böjda former av verbuttryck (`v('ta sig till', ...)`, `
 11. **Konversationsunderlag**: `scenarioSv` + 3–4 `discussionPoints`. Prompten genereras automatiskt.
 12. **Validera och publicera**: `npm run content:index && npm run validate:content && npm test`. Öka `contentVersion` och `updatedAt` vid ändring av en befintlig modul.
 
+## Ordlista för gränssnittet (1.19)
+Samma sak heter samma sak på alla skärmar.
+
+| Skriv | Inte | Var |
+|---|---|---|
+| *ord* (”12/25 ord”) | uppgifter | det man räknar i repetitionen och i passen |
+| *Börja* / *Fortsätt* | Starta | knappen som öppnar en modul, ett steg, en repetition eller ett prov |
+| *i dag*, *i morgon* | idag, imorgon | all löpande text och alla etiketter |
+| *inlärda ord* | lärda ord, kunna ord | ord som finns i repetitionen |
+| *nya ord*; *Orden kan du redan* när antalet är noll | 0 nya ord | modulkort och modulmeny |
+| *Vardagssvenska*, *Grundsvenska*, *Universitet* | andra namn på de tre stigarna | Kurser, modulkort, rundturen |
+| *skicka till Jonathan* | skicka till Claude | rapporter som hon delar |
+
+Frågor som kräver ett ja eller nej ställs i appens egen ruta (`askConfirm`), med knappen namngiven efter det som händer (”Ta bort listan”), aldrig ”OK”.
+
 ## Japansk text i gränssnittet (produktägarens återkoppling 0.15)
 
 - Japansk text som hör till ordet som lärs in (översättning, definition, exempel, förklaring, svarsalternativ, ledtråd) ska vara stor och mörk, med tydlig furigana. Använd klassen `ja-word` (block) eller `ja-gloss` (i en rad), eller `jaClassName` på `LangText`. Se ADR 40.

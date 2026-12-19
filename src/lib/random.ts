@@ -41,6 +41,3 @@ export function* lazyShuffle<T>(items: readonly T[], rng: () => number): Generat
   }
 }
 
-export function pickN<T>(items: readonly T[], n: number, rng: () => number): T[] {
-  return shuffle(items, rng).slice(0, n);
-}
