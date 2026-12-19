@@ -179,20 +179,20 @@ const M = (key: string, avatar: AvatarName, target: string[] | undefined, ja: st
 
 export const MODULE_MARKS: CoachMark[] = [
   M('module-steps', 'jonathan-vinkar', ['.tutorial-steps'],
-    'モジュールは３ステップ：{言葉|ことば}、{文章|ぶんしょう}、{会話|かいわ}。{今日|きょう}は{言葉|ことば}３つで{試|ため}してみよう。',
-    'En modul har tre steg: orden, texten och samtalet. I dag provar vi med tre ord.'),
+    'モジュールは３ステップ：{言葉|ことば}、{文章|ぶんしょう}、{会話|かいわ}。',
+    'En modul har tre steg: orden, texten och samtalet.'),
 ];
 
 const CARD_MARKS: CoachMark[] = [
   M('card-speak', 'jonathan', ['.intro-card .icon-btn'],
-    '{新|あたら}しい{言葉|ことば}のカードです。スピーカーを{押|お}すと{発音|はつおん}が{聞|き}けます。{押|お}してみて。{長押|ながお}しでゆっくり{聞|き}けます。',
-    'Kortet för ett nytt ord. Högtalaren läser upp ordet. Tryck på den. Håll inne för långsamt.', { advance: 'pass' }),
+    'スピーカーで{発音|はつおん}が{聞|き}けます。{長押|ながお}しでゆっくり。',
+    'Högtalaren läser upp ordet. Håll inne för långsamt.', { advance: 'pass' }),
   M('card-next', 'jonathan-funderar', ['.frame-foot .btn.block'],
-    '「Nästa」（{次|つぎ}へ）で{例文|れいぶん}など、カードの{続|つづ}きが{見|み}られます。{最後|さいご}は「Öva på ordet」（{練習|れんしゅう}する）に{変|か}わります。',
-    'Nästa visar fler delar av kortet, som exempel. Sist blir knappen Öva på ordet.'),
+    '「Nästa」（{次|つぎ}へ）でカードの{続|つづ}きが{見|み}られます。',
+    'Nästa visar fler delar av kortet.'),
   M('card-more', 'jonathan', ['.more-btn'],
-    '「⋯」はこの{言葉|ことば}のメニュー。もう{知|し}っている{言葉|ことば}は、ここから{飛|と}ばせます。',
-    'Fler val för ordet. Kan du redan ordet hoppar du över det här.'),
+    '「⋯」はメニュー。{知|し}っている{言葉|ことば}はここから{外|はず}せます。',
+    'Fler val. Ett ord du redan kan tar du bort här.'),
 ];
 
 const FRAME_MARKS: CoachMark[] = [
@@ -203,11 +203,11 @@ const FRAME_MARKS: CoachMark[] = [
     'ここで{進|すす}み{具合|ぐあい}が{分|わ}かります。{丸|まる}ひとつが{言葉|ことば}ひとつです。',
     'Här syns hur långt du har kommit. En prick är ett ord.'),
   M('frame-menu', 'jonathan', ['.frame-top .icon-btn[aria-label="Meny"]'],
-    'ここはメニュー。{押|お}して{開|ひら}いてみて。',
-    'Här är menyn. Tryck och öppna den.', { advance: 'pass' }),
+    'ここはメニュー。{開|ひら}いてみよう。',
+    'Här är menyn. Vi öppnar den.', { advance: 'pass' }),
   M('frame-menu-items', 'jonathan-funderar', ['.frame-menu'],
-    '「Öppna ordboken」は{辞書|じしょ}。「Ljud」は{効果音|こうかおん}。「Kan inte lyssna nu」は{音|おと}を{出|だ}せないとき。「Instruktion på japanska」は{日本語|にほんご}の{説明|せつめい}を{表示|ひょうじ}します。',
-    'Öppna ordboken, Ljud, Kan inte lyssna nu (när du inte kan ha ljud på) och Instruktion på japanska.', { wait: true, escape: true }),
+    '{辞書|じしょ}、{音|おと}、{日本語|にほんご}の{説明|せつめい}はここにあります。',
+    'Ordboken, ljudet och instruktion på japanska finns här.', { wait: true, escape: true }),
 ];
 
 /** The pauses of one step of the session, by what the step is. Shown once each (TutorialState.seen). */
@@ -217,21 +217,21 @@ export function coachFor(item: LearnPlanItem | undefined): CoachMark[] {
   switch (item.exerciseType as ExerciseType) {
     case 'meaning_choice': return [
       M('choice', 'jonathan-funderar', ['.exercise'],
-        '{最初|さいしょ}の{問題|もんだい}。スウェーデン{語|ご}の{意味|いみ}を{下|した}から{選|えら}んでね。{間違|まちが}えても{大丈夫|だいじょうぶ}、また{出|で}てきます。',
-        'Första frågan. Välj vad det svenska ordet betyder. Fel gör inget: ordet kommer igen.'),
+        'スウェーデン{語|ご}の{意味|いみ}を{選|えら}んでね。{間違|まちが}えても{大丈夫|だいじょうぶ}。',
+        'Välj vad ordet betyder. Fel gör inget.'),
       M('answer', 'jonathan-applad', ['.answer-box'],
-        '{答|こた}えると、{正解|せいかい}と{例文|れいぶん}がここに{出|で}ます。「Ångra」（{取|と}り{消|け}す）で{答|こた}え{直|なお}せます。「Fortsätt」（{続|つづ}ける）で{次|つぎ}へ。',
-        'Efter svaret visas rätt ord och ett exempel här. Ångra låter dig svara om. Fortsätt går vidare.', { wait: true }),
+        '{正解|せいかい}と{例文|れいぶん}がここに{出|で}ます。「Ångra」で{答|こた}え{直|なお}せます。',
+        'Rätt svar och ett exempel visas här. Ångra låter dig svara om.', { wait: true }),
     ];
     case 'image_choice': return [M('image', 'jonathan', ['.picture-prompt', '.exercise'],
       '{絵|え}が{問題|もんだい}になることもあります。この{絵|え}はどの{言葉|ことば}？',
       'Ibland är bilden frågan. Vilket ord visar bilden?')];
     case 'match': return [M('match', 'jonathan-applad', ['.exercise'],
-      '{言葉|ことば}と{意味|いみ}を{組|く}み{合|あ}わせます。{言葉|ことば}を{押|お}してから{意味|いみ}を{押|お}すか、{意味|いみ}までドラッグしてね。',
-      'Para ihop ord och betydelse. Tryck på ordet och sedan på betydelsen, eller dra ordet dit.')];
+      '{言葉|ことば}を{押|お}してから{意味|いみ}を{押|お}すか、ドラッグしてね。',
+      'Tryck på ordet och sedan på betydelsen, eller dra.')];
     case 'listen_choice': return [...FRAME_MARKS, M('listen', 'jonathan', ['.listen-btn', '.exercise'],
-      '{聞|き}き{取|と}りの{問題|もんだい}。{聞|き}こえた{言葉|ことば}の{意味|いみ}を{選|えら}びます。もう{一度|いちど}{聞|き}くにはスピーカーを{押|お}して。{長押|ながお}しでゆっくり。',
-      'Lyssna och välj vad ordet betyder. Tryck på högtalaren för att höra igen, håll inne för långsamt.')];
+      '{聞|き}こえた{言葉|ことば}の{意味|いみ}を{選|えら}びます。スピーカーでもう{一度|いちど}。',
+      'Välj vad ordet du hör betyder. Högtalaren spelar igen.')];
     case 'reverse_choice': return [M('reverse', 'jonathan-funderar', ['.exercise'],
       '{今度|こんど}は{逆|ぎゃく}。{日本語|にほんご}を{見|み}て、スウェーデン{語|ご}を{選|えら}びます。',
       'Nu åt andra hållet: du ser japanskan och väljer det svenska ordet.')];
@@ -239,25 +239,25 @@ export function coachFor(item: LearnPlanItem | undefined): CoachMark[] {
       '{答|こた}えが{絵|え}のこともあります。{言葉|ことば}に{合|あ}う{絵|え}を{選|えら}んでね。',
       'Ibland är svaren bilder. Välj bilden som passar ordet.')];
     case 'context_choice': return [M('context', 'jonathan-funderar', ['.exercise'],
-      '{文|ぶん}の{中|なか}で{使|つか}う{問題|もんだい}。{空|あ}いているところに{入|はい}る{言葉|ことば}を{選|えら}んでね。',
-      'Ordet i en mening. Välj ordet som passar i luckan.')];
+      '{空|あ}いているところに{入|はい}る{言葉|ことば}を{選|えら}んでね。',
+      'Välj ordet som passar i luckan.')];
     case 'spelling': return [M('typed', 'jonathan-peppar', ['.exercise .input', '.exercise'],
-      'スウェーデン{語|ご}で{書|か}く{問題|もんだい}。{地球|ちきゅう}ボタンでスウェーデン{語|ご}キーボードに{切|き}り{替|か}えると、å・ä・öが{打|う}てます。{間違|まちが}えた{問題|もんだい}は、あとでもう{一度|いちど}{出|で}ます。',
-      'Skriv ordet på svenska. Byt till svenskt tangentbord med jordgloben för å, ä och ö. Fel svar kommer igen senare.')];
+      'スウェーデン{語|ご}で{書|か}く{問題|もんだい}。{地球|ちきゅう}ボタンでå・ä・öのキーボードに。',
+      'Skriv på svenska. Jordgloben byter till tangentbordet med å, ä och ö.')];
     default: return [];
   }
 }
 
 export const LETTER_MARKS: CoachMark[] = [
   M('letter-word', 'jonathan', ['.reading'],
-    '{文章|ぶんしょう}の{中|なか}の{言葉|ことば}は、どれでも{押|お}すと{辞書|じしょ}が{開|ひら}きます。このあと{試|ため}してみて。',
-    'Tryck på vilket ord som helst i texten, så öppnas ordboken. Prova efteråt.'),
+    '{言葉|ことば}を{押|お}すと{辞書|じしょ}が{開|ひら}きます。あとで{試|ため}してみて。',
+    'Tryck på ett ord så öppnas ordboken. Prova efteråt.'),
   M('letter-listen', 'jonathan-peppar', ['.tutorial-listen'],
     '「Lyssna」（{聞|き}く）で{文章|ぶんしょう}を{読|よ}み{上|あ}げます。',
     'Lyssna läser upp texten.'),
   M('letter-ja', 'jonathan-funderar', ['.tutorial-ja-btn'],
-    'ふつうのモジュールの{文章|ぶんしょう}はスウェーデン{語|ご}だけ。この{手紙|てがみ}だけは、ここから{日本語|にほんご}でも{読|よ}めます。',
-    'Vanliga modulers texter är bara på svenska. Just det här brevet kan du också läsa på japanska här.'),
+    'この{手紙|てがみ}だけは、ここから{日本語|にほんご}でも{読|よ}めます。',
+    'Just det här brevet kan du också läsa på japanska här.'),
 ];
 export const QUESTION_MARKS: CoachMark[] = [
   M('questions', 'jonathan-funderar', ['.tutorial-question'],
@@ -266,8 +266,8 @@ export const QUESTION_MARKS: CoachMark[] = [
 ];
 export const DONE_MARKS: CoachMark[] = [
   M('talk', 'jonathan', undefined,
-    'ふつうのモジュールには、このあと{会話|かいわ}の{練習|れんしゅう}があります。ChatGPTで{話|はな}す{練習|れんしゅう}で、やらなくても{大丈夫|だいじょうぶ}。{今日|きょう}は{飛|と}ばします。',
-    'En vanlig modul har ett samtal efteråt. Det görs i ChatGPT och är frivilligt. I dag hoppar vi över det.'),
+    'ふつうはこのあと{会話|かいわ}の{練習|れんしゅう}があります。{今日|きょう}はなしです。',
+    'Vanligtvis kommer ett samtal efteråt. Inte i dag.'),
 ];
 
 /** Every pause, in the order they come (a kind of exercise that comes twice is explained once). */

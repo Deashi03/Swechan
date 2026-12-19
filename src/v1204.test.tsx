@@ -1,5 +1,5 @@
 /**
- * 1.20.3 (produktägaren 19 december: varje knapp ska svara och göra sitt direkt efter trycket, också vid snabba
+ * 1.20.4 (produktägaren 19 december: varje knapp ska svara och göra sitt direkt efter trycket, också vid snabba
  * tryck i följd, och svepen likaså). Mätningen görs i en emulerad telefon med `npm run e2e:taps`
  * (scripts/tap-audit.mjs); här hålls reglerna som mätningen ledde till.
  */

@@ -7,6 +7,7 @@
 import { useEffect, useState } from 'react';
 import { fx } from '../../feedback/fx';
 import { giftConfig, previewGift } from '../../config/gift';
+import { tourOffForScripts } from '../../config/intro';
 import { setMeta } from '../../storage/db';
 import { startTour } from '../../tour/tourState';
 import { navigate } from '../app/router';
@@ -66,13 +67,13 @@ export function GiftScreen({ preview = false }: { preview?: boolean }) {
     fx.tap();
     if (preview) {
       previewGift(false);
-      await startTour();
+      if (!tourOffForScripts()) await startTour();
       navigate({ name: 'home' }, { replace: true });
       return;
     }
     await setMeta('placement', { takenAt: Date.now(), skipped: true, estimatedLevel: null, perLevel: {} });
     await setMeta('onboarded', true);
-    await startTour();
+    if (!tourOffForScripts()) await startTour();
     navigate({ name: 'home' }, { replace: true });
   };
 

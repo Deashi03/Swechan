@@ -37,12 +37,7 @@ export const nextTourStep = () =>
 /** 1.20.2 (the help page): one part of the tour again – the overview or a station. */
 export const startTourPart = (range: { from: number; until: number }) =>
   save({ step: range.from, until: range.until, active: true, tips: state.tips, again: true, ...(state.doneAt ? { doneAt: state.doneAt } : {}) });
-/** 1.20.1: after the tutorial module – "Senare": the rest of the tour (act 3) waits for the next start of the app. */
-export const pauseTourForLater = () => {
-  const at = TOUR_STEPS.findIndex((s) => s.act === 3);
-  return save({ ...state, step: at < 0 ? state.step : at, paused: true });
-};
-/** 1.20.1: after the tutorial module – "Visa resten nu": on to the first step of act 3. */
+/** 1.20.1: after the tutorial module – on to the first step of act 3. */
 export const resumeTourAfterTutorial = () => {
   const at = TOUR_STEPS.findIndex((s) => s.act === 3);
   return state.active && at >= 0 ? save({ ...state, step: at, paused: false }) : Promise.resolve();
