@@ -1,6 +1,6 @@
 # Projektstatus – nuläge
 
-**Version:** 1.19.1 (2026-12-19) · **Senast uppdaterad:** 2026-12-19 · **Gren:** `main` (publiceras via GitHub Pages)
+**Version:** 1.19.2 (2026-12-19) · **Senast uppdaterad:** 2026-12-19 · **Gren:** `main` (publiceras via GitHub Pages)
 
 Läs den här filen först. Historik: `changelog/` (en fil per release eller etapp; läs bara den du behöver) och arkivet `CHANGELOG.md` (till och med 2026-11-18; läs aldrig hela).
 
@@ -29,6 +29,8 @@ Läs den här filen först. Historik: `changelog/` (en fil per release eller eta
 - **Progressionen behålls mellan versioner** från 1.5 (`devConfig.resetProgressOnUpdate = false`, produktägarens beslut 12 december). "Nollställ all progression" finns i Utvecklarverktyg och sparar en återställningspunkt (från 1.19 behålls egna listor och anteckningar). Utvecklarverktygen är dolda från 1.19 (sju tryck på versionsraden i Inställningar).
 
 ## Nästa steg
+
+- **1.19.2 (tryck och svep):** svaret syns och Fortsätt går att trycka på direkt, utan att vänta på ljudets fördröjning (`--lag`); det ändrar ljudsynken från 1.5, och produktägaren har fått frågan på ett beslutskort 19 december (väljs "vänta in ljudet som förut" ställs `--lag` tillbaka på `.answer-box` i `session.css` och `.option.correct, .option.wrong` i `global.css`). Mät med `npm run build && npm run e2e:taps` (scripts/tap-audit.mjs) efter ändringar i övningsramen, flikarna eller stigarna. Kvar: prova på en riktig iPhone (snabba tryck på Nästa och Fortsätt, svep i Universitet direkt efter att stigen har rullat). Effekten i `LearnSession.tsx` som genererar nästa övning körs i samma uppgift som trycket och är nästa ställe att korta.
 
 0. **1.19 är slipningen** (dokumentet "Swechan: slipning efter de 50 senaste uppdateringarna", produktägarens beslut 19 december): varje sammanslagen uppdatering får från och med nu ett eget nummer (1.19.1, 1.19.2 …) och *Osläppt* används inte längre. Kvar från slipningen: scrollminnet i `App.tsx` (`paneScroll`) och `tabSlide.ts` (`scrollOf`) är fortfarande två mekanismer; en gemensam kräver test på iPhone. Ljudet i "Öva de orden du missade" och "Jämför ord" är inte provlyssnat på en telefon.
    - **1.17 är klar** (planen "Plan för Swechan 1.17", produktägarens beslut D1–D6 17 december): del 1–4 är inlagda. Kvar efter del 4: betydelserna som läsarna saknade (`quality/uncertainties.md`, "Rätt ord i texterna"), därefter `npm run links:annotate` enligt `docs/LINKS.md`. Testa Välj ord, Öva på valda ord och Mina listor på iPhone, och scrollningen i stigarna (1.17.1).

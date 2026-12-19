@@ -85,7 +85,10 @@ export function InflectionTable({ inflection, senseId, notes = true }: { inflect
       shrink(0.54);
     };
     fit();
-    const ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(() => fit()) : null;
+    // 1.19.2: measured again only when the width has changed. The observer also reports the table's own height
+    // changes (and once when it starts), and each report measured every form again while a tap waited.
+    let width = el.clientWidth;
+    const ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(() => { const w = el.clientWidth; if (w === width) return; width = w; fit(); }) : null;
     ro?.observe(el);
     let live = true;
     document.fonts?.ready?.then(() => { if (live) fit(); });

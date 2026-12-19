@@ -10,7 +10,7 @@ import { PageSkeleton } from '../components/Skeleton';
 import { reduced } from '../../feedback/fx';
 import { fmt } from '../../lib/format';
 import { useLiveQuery } from 'dexie-react-hooks';
-import { useEffect, useLayoutEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
+import { startTransition, useEffect, useLayoutEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
 import { useTabActive } from '../app/tabActive';
 import type { SystemId, TrackPath } from '../../content/tracks';
 import { getContent } from '../../content/repository';
@@ -78,7 +78,9 @@ export function SystemsOverview({ onSearch, onTopics }: { onSearch?: () => void;
   const [stig, setStig] = useState<string>(() => { try { return localStorage.getItem('swechan.homeStig') ?? 'vardag'; } catch { return 'vardag'; } });
   const choose = (id: string) => {
     if (id === stig) { window.scrollTo({ top: 0, behavior: 'smooth' }); return; }
-    setStig(id);
+    // 1.19.2: the stig is drawn as a transition, so the button answers at once (StigButtons) and a second tap
+    // on another stig is never kept waiting behind the first one's drawing.
+    startTransition(() => setStig(id));
     try { localStorage.setItem('swechan.homeStig', id); } catch { /* private mode */ }
   };
   const hop = useHop();
@@ -116,21 +118,7 @@ export function SystemsOverview({ onSearch, onTopics }: { onSearch?: () => void;
   return (
     <section className="stack-sm" aria-label="Tre stigar">
       <div className="stig-bar">
-      <div className="system-bars three" role="group" aria-label="Stigar">
-        {stigar.map((st) => {
-          const course = st.system && st.id !== 'universitet' ? path.currentCourse(st.system, done) : undefined;
-          const ids = course ? path.modulesOfCourse(course) : st.ids;
-          const doneN = ids.filter((id) => done.has(id)).length;
-          const label = `${st.titleSv}${course ? `, ${course.titleSv}` : ''}: ${doneN} av ${ids.length} moduler`;
-          return (
-            <button key={st.id} type="button" className={`system-bar ${st.tone}${shown.id === st.id ? ' on' : ''}`} aria-pressed={shown.id === st.id} aria-label={label} onClick={() => choose(st.id)}>
-              <strong>{st.titleSv}</strong>
-              <ProgressBar value={doneN} max={ids.length} label={st.titleSv} onPrimary />
-              <span className="xsmall">{fmt(doneN)} av {fmt(ids.length)}</span>
-            </button>
-          );
-        })}
-      </div>
+      <StigButtons stigar={stigar} shownId={shown.id} path={path} done={done} choose={choose} />
       <div className="stig-tools">
         {uni ? (
           <UniDots paths={paths} page={page} focus={focus} setPage={setPage} />
@@ -155,6 +143,33 @@ export function SystemsOverview({ onSearch, onTopics }: { onSearch?: () => void;
       )}
       {picking && <FocusSheet path={path} current={settings.focusPath} onClose={() => setPicking(false)} onSaved={(id) => { const i = paths.findIndex((p) => p.id === id); if (i >= 0) setPage(i); }} />}
     </section>
+  );
+}
+
+/**
+ * The three stig buttons. 1.19.2 (produktägaren: varje knapp ska svara direkt): the button you tap is marked in
+ * the same frame, on its own, while the stig it opens (up to three pages of a thousand modules) is drawn after it.
+ */
+export function StigButtons({ stigar, shownId, path, done, choose }: { stigar: ReturnType<typeof homeStigar>; shownId: string; path: TrackPath; done: Set<string>; choose: (id: string) => void }) {
+  const [pressed, setPressed] = useState<string | null>(null);
+  useEffect(() => setPressed(null), [shownId]);
+  const on = pressed ?? shownId;
+  return (
+    <div className="system-bars three" role="group" aria-label="Stigar">
+      {stigar.map((st) => {
+        const course = st.system && st.id !== 'universitet' ? path.currentCourse(st.system, done) : undefined;
+        const ids = course ? path.modulesOfCourse(course) : st.ids;
+        const doneN = ids.filter((id) => done.has(id)).length;
+        const label = `${st.titleSv}${course ? `, ${course.titleSv}` : ''}: ${doneN} av ${ids.length} moduler`;
+        return (
+          <button key={st.id} type="button" className={`system-bar ${st.tone}${on === st.id ? ' on' : ''}`} aria-pressed={on === st.id} aria-label={label} onClick={() => { if (st.id !== shownId) setPressed(st.id); choose(st.id); }}>
+            <strong>{st.titleSv}</strong>
+            <ProgressBar value={doneN} max={ids.length} label={st.titleSv} onPrimary />
+            <span className="xsmall">{fmt(doneN)} av {fmt(ids.length)}</span>
+          </button>
+        );
+      })}
+    </div>
   );
 }
 
@@ -293,14 +308,22 @@ function UniversityPages({ path, done, paths, page, setPage, newWordsOf, recId, 
   const onScroll = () => {
     const el0 = pager.current;
     if (el0?.clientWidth) setLiveUni(Math.max(0, Math.min(paths.length - 1, Math.round(el0.scrollLeft / el0.clientWidth))));
+    settle();
+  };
+  // 1.19.2: while a finger holds the pager the page is not settled, however still it is held. Settling there
+  // rendered the stigar and scrolled the pager to the nearest page under the finger, and the swipe that
+  // followed started late.
+  const touching = useRef(false);
+  const settle = () => {
     clearTimeout(settling.current);
     settling.current = window.setTimeout(() => {
       const el = pager.current;
-      if (!el || !el.clientWidth) return;
+      if (!el || !el.clientWidth || touching.current) return;
       const i = Math.round(el.scrollLeft / el.clientWidth);
       if (i !== page && i >= 0 && i < paths.length) setPage(i);
     }, 90);
   };
+  const onTouch = (e: React.TouchEvent) => { touching.current = e.touches.length > 0; if (!touching.current) settle(); };
   useEffect(() => () => clearTimeout(settling.current), []);
   // A tap on a dot, the focus or a link scrolls the pager to the page (at once the first time).
   const placed = useRef(false);
@@ -313,7 +336,7 @@ function UniversityPages({ path, done, paths, page, setPage, newWordsOf, recId, 
     placed.current = true;
   }, [page, height, active]);
   return (
-    <div ref={pager} className="uni-pager" style={height ? { height } : undefined} onScroll={onScroll}>
+    <div ref={pager} className="uni-pager" style={height ? { height } : undefined} onScroll={onScroll} onTouchStart={onTouch} onTouchEnd={onTouch} onTouchCancel={onTouch}>
       {paths.map((sp, i) => {
         const mods = path.modulesOfPath(sp.id);
         const n = mods.filter((m) => done.has(m)).length;
