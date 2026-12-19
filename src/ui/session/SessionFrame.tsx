@@ -145,6 +145,28 @@ export function SessionFrame({ onExit, exitLabel = 'Pausa och gå tillbaka', pro
   }, [t?.id, signName]); // eslint-disable-line react-hooks/exhaustive-deps
   useViewportFit(root);
   useLayoutEffect(() => { body.current?.scrollTo?.(0, 0); }, [stepKey]);
+  // 1.19.1: a question with a picture fits the screen. When the middle is taller than its room (the last option
+  // was cut off under the ⋯ button on a phone), the picture gives up exactly what is missing, down to 96 px.
+  // Measured before the first paint and again whenever the middle or its content changes size.
+  useLayoutEffect(() => {
+    const el = body.current;
+    if (!el || typeof ResizeObserver === 'undefined') return;
+    let least = Infinity;
+    const fit = () => {
+      const pic = el.querySelector<HTMLElement>('.picture-prompt .word-image');
+      el.style.removeProperty('--pic-fit');
+      if (!pic || root.current?.classList.contains('kb')) return;
+      const over = el.scrollHeight - el.clientHeight;
+      // Within one question the picture only gets smaller: it never grows back when the foot changes after an answer.
+      if (over > 0) least = Math.min(least, Math.max(96, Math.floor(pic.offsetHeight - over)));
+      if (least < Infinity) el.style.setProperty('--pic-fit', `${least}px`);
+    };
+    fit();
+    const ro = new ResizeObserver(fit);
+    ro.observe(el);
+    for (const c of el.children) ro.observe(c);
+    return () => { ro.disconnect(); el.style.removeProperty('--pic-fit'); };
+  }, [stepKey]);
   return (
     <InFrame.Provider value={true}>
       <FootContext.Provider value={foot}>
