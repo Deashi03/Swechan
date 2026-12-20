@@ -66,4 +66,14 @@ describe('first-time tips (1.19, B7)', () => {
     expect(tipDue('choice')).toBe(false);
     expect(tipDue('typed')).toBe(true);
   });
+  it('1.20.12: stay seen when the introduction starts again, and do not come after it was skipped', async () => {
+    const { markTipSeen, tipDue } = await import('./tourState');
+    await startTour();
+    await markTipSeen('typed');
+    await startTour();
+    expect(tipDue('typed')).toBe(false);
+    expect(tipDue('choice')).toBe(true);
+    await endTour(true);
+    expect(tipDue('choice')).toBe(false);
+  });
 });

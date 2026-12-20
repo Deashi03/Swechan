@@ -31,7 +31,8 @@ export async function loadTour(): Promise<TourState> {
   return state;
 }
 
-export const startTour = () => save({ step: 0, active: true, tips: [], again: !!state.doneAt || !!state.again });
+/** 1.20.12: the tips already seen stay seen when the introduction starts again (it does at every start while it is developed). */
+export const startTour = () => save({ step: 0, active: true, tips: state.tips ?? [], again: !!state.doneAt || !!state.again });
 export const nextTourStep = () =>
   state.step + 1 >= (state.until ?? TOUR_STEPS.length) ? endTour(false) : save({ ...state, step: state.step + 1 });
 /** 1.20.2 (the help page): one part of the tour again – the overview or a station. */
@@ -45,7 +46,8 @@ export const resumeTourAfterTutorial = () => {
 export const endTour = (skipped: boolean) => save({ ...state, step: 0, until: undefined, active: false, doneAt: Date.now(), skipped });
 
 /** B7: tips are shown to someone who has had the tour (the first start at Christmas, or "Visa rundturen igen"). */
-export const tipDue = (key: string): boolean => !!state.tips && !state.tips.includes(key);
+/** 1.20.12: not after the introduction was skipped – the bubbles of a skipped introduction came back in the first ordinary module. */
+export const tipDue = (key: string): boolean => !!state.tips && !state.tips.includes(key) && !state.skipped;
 export const markTipSeen = (key: string) => save({ ...state, tips: [...(state.tips ?? []), key] });
 
 /** 1.20.1: the tutorial module has explained the exercises, so the first real module needs no tips. */
