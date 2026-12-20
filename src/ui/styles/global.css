@@ -717,6 +717,8 @@ html[data-theme='dark'] .path-side.grund { color: var(--c-grund); }
 .menu-words .word-image { border-radius: 12px; }
 .menu-note { margin: 0; }
 .menu-actions { display: grid; gap: 8px; }
+/* 1.20.9: when the menu is taller than the screen its content scrolls and the buttons stay at the bottom edge. */
+.module-menu .menu-actions { position: sticky; bottom: -14px; margin: 0 -14px -14px; padding: 10px 14px 14px; background: var(--c-surface); z-index: 1; }
 @keyframes menu-grow { from { transform: scale(0.55); opacity: 0; } }
 @keyframes menu-shrink { to { transform: scale(0.8); opacity: 0; } }
 @keyframes menu-row { from { transform: translateY(6px); opacity: 0; } }

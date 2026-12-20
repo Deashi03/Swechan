@@ -176,15 +176,39 @@ export function navigate(r: Route, opts: { replace?: boolean; viaTab?: boolean }
 }
 
 /**
- * The back arrow: return to the page the learner came from. Falls back to `fallback` (the page above in the
- * hierarchy) when there is no such page, when the page was reached by switching tabs, or when the page behind
- * is an exercise session (a finished session is never opened again by going back).
+ * 1.20.9: the rules for every way back in the app (ARCHITECTURE.md beslut 69). Produktägaren: the back arrow
+ * sometimes went round in a loop (modulen → kategorin → modulen …), because a session was left by putting the
+ * module page on top of it, and the module's back arrow then put the category on top of the module.
+ *
+ * 1. The back arrow (`goBack`) returns to the page the learner came from, when there is one and it is not an
+ *    exercise session. Otherwise it goes to the page above in the hierarchy (`fallback`): back to it if it lies
+ *    behind in the history, otherwise in place of the current page. It never puts a page on top, so the page
+ *    that is left can never be reached again by going back, and two pages can never lead back to each other.
+ * 2. The cross in a session, and every button that leaves a finished session (`leaveTo`), takes the session's
+ *    place in the history: a session is never behind the learner, so neither the arrow nor the iPhone's own
+ *    back gesture opens it again.
  */
 export function goBack(fallback: Route): void {
   const here = trail[idx];
   const prev = idx > 0 ? trail[idx - 1] : undefined;
   if (prev && here && !here.viaTab && prev.hash !== here.hash && stateIdx() === idx && !isFocusRoute(parseHash(prev.hash))) history.back();
-  else navigate(fallback);
+  else returnTo(fallback);
+}
+
+/** Leave a session (or any page that should not stay in the history) for `r`. */
+export function leaveTo(r: Route): void {
+  const prev = idx > 0 ? trail[idx - 1] : undefined;
+  if (prev && stateIdx() === idx && !trail[idx]?.viaTab && prev.hash === href(r)) history.back();
+  else navigate(r, { replace: true });
+}
+
+/** Go to `r`: back to it if it lies behind in the history (the nearest one), otherwise in place of this page. */
+function returnTo(r: Route): void {
+  const h = href(r);
+  if (stateIdx() === idx && !trail[idx]?.viaTab) {
+    for (let k = idx - 1; k >= 0; k -= 1) if (trail[k]?.hash === h) { history.go(k - idx); return; }
+  }
+  navigate(r, { replace: true });
 }
 /** Test hook. */
 export function resetTrailForTests(): void { trail.length = 0; idx = 0; history.replaceState(null, ''); syncTrail(); }

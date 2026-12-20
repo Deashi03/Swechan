@@ -94,7 +94,7 @@ export function ListScreen({ id }: { id: string }) {
   if (!list) {
     return (
       <div className="stack">
-        <PageHeader title="Mina listor" onBack={() => navigate({ name: 'lists' })} />
+        <PageHeader title="Mina listor" onBack={() => goBack({ name: 'lists' })} />
         <p className="muted">Listan finns inte längre.</p>
       </div>
     );

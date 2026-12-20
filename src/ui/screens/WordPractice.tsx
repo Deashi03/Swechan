@@ -4,7 +4,7 @@
  */
 import { useEffect, useState } from 'react';
 import { clearWordPractice, createWordList, finishPracticeLearning, getWordPractice, saveWordPractice, splitChoice, startWordPractice, suggestListName, type WordPractice } from '../../modules/wordPractice';
-import { goBack, navigate, type Route } from '../app/router';
+import { goBack, leaveTo, type Route } from '../app/router';
 import { PageSkeleton } from '../components/Skeleton';
 import { toast } from '../components/Toast';
 import { SessionSummary } from '../session/SessionSummary';
@@ -18,7 +18,7 @@ function backRoute(wp: WordPractice | null): Route {
 function Finished({ wp, answered, first, restart }: { wp: WordPractice; answered: number; first: number; restart: (wp: WordPractice) => void }) {
   const [left, setLeft] = useState<number | null>(null);
   useEffect(() => { void splitChoice(wp.senseIds).then((s) => setLeft(s.fresh.length)); }, [wp]);
-  const done = async () => { await clearWordPractice(); navigate(backRoute(wp), { replace: true }); };
+  const done = async () => { await clearWordPractice(); leaveTo(backRoute(wp)); };
   const learned = wp.freshIds.length;
   return (
     <SessionSummary
@@ -39,7 +39,7 @@ function Finished({ wp, answered, first, restart }: { wp: WordPractice; answered
               const list = await createWordList(await suggestListName(), wp.senseIds);
               await clearWordPractice();
               toast(`Sparad som ”${list.name}” under Mina listor`);
-              navigate({ name: 'list', id: list.id }, { replace: true });
+              leaveTo({ name: 'list', id: list.id });
             }}>Spara orden som lista</button>
           )}
         </>
@@ -57,7 +57,7 @@ export function WordPracticeScreen() {
     return (
       <div className="stack">
         <p>Inga ord att öva på just nu. Välj ord i ordboken eller öppna en lista.</p>
-        <button className="btn" onClick={() => navigate({ name: 'dictionary' })}>Till ordboken</button>
+        <button className="btn" onClick={() => leaveTo({ name: 'dictionary' })}>Till ordboken</button>
       </div>
     );
   }

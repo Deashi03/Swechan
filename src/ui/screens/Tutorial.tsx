@@ -15,7 +15,7 @@ import {
   DONE_MARKS, LATER_TYPES, LETTER, LETTER_MARKS, LETTER_QUESTIONS, MODULE_MARKS, QUESTION_MARKS, TUTORIAL_POOL, coachFor,
   finishTutorial, finishTutorialLearn, restartTutorial, saveTutorial, startOrResumeTutorial, type TutorialState,
 } from '../../tour/tutorial';
-import { navigate } from '../app/router';
+import { leaveTo } from '../app/router';
 import { useSettings } from '../app/hooks';
 import { TogetherAvatar } from '../avatar/Avatar';
 import { Icon } from '../components/Icon';
@@ -46,7 +46,7 @@ export function TutorialScreen() {
   const set = (s: TutorialState) => { cur.current = s; setSt(s); };
   const seen = (key: string) => void update({ seen: [...new Set([...(cur.current ?? st).seen, key])] });
   const marks = (list: Parameters<typeof CoachMarks>[0]['marks']) => <CoachMarks marks={list} seen={st.seen} onSeen={seen} />;
-  const leave = () => navigate({ name: 'home' }, { replace: true });
+  const leave = () => leaveTo({ name: 'home' });
 
   if (st.phase === 'module') {
     return (
