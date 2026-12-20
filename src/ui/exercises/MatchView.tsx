@@ -24,7 +24,7 @@ export function MatchView({ ex, onDone }: { ex: MatchExercise; onDone: (r: Exerc
   const finished = done.size === ex.words.length;
   const doneRef = useRef(false);
   // 1.18 (del 2, A5): a right pair glides together, becomes one card that sinks away.
-  // 1.20.9: the rest stay where they were (the pair leaves an empty space).
+  // 1.20.10: the rest stay where they were (the pair leaves an empty space).
   const chips = useRef(new Map<string, HTMLButtonElement | null>());
   const [glide, setGlide] = useState<Record<string, { dx: number; dy: number }>>({});
   const [gone, setGone] = useState<Set<string>>(new Set());

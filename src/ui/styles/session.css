@@ -303,7 +303,7 @@ html.reduce-motion .draw-check path { animation: none; stroke-dashoffset: 0; }
 /* 1.18 (del 2, A5): the Swedish word glides onto its meaning, the two sink away as one, the rest move up. */
 .match-chip.glide { position: relative; z-index: 2; animation: match-glide 0.7s var(--ease-out, ease-out) forwards; }
 .match-chip.glide-to { animation: match-sink 0.7s ease-in forwards; }
-/* 1.20.9 (product owner): a matched pair leaves an empty space; the other words stay where they were. */
+/* 1.20.10 (product owner): a matched pair leaves an empty space; the other words stay where they were. */
 .match-chip.gone { visibility: hidden; }
 @keyframes match-glide { 0% { transform: none; } 45% { transform: translate(var(--gx), var(--gy)); opacity: 1; } 100% { transform: translate(var(--gx), calc(var(--gy) + 10px)) scale(0.9); opacity: 0; } }
 @keyframes match-sink { 0%, 40% { transform: none; opacity: 1; } 100% { transform: translateY(10px) scale(0.9); opacity: 0; } }
