@@ -6,6 +6,7 @@
  * while the introduction is being developed (config/intro.ts).
  */
 import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react';
+import { createPortal } from 'react-dom';
 import { introEveryStart } from '../../config/intro';
 import { fx } from '../../feedback/fx';
 import type { CoachMark } from '../../tour/tutorial';
@@ -25,6 +26,9 @@ function findTarget(selectors: readonly string[] | undefined): HTMLElement | nul
   }
   return null;
 }
+
+/** The clauses of a Japanese sentence: each ends with its punctuation mark. Furigana markup has none inside. */
+export const clauses = (ja: string): string[] => ja.split(/(?<=[。、：！？])/).filter(Boolean);
 
 const sameBox = (a: Box | null, b: Box | null) =>
   a === b || (!!a && !!b && Math.abs(a.x - b.x) < 0.5 && Math.abs(a.y - b.y) < 0.5 && Math.abs(a.w - b.w) < 0.5 && Math.abs(a.h - b.h) < 0.5);
@@ -100,6 +104,20 @@ export function Spotlight({ id, target: selectors, ready = true, advance, ja, sv
     return () => document.removeEventListener('click', onClick, true);
   }, [advance, selectors]);
 
+  // 1.20.6: no keyboard while a bubble is shown. A field that takes the focus (the writing exercises do when they
+  // come) brought the keyboard up over the bubble; she taps the field herself when the bubble is gone.
+  const unseen = !!wait && !!selectors && !box;
+  useEffect(() => {
+    if (unseen) return;
+    const drop = () => {
+      const el = document.activeElement;
+      if (el instanceof HTMLElement && el.matches('input, textarea') && !el.closest('.tour')) el.blur();
+    };
+    drop();
+    document.addEventListener('focusin', drop);
+    return () => document.removeEventListener('focusin', drop);
+  }, [unseen]);
+
   // The bubble's own height decides where it fits (measured after it is drawn; 200 until then).
   const bubble = useRef<HTMLDivElement>(null);
   const [bubbleH, setBubbleH] = useState(200);
@@ -108,7 +126,7 @@ export function Spotlight({ id, target: selectors, ready = true, advance, ja, sv
     if (h && Math.abs(h - bubbleH) > 1) setBubbleH(h);
   });
 
-  if (wait && selectors && !box) return null;
+  if (unseen) return null;
 
   const vw = typeof window === 'undefined' ? 390 : window.innerWidth;
   const vh = typeof window === 'undefined' ? 844 : window.innerHeight;
@@ -138,7 +156,9 @@ export function Spotlight({ id, target: selectors, ready = true, advance, ja, sv
     else onAdvance();
   };
 
-  return (
+  // 1.20.6: drawn on the body, so that a screen that moves or stacks its own layers (the session frame with the
+  // keyboard up) can neither move the bubble nor show through it.
+  return createPortal(
     <div className="tour" role="dialog" aria-modal="true" aria-label={label} data-step={id}>
       <svg className="tour-dim" width={vw} height={vh} viewBox={`0 0 ${vw} ${vh}`} aria-hidden>
         <path d={`M0 0H${vw}V${vh}H0Z${hole}`} fillRule="evenodd" />
@@ -150,7 +170,8 @@ export function Spotlight({ id, target: selectors, ready = true, advance, ja, sv
         <div className="row tour-body">
           <span className="tour-avatar"><Avatar name={avatar} size={52} always label="Jonathan visar dig" /></span>
           <div className="grow stack-sm tour-text">
-            <Ja as="p" className="tour-main" text={ja} />
+            {/* 1.20.6: a line breaks between clauses (after 。、：), not in the middle of a word. */}
+            <p className="tour-main ja" lang="ja">{clauses(ja).map((c, i) => <Ja key={i} className="tour-clause" text={c} />)}</p>
             {dev && showSv && <p className="tour-dev-sv xsmall muted" lang="sv">{sv}</p>}
           </div>
         </div>
@@ -160,7 +181,8 @@ export function Spotlight({ id, target: selectors, ready = true, advance, ja, sv
           <button className="btn small" onClick={onward}>Fortsätt</button>
         </div>
       </div>}
-    </div>
+    </div>,
+    document.body,
   );
 }
 
