@@ -17,7 +17,7 @@ body {
   overscroll-behavior-y: none;
 }
 button, input, select, textarea { font: inherit; color: inherit; }
-/* 1.20.6 (product owner): a long press on an empty part of the screen must not select the whole page
+/* 1.20.8 (product owner): a long press on an empty part of the screen must not select the whole page
    (iOS selects every block it can). Nothing is selectable by default; the text itself is. Buttons stay
    unselectable so a press on an option never starts a selection. */
 body { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
@@ -1010,7 +1010,8 @@ html[data-theme='dark'] .uni-dot.tone-stem, html.dark .uni-dot.tone-stem { --ton
 .tour-body { gap: 10px; align-items: flex-start; }
 .tour-avatar { flex: none; width: 52px; display: flex; justify-content: center; }
 /* 1.20: Japanese is the bubble's main text; the Swedish line under it is shown only while the introduction is developed. */
-.tour-main { margin: 0; font-weight: 600; line-height: 1.75; line-break: strict; text-wrap: pretty; }
+.tour-main { margin: 0; font-size: 0.95em; font-weight: 600; line-height: 1.75; }
+.tour-clause { display: inline-block; }
 .tour-sv-btn { border: 1px dashed var(--c-border); background: none; color: var(--c-text-muted); border-radius: 8px; padding: 2px 8px; font-size: 0.75rem; }
 .tour-sv-btn[aria-pressed="true"] { color: var(--c-primary); border-color: var(--c-primary); }
 .tour-dev-sv { margin: 0; padding-top: 4px; border-top: 1px dashed var(--c-border); }

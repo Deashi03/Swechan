@@ -100,7 +100,7 @@ Kontrollen känner igen böjda former av verbuttryck (`v('ta sig till', ...)`, `
 
 ## Bilder på orden (0.6)
 
-- **Bilden är ett stöd, aldrig ensam (produktägaren 1.20.6):** varje övning som visar en bild visar också japanskan. *Vilket ord passar till bilden?* har den japanska översättningen under bilden, stavningsövningen har den som fråga, och i *Vilken bild passar till ordet?* står varje alternativs japanska ord under bilden. Testet *every exercise with a picture shows the Japanese too* (`src/v1206pictures.test.ts`) stoppar en ny övning som visar en bild utan japanska.
+- **Bilden är ett stöd, aldrig ensam (produktägaren 1.20.8):** varje övning som visar en bild visar också japanskan. *Vilket ord passar till bilden?* har den japanska översättningen under bilden, stavningsövningen har den som fråga, och i *Vilken bild passar till ordet?* står varje alternativs japanska ord under bilden. Testet *every exercise with a picture shows the Japanese too* (`src/v1208pictures.test.ts`) stoppar en ny övning som visar en bild utan japanska.
 - **En bild per betydelse** där den hjälper. Form → illustration (`src/ui/wordArt/motifs.ts`, med plaggverktygen i `kit.ts`); yta/tillstånd (tillagning, material, mognad) → foto.
 - **Gör skillnaden tydlig:** överdriv det som skiljer ordet från närliggande ord (knappar på *kofta*, dragkedja och huva på *munkjacka*, hög krage på *polotröja*). Markera en del av ett plagg med orange kontur (*ärm*, *krage*).
 - **Abstrakta ord och egenskaper (0.18.1, samma princip som i Animation_tool-, `docs/WORD_FUNCTIONS.md`):**

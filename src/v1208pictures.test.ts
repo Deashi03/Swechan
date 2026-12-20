@@ -1,5 +1,5 @@
 /**
- * 1.20.6 (product owner, 19 December): "When you practise with pictures there must always be a translation.
+ * 1.20.8 (product owner, 19 December): "When you practise with pictures there must always be a translation.
  * The pictures are support, not enough on their own." Every exercise in the app that shows a picture also shows
  * the Japanese: the prompt picture comes with a Japanese prompt or sub-prompt, and picture options each carry their
  * Japanese word.
@@ -15,7 +15,7 @@ const TYPES: ExerciseType[] = ['meaning_choice', 'reverse_choice', 'context_choi
   'article_choice', 'preposition_choice', 'meaning_write'];
 const MODULES = ['m.trojor-skjortor-och-blusar', 'm.sportiga-vardagsklader', 'm.att-beskriva-en-outfit'];
 
-describe('1.20.6: no exercise is a picture alone', () => {
+describe('1.20.8: no exercise is a picture alone', () => {
   it('every exercise with a picture shows the Japanese too', () => {
     const pool = MODULES.flatMap((m) => repo.getModule(m)!.words.map((w) => w.senseId));
     let pictures = 0;

@@ -137,4 +137,19 @@ describe('1.20.1: the tutorial module', () => {
       expect((bare.match(/。/g) ?? []).length, `${m.key}: ${bare}`).toBeLessThanOrEqual(2);
     }
   });
+
+  it('1.20.6: a bubble breaks its lines between clauses, and every clause keeps its furigana markup whole', async () => {
+    const { clauses } = await import('./ui/tour/Spotlight');
+    const { ALL_MARKS } = await import('./tour/tutorial');
+    expect(clauses('{下|した}のタブは４つ。あとでひとつずつ{案内|あんない}するね。')).toEqual(['{下|した}のタブは４つ。', 'あとでひとつずつ{案内|あんない}するね。']);
+    for (const m of [...TOUR_STEPS.map((s) => s.ja), ...ALL_MARKS().map((x) => x.ja)]) {
+      expect(clauses(m).join('')).toBe(m);
+      for (const c of clauses(m)) expect((c.match(/\{/g) ?? []).length, c).toBe((c.match(/\}/g) ?? []).length);
+      // A clause fits on one line of the bubble on a narrow phone: under 16 full-width characters (a Latin letter is about half).
+      for (const c of clauses(m)) {
+        const bare = c.replace(/\{([^|}]+)\|[^}]+\}/g, '$1');
+        expect([...bare].reduce((n, ch) => n + (ch.charCodeAt(0) < 0x2000 ? 0.55 : 1), 0), bare).toBeLessThan(15.9);
+      }
+    }
+  });
 });

@@ -47,19 +47,19 @@ describe('1.20: the introduction is shown at every start until it is released', 
     const { TourOverlay } = await import('./ui/tour/TourOverlay');
     const first = TOUR_STEPS[0]!;
     const released = render(<TourOverlay route={{ name: 'home' }} />);
-    expect(released.container.querySelector('.tour-main')?.getAttribute('lang')).toBe('ja');
-    expect(released.container.textContent).not.toContain(first.sv);
+    expect(document.body.querySelector('.tour-main')?.getAttribute('lang')).toBe('ja');
+    expect(document.body.textContent).not.toContain(first.sv);
     // 1.20.3: nothing skips the introduction; every bubble has one button, Fortsätt.
     expect(screen.queryByRole('button', { name: 'Hoppa över' })).toBeNull();
-    expect(released.container.querySelectorAll('.tour-bubble button').length).toBe(1);
+    expect(document.body.querySelectorAll('.tour-bubble button').length).toBe(1);
     expect(screen.getByRole('button', { name: 'Fortsätt' })).toBeTruthy();
     released.unmount();
     setIntroEveryStartForTests(true);
-    const dev = render(<TourOverlay route={{ name: 'home' }} />);
+    render(<TourOverlay route={{ name: 'home' }} />);
     // 1.20.3: the Swedish line is behind the developer's SV switch, so the bubble looks as it will for Urara.
-    expect(dev.container.querySelector('.tour-dev-sv')).toBeNull();
+    expect(document.body.querySelector('.tour-dev-sv')).toBeNull();
     fireEvent.click(screen.getByRole('button', { name: 'Visa svenska (utvecklare)' }));
-    expect(dev.container.querySelector('.tour-dev-sv')?.textContent).toBe(first.sv);
+    expect(document.body.querySelector('.tour-dev-sv')?.textContent).toBe(first.sv);
     localStorage.removeItem('swechan.intro.sv');
   });
 });
