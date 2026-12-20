@@ -462,7 +462,7 @@ export function genImagePick(ref: SenseRef, ctx: GenContext): ChoiceExercise | n
   const rng = createRng(ctx.seed + 6);
   const wrong = imageDistractors(ref, ctx, rng);
   if (!wrong) return null;
-  const opt = (r: LexRef): ChoiceOption => ({ senseId: r.sense.id, label: lemmaLabel(r.entry), lang: 'sv', image: r.sense.id });
+  const opt = (r: LexRef): ChoiceOption => ({ senseId: r.sense.id, label: lemmaLabel(r.entry), lang: 'sv', image: r.sense.id, ja: r.sense.ja });
   const { options, correctIndex } = assemble(opt(ref), wrong.map(opt), rng);
   return {
     type: 'image_pick', senseId: ref.sense.id, dimension: 'meaning', pos: ref.entry.pos,

@@ -236,8 +236,8 @@ export function coachFor(item: LearnPlanItem | undefined): CoachMark[] {
       '{今度|こんど}は{逆|ぎゃく}。{日本語|にほんご}を{見|み}て、スウェーデン{語|ご}を{選|えら}びます。',
       'Nu åt andra hållet: du ser japanskan och väljer det svenska ordet.')];
     case 'image_pick': return [M('pick', 'jonathan', ['.options', '.exercise'],
-      '{答|こた}えが{絵|え}のこともあります。{言葉|ことば}に{合|あ}う{絵|え}を{選|えら}んでね。',
-      'Ibland är svaren bilder. Välj bilden som passar ordet.')];
+      '{答|こた}えは{日本語|にほんご}つきの{絵|え}。{言葉|ことば}に{合|あ}う{絵|え}を{選|えら}んでね。',
+      'Ibland är svaren bilder, med japanskan under. Välj bilden som passar ordet.')];
     case 'context_choice': return [M('context', 'jonathan-funderar', ['.exercise'],
       '{空|あ}いているところに、{入|はい}る{言葉|ことば}を{選|えら}んでね。',
       'Välj ordet som passar i luckan.')];

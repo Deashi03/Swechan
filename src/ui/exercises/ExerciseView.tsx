@@ -25,6 +25,7 @@ import { posJa, posSv } from '../../learning/exercises/generate';
 import { isChoice, isGender, isMatch, type ChoiceExercise, type ExerciseInstance, type ExerciseResult, type TypedExercise } from '../../learning/exercises/types';
 import { useSettings } from '../app/hooks';
 import { Ja, LangText } from '../components/Ja';
+import { stripFurigana } from '../../content/furigana';
 import { fitWord } from '../components/fitWord';
 import { Icon } from '../components/Icon';
 import { useSlowPress } from '../components/SpeakButton';
@@ -214,8 +215,9 @@ function ChoiceView({ ex, onDone, onUndo }: ViewProps<ChoiceExercise>) {
             // 1.18 (del 2, A4): the check is drawn in the right option.
             const key = <span className="opt-key" aria-hidden>{cls === 'correct' ? <svg className="draw-check" viewBox="0 0 24 24" width={14} height={14}><path d="M5 12.5l4.5 4.5L19 7.5" pathLength={1} /></svg> : i + 1}</span>;
             return o.image ? (
-              <button key={i} ref={(el) => { optRefs.current[i] = el; }} className={`option image-option ${cls}`} style={{ '--i': i } as React.CSSProperties} onClick={() => choose(i)} disabled={answered} aria-label={answered ? o.label : `Bild ${i + 1}`}>
+              <button key={i} ref={(el) => { optRefs.current[i] = el; }} className={`option image-option ${cls}`} style={{ '--i': i } as React.CSSProperties} onClick={() => choose(i)} disabled={answered} aria-label={answered ? o.label : `Bild ${i + 1}${o.ja ? `: ${stripFurigana(o.ja)}` : ''}`}>
                 <WordImage senseId={o.image} size={140} label={answered ? o.label : `Bild ${i + 1}`} />
+                {o.ja && <LangText text={o.ja} lang="ja" jaClassName="ja-gloss opt-ja" />}
                 {answered && <span className="opt-label" lang="sv">{o.label}</span>}
                 {key}
               </button>
