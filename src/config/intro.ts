@@ -35,3 +35,19 @@ export function tourOffForScripts(): boolean {
   if (import.meta.env.MODE === 'test') return false;
   try { return localStorage.getItem('swechan.tour') === 'off'; } catch { return false; }
 }
+
+/**
+ * 1.20.11 (produktägaren 20 december): a temporary "Skippa tutorial" button in every bubble, for the days before
+ * the app is given. TO REMOVE IT (the update of 24 December with the example sentences and the chapter tests'
+ * content does this): set `TEMPORARY_SKIP_BUTTON` to false. Nothing else is needed; the button, its test
+ * (src/v120intro.test.tsx, "1.20.11") and this block can then be deleted at leisure.
+ */
+export const TEMPORARY_SKIP_BUTTON = true;
+let skipOverride: boolean | null = null;
+/** Test hook: null = follow the configuration (tests default to "no button", the behaviour of the finished app). */
+export const setIntroSkipForTests = (v: boolean | null) => { skipOverride = v; };
+export function introSkipAllowed(): boolean {
+  if (skipOverride !== null) return skipOverride;
+  if (import.meta.env.MODE === 'test') return false;
+  return TEMPORARY_SKIP_BUTTON;
+}

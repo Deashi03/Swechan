@@ -62,4 +62,22 @@ describe('1.20: the introduction is shown at every start until it is released', 
     expect(document.body.querySelector('.tour-dev-sv')?.textContent).toBe(first.sv);
     localStorage.removeItem('swechan.intro.sv');
   });
+
+  it('1.20.11: has a temporary Skippa tutorial button, which ends the introduction', async () => {
+    const { introSkipAllowed, setIntroSkipForTests } = await import('./config/intro');
+    await setupTestEnv();
+    resetTourForTests();
+    await startTour();
+    const { TourOverlay } = await import('./ui/tour/TourOverlay');
+    const { getTour } = await import('./tour/tourState');
+    const off = render(<TourOverlay route={{ name: 'home' }} />);
+    expect(introSkipAllowed()).toBe(false);
+    expect(screen.queryByRole('button', { name: 'Skippa tutorial' })).toBeNull();
+    off.unmount();
+    setIntroSkipForTests(true);
+    render(<TourOverlay route={{ name: 'home' }} />);
+    await act(async () => { fireEvent.click(screen.getByRole('button', { name: 'Skippa tutorial' })); });
+    expect(getTour()).toMatchObject({ active: false, skipped: true });
+    setIntroSkipForTests(null);
+  });
 });
