@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { PageSkeleton } from '../components/Skeleton';
 import { finishPersonalLearn, savePersonalLearn, startOrResumePersonalLearn } from '../../modules/savedWords';
-import { navigate } from '../app/router';
+import { navigate, leaveTo } from '../app/router';
 import { LearnSession } from './LearnSession';
 
 type PL = Awaited<ReturnType<typeof startOrResumePersonalLearn>>;
@@ -16,9 +16,9 @@ export function PersonalLearnScreen() {
       state={pl.learn}
       poolSenseIds={pl.senseIds}
       onSave={(learn) => savePersonalLearn({ ...pl, learn })}
-      onExit={() => navigate({ name: 'review' })}
+      onExit={() => leaveTo({ name: 'review' })}
       finishedLabel="Lägg orden i min repetition"
-      onFinished={async () => { await finishPersonalLearn(); navigate({ name: 'review' }, { replace: true }); }}
+      onFinished={async () => { await finishPersonalLearn(); leaveTo({ name: 'review' }); }}
     />
   );
 }

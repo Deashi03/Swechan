@@ -10,7 +10,7 @@ import { getContent } from '../../content/repository';
 import { answerTextReview, ensureTextReview, getTextReview } from '../../daily/textReview';
 import { todayStudyDate } from '../../lib/clock';
 import type { TextReviewRecord } from '../../storage/types';
-import { navigate } from '../app/router';
+import { leaveTo } from '../app/router';
 import { useModuleBody } from '../app/useModuleBody';
 import { TogetherAvatar } from '../avatar/Avatar';
 import { Icon } from '../components/Icon';
@@ -24,7 +24,7 @@ export function TextReviewScreen() {
     return (
       <div className="stack">
         <p>Ingen text att repetera i dag. Textrepetitionen kommer efter dagens ordrepetition, när du har läst minst en modul klart.</p>
-        <button className="btn block" onClick={() => navigate({ name: 'home' })}>Till startsidan</button>
+        <button className="btn block" onClick={() => leaveTo({ name: 'home' })}>Till startsidan</button>
       </div>
     );
   }
@@ -45,7 +45,7 @@ function TextReviewBody({ initial }: { initial: TextReviewRecord }) {
   return (
     <div className="stack">
       <div className="session-bar">
-        <button className="icon-btn" onClick={() => navigate({ name: 'home' })} aria-label="Tillbaka till startsidan"><Icon name="close" /></button>
+        <button className="icon-btn" onClick={() => leaveTo({ name: 'home' })} aria-label="Tillbaka till startsidan"><Icon name="close" /></button>
         <strong className="grow">Textrepetition · {meta.titleSv}</strong>
       </div>
       {phase === 'text' && (
@@ -72,7 +72,7 @@ function TextReviewBody({ initial }: { initial: TextReviewRecord }) {
           <TogetherAvatar />
           <h1>Textrepetitionen är klar!</h1>
           <p className="muted">I morgon kommer en ny text.</p>
-          <button className="btn block" onClick={() => navigate({ name: 'home' })}>Till startsidan</button>
+          <button className="btn block" onClick={() => leaveTo({ name: 'home' })}>Till startsidan</button>
           <button className="btn ghost" onClick={() => setPhase('text')}>Läs texten igen</button>
         </div>
       )}
