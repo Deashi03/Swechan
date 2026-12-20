@@ -377,7 +377,8 @@ try {
       await p4.locator('.tour[data-step="hello"]').waitFor();
       assert((await p4.locator('.tour-main[lang="ja"]').count()) === 1, `1.20: the bubble speaks Japanese (${round})`);
       assert((await p4.locator('.tour-dev-sv').count()) === 0 && (await p4.locator('.tour-sv-btn').count()) === 1, `1.20.3: the Swedish line is behind the SV switch while the introduction is developed (${round})`);
-      assert((await p4.locator('.tour-bubble .btn').count()) === 1 && (await p4.locator('.tour-bubble .btn').innerText()) === 'Fortsätt', `1.20.3: the bubble has one button, Fortsätt, and no way to skip (${round})`);
+      // 1.20.11: the temporary Skippa tutorial button stands beside it until 24 December (config/intro.ts).
+      assert((await p4.locator('.tour-bubble .btn:not(.ghost)').count()) === 1 && (await p4.locator('.tour-bubble .btn:not(.ghost)').innerText()) === 'Fortsätt', `1.20.3: the bubble's main button is Fortsätt (${round})`);
     }
     // The overview (act 1), the whole tutorial module with its pauses (act 2), and on to act 3.
     const seen4 = await walkIntro(p4, (seen) => seen.at(-1) === 'today');
