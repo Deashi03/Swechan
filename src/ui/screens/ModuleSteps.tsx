@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react';
 import { getContent } from '../../content/repository';
 import { completeStep, getModuleProgress, learnPartWaiting, moduleLock, saveLearnState, startOrResumeLearn } from '../../modules/moduleService';
 import type { LearnSessionState } from '../../storage/types';
-import { navigate } from '../app/router';
+import { navigate, leaveTo } from '../app/router';
 import { useToday } from '../app/hooks';
 import { LearnSession } from './LearnSession';
 
@@ -57,11 +57,11 @@ export function ModuleLearnScreen({ id }: { id: string }) {
       state={state}
       poolSenseIds={m.words.map((w) => w.senseId)}
       onSave={(s) => saveLearnState(id, s)}
-      onExit={() => navigate({ name: 'module', id })}
+      onExit={() => leaveTo({ name: 'module', id })}
       finishedLabel={morePartsAfterThis ? 'Klart för i dag – nästa del i morgon' : 'Vidare till läsningen'}
       onFinished={async () => {
         if (!alreadyDone) await completeStep(id, 'learn');
-        navigate(morePartsAfterThis ? { name: 'module', id } : { name: 'read', id }, { replace: true });
+        leaveTo(morePartsAfterThis ? { name: 'module', id } : { name: 'read', id });
       }}
     />
   );

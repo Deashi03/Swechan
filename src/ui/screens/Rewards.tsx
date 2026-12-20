@@ -22,7 +22,7 @@ import { getPendingRewards, markChapterTalk, openReward } from '../../rewards/re
 import { getDb, getMeta } from '../../storage/db';
 import type { PlacementResult, RewardRecord } from '../../storage/types';
 import { useTrackPath } from '../app/hooks';
-import { goBack, href, navigate } from '../app/router';
+import { goBack, href, leaveTo } from '../app/router';
 import { useHop } from './Courses';
 import { showStigarNext } from './Explore';
 import { stigRouteFor } from '../home/stigar';
@@ -115,13 +115,13 @@ export function RewardScreen() {
     return (
       <div className="celebrate stack">
         <p className="muted">Inga kistor väntar just nu.</p>
-        <button className="btn block" onClick={() => navigate({ name: 'home' }, { replace: true })}>Till startsidan</button>
+        <button className="btn block" onClick={() => leaveTo({ name: 'home' })}>Till startsidan</button>
       </div>
     );
   }
   const more = index < queue.length - 1;
   // 1.18 (del 1, B1): after the last chest, on to the stig of the module just finished (Urara's hop), if any.
-  const leave = () => { if (path && hop) { showStigarNext(); navigate(stigRouteFor(path, hop.from), { replace: true }); } else navigate({ name: 'home' }, { replace: true }); };
+  const leave = () => { if (path && hop) { showStigarNext(); leaveTo(stigRouteFor(path, hop.from)); } else leaveTo({ name: 'home' }); };
   const goOn = () => { if (more) { setRec(null); setIndex(index + 1); } else leave(); };
 
   if (current.kind === 'chapter') {
@@ -295,7 +295,7 @@ export function ChapterTalk({ chapter }: { chapter: number }) {
   }, [ids, repo]);
   const prompt = useMemo(() => (Array.isArray(bodies) && ctx ? buildChapterPrompt(chapter, bodies, repo, { estimatedLevel: ctx.placement?.estimatedLevel ?? null, knownWordCount: ctx.known }) : ''), [bodies, ctx, chapter, repo]);
   const [copied, setCopied] = useState(false);
-  const back = () => navigate({ name: 'chapters' });
+  const back = () => leaveTo({ name: 'chapters' });
   if (rec === undefined) return <PageSkeleton />;
   if (!rec || !rec.moduleIds.length) return <div className="stack"><p>Kistan är inte öppnad än.</p><button className="btn secondary" onClick={back}>Till kistorna</button></div>;
   if (bodies === 'error') return <div className="stack"><p>Modulerna kunde inte laddas just nu.</p><button className="btn secondary" onClick={() => setBodies(null)}>Försök igen</button></div>;

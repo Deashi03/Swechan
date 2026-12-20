@@ -302,6 +302,9 @@ Svaret och Fortsätt kommer i samma ögonblick som trycket, snabba tryck i följ
 ## v1.20.5 – Modulerna utan hack (klar)
 Sex orsaker till väntan och hack i en modul är borta, och `npm run perf:module` mäter varje tryck i en hel modul i en emulerad telefon (`docs/perf-module.md`).
 
+## v1.20.9 – Tillbaka utan loopar, Börja alltid på skärmen (klar)
+Alla tillbaka-knappar följer två regler (ARCHITECTURE.md beslut 69), och modulmenyn och bladen hamnar alltid på skärmen ovanför flikraden (beslut 70).
+
 ## Senare: repetitionsmotorn, resten (hette tidigare 1.6, 1.5 och 1.4)
 - Repetitionsbördan: minnesmål och längre intervall (produktägaren 12 december: skjuts till en senare uppdatering).
 - Böjning utan grundform.

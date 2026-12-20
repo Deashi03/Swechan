@@ -1,10 +1,12 @@
 import { useEffect, useRef, type ReactNode } from 'react';
+import { createPortal } from 'react-dom';
 import { Icon } from './Icon';
 
 /**
  * Modal bottom sheet. Rendered on top of the current screen WITHOUT
  * unmounting it, so an exercise or reading position underneath is preserved.
  * 1.5: drag the top of the sheet down to close it, as on iPhone.
+ * 1.20.9: in a portal on <body>, so that no scroll container around it can clip it or put it under the tab bar.
  */
 export function BottomSheet({ title, onClose, children, headerExtra }: { title: string; onClose: () => void; children: ReactNode; headerExtra?: ReactNode }) {
   const ref = useRef<HTMLDivElement>(null);
@@ -41,7 +43,7 @@ export function BottomSheet({ title, onClose, children, headerExtra }: { title: 
       window.scrollTo(0, scrollY);
     };
   }, [onClose]);
-  return (
+  return createPortal(
     <>
       <div className="sheet-backdrop" onClick={onClose} />
       <div className="sheet" role="dialog" aria-modal="true" aria-label={title} ref={ref} tabIndex={-1}>
@@ -55,6 +57,7 @@ export function BottomSheet({ title, onClose, children, headerExtra }: { title: 
         </div>
         <div className="sheet-body">{children}</div>
       </div>
-    </>
+    </>,
+    document.body,
   );
 }

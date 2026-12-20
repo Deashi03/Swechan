@@ -8,7 +8,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { getContent } from '../../content/repository';
 import { genPairDrill } from '../../learning/exercises/generate';
 import { endSessionFx, startSessionFx } from '../../feedback/sessionFx';
-import { navigate } from '../app/router';
+import { leaveTo } from '../app/router';
 import { ExerciseView } from '../exercises/ExerciseView';
 import { FrameFoot, SessionFrame } from '../session/SessionFrame';
 import { Icon } from '../components/Icon';
@@ -23,7 +23,7 @@ export function PairDrillScreen({ a, b }: { a: string; b: string }) {
   useEffect(() => { startSessionFx(); return () => endSessionFx(1500); }, []);
   useEffect(() => { void repo.ensureSenses([a, b]).catch(() => undefined).then(() => setReady(true)); }, [a, b, repo]);
   const items = useMemo(() => (ready ? genPairDrill(a, b, repo) : []), [ready, a, b, repo, round]);
-  const exit = () => navigate({ name: 'review' });
+  const exit = () => leaveTo({ name: 'review' });
   if (!ready) return <PageSkeleton />;
   const la = repo.getLex(a)?.entry.lemma ?? a, lb = repo.getLex(b)?.entry.lemma ?? b;
   if (!items.length) {

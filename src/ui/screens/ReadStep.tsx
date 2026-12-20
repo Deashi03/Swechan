@@ -18,7 +18,7 @@ import { completeStep, getModuleProgress, saveReadState } from '../../modules/mo
 import { getPendingRewards } from '../../rewards/rewards';
 import { saveTextEntries } from '../../daily/textReview';
 import { isNewInText, newWordContext, type NewWordContext } from '../../content/newWords';
-import { navigate } from '../app/router';
+import { navigate, leaveTo } from '../app/router';
 import { useModuleBody } from '../app/useModuleBody';
 import { useSettings, useTrackPath } from '../app/hooks';
 import { stigRouteFor } from '../home/stigar';
@@ -59,7 +59,7 @@ export function ReadStep({ id }: { id: string }) {
   return (
     <div className="stack">
       <div className="session-bar">
-        <button className="icon-btn" onClick={() => navigate({ name: 'module', id })} aria-label="Tillbaka till modulen"><Icon name="close" /></button>
+        <button className="icon-btn" onClick={() => leaveTo({ name: 'module', id })} aria-label="Tillbaka till modulen"><Icon name="close" /></button>
         <strong className="grow">Steg 2 · Läsning</strong>
       </div>
       {phase === 'text' && <ReadingText moduleId={id} onDone={async (entryIds) => { await saveTextEntries(id, entryIds); await saveReadState(id, { answers: {}, questionIndex: 0, textRead: true }); setPhase('questions'); }} />}
@@ -73,7 +73,7 @@ export function ReadStep({ id }: { id: string }) {
           onFinish={async () => {
             await completeStep(id, 'read');
             // 1.11 (etapp 8): a finished chapter or course opens its chest or trophy instead of the usual celebration.
-            if ((await getPendingRewards().catch(() => [])).length) navigate({ name: 'reward' }, { replace: true });
+            if ((await getPendingRewards().catch(() => [])).length) leaveTo({ name: 'reward' });
             else setPhase('done');
           }}
         />
@@ -88,7 +88,7 @@ export function ReadStep({ id }: { id: string }) {
 export const AUTO_STIG_MS = 3200;
 function ModuleDone({ id, conversation, onReread }: { id: string; conversation: boolean; onReread: () => void }) {
   const path = useTrackPath();
-  const go = () => { showStigarNext(); navigate(path ? stigRouteFor(path, id) : { name: 'explore' }, { replace: true }); };
+  const go = () => { showStigarNext(); leaveTo(path ? stigRouteFor(path, id) : { name: 'explore' }); };
   const stay = useRef(false);
   useEffect(() => {
     const t = setTimeout(() => { if (!stay.current) go(); }, AUTO_STIG_MS);

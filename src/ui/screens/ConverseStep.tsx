@@ -11,7 +11,7 @@ import { chatGptProvider } from '../../conversation/provider';
 import { completeStep, getModuleProgress } from '../../modules/moduleService';
 import { getDb, getMeta } from '../../storage/db';
 import type { PlacementResult } from '../../storage/types';
-import { navigate } from '../app/router';
+import { leaveTo } from '../app/router';
 import { useModuleBody } from '../app/useModuleBody';
 import { LessonLoadError } from './ReadStep';
 import { Avatar } from '../avatar/Avatar';
@@ -42,7 +42,7 @@ export function ConverseStep({ id }: { id: string }) {
         <Avatar name="jonathan-applad" size={140} label="Jonathan applåderar" />
         <h1>Samtalet är klart!</h1>
         <p className="muted">Orden från ”{m.titleSv}” finns nu i din repetition.</p>
-        <button className="btn block" onClick={() => navigate({ name: 'home' })}>Till startsidan</button>
+        <button className="btn block" onClick={() => leaveTo({ name: 'home' })}>Till startsidan</button>
       </div>
     );
   }
@@ -56,7 +56,7 @@ export function ConverseStep({ id }: { id: string }) {
   return (
     <div className="stack">
       <div className="session-bar">
-        <button className="icon-btn" onClick={() => navigate({ name: 'module', id })} aria-label="Tillbaka till modulen"><Icon name="close" /></button>
+        <button className="icon-btn" onClick={() => leaveTo({ name: 'module', id })} aria-label="Tillbaka till modulen"><Icon name="close" /></button>
         <strong className="grow">Steg 3 · Samtal</strong>
       </div>
       <div className="card tint-converse stack-sm">
