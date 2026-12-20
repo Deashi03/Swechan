@@ -1,10 +1,6 @@
 # Projektstatus – nuläge
 
-<<<<<<< HEAD
-**Version:** 1.20.11 (2026-12-20) · **Senast uppdaterad:** 2026-12-19 · **Gren:** `main` (publiceras via GitHub Pages)
-=======
-**Version:** 1.20.9 (2026-12-20) · **Senast uppdaterad:** 2026-12-20 · **Gren:** `main` (publiceras via GitHub Pages)
->>>>>>> e638f2ebbd34e5515bdde2c52f9eb8e8a26101e5
+**Version:** 1.20.11 (2026-12-20) · **Senast uppdaterad:** 2026-12-20 · **Gren:** `main` (publiceras via GitHub Pages)
 
 Läs den här filen först. Historik: `changelog/` (en fil per release eller etapp; läs bara den du behöver) och arkivet `CHANGELOG.md` (till och med 2026-11-18; läs aldrig hela).
 
