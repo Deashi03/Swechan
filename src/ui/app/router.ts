@@ -176,7 +176,7 @@ export function navigate(r: Route, opts: { replace?: boolean; viaTab?: boolean }
 }
 
 /**
- * 1.20.7: the rules for every way back in the app (ARCHITECTURE.md beslut 69). Produktägaren: the back arrow
+ * 1.20.9: the rules for every way back in the app (ARCHITECTURE.md beslut 69). Produktägaren: the back arrow
  * sometimes went round in a loop (modulen → kategorin → modulen …), because a session was left by putting the
  * module page on top of it, and the module's back arrow then put the category on top of the module.
  *

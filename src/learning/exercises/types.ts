@@ -28,8 +28,9 @@ export const isPractice = (t: string) => (PRACTICE_TYPES as string[]).includes(t
 export const LISTEN_TYPES: ExerciseType[] = ['listen_choice', 'listen_sentence'];
 
 
-/** `image`: sense id whose picture is the option (image_pick); the label is revealed with the result. */
-export type ChoiceOption = { senseId: string | null; label: string; lang: 'sv' | 'ja'; image?: string };
+/** `image`: sense id whose picture is the option (image_pick); the label is revealed with the result.
+ *  `ja` (1.20.4, product owner): the Japanese word shown under the picture from the start, so no option is a picture alone. */
+export type ChoiceOption = { senseId: string | null; label: string; lang: 'sv' | 'ja'; image?: string; ja?: string };
 
 /** pos (1.4.1): the word class of the answer word, shown with the question ("verb · 動詞"). */
 type Base = { senseId: string; dimension: Dimension; pos?: string };

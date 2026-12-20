@@ -39,7 +39,7 @@ const inDaysSv = (n: number) => (n <= 1 ? 'I morgon' : `Om ${n} dagar`);
 const MARGIN = 12;
 
 /**
- * 1.20.7 (produktägaren: "Börja" hamnade utanför skärmen): the part of the screen the menu may use – the visible
+ * 1.20.9 (produktägaren: "Börja" hamnade utanför skärmen): the part of the screen the menu may use – the visible
  * viewport (iPhone's toolbars and the keyboard excluded) above the tab bar.
  */
 export function menuArea(): { top: number; bottom: number } {
@@ -88,7 +88,7 @@ export function ModuleMenu({ target, path, newWords, tone, onClose }: { target: 
   }, [target.moduleId, target.state]);
 
   // Place the menu below the module when there is room, otherwise above; it grows from the module's centre.
-  // 1.20.7: placed again whenever its size or the visible screen changes (pictures, fonts, the iPhone's toolbars).
+  // 1.20.9: placed again whenever its size or the visible screen changes (pictures, fonts, the iPhone's toolbars).
   useLayoutEffect(() => {
     const el = ref.current;
     if (!el) return;
@@ -133,7 +133,7 @@ export function ModuleMenu({ target, path, newWords, tone, onClose }: { target: 
   const started = !!progress && progress.status !== 'completed';
   const stateChip = target.state === 'done' ? 'Klar' : target.state === 'current' ? 'I dag' : target.inDays !== undefined ? inDaysSv(target.inDays) : started ? 'Påbörjad' : null;
 
-  // 1.20.7: in a portal on <body>, so that no scrolling stig or swiped page around it can clip it or put it
+  // 1.20.9: in a portal on <body>, so that no scrolling stig or swiped page around it can clip it or put it
   // under the tab bar (on iPhone a scroll container can trap a fixed element).
   return createPortal(
     <>

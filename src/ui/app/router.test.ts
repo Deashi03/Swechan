@@ -31,7 +31,7 @@ describe('goBack', () => {
     navigate({ name: 'reviewSession', mode: 'daily' });
     navigate({ name: 'review' });
     goBack({ name: 'home' });
-    // 1.20.7: Hem lies behind in the history, so the arrow goes back to it instead of putting it on top.
+    // 1.20.9: Hem lies behind in the history, so the arrow goes back to it instead of putting it on top.
     expect(go).toHaveBeenCalledWith(-3);
     expect(back).not.toHaveBeenCalled();
     back.mockRestore();
@@ -39,7 +39,7 @@ describe('goBack', () => {
   });
 });
 
-/** 1.20.7 (produktägaren: tillbaka-knappen gick ibland runt i en loop): the rules in ARCHITECTURE.md beslut 69. */
+/** 1.20.9 (produktägaren: tillbaka-knappen gick ibland runt i en loop): the rules in ARCHITECTURE.md beslut 69. */
 describe('the ways back never loop', () => {
   beforeEach(() => { history.replaceState(null, '', '#/'); resetTrailForTests(); });
   const settle = () => new Promise((r) => setTimeout(r, 30));

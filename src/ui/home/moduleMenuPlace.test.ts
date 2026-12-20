@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { placeMenu } from './ModuleMenu';
 
-/** 1.20.7 (produktägaren: modulens "Börja" hamnade utanför skärmen): the menu always fits above the tab bar. */
+/** 1.20.9 (produktägaren: modulens "Börja" hamnade utanför skärmen): the menu always fits above the tab bar. */
 describe('placeMenu', () => {
   const area = { top: 12, bottom: 700 };
   const fits = (p: { top: number; maxH: number }, h: number) => {

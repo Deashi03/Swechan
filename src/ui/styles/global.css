@@ -17,6 +17,13 @@ body {
   overscroll-behavior-y: none;
 }
 button, input, select, textarea { font: inherit; color: inherit; }
+/* 1.20.8 (product owner): a long press on an empty part of the screen must not select the whole page
+   (iOS selects every block it can). Nothing is selectable by default; the text itself is. Buttons stay
+   unselectable so a press on an option never starts a selection. */
+body { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+:where(p, h1, h2, h3, h4, h5, h6, li, dd, dt, blockquote, td, th, figcaption, ruby, [lang], .ja) { -webkit-user-select: text; user-select: text; -webkit-touch-callout: default; }
+:where(input, textarea, [contenteditable="true"]) { -webkit-user-select: text; user-select: text; -webkit-touch-callout: default; }
+:where(button, [role="button"], a, label, .tabbar, nav) :where(*), button, [role="button"] { -webkit-user-select: none; user-select: none; }
 /* 1.20.4 (produktägaren: varje knapp ska svara direkt, också vid snabba tryck i följd): without this, Safari on
    iPhone can read two quick taps as a double tap (zoom) and never send the second one to the button. Until now
    only some of the buttons had it (.btn, .icon-btn …); the answer options, the å ä ö keys, the ⋯ button and the
@@ -326,6 +333,8 @@ a.list-item { text-decoration: none; color: inherit; }
 .option.image-option .opt-key { position: absolute; top: 8px; left: 8px; background: var(--c-surface); }
 .option.image-option .word-image { width: 100% !important; height: auto !important; aspect-ratio: 1; max-width: 150px; }
 .option.image-option .opt-label { font-weight: 700; font-size: var(--fs-sm); }
+/* 1.20.4: the Japanese word under every picture option (no option is a picture alone). */
+.option.image-option .opt-ja { display: block; text-align: center; font-size: var(--fs-sm); line-height: 1.7; word-break: keep-all; overflow-wrap: anywhere; }
 .intro-picture { display: flex; flex-direction: column; align-items: center; gap: 4px; }
 
 /* 1.2: the dictionary's letter row (the word list shows one letter at a time). */
@@ -708,7 +717,7 @@ html[data-theme='dark'] .path-side.grund { color: var(--c-grund); }
 .menu-words .word-image { border-radius: 12px; }
 .menu-note { margin: 0; }
 .menu-actions { display: grid; gap: 8px; }
-/* 1.20.7: when the menu is taller than the screen its content scrolls and the buttons stay at the bottom edge. */
+/* 1.20.9: when the menu is taller than the screen its content scrolls and the buttons stay at the bottom edge. */
 .module-menu .menu-actions { position: sticky; bottom: -14px; margin: 0 -14px -14px; padding: 10px 14px 14px; background: var(--c-surface); z-index: 1; }
 @keyframes menu-grow { from { transform: scale(0.55); opacity: 0; } }
 @keyframes menu-shrink { to { transform: scale(0.8); opacity: 0; } }
@@ -1003,7 +1012,8 @@ html[data-theme='dark'] .uni-dot.tone-stem, html.dark .uni-dot.tone-stem { --ton
 .tour-body { gap: 10px; align-items: flex-start; }
 .tour-avatar { flex: none; width: 52px; display: flex; justify-content: center; }
 /* 1.20: Japanese is the bubble's main text; the Swedish line under it is shown only while the introduction is developed. */
-.tour-main { margin: 0; font-weight: 600; line-height: 1.75; line-break: strict; text-wrap: pretty; }
+.tour-main { margin: 0; font-size: 0.95em; font-weight: 600; line-height: 1.75; }
+.tour-clause { display: inline-block; }
 .tour-sv-btn { border: 1px dashed var(--c-border); background: none; color: var(--c-text-muted); border-radius: 8px; padding: 2px 8px; font-size: 0.75rem; }
 .tour-sv-btn[aria-pressed="true"] { color: var(--c-primary); border-color: var(--c-primary); }
 .tour-dev-sv { margin: 0; padding-top: 4px; border-top: 1px dashed var(--c-border); }

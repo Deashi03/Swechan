@@ -31,6 +31,11 @@ describe('ExerciseView – pictures (0.6)', () => {
     const opts = screen.getAllByRole('button').filter((b) => b.classList.contains('image-option'));
     expect(opts).toHaveLength(4);
     for (const o of ex.options) if (o.senseId !== 's.kofta.1') expect(screen.queryByText(o.label)).toBeNull();
+    // 1.20.4: every picture option carries its Japanese word from the start.
+    for (const [i, o] of ex.options.entries()) {
+      expect(o.ja).toBeTruthy();
+      expect(opts[i]!.querySelector('.opt-ja')).not.toBeNull();
+    }
     fireEvent.click(opts[ex.correctIndex]!);
     fireEvent.click(screen.getByRole('button', { name: 'Fortsätt' }));
     expect(results).toEqual([expect.objectContaining({ outcome: 'first', exerciseType: 'image_pick', dimension: 'meaning' })]);

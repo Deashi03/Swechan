@@ -6,7 +6,7 @@ import { Icon } from './Icon';
  * Modal bottom sheet. Rendered on top of the current screen WITHOUT
  * unmounting it, so an exercise or reading position underneath is preserved.
  * 1.5: drag the top of the sheet down to close it, as on iPhone.
- * 1.20.7: in a portal on <body>, so that no scroll container around it can clip it or put it under the tab bar.
+ * 1.20.9: in a portal on <body>, so that no scroll container around it can clip it or put it under the tab bar.
  */
 export function BottomSheet({ title, onClose, children, headerExtra }: { title: string; onClose: () => void; children: ReactNode; headerExtra?: ReactNode }) {
   const ref = useRef<HTMLDivElement>(null);
