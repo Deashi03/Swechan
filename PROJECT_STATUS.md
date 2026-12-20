@@ -1,6 +1,6 @@
 # Projektstatus – nuläge
 
-**Version:** 1.20.9 (2026-12-20) · **Senast uppdaterad:** 2026-12-20 · **Gren:** `main` (publiceras via GitHub Pages)
+**Version:** 1.20.10 (2026-12-20) · **Senast uppdaterad:** 2026-12-20 · **Gren:** `main` (publiceras via GitHub Pages)
 
 Läs den här filen först. Historik: `changelog/` (en fil per release eller etapp; läs bara den du behöver) och arkivet `CHANGELOG.md` (till och med 2026-11-18; läs aldrig hela).
 
@@ -11,6 +11,7 @@ Läs den här filen först. Historik: `changelog/` (en fil per release eller eta
   - Modulerna har tre steg: ord, lästext och samtalsprompt.
   - Övrigt: streak med freezes, ordbok med sökning på svenska, japanska och kana, sparade och egna ord, nivåtest, export och import med återställningspunkt, och offlineläge.
   - Tre stigar under Kurser: Vardagssvenska, Grundsvenska och Universitet (STEM, Humaniora och Samhälle som svepbara sidor, med valfritt fokus). Appen rekommenderar en modul om dagen och stigarna turas om; högst tio nya ord om dagen (fem i Grundsvenska).
+  - **1.20.10:** i *Para ihop* lämnar ett rätt par en tom plats; de andra orden flyttar inte upp (`.match-chip.gone` i `session.css`).
   - **1.20.8:** ett långt tryck på tom yta markerar inte hela skärmen (body är omarkerbar, text med `p`, rubriker, `lang` m.fl. är markerbar, knappar aldrig), och varje bildalternativ i `image_pick` visar japanskan (`ChoiceOption.ja`). Regel i hela appen: ingen övning visar en bild utan japanska (`src/v1208pictures.test.ts`). Markeringen är inte prövad på iPhone.
   - Fyra flikar: Hem (dagens modul och dagens repetition som två lika kort, veckan med sviten, Dagens ord), Kurser, Repetition och Ordbok. Statistik, Mina listor, Kapitel och pokaler, säkerhetskopia och Inställningar ligger på Uraras sida.
   - Övningarna har en gemensam ram med ljud, svit, Jonathan och Urara; repetitionen är ett kort per ord där färdigheterna turas om (FSRS).
