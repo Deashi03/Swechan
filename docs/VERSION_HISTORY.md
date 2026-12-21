@@ -4,6 +4,7 @@ En rad per version, nyast först. Raderna flyttades hit oförändrade från `PRO
 
 Nya versioner: lägg en rad överst här och skriv en fil i `changelog/`.
 
+- **1.20.13 (2026-12-21): luft under siffrorna hos Urara, *god jul* på julafton.** Rutorna med siffrorna låg tätt mot menyn på Uraras sida; nu är det samma avstånd som mellan de andra delarna. Dagens svenska ord är *god jul* den 24 december (`wordOfTheDayConfig` i `src/config/appConfig.ts`). Se `changelog/2026-12-21-1.20.13-urara-och-god-jul.md`.
 - **1.20.12 (2026-12-20): tipsrutorna kommer en gång och krockar inte med tangentbordet.** Tips som redan visats stannar sedda när introduktionen startar igen, de kommer inte alls efter *Skippa tutorial*, och tangentbordet hålls nere medan en tipsruta visas. Se `changelog/2026-12-20-1.20.12-tipsrutorna-en-gang.md`.
 - **1.20.11 (2026-12-20): tillfällig knapp *Skippa tutorial*.** En knapp i varje ruta avslutar hela introduktionen medan appen utvecklas. Den tas bort 24 december genom att `TEMPORARY_SKIP_BUTTON` i `src/config/intro.ts` sätts till `false`. Se `changelog/2026-12-20-1.20.11-tillfallig-skippa-knapp.md`.
 - **1.20.10 (2026-12-20): orden står kvar i *Para ihop*.** När ett rätt par har glidit ihop och försvunnit lämnar det en tom plats, och de andra orden stannar där de var i stället för att flytta upp. Se `changelog/2026-12-20-1.20.10-para-ihop-star-kvar.md`.
