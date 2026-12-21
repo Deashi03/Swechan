@@ -2,7 +2,7 @@
  * Central, non-UI configuration. Pedagogical and gamification rules live
  * here (or in user settings) — never hard-coded inside components.
  */
-export const APP_VERSION = '1.20.12';
+export const APP_VERSION = '1.20.13';
 
 /**
  * Development-phase switches (decided with the product owner in 0.3.1).
@@ -92,3 +92,14 @@ export const repetitionConfig = {
 export const externalLinks = {
   chatgpt: 'https://chatgpt.com/',
 } as const;
+
+/**
+ * Fixed "Dagens svenska ord" on given days of the year (`MM-DD` → senseId).
+ * Every other day the word is picked deterministically from the dictionary.
+ */
+export const wordOfTheDayConfig: { fixed: Record<string, string> } = {
+  fixed: {
+    /** Julafton. */
+    '12-24': 's.god-jul.1',
+  },
+};

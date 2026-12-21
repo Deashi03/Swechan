@@ -1130,6 +1130,7 @@ rt { letter-spacing: -0.03em; }
 .urara-hero { display: grid; justify-items: center; gap: 8px; text-align: center; }
 .urara-page .urara-profile-pic { width: 132px; height: 132px; }
 .urara-hero .urara-says { text-align: left; max-width: 360px; }
+.urara-page > .list { margin-top: var(--sp-4); } /* .list resets margin and beat .stack's gap: the stats touched the menu */
 .urara-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
 .urara-stat { display: grid; justify-items: center; gap: 2px; padding: 10px 4px; border-radius: 14px; background: var(--c-surface); border: 1px solid var(--c-border); text-decoration: none; color: inherit; }
 .urara-stat strong { font-size: var(--fs-lg); line-height: 1.1; }
