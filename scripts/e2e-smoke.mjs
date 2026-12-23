@@ -391,10 +391,17 @@ try {
     // 1.20.3: nothing skips the rest; it is walked to its end, the first module.
     const rest4 = await walkIntro(p4, async (seen) => seen.includes('start') && !(await p4.locator('.tour[data-step]').count()));
     assert(rest4.at(-1) === 'start', `1.20.3: the rest of the introduction is walked with Fortsätt to its last step (${rest4.at(-1)})`);
+    // The end of the tour is saved (meta 'tour'); then a new start shows neither the parcel nor a bubble.
+    const savedTour = () => p4.evaluate(() => new Promise((res) => { const r = indexedDB.open('swechan'); r.onsuccess = () => { const q = r.result.transaction('meta').objectStore('meta').get('tour'); q.onsuccess = () => { r.result.close(); res(q.result?.value ?? null); }; }; }));
+    let ended4 = await savedTour();
+    for (let i = 0; i < 20 && ended4?.active !== false; i++) { await p4.waitForTimeout(100); ended4 = await savedTour(); }
+    assert(ended4?.active === false && !!ended4.doneAt, `1.20.15: the end of the introduction is saved (${p4.url()}, ${JSON.stringify(ended4)})`);
     await restart();
     await p4.getByRole('heading', { name: 'Dagens repetition' }).waitFor();
     await p4.waitForTimeout(1500);
-    assert((await p4.locator('.tour[data-step]').count()) === 0 && (await p4.getByRole('button', { name: 'Öppna paketet' }).count()) === 0, '1.20.15: the introduction is not shown again after it has ended');
+    const again4 = await p4.locator('.tour[data-step]').evaluateAll((els) => els.map((e) => e.getAttribute('data-step')));
+    const parcel4 = await p4.getByRole('button', { name: 'Öppna paketet' }).count();
+    assert(again4.length === 0 && parcel4 === 0, `1.20.15: the introduction is not shown again after it has ended (steps: ${again4.join(',')}; parcels: ${parcel4}; ${JSON.stringify(await savedTour())})`);
     // 1.20.2: the help page shows one part again – station 6 is three steps and then ends.
     await p4.goto(`${BASE}#/help`);
     await p4.getByRole('button', { name: /^Repetition/ }).click();

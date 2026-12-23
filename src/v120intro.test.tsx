@@ -5,7 +5,7 @@ import { introConfig, introEveryStart, setIntroEveryStartForTests } from './conf
 import { getMeta } from './storage/db';
 import { setupTestEnv } from './test/helpers';
 import { TOUR_STEPS } from './tour/steps';
-import { getTour, resetTourForTests, startTour } from './tour/tourState';
+import { getTour, nextTourStep, resetTourForTests, startTour } from './tour/tourState';
 
 describe('1.20: the introduction is shown at every start until it is released', () => {
   afterEach(() => { setIntroEveryStartForTests(null); previewGift(false); vi.useRealTimers(); });
@@ -61,5 +61,18 @@ describe('1.20: the introduction is shown at every start until it is released', 
     fireEvent.click(screen.getByRole('button', { name: 'Visa svenska (utvecklare)' }));
     expect(document.body.querySelector('.tour-dev-sv')?.textContent).toBe(first.sv);
     localStorage.removeItem('swechan.intro.sv');
+  });
+
+  it('1.20.15: the introduction ends when the first module is open, however it was opened', async () => {
+    await setupTestEnv();
+    resetTourForTests();
+    await startTour();
+    while (TOUR_STEPS[getTour().step]!.id !== 'start') await nextTourStep();
+    const { TourOverlay } = await import('./ui/tour/TourOverlay');
+    const view = render(<TourOverlay route={{ name: 'home' }} />);
+    expect(getTour().active).toBe(true);
+    view.rerender(<TourOverlay route={{ name: 'learn', id: 'm.x' }} />);
+    await vi.waitFor(() => expect(getTour()).toMatchObject({ active: false, skipped: false }));
+    expect(await getMeta('tour')).toMatchObject({ active: false });
   });
 });
