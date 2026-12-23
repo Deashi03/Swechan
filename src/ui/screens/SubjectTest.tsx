@@ -27,6 +27,7 @@ import { useTrackPath } from '../app/hooks';
 import { goBack, href } from '../app/router';
 import { ExerciseView } from '../exercises/ExerciseView';
 import { Icon } from '../components/Icon';
+import { Applause } from '../avatar/Avatar';
 import { PageHeader } from '../components/PageHeader';
 import { PageSkeleton } from '../components/Skeleton';
 import { FrameFoot, SessionFrame } from '../session/SessionFrame';
@@ -192,6 +193,7 @@ function TestRun({ c, titleSv, chapters, best, last }: { c: SubjectChapter; titl
         <Mark titleSv={titleSv} c={c} chapters={chapters} />
         <div className={`grade-badge grade-${r.grade}`} aria-label={`Betyg ${r.grade}`}>{r.grade}</div>
         <h1 style={{ margin: 0 }}>{GRADE_SV[r.grade]}</h1>
+        {ok && <Applause />}
         <p className="muted" style={{ margin: 0 }}>{r.right} av {r.total} rätt · {pctSv(r.pct)}</p>
         <ul className="skill-scores" aria-label="Resultat per del">
           <li><span>Orden</span><span className="skill-bar" aria-hidden><span style={{ width: `${Math.round((r.words.right / Math.max(1, r.words.total)) * 100)}%` }} /></span><strong>{r.words.right}/{r.words.total}</strong></li>

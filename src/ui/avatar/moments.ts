@@ -105,6 +105,9 @@ export function celebrationFor(s: FigureSettings, together: () => TogetherName):
   return null;
 }
 
+/** 1.20.14: Jonathan applauds a good practice test: at least 80 percent right (grade C in the chapter tests). */
+export const goodResult = (right: number, total: number): boolean => total > 0 && right / total >= 0.8;
+
 /**
  * 5, 15, 25 … in a row (10, 20 … is Jonathan's sign). 1.17 (punkt 13): Urara and Jonathan take turns:
  * 5 Urara cheers, 15 Jonathan applauds, 25 Urara "rätt svar", 35 Jonathan proud, then again from the start.

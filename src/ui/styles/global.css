@@ -301,6 +301,8 @@ hr { border: 0; border-top: 1px solid var(--c-border); margin: var(--sp-4) 0; }
 .avatar { display: inline-block; flex-shrink: 0; position: relative; background-repeat: no-repeat; vertical-align: bottom; }
 .avatar-text { position: absolute; transform: translate(-50%, -50%); font-weight: 800; line-height: 1; color: #4a3728; font-variant-numeric: tabular-nums; }
 .celebrate > .avatar { align-self: center; }
+/* 1.20.14: the icon over a result stands in the middle, like the figure and the text under it. */
+.frame .celebrate > .icon-circle, .frame .drill-done > .icon-circle { margin-inline: auto; }
 /* The welcome file has room for the speech bubble to the right: centre the figure, not the canvas. */
 .avatar-welcome { transform: translateX(13%); }
 .empty-state { display: flex; flex-direction: column; align-items: center; gap: var(--sp-2); padding: var(--sp-4) 0; text-align: center; }
@@ -605,7 +607,6 @@ html[data-theme='dark'] .path-side.vardag { color: var(--c-vardag); }
 .reward-figure strong { font-size: 28px; color: var(--c-primary); line-height: 1.1; }
 .reward-figure span { font-size: var(--fs-sm); color: var(--c-text-muted); }
 .chest-content { width: 100%; text-align: left; border: 1px solid var(--c-accent); }
-.talk-link { display: inline-flex; gap: 6px; align-items: center; font-weight: 700; }
 .chest-art .chest-lid { transform-origin: 18px 46px; transform-box: view-box; }
 .chest-art.open .chest-lid { animation: chest-open 0.7s 0.3s var(--ease-pop) both; }
 @keyframes chest-open { from { transform: rotate(0deg); } to { transform: rotate(-14deg); } }

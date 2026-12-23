@@ -2,8 +2,8 @@
  * 1.11 (etapp 8): chests, trophies and the chapters (docs/TRACKS_PLAN.md, skiss 6).
  *
  * - RewardScreen (#/reward): the rewards that are due, one at a time. A chest after every ten completed modules,
- *   with Urara cheering, three figures (modules, new words, days in a row), a new Urara moment for the home screen
- *   and the optional "Prata om kapitlets ord". A trophy when a course is finished. Recorded when shown.
+ *   with Urara cheering and a new Urara moment for the home screen, nothing else (1.20.14; the practice test and the
+ *   conversation are on ChaptersScreen). A trophy when a course is finished. Recorded when shown.
  * - ChaptersScreen (#/chapters): the chapter the learner is in, the chapters and trophies so far.
  * - ChapterTalk (#/chapters/<n>/talk): the conversation prompt built from the chapter's words. Never counts for
  *   anything: not the module, the chapter, the day or the streak.
@@ -81,14 +81,6 @@ function Figures({ items }: { items: { n: number; label: string }[] }) {
   );
 }
 
-function TalkLink({ rec }: { rec: RewardRecord }) {
-  return (
-    <a className="talk-link small" href={href({ name: 'chapterTalk', chapter: rec.number })}>
-      <Icon name="chat" size={18} /> Prata om kapitlets ord <span className="faint">{rec.talkDoneAt ? 'gjort' : 'frivilligt'}</span>
-    </a>
-  );
-}
-
 export function RewardScreen() {
   const path = useTrackPath();
   const [queue, setQueue] = useState<PendingReward[] | null>(null);
@@ -135,15 +127,12 @@ export function RewardScreen() {
         <p className="muted" style={{ margin: 0 }}>
           Tio moduler{tracks > 1 ? ` från ${num(tracks)} spår` : ''} på {num(current.days)} {current.days === 1 ? 'dag' : 'dagar'}.
         </p>
-        {shown && <Figures items={[{ n: CHAPTER_SIZE, label: 'moduler' }, { n: shown.words, label: 'nya ord' }, { n: shown.streak, label: shown.streak === 1 ? 'dag i rad' : 'dagar i rad' }]} />}
         {shown && (
           <div className="card tint-accent chest-content">
             <div className="xsmall" style={{ fontWeight: 800 }}>I kistan</div>
             {moment ? <><div>En ny stund med Urara på startsidan</div><div className="small muted">{moment.sv}</div></> : <div>Urara firar med dig. Alla hennes stunder är redan upplåsta.</div>}
           </div>
         )}
-        {shown && <TalkLink rec={shown} />}
-        {shown && <a className="talk-link small" href={href({ name: 'chapterTest', chapter: current.number })}><Icon name="check" size={18} /> Övningsprov: 15 frågor <span className="faint">frivilligt</span></a>}
         <button className="btn block today-go" onClick={goOn}>
           <span className="today-go-main">{more ? 'Vidare' : 'Vidare'}</span>
           {!more && next && <span className="today-go-sub">Nästa: {next.titleSv}</span>}

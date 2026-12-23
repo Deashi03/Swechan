@@ -6,6 +6,7 @@
  * i bildpunkter) ger samma figurstorlek oavsett animation.
  */
 import { useEffect, useRef, useState } from 'react';
+import { clearToast } from '../../feedback/sessionFx';
 import { reduced } from '../../feedback/fx';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { getSettings } from '../../storage/settings';
@@ -109,6 +110,13 @@ export function AvatarStrip({ name, size, label, play = true, delayMs = 0, text,
       )}
     </span>
   );
+}
+
+/** 1.20.14: Jonathan applauds a good result (a passed test, a record, every word right). Nothing when he is switched off. */
+export function Applause({ size = 120 }: { size?: number }) {
+  // The last answer can also be the 15th in a row: the sign over the frame gives way, so there is one Jonathan, not two.
+  useEffect(() => clearToast(), []);
+  return <Avatar name="jonathan-applad" size={size} label="Jonathan applåderar" />;
 }
 
 /** A finished pass: one of the three animations with both of them, never the same as last time. */

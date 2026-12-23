@@ -225,5 +225,5 @@ export function useRoute(): Route {
 
 /** Routes that hide the tab bar so the learner can focus. */
 export function isFocusRoute(r: Route): boolean {
-  return ['learn', 'read', 'converse', 'tutorial', 'reviewSession', 'textReview', 'personalLearn', 'wordPractice', 'pairDrill', 'missedDrill', 'placement', 'welcome', 'greeting', 'reward', 'chapterTalk', 'chapterTest', 'quickRound', 'bonus'].includes(r.name);
+  return ['learn', 'read', 'converse', 'tutorial', 'reviewSession', 'textReview', 'personalLearn', 'wordPractice', 'pairDrill', 'missedDrill', 'placement', 'welcome', 'greeting', 'reward', 'chapterTalk', 'chapterTest', 'subjectTest', 'quickRound', 'bonus'].includes(r.name);
 }
