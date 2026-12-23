@@ -10,10 +10,9 @@ import { getTour, resetTourForTests, startTour } from './tour/tourState';
 describe('1.20: the introduction is shown at every start until it is released', () => {
   afterEach(() => { setIntroEveryStartForTests(null); previewGift(false); vi.useRealTimers(); });
 
-  it('is under development: not released yet', () => {
-    // The product owner says when the app is ready to be given. Until then this stays false.
-    expect(introConfig.released).toBe(false);
-    expect(introEveryStart()).toBe(false); // tests follow the finished app unless they ask
+  it('1.20.15: is released (the product owner, 23 December), so it is shown once', () => {
+    expect(introConfig.released).toBe(true);
+    expect(introEveryStart()).toBe(false);
   });
 
   it('makes the parcel the first screen any day, and only on Christmas Eve once released', () => {
@@ -51,6 +50,7 @@ describe('1.20: the introduction is shown at every start until it is released', 
     expect(document.body.textContent).not.toContain(first.sv);
     // 1.20.3: nothing skips the introduction; every bubble has one button, Fortsätt.
     expect(screen.queryByRole('button', { name: 'Hoppa över' })).toBeNull();
+    // 1.20.15: the temporary Skippa tutorial button (1.20.11) and the developer's SV switch are gone too.
     expect(document.body.querySelectorAll('.tour-bubble button').length).toBe(1);
     expect(screen.getByRole('button', { name: 'Fortsätt' })).toBeTruthy();
     released.unmount();
@@ -61,23 +61,5 @@ describe('1.20: the introduction is shown at every start until it is released', 
     fireEvent.click(screen.getByRole('button', { name: 'Visa svenska (utvecklare)' }));
     expect(document.body.querySelector('.tour-dev-sv')?.textContent).toBe(first.sv);
     localStorage.removeItem('swechan.intro.sv');
-  });
-
-  it('1.20.11: has a temporary Skippa tutorial button, which ends the introduction', async () => {
-    const { introSkipAllowed, setIntroSkipForTests } = await import('./config/intro');
-    await setupTestEnv();
-    resetTourForTests();
-    await startTour();
-    const { TourOverlay } = await import('./ui/tour/TourOverlay');
-    const { getTour } = await import('./tour/tourState');
-    const off = render(<TourOverlay route={{ name: 'home' }} />);
-    expect(introSkipAllowed()).toBe(false);
-    expect(screen.queryByRole('button', { name: 'Skippa tutorial' })).toBeNull();
-    off.unmount();
-    setIntroSkipForTests(true);
-    render(<TourOverlay route={{ name: 'home' }} />);
-    await act(async () => { fireEvent.click(screen.getByRole('button', { name: 'Skippa tutorial' })); });
-    expect(getTour()).toMatchObject({ active: false, skipped: true });
-    setIntroSkipForTests(null);
   });
 });

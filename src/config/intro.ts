@@ -1,7 +1,7 @@
 /**
  * 1.20 (planen "Plan för introduktion och tutorial i Swechan", produktägaren 19 december): while the introduction
- * is being developed it is shown at EVERY start of the app, any day, so that the product owner can see it and
- * improve it. When he says the app is ready to be given, `released` is set to true: from then on the introduction
+ * was developed it was shown at EVERY start of the app, any day, so that the product owner could see it and
+ * improve it. 1.20.15 (23 December): he said the app is ready to be given, so `released` is true: the introduction
  * is shown once, at the first start (the parcel on Christmas Eve, config/gift.ts), and never again by itself.
  *
  * Shown every start = the parcel, then the tour. Progress, onboarding and the placement are left alone on a phone
@@ -9,7 +9,7 @@
  */
 export const introConfig = {
   /** false: under development, shown at every start. true: ready to be given, shown once. */
-  released: false,
+  released: true as boolean,
 };
 
 let testOverride: boolean | null = null;
@@ -34,20 +34,4 @@ export function introEveryStart(): boolean {
 export function tourOffForScripts(): boolean {
   if (import.meta.env.MODE === 'test') return false;
   try { return localStorage.getItem('swechan.tour') === 'off'; } catch { return false; }
-}
-
-/**
- * 1.20.11 (produktägaren 20 december): a temporary "Skippa tutorial" button in every bubble, for the days before
- * the app is given. TO REMOVE IT (the update of 24 December with the example sentences and the chapter tests'
- * content does this): set `TEMPORARY_SKIP_BUTTON` to false. Nothing else is needed; the button, its test
- * (src/v120intro.test.tsx, "1.20.11") and this block can then be deleted at leisure.
- */
-export const TEMPORARY_SKIP_BUTTON = true;
-let skipOverride: boolean | null = null;
-/** Test hook: null = follow the configuration (tests default to "no button", the behaviour of the finished app). */
-export const setIntroSkipForTests = (v: boolean | null) => { skipOverride = v; };
-export function introSkipAllowed(): boolean {
-  if (skipOverride !== null) return skipOverride;
-  if (import.meta.env.MODE === 'test') return false;
-  return TEMPORARY_SKIP_BUTTON;
 }
