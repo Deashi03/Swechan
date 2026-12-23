@@ -13,6 +13,7 @@ import { ExerciseView } from '../exercises/ExerciseView';
 import { FrameFoot, SessionFrame } from '../session/SessionFrame';
 import { PageSkeleton } from '../components/Skeleton';
 import { Icon } from '../components/Icon';
+import { Applause } from '../avatar/Avatar';
 
 const KEY = 'swechan.missed';
 export function startMissedDrill(senseIds: string[]) {
@@ -36,9 +37,10 @@ export function MissedDrillScreen() {
   return (
     <SessionFrame onExit={exit} exitLabel="Tillbaka till Repetition" progress={items.length ? index / items.length : 1} stepKey={index} menu={false}>
       {done ? (
-        <div className="stack" style={{ textAlign: 'center', alignItems: 'center', paddingTop: 'var(--sp-8)' }}>
+        <div className="stack drill-done" style={{ textAlign: 'center', alignItems: 'center', paddingTop: 'var(--sp-8)' }}>
           <span className="icon-circle" aria-hidden><Icon name="check" size={28} /></span>
           <h2 style={{ margin: 0 }}>{right} av {items.length} rätt</h2>
+          {items.length > 0 && right === items.length && <Applause />}
           <p className="muted small" style={{ margin: 0 }}>Det här påverkar inte din repetition. Orden kommer igen när de behövs.</p>
           <FrameFoot><button className="btn block" onClick={exit}>Klar</button></FrameFoot>
         </div>

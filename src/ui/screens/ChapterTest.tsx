@@ -21,6 +21,8 @@ import { useSpeechReady } from '../session/useSpeechReady';
 import { useNoListen } from '../session/listening';
 import { PageSkeleton } from '../components/Skeleton';
 import { Icon } from '../components/Icon';
+import { Applause } from '../avatar/Avatar';
+import { goodResult } from '../avatar/moments';
 
 const ORDER: Skill[] = ['understand', 'listen', 'spell', 'inflect'];
 
@@ -72,6 +74,7 @@ export function ChapterTestScreen({ chapter }: { chapter: number }) {
       ) : !result ? <PageSkeleton /> : (
         <div className="stack celebrate" style={{ alignItems: 'stretch' }}>
           <h2 style={{ margin: 0, textAlign: 'center' }}>Övningsprov {chapter}: {result.r.right} av {result.r.total} rätt</h2>
+          {goodResult(result.r.right, result.r.total) && <Applause />}
           <SkillScores r={result.r} />
           <p className="small muted" style={{ margin: 0, textAlign: 'center' }}>
             Bara första svaret räknas. Provet påverkar inte din repetition.{result.best ? ' Resultatet står vid kistan under Prov, kistor och pokaler.' : ' Ditt bästa resultat står kvar vid kistan.'}
@@ -150,6 +153,7 @@ export function QuickRoundScreen() {
       ) : (
         <div className="stack celebrate">
           <h2 style={{ margin: 0 }}>{right} rätt på en minut</h2>
+          {end?.record && <Applause />}
           {end && <p className="muted" style={{ margin: 0 }}>{end.record ? 'Nytt rekord!' : `Ditt rekord: ${end.best}`}</p>}
           <FrameFoot>
             <button className="btn block" onClick={() => { setI((n) => n + 1); setRight(0); setLeft(QUICK_MS); setEnd(null); setStartAt(Date.now()); }}>En gång till</button>
@@ -206,6 +210,7 @@ export function BonusScreen() {
         <div className="stack celebrate">
           <span className="icon-circle" aria-hidden><Icon name={result ? 'trophy' : 'check'} size={28} /></span>
           <h2 style={{ margin: 0 }}>{result ? 'Bonus! Snyggt.' : 'Bra försök!'}</h2>
+          {result && <Applause />}
           <p className="muted" style={{ margin: 0 }}>{result ? 'Det var ett ord du lärde dig för ett tag sedan.' : 'Ordet kommer igen i repetitionen när det behövs.'} Nästa bonusfråga kommer någon gång nästa vecka.</p>
           <FrameFoot><button className="btn block" onClick={exit}>Klar</button></FrameFoot>
         </div>
