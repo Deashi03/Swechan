@@ -186,14 +186,14 @@ describe('etapp 8: routes and screens', () => {
   });
 
 
-  it('the chest after ten modules: Urara, three figures, the moment and the conversation link', async () => {
+  it('the chest after ten modules: Urara and the moment, no figures or exercises (1.20.14)', async () => {
     await setupTestEnv();
     await getDb().moduleProgress.bulkPut(done(path.modulesOf('vardag').slice(0, 10)));
     render(<RewardScreen />);
     await screen.findByText('Kista 1!');
     await screen.findByText('I kistan');
-    expect(screen.getByText('nya ord')).toBeTruthy();
-    expect(screen.getByText(/Prata om kapitlets ord/)).toBeTruthy();
+    expect(screen.queryByText('nya ord')).toBeNull();
+    expect(screen.queryByText(/Prata om kapitlets ord|Övningsprov/)).toBeNull();
     await waitFor(async () => expect(await getDb().rewards.get('chapter:1')).toBeTruthy());
   });
 });
