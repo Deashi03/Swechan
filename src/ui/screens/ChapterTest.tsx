@@ -2,6 +2,7 @@
  * 1.18 (del 4, P10): the chapter test (#/chapters/<n>/test) and R4, the 60-second quick round (#/review/quick).
  * Both are practice only: nothing is scheduled, logged or counted for the day or the streak.
  */
+import { ensureBank } from '../../content/sentenceBank';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { getContent } from '../../content/repository';
@@ -50,7 +51,7 @@ export function ChapterTestScreen({ chapter }: { chapter: number }) {
   const noListen = useNoListen();
   const ids = useMemo(() => (rec ? rec.moduleIds.flatMap((id) => repo.getModule(id)?.words.map((w) => w.senseId) ?? []) : []), [rec, repo]);
   const [ready, setReady] = useState(false);
-  useEffect(() => { if (ids.length) void repo.ensureSenses(ids).catch(() => undefined).then(() => setReady(true)); }, [ids, repo]);
+  useEffect(() => { if (ids.length) void Promise.all([repo.ensureSenses(ids), ensureBank(repo, ids)]).catch(() => undefined).then(() => setReady(true)); }, [ids, repo]);
   useEffect(() => { startSessionFx(); return () => endSessionFx(1500); }, []);
   const items = useMemo(() => (ready && voice !== null ? buildChapterTest(ids, repo, { seed: chapter * 131 + Date.now() % 997, canListen: !!voice && !noListen }) : []), [ready, voice]); // eslint-disable-line react-hooks/exhaustive-deps
   const [answers, setAnswers] = useState<boolean[]>([]);
@@ -98,7 +99,7 @@ export function QuickRoundScreen() {
   const repo = getContent();
   const pool = useLiveQuery(async () => [...new Set((await getDb().cards.toArray()).map((c) => c.senseId))], [], null);
   const [ready, setReady] = useState(false);
-  useEffect(() => { if (pool?.length) void repo.ensureSenses(pool).catch(() => undefined).then(() => setReady(true)); }, [pool, repo]);
+  useEffect(() => { if (pool?.length) void Promise.all([repo.ensureSenses(pool), ensureBank(repo, pool)]).catch(() => undefined).then(() => setReady(true)); }, [pool, repo]);
   useEffect(() => { startSessionFx(); return () => endSessionFx(1500); }, []);
   const order = useMemo(() => (pool && ready ? shuffle(pool, createRng(Date.now() % 100000)) : []), [pool, ready]);
   const [i, setI] = useState(0);
@@ -176,7 +177,7 @@ export function BonusScreen() {
     return [...new Set(old.length >= 4 ? old : cards.map((c) => c.senseId))];
   }, [], null);
   const [ready, setReady] = useState(false);
-  useEffect(() => { if (pool?.length) void repo.ensureSenses(pool).catch(() => undefined).then(() => setReady(true)); }, [pool, repo]);
+  useEffect(() => { if (pool?.length) void Promise.all([repo.ensureSenses(pool), ensureBank(repo, pool)]).catch(() => undefined).then(() => setReady(true)); }, [pool, repo]);
   useEffect(() => { startSessionFx(); return () => endSessionFx(2500); }, []);
   const [result, setResult] = useState<boolean | null>(null);
   const exercise = useMemo(() => {

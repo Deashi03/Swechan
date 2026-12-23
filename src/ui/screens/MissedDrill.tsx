@@ -2,6 +2,7 @@
  * 1.18 (del 2, Q8): "Öva de här en gång till" – the words that went wrong in the pass, once more each, as a
  * choice exercise. Practice only, like Träna paret: nothing is scheduled or logged. And R9: the records a pass beat.
  */
+import { ensureBank } from '../../content/sentenceBank';
 import { useEffect, useMemo, useState } from 'react';
 import { getContent } from '../../content/repository';
 import { generateExercise } from '../../learning/exercises/generate';
@@ -29,7 +30,7 @@ export function MissedDrillScreen() {
   const [right, setRight] = useState(0);
   // 1.19: the drill is a session of its own, so it starts the sound for right and wrong answers itself.
   useEffect(() => { startSessionFx(); return () => endSessionFx(1500); }, []);
-  useEffect(() => { void repo.ensureSenses(ids).catch(() => undefined).then(() => setReady(true)); }, [ids, repo]);
+  useEffect(() => { void Promise.all([repo.ensureSenses(ids), ensureBank(repo, ids)]).catch(() => undefined).then(() => setReady(true)); }, [ids, repo]);
   const items = useMemo(() => (ready ? ids.map((id, i) => generateExercise(i % 2 ? 'meaning_choice' : 'reverse_choice', id, { repo, poolSenseIds: ids, seed: 77 + i, canListen: false })).filter((x): x is ExerciseInstance => !!x) : []), [ready, ids, repo]);
   const exit = () => leaveTo({ name: 'review' });
   if (!ready) return <PageSkeleton />;

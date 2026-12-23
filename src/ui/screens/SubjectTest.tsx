@@ -9,6 +9,7 @@
  *   taken again.
  * - Missed words fall due in the review the next day.
  */
+import { ensureBank } from '../../content/sentenceBank';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useEffect, useMemo, useState } from 'react';
 import { chapterTitleSv, type SubjectChapter } from '../../content/chapters';
@@ -104,7 +105,7 @@ function TestRun({ c, titleSv, chapters, best, last }: { c: SubjectChapter; titl
   const senses = useMemo(() => chapterSenses(c, repo), [c, repo]);
   const [ready, setReady] = useState(false);
   const [text, setText] = useState<ChapterText | null | undefined>(undefined);
-  useEffect(() => { void repo.ensureSenses(senses).catch(() => undefined).then(() => setReady(true)); }, [senses, repo]);
+  useEffect(() => { void Promise.all([repo.ensureSenses(senses), ensureBank(repo, senses)]).catch(() => undefined).then(() => setReady(true)); }, [senses, repo]);
   useEffect(() => { loadChapterText(c.id).then(setText, () => setText(null)); }, [c.id]);
   const [phase, setPhase] = useState<Phase>('intro');
   const [round, setRound] = useState(0);
