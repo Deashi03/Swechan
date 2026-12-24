@@ -2,7 +2,7 @@
 import { afterEach, describe, expect, it } from 'vitest';
 import { getContent } from './content/repository';
 import { bankFor, ensureBank, levelWeights, resetBankForTests, reviewExamples, reviewedWrong, type BankSentence } from './content/sentenceBank';
-import { generateExercise } from './learning/exercises/generate';
+import { findFormInSentence, formFor, generateExercise } from './learning/exercises/generate';
 import type { ChoiceExercise } from './learning/exercises/types';
 import { createRng } from './lib/random';
 
@@ -62,5 +62,21 @@ describe('a sentence reviewed as unfit for a gap question', () => {
     resetBankForTests({ 's.kök.1': ref.sense.examples.map((e) => ({ level: 0 as const, sv: e.sv, ja: e.ja, gap: false as const })) });
     const ex = generateExercise('context_choice', 's.kök.1', { repo, poolSenseIds: [], seed: 5 });
     expect(ex?.type).not.toBe('context_choice');
+  });
+});
+
+describe('ambiguous forms in the gap', () => {
+  const entryOf = (id: string) => repo.getEntry(repo.getLex(id)!.entry.id)!;
+  it('reads the form from the word before it', async () => {
+    await repo.ensureSenses(['s.gångjärn.1', 's.umgås.1', 's.halsont.1', 's.snöa.1']);
+    expect(findFormInSentence('Dörren hänger på tre gångjärn.', entryOf('s.gångjärn.1'))!.formKeys).toEqual(['indefPl']);
+    expect(findFormInSentence('Ett gångjärn gick sönder.', entryOf('s.gångjärn.1'))!.formKeys).toEqual(['indefSg']);
+  });
+  it('an option must share every reading that is left', async () => {
+    await repo.ensureSenses(['s.umgås.1', 's.snöa.1', 's.halsont.1']);
+    const hit = findFormInSentence('Vi umgås ofta med grannarna.', entryOf('s.umgås.1'))!;
+    expect(hit.formKeys.length).toBeGreaterThan(1);
+    expect(formFor(entryOf('s.snöa.1').inflection, hit.formKeys, 'snöa')).toBeNull();
+    expect(formFor(entryOf('s.halsont.1').inflection, ['indefPl'], 'halsont')).toBeNull();
   });
 });

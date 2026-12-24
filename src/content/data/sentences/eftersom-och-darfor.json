@@ -6,13 +6,21 @@
     "level": 0,
     "sv": "Jag stannar hemma eftersom jag är sjuk.",
     "ja": "{病気|びょうき}なので、{家|いえ}にいます。",
-    "gap": false
+    "wrong": [
+     "s.huruvida.1",
+     "s.innan.1",
+     "s.så-att.1"
+    ]
    },
    {
     "level": 0,
     "sv": "Eftersom det regnar, tar vi bussen.",
     "ja": "{雨|あめ}が{降|ふ}っているので、バスに{乗|の}ります。",
-    "gap": false
+    "wrong": [
+     "s.huruvida.1",
+     "s.så-att.1",
+     "s.om-än.1"
+    ]
    }
   ],
   "s.därför.1": [
@@ -42,13 +50,21 @@
     "level": 0,
     "sv": "Jag stannar hemma därför att jag är sjuk.",
     "ja": "{病気|びょうき}だから、{家|いえ}にいます。",
-    "gap": false
+    "wrong": [
+     "s.så-att.1",
+     "s.tills.1",
+     "s.huruvida.1"
+    ]
    },
    {
     "level": 0,
     "sv": "– Varför tar du bussen? – Därför att det regnar.",
     "ja": "「どうしてバスに{乗|の}るの？」「{雨|あめ}が{降|ふ}っているからだよ。」",
-    "gap": false
+    "wrong": [
+     "s.innan.1",
+     "s.så-att.1",
+     "s.huruvida.1"
+    ]
    }
   ],
   "s.varför.1": [
@@ -56,13 +72,21 @@
     "level": 0,
     "sv": "Varför är du sen?",
     "ja": "どうして{遅|おく}れたの？",
-    "gap": false
+    "wrong": [
+     "s.varifrån.1",
+     "s.baklänges.1",
+     "s.gratis.1"
+    ]
    },
    {
     "level": 0,
     "sv": "Jag vet inte varför bussen är sen.",
     "ja": "バスがなぜ{遅|おく}れているのか、わかりません。",
-    "gap": false
+    "wrong": [
+     "s.var.1",
+     "s.varifrån.1",
+     "s.baklänges.1"
+    ]
    }
   ],
   "s.för-conjunction.1": [
@@ -70,13 +94,21 @@
     "level": 0,
     "sv": "Jag går hem nu, för jag är trött.",
     "ja": "もう{帰|かえ}るね。{疲|つか}れたから。",
-    "gap": false
+    "wrong": [
+     "s.utan-conjunction.1",
+     "s.så-att.1",
+     "s.huruvida.1"
+    ]
    },
    {
     "level": 0,
     "sv": "Ta en jacka, för det är kallt ute.",
     "ja": "ジャケットを{持|も}っていって。{外|そと}は{寒|さむ}いから。",
-    "gap": false
+    "wrong": [
+     "s.så-conjunction.1",
+     "s.utan-conjunction.1",
+     "s.huruvida.1"
+    ]
    }
   ],
   "s.så-conjunction.1": [
@@ -84,13 +116,21 @@
     "level": 0,
     "sv": "Det regnade, så vi stannade hemma.",
     "ja": "{雨|あめ}が{降|ふ}っていたので、{家|いえ}にいました。",
-    "gap": false
+    "wrong": [
+     "s.för-conjunction.1",
+     "s.utan-conjunction.1",
+     "s.huruvida.1"
+    ]
    },
    {
     "level": 0,
     "sv": "Jag var trött, så jag gick hem.",
     "ja": "{疲|つか}れていたので、{家|いえ}に{帰|かえ}りました。",
-    "gap": false
+    "wrong": [
+     "s.utan-conjunction.1",
+     "s.huruvida.1",
+     "s.förutsatt-att.1"
+    ]
    }
   ],
   "s.alltså.1": [
@@ -108,7 +148,11 @@
     "level": 0,
     "sv": "Kursen börjar klockan nio. Vi har alltså en timme kvar.",
     "ja": "{授業|じゅぎょう}は9{時|じ}に{始|はじ}まります。つまり、まだ1{時間|じかん}あります。",
-    "gap": false
+    "wrong": [
+     "s.barfota.1",
+     "s.medurs.1",
+     "s.kilovis.1"
+    ]
    }
   ],
   "s.det-är-därför.1": [
@@ -116,13 +160,21 @@
     "level": 0,
     "sv": "Jag jobbar på kvällarna. Det är därför jag är trött.",
     "ja": "{夜|よる}に{働|はたら}いているんです。だから{疲|つか}れているんです。",
-    "gap": false
+    "wrong": [
+     "s.i-den-mån.1",
+     "s.vare-sig.1",
+     "s.under-förutsättning-att.1"
+    ]
    },
    {
     "level": 0,
     "sv": "Det var kallt i går. Det är därför jag är sjuk i dag.",
     "ja": "きのうは{寒|さむ}かった。だから{今日|きょう}は{病気|びょうき}なんだ。",
-    "gap": false
+    "wrong": [
+     "s.vare-sig.1",
+     "s.i-den-mån.1",
+     "s.under-förutsättning-att.1"
+    ]
    }
   ],
   "s.på-grund-av.1": [
