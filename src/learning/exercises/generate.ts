@@ -6,7 +6,7 @@ import { acceptedForms, allForms, inflectionForms, tokenize } from '../../conten
 import { imageDistractorAllowed, imageFor, quizImageFor } from '../../content/images';
 import type { ContentRepository, LexRef, SenseRef } from '../../content/repository';
 import type { ExampleSentence, Inflection, VocabularyEntry } from '../../content/schema';
-import { reviewedWrong } from '../../content/sentenceBank';
+import { noGap, reviewedWrong } from '../../content/sentenceBank';
 import { learnConfig } from '../../config/appConfig';
 import { createRng, hashString, lazyShuffle, shuffle } from '../../lib/random';
 import { canChooseGender, spokenLemma } from '../../content/genus';
@@ -252,6 +252,7 @@ function sameTopic(a: LexRef, b: LexRef): boolean {
 export function genContextChoice(ref: SenseRef, ctx: GenContext): ChoiceExercise | null {
   const rng = createRng(ctx.seed + 2);
   for (const ex of ref.sense.examples) {
+    if (noGap(ref.sense.id, ex.sv)) continue; // reviewed: no option would be both grammatical and impossible
     const hit = findFormInSentence(ex.sv, ref.entry);
     if (!hit) continue;
     const surface = ex.sv.slice(hit.start, hit.end);
