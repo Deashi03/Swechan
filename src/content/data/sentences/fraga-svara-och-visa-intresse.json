@@ -1,151 +1,819 @@
 {
-  "moduleId": "m.fraga-svara-och-visa-intresse",
-  "senses": {
-    "s.fascinerande.1": [
-      {
-        "level": 0,
-        "sv": "Hon berättade en fascinerande historia om sin resa.",
-        "ja": "{彼女|かのじょ}は{旅行|りょこう}の{魅力的|みりょくてき}な{話|はなし}をしてくれました。",
-        "wrong": [
-          "s.rutig.1",
-          "s.fuktig.1",
-          "s.isig.1"
-        ]
-      }
-    ],
-    "s.spetsa-öronen.1": [
-      {
-        "level": 0,
-        "sv": "Alla spetsade öronen när hon började berätta.",
-        "ja": "{彼女|かのじょ}が{話|はな}し{始|はじ}めると、みんなが{耳|みみ}をそばだてました。",
-        "wrong": [
-          "s.äta-frukost.1",
-          "s.koka.1",
-          "s.skala.1"
-        ]
-      },
-      {
-        "level": 0,
-        "sv": "Barnen spetsar öronen så fort någon säger glass.",
-        "ja": "{誰|だれ}かが「アイス」と{言|い}うと、{子|こ}どもたちはすぐに{耳|みみ}をそばだてます。",
-        "wrong": [
-          "s.koka.1",
-          "s.skala.1",
-          "s.pumpa-verb.1"
-        ]
-      }
-    ],
-    "s.ointresserad.1": [
-      {
-        "level": 0,
-        "sv": "Han såg ointresserad ut och tittade på sin telefon.",
-        "ja": "{彼|かれ}は{興味|きょうみ}がなさそうに、スマホを{見|み}ていました。",
-        "wrong": [
-          "s.mogen.1",
-          "s.isig.1",
-          "s.rutig.1"
-        ]
-      }
-    ],
-    "s.låtsas.1": [
-      {
-        "level": 0,
-        "sv": "Barnen låtsas att de är djur.",
-        "ja": "{子|こ}どもたちは{動物|どうぶつ}のふりをしています。",
-        "gap": false
-      }
-    ],
-    "s.bra-fråga.1": [
-      {
-        "level": 0,
-        "sv": "– Varför är himlen blå? – Bra fråga!",
-        "ja": "「どうして{空|そら}は{青|あお}いの？」「いい{質問|しつもん}だね！」",
-        "wrong": [
-          "s.hur-långt.1",
-          "s.till-vänster.1",
-          "s.fel-adress.1"
-        ]
-      }
-    ],
-    "s.tänka-efter.1": [
-      {
-        "level": 0,
-        "sv": "Tänk efter var du var senast.",
-        "ja": "{最後|さいご}にどこにいたかよく{考|かんが}えて。",
-        "wrong": [
-          "s.snöa.1",
-          "s.blomma-verb.1",
-          "s.smälta.3"
-        ]
-      }
-    ],
-    "s.rakt-svar.1": [
-      {
-        "level": 0,
-        "sv": "Jag vill ha ett rakt svar: kommer du eller inte?",
-        "ja": "はっきり{答|こた}えてほしい。{来|く}るの、{来|こ}ないの？",
-        "wrong": [
-          "s.fel-adress.1",
-          "s.dagens-datum.1",
-          "s.halva-priset.1"
-        ]
-      }
-    ],
-    "s.slingra-sig.1": [
-      {
-        "level": 0,
-        "sv": "Han slingrade sig när jag frågade var han hade varit.",
-        "ja": "どこにいたのかと{聞|き}くと、{彼|かれ}ははぐらかしました。",
-        "wrong": [
-          "s.blomma-verb.1",
-          "s.smälta.3",
-          "s.snöa.1"
-        ]
-      },
-      {
-        "level": 0,
-        "sv": "Försök inte slingra dig, svara på frågan!",
-        "ja": "はぐらかさないで、{質問|しつもん}に{答|こた}えて！",
-        "wrong": [
-          "s.kamma-sig.1",
-          "s.gifta-sig.1",
-          "s.klä-ut-sig.1"
-        ]
-      }
-    ],
-    "s.svarslös.1": [
-      {
-        "level": 0,
-        "sv": "Frågan gjorde henne helt svarslös.",
-        "ja": "その{質問|しつもん}に{彼女|かのじょ}はすっかり{言葉|ことば}に{詰|つ}まりました。",
-        "wrong": [
-          "s.prickig.1",
-          "s.rutig.1",
-          "s.mogen.1"
-        ]
-      },
-      {
-        "level": 0,
-        "sv": "Jag stod svarslös när hon frågade varför.",
-        "ja": "{彼女|かのじょ}になぜかと{聞|き}かれて、{私|わたし}は{答|こた}えに{詰|つ}まりました。",
-        "wrong": [
-          "s.rutig.1",
-          "s.mogen.1",
-          "s.isig.1"
-        ]
-      }
-    ],
-    "s.fråga-ut.1": [
-      {
-        "level": 0,
-        "sv": "Mamma frågade ut mig om min nya pojkvän.",
-        "ja": "{母|はは}は{私|わたし}の{新|あたら}しい{彼氏|かれし}について{根掘|ねほ}り{葉掘|はほ}り{聞|き}いてきました。",
-        "wrong": [
-          "s.sy-ihop.2",
-          "s.koka.1",
-          "s.hälla.1"
-        ]
-      }
+ "moduleId": "m.fraga-svara-och-visa-intresse",
+ "senses": {
+  "s.fascinerande.1": [
+   {
+    "level": 0,
+    "sv": "Hon berättade en fascinerande historia om sin resa.",
+    "ja": "{彼女|かのじょ}は{旅行|りょこう}の{魅力的|みりょくてき}な{話|はなし}をしてくれました。",
+    "wrong": [
+     "s.blommig.1",
+     "s.fuktig.1",
+     "s.lerig.1"
     ]
-  }
+   },
+   {
+    "level": 1,
+    "sv": "Boken är fascinerande.",
+    "ja": "その{本|ほん}は{魅力的|みりょくてき}です。",
+    "gap": false
+   },
+   {
+    "level": 1,
+    "sv": "Vad fascinerande!",
+    "ja": "なんて{面白|おもしろ}いんでしょう！",
+    "gap": false
+   },
+   {
+    "level": 1,
+    "sv": "Hon är en fascinerande person.",
+    "ja": "{彼女|かのじょ}は{魅力的|みりょくてき}な{人|ひと}です。",
+    "gap": false
+   },
+   {
+    "level": 1,
+    "sv": "Japan är ett fascinerande land.",
+    "ja": "{日本|にほん}は{魅力的|みりょくてき}な{国|くに}です。",
+    "gap": false
+   },
+   {
+    "level": 2,
+    "sv": "Museet har en fascinerande samling gamla klockor.",
+    "ja": "{博物館|はくぶつかん}には、{古|ふる}い{時計|とけい}の{魅力的|みりょくてき}なコレクションがあります。",
+    "gap": false
+   },
+   {
+    "level": 2,
+    "sv": "Det är fascinerande att se hur snabbt barn lär sig språk.",
+    "ja": "{子|こ}どもがどんなに{速|はや}く{言葉|ことば}を{覚|おぼ}えるかを{見|み}るのは{面白|おもしろ}いです。",
+    "gap": false
+   },
+   {
+    "level": 2,
+    "sv": "Föreläsaren berättade något fascinerande om bin.",
+    "ja": "{講師|こうし}は、{蜂|はち}についてとても{面白|おもしろ}いことを{話|はな}しました。",
+    "gap": false
+   },
+   {
+    "level": 3,
+    "sv": "Trots att ämnet lät tråkigt var filmen helt fascinerande från början till slut.",
+    "ja": "テーマはつまらなそうでしたが、その{映画|えいが}は{最初|さいしょ}から{最後|さいご}まで{本当|ほんとう}に{魅力的|みりょくてき}でした。",
+    "gap": false
+   },
+   {
+    "level": 3,
+    "sv": "Det mest fascinerande med bläckfisken är att den kan byta färg på en sekund.",
+    "ja": "タコの{一番|いちばん}{面白|おもしろ}いところは、{一秒|いちびょう}で{色|いろ}を{変|か}えられることです。",
+    "gap": false
+   },
+   {
+    "level": 3,
+    "sv": "Hon har levt ett så fascinerande liv att någon borde skriva en bok om henne.",
+    "ja": "{彼女|かのじょ}はとても{魅力的|みりょくてき}な{人生|じんせい}を{送|おく}ってきたので、だれかが{本|ほん}に{書|か}くべきです。",
+    "gap": false
+   }
+  ],
+  "s.spetsa-öronen.1": [
+   {
+    "level": 0,
+    "sv": "Alla spetsade öronen när hon började berätta.",
+    "ja": "{彼女|かのじょ}が{話|はな}し{始|はじ}めると、みんなが{耳|みみ}をそばだてました。",
+    "wrong": [
+     "s.jäsa.1",
+     "s.avdunsta.1",
+     "s.smälta.3"
+    ]
+   },
+   {
+    "level": 0,
+    "sv": "Barnen spetsar öronen så fort någon säger glass.",
+    "ja": "{誰|だれ}かが「アイス」と{言|い}うと、{子|こ}どもたちはすぐに{耳|みみ}をそばだてます。",
+    "wrong": [
+     "s.blomma-verb.1",
+     "s.rosta.1",
+     "s.vissna.1"
+    ]
+   },
+   {
+    "level": 1,
+    "sv": "Hunden spetsar öronen.",
+    "ja": "{犬|いぬ}が{耳|みみ}をそばだてています。",
+    "gap": false
+   },
+   {
+    "level": 1,
+    "sv": "Spetsa öronen nu!",
+    "ja": "さあ、よく{聞|き}いて！",
+    "gap": false
+   },
+   {
+    "level": 1,
+    "sv": "Hon spetsade öronen när jag sa hans namn.",
+    "ja": "{私|わたし}が{彼|かれ}の{名前|なまえ}を{言|い}うと、{彼女|かのじょ}は{耳|みみ}をそばだてました。",
+    "gap": false
+   },
+   {
+    "level": 1,
+    "sv": "Alla spetsar öronen när hon talar.",
+    "ja": "{彼女|かのじょ}が{話|はな}すと、みんな{耳|みみ}をそばだてます。",
+    "gap": false
+   },
+   {
+    "level": 2,
+    "sv": "Eleverna spetsade öronen när läraren nämnde provet.",
+    "ja": "{先生|せんせい}がテストのことを{言|い}うと、{生徒|せいと}たちは{耳|みみ}をそばだてました。",
+    "gap": false
+   },
+   {
+    "level": 2,
+    "sv": "Han spetsar öronen så fort någon pratar om pengar.",
+    "ja": "だれかがお{金|かね}の{話|はなし}をすると、{彼|かれ}はすぐに{耳|みみ}をそばだてます。",
+    "gap": false
+   },
+   {
+    "level": 2,
+    "sv": "Grannarna måste ha spetsat öronen när vi bråkade i trappan.",
+    "ja": "{階段|かいだん}でけんかしたとき、{隣|となり}の{人|ひと}たちは{耳|みみ}をそばだてていたに{違|ちが}いありません。",
+    "gap": false
+   },
+   {
+    "level": 3,
+    "sv": "Journalisterna spetsade öronen när ministern råkade säga vad han egentligen tyckte.",
+    "ja": "{大臣|だいじん}がうっかり{本音|ほんね}を{言|い}うと、{記者|きしゃ}たちは{耳|みみ}をそばだてました。",
+    "gap": false
+   },
+   {
+    "level": 3,
+    "sv": "Rådjuret spetsade öronen, stod helt stilla en stund och försvann sedan in i skogen.",
+    "ja": "シカは{耳|みみ}をそばだて、しばらくじっとしてから{森|もり}の{中|なか}に{消|き}えました。",
+    "gap": false
+   },
+   {
+    "level": 3,
+    "sv": "Den som spetsar öronen på bussen får höra de märkligaste historier.",
+    "ja": "バスで{耳|みみ}をそばだてていると、とても{不思議|ふしぎ}な{話|はなし}が{聞|き}こえてきます。",
+    "gap": false
+   }
+  ],
+  "s.ointresserad.1": [
+   {
+    "level": 0,
+    "sv": "Han såg ointresserad ut och tittade på sin telefon.",
+    "ja": "{彼|かれ}は{興味|きょうみ}がなさそうに、スマホを{見|み}ていました。",
+    "wrong": [
+     "s.mogen.1",
+     "s.sandig.1",
+     "s.kvadratisk.3"
+    ]
+   },
+   {
+    "level": 1,
+    "sv": "Han är ointresserad av fotboll.",
+    "ja": "{彼|かれ}はサッカーに{興味|きょうみ}がありません。",
+    "wrong": [
+     "s.oval.1",
+     "s.rutig.1",
+     "s.randig.1"
+    ]
+   },
+   {
+    "level": 1,
+    "sv": "Är du ointresserad?",
+    "ja": "{興味|きょうみ}がないの？",
+    "wrong": [
+     "s.oval.1",
+     "s.prickig.1",
+     "s.blommig.1"
+    ]
+   },
+   {
+    "level": 1,
+    "sv": "Barnen är ointresserade av boken.",
+    "ja": "{子|こ}どもたちはその{本|ほん}に{興味|きょうみ}がありません。",
+    "wrong": [
+     "s.rektangulär.1",
+     "s.kvadratisk.1",
+     "s.blommig.1"
+    ]
+   },
+   {
+    "level": 1,
+    "sv": "Hon var helt ointresserad av mig.",
+    "ja": "{彼女|かのじょ}は{私|わたし}にまったく{興味|きょうみ}がありませんでした。",
+    "wrong": [
+     "s.rektangulär.1",
+     "s.rutig.1",
+     "s.oval.1"
+    ]
+   },
+   {
+    "level": 2,
+    "sv": "Katten verkade ointresserad av sin nya leksak.",
+    "ja": "{猫|ねこ}は{新|あたら}しいおもちゃに{興味|きょうみ}がなさそうでした。",
+    "wrong": [
+     "s.oval.1",
+     "s.prickig.1",
+     "s.kvadratisk.1"
+    ]
+   },
+   {
+    "level": 2,
+    "sv": "De ointresserade eleverna satt längst bak och viskade.",
+    "ja": "{興味|きょうみ}のない{生徒|せいと}たちは、{一番|いちばん}{後|うし}ろに{座|すわ}ってひそひそ{話|はな}していました。",
+    "wrong": [
+     "s.randig.1",
+     "s.kvadratisk.1",
+     "s.rutig.1"
+    ]
+   },
+   {
+    "level": 2,
+    "sv": "Jag är inte ointresserad, jag är bara väldigt trött.",
+    "ja": "{興味|きょうみ}がないわけじゃなくて、とても{疲|つか}れているだけです。",
+    "wrong": [
+     "s.blommig.1",
+     "s.prickig.1",
+     "s.rektangulär.1"
+    ]
+   },
+   {
+    "level": 3,
+    "sv": "Säljaren märkte att kunden var ointresserad och bytte snabbt ämne.",
+    "ja": "{店員|てんいん}は{客|きゃく}に{興味|きょうみ}がないことに{気|き}づき、すぐに{話題|わだい}を{変|か}えました。",
+    "wrong": [
+     "s.oval.1",
+     "s.rutig.1",
+     "s.randig.1"
+    ]
+   },
+   {
+    "level": 3,
+    "sv": "Fastän publiken såg ointresserad ut fortsatte professorn att tala i två timmar.",
+    "ja": "{聴衆|ちょうしゅう}は{興味|きょうみ}がなさそうだったのに、{教授|きょうじゅ}は{二時間|にじかん}{話|はな}し{続|つづ}けました。",
+    "wrong": [
+     "s.kvadratisk.1",
+     "s.randig.1",
+     "s.blommig.1"
+    ]
+   },
+   {
+    "level": 3,
+    "sv": "Många unga är inte ointresserade av politik, men de känner att ingen lyssnar på dem.",
+    "ja": "{多|おお}くの{若者|わかもの}は{政治|せいじ}に{興味|きょうみ}がないのではなく、だれも{聞|き}いてくれないと{感|かん}じているのです。",
+    "wrong": [
+     "s.oval.1",
+     "s.blommig.1",
+     "s.prickig.1"
+    ]
+   }
+  ],
+  "s.låtsas.1": [
+   {
+    "level": 0,
+    "sv": "Barnen låtsas att de är djur.",
+    "ja": "{子|こ}どもたちは{動物|どうぶつ}のふりをしています。",
+    "gap": false
+   },
+   {
+    "level": 1,
+    "sv": "Han låtsas sova.",
+    "ja": "{彼|かれ}は{寝|ね}たふりをしています。",
+    "gap": false
+   },
+   {
+    "level": 1,
+    "sv": "Barnen låtsas vara hundar.",
+    "ja": "{子|こ}どもたちは{犬|いぬ}になったふりをしています。",
+    "gap": false
+   },
+   {
+    "level": 1,
+    "sv": "Vi låtsas att vi är i Japan.",
+    "ja": "{私|わたし}たちは{日本|にほん}にいるふりをします。",
+    "gap": false
+   },
+   {
+    "level": 1,
+    "sv": "Varför låtsades du inte se mig?",
+    "ja": "どうして{私|わたし}が{見|み}えないふりをしたの？",
+    "gap": false
+   },
+   {
+    "level": 2,
+    "sv": "Hon låtsades läsa tidningen men lyssnade på vårt samtal.",
+    "ja": "{彼女|かのじょ}は{新聞|しんぶん}を{読|よ}むふりをして、{私|わたし}たちの{話|はなし}を{聞|き}いていました。",
+    "gap": false
+   },
+   {
+    "level": 2,
+    "sv": "Sonen låtsades ha feber för att slippa skolan.",
+    "ja": "{息子|むすこ}は{学校|がっこう}を{休|やす}むために、{熱|ねつ}があるふりをしました。",
+    "gap": false
+   },
+   {
+    "level": 2,
+    "sv": "Det är ingen idé att låtsas som om ingenting har hänt.",
+    "ja": "{何|なに}もなかったふりをしても{意味|いみ}がありません。",
+    "gap": false
+   },
+   {
+    "level": 3,
+    "sv": "Tjuven hade låtsats vara elektriker för att bli insläppt i lägenheten.",
+    "ja": "{泥棒|どろぼう}は{部屋|へや}に{入|い}れてもらうために、{電気屋|でんきや}のふりをしていました。",
+    "gap": false
+   },
+   {
+    "level": 3,
+    "sv": "Hon var nervös inför talet men låtsades vara helt lugn.",
+    "ja": "{彼女|かのじょ}はスピーチの{前|まえ}に{緊張|きんちょう}していましたが、{落|お}ち{着|つ}いているふりをしました。",
+    "gap": false
+   },
+   {
+    "level": 3,
+    "sv": "Fågeln låtsas vara skadad för att locka bort räven från sina ungar.",
+    "ja": "その{鳥|とり}は、キツネをひなから{遠|とお}ざけるためにけがをしたふりをします。",
+    "gap": false
+   }
+  ],
+  "s.bra-fråga.1": [
+   {
+    "level": 0,
+    "sv": "– Varför är himlen blå? – Bra fråga!",
+    "ja": "「どうして{空|そら}は{青|あお}いの？」「いい{質問|しつもん}だね！」",
+    "gap": false
+   },
+   {
+    "level": 1,
+    "sv": "Bra fråga! Jag vet inte.",
+    "ja": "いい{質問|しつもん}ですね！わかりません。",
+    "gap": false
+   },
+   {
+    "level": 1,
+    "sv": "Det var en bra fråga.",
+    "ja": "いい{質問|しつもん}でした。",
+    "gap": false
+   },
+   {
+    "level": 1,
+    "sv": "Bra fråga, Anna!",
+    "ja": "いい{質問|しつもん}ですね、アンナさん！",
+    "gap": false
+   },
+   {
+    "level": 1,
+    "sv": "Bra fråga, vad tycker du?",
+    "ja": "いい{質問|しつもん}ですね。あなたはどう{思|おも}いますか。",
+    "gap": false
+   },
+   {
+    "level": 2,
+    "sv": "Bra fråga, det ska jag ta reda på till nästa lektion.",
+    "ja": "いい{質問|しつもん}ですね、{次|つぎ}の{授業|じゅぎょう}までに{調|しら}べておきます。",
+    "gap": false
+   },
+   {
+    "level": 2,
+    "sv": "Varför gäspar vi när andra gäspar? Bra fråga!",
+    "ja": "どうしてほかの{人|ひと}があくびをすると、{私|わたし}たちもあくびをするのでしょう。いい{質問|しつもん}ですね！",
+    "gap": false
+   },
+   {
+    "level": 2,
+    "sv": "Bra fråga, men den får vi vänta med lite.",
+    "ja": "いい{質問|しつもん}ですが、それは{少|すこ}し{後|あと}にしましょう。",
+    "gap": false
+   },
+   {
+    "level": 3,
+    "sv": "Bra fråga, sa forskaren och erkände att ingen ännu vet svaret.",
+    "ja": "「いい{質問|しつもん}ですね」と{研究者|けんきゅうしゃ}は{言|い}い、まだだれも{答|こた}えを{知|し}らないと{認|みと}めました。",
+    "gap": false
+   },
+   {
+    "level": 3,
+    "sv": "När ministern säger bra fråga betyder det ofta att han behöver mer tid att tänka.",
+    "ja": "{大臣|だいじん}が「いい{質問|しつもん}ですね」と{言|い}うのは、{考|かんが}える{時間|じかん}がもっと{欲|ほ}しいときが{多|おお}いです。",
+    "gap": false
+   },
+   {
+    "level": 3,
+    "sv": "Bra fråga, och svaret beror faktiskt på vilket land man bor i.",
+    "ja": "いい{質問|しつもん}ですね。{答|こた}えは{実|じつ}は、どの{国|くに}に{住|す}んでいるかによります。",
+    "gap": false
+   }
+  ],
+  "s.tänka-efter.1": [
+   {
+    "level": 0,
+    "sv": "Tänk efter var du var senast.",
+    "ja": "{最後|さいご}にどこにいたかよく{考|かんが}えて。",
+    "gap": false
+   },
+   {
+    "level": 1,
+    "sv": "Tänk efter nu!",
+    "ja": "よく{考|かんが}えて！",
+    "gap": false
+   },
+   {
+    "level": 1,
+    "sv": "Jag måste tänka efter lite.",
+    "ja": "{少|すこ}しよく{考|かんが}えないと。",
+    "gap": false
+   },
+   {
+    "level": 1,
+    "sv": "Hon tänkte efter och sa ja.",
+    "ja": "{彼女|かのじょ}はよく{考|かんが}えて、はいと{言|い}いました。",
+    "gap": false
+   },
+   {
+    "level": 1,
+    "sv": "Tänk efter innan du svarar.",
+    "ja": "{答|こた}える{前|まえ}によく{考|かんが}えなさい。",
+    "gap": false
+   },
+   {
+    "level": 2,
+    "sv": "När jag tänker efter har jag nog träffat honom förut.",
+    "ja": "よく{考|かんが}えてみると、{前|まえ}に{彼|かれ}に{会|あ}ったことがあると{思|おも}います。",
+    "gap": false
+   },
+   {
+    "level": 2,
+    "sv": "Om man tänker efter är det billigare att köpa två.",
+    "ja": "よく{考|かんが}えると、{二|ふた}つ{買|か}ったほうが{安|やす}いです。",
+    "gap": false
+   },
+   {
+    "level": 2,
+    "sv": "Han hade inte tänkt efter innan han skickade mejlet.",
+    "ja": "{彼|かれ}はよく{考|かんが}えずにメールを{送|おく}ってしまいました。",
+    "gap": false
+   },
+   {
+    "level": 3,
+    "sv": "Hon tänkte efter en lång stund, eftersom svaret skulle påverka hela familjen.",
+    "ja": "{答|こた}えが{家族|かぞく}{全員|ぜんいん}に{影響|えいきょう}するので、{彼女|かのじょ}は{長|なが}い{間|あいだ}よく{考|かんが}えました。",
+    "gap": false
+   },
+   {
+    "level": 3,
+    "sv": "Den som tänker efter före slipper ofta be om ursäkt efteråt.",
+    "ja": "{先|さき}によく{考|かんが}える{人|ひと}は、{後|あと}で{謝|あやま}らなくてすむことが{多|おお}いです。",
+    "gap": false
+   },
+   {
+    "level": 3,
+    "sv": "Tänk efter noga om någon annan kan ha haft tillgång till ditt lösenord.",
+    "ja": "ほかにだれかあなたのパスワードを{知|し}ることができた{人|ひと}がいないか、よく{考|かんが}えてください。",
+    "gap": false
+   }
+  ],
+  "s.rakt-svar.1": [
+   {
+    "level": 0,
+    "sv": "Jag vill ha ett rakt svar: kommer du eller inte?",
+    "ja": "はっきり{答|こた}えてほしい。{来|く}るの、{来|こ}ないの？",
+    "gap": false
+   },
+   {
+    "level": 1,
+    "sv": "Ge mig ett rakt svar!",
+    "ja": "はっきり{答|こた}えて！",
+    "gap": false
+   },
+   {
+    "level": 1,
+    "sv": "Jag får aldrig ett rakt svar av honom.",
+    "ja": "{彼|かれ}ははっきり{答|こた}えてくれたことがありません。",
+    "gap": false
+   },
+   {
+    "level": 1,
+    "sv": "Kan jag få ett rakt svar?",
+    "ja": "はっきり{答|こた}えてくれますか。",
+    "gap": false
+   },
+   {
+    "level": 1,
+    "sv": "Det var ett rakt svar.",
+    "ja": "それははっきりした{答|こた}えでした。",
+    "gap": false
+   },
+   {
+    "level": 2,
+    "sv": "Vi har frågat tre gånger men inte fått något rakt svar.",
+    "ja": "{三回|さんかい}{聞|き}きましたが、はっきりした{答|こた}えはもらえていません。",
+    "gap": false
+   },
+   {
+    "level": 2,
+    "sv": "Tack för ett rakt svar, nu vet jag vad som gäller.",
+    "ja": "はっきり{答|こた}えてくれてありがとう。これでどういうことかわかりました。",
+    "gap": false
+   },
+   {
+    "level": 2,
+    "sv": "Politikern gav för en gångs skull ett rakt svar.",
+    "ja": "その{政治家|せいじか}は、{珍|めずら}しくはっきりした{答|こた}えをしました。",
+    "gap": false
+   },
+   {
+    "level": 3,
+    "sv": "Journalisten ställde samma fråga fem gånger utan att få ett rakt svar.",
+    "ja": "{記者|きしゃ}は{同|おな}じ{質問|しつもん}を{五回|ごかい}しましたが、はっきりした{答|こた}えはもらえませんでした。",
+    "gap": false
+   },
+   {
+    "level": 3,
+    "sv": "Patienten ville ha ett rakt svar, även om det skulle vara dåliga nyheter.",
+    "ja": "{患者|かんじゃ}は、{悪|わる}い{知|し}らせでもはっきりした{答|こた}えを{求|もと}めました。",
+    "gap": false
+   },
+   {
+    "level": 3,
+    "sv": "Barn uppskattar ett rakt svar mer än en lång förklaring som undviker ämnet.",
+    "ja": "{子|こ}どもは、{話|はなし}をそらす{長|なが}い{説明|せつめい}より、はっきりした{答|こた}えを{喜|よろこ}びます。",
+    "gap": false
+   }
+  ],
+  "s.slingra-sig.1": [
+   {
+    "level": 0,
+    "sv": "Han slingrade sig när jag frågade var han hade varit.",
+    "ja": "どこにいたのかと{聞|き}くと、{彼|かれ}ははぐらかしました。",
+    "wrong": [
+     "s.mögla.1",
+     "s.ruttna.1",
+     "s.snöa.1"
+    ]
+   },
+   {
+    "level": 0,
+    "sv": "Försök inte slingra dig, svara på frågan!",
+    "ja": "はぐらかさないで、{質問|しつもん}に{答|こた}えて！",
+    "wrong": [
+     "s.jäsa.1",
+     "s.avdunsta.1",
+     "s.smälta.3"
+    ]
+   },
+   {
+    "level": 1,
+    "sv": "Han försöker slingra sig.",
+    "ja": "{彼|かれ}ははぐらかそうとしています。",
+    "gap": false
+   },
+   {
+    "level": 1,
+    "sv": "Hon slingrade sig igen.",
+    "ja": "{彼女|かのじょ}はまたはぐらかしました。",
+    "gap": false
+   },
+   {
+    "level": 1,
+    "sv": "Du kan inte slingra dig nu!",
+    "ja": "もうはぐらかせないよ！",
+    "gap": false
+   },
+   {
+    "level": 1,
+    "sv": "De slingrar sig hela tiden.",
+    "ja": "{彼|かれ}らはいつもはぐらかします。",
+    "gap": false
+   },
+   {
+    "level": 2,
+    "sv": "Chefen slingrade sig när vi frågade om lönerna.",
+    "ja": "{給料|きゅうりょう}のことを{聞|き}くと、{上司|じょうし}ははぐらかしました。",
+    "gap": false
+   },
+   {
+    "level": 2,
+    "sv": "Hon slingrar sig alltid när det är dags att diska.",
+    "ja": "{皿洗|さらあら}いの{時間|じかん}になると、{彼女|かのじょ}はいつも{言|い}い{逃|のが}れをします。",
+    "gap": false
+   },
+   {
+    "level": 2,
+    "sv": "Den här gången ska han inte få slingra sig undan sitt ansvar.",
+    "ja": "{今度|こんど}は、{彼|かれ}に{責任|せきにん}を{逃|のが}れさせません。",
+    "gap": false
+   },
+   {
+    "level": 3,
+    "sv": "Företaget har slingrat sig i månader, trots att kunderna har skickat in bevis.",
+    "ja": "お{客|きゃく}さんが{証拠|しょうこ}を{送|おく}ったのに、{会社|かいしゃ}は{何|なん}か{月|げつ}もはぐらかしています。",
+    "gap": false
+   },
+   {
+    "level": 3,
+    "sv": "I stället för att slingra sig erkände hon direkt att hon hade glömt mötet.",
+    "ja": "{彼女|かのじょ}ははぐらかさずに、{会議|かいぎ}を{忘|わす}れていたことをすぐに{認|みと}めました。",
+    "gap": false
+   },
+   {
+    "level": 3,
+    "sv": "Vittnet slingrade sig, vilket gjorde domaren misstänksam.",
+    "ja": "{証人|しょうにん}がはぐらかしたので、{裁判官|さいばんかん}は{疑|うたが}いを{持|も}ちました。",
+    "gap": false
+   }
+  ],
+  "s.svarslös.1": [
+   {
+    "level": 0,
+    "sv": "Frågan gjorde henne helt svarslös.",
+    "ja": "その{質問|しつもん}に{彼女|かのじょ}はすっかり{言葉|ことば}に{詰|つ}まりました。",
+    "wrong": [
+     "s.mönstrad.1",
+     "s.oval.1",
+     "s.mogen.1"
+    ]
+   },
+   {
+    "level": 0,
+    "sv": "Jag stod svarslös när hon frågade varför.",
+    "ja": "{彼女|かのじょ}になぜかと{聞|き}かれて、{私|わたし}は{答|こた}えに{詰|つ}まりました。",
+    "wrong": [
+     "s.rutig.1",
+     "s.mogen.1",
+     "s.möglig.1"
+    ]
+   },
+   {
+    "level": 1,
+    "sv": "Jag var helt svarslös.",
+    "ja": "{私|わたし}はまったく{答|こた}えられませんでした。",
+    "wrong": [
+     "s.kvadratisk.1",
+     "s.prickig.1",
+     "s.rutig.1"
+    ]
+   },
+   {
+    "level": 1,
+    "sv": "Hon står svarslös.",
+    "ja": "{彼女|かのじょ}は{答|こた}えに{詰|つ}まっています。",
+    "wrong": [
+     "s.randig.1",
+     "s.blommig.1",
+     "s.rutig.1"
+    ]
+   },
+   {
+    "level": 1,
+    "sv": "Barnet var svarslöst.",
+    "ja": "{子|こ}どもは{答|こた}えに{詰|つ}まっていました。",
+    "wrong": [
+     "s.blommig.1",
+     "s.oval.1",
+     "s.rektangulär.1"
+    ]
+   },
+   {
+    "level": 1,
+    "sv": "Är du svarslös nu?",
+    "ja": "{答|こた}えられないの？",
+    "wrong": [
+     "s.kvadratisk.1",
+     "s.rutig.1",
+     "s.randig.1"
+    ]
+   },
+   {
+    "level": 2,
+    "sv": "Han är sällan svarslös, men nu fick han tänka efter.",
+    "ja": "{彼|かれ}が{答|こた}えに{詰|つ}まることはめったにありませんが、{今回|こんかい}は{考|かんが}えこみました。",
+    "wrong": [
+     "s.rektangulär.1",
+     "s.blommig.1",
+     "s.rutig.1"
+    ]
+   },
+   {
+    "level": 2,
+    "sv": "Föräldrarna stod svarslösa när dottern frågade om döden.",
+    "ja": "{娘|むすめ}が{死|し}について{聞|き}くと、{両親|りょうしん}は{答|こた}えに{詰|つ}まりました。",
+    "wrong": [
+     "s.rutig.1",
+     "s.randig.1",
+     "s.oval.1"
+    ]
+   },
+   {
+    "level": 2,
+    "sv": "Ministern stod där svarslös och tittade ner i sina papper.",
+    "ja": "{大臣|だいじん}は{答|こた}えに{詰|つ}まって、{書類|しょるい}に{目|め}を{落|お}としました。",
+    "wrong": [
+     "s.prickig.1",
+     "s.rektangulär.1",
+     "s.oval.1"
+    ]
+   },
+   {
+    "level": 3,
+    "sv": "Mitt i debatten blev hon svarslös, eftersom motståndaren hade helt rätt.",
+    "ja": "{相手|あいて}がまったく{正|ただ}しかったので、{彼女|かのじょ}は{討論|とうろん}の{途中|とちゅう}で{答|こた}えに{詰|つ}まりました。",
+    "wrong": [
+     "s.rektangulär.1",
+     "s.kvadratisk.1",
+     "s.rutig.1"
+    ]
+   },
+   {
+    "level": 3,
+    "sv": "Eleven som brukade ha svar på allt var för en gångs skull svarslös.",
+    "ja": "いつも{何|なん}でも{答|こた}えられる{生徒|せいと}が、{珍|めずら}しく{答|こた}えに{詰|つ}まりました。",
+    "wrong": [
+     "s.rutig.1",
+     "s.oval.1",
+     "s.prickig.1"
+    ]
+   },
+   {
+    "level": 3,
+    "sv": "Experterna blev svarslösa när någon bad dem förklara varför planen hade misslyckats.",
+    "ja": "{計画|けいかく}がなぜ{失敗|しっぱい}したのか{説明|せつめい}を{求|もと}められ、{専門家|せんもんか}たちは{答|こた}えに{詰|つ}まりました。",
+    "wrong": [
+     "s.oval.1",
+     "s.kvadratisk.1",
+     "s.randig.1"
+    ]
+   }
+  ],
+  "s.fråga-ut.1": [
+   {
+    "level": 0,
+    "sv": "Mamma frågade ut mig om min nya pojkvän.",
+    "ja": "{母|はは}は{私|わたし}の{新|あたら}しい{彼氏|かれし}について{根掘|ねほ}り{葉掘|はほ}り{聞|き}いてきました。",
+    "wrong": [
+     "s.grilla.1",
+     "s.strimla-verb.1",
+     "s.vispa.1"
+    ]
+   },
+   {
+    "level": 1,
+    "sv": "Polisen frågar ut mannen.",
+    "ja": "{警察|けいさつ}はその{男性|だんせい}を{詳|くわ}しく{問|と}いただしています。",
+    "gap": false
+   },
+   {
+    "level": 1,
+    "sv": "Pappa frågade ut mig i går.",
+    "ja": "{昨日|きのう}、お{父|とう}さんに{根掘|ねほ}り{葉掘|はほ}り{聞|き}かれました。",
+    "gap": false
+   },
+   {
+    "level": 1,
+    "sv": "Vill du fråga ut henne?",
+    "ja": "{彼女|かのじょ}に{根掘|ねほ}り{葉掘|はほ}り{聞|き}きたいの？",
+    "gap": false
+   },
+   {
+    "level": 1,
+    "sv": "De frågar ut alla barnen.",
+    "ja": "{彼|かれ}らは{子|こ}どもたち{全員|ぜんいん}に{詳|くわ}しく{聞|き}いています。",
+    "gap": false
+   },
+   {
+    "level": 2,
+    "sv": "Mormor frågade ut mig om allt som hade hänt på festen.",
+    "ja": "おばあちゃんに、パーティーであったことを{根掘|ねほ}り{葉掘|はほ}り{聞|き}かれました。",
+    "gap": false
+   },
+   {
+    "level": 2,
+    "sv": "Sluta fråga ut min kompis, hon har just kommit!",
+    "ja": "{友|とも}だちに{根掘|ねほ}り{葉掘|はほ}り{聞|き}くのはやめて、{来|き}たばかりなんだから！",
+    "gap": false
+   },
+   {
+    "level": 2,
+    "sv": "Polisen har frågat ut alla som var på bussen.",
+    "ja": "{警察|けいさつ}はバスにいた{全員|ぜんいん}に{詳|くわ}しく{話|はなし}を{聞|き}きました。",
+    "gap": false
+   },
+   {
+    "level": 3,
+    "sv": "Tullen frågade ut honom i en timme, trots att han inte hade något att dölja.",
+    "ja": "{隠|かく}すことは{何|なに}もないのに、{彼|かれ}は{税関|ぜいかん}で{一時間|いちじかん}も{問|と}いただされました。",
+    "gap": false
+   },
+   {
+    "level": 3,
+    "sv": "Under intervjun ville de fråga ut henne om varför hon hade bytt jobb så ofta.",
+    "ja": "{面接|めんせつ}で{彼女|かのじょ}は、なぜ{何度|なんど}も{転職|てんしょく}したのか{詳|くわ}しく{聞|き}かれました。",
+    "gap": false
+   },
+   {
+    "level": 3,
+    "sv": "I stället för att fråga ut tonåringen kan man berätta något om sin egen dag.",
+    "ja": "{十代|じゅうだい}の{子|こ}どもを{問|と}い{詰|つ}める{代|か}わりに、{自分|じぶん}の{一日|いちにち}について{話|はな}すこともできます。",
+    "gap": false
+   }
+  ]
+ }
 }
