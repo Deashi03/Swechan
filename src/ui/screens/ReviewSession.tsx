@@ -22,7 +22,9 @@ import { dimensionOf, isProblem, pickExercise, retryExercise, skillOf } from '..
 import { WordIntro } from '../exercises/WordIntro';
 import { now } from '../../lib/clock';
 import { diffDays, toStudyDate } from '../../lib/date';
-import { hashString } from '../../lib/random';
+import { createRng, hashString } from '../../lib/random';
+import { ensureBank, reviewExamples } from '../../content/sentenceBank';
+import { repetitionConfig } from '../../config/appConfig';
 import { logRetryEvent, previewDue } from '../../repetition/reviewService';
 import { saveWordPractice, type WordPractice } from '../../modules/wordPractice';
 import { getDb } from '../../storage/db';
@@ -140,7 +142,10 @@ export function ReviewSession({ mode, words }: { mode: 'daily' | 'extra' | 'word
     if (!card || !date || card.id !== currentId || !senseReady) return null;
     let type = typeCache.current.get(stepKey);
     if (!type) { type = exerciseTypeFor(card, date, inRetry, canListen); typeCache.current.set(stepKey, type); }
-    return generateExercise(type, card.senseId, { repo: getContent(), poolSenseIds: pool, seed: seedFor(card.id, date, step, inRetry), canListen });
+    const seed = seedFor(card.id, date, step, inRetry);
+    // Meningsbanken (24 december): a sentence at the level the word's stability calls for.
+    const own = repetitionConfig.useSentenceBank ? reviewExamples(card.senseId, card.sched.stability, createRng(seed ^ 0x5eed)) : null;
+    return generateExercise(type, card.senseId, { repo: getContent(), poolSenseIds: pool, seed, canListen, ...(own ? { examples: { [card.senseId]: own } } : {}) });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [card?.id, date, pool, currentId, senseReady, step, inRetry, canListen, stepKey]);
   // 1.3 (5.7): a problem word shows its word card before the retry.
@@ -158,6 +163,7 @@ export function ReviewSession({ mode, words }: { mode: 'daily' | 'extra' | 'word
       const senses = cards.map((c) => c?.senseId).filter((s): s is string => !!s);
       preloadVisualsIdle(senses);
       getContent().ensureSenses(senses).catch(() => undefined); // the whole session's entries (A4b)
+      ensureBank(getContent(), senses).catch(() => undefined); // and their sentence banks
     }).catch(() => undefined);
     return () => { alive = false; };
   }, [planKey]);

@@ -2,7 +2,7 @@
  * Central, non-UI configuration. Pedagogical and gamification rules live
  * here (or in user settings) — never hard-coded inside components.
  */
-export const APP_VERSION = '1.20.16';
+export const APP_VERSION = '1.20.17';
 
 /**
  * Development-phase switches (decided with the product owner in 0.3.1).
@@ -87,6 +87,12 @@ export const repetitionConfig = {
   maximumIntervalDays: 3650,
   /** Card stability (days) required for "långsiktigt befäst". */
   consolidatedStabilityDays: 21,
+  /**
+   * Meningsbanken (24 december): the repetition picks the word's sentences from the bank by stability. Off until the
+   * update with the example sentences is released after the code freeze (produktägaren: julafton kl. 15). The
+   * reviewed wrong options of the gap question work regardless (they are released at once, 24 december).
+   */
+  useSentenceBank: false,
 } as const;
 
 export const externalLinks = {

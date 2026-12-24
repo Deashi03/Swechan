@@ -4,6 +4,7 @@ En rad per version, nyast först. Raderna flyttades hit oförändrade från `PRO
 
 Nya versioner: lägg en rad överst här och skriv en fil i `changelog/`.
 
+- **1.20.17 (2026-12-24): granskade felalternativ i luckfrågorna.** En mening kan ha egna felalternativ som är valda för hand: de passar grammatiskt men inte logiskt. De granskas modul för modul i stigens ordning, och kontrollen `npm run sentences -- --check` står i CI. Meningsbanken och kapiteltexterna släpps efter julafton kl. 15.00. Se `changelog/2026-12-24-1.20.17-luckfragornas-felalternativ.md`.
 - **1.20.16 (2026-12-24): bilder till *god jul* och *välkommen hem*.** Introduktionens tre ord har nu alla en bild. Se `changelog/2026-12-24-1.20.16-bilder-i-introduktionen.md`.
 - **1.20.15 (2026-12-23): appen är redo att ges.** Introduktionen visas en gång, vid första starten på julafton, i stället för vid varje start, och knappen *Skippa tutorial* är borttagen. Se `changelog/2026-12-23-1.20.15-redo-att-ges.md`.
 - **1.20.14 (2026-12-23): Jonathans applåd på fler ställen.** Han applåderar efter ett godkänt kapitelprov, ett övningsprov med minst 80 % rätt, ett nytt rekord i snabbrundan, rätt svar på veckans bonusfråga och alla rätt på de missade orden. Kistan innehåller bara Uraras stund; siffrorna och övningarna är borta från dess skärm. Se `changelog/2026-12-23-1.20.14-jonathans-applad.md`.
