@@ -140,7 +140,8 @@ if (a.includes('--check')) {
           const u = [...new Set(checker.unknownWords(s.sv, new Set([...known, ...ownForms])).map((x) => x.toLowerCase()))];
           if (u.length) say(`${where}: nivå 1 med okända ordformer [${u.join(', ')}]`);
         }
-        if (!s.wrong) { say(`${where}: felalternativ saknas`); continue; }
+        if (s.gap === false) { if (s.wrong) say(`${where}: gap: false och felalternativ samtidigt`); continue; }
+        if (!s.wrong) { say(`${where}: felalternativ saknas (eller gap: false om inget alternativ kan vara både grammatiskt och omöjligt)`); continue; }
         const lemmas = new Set<string>([ref.entry.lemma]);
         for (const w of s.wrong) {
           const o = repo.getSense(w) ?? repo.getLex(w);

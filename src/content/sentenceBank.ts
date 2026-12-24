@@ -24,6 +24,11 @@ export const BankSentence = z.object({
   level: z.union([z.literal(0), z.literal(1), z.literal(2), z.literal(3)]),
   /** Reviewed wrong options for the gap question: sense ids, grammatically fitting but logically impossible. */
   wrong: z.array(z.string().regex(/^s\./)).min(3).max(5).optional(),
+  /**
+   * false = never a gap question: no option of the same word class is both grammatical and impossible (a
+   * conjunction like "medan", the only numeral "halvannan"). The exercise then takes another sentence or type.
+   */
+  gap: z.literal(false).optional(),
 });
 export type BankSentence = z.infer<typeof BankSentence>;
 
@@ -80,6 +85,11 @@ export function bankFor(senseId: string): BankSentence[] {
 /** The reviewed wrong options for a sentence of this sense, if any. */
 export function reviewedWrong(senseId: string, sv: string): string[] | undefined {
   return bySense.get(senseId)?.find((s) => s.sv === sv)?.wrong;
+}
+
+/** Was this sentence reviewed as unfit for a gap question? */
+export function noGap(senseId: string, sv: string): boolean {
+  return bySense.get(senseId)?.find((s) => s.sv === sv)?.gap === false;
 }
 
 /** For tests: forget what is loaded, or put a bank in place without a file. */
