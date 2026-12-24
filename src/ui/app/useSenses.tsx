@@ -7,23 +7,27 @@
 import { useEffect, useState, type ReactNode } from 'react';
 import { getContent } from '../../content/repository';
 import type { VocabularyEntry } from '../../content/schema';
+import { bankLoaded, ensureBank } from '../../content/sentenceBank';
+
+const loadedAll = (repo: ReturnType<typeof getContent>, ids: readonly string[]) => repo.sensesLoaded(ids) && bankLoaded(repo, ids);
 
 export function useSensesReady(ids: readonly string[] | null | undefined): { ready: boolean; error: boolean; retry: () => void } {
   const repo = getContent();
   const key = ids ? ids.join('|') : '';
-  const [state, setState] = useState(() => ({ key, ready: !ids || repo.sensesLoaded(ids), error: false }));
+  const [state, setState] = useState(() => ({ key, ready: !ids || loadedAll(repo, ids), error: false }));
   const [attempt, setAttempt] = useState(0);
   useEffect(() => {
-    if (!ids || repo.sensesLoaded(ids)) { setState({ key, ready: true, error: false }); return; }
+    if (!ids || loadedAll(repo, ids)) { setState({ key, ready: true, error: false }); return; }
     let alive = true;
     setState({ key, ready: false, error: false });
-    repo.ensureSenses(ids)
+    // Meningsbanken (24 december): the word's sentences and reviewed gap options come with its entry; a failed bank never blocks.
+    Promise.all([repo.ensureSenses(ids), ensureBank(repo, ids)])
       .then(() => { if (alive) setState({ key, ready: true, error: false }); })
       .catch(() => { if (alive) setState({ key, ready: false, error: true }); });
     return () => { alive = false; };
   }, [key, attempt, repo]);
   // a new set of ids is not ready until its effect has run (unless already loaded)
-  const ready = state.key === key ? state.ready : !ids || repo.sensesLoaded(ids);
+  const ready = state.key === key ? state.ready : !ids || loadedAll(repo, ids);
   return { ready, error: state.key === key && state.error, retry: () => setAttempt((a) => a + 1) };
 }
 

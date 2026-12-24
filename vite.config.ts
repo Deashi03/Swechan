@@ -123,6 +123,8 @@ export default defineConfig(({ command }) => ({
           if (id.includes('/src/ui/face/') || id.includes('/src/content/data/faces/') || id.endsWith('/src/content/faces.ts')) return 'face';
           // Lesson bodies are lazy-loaded: let each become its own chunk (0.4 phase D).
           if (id.includes('/src/content/data/modules/')) return undefined;
+          // 24 december: chapter-test texts and the sentence bank, one lazy chunk per file.
+          if (id.includes('/src/content/data/chapterTexts/') || id.includes('/src/content/data/sentences/')) return undefined;
           const dict = /\/src\/content\/data\/dictionary\/m-[^/]+\.json$/.test(id);
           // 1.2: one small chunk per dictionary file (was one ~1 MB chunk per subject group), so that a
           // module or a review loads only the entries it needs.

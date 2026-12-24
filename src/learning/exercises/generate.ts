@@ -5,7 +5,8 @@ import { stripFurigana } from '../../content/furigana';
 import { acceptedForms, allForms, inflectionForms, tokenize } from '../../content/morphology';
 import { imageDistractorAllowed, imageFor, quizImageFor } from '../../content/images';
 import type { ContentRepository, LexRef, SenseRef } from '../../content/repository';
-import type { Inflection, VocabularyEntry } from '../../content/schema';
+import type { ExampleSentence, Inflection, VocabularyEntry } from '../../content/schema';
+import { reviewedWrong } from '../../content/sentenceBank';
 import { learnConfig } from '../../config/appConfig';
 import { createRng, hashString, lazyShuffle, shuffle } from '../../lib/random';
 import { canChooseGender, spokenLemma } from '../../content/genus';
@@ -20,6 +21,8 @@ export type GenContext = {
   canListen?: boolean;
   /** 1.0: the other words of a match exercise (the batch's words). */
   partners?: string[];
+  /** Meningsbanken (24 december): the repetition's sentences for the target word, best first (`reviewExamples`). */
+  examples?: Record<string, ExampleSentence[]>;
 };
 
 const POS_SV: Record<string, string> = {
@@ -213,7 +216,7 @@ export function genReverseChoice(ref: SenseRef, ctx: GenContext): ChoiceExercise
 }
 
 /** Find the form key of `entry` used in `sentence`; returns the token span. */
-function findFormInSentence(sentence: string, entry: VocabularyEntry): { start: number; end: number; formKey: string | null } | null {
+export function findFormInSentence(sentence: string, entry: VocabularyEntry): { start: number; end: number; formKey: string | null } | null {
   const tokens = tokenize(sentence).filter((t) => t.isWord);
   const forms = inflectionForms(entry.inflection);
   const formKeyOf = (surface: string): string | null => {
@@ -233,7 +236,7 @@ function findFormInSentence(sentence: string, entry: VocabularyEntry): { start: 
   return null;
 }
 
-function formOf(infl: Inflection, key: string | null, lemma: string): string | null {
+export function formOf(infl: Inflection, key: string | null, lemma: string): string | null {
   if (key === null || key === 'lemma') return lemma;
   if (infl.kind === 'noun' && key === 'indefSg') return infl.indefSg;
   const v = (infl as Record<string, unknown>)[key];
@@ -261,7 +264,12 @@ export function genContextChoice(ref: SenseRef, ctx: GenContext): ChoiceExercise
     // ("Det ligger leksaker på ___": not säng/bord, which would also fit).
     // Different words can share a form (mod/mode → modet), so options are de-duplicated by label.
     const seenLabels = new Set([surface.toLowerCase()]);
-    const wrong = distractors(ref, ctx, learnConfig.choiceCount + 2, rng, (r) => sameForm(r) && !sameTopic(ref, r))
+    // Produktägaren 20 december: every option fits grammatically, only one fits logically. A reviewed
+    // sentence carries its own wrong options (the sentence bank); they are used first.
+    const reviewed = (reviewedWrong(ref.sense.id, ex.sv) ?? []).map((id) => ctx.repo.getLex(id)).filter((r): r is LexRef => !!r && sameForm(r));
+    const chosen = reviewed.length >= learnConfig.choiceCount - 1 ? shuffle(reviewed, rng)
+      : [...reviewed, ...distractors(ref, ctx, learnConfig.choiceCount + 2, rng, (r) => sameForm(r) && !sameTopic(ref, r) && !reviewed.includes(r))];
+    const wrong = chosen
       .map((w) => ({ senseId: w.sense.id, label: keepCase(formOf(w.entry.inflection, hit.formKey, w.entry.lemma)!), lang: 'sv' as const }))
       .filter((o) => !seenLabels.has(o.label.toLowerCase()) && !!seenLabels.add(o.label.toLowerCase()))
       .slice(0, learnConfig.choiceCount - 1);
@@ -764,8 +772,11 @@ const LISTEN_FALLBACK: ExerciseType[] = ['meaning_choice', 'reverse_choice'];
 
 /** Generate an exercise; falls back to a simpler meaning exercise if the requested type is not applicable. */
 export function generateExercise(type: ExerciseType, senseId: string, ctx: GenContext): ExerciseInstance | null {
-  const ref = ctx.repo.getSense(senseId);
-  if (!ref) return null;
+  const found = ctx.repo.getSense(senseId);
+  if (!found) return null;
+  // Meningsbanken: the repetition hands over the sentences picked for the word's stability.
+  const own = ctx.examples?.[senseId];
+  const ref: SenseRef = own?.length ? { ...found, sense: { ...found.sense, examples: own } } : found;
   const seeded = { ...ctx, seed: ctx.seed ^ hashString(senseId + type) };
   const first = GENERATORS[type](ref, seeded);
   if (first) return first;

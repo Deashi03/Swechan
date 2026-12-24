@@ -29,6 +29,8 @@ jobs:
       - run: npm run tracks:order -- --focus --check
       - run: npm run tracks:mixed -- --check
       - run: npm run tracks:chapters -- --check
+      - run: npm run chapters:texts -- --check
+      - run: npm run sentences -- --check
       - run: npm run links:guard -- --check
       - run: npm run links:check
       - run: npm run build
