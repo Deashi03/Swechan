@@ -7,9 +7,7 @@
  */
 import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react';
 import { createPortal } from 'react-dom';
-import { introEveryStart, introSkipAllowed } from '../../config/intro';
-import { endTour } from '../../tour/tourState';
-import { navigate } from '../app/router';
+import { introEveryStart } from '../../config/intro';
 import { fx } from '../../feedback/fx';
 import type { CoachMark } from '../../tour/tutorial';
 import { Avatar } from '../avatar/Avatar';
@@ -180,8 +178,6 @@ export function Spotlight({ id, target: selectors, ready = true, advance, ja, sv
         <div className="row tour-foot">
           <span className="tour-dots">{dots}</span>
           {dev && <button className="tour-sv-btn" aria-pressed={showSv} aria-label="Visa svenska (utvecklare)" onClick={() => { const on = !showSv; setShowSv(on); try { localStorage.setItem(SV_KEY, on ? 'on' : 'off'); } catch { /* private mode */ } }}>SV</button>}
-          {/* 1.20.11: temporary, removed by TEMPORARY_SKIP_BUTTON in config/intro.ts. Ends the whole introduction. */}
-          {introSkipAllowed() && <button className="btn ghost small" onClick={async () => { await endTour(true); navigate({ name: 'home' }, { replace: true }); }}>Skippa tutorial</button>}
           <button className="btn small" onClick={onward}>Fortsätt</button>
         </div>
       </div>}

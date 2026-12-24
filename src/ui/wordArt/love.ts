@@ -2,7 +2,7 @@
  * Love and partnership (0.15, Relationer & familj → Kärlek & partnerskap): couples drawn with the
  * shared people helpers (people.ts) — hearts, rings, homes and everyday scenes for two.
  */
-import { C, all, arrow, circle, ellipse, g, line, path, rect, waBob, waGrow, waIn, waPulse, waShake, type Svg } from './kit';
+import { C, all, arrow, circle, ellipse, g, line, path, rect, star, waBob, waGrow, waIn, waPulse, waShake, type Svg } from './kit';
 import { figure } from './figures';
 import { HL, T, P, Q, ground, heart, arm, mini, bubble, phone, cup, dish, cloud, sun, drops, bigArm, box, bed, padlock, bigFace, shield, brokenHeart, thought, foot, plane, suitcase, tableTop } from './people';
 import { checkIcon, houseIcon, starIcon } from './labelIcons';
@@ -42,6 +42,12 @@ const tray = (x: number, y: number) => all(rect(x - 30, y, 60, 6, C.tan, 2, C.in
 
 const zig = (x: number, y: number, w = 14) => line(`M${x - w / 2} ${y + 2} l${w / 6} -5 l${w / 6} 5 l${w / 6} -5 l${w / 6} 5 l${w / 6} -5 l${w / 6} 5`, C.red, 2);
 const door = (x: number, y: number, h = 82, open = false) => all(rect(x - 16, y, 32, h, C.brown, 2, C.ink, 2), rect(x - 12, y + 4, 24, h - 4, open ? C.dark : '#c98a55', 1, C.ink, 1.4), circle(x + 7, y + h / 2, 2.2, C.gold, C.ink, 1));
+
+/** A sleeve and a hand reaching out. */
+const openArm = (x1: number, y1: number, x2: number, y2: number) => all(circle(x2, y2, 2.6, C.skin, C.ink, 1.2), line(`M${x1} ${y1} L${x1 + (x2 - x1) * 0.86} ${y1 + (y2 - y1) * 0.86}`, C.ink, 6.4), line(`M${x1} ${y1} L${x1 + (x2 - x1) * 0.86} ${y1 + (y2 - y1) * 0.86}`, C.pink, 4));
+const santaHat = (x: number, y: number, s = 1) => g(`translate(${x} ${y}) scale(${s})`, path('M-10 0 C-8 -12 2 -17 12 -9 L10 0 Z', C.red, C.ink, 1.4), rect(-12, -2, 24, 5, C.white, 2.5, C.ink, 1.2), circle(13, -7, 3, C.white, C.ink, 1.2));
+const xmasTree = (x: number, y: number, s = 1) => g(`translate(${x} ${y}) scale(${s})`, rect(-4, -6, 8, 14, C.brown, 1, C.ink, 1.4), path('M0 -76 L16 -48 L9 -48 L22 -26 L13 -26 L27 -4 L-27 -4 L-13 -26 L-22 -26 L-9 -48 L-16 -48 Z', C.green, C.ink, 1.8), star2(0, -78), ...([[-6, -52, C.red], [6, -40, C.yellow], [-9, -31, C.sky], [11, -17, C.red], [-14, -11, C.yellow], [0, -20, C.pink]] as [number, number, string][]).map(([a, b, c]) => circle(a, b, 3, c, C.ink, 1)));
+const star2 = (x: number, y: number) => star(x, y, 8, C.yellow);
 
 export const LOVE_MOTIFS: Record<string, Svg> = {
   // ── Förälskelse och attraktion ──────────────────────────────────
@@ -177,4 +183,7 @@ export const LOVE_MOTIFS: Record<string, Svg> = {
   'kär.separera': all(g('translate(56 70) rotate(-4)', path('M-32 -14 L0 -40 L0 34 L-32 34 Z', C.yellow, C.ink, 1.8), path('M-36 -12 L0 -42 L0 -36 L-32 -10 Z', C.red, C.ink, 1.4)), g('translate(66 70) rotate(4)', path('M32 -14 L0 -40 L0 34 L32 34 Z', C.yellow, C.ink, 1.8), path('M36 -12 L0 -42 L0 -36 L32 -10 Z', C.red, C.ink, 1.4)), waIn('lv-separera-a', 10, 0, mini(40, 82, C.pink, true)), waIn('lv-separera-b', -10, 0, mini(82, 82, C.sky)), line('M61 20 L61 112', C.grey, 1.6, '4 4'), line('M8 112 L112 112', C.grey2, 2)),
   'kär.gå-skilda-vägar': all(rect(0, 0, 120, 120, C.mint, 10, null), path('M52 120 L52 80 L14 30 L28 24 L60 64 L92 24 L106 30 L68 80 L68 120 Z', '#e8dcc0', C.ink, 1.6), waIn('lv-skilda-a', 14, 20, figure({ x: 30, h: 0.42, top: C.pink, hairStyle: 'long' })), waIn('lv-skilda-b', -14, 20, figure({ x: 90, h: 0.42, top: C.sky })), arrow(22, 20, 12, 8, C.grey, 2), arrow(98, 20, 108, 8, C.grey, 2)),
   'kär.hjärtesorg': all(ground, cloud(36, 10, 0.8), drops(36, 19), figure({ x: 36, h: 0.84, top: C.lilac, hairStyle: 'long', face: 'neutral' }), path('M40 40 C38 45 42 47 42 44 Z', C.sky, C.ink, 0.8), brokenHeart(86, 56, 3)),
+  // 1.20.16: the two greetings of the introduction.
+  'kär.god-jul': all(ground, xmasTree(60, 104, 0.92), P(21, { h: 0.74, top: C.navy }), santaHat(21, 39.5, 0.82), Q(99, { h: 0.74, top: C.green }), santaHat(99, 39.5, 0.82), bubble(24, 14, 34, gift(24, 15, 0.46)), bubble(96, 14, 34, heart(96, 13, 0.65), false)),
+  'kär.välkommen-hem': all(rect(8, 38, 104, 74, '#fff2d6', 1, C.ink, 1.8), path('M2 40 L60 4 L118 40 Z', C.red, C.ink, 2), ground, rect(13, 48, 32, 64, '#bfe3f5', 1, C.ink, 1.6), path('M13 48 L6 53 L6 115 L13 112 Z', '#c8925a', C.ink, 1.4), Q(33, { h: 0.6, top: C.sky }), suitcase(17, 103, C.orange), P(90, { h: 0.6, top: C.pink }), rect(75, 58, 7.6, 37, '#fff2d6', 0, null), rect(97.4, 58, 7.6, 37, '#fff2d6', 0, null), openArm(84.5, 70, 71, 64), openArm(95.5, 70, 108, 64), heart(60, 57, 0.95), heart(60, 25, 0.8, C.yellow)),
 };
