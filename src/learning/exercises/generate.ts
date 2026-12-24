@@ -216,7 +216,39 @@ export function genReverseChoice(ref: SenseRef, ctx: GenContext): ChoiceExercise
 }
 
 /** Find the form key of `entry` used in `sentence`; returns the token span. */
-export function findFormInSentence(sentence: string, entry: VocabularyEntry): { start: number; end: number; formKey: string | null } | null {
+const PLURAL_CUES = new Set(['två', 'tre', 'fyra', 'fem', 'sex', 'sju', 'åtta', 'nio', 'tio', 'elva', 'tolv', 'tjugo', 'trettio', 'fyrtio', 'femtio', 'hundra', 'tusen',
+  'många', 'flera', 'några', 'alla', 'få', 'inga', 'båda', 'bägge', 'olika', 'fler', 'flest', 'somliga', 'dessa', 'sådana', 'andra', 'övriga', 'diverse']);
+
+const INDEF_CUES = new Set(['en', 'ett', 'min', 'din', 'sin', 'hans', 'hennes', 'vår', 'er', 'deras', 'dess', 'ingen', 'någon', 'varje', 'vilken', 'annan', 'egen', 'mitt', 'ditt', 'sitt', 'vårt', 'ert', 'inget', 'något', 'vilket', 'annat', 'eget',
+  'lite', 'mycket', 'mer', 'mest', 'mindre', 'minst', 'stor', 'liten', 'god', 'bra', 'ny', 'gammal', 'viss', 'sådan', 'all', 'full', 'ingen']);
+const NEUTER_CUES = new Set(['ett', 'det', 'detta', 'inget', 'något', 'vilket', 'mitt', 'ditt', 'sitt', 'vårt', 'ert', 'eget', 'annat', 'varje']);
+
+/**
+ * Narrow down a surface that matches several forms by the word before it: "två fönster" is plural,
+ * "ett fönster" singular; "Slösa inte" first in the sentence is an imperative, "måste trappa ner" an
+ * infinitive. Ambiguities left after this must be shared by every option (see formFor).
+ */
+function resolveFormKeys(keys: string[], prev: string | null, lemma: string): string[] {
+  let out = keys;
+  if (out.includes('indefSg') && out.includes('indefPl')) {
+    const plural = prev !== null && (PLURAL_CUES.has(prev) || /^\d+$/.test(prev));
+    out = out.filter((k) => k !== (plural ? 'indefSg' : 'indefPl'));
+  }
+  // "uppmuntran", "hemlängtan": indefinite after en/min/lite/stor or a genitive, definite first in the sentence,
+  // otherwise unknown, and an option must then have one form for both ("Lite kopparn" is never offered).
+  if (out.includes('indefSg') && out.includes('defSg')) {
+    // A name in definite form ("Parisavtalet", "Kulturrevolutionen") is always definite.
+    if (prev === null || /^[A-ZÅÄÖ]/.test(lemma)) out = out.filter((k) => k !== 'indefSg');
+    else if (INDEF_CUES.has(prev) || /s$/.test(prev)) out = out.filter((k) => k !== 'defSg');
+  }
+  // An imperative opens the sentence ("Kör koden", "Slösa inte"); anywhere else it is the other form.
+  if (out.includes('imperative') && out.length > 1) out = prev === null ? ['imperative'] : out.filter((k) => k !== 'imperative');
+  if (out.includes('supine') && out.includes('pastParticiple')) out = out.filter((k) => k !== (prev !== null && ['har', 'hade', 'ha', 'haft', 'hava'].includes(prev) ? 'pastParticiple' : 'supine'));
+  if (out.includes('common') && out.includes('neuter')) out = out.filter((k) => k !== (prev !== null && NEUTER_CUES.has(prev) ? 'common' : 'neuter'));
+  return out;
+}
+
+export function findFormInSentence(sentence: string, entry: VocabularyEntry): { start: number; end: number; formKey: string | null; formKeys: string[] } | null {
   const tokens = tokenize(sentence).filter((t) => t.isWord);
   const forms = inflectionForms(entry.inflection);
   const formKeyOf = (surface: string): string | null => {
@@ -227,11 +259,25 @@ export function findFormInSentence(sentence: string, entry: VocabularyEntry): { 
     }
     return s === entry.lemma.toLowerCase() ? 'lemma' : null;
   };
+  // Every form the surface could be ("fönster" is both indefSg and indefPl, "slösa" both infinitive and imperative).
+  const formKeysOf = (surface: string): string[] => {
+    const s = surface.toLowerCase();
+    const keys = forms
+      .filter((f) => {
+        const plain = f.key === 'indefSg' && entry.inflection.kind === 'noun' ? entry.inflection.indefSg : f.form;
+        return plain.toLowerCase() === s || acceptedForms(entry.inflection, f.key).some((x) => x.toLowerCase() === s);
+      })
+      .map((f) => f.key);
+    return keys.length ? keys : s === entry.lemma.toLowerCase() ? ['lemma'] : [];
+  };
   const wordsInLemma = entry.lemma.split(' ').length;
   for (let i = 0; i + wordsInLemma <= tokens.length; i++) {
     const span = tokens.slice(i, i + wordsInLemma);
     const surface = sentence.slice(span[0]!.start, span[span.length - 1]!.end);
-    if (allForms(entry).includes(surface.toLowerCase())) return { start: span[0]!.start, end: span[span.length - 1]!.end, formKey: formKeyOf(surface) };
+    if (allForms(entry).includes(surface.toLowerCase())) {
+      const prev = i > 0 ? tokens[i - 1]!.text.toLowerCase() : null;
+      return { start: span[0]!.start, end: span[span.length - 1]!.end, formKey: formKeyOf(surface), formKeys: resolveFormKeys(formKeysOf(surface), prev, entry.lemma) };
+    }
   }
   return null;
 }
@@ -241,6 +287,17 @@ export function formOf(infl: Inflection, key: string | null, lemma: string): str
   if (infl.kind === 'noun' && key === 'indefSg') return infl.indefSg;
   const v = (infl as Record<string, unknown>)[key];
   return typeof v === 'string' ? v : null;
+}
+
+/**
+ * The form of another word that matches every form the target's surface could be. When the target is
+ * ambiguous ("två fönster", "slösa inte", "det kul"), an option must be ambiguous in the same way, or
+ * its form gives the answer away ("50 kudde", "rinna inte"). Null if the word has no such form.
+ */
+export function formFor(infl: Inflection, keys: string[], lemma: string): string | null {
+  if (keys.length === 0) return formOf(infl, null, lemma);
+  const all = keys.map((k) => formOf(infl, k, lemma));
+  return all.every((f) => f !== null && f === all[0]) ? all[0]! : null;
 }
 
 /** Do two senses belong to the same topic? Then one may fit the other's sentence just as well. */
@@ -260,7 +317,7 @@ export function genContextChoice(ref: SenseRef, ctx: GenContext): ChoiceExercise
     const sameGender = (r: LexRef) =>
       ref.entry.inflection.kind !== 'noun' || (r.entry.inflection.kind === 'noun' && r.entry.inflection.gender === ref.entry.inflection.gender);
     // Same word class, same form AND (for nouns) same gender, so grammar never gives the answer away.
-    const sameForm = (r: LexRef) => r.entry.pos === ref.entry.pos && sameGender(r) && formOf(r.entry.inflection, hit.formKey, r.entry.lemma) !== null;
+    const sameForm = (r: LexRef) => r.entry.pos === ref.entry.pos && sameGender(r) && formFor(r.entry.inflection, hit.formKeys, r.entry.lemma) !== null;
     // Distractors come from OTHER topics, so only the target fits the sentence
     // ("Det ligger leksaker på ___": not säng/bord, which would also fit).
     // Different words can share a form (mod/mode → modet), so options are de-duplicated by label.
@@ -271,7 +328,7 @@ export function genContextChoice(ref: SenseRef, ctx: GenContext): ChoiceExercise
     const chosen = reviewed.length >= learnConfig.choiceCount - 1 ? shuffle(reviewed, rng)
       : [...reviewed, ...distractors(ref, ctx, learnConfig.choiceCount + 2, rng, (r) => sameForm(r) && !sameTopic(ref, r) && !reviewed.includes(r))];
     const wrong = chosen
-      .map((w) => ({ senseId: w.sense.id, label: keepCase(formOf(w.entry.inflection, hit.formKey, w.entry.lemma)!), lang: 'sv' as const }))
+      .map((w) => ({ senseId: w.sense.id, label: keepCase(formFor(w.entry.inflection, hit.formKeys, w.entry.lemma)!), lang: 'sv' as const }))
       .filter((o) => !seenLabels.has(o.label.toLowerCase()) && !!seenLabels.add(o.label.toLowerCase()))
       .slice(0, learnConfig.choiceCount - 1);
     if (wrong.length < 2) continue;
