@@ -18,6 +18,7 @@ För varje modul på stigen skriver du filen `src/content/data/sentences/<modul 
   - göra meningen **grammatiskt riktig men logiskt omöjlig eller tydligt orimlig**. Sätt in ordet i luckan och läs meningen. Om den skulle kunna vara sann någonstans, i någon situation, så byt ord.
   - vara ett vanligt ord, helst ett som eleven redan har mött. Underlaget föreslår kandidater i `wrongCandidates`, men du får ta vilket betydelse-ID som helst ur ordboken.
 - Undvik ord från samma ämne som målordet, synonymer, motsatsord (*ren/smutsig* passar båda i "Golvet är ___"), över- och underbegrepp och ord som ofta står ihop med målordet.
+- Finns det **inget** ord som är både grammatiskt riktigt och logiskt omöjligt (bindeord som *medan*, *innan*, *tills*, ett räkneord som är ensamt i sin ordklass), skriv `"gap": false` i stället för `wrong`. Då blir meningen aldrig en luckfråga, och övningen tar en annan mening eller en annan övningstyp. Använd det bara när du verkligen har prövat.
 - Variera alternativen mellan meningarna, så att samma tre ord inte kommer i varje fråga.
 
 ## Steg 2 (släpps efter julafton kl. 15.00): tio nya meningar per ord
