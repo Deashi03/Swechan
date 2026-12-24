@@ -55,3 +55,12 @@ describe('the gap question uses the reviewed wrong options', () => {
     expect(ex.prompt).toBe('＿＿＿ är stort.');
   });
 });
+
+describe('a sentence reviewed as unfit for a gap question', () => {
+  it('is never used for one', () => {
+    const ref = repo.getSense('s.kök.1')!;
+    resetBankForTests({ 's.kök.1': ref.sense.examples.map((e) => ({ level: 0 as const, sv: e.sv, ja: e.ja, gap: false as const })) });
+    const ex = generateExercise('context_choice', 's.kök.1', { repo, poolSenseIds: [], seed: 5 });
+    expect(ex?.type).not.toBe('context_choice');
+  });
+});
