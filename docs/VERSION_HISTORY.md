@@ -4,6 +4,7 @@ En rad per version, nyast först. Raderna flyttades hit oförändrade från `PRO
 
 Nya versioner: lägg en rad överst här och skriv en fil i `changelog/`.
 
+- **1.20.22 (2026-12-24): nya meningar för de 300 första modulerna (inte påslagna än).** Tio nya meningar per ord på tre nivåer finns nu för de 300 första modulerna på stigen. Repetitionen använder dem först när `repetitionConfig.useSentenceBank` slås på efter 15.00. Se `changelog/2026-12-24-1.20.22-nya-meningar-300-moduler.md`.
 - **1.20.21 (2026-12-24): granskade felalternativ i alla moduler.** Alla 2 172 moduler på stigen har nu luckfrågor med handvalda felalternativ som är grammatiskt riktiga men logiskt omöjliga. Se `changelog/2026-12-24-1.20.21-felalternativ-klara.md`.
 - **1.20.20 (2026-12-24): felalternativ i rätt form, och 913 moduler till.** När ordet i luckan har samma form i flera böjningar (*tre gångjärn*, *Vi umgås*, *Slösa inte*) böjdes felalternativen förut efter fel form (*tre halsont*, *Vi snöa*). Nu avgör ordet före vilken form det är, och är det ändå tvetydigt måste alternativet ha samma form i alla tolkningarna. 1 972 av 2 172 moduler har granskade felalternativ. Se `changelog/2026-12-24-1.20.20-felalternativ-i-ratt-form.md`.
 - **1.20.19 (2026-12-24): granskade felalternativ i 711 moduler till.** 1 059 av 2 172 moduler har nu luckfrågor med handvalda felalternativ. Felalternativen till verb följer valensen, och fler meningar med bindeord, pronomen, satsadverb och att-satser har `gap: false`. Se `changelog/2026-12-24-1.20.19-felalternativ-del-2.md`.

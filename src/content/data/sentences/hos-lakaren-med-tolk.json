@@ -1,180 +1,1075 @@
 {
-  "moduleId": "m.hos-lakaren-med-tolk",
-  "senses": {
-    "s.frågelista.1": [
-      {
-        "level": 0,
-        "sv": "Ta med en frågelista till läkaren.",
-        "ja": "{医者|いしゃ}のところに{質問|しつもん}リストを{持|も}っていきましょう。",
-        "wrong": [
-          "s.trappa.1",
-          "s.fullmåne.1",
-          "s.motorväg.1"
-        ]
-      }
-    ],
-    "s.fackord.1": [
-      {
-        "level": 0,
-        "sv": "Läkaren använde många fackord.",
-        "ja": "{医者|いしゃ}は{専門用語|せんもんようご}をたくさん{使|つか}いました。",
-        "wrong": [
-          "s.staket.1",
-          "s.flygplan.1",
-          "s.äppelträd.1"
-        ]
-      },
-      {
-        "level": 0,
-        "sv": "Kan du förklara det fackordet med enklare ord?",
-        "ja": "その{専門用語|せんもんようご}を、もっと{簡単|かんたん}な{言葉|ことば}で{説明|せつめい}してもらえますか。",
-        "wrong": [
-          "s.staket.1",
-          "s.hallon.1",
-          "s.kylskåp.1"
-        ]
-      }
-    ],
-    "s.tolk.1": [
-      {
-        "level": 0,
-        "sv": "Kan jag få en tolk?",
-        "ja": "{通訳|つうやく}をお{願|ねが}いできますか。",
-        "wrong": [
-          "s.soluppgång.1",
-          "s.temperatur.1",
-          "s.motorväg.1"
-        ]
-      }
-    ],
-    "s.tolka.1": [
-      {
-        "level": 0,
-        "sv": "Hon tolkar från japanska till svenska.",
-        "ja": "{彼女|かのじょ}は{日本語|にほんご}からスウェーデン{語|ご}に{通訳|つうやく}します。",
-        "wrong": [
-          "s.cykla.1",
-          "s.smälta.3",
-          "s.blomma-verb.1",
-          "s.skala.1"
-        ]
-      }
-    ],
-    "s.närstående.1": [
-      {
-        "level": 0,
-        "sv": "Du får gärna ta med en närstående.",
-        "ja": "{身近|みぢか}な{人|ひと}を{連|つ}れてきてもかまいません。",
-        "gap": false
-      },
-      {
-        "level": 0,
-        "sv": "Patienten får själv bestämma vilka närstående som får information.",
-        "ja": "{患者|かんじゃ}は、どの{身近|みぢか}な{人|ひと}に{情報|じょうほう}を{伝|つた}えてよいかを{自分|じぶん}で{決|き}められます。",
-        "gap": false
-      }
-    ],
-    "s.anhörig.1": [
-      {
-        "level": 0,
-        "sv": "Anhöriga får besöka patienten mellan tre och sju.",
-        "ja": "{家族|かぞく}は3{時|じ}から7{時|じ}まで{患者|かんじゃ}に{面会|めんかい}できます。",
-        "gap": false
-      },
-      {
-        "level": 0,
-        "sv": "Sjukhuset ringde hans anhöriga efter olyckan.",
-        "ja": "{事故|じこ}のあと、{病院|びょういん}は{彼|かれ}の{家族|かぞく}に{電話|でんわ}しました。",
-        "gap": false
-      }
-    ],
-    "s.tystnadsplikt.1": [
-      {
-        "level": 0,
-        "sv": "Läkare har tystnadsplikt.",
-        "ja": "{医者|いしゃ}には{守秘義務|しゅひぎむ}があります。",
-        "wrong": [
-          "s.rulltrappa.1",
-          "s.måne.1",
-          "s.våffla.1"
-        ]
-      },
-      {
-        "level": 0,
-        "sv": "Tolken har också tystnadsplikt.",
-        "ja": "{通訳|つうやく}にも{守秘義務|しゅひぎむ}があります。",
-        "wrong": [
-          "s.rulltrappa.1",
-          "s.våffla.1",
-          "s.måne.1"
-        ]
-      }
-    ],
-    "s.samtycke.1": [
-      {
-        "level": 0,
-        "sv": "Vården behöver ditt samtycke före operationen.",
-        "ja": "{手術|しゅじゅつ}の{前|まえ}に、あなたの{同意|どうい}が{必要|ひつよう}です。",
-        "wrong": [
-          "s.landskap.1",
-          "s.frimärke.1",
-          "s.piano.1"
-        ]
-      },
-      {
-        "level": 0,
-        "sv": "Operationen görs inte utan ditt samtycke.",
-        "ja": "あなたの{同意|どうい}なしに{手術|しゅじゅつ}はしません。",
-        "wrong": [
-          "s.suddgummi.1",
-          "s.piano.1",
-          "s.skägg.1"
-        ]
-      }
-    ],
-    "s.samtycka.1": [
-      {
-        "level": 0,
-        "sv": "Han samtyckte till operationen.",
-        "ja": "{彼|かれ}は{手術|しゅじゅつ}に{同意|どうい}しました。",
-        "wrong": [
-          "s.klippa-sig.1",
-          "s.blomma-verb.1",
-          "s.smälta.3"
-        ]
-      },
-      {
-        "level": 0,
-        "sv": "Hon samtyckte till att läkaren berättade för hennes dotter.",
-        "ja": "{彼女|かのじょ}は、{医者|いしゃ}が{娘|むすめ}に{話|はな}すことに{同意|どうい}しました。",
-        "wrong": [
-          "s.smälta.3",
-          "s.blomma-verb.1",
-          "s.rosta.1"
-        ]
-      }
-    ],
-    "s.delaktig.1": [
-      {
-        "level": 0,
-        "sv": "Patienten ska vara delaktig i sin vård.",
-        "ja": "{患者|かんじゃ}は{自分|じぶん}の{治療|ちりょう}にかかわるべきです。",
-        "wrong": [
-          "s.rutig.1",
-          "s.mogen.1",
-          "s.regnig.1"
-        ]
-      },
-      {
-        "level": 0,
-        "sv": "Jag vill vara delaktig när ni bestämmer om behandlingen.",
-        "ja": "{治療|ちりょう}について{決|き}めるとき、{私|わたし}も{参加|さんか}したいです。",
-        "wrong": [
-          "s.rutig.1",
-          "s.mogen.1",
-          "s.regnig.1"
-        ]
-      }
+ "moduleId": "m.hos-lakaren-med-tolk",
+ "senses": {
+  "s.frågelista.1": [
+   {
+    "level": 0,
+    "sv": "Ta med en frågelista till läkaren.",
+    "ja": "{医者|いしゃ}のところに{質問|しつもん}リストを{持|も}っていきましょう。",
+    "wrong": [
+     "s.ytterdörr.1",
+     "s.midnatt.1",
+     "s.rulltrappa.1"
     ]
-  }
+   },
+   {
+    "level": 1,
+    "sv": "Skriv en frågelista före besöket.",
+    "ja": "{行|い}く{前|まえ}に{質問|しつもん}リストを{書|か}いてください。",
+    "gap": false
+   },
+   {
+    "level": 1,
+    "sv": "Jag glömde min frågelista hemma.",
+    "ja": "{質問|しつもん}リストを{家|いえ}に{忘|わす}れました。",
+    "wrong": [
+     "s.refräng.1",
+     "s.subtraktion.1",
+     "s.näbb.1"
+    ]
+   },
+   {
+    "level": 1,
+    "sv": "Hon har en lång frågelista.",
+    "ja": "{彼女|かのじょ}には{長|なが}い{質問|しつもん}リストがあります。",
+    "wrong": [
+     "s.daggmask.1",
+     "s.oktav.1",
+     "s.grundform.1"
+    ]
+   },
+   {
+    "level": 1,
+    "sv": "Läkaren läser frågelistan.",
+    "ja": "{医者|いしゃ}は{質問|しつもん}リストを{読|よ}んでいます。",
+    "wrong": [
+     "s.klöv.1",
+     "s.mjälte.1",
+     "s.decimal.1"
+    ]
+   },
+   {
+    "level": 2,
+    "sv": "Han tog fram sin frågelista ur fickan och började läsa.",
+    "ja": "{彼|かれ}はポケットから{質問|しつもん}リストを{出|だ}して{読|よ}み{始|はじ}めました。",
+    "wrong": [
+     "s.hypotenusa.1",
+     "s.oktav.1",
+     "s.katet.1"
+    ]
+   },
+   {
+    "level": 2,
+    "sv": "Med en frågelista i handen känner man sig lugnare hos läkaren.",
+    "ja": "{質問|しつもん}リストがあると、{病院|びょういん}で{落|お}ち{着|つ}いていられます。",
+    "wrong": [
+     "s.näbb.1",
+     "s.mjälte.1",
+     "s.parentes.1"
+    ]
+   },
+   {
+    "level": 2,
+    "sv": "Journalisten skickade sin frågelista till ministern i förväg.",
+    "ja": "{記者|きしゃ}は{前|まえ}もって{大臣|だいじん}に{質問|しつもん}リストを{送|おく}りました。",
+    "wrong": [
+     "s.versal.1",
+     "s.subtraktion.1",
+     "s.fena.1"
+    ]
+   },
+   {
+    "level": 3,
+    "sv": "Eftersom läkaren har ont om tid bör det viktigaste stå överst på frågelistan.",
+    "ja": "{医者|いしゃ}は{時間|じかん}がないので、{一番|いちばん}{大切|たいせつ}なことを{質問|しつもん}リストの{最初|さいしょ}に{書|か}くといいです。",
+    "wrong": [
+     "s.mjälte.1",
+     "s.grundform.1",
+     "s.supernova.1"
+    ]
+   },
+   {
+    "level": 3,
+    "sv": "Först när de hade gått igenom hela frågelistan vågade patienten ta upp sin oro.",
+    "ja": "{質問|しつもん}リストを{全部|ぜんぶ}{見|み}てから、{患者|かんじゃ}はやっと{心配|しんぱい}していることを{話|はな}せました。",
+    "wrong": [
+     "s.klöv.1",
+     "s.mjälte.1",
+     "s.decimal.1"
+    ]
+   },
+   {
+    "level": 3,
+    "sv": "Tolken fick frågelistan dagen innan för att hinna slå upp svåra ord.",
+    "ja": "{難|むずか}しい{言葉|ことば}を{調|しら}べられるように、{通訳|つうやく}は{前|まえ}の{日|ひ}に{質問|しつもん}リストをもらいました。",
+    "wrong": [
+     "s.romb.1",
+     "s.fotnot.1",
+     "s.hypotenusa.1"
+    ]
+   }
+  ],
+  "s.fackord.1": [
+   {
+    "level": 0,
+    "sv": "Läkaren använde många fackord.",
+    "ja": "{医者|いしゃ}は{専門用語|せんもんようご}をたくさん{使|つか}いました。",
+    "wrong": [
+     "s.strykjärn.1",
+     "s.höghus.1",
+     "s.äppelträd.1"
+    ]
+   },
+   {
+    "level": 0,
+    "sv": "Kan du förklara det fackordet med enklare ord?",
+    "ja": "その{専門用語|せんもんようご}を、もっと{簡単|かんたん}な{言葉|ことば}で{説明|せつめい}してもらえますか。",
+    "wrong": [
+     "s.garage.1",
+     "s.plommon.1",
+     "s.torkskåp.1"
+    ]
+   },
+   {
+    "level": 1,
+    "sv": "Jag förstår inte alla fackord.",
+    "ja": "{専門用語|せんもんようご}が{全部|ぜんぶ}はわかりません。",
+    "gap": false
+   },
+   {
+    "level": 1,
+    "sv": "Boken har många fackord.",
+    "ja": "その{本|ほん}には{専門用語|せんもんようご}が{多|おお}いです。",
+    "gap": false
+   },
+   {
+    "level": 1,
+    "sv": "Vad betyder fackordet?",
+    "ja": "その{専門用語|せんもんようご}はどういう{意味|いみ}ですか。",
+    "gap": false
+   },
+   {
+    "level": 1,
+    "sv": "Läraren skriver ett fackord.",
+    "ja": "{先生|せんせい}は{専門用語|せんもんようご}を{書|か}いています。",
+    "wrong": [
+     "s.skelett.1",
+     "s.päron.1",
+     "s.täcke.1"
+    ]
+   },
+   {
+    "level": 2,
+    "sv": "Tolken måste kunna både svenska och japanska fackord inom medicin.",
+    "ja": "{通訳|つうやく}は、スウェーデン{語|ご}と{日本語|にほんご}の{医学|いがく}{用語|ようご}を{知|し}っていなければなりません。",
+    "wrong": [
+     "s.plustecken.1",
+     "s.stavfel.1",
+     "s.skelett.1"
+    ]
+   },
+   {
+    "level": 2,
+    "sv": "Bilmekanikern använde så många fackord att jag bara nickade.",
+    "ja": "{整備士|せいびし}が{専門用語|せんもんようご}ばかり{使|つか}うので、{私|わたし}はただうなずいていました。",
+    "wrong": [
+     "s.päron.1",
+     "s.täcke.1",
+     "s.suffix.1"
+    ]
+   },
+   {
+    "level": 2,
+    "sv": "Skriv hellre med vanliga ord än med fackord.",
+    "ja": "{専門用語|せんもんようご}より{普通|ふつう}の{言葉|ことば}で{書|か}いてください。",
+    "wrong": [
+     "s.predikat.1",
+     "s.skelett.1",
+     "s.päron.1"
+    ]
+   },
+   {
+    "level": 3,
+    "sv": "Artikeln är svår att läsa eftersom den är full av juridiska fackord.",
+    "ja": "その{記事|きじ}は{法律|ほうりつ}の{専門用語|せんもんようご}だらけなので、{読|よ}みにくいです。",
+    "wrong": [
+     "s.täcke.1",
+     "s.minustecken.1",
+     "s.skiljetecken.1"
+    ]
+   },
+   {
+    "level": 3,
+    "sv": "Vården har blivit bättre på att byta ut fackord mot ord som patienten förstår.",
+    "ja": "{病院|びょういん}は、{専門用語|せんもんようご}を{患者|かんじゃ}にわかる{言葉|ことば}に{変|か}えるのが{上手|じょうず}になりました。",
+    "wrong": [
+     "s.skelett.1",
+     "s.päron.1",
+     "s.täcke.1"
+    ]
+   },
+   {
+    "level": 3,
+    "sv": "Ett fackord kan ha en helt annan betydelse i vardagligt språk.",
+    "ja": "{専門用語|せんもんようご}は、{普段|ふだん}の{言葉|ことば}ではまったく{違|ちが}う{意味|いみ}のことがあります。",
+    "wrong": [
+     "s.stavfel.1",
+     "s.adverb.1",
+     "s.skelett.1"
+    ]
+   }
+  ],
+  "s.tolk.1": [
+   {
+    "level": 0,
+    "sv": "Kan jag få en tolk?",
+    "ja": "{通訳|つうやく}をお{願|ねが}いできますか。",
+    "wrong": [
+     "s.skugga.1",
+     "s.temperatur.1",
+     "s.spårvagn.1"
+    ]
+   },
+   {
+    "level": 1,
+    "sv": "Vi behöver en tolk.",
+    "ja": "{通訳|つうやく}が{必要|ひつよう}です。",
+    "gap": false
+   },
+   {
+    "level": 1,
+    "sv": "Tolken talar japanska.",
+    "ja": "{通訳|つうやく}は{日本語|にほんご}を{話|はな}します。",
+    "wrong": [
+     "s.breddgrad.1",
+     "s.subtraktion.1",
+     "s.daggmask.1"
+    ]
+   },
+   {
+    "level": 1,
+    "sv": "Finns det en tolk här?",
+    "ja": "ここに{通訳|つうやく}はいますか。",
+    "gap": false
+   },
+   {
+    "level": 1,
+    "sv": "Min bror är tolk.",
+    "ja": "{兄|あに}は{通訳|つうやく}です。",
+    "wrong": [
+     "s.parentes.1",
+     "s.daggmask.1",
+     "s.tass.1"
+    ]
+   },
+   {
+    "level": 2,
+    "sv": "Tolken satt mellan läkaren och patienten under hela besöket.",
+    "ja": "{診察|しんさつ}の{間|あいだ}、{通訳|つうやく}は{医者|いしゃ}と{患者|かんじゃ}の{間|あいだ}に{座|すわ}っていました。",
+    "wrong": [
+     "s.konsonant.1",
+     "s.hypotenusa.1",
+     "s.katet.1"
+    ]
+   },
+   {
+    "level": 2,
+    "sv": "Man får inte använda sina barn som tolkar hos läkaren.",
+    "ja": "{病院|びょういん}で{自分|じぶん}の{子|こ}どもを{通訳|つうやく}にしてはいけません。",
+    "wrong": [
+     "s.snigel.1",
+     "s.fena.1",
+     "s.synonym.1"
+    ]
+   },
+   {
+    "level": 2,
+    "sv": "Sjukhuset bokar tolk åt dig utan att det kostar något.",
+    "ja": "{病院|びょういん}がただで{通訳|つうやく}を{予約|よやく}してくれます。",
+    "wrong": [
+     "s.hypotenusa.1",
+     "s.oktav.1",
+     "s.daggmask.1"
+    ]
+   },
+   {
+    "level": 3,
+    "sv": "Presidenten lutade sig mot sin tolk och viskade en fråga.",
+    "ja": "{大統領|だいとうりょう}は{通訳|つうやく}のほうに{体|からだ}を{寄|よ}せて、{小声|こごえ}で{質問|しつもん}しました。",
+    "wrong": [
+     "s.klöv.1",
+     "s.ordklass.1",
+     "s.hypotenusa.1"
+    ]
+   },
+   {
+    "level": 3,
+    "sv": "En bra tolk lägger varken till eller drar ifrån något av det som sägs.",
+    "ja": "いい{通訳|つうやく}は、{言|い}われたことに{何|なに}も{足|た}さず、{何|なに}も{引|ひ}きません。",
+    "wrong": [
+     "s.fotnot.1",
+     "s.mjälte.1",
+     "s.klöv.1"
+    ]
+   },
+   {
+    "level": 3,
+    "sv": "Eftersom ingen tolk fanns tillgänglig fick samtalet ske på telefon i stället.",
+    "ja": "{通訳|つうやく}がいなかったので、{代|か}わりに{電話|でんわ}で{話|はな}すことになりました。",
+    "wrong": [
+     "s.refräng.1",
+     "s.konsonant.1",
+     "s.breddgrad.1"
+    ]
+   }
+  ],
+  "s.tolka.1": [
+   {
+    "level": 0,
+    "sv": "Hon tolkar från japanska till svenska.",
+    "ja": "{彼女|かのじょ}は{日本語|にほんご}からスウェーデン{語|ご}に{通訳|つうやく}します。",
+    "wrong": [
+     "s.avdunsta.1",
+     "s.rosta.1",
+     "s.smälta.3"
+    ]
+   },
+   {
+    "level": 1,
+    "sv": "Kan du tolka för mig?",
+    "ja": "{通訳|つうやく}してくれますか。",
+    "wrong": [
+     "s.gro.1",
+     "s.rosta.1",
+     "s.avdunsta.1"
+    ]
+   },
+   {
+    "level": 1,
+    "sv": "Han tolkar för sin mamma.",
+    "ja": "{彼|かれ}はお{母|かあ}さんのために{通訳|つうやく}しています。",
+    "wrong": [
+     "s.vissna.1",
+     "s.ruttna.1",
+     "s.jäsa.1"
+    ]
+   },
+   {
+    "level": 1,
+    "sv": "Hon tolkade på mötet i går.",
+    "ja": "{彼女|かのじょ}は{昨日|きのう}の{会議|かいぎ}で{通訳|つうやく}しました。",
+    "wrong": [
+     "s.avdunsta.1",
+     "s.jäsa.1",
+     "s.blomma-verb.1"
+    ]
+   },
+   {
+    "level": 1,
+    "sv": "Det är svårt att tolka.",
+    "ja": "{通訳|つうやく}するのは{難|むずか}しいです。",
+    "wrong": [
+     "s.ruttna.1",
+     "s.jäsa.1",
+     "s.vissna.1"
+    ]
+   },
+   {
+    "level": 2,
+    "sv": "Min kusin tolkar mellan finska och svenska på domstolen.",
+    "ja": "いとこは{裁判所|さいばんしょ}でフィンランド{語|ご}とスウェーデン{語|ご}の{通訳|つうやく}をしています。",
+    "wrong": [
+     "s.rosta.1",
+     "s.blomma-verb.1",
+     "s.mögla.1"
+    ]
+   },
+   {
+    "level": 2,
+    "sv": "Prata långsamt, så att hon hinner tolka allt du säger.",
+    "ja": "{彼女|かのじょ}が{全部|ぜんぶ}{通訳|つうやく}できるように、ゆっくり{話|はな}してください。",
+    "wrong": [
+     "s.kondensera.1",
+     "s.jäsa.1",
+     "s.vissna.1"
+    ]
+   },
+   {
+    "level": 2,
+    "sv": "När turisten blev sjuk tolkade receptionisten i telefon.",
+    "ja": "{観光客|かんこうきゃく}が{病気|びょうき}になったとき、{受付|うけつけ}の{人|ひと}が{電話|でんわ}で{通訳|つうやく}しました。",
+    "wrong": [
+     "s.rosta.1",
+     "s.blomma-verb.1",
+     "s.kondensera.1"
+    ]
+   },
+   {
+    "level": 3,
+    "sv": "Att tolka i flera timmar utan paus är mycket ansträngande.",
+    "ja": "{休|やす}みなしで{何時間|なんじかん}も{通訳|つうやく}するのは、とても{疲|つか}れます。",
+    "wrong": [
+     "s.ruttna.1",
+     "s.jäsa.1",
+     "s.gro.1"
+    ]
+   },
+   {
+    "level": 3,
+    "sv": "Hon har tolkat vid så många fredsförhandlingar att hon kunde skriva en bok.",
+    "ja": "{彼女|かのじょ}は{平和|へいわ}{交渉|こうしょう}で{何度|なんど}も{通訳|つうやく}してきたので、{本|ほん}が{書|か}けるほどです。",
+    "wrong": [
+     "s.mögla.1",
+     "s.avdunsta.1",
+     "s.ruttna.1"
+    ]
+   },
+   {
+    "level": 3,
+    "sv": "Den som tolkar i kyrkan måste behärska ett ganska högtidligt språk.",
+    "ja": "{教会|きょうかい}で{通訳|つうやく}する{人|ひと}は、かなり{改|あらた}まった{言葉|ことば}を{使|つか}いこなせなければなりません。",
+    "wrong": [
+     "s.ruttna.1",
+     "s.jäsa.1",
+     "s.vissna.1"
+    ]
+   }
+  ],
+  "s.närstående.1": [
+   {
+    "level": 0,
+    "sv": "Du får gärna ta med en närstående.",
+    "ja": "{身近|みぢか}な{人|ひと}を{連|つ}れてきてもかまいません。",
+    "gap": false
+   },
+   {
+    "level": 0,
+    "sv": "Patienten får själv bestämma vilka närstående som får information.",
+    "ja": "{患者|かんじゃ}は、どの{身近|みぢか}な{人|ひと}に{情報|じょうほう}を{伝|つた}えてよいかを{自分|じぶん}で{決|き}められます。",
+    "gap": false
+   },
+   {
+    "level": 1,
+    "sv": "Är du en närstående?",
+    "ja": "{近親者|きんしんしゃ}の{方|かた}ですか。",
+    "gap": false
+   },
+   {
+    "level": 1,
+    "sv": "Bara närstående får komma in.",
+    "ja": "{近親者|きんしんしゃ}だけが{入|はい}れます。",
+    "gap": false
+   },
+   {
+    "level": 1,
+    "sv": "Han har inga närstående i Sverige.",
+    "ja": "{彼|かれ}はスウェーデンに{近|ちか}しい{人|ひと}がいません。",
+    "gap": false
+   },
+   {
+    "level": 1,
+    "sv": "Läkaren pratar med en närstående.",
+    "ja": "{医者|いしゃ}は{近親者|きんしんしゃ}と{話|はな}しています。",
+    "gap": false
+   },
+   {
+    "level": 2,
+    "sv": "Hon var ledig två veckor för att vårda en närstående.",
+    "ja": "{彼女|かのじょ}は{近|ちか}しい{人|ひと}の{看病|かんびょう}のために{二週間|にしゅうかん}{休|やす}みました。",
+    "gap": false
+   },
+   {
+    "level": 2,
+    "sv": "En närstående kan hjälpa dig att minnas vad läkaren har sagt.",
+    "ja": "{近|ちか}しい{人|ひと}がいれば、{医者|いしゃ}の{言|い}ったことを{覚|おぼ}えておくのを{手伝|てつだ}ってもらえます。",
+    "gap": false
+   },
+   {
+    "level": 2,
+    "sv": "Skriv upp telefonnumret till en närstående på blanketten.",
+    "ja": "{用紙|ようし}に{近親者|きんしんしゃ}の{電話番号|でんわばんごう}を{書|か}いてください。",
+    "gap": false
+   },
+   {
+    "level": 3,
+    "sv": "Den som mister en närstående kan få stöd av en samtalsgrupp.",
+    "ja": "{近|ちか}しい{人|ひと}を{亡|な}くした{人|ひと}は、{話|はな}し{合|あ}いのグループで{支|ささ}えてもらえます。",
+    "gap": false
+   },
+   {
+    "level": 3,
+    "sv": "Utan patientens tillåtelse får vården inte lämna uppgifter ens till närstående.",
+    "ja": "{患者|かんじゃ}の{許可|きょか}がなければ、{病院|びょういん}は{近親者|きんしんしゃ}にも{情報|じょうほう}を{伝|つた}えられません。",
+    "gap": false
+   },
+   {
+    "level": 3,
+    "sv": "Som närstående är det lätt att glömma bort sina egna behov.",
+    "ja": "{近|ちか}しい{人|ひと}を{支|ささ}えていると、{自分|じぶん}のことを{忘|わす}れてしまいがちです。",
+    "gap": false
+   }
+  ],
+  "s.anhörig.1": [
+   {
+    "level": 0,
+    "sv": "Anhöriga får besöka patienten mellan tre och sju.",
+    "ja": "{家族|かぞく}は3{時|じ}から7{時|じ}まで{患者|かんじゃ}に{面会|めんかい}できます。",
+    "gap": false
+   },
+   {
+    "level": 0,
+    "sv": "Sjukhuset ringde hans anhöriga efter olyckan.",
+    "ja": "{事故|じこ}のあと、{病院|びょういん}は{彼|かれ}の{家族|かぞく}に{電話|でんわ}しました。",
+    "gap": false
+   },
+   {
+    "level": 1,
+    "sv": "Är du en anhörig?",
+    "ja": "ご{家族|かぞく}の{方|かた}ですか。",
+    "gap": false
+   },
+   {
+    "level": 1,
+    "sv": "Hans anhöriga bor i Japan.",
+    "ja": "{彼|かれ}の{家族|かぞく}は{日本|にほん}に{住|す}んでいます。",
+    "gap": false
+   },
+   {
+    "level": 1,
+    "sv": "Vi har ringt en anhörig.",
+    "ja": "ご{家族|かぞく}に{電話|でんわ}しました。",
+    "gap": false
+   },
+   {
+    "level": 1,
+    "sv": "Alla anhöriga får komma.",
+    "ja": "ご{家族|かぞく}はみなさん{来|き}てもいいです。",
+    "gap": false
+   },
+   {
+    "level": 2,
+    "sv": "Anhöriga väntade oroligt i korridoren medan operationen pågick.",
+    "ja": "{手術|しゅじゅつ}の{間|あいだ}、{家族|かぞく}は{廊下|ろうか}で{心配|しんぱい}しながら{待|ま}っていました。",
+    "gap": false
+   },
+   {
+    "level": 2,
+    "sv": "Boendet bjuder in alla anhöriga till sommarfest i trädgården.",
+    "ja": "その{施設|しせつ}は、{家族|かぞく}みんなを{庭|にわ}の{夏祭|なつまつ}りに{招待|しょうたい}します。",
+    "gap": false
+   },
+   {
+    "level": 2,
+    "sv": "Polisen vill inte lämna ut namnet innan en anhörig har fått beskedet.",
+    "ja": "{警察|けいさつ}は、{家族|かぞく}に{知|し}らせるまで{名前|なまえ}を{公表|こうひょう}しません。",
+    "gap": false
+   },
+   {
+    "level": 3,
+    "sv": "Anhöriga till de saknade samlades i hamnen för att få information.",
+    "ja": "{行方不明者|ゆくえふめいしゃ}の{家族|かぞく}は、{情報|じょうほう}を{聞|き}くために{港|みなと}に{集|あつ}まりました。",
+    "gap": false
+   },
+   {
+    "level": 3,
+    "sv": "Kommunen är skyldig att erbjuda stöd åt den som vårdar en anhörig.",
+    "ja": "{市|し}は、{家族|かぞく}を{介護|かいご}する{人|ひと}に{支援|しえん}を{提供|ていきょう}しなければなりません。",
+    "gap": false
+   },
+   {
+    "level": 3,
+    "sv": "Trots att hon inte var en anhörig satt hon hos honom varje dag till slutet.",
+    "ja": "{彼女|かのじょ}は{家族|かぞく}ではありませんでしたが、{最後|さいご}まで{毎日|まいにち}{彼|かれ}のそばにいました。",
+    "gap": false
+   }
+  ],
+  "s.tystnadsplikt.1": [
+   {
+    "level": 0,
+    "sv": "Läkare har tystnadsplikt.",
+    "ja": "{医者|いしゃ}には{守秘義務|しゅひぎむ}があります。",
+    "wrong": [
+     "s.tunnel.1",
+     "s.måne.1",
+     "s.jordgubbe.1"
+    ]
+   },
+   {
+    "level": 0,
+    "sv": "Tolken har också tystnadsplikt.",
+    "ja": "{通訳|つうやく}にも{守秘義務|しゅひぎむ}があります。",
+    "wrong": [
+     "s.motorväg.1",
+     "s.potatis.1",
+     "s.måne.1"
+    ]
+   },
+   {
+    "level": 1,
+    "sv": "Jag har tystnadsplikt.",
+    "ja": "{私|わたし}には{守秘義務|しゅひぎむ}があります。",
+    "wrong": [
+     "s.tass.1",
+     "s.snigel.1",
+     "s.versal.1"
+    ]
+   },
+   {
+    "level": 1,
+    "sv": "Har du tystnadsplikt?",
+    "ja": "あなたには{守秘義務|しゅひぎむ}がありますか。",
+    "wrong": [
+     "s.konsonant.1",
+     "s.refräng.1",
+     "s.tass.1"
+    ]
+   },
+   {
+    "level": 1,
+    "sv": "Läraren har också tystnadsplikt.",
+    "ja": "{先生|せんせい}にも{守秘義務|しゅひぎむ}があります。",
+    "wrong": [
+     "s.mjälte.1",
+     "s.vokal.1",
+     "s.preposition.1"
+    ]
+   },
+   {
+    "level": 1,
+    "sv": "Tystnadsplikten är viktig här.",
+    "ja": "ここでは{守秘義務|しゅひぎむ}が{大切|たいせつ}です。",
+    "wrong": [
+     "s.fotnot.1",
+     "s.fena.1",
+     "s.daggmask.1"
+    ]
+   },
+   {
+    "level": 2,
+    "sv": "På grund av tystnadsplikten kan sköterskan inte säga vem som ligger på rummet.",
+    "ja": "{守秘義務|しゅひぎむ}があるので、{看護師|かんごし}はその{部屋|へや}にだれがいるか{言|い}えません。",
+    "wrong": [
+     "s.vokal.1",
+     "s.synonym.1",
+     "s.versal.1"
+    ]
+   },
+   {
+    "level": 2,
+    "sv": "Du kan berätta allt för prästen, som har tystnadsplikt.",
+    "ja": "{牧師|ぼくし}には{守秘義務|しゅひぎむ}があるので、{何|なん}でも{話|はな}せます。",
+    "wrong": [
+     "s.fena.1",
+     "s.istapp.1",
+     "s.huvudsats.1"
+    ]
+   },
+   {
+    "level": 2,
+    "sv": "Den nya medarbetaren fick skriva under ett papper om tystnadsplikt.",
+    "ja": "{新|あたら}しい{社員|しゃいん}は、{守秘義務|しゅひぎむ}についての{書類|しょるい}に{署名|しょめい}しました。",
+    "wrong": [
+     "s.subtraktion.1",
+     "s.refräng.1",
+     "s.fena.1"
+    ]
+   },
+   {
+    "level": 3,
+    "sv": "Om ett barn far illa får tystnadsplikten brytas.",
+    "ja": "{子|こ}どもが{危険|きけん}な{目|め}にあっている{場合|ばあい}は、{守秘義務|しゅひぎむ}を{破|やぶ}ってもかまいません。",
+    "wrong": [
+     "s.mjälte.1",
+     "s.hypotenusa.1",
+     "s.parentes.1"
+    ]
+   },
+   {
+    "level": 3,
+    "sv": "Han fick sparken efter att ha brutit mot tystnadsplikten på sociala medier.",
+    "ja": "{彼|かれ}はSNSで{守秘義務|しゅひぎむ}に{違反|いはん}して{首|くび}になりました。",
+    "wrong": [
+     "s.breddgrad.1",
+     "s.näbb.1",
+     "s.snigel.1"
+    ]
+   },
+   {
+    "level": 3,
+    "sv": "Tystnadsplikten gäller även efter att man har slutat sin tjänst.",
+    "ja": "{守秘義務|しゅひぎむ}は、{仕事|しごと}を{辞|や}めた{後|あと}も{続|つづ}きます。",
+    "wrong": [
+     "s.fotnot.1",
+     "s.versal.1",
+     "s.kvadratrot.1"
+    ]
+   }
+  ],
+  "s.samtycke.1": [
+   {
+    "level": 0,
+    "sv": "Vården behöver ditt samtycke före operationen.",
+    "ja": "{手術|しゅじゅつ}の{前|まえ}に、あなたの{同意|どうい}が{必要|ひつよう}です。",
+    "wrong": [
+     "s.landskap.1",
+     "s.paraply.1",
+     "s.piano.1"
+    ]
+   },
+   {
+    "level": 0,
+    "sv": "Operationen görs inte utan ditt samtycke.",
+    "ja": "あなたの{同意|どうい}なしに{手術|しゅじゅつ}はしません。",
+    "wrong": [
+     "s.tangentbord.1",
+     "s.piano.1",
+     "s.horn.1"
+    ]
+   },
+   {
+    "level": 1,
+    "sv": "Vi behöver ditt samtycke.",
+    "ja": "あなたの{同意|どうい}が{必要|ひつよう}です。",
+    "wrong": [
+     "s.minustecken.1",
+     "s.bråkstreck.1",
+     "s.plustecken.1"
+    ]
+   },
+   {
+    "level": 1,
+    "sv": "Har du hans samtycke?",
+    "ja": "{彼|かれ}の{同意|どうい}がありますか。",
+    "wrong": [
+     "s.likhetstecken.1",
+     "s.utropstecken.1",
+     "s.plustecken.1"
+    ]
+   },
+   {
+    "level": 1,
+    "sv": "Hon gav sitt samtycke i dag.",
+    "ja": "{彼女|かのじょ}は{今日|きょう}{同意|どうい}しました。",
+    "wrong": [
+     "s.utropstecken.1",
+     "s.citattecken.1",
+     "s.bindestreck.1"
+    ]
+   },
+   {
+    "level": 1,
+    "sv": "Utan samtycke gör vi ingenting.",
+    "ja": "{同意|どうい}がなければ{何|なに}もしません。",
+    "wrong": [
+     "s.paraply.1",
+     "s.klockslag.1",
+     "s.päron.1"
+    ]
+   },
+   {
+    "level": 2,
+    "sv": "Skolan får inte lägga ut bilder på elever utan föräldrarnas samtycke.",
+    "ja": "{学校|がっこう}は、{親|おや}の{同意|どうい}なしに{生徒|せいと}の{写真|しゃしん}を{公開|こうかい}してはいけません。",
+    "wrong": [
+     "s.adverb.1",
+     "s.citattecken.1",
+     "s.paraply.1"
+    ]
+   },
+   {
+    "level": 2,
+    "sv": "Du kan när som helst ta tillbaka ditt samtycke.",
+    "ja": "{同意|どうい}はいつでも{取|と}り{消|け}すことができます。",
+    "wrong": [
+     "s.likhetstecken.1",
+     "s.predikat.1",
+     "s.bindestreck.1"
+    ]
+   },
+   {
+    "level": 2,
+    "sv": "Patienten gav sitt samtycke genom att nicka.",
+    "ja": "{患者|かんじゃ}はうなずいて{同意|どうい}しました。",
+    "wrong": [
+     "s.citattecken.1",
+     "s.plustecken.1",
+     "s.substantiv.1"
+    ]
+   },
+   {
+    "level": 3,
+    "sv": "Enligt lagen måste sex alltid bygga på samtycke från båda.",
+    "ja": "{法律|ほうりつ}では、{性的|せいてき}な{行為|こうい}には{必|かなら}ず{両方|りょうほう}の{同意|どうい}が{必要|ひつよう}です。",
+    "wrong": [
+     "s.utropstecken.1",
+     "s.stavfel.1",
+     "s.päron.1"
+    ]
+   },
+   {
+    "level": 3,
+    "sv": "Webbplatsen ber om samtycke innan den sparar uppgifter om besökaren.",
+    "ja": "そのサイトは、{訪問者|ほうもんしゃ}の{情報|じょうほう}を{保存|ほぞん}する{前|まえ}に{同意|どうい}を{求|もと}めます。",
+    "wrong": [
+     "s.adverb.1",
+     "s.predikat.1",
+     "s.paraply.1"
+    ]
+   },
+   {
+    "level": 3,
+    "sv": "Samtycket måste vara frivilligt och får inte ges under press.",
+    "ja": "{同意|どうい}は{自由|じゆう}な{意思|いし}によるもので、{圧力|あつりょく}を{受|う}けたものであってはいけません。",
+    "wrong": [
+     "s.bråkstreck.1",
+     "s.likhetstecken.1",
+     "s.paraply.1"
+    ]
+   }
+  ],
+  "s.samtycka.1": [
+   {
+    "level": 0,
+    "sv": "Han samtyckte till operationen.",
+    "ja": "{彼|かれ}は{手術|しゅじゅつ}に{同意|どうい}しました。",
+    "wrong": [
+     "s.blomma-verb.1",
+     "s.vissna.1",
+     "s.mögla.1"
+    ]
+   },
+   {
+    "level": 0,
+    "sv": "Hon samtyckte till att läkaren berättade för hennes dotter.",
+    "ja": "{彼女|かのじょ}は、{医者|いしゃ}が{娘|むすめ}に{話|はな}すことに{同意|どうい}しました。",
+    "wrong": [
+     "s.ruttna.1",
+     "s.jäsa.1",
+     "s.smälta.3"
+    ]
+   },
+   {
+    "level": 1,
+    "sv": "Jag samtycker till det.",
+    "ja": "それに{同意|どうい}します。",
+    "wrong": [
+     "s.rosta.1",
+     "s.jäsa.1",
+     "s.blomma-verb.1"
+    ]
+   },
+   {
+    "level": 1,
+    "sv": "Samtycker du till planen?",
+    "ja": "その{計画|けいかく}に{同意|どうい}しますか。",
+    "wrong": [
+     "s.blomma-verb.1",
+     "s.avdunsta.1",
+     "s.vissna.1"
+    ]
+   },
+   {
+    "level": 1,
+    "sv": "Pappan samtyckte till resan.",
+    "ja": "お{父|とう}さんは{旅行|りょこう}に{同意|どうい}しました。",
+    "wrong": [
+     "s.ruttna.1",
+     "s.rosta.1",
+     "s.kondensera.1"
+    ]
+   },
+   {
+    "level": 1,
+    "sv": "Hon vill inte samtycka till det.",
+    "ja": "{彼女|かのじょ}はそれに{同意|どうい}したくありません。",
+    "wrong": [
+     "s.gro.1",
+     "s.ruttna.1",
+     "s.rosta.1"
+    ]
+   },
+   {
+    "level": 2,
+    "sv": "Båda föräldrarna måste samtycka om barnet ska byta skola.",
+    "ja": "{子|こ}どもが{転校|てんこう}するには、{両親|りょうしん}が{二人|ふたり}とも{同意|どうい}しなければなりません。",
+    "wrong": [
+     "s.kondensera.1",
+     "s.mögla.1",
+     "s.avdunsta.1"
+    ]
+   },
+   {
+    "level": 2,
+    "sv": "Genom att klicka här samtycker du till våra villkor.",
+    "ja": "ここをクリックすると、{規約|きやく}に{同意|どうい}したことになります。",
+    "wrong": [
+     "s.vissna.1",
+     "s.gro.1",
+     "s.rosta.1"
+    ]
+   },
+   {
+    "level": 2,
+    "sv": "Efter en lång diskussion samtyckte grannen till att trädet fälldes.",
+    "ja": "{長|なが}い{話|はな}し{合|あ}いの{後|あと}、{隣|となり}の{人|ひと}は{木|き}を{切|き}ることに{同意|どうい}しました。",
+    "wrong": [
+     "s.mögla.1",
+     "s.jäsa.1",
+     "s.kondensera.1"
+    ]
+   },
+   {
+    "level": 3,
+    "sv": "Patienter som inte har samtyckt får inte delta i forskningen.",
+    "ja": "{同意|どうい}していない{患者|かんじゃ}は、{研究|けんきゅう}に{参加|さんか}できません。",
+    "wrong": [
+     "s.rosta.1",
+     "s.mögla.1",
+     "s.ruttna.1"
+    ]
+   },
+   {
+    "level": 3,
+    "sv": "Domaren frågade om hon hade samtyckt eller känt sig tvingad.",
+    "ja": "{裁判官|さいばんかん}は、{彼女|かのじょ}が{同意|どうい}したのか、{無理|むり}やりだと{感|かん}じたのかを{尋|たず}ねました。",
+    "wrong": [
+     "s.rosta.1",
+     "s.blomma-verb.1",
+     "s.avdunsta.1"
+    ]
+   },
+   {
+    "level": 3,
+    "sv": "Den som tiger samtycker, säger ordspråket, men i vården räcker det inte.",
+    "ja": "ことわざでは{黙|だま}っている{人|ひと}は{同意|どうい}していると{言|い}いますが、{医療|いりょう}ではそれでは{足|た}りません。",
+    "wrong": [
+     "s.gro.1",
+     "s.kondensera.1",
+     "s.blomma-verb.1"
+    ]
+   }
+  ],
+  "s.delaktig.1": [
+   {
+    "level": 0,
+    "sv": "Patienten ska vara delaktig i sin vård.",
+    "ja": "{患者|かんじゃ}は{自分|じぶん}の{治療|ちりょう}にかかわるべきです。",
+    "wrong": [
+     "s.mönstrad.1",
+     "s.mogen.1",
+     "s.blåsig.1"
+    ]
+   },
+   {
+    "level": 0,
+    "sv": "Jag vill vara delaktig när ni bestämmer om behandlingen.",
+    "ja": "{治療|ちりょう}について{決|き}めるとき、{私|わたし}も{参加|さんか}したいです。",
+    "wrong": [
+     "s.oval.1",
+     "s.mogen.1",
+     "s.dimmig.1"
+    ]
+   },
+   {
+    "level": 1,
+    "sv": "Jag vill vara delaktig.",
+    "ja": "{私|わたし}も{関|かか}わりたいです。",
+    "wrong": [
+     "s.blommig.1",
+     "s.kvadratisk.1",
+     "s.prickig.1"
+    ]
+   },
+   {
+    "level": 1,
+    "sv": "Är alla delaktiga?",
+    "ja": "みんな{関|かか}わっていますか。",
+    "wrong": [
+     "s.rutig.1",
+     "s.randig.1",
+     "s.oval.1"
+    ]
+   },
+   {
+    "level": 1,
+    "sv": "Barnet är delaktigt i leken.",
+    "ja": "その{子|こ}は{遊|あそ}びに{参加|さんか}しています。",
+    "wrong": [
+     "s.oval.1",
+     "s.randig.1",
+     "s.prickig.1"
+    ]
+   },
+   {
+    "level": 1,
+    "sv": "Hon känner sig delaktig i gruppen.",
+    "ja": "{彼女|かのじょ}はグループの{一員|いちいん}だと{感|かん}じています。",
+    "wrong": [
+     "s.kvadratisk.1",
+     "s.rutig.1",
+     "s.rektangulär.1"
+    ]
+   },
+   {
+    "level": 2,
+    "sv": "Personalen känner sig mer delaktig när chefen lyssnar.",
+    "ja": "{上司|じょうし}が{話|はなし}を{聞|き}くと、{社員|しゃいん}は{自分|じぶん}も{関|かか}わっていると{感|かん}じます。",
+    "wrong": [
+     "s.prickig.1",
+     "s.oval.1",
+     "s.randig.1"
+    ]
+   },
+   {
+    "level": 2,
+    "sv": "Låt barnen vara delaktiga när ni planerar semestern.",
+    "ja": "{休|やす}みの{計画|けいかく}を{立|た}てるとき、{子|こ}どもたちも{参加|さんか}させてあげてください。",
+    "wrong": [
+     "s.blommig.1",
+     "s.kvadratisk.1",
+     "s.prickig.1"
+    ]
+   },
+   {
+    "level": 2,
+    "sv": "Genom att ställa frågor blir du mer delaktig i din behandling.",
+    "ja": "{質問|しつもん}をすれば、{自分|じぶん}の{治療|ちりょう}にもっと{関|かか}われます。",
+    "wrong": [
+     "s.rektangulär.1",
+     "s.rutig.1",
+     "s.oval.1"
+    ]
+   },
+   {
+    "level": 3,
+    "sv": "Forskning visar att patienter som är delaktiga blir friska snabbare.",
+    "ja": "{研究|けんきゅう}によると、{治療|ちりょう}に{関|かか}わる{患者|かんじゃ}のほうが{早|はや}くよくなります。",
+    "wrong": [
+     "s.rektangulär.1",
+     "s.oval.1",
+     "s.randig.1"
+    ]
+   },
+   {
+    "level": 3,
+    "sv": "Han nekade till att ha varit delaktig i rånet, trots att bevisen pekade på det.",
+    "ja": "{証拠|しょうこ}があるのに、{彼|かれ}は{強盗|ごうとう}に{関|かか}わったことを{否定|ひてい}しました。",
+    "wrong": [
+     "s.kvadratisk.1",
+     "s.rektangulär.1",
+     "s.randig.1"
+    ]
+   },
+   {
+    "level": 3,
+    "sv": "För att de äldre ska känna sig delaktiga måste möten hållas på dagtid.",
+    "ja": "お{年寄|としよ}りが{参加|さんか}していると{感|かん}じられるように、{集|あつ}まりは{昼間|ひるま}に{開|ひら}くべきです。",
+    "wrong": [
+     "s.randig.1",
+     "s.rutig.1",
+     "s.oval.1"
+    ]
+   }
+  ]
+ }
 }
