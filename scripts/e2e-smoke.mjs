@@ -32,7 +32,7 @@ await new Promise((resolve, reject) => {
 });
 
 const browser = await chromium.launch();
-/** 1.20: the introduction is shown at every start while it is developed (config/intro.ts); the scripts turn that off. */
+/** 1.20: turns off the introduction at every start (config/intro.ts); no effect while it is released (1.20.15). */
 const introOff = () => { try { localStorage.setItem('swechan.intro', 'off'); } catch { /* no storage */ } };
 // 1.20.3: the introduction cannot be skipped in the app; the contexts that test other things open the parcel without it.
 const tourOff = () => { try { localStorage.setItem('swechan.tour', 'off'); } catch { /* no storage */ } };
@@ -365,21 +365,22 @@ try {
     await p2.context().close();
   }
 
-  // 1.20: while the introduction is developed it is the first screen at every start, any day, and it speaks
-  // Japanese. The progress of a phone that has been started before is left alone.
+  // 1.20.15: the introduction is released – the parcel at the first start on Christmas Eve, in Japanese, and never
+  // again by itself. If the app is closed in the middle, the next start goes on from the same step.
   {
     const c4 = await context.browser().newContext({ ...devices['iPhone 13'], deviceScaleFactor: 1, reducedMotion: 'reduce', locale: 'sv-SE', timezoneId: 'Europe/Stockholm' });
     const p4 = await c4.newPage();
-    for (const round of ['first start', 'second start']) {
-      await p4.goto(BASE);
-      await p4.getByRole('button', { name: 'Öppna paketet' }).click();
-      await p4.getByRole('button', { name: /Öppna din julklapp/ }).click();
-      await p4.locator('.tour[data-step="hello"]').waitFor();
-      assert((await p4.locator('.tour-main[lang="ja"]').count()) === 1, `1.20: the bubble speaks Japanese (${round})`);
-      assert((await p4.locator('.tour-dev-sv').count()) === 0 && (await p4.locator('.tour-sv-btn').count()) === 1, `1.20.3: the Swedish line is behind the SV switch while the introduction is developed (${round})`);
-      // 1.20.11: the temporary Skippa tutorial button stands beside it until 24 December (config/intro.ts).
-      assert((await p4.locator('.tour-bubble .btn:not(.ghost)').count()) === 1 && (await p4.locator('.tour-bubble .btn:not(.ghost)').innerText()) === 'Fortsätt', `1.20.3: the bubble's main button is Fortsätt (${round})`);
-    }
+    await p4.clock.install({ time: new Date('2026-12-24T15:30:00+01:00') });
+    const restart = async () => { await p4.goto(BASE); await p4.reload(); };
+    await p4.goto(BASE);
+    await p4.getByRole('button', { name: 'Öppna paketet' }).click();
+    await p4.getByRole('button', { name: /Öppna din julklapp/ }).click();
+    await p4.locator('.tour[data-step="hello"]').waitFor();
+    assert((await p4.locator('.tour-main[lang="ja"]').count()) === 1, '1.20: the bubble speaks Japanese');
+    assert((await p4.locator('.tour-bubble button').count()) === 1 && (await p4.locator('.tour-bubble button').innerText()) === 'Fortsätt', "1.20.15: the bubble's only button is Fortsätt (no Skippa tutorial, no SV switch)");
+    await restart();
+    await p4.locator('.tour[data-step="hello"]').waitFor();
+    assert((await p4.getByRole('button', { name: 'Öppna paketet' }).count()) === 0, '1.20.15: an interrupted introduction goes on at the next start, without the parcel');
     // The overview (act 1), the whole tutorial module with its pauses (act 2), and on to act 3.
     const seen4 = await walkIntro(p4, (seen) => seen.at(-1) === 'today');
     assert(seen4.slice(0, 6).join(',') === 'hello,day,tabs,face,tutorial,module-steps', `1.20: the overview is four steps, then the tutorial module (${seen4.slice(0, 6).join(', ')})`);
@@ -390,6 +391,17 @@ try {
     // 1.20.3: nothing skips the rest; it is walked to its end, the first module.
     const rest4 = await walkIntro(p4, async (seen) => seen.includes('start') && !(await p4.locator('.tour[data-step]').count()));
     assert(rest4.at(-1) === 'start', `1.20.3: the rest of the introduction is walked with Fortsätt to its last step (${rest4.at(-1)})`);
+    // The end of the tour is saved (meta 'tour'); then a new start shows neither the parcel nor a bubble.
+    const savedTour = () => p4.evaluate(() => new Promise((res) => { const r = indexedDB.open('swechan'); r.onsuccess = () => { const q = r.result.transaction('meta').objectStore('meta').get('tour'); q.onsuccess = () => { r.result.close(); res(q.result?.value ?? null); }; }; }));
+    let ended4 = await savedTour();
+    for (let i = 0; i < 20 && ended4?.active !== false; i++) { await p4.waitForTimeout(100); ended4 = await savedTour(); }
+    assert(ended4?.active === false && !!ended4.doneAt, `1.20.15: the end of the introduction is saved (${p4.url()}, ${JSON.stringify(ended4)})`);
+    await restart();
+    await p4.getByRole('heading', { name: 'Dagens repetition' }).waitFor();
+    await p4.waitForTimeout(1500);
+    const again4 = await p4.locator('.tour[data-step]').evaluateAll((els) => els.map((e) => e.getAttribute('data-step')));
+    const parcel4 = await p4.getByRole('button', { name: 'Öppna paketet' }).count();
+    assert(again4.length === 0 && parcel4 === 0, `1.20.15: the introduction is not shown again after it has ended (steps: ${again4.join(',')}; parcels: ${parcel4}; ${JSON.stringify(await savedTour())})`);
     // 1.20.2: the help page shows one part again – station 6 is three steps and then ends.
     await p4.goto(`${BASE}#/help`);
     await p4.getByRole('button', { name: /^Repetition/ }).click();

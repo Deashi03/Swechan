@@ -8,14 +8,18 @@ import { useEffect, useSyncExternalStore } from 'react';
 import { TOUR_STEPS, actSteps, tourText, type TourStep } from '../../tour/steps';
 import { isChristmasEve } from '../../config/gift';
 import { now } from '../../lib/clock';
-import { getTour, nextTourStep, subscribeTour } from '../../tour/tourState';
+import { endTour, getTour, nextTourStep, subscribeTour } from '../../tour/tourState';
 import { isFocusRoute, navigate, type Route } from '../app/router';
 import { Spotlight } from './Spotlight';
 
 export function TourOverlay({ route }: { route: Route }) {
   const tour = useSyncExternalStore(subscribeTour, getTour);
-  if (!tour.active || tour.paused || isFocusRoute(route)) return null;
   const step = TOUR_STEPS[tour.step];
+  // 1.20.15: the last step ends with the first module. If the module opened without the step noticing the tap, the
+  // tour ends here, so that its last bubble is not shown again after the module.
+  const inModule = tour.active && step?.id === 'start' && isFocusRoute(route);
+  useEffect(() => { if (inModule) void endTour(false); }, [inModule]);
+  if (!tour.active || tour.paused || isFocusRoute(route)) return null;
   if (!step) return null;
   return <TourStepView key={step.id} step={step} route={route} again={!!tour.again} />;
 }
