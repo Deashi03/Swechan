@@ -1,6 +1,6 @@
 # Projektstatus – nuläge
 
-**Version:** 1.20.18 (2026-12-24) · **Senast uppdaterad:** 2026-12-24 · **Gren:** `main` (publiceras via GitHub Pages)
+**Version:** 1.20.19 (2026-12-24) · **Senast uppdaterad:** 2026-12-24 · **Gren:** `main` (publiceras via GitHub Pages)
 
 Läs den här filen först. Historik: `changelog/` (en fil per release eller etapp; läs bara den du behöver) och arkivet `CHANGELOG.md` (till och med 2026-11-18; läs aldrig hela).
 
@@ -11,6 +11,7 @@ Läs den här filen först. Historik: `changelog/` (en fil per release eller eta
   - Modulerna har tre steg: ord, lästext och samtalsprompt.
   - Övrigt: streak med freezes, ordbok med sökning på svenska, japanska och kana, sparade och egna ord, nivåtest, export och import med återställningspunkt, och offlineläge.
   - Tre stigar under Kurser: Vardagssvenska, Grundsvenska och Universitet (STEM, Humaniora och Samhälle som svepbara sidor, med valfritt fokus). Appen rekommenderar en modul om dagen och stigarna turas om; högst tio nya ord om dagen (fem i Grundsvenska).
+  - **1.20.19:** 1 059 moduler har granskade felalternativ, de första 237 i följd. Felalternativen till verb följer valensen (objekt, partikel), och omkring 500 meningar har `gap: false`.
   - **1.20.18:** 348 moduler har granskade felalternativ (`npm run sentences -- --status`). `gap: false` betyder att meningen aldrig blir en luckfråga.
   - **1.20.17:** granskade felalternativ i luckfrågorna (`wrong` i `src/content/data/sentences/<modul>.json`, kontrollen `npm run sentences -- --check`). Granskningen går i stigens ordning, i tre trådar, och arbetet står i `tools/production/sentences/BRIEF.md`. Meningsbanken (`repetitionConfig.useSentenceBank`) och kapiteltexterna (`npm run chapters:texts`, `tools/production/chapterTexts/BRIEF.md`) släpps efter julafton kl. 15.00.
   - **1.20.14:** Jonathan applåderar (`Applause`) efter ett bra resultat i kapitelprov, övningsprov, snabbrunda, bonusfråga och de missade orden. Kistan innehåller bara Uraras stund (produktägaren 23 december), och övningsprovet och samtalet finns under Prov, kistor och pokaler; fler stunder kan komma senare.
