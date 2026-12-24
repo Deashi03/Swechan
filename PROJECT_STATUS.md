@@ -1,6 +1,6 @@
 # Projektstatus – nuläge
 
-**Version:** 1.20.22 (2026-12-24) · **Senast uppdaterad:** 2026-12-24 · **Gren:** `main` (publiceras via GitHub Pages)
+**Version:** 1.20.23 (2026-12-24) · **Senast uppdaterad:** 2026-12-24 · **Gren:** `main` (publiceras via GitHub Pages)
 
 Läs den här filen först. Historik: `changelog/` (en fil per release eller etapp; läs bara den du behöver) och arkivet `CHANGELOG.md` (till och med 2026-11-18; läs aldrig hela).
 
@@ -11,6 +11,7 @@ Läs den här filen först. Historik: `changelog/` (en fil per release eller eta
   - Modulerna har tre steg: ord, lästext och samtalsprompt.
   - Övrigt: streak med freezes, ordbok med sökning på svenska, japanska och kana, sparade och egna ord, nivåtest, export och import med återställningspunkt, och offlineläge.
   - Tre stigar under Kurser: Vardagssvenska, Grundsvenska och Universitet (STEM, Humaniora och Samhälle som svepbara sidor, med valfritt fokus). Appen rekommenderar en modul om dagen och stigarna turas om; högst tio nya ord om dagen (fem i Grundsvenska).
+  - **1.20.23 (julafton kl. 15):** alla 220 kapitelprov har en text på 400–600 ord med 8 frågor om läsförståelsen (`src/content/data/chapterTexts/`, `npm run chapters:texts -- --check`). Repetitionen använder meningsbanken (`repetitionConfig.useSentenceBank: true`): de 300 första modulerna har tio nya meningar per ord, övriga ord ordbokens exempel. Texterna är korrekturlästa av en annan tråd än den som skrev dem, men fakta är inte kontrollerade mot källor.
   - **1.20.22:** de tio nya meningarna per ord finns för de 300 första modulerna på stigen (27590 meningar), men används först när `repetitionConfig.useSentenceBank` slås på efter 15.00. Varje moduls fil tas från den grupp som äger modulen.
   - **1.20.21:** alla 2 172 moduler på stigen har granskade felalternativ (2297 meningar har `gap: false`). De tio nya meningarna per ord finns för 23 moduler men används först när `repetitionConfig.useSentenceBank` slås på efter 15.00.
   - **1.20.20:** 1 972 moduler har granskade felalternativ, de första 1 574 i följd. När ordet i luckan kan vara flera former (*tre gångjärn*, *Vi umgås*) avgör ordet före vilken form felalternativen får (`resolveFormKeys`/`formFor` i `generate.ts`).
