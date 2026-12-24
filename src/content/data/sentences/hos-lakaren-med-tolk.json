@@ -1,196 +1,180 @@
 {
- "moduleId": "m.hos-lakaren-med-tolk",
- "senses": {
-  "s.frågelista.1": [
-   {
-    "level": 0,
-    "sv": "Ta med en frågelista till läkaren.",
-    "ja": "{医者|いしゃ}のところに{質問|しつもん}リストを{持|も}っていきましょう。",
-    "wrong": [
-     "s.trappa.1",
-     "s.fullmåne.1",
-     "s.motorväg.1"
+  "moduleId": "m.hos-lakaren-med-tolk",
+  "senses": {
+    "s.frågelista.1": [
+      {
+        "level": 0,
+        "sv": "Ta med en frågelista till läkaren.",
+        "ja": "{医者|いしゃ}のところに{質問|しつもん}リストを{持|も}っていきましょう。",
+        "wrong": [
+          "s.trappa.1",
+          "s.fullmåne.1",
+          "s.motorväg.1"
+        ]
+      }
+    ],
+    "s.fackord.1": [
+      {
+        "level": 0,
+        "sv": "Läkaren använde många fackord.",
+        "ja": "{医者|いしゃ}は{専門用語|せんもんようご}をたくさん{使|つか}いました。",
+        "wrong": [
+          "s.staket.1",
+          "s.flygplan.1",
+          "s.äppelträd.1"
+        ]
+      },
+      {
+        "level": 0,
+        "sv": "Kan du förklara det fackordet med enklare ord?",
+        "ja": "その{専門用語|せんもんようご}を、もっと{簡単|かんたん}な{言葉|ことば}で{説明|せつめい}してもらえますか。",
+        "wrong": [
+          "s.staket.1",
+          "s.hallon.1",
+          "s.kylskåp.1"
+        ]
+      }
+    ],
+    "s.tolk.1": [
+      {
+        "level": 0,
+        "sv": "Kan jag få en tolk?",
+        "ja": "{通訳|つうやく}をお{願|ねが}いできますか。",
+        "wrong": [
+          "s.soluppgång.1",
+          "s.temperatur.1",
+          "s.motorväg.1"
+        ]
+      }
+    ],
+    "s.tolka.1": [
+      {
+        "level": 0,
+        "sv": "Hon tolkar från japanska till svenska.",
+        "ja": "{彼女|かのじょ}は{日本語|にほんご}からスウェーデン{語|ご}に{通訳|つうやく}します。",
+        "wrong": [
+          "s.cykla.1",
+          "s.smälta.3",
+          "s.blomma-verb.1",
+          "s.skala.1"
+        ]
+      }
+    ],
+    "s.närstående.1": [
+      {
+        "level": 0,
+        "sv": "Du får gärna ta med en närstående.",
+        "ja": "{身近|みぢか}な{人|ひと}を{連|つ}れてきてもかまいません。",
+        "gap": false
+      },
+      {
+        "level": 0,
+        "sv": "Patienten får själv bestämma vilka närstående som får information.",
+        "ja": "{患者|かんじゃ}は、どの{身近|みぢか}な{人|ひと}に{情報|じょうほう}を{伝|つた}えてよいかを{自分|じぶん}で{決|き}められます。",
+        "gap": false
+      }
+    ],
+    "s.anhörig.1": [
+      {
+        "level": 0,
+        "sv": "Anhöriga får besöka patienten mellan tre och sju.",
+        "ja": "{家族|かぞく}は3{時|じ}から7{時|じ}まで{患者|かんじゃ}に{面会|めんかい}できます。",
+        "gap": false
+      },
+      {
+        "level": 0,
+        "sv": "Sjukhuset ringde hans anhöriga efter olyckan.",
+        "ja": "{事故|じこ}のあと、{病院|びょういん}は{彼|かれ}の{家族|かぞく}に{電話|でんわ}しました。",
+        "gap": false
+      }
+    ],
+    "s.tystnadsplikt.1": [
+      {
+        "level": 0,
+        "sv": "Läkare har tystnadsplikt.",
+        "ja": "{医者|いしゃ}には{守秘義務|しゅひぎむ}があります。",
+        "wrong": [
+          "s.rulltrappa.1",
+          "s.måne.1",
+          "s.våffla.1"
+        ]
+      },
+      {
+        "level": 0,
+        "sv": "Tolken har också tystnadsplikt.",
+        "ja": "{通訳|つうやく}にも{守秘義務|しゅひぎむ}があります。",
+        "wrong": [
+          "s.rulltrappa.1",
+          "s.våffla.1",
+          "s.måne.1"
+        ]
+      }
+    ],
+    "s.samtycke.1": [
+      {
+        "level": 0,
+        "sv": "Vården behöver ditt samtycke före operationen.",
+        "ja": "{手術|しゅじゅつ}の{前|まえ}に、あなたの{同意|どうい}が{必要|ひつよう}です。",
+        "wrong": [
+          "s.landskap.1",
+          "s.frimärke.1",
+          "s.piano.1"
+        ]
+      },
+      {
+        "level": 0,
+        "sv": "Operationen görs inte utan ditt samtycke.",
+        "ja": "あなたの{同意|どうい}なしに{手術|しゅじゅつ}はしません。",
+        "wrong": [
+          "s.suddgummi.1",
+          "s.piano.1",
+          "s.skägg.1"
+        ]
+      }
+    ],
+    "s.samtycka.1": [
+      {
+        "level": 0,
+        "sv": "Han samtyckte till operationen.",
+        "ja": "{彼|かれ}は{手術|しゅじゅつ}に{同意|どうい}しました。",
+        "wrong": [
+          "s.klippa-sig.1",
+          "s.blomma-verb.1",
+          "s.smälta.3"
+        ]
+      },
+      {
+        "level": 0,
+        "sv": "Hon samtyckte till att läkaren berättade för hennes dotter.",
+        "ja": "{彼女|かのじょ}は、{医者|いしゃ}が{娘|むすめ}に{話|はな}すことに{同意|どうい}しました。",
+        "wrong": [
+          "s.smälta.3",
+          "s.blomma-verb.1",
+          "s.rosta.1"
+        ]
+      }
+    ],
+    "s.delaktig.1": [
+      {
+        "level": 0,
+        "sv": "Patienten ska vara delaktig i sin vård.",
+        "ja": "{患者|かんじゃ}は{自分|じぶん}の{治療|ちりょう}にかかわるべきです。",
+        "wrong": [
+          "s.rutig.1",
+          "s.mogen.1",
+          "s.regnig.1"
+        ]
+      },
+      {
+        "level": 0,
+        "sv": "Jag vill vara delaktig när ni bestämmer om behandlingen.",
+        "ja": "{治療|ちりょう}について{決|き}めるとき、{私|わたし}も{参加|さんか}したいです。",
+        "wrong": [
+          "s.rutig.1",
+          "s.mogen.1",
+          "s.regnig.1"
+        ]
+      }
     ]
-   }
-  ],
-  "s.fackord.1": [
-   {
-    "level": 0,
-    "sv": "Läkaren använde många fackord.",
-    "ja": "{医者|いしゃ}は{専門用語|せんもんようご}をたくさん{使|つか}いました。",
-    "wrong": [
-     "s.staket.1",
-     "s.flygplan.1",
-     "s.äppelträd.1"
-    ]
-   },
-   {
-    "level": 0,
-    "sv": "Kan du förklara det fackordet med enklare ord?",
-    "ja": "その{専門用語|せんもんようご}を、もっと{簡単|かんたん}な{言葉|ことば}で{説明|せつめい}してもらえますか。",
-    "wrong": [
-     "s.staket.1",
-     "s.hallon.1",
-     "s.kylskåp.1"
-    ]
-   }
-  ],
-  "s.tolk.1": [
-   {
-    "level": 0,
-    "sv": "Kan jag få en tolk?",
-    "ja": "{通訳|つうやく}をお{願|ねが}いできますか。",
-    "wrong": [
-     "s.soluppgång.1",
-     "s.temperatur.1",
-     "s.motorväg.1"
-    ]
-   }
-  ],
-  "s.tolka.1": [
-   {
-    "level": 0,
-    "sv": "Hon tolkar från japanska till svenska.",
-    "ja": "{彼女|かのじょ}は{日本語|にほんご}からスウェーデン{語|ご}に{通訳|つうやく}します。",
-    "wrong": [
-     "s.cykla.1",
-     "s.smälta.3",
-     "s.blomma-verb.1",
-     "s.skala.1"
-    ]
-   }
-  ],
-  "s.närstående.1": [
-   {
-    "level": 0,
-    "sv": "Du får gärna ta med en närstående.",
-    "ja": "{身近|みぢか}な{人|ひと}を{連|つ}れてきてもかまいません。",
-    "wrong": [
-     "s.temperatur.1",
-     "s.motorväg.1",
-     "s.soluppgång.1"
-    ]
-   },
-   {
-    "level": 0,
-    "sv": "Patienten får själv bestämma vilka närstående som får information.",
-    "ja": "{患者|かんじゃ}は、どの{身近|みぢか}な{人|ひと}に{情報|じょうほう}を{伝|つた}えてよいかを{自分|じぶん}で{決|き}められます。",
-    "wrong": [
-     "s.kudde.1",
-     "s.tomat.1",
-     "s.trappa.1"
-    ]
-   }
-  ],
-  "s.anhörig.1": [
-   {
-    "level": 0,
-    "sv": "Anhöriga får besöka patienten mellan tre och sju.",
-    "ja": "{家族|かぞく}は3{時|じ}から7{時|じ}まで{患者|かんじゃ}に{面会|めんかい}できます。",
-    "wrong": [
-     "s.gaffel.1",
-     "s.tårta.1",
-     "s.trappa.1"
-    ]
-   },
-   {
-    "level": 0,
-    "sv": "Sjukhuset ringde hans anhöriga efter olyckan.",
-    "ja": "{事故|じこ}のあと、{病院|びょういん}は{彼|かれ}の{家族|かぞく}に{電話|でんわ}しました。",
-    "wrong": [
-     "s.våffla.1",
-     "s.tårta.1",
-     "s.gurka.1"
-    ]
-   }
-  ],
-  "s.tystnadsplikt.1": [
-   {
-    "level": 0,
-    "sv": "Läkare har tystnadsplikt.",
-    "ja": "{医者|いしゃ}には{守秘義務|しゅひぎむ}があります。",
-    "wrong": [
-     "s.rulltrappa.1",
-     "s.måne.1",
-     "s.våffla.1"
-    ]
-   },
-   {
-    "level": 0,
-    "sv": "Tolken har också tystnadsplikt.",
-    "ja": "{通訳|つうやく}にも{守秘義務|しゅひぎむ}があります。",
-    "wrong": [
-     "s.rulltrappa.1",
-     "s.våffla.1",
-     "s.måne.1"
-    ]
-   }
-  ],
-  "s.samtycke.1": [
-   {
-    "level": 0,
-    "sv": "Vården behöver ditt samtycke före operationen.",
-    "ja": "{手術|しゅじゅつ}の{前|まえ}に、あなたの{同意|どうい}が{必要|ひつよう}です。",
-    "wrong": [
-     "s.landskap.1",
-     "s.frimärke.1",
-     "s.piano.1"
-    ]
-   },
-   {
-    "level": 0,
-    "sv": "Operationen görs inte utan ditt samtycke.",
-    "ja": "あなたの{同意|どうい}なしに{手術|しゅじゅつ}はしません。",
-    "wrong": [
-     "s.suddgummi.1",
-     "s.piano.1",
-     "s.skägg.1"
-    ]
-   }
-  ],
-  "s.samtycka.1": [
-   {
-    "level": 0,
-    "sv": "Han samtyckte till operationen.",
-    "ja": "{彼|かれ}は{手術|しゅじゅつ}に{同意|どうい}しました。",
-    "wrong": [
-     "s.klippa-sig.1",
-     "s.blomma-verb.1",
-     "s.smälta.3"
-    ]
-   },
-   {
-    "level": 0,
-    "sv": "Hon samtyckte till att läkaren berättade för hennes dotter.",
-    "ja": "{彼女|かのじょ}は、{医者|いしゃ}が{娘|むすめ}に{話|はな}すことに{同意|どうい}しました。",
-    "wrong": [
-     "s.smälta.3",
-     "s.blomma-verb.1",
-     "s.rosta.1"
-    ]
-   }
-  ],
-  "s.delaktig.1": [
-   {
-    "level": 0,
-    "sv": "Patienten ska vara delaktig i sin vård.",
-    "ja": "{患者|かんじゃ}は{自分|じぶん}の{治療|ちりょう}にかかわるべきです。",
-    "wrong": [
-     "s.rutig.1",
-     "s.mogen.1",
-     "s.regnig.1"
-    ]
-   },
-   {
-    "level": 0,
-    "sv": "Jag vill vara delaktig när ni bestämmer om behandlingen.",
-    "ja": "{治療|ちりょう}について{決|き}めるとき、{私|わたし}も{参加|さんか}したいです。",
-    "wrong": [
-     "s.rutig.1",
-     "s.mogen.1",
-     "s.regnig.1"
-    ]
-   }
-  ]
- }
+  }
 }

@@ -22,7 +22,7 @@ import { allForms } from '../../src/content/morphology';
 import { BANK_LEVELS, SentenceBankFile } from '../../src/content/sentenceBank';
 import { TrackOrderFile } from '../../src/content/tracks';
 import { VocabularyChecker } from '../../src/content/vocabularyCheck';
-import { findFormInSentence, formOf } from '../../src/learning/exercises/generate';
+import { findFormInSentence, formFor } from '../../src/learning/exercises/generate';
 import { args, loadAll } from './_shared';
 
 const DIR = 'src/content/data/sentences';
@@ -150,7 +150,7 @@ if (a.includes('--check')) {
           lemmas.add(o.entry.lemma);
           if (o.entry.pos !== ref.entry.pos) say(`${where}: ${w} har en annan ordklass`);
           else if (ref.entry.inflection.kind === 'noun' && (o.entry.inflection.kind !== 'noun' || o.entry.inflection.gender !== ref.entry.inflection.gender)) say(`${where}: ${w} har ett annat genus`);
-          else if (formOf(o.entry.inflection, hit.formKey, o.entry.lemma) === null) say(`${where}: ${w} saknar formen som meningen kräver`);
+          else if (formFor(o.entry.inflection, hit.formKeys, o.entry.lemma) === null) say(`${where}: ${w} saknar formen som meningen kräver (eller har inte samma tvetydiga form)`);
         }
       }
     }
