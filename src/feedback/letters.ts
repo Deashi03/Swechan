@@ -33,6 +33,29 @@ export function letterMarks(typed: string, answers: readonly string[]): boolean[
   return best ?? [];
 }
 
+/** Words that may stand in front of a written answer without being wrong. */
+const PREFIXES = ['att ', 'en ', 'ett '];
+
+/**
+ * 1.21.1: the written answer cut into right and wrong runs, for the answer box. att, en or ett in front is never
+ * marked. An answer where less than half of the letters fit is another word, not a misspelling: nothing is marked.
+ */
+export function typedLetters(typed: string, answers: readonly string[]): { text: string; wrong: boolean }[] {
+  const text = typed.trim().normalize('NFC');
+  const accepted = answers.map((a) => a.normalize('NFC'));
+  const prefix = PREFIXES.find((p) => text.toLowerCase().startsWith(p) && !accepted.some((a) => a.toLowerCase().startsWith(p))) ?? '';
+  const letters = [...text.slice(prefix.length)];
+  const marks = letterMarks(letters.join(''), accepted);
+  const least = Math.max(letters.length, Math.min(...accepted.map((a) => [...a].length)));
+  if (marks.length !== letters.length || marks.filter(Boolean).length * 2 < least) return [{ text, wrong: false }];
+  const out: { text: string; wrong: boolean }[] = prefix ? [{ text: text.slice(0, prefix.length), wrong: false }] : [];
+  letters.forEach((ch, i) => {
+    const last = out[out.length - 1];
+    if (last && last.wrong === !marks[i]) last.text += ch; else out.push({ text: ch, wrong: !marks[i] });
+  });
+  return out;
+}
+
 /** The time between notes: 30 ms, shorter for long answers so the run never takes more than 0.45 s. */
 export const MAX_RUN_S = 0.45;
 export function noteStep(letters: number): number {

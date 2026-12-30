@@ -72,7 +72,7 @@ async function runExercises(doneText, { dictCheckAt = -1, drawerCheck = false } 
       const box = document.querySelector('.answer-box');
       if (!box) return null;
       if (!typed) return document.querySelector('.option.correct')?.textContent ?? null;
-      const framed = box.querySelector('.small[lang="sv"] strong');
+      const framed = box.querySelector('.answer-frame strong');
       if (framed) return framed.textContent;
       const lemma = box.querySelector('.answer-lemma');
       if (!lemma) return null;

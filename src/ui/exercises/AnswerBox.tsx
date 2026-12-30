@@ -4,9 +4,12 @@
  * exempelmening med översättning; vid fel vad man valde och vad det betyder; när ordet kommer
  * igen och varför; Fortsätt, och efter fel även "Öppna i ordboken". 1.3.1: rutan lägger sig över
  * skärmens nederkant (inget i mitten flyttar sig), och efter ett rätt svar är den kort: rubrik, ordet
- * och Fortsätt. Exempelmeningen visas efter fel, när den behövs.
+ * och Fortsätt. Exempelmeningen visas efter fel, när den behövs. 1.21.1: rutan täcker ofta textfältet
+ * eller alternativen, så den upprepar alltid själv det man skrev eller valde, direkt ovanför rätt svar.
  */
 import { spokenLemma } from '../../content/genus';
+import { typedLetters } from '../../feedback/letters';
+import { normalizeAnswer, normalizeJa } from '../../learning/answerCheck';
 import { InflectionTable } from '../components/InflectionTable';
 import { createContext, useContext, useEffect, useRef } from 'react';
 import { getContent } from '../../content/repository';
@@ -64,8 +67,25 @@ export function exampleFor(ex: ExerciseInstance): { sv: string; ja: string } | n
   return e ? { sv: e.sv, ja: e.ja } : null;
 }
 
-export function AnswerBox({ ok, result, exercise, chosen, onContinue, onAgain, onUndo, onOverride, learned }: {
-  ok: boolean; result: ExerciseResult; exercise: ExerciseInstance; chosen?: ChoiceOption;
+/** 1.21.1: what the learner wrote, with the wrong letters marked (only in Swedish, and only when it is close to the answer). */
+function Written({ text, accepted, lang }: { text: string; accepted: string[]; lang: 'sv' | 'ja' }) {
+  const parts = lang === 'sv' ? typedLetters(text, accepted) : [{ text, wrong: false }];
+  return <strong lang={lang} className="answer-written">{parts.map((p, i) => (p.wrong ? <mark key={i}>{p.text}</mark> : <span key={i}>{p.text}</span>))}</strong>;
+}
+
+/** 1.21.1: what the learner chose. The label is the one that stood on the option. */
+function Chosen({ option }: { option: ChoiceOption }) {
+  const word = option.senseId ? lemmaWithGender(option.senseId) : null;
+  if (!word) return <LangText text={option.label} lang={option.lang} jaClassName="ja-gloss" />;
+  return <><strong lang="sv">{option.lang === 'sv' ? option.label : word.lemma}</strong>, som betyder <Ja text={word.ja} className="ja-gloss" /></>;
+}
+
+export function AnswerBox({ ok, result, exercise, chosen = [], written = [], onContinue, onAgain, onUndo, onOverride, learned }: {
+  ok: boolean; result: ExerciseResult; exercise: ExerciseInstance;
+  /** The wrong options the learner chose, in order. */
+  chosen?: ChoiceOption[];
+  /** 1.21.1: everything the learner wrote, in order (the last one is the right answer when ok). */
+  written?: string[];
   onContinue: () => void; onAgain?: () => void;
   /** 1.1: undo the answer and try again (nothing is saved before Fortsätt). */
   onUndo?: () => void;
@@ -82,8 +102,14 @@ export function AnswerBox({ ok, result, exercise, chosen, onContinue, onAgain, o
   const word = lemmaWithGender(exercise.senseId);
   const example = exampleFor(exercise);
   const next = session.describeNext?.(result) ?? null;
-  const confused = chosen?.senseId ? lemmaWithGender(chosen.senseId) : null;
   const typed = !isChoice(exercise) && 'accepted' in exercise ? exercise : null;
+  // The right option when the word below does not say it (a preposition, or another form of the word).
+  const correct = isChoice(exercise) ? exercise.options[exercise.correctIndex] : undefined;
+  const right = correct?.lang === 'sv' && word && !['', 'att ', 'en ', 'ett '].some((p) => p + word.lemma === correct.label) ? correct.label : null;
+  // An answer that is letter for letter the right one is not repeated: the box already shows it.
+  const lang = typed?.answerLang ?? 'sv';
+  const norm = lang === 'ja' ? normalizeJa : normalizeAnswer;
+  const shown = typed ? written.filter((w) => norm(w) !== norm(lang === 'ja' ? word?.ja ?? '' : typed.accepted[0] ?? '')) : [];
   // The Japanese meaning and an example are always shown; the exercise's own explanation only where it adds
   // something (the nuance of a synonym pair), so that the box stays short enough for a phone.
   const explanation = exercise.type === 'synonym_choice' && exercise.explanation ? exercise.explanation : null;
@@ -98,6 +124,18 @@ export function AnswerBox({ ok, result, exercise, chosen, onContinue, onAgain, o
           <strong>{title}</strong> {ok ? <Ja text="{正解|せいかい}" className="small" /> : <Ja text="{正|ただ}しい{答|こた}え" className="small" />}
           {next && <span className="answer-due">{next.text}</span>}
         </div>
+        {typed && shown.length > 0 && (
+          <div className="answer-yours">
+            <span className="muted">{ok && result.outcome === 'retry' ? 'Du skrev först' : 'Du skrev'}</span> {shown.map((w, i) => <span key={i}>{i > 0 && <span className="muted">, sedan </span>}<Written text={w} accepted={typed.accepted} lang={lang} /></span>)}
+          </div>
+        )}
+        {typed?.frame && <div className="answer-frame" lang="sv">{typed.frame[0]}<strong>{typed.accepted[0]}</strong>{typed.frame[1]}</div>}
+        {chosen.length > 0 && (
+          <div className="answer-yours small">
+            {chosen.map((o, i) => <div key={i}>{i === 0 ? 'Du valde' : 'Sedan valde du'} <Chosen option={o} /></div>)}
+            {right && <div>Rätt svar är <strong lang="sv">{right}</strong></div>}
+          </div>
+        )}
         {word && (
           <div className="answer-word">
             <div className="grow" style={{ minWidth: 0 }}>
@@ -108,8 +146,6 @@ export function AnswerBox({ ok, result, exercise, chosen, onContinue, onAgain, o
           </div>
         )}
         {exercise.type === 'inflection' && inflOf(exercise.senseId) && <InflectionTable inflection={inflOf(exercise.senseId)!} notes={false} />}
-        {typed?.frame && <div className="small" lang="sv">{typed.frame[0]}<strong>{typed.accepted[0]}</strong>{typed.frame[1]}</div>}
-        {!ok && confused && <div className="answer-confusion small">Du valde <strong lang="sv">{confused.lemma}</strong>, som betyder <Ja text={confused.ja} className="ja-gloss" />.</div>}
         {explanation && <div className="small"><LangText text={explanation.text} lang={explanation.lang} jaClassName="ja-word" /></div>}
         {example && !ok && (
           <div className="answer-example">
