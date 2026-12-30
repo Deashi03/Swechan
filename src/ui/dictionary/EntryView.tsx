@@ -7,7 +7,7 @@ import { inflectionForms } from '../../content/morphology';
 import type { VocabularyEntry } from '../../content/schema';
 import { posSv } from '../../learning/exercises/generate';
 import { knowledgeLevel } from '../../learning/knowledge';
-import { queueForLearning, toggleSaved } from '../../modules/savedWords';
+import { toggleSaved } from '../../modules/savedWords';
 import { excludeWord, getExcluded, includeWord } from '../../learning/excluded';
 import { addRecentLookup } from '../../learning/recentLookups';
 import { compoundParts } from '../../content/compounds';
@@ -29,15 +29,17 @@ import { SvText } from '../components/SvText';
 import { PhotoCredit, WordImage } from '../components/WordImage';
 import { imageFor } from '../../content/images';
 import { toggleSelected, useSelection } from './selection';
+import { addToWanted, WANTED_LIST_NAME } from '../../modules/wordPractice';
+import { learnNow } from './SenseSheet';
 import { fx } from '../../feedback/fx';
 import { getWordNote, NOTE_MAX, setWordNote } from '../../learning/wordNotes';
 import { SelfRecord } from '../components/SelfRecord';
 
-const LEVEL_SV = { introduced: 'Introducerat', understood: 'Förstått', active: 'Aktivt behärskat', consolidated: 'Långsiktigt befäst' } as const;
+export const LEVEL_SV = { introduced: 'Introducerat', understood: 'Förstått', active: 'Aktivt behärskat', consolidated: 'Långsiktigt befäst' } as const;
 const REGISTER_SV: Record<string, string> = { informal: 'vardagligt', formal: 'formellt', technical: 'fackspråk', historical: 'historiskt', literary: 'litterärt' };
 const REL_SV: Record<string, string> = { synonym: 'synonym', near: 'närliggande', antonym: 'motsats', related: 'relaterat' };
 
-function SenseStatus({ senseId, word }: { senseId: string; word: string }) {
+function SenseStatus({ senseId, word, inSheet }: { senseId: string; word: string; inSheet?: boolean }) {
   const [reporting, setReporting] = useState(false);
   const [noting, setNoting] = useState(false);
   const sel = useSelection();
@@ -87,11 +89,17 @@ function SenseStatus({ senseId, word }: { senseId: string; word: string }) {
         </>
       ) : (
         <>
-          {!data.inPool && !data.saved?.queuedForLearning && (
-            <button className="btn secondary small" onClick={async () => { await queueForLearning(senseId); toast('Ordet introduceras först och kommer sedan i repetitionen'); }}>
-              <Icon name="plus" size={16} /> Lägg till i repetitionen
+          {/* 1.21 (förslag 1): one tap learns this meaning now. In the sheet over a text or an exercise the word is
+              only put in the list, so that the learner is not taken away from what she is doing. */}
+          {!data.inPool && !sel.active && (inSheet ? (
+            <button className="btn small" onClick={async () => { const n = await addToWanted([senseId]); toast(n ? `”${word}” finns nu i ${WANTED_LIST_NAME}` : `”${word}” finns redan i ${WANTED_LIST_NAME}`); }}>
+              <Icon name="plus" size={16} /> Lägg till i {WANTED_LIST_NAME}
             </button>
-          )}
+          ) : (
+            <button className="btn small" onClick={() => void learnNow([senseId])}>
+              <Icon name="plus" size={16} /> Lär dig ordet nu
+            </button>
+          ))}
           {!data.inPool && data.saved?.queuedForLearning && <span className="badge">I kön för inlärning</span>}
           {data.inPool && <button className="btn ghost small" onClick={() => void remove()}><Icon name="hide" size={16} /> Ta bort ur repetitionen</button>}
         </>
@@ -133,7 +141,7 @@ export function CompoundLine({ parts, onOpen }: { parts: { text: string; entryId
   );
 }
 
-export function EntryView({ entry, focusSenseId, onOpenSense }: { entry: VocabularyEntry; focusSenseId?: string; onOpenSense: (senseId: string) => void }) {
+export function EntryView({ entry, focusSenseId, onOpenSense, inSheet }: { entry: VocabularyEntry; focusSenseId?: string; onOpenSense: (senseId: string) => void; /** 1.21: shown in the sheet over a text or an exercise. */ inSheet?: boolean }) {
   const repo = getContent();
   // 1.17 del 4: a noted word opens its sense, any other word the headword's first sense.
   const openLinked = (id: string, senseId?: string) => onOpenSense(senseId ?? repo.getLexEntry(id)!.senses[0]!.id);
@@ -248,7 +256,7 @@ export function EntryView({ entry, focusSenseId, onOpenSense }: { entry: Vocabul
               </div>
             )}
             {comparisons.map((c) => <ComparisonView key={c.id} cmp={c} onOpenSense={onOpenSense} highlight={s.id} />)}
-            <SenseStatus senseId={s.id} word={entry.lemma} />
+            <SenseStatus senseId={s.id} word={entry.lemma} inSheet={inSheet} />
             {repo.modulesForSense(s.id).length > 0 && (
               <div className="small muted">Moduler: {repo.modulesForSense(s.id).map((m, k) => <span key={m.id}>{k > 0 && ', '}<a href={href({ name: 'module', id: m.id })}>{m.titleSv}</a></span>)}</div>
             )}

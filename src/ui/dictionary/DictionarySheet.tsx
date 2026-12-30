@@ -48,7 +48,7 @@ function SheetContent({ arg, push }: { arg: OpenArg; push: (a: OpenArg) => void 
   // Kvalitetsplanen A4b: the full entry is loaded on demand.
   const entryId = arg.entryId ?? (arg.senseId ? repo.getLex(arg.senseId)?.entry.id : undefined);
   if (entryId && repo.getLexEntry(entryId)) {
-    return <EntryGate entryId={entryId}>{(entry) => <EntryView entry={entry} focusSenseId={arg.senseId} onOpenSense={(senseId) => push({ senseId })} />}</EntryGate>;
+    return <EntryGate entryId={entryId}>{(entry) => <EntryView entry={entry} focusSenseId={arg.senseId} onOpenSense={(senseId) => push({ senseId })} inSheet />}</EntryGate>;
   }
   if (arg.choices) {
     const hits = arg.choices.entryIds.map((id) => ({ entryId: id, kind: 'form' as const, matchedKey: arg.choices!.text.toLowerCase(), quality: 0 as const }));

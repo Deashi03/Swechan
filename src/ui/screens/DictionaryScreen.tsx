@@ -17,7 +17,10 @@ import { clearRecentLookups, getRecentLookups } from '../../learning/recentLooku
 import { Icon } from '../components/Icon';
 import { SelectionBar } from '../dictionary/SelectionBar';
 import { startSelecting, toggleSelected, useSelection } from '../dictionary/selection';
-import { getWordPractice } from '../../modules/wordPractice';
+import { addToWanted, ensureWantedList, getWordPractice, sortLists, WANTED_LIST_NAME } from '../../modules/wordPractice';
+import { getMissingText, missingCount, takeArrivedWords } from '../../learning/missingWords';
+import { SensePickSheet } from '../dictionary/SenseSheet';
+import { toast } from '../components/Toast';
 import { wordOfTheDay } from '../../daily/wordOfTheDay';
 import { useSettings, useToday } from '../app/hooks';
 import { useTabActive, useTabVisit } from '../app/tabActive';
@@ -101,6 +104,8 @@ const TIPS = [
   'Tryck på högtalaren i en ordpost för att höra ordet.',
   'Spara ord du vill komma ihåg. De hamnar under Sparade ord.',
   'Med ”Välj ord” kan du öva på precis de ord du vill.',
+  'Tryck på plus vid en sökträff, så lär du dig ordet direkt.',
+  'Hittar du inte ett ord? Skriv upp det under Ord som saknas.',
 ];
 
 /** 1.18.8 (produktägarens val 6): four tools instead of chance – each opens a page that looks things up for real. */
@@ -126,7 +131,9 @@ function DictToolsGrid() {
  * of the dictionary's start – Sparade ord, every list with its own Öva, and Ny lista, which starts choosing words.
  */
 function DictLists({ savedCount }: { savedCount: number }) {
-  const lists = useLiveQuery(() => getDb().wordLists.orderBy('updatedAt').reverse().toArray(), [], []);
+  const lists = useLiveQuery(async () => sortLists(await getDb().wordLists.toArray()), [], []);
+  const missing = useLiveQuery(async () => missingCount(await getMissingText()), [], 0);
+  useEffect(() => { ensureWantedList().catch(() => undefined); }, []);
   return (
     <section className="stack-sm dict-lists" aria-labelledby="dict-lists-title">
       <div className="row between">
@@ -150,6 +157,13 @@ function DictLists({ savedCount }: { savedCount: number }) {
             <button className="btn small" disabled={!l.senseIds.length} onClick={() => void practise(l.senseIds, l.id)} aria-label={`Öva på ${l.name}`}>Öva</button>
           </li>
         ))}
+        <li>
+          <a className="list-item" href={href({ name: 'dictionary', tab: 'missing' })}>
+            <span className="icon-circle" aria-hidden><Icon name="pencil" size={18} /></span>
+            <span className="grow"><strong>Ord som saknas</strong><br /><span className="xsmall muted">{missing ? `${missing} ord uppskrivna` : 'Skriv upp ord som inte finns i ordboken'}</span></span>
+            <Icon name="chevron" size={18} />
+          </a>
+        </li>
         <li>
           <button type="button" className="list-item" aria-label="Ny lista: välj ord och spara dem som en lista" onClick={() => { startSelecting(); window.scrollTo({ top: 0 }); }}>
             <span className="icon-circle" aria-hidden><Icon name="plus" size={18} /></span>
@@ -178,6 +192,8 @@ function WordList() {
   const groups = repo.byLetter();
   const [letter, setLetter] = useState(remembered.letter);
   const [shown, setShown] = useState(remembered.shown);
+  // 1.21 (förslag 4): a word with several meanings asks which of them to choose.
+  const [pick, setPick] = useState<LexEntry | null>(null);
   const words: LexEntry[] = groups.get(letter) ?? [];
   useEffect(() => { remembered.letter = letter; remembered.shown = shown; }, [letter, shown]);
   return (
@@ -194,12 +210,13 @@ function WordList() {
         {words.slice(c * CARD_ROWS, Math.min(shown, (c + 1) * CARD_ROWS)).map((e) => {
           const label = <span className="grow word-row"><strong lang="sv">{e.lemma}</strong><Ja text={e.senses[0]!.ja} className="small ja-gloss" /></span>;
           if (!sel.active) return <li key={e.id}><a className="list-item" href={href({ name: 'dictionary', entryId: e.id })}>{label}</a></li>;
-          const on = sel.ids.includes(e.senses[0]!.id);
-          return <li key={e.id}><button type="button" className="list-item" aria-pressed={on} onClick={() => toggleSelected(e.senses[0]!.id)}><PickMark on={on} />{label}</button></li>;
+          const on = e.senses.some((s) => sel.ids.includes(s.id));
+          return <li key={e.id}><button type="button" className="list-item" aria-pressed={on} onClick={() => (e.senses.length > 1 ? setPick(e) : toggleSelected(e.senses[0]!.id))}><PickMark on={on} />{label}</button></li>;
         })}
       </ul>
       ))}
       {shown < words.length && <button className="btn secondary block" onClick={() => setShown((n) => n + LIST_PAGE)}>Visa fler ({words.length - shown} kvar)</button>}
+      {pick && <SensePickSheet entry={pick} onClose={() => setPick(null)} />}
     </section>
   );
 }
@@ -222,6 +239,15 @@ export function DictionaryScreen({ entryId, tab }: { entryId?: string; tab?: 'sa
   }, [isList, active]);
   const saved = useLiveQuery(() => getDb().savedWords.orderBy('savedAt').reverse().toArray(), [], []);
   const sel = useSelection();
+  // 1.21 (förslag 5): words that were sent as missing and are in the dictionary now go to the standing list.
+  useEffect(() => {
+    if (!repo.lexiconReady) return;
+    void takeArrivedWords(repo).then(async (found) => {
+      if (!found.length) return;
+      await addToWanted(found.map((f) => f.senseId));
+      toast(found.length === 1 ? `”${found[0]!.word}” finns nu i ordboken och ligger i ${WANTED_LIST_NAME}` : `${found.length} ord du saknade finns nu i ordboken och ligger i ${WANTED_LIST_NAME}`);
+    }).catch(() => undefined);
+  }, [repo, repo.lexiconReady]);
   if (entryId && repo.getLexEntry(entryId)) {
     return (
       <div className={`stack${sel.active ? ' selecting' : ''}`}>
@@ -281,7 +307,7 @@ export function DictionaryScreen({ entryId, tab }: { entryId?: string; tab?: 'sa
             <input className="input search dict-search-input" type="search" enterKeyHint="search" placeholder="Svenska, japanska eller kana" value={q} onChange={(e) => setQ(e.target.value)} aria-label="Sök i ordboken" autoCapitalize="off" autoCorrect="off" spellCheck={false} />
             {q && <button type="button" className="dict-search-clear" aria-label="Töm sökrutan" onClick={() => setQ('')}><Icon name="close" size={16} /></button>}
           </div>
-          {q.trim() ? <SearchResults hits={hits} onOpen={(id) => navigate({ name: 'dictionary', entryId: id })} selected={sel.active ? sel.ids : undefined} onToggle={toggleSelected} /> : (
+          {q.trim() ? <SearchResults hits={hits} onOpen={(id) => navigate({ name: 'dictionary', entryId: id })} selected={sel.active ? sel.ids : undefined} onToggle={toggleSelected} query={q} /> : (
             // 1.18 (U10): the dictionary opens on the search. The A–Ö list is one tap away, and remembered.
             <>
               <RecentLookups />

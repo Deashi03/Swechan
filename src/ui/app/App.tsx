@@ -17,6 +17,7 @@ import { Home } from '../screens/Home';
 import { ModuleLearnScreen } from '../screens/ModuleSteps';
 import { ModuleOverview } from '../screens/ModuleOverview';
 import { PersonalLearnScreen } from '../screens/PersonalLearn';
+import { MissingWordsScreen } from '../screens/MissingWords';
 import { WordPracticeScreen } from '../screens/WordPractice';
 import { ListScreen, ListsScreen } from '../screens/MyLists';
 import { GreetingScreen, PlacementScreen, WelcomeScreen } from '../screens/Placement';
@@ -69,7 +70,7 @@ function Screen({ route }: { route: Route }) {
     case 'subjectTest': return <SubjectTestScreen key={route.id} id={route.id} />;
     case 'quickRound': return <QuickRoundScreen />;
     case 'bonus': return <BonusScreen />;
-    case 'dictionary': return route.tool ? <DictToolScreen key={route.tool} tool={route.tool} /> : <DictionaryScreen key={`${route.entryId}${route.tab}`} entryId={route.entryId} tab={route.tab} />;
+    case 'dictionary': return route.tool ? <DictToolScreen key={route.tool} tool={route.tool} /> : route.tab === 'missing' ? <MissingWordsScreen /> : <DictionaryScreen key={`${route.entryId}${route.tab}`} entryId={route.entryId} tab={route.tab} />;
     case 'urara': return <UraraPage />;
     case 'settings': return <SettingsScreen />;
     case 'stats': return <StatsScreen />;

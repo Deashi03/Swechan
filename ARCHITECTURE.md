@@ -170,6 +170,8 @@ ui  ──►  daily / modules / dictionary / conversation / stats / audio / fee
 
 70. **Flytande menyer och blad hamnar alltid på skärmen** (1.20.9, produktägaren: modulens *Börja* hamnade utanför skärmen) – modulmenyn och `BottomSheet` ritas i en portal på `<body>`, så att ingen scrollande stig eller svepbar sida runt dem kan klippa dem eller lägga dem under flikraden (på iPhone kan en scrollbehållare fånga ett fast element). Modulmenyn placeras av `placeMenu` inom den synliga skärmen ovanför flikraden (`menuArea`, `visualViewport`), placeras om när storleken ändras (bilder, typsnitt, stor text) och är aldrig högre än ytan: innehållet scrollar och knapparna ligger fast vid menyns nederkant (`position: sticky`).
 
+71. **Valda ord övas direkt och får sitt kort när de är färdigövade** (1.21, produktägaren 30 december) – huvudvägen för ett eget ord är *Lär dig ordet nu* (`learnNow` i `ui/dictionary/SenseSheet.tsx` → `practiseNow` i `modules/wordPractice.ts`), inte en kö eller en lista. Alla sådana ord samlas i den fasta listan `list.wanted`. Repetitionskorten skapas av `LearnSession.onComplete` när sista övningen är gjord och av `commitLearnedWords` när en runda lämnas eller ersätts; `addWordsToReview` hoppar över ord som redan har kort, så anropen får upprepas. Knappen efter sammanfattningen får aldrig vara det som sparar. Ord som saknas i ordboken går inte in i appen som filer: de kopieras ut (`learning/missingWords.ts`) och kommer tillbaka med en ny version (`tools/production/missingWords/BRIEF.md`).
+
 ## Praktiska lärdomar (kod)
 
 - Kör `npm run content:index` efter varje ändring i en modulfil. Modulindexet är genererat.

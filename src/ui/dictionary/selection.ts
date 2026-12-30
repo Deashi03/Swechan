@@ -6,9 +6,22 @@ import { useSyncExternalStore } from 'react';
 
 export type Selection = { active: boolean; ids: string[]; listId?: string };
 
-let state: Selection = { active: false, ids: [] };
+/** 1.21 (förslag 2): the choice is kept on the device, so that it is still there when the app has been closed. */
+const KEY = 'swechan.wordSelection';
+function stored(): Selection {
+  try {
+    const v = JSON.parse(localStorage.getItem(KEY) ?? 'null') as Selection | null;
+    if (v && v.active === true && Array.isArray(v.ids) && v.ids.every((x) => typeof x === 'string')) return { active: true, ids: v.ids, ...(typeof v.listId === 'string' ? { listId: v.listId } : {}) };
+  } catch { /* no storage, or not ours: start without a choice */ }
+  return { active: false, ids: [] };
+}
+let state: Selection = stored();
 const listeners = new Set<() => void>();
-const set = (next: Selection) => { state = next; listeners.forEach((l) => l()); };
+const set = (next: Selection) => {
+  state = next;
+  try { if (next.active) localStorage.setItem(KEY, JSON.stringify(next)); else localStorage.removeItem(KEY); } catch { /* the choice still lives in memory */ }
+  listeners.forEach((l) => l());
+};
 
 export const getSelection = (): Selection => state;
 export function useSelection(): Selection {

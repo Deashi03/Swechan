@@ -32,7 +32,7 @@ export type Route =
   | { name: 'pairDrill'; a: string; b: string }
   /* 1.18 (del 2, Q8) */
   | { name: 'missedDrill' }
-  | { name: 'dictionary'; entryId?: string; tab?: 'saved'; /** 1.18.8: one of the dictionary's tools. */ tool?: DictTool }
+  | { name: 'dictionary'; entryId?: string; tab?: 'saved' | /** 1.21: Ord som saknas */ 'missing'; /** 1.18.8: one of the dictionary's tools. */ tool?: DictTool }
   /* 1.18.8: Urara's page (until 1.18.8 a side drawer) */
   | { name: 'urara' }
   | { name: 'settings' }
@@ -82,6 +82,7 @@ export function parseHash(hash: string): Route {
       return { name: 'review' };
     case 'dictionary':
       if (b === 'saved') return { name: 'dictionary', tab: 'saved' };
+      if (b === 'missing') return { name: 'dictionary', tab: 'missing' };
       if (b === 'tool') return c && (DICT_TOOLS as string[]).includes(c) ? { name: 'dictionary', tool: c as DictTool } : { name: 'dictionary' };
       return b ? { name: 'dictionary', entryId: b } : { name: 'dictionary' };
     case 'catalog': return b ? { name: 'catalogModule', id: b } : { name: 'explore' };
@@ -135,7 +136,7 @@ export function href(r: Route): string {
     case 'subjectTest': return `#/prov/${e(r.id)}`;
     case 'quickRound': return '#/review/quick';
     case 'bonus': return '#/review/bonus';
-    case 'dictionary': return r.tool ? `#/dictionary/tool/${r.tool}` : r.tab === 'saved' ? '#/dictionary/saved' : r.entryId ? `#/dictionary/${e(r.entryId)}` : '#/dictionary';
+    case 'dictionary': return r.tool ? `#/dictionary/tool/${r.tool}` : r.tab === 'saved' ? '#/dictionary/saved' : r.tab === 'missing' ? '#/dictionary/missing' : r.entryId ? `#/dictionary/${e(r.entryId)}` : '#/dictionary';
     default: return `#/${r.name}`;
   }
 }

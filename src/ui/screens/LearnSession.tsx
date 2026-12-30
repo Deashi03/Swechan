@@ -50,6 +50,8 @@ type Props = {
   onSave: (s: LearnSessionState) => Promise<void>;
   onExit: () => void;
   onFinished: () => void;
+  /** 1.21: called once when the last step is done (the summary is shown), before the learner presses its button. */
+  onComplete?: () => void;
   finishedLabel: string;
   /** 1.20.1: the tutorial module's pauses for the step that is shown, instead of the first-time tips. */
   overlay?: (item: LearnPlanItem | undefined) => ReactNode;
@@ -71,6 +73,7 @@ export function LearnSession(props: Props) {
     onSave: (s: LearnSessionState) => latest.current.onSave(s),
     onExit: () => latest.current.onExit(),
     onFinished: () => latest.current.onFinished(),
+    onComplete: () => latest.current.onComplete?.(),
   }), []);
   const poolKey = props.poolSenseIds.join('|');
   const pool = useMemo(() => props.poolSenseIds, [poolKey]); // eslint-disable-line react-hooks/exhaustive-deps
@@ -89,7 +92,7 @@ const learnAnswers: AnswerSession = {
     : { text: 'Repeteras från i morgon' },
 };
 
-const LearnSessionInner = memo(function LearnSessionInner({ state: initial, poolSenseIds, onSave, onExit: exitNow, onFinished: finishNow, finishedLabel, overlay }: Props) {
+const LearnSessionInner = memo(function LearnSessionInner({ state: initial, poolSenseIds, onSave, onExit: exitNow, onFinished: finishNow, onComplete: completeNow, finishedLabel, overlay }: Props) {
   const [state, setState] = useState(initial);
   // Kvalitetsplanen A3: the next card is shown at once; answers are saved in the background, in order.
   const saves = useMemo(() => createSaveQueue(), []);
@@ -99,6 +102,14 @@ const LearnSessionInner = memo(function LearnSessionInner({ state: initial, pool
   useEffect(() => { startSessionFx(); void getSpeech().isAvailable(); return () => endSessionFx(); }, []);
   const onExit = () => { void saves.flush().then(exitNow); };
   const onFinished = () => { void saves.flush().then(finishNow); };
+  // 1.21: the last answer is saved first, then the owner of the session is told that the words are learned.
+  const finished = isLearnSessionDone(state);
+  const told = useRef(false);
+  useEffect(() => {
+    if (!finished || told.current) return;
+    told.current = true;
+    void saves.flush().then(() => completeNow?.());
+  }, [finished]); // eslint-disable-line react-hooks/exhaustive-deps
   const placement = useLiveQuery(() => getMeta<PlacementResult>('placement'), []);
   const repo = getContent();
   const voice = useSpeechReady();

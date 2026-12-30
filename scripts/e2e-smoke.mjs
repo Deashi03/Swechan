@@ -702,6 +702,33 @@ try {
   assert(await visible(page.getByRole('list', { name: 'Mina listor' }).getByText('Kemi')), '1.17: Mina listor in Urara\'s menu has the list');
   assert(await visible(page.getByText('Fortsätt öva')), '1.17: the paused round can be continued');
 
+  // 1.21: a word that is missing is written down, and a word is learned at once from the plus of a search hit --------
+  await page.goto(`${BASE}#/dictionary`);
+  await page.getByLabel('Sök i ordboken').fill('qqqxyz');
+  await page.getByRole('button', { name: /Skriv upp ”qqqxyz”/ }).click();
+  await page.goto(`${BASE}#/dictionary/missing`);
+  assert((await page.getByLabel('Ord som saknas i ordboken').inputValue()) === 'qqqxyz', '1.21: the missing word is written down');
+  assert(await visible(page.getByRole('button', { name: 'Kopiera och radera' })), '1.21: the missing words can be copied and cleared');
+  await shot('09e-missing-words');
+  await page.goto(`${BASE}#/dictionary`);
+  await page.getByLabel('Sök i ordboken').fill('atom');
+  await page.getByRole('list', { name: 'Sökresultat' }).getByRole('button', { name: 'Lär dig atom', exact: true }).click();
+  assert(await visible(page.getByRole('list', { name: 'Betydelser av atom' })), '1.21: the plus of a hit shows the meanings of the word');
+  await shot('09f-learn-now-sheet');
+  await click('Lär dig ordet nu');
+  assert(await visible(page.getByRole('button', { name: 'Pausa' }), 15000), '1.21: "Lär dig ordet nu" starts the practice at once');
+  await shot('09g-learn-now');
+  await click('Pausa');
+  assert(await visible(page.getByText('Fortsätt öva')), '1.21: leaving the round goes back to the dictionary');
+  await page.goto(`${BASE}#/lists`);
+  assert(await visible(page.getByRole('list', { name: 'Mina listor' }).getByText('Ord jag vill kunna')), '1.21: the standing list is in Mina listor');
+  await page.goto(`${BASE}#/lists/list.wanted`);
+  assert(await visible(page.getByRole('list', { name: 'Orden i listan' }).getByText('atom', { exact: true })), '1.21: the word learned now is in Ord jag vill kunna');
+  await shot('09h-wanted-list');
+  // leave the dictionary as the later steps expect it: no search text
+  await page.goto(`${BASE}#/dictionary`);
+  await page.getByLabel('Sök i ordboken').fill('');
+
   // Etapp 11: the university view, choosing a focus, and a module outside the order ----------------
   await page.goto(`${BASE}#/courses/universitet`);
   assert(await visible(page.getByRole('tablist', { name: 'Universitetets stigar' })), 'Universitet shows its paths as pages');
@@ -733,7 +760,7 @@ try {
   const [dl] = await Promise.all([page.waitForEvent('download'), click('Spara säkerhetskopia')]);
   const file = await dl.path();
   const backup = JSON.parse(fs.readFileSync(file, 'utf8'));
-  assert(backup.format === 'swechan-backup' && backup.backupVersion === 7 && Array.isArray(backup.data.rewards) && backup.data.wordLists?.length === 1 && backup.data.cards.length >= 15 && backup.data.dailySessions.length >= 3 && backup.data.textReviews.length >= 1, `export contains progress and the text review (cards ${backup.data.cards.length}, days ${backup.data.dailySessions.length}, text reviews ${backup.data.textReviews.length}; 1.10: a ten-word module, 11c: and a five-word module in Grundsvenska; 1.11: rewards)`);
+  assert(backup.format === 'swechan-backup' && backup.backupVersion === 7 && Array.isArray(backup.data.rewards) && backup.data.wordLists?.length === 2 && backup.data.wordLists.some((l) => l.id === 'list.wanted') && backup.data.cards.length >= 15 && backup.data.dailySessions.length >= 3 && backup.data.textReviews.length >= 1, `export contains progress and the text review (cards ${backup.data.cards.length}, days ${backup.data.dailySessions.length}, text reviews ${backup.data.textReviews.length}; 1.10: a ten-word module, 11c: and a five-word module in Grundsvenska; 1.11: rewards)`);
 
   // 1.18 del 5 (Ö10, Ö6): the backup is shown before anything is replaced, and the study data can be exported.
   await page.locator('input[type="file"][accept*="json"]').setInputFiles(file);
