@@ -118,7 +118,10 @@
 .answer-due { margin-left: auto; font-size: var(--fs-xs); font-weight: var(--fw-bold); color: var(--c-text-muted); }
 .answer-word { display: flex; align-items: center; gap: var(--sp-2); }
 .answer-lemma { font-size: var(--fs-lg); font-weight: var(--fw-bold); }
-.answer-confusion { background: rgba(255, 255, 255, 0.55); border-radius: 12px; padding: 8px 12px; }
+/* 1.21.1: what the learner wrote or chose, above the right answer (the box covers the field and the options). */
+.answer-yours { background: rgba(255, 255, 255, 0.55); border-radius: 12px; padding: 8px 12px; overflow-wrap: anywhere; }
+.answer-written { font-size: var(--fs-lg); }
+.answer-written mark { background: none; color: var(--c-error); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
 .answer-example { display: flex; align-items: center; gap: var(--sp-2); background: rgba(255, 255, 255, 0.55); border-radius: 12px; padding: 10px 12px; }
 .answer-note { color: var(--c-text-muted); }
 .answer-actions { display: flex; flex-wrap: wrap; gap: var(--sp-1); }

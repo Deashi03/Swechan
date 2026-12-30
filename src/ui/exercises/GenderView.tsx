@@ -98,7 +98,7 @@ function GenderDone({ wrong, total, onContinue }: { wrong: GenderExercise['words
           <span className="answer-icon" aria-hidden><Icon name={ok ? 'check' : 'close'} size={16} /></span>
           <strong>{ok ? 'Alla rätt!' : `${total - wrong.length} av ${total} rätt`}</strong>
         </div>
-        {!ok && <div className="small" lang="sv">Det heter {wrong.map((w, i) => <span key={w.senseId}>{i > 0 && ', '}<strong>{w.gender} {w.label}</strong></span>)}. Övningen kommer igen senare i passet.</div>}
+        {!ok && <div className="small" lang="sv">Det heter {wrong.map((w, i) => <span key={w.senseId}>{i > 0 && ', '}<strong>{w.gender} {w.label}</strong> (du valde <em>{w.gender === 'en' ? 'ett' : 'en'}</em>)</span>)}. Övningen kommer igen senare i passet.</div>}
         <button type="button" className={`btn block ${ok ? 'success' : 'danger'}`} onClick={onContinue} autoFocus>Fortsätt</button>
       </div>
     </>

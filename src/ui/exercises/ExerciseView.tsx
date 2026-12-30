@@ -88,8 +88,8 @@ const clock = () => Date.now();
 /** Is a dialog (dictionary, pronunciation, menu) open on top of the exercise? Keys then belong to it. */
 export const dialogOpen = () => !!document.querySelector('[role="dialog"][aria-modal="true"]');
 
-function RetryNote({ children }: { children: React.ReactNode }) {
-  return <div className="retry-note stack-sm" aria-live="polite">{children}</div>;
+function RetryNote({ children, ref }: { children: React.ReactNode; ref?: React.Ref<HTMLDivElement> }) {
+  return <div ref={ref} className="retry-note stack-sm" aria-live="polite">{children}</div>;
 }
 
 function ListenPrompt({ text, onReady }: { text: string; onReady: () => void }) {
@@ -248,7 +248,7 @@ function ChoiceView({ ex, onDone, onUndo }: ViewProps<ChoiceExercise>) {
             ok={state === 'correct'}
             result={result()}
             exercise={ex}
-            chosen={wrong.length ? ex.options[wrong[0]!] : undefined}
+            chosen={wrong.map((i) => ex.options[i]!)}
             onContinue={() => finish(false)}
             onAgain={() => finish(true)}
             onUndo={onUndo}
@@ -279,6 +279,13 @@ function TypedView({ ex, onDone, onUndo, tallyAtStart }: ViewProps<TypedExercise
   const [learned, setLearned] = useState<string | null>(null);
   /** The submitted wrong answers, in order; "Jag hade rätt" turns the last one into a right answer. */
   const wrongAnswers = useRef<string[]>([]);
+  /** 1.21.1: everything written in this question, for the answer box (which often covers the text field). */
+  const written = () => {
+    const all = [...wrongAnswers.current];
+    const last = value.trim();
+    if (last && last !== all[all.length - 1]) all.push(last);
+    return all;
+  };
   const input = useRef<HTMLInputElement>(null);
   const key = acceptedKey(ex.type, ex.senseId, ex.accepted[0] ?? '');
   const doneRef = useRef(false);
@@ -299,6 +306,19 @@ function TypedView({ ex, onDone, onUndo, tallyAtStart }: ViewProps<TypedExercise
     doneRef.current = true;
     onDone({ ...result(), ...(again ? { again: true } : {}) });
   };
+
+  // 1.21.1: on a small phone, or with the keyboard up, the message under the field ended up below the edge. The middle
+  // scrolls just enough to show it, but never so far that the field with the answer leaves the screen.
+  const note = useRef<HTMLDivElement>(null);
+  useLayoutEffect(() => {
+    const body = note.current?.closest<HTMLElement>('.frame-body');
+    if (!attempts && !near) return;
+    if (!body || !note.current || !input.current) return;
+    const b = body.getBoundingClientRect();
+    const below = note.current.getBoundingClientRect().bottom + 8 - b.bottom;
+    const room = input.current.getBoundingClientRect().top - 8 - b.top;
+    if (below > 0) body.scrollTop += Math.max(0, Math.min(below, room));
+  }, [attempts, near]);
 
   const end = (s: 'correct' | 'revealed') => { input.current?.blur(); setState(s); };
 
@@ -393,9 +413,10 @@ function TypedView({ ex, onDone, onUndo, tallyAtStart }: ViewProps<TypedExercise
       {/* 1.1: the hint sits right under the text field, not in the foot: with the iPhone keyboard up the
           foot grew and pushed the field out of view. */}
       {state === 'answering' && wrongOnce && (
-        <RetryNote>
+        <RetryNote ref={note}>
           <strong>{near ? NEAR_MISS_MSG[near].sv : 'Inte riktigt – försök igen!'}</strong>
           <Ja text={near ? NEAR_MISS_MSG[near].ja : 'もう{一度|いちど}！'} className="small" as="div" />
+          <div className="small">Du skrev <strong lang={ex.answerLang ?? 'sv'}>{wrongAnswers.current[wrongAnswers.current.length - 1]}</strong></div>
           <div className="small">Ledtråd: {ex.hint}</div>
           <div><button type="button" className="btn ghost small" style={{ paddingLeft: 0 }} onPointerDown={(e) => e.preventDefault()} onClick={overrideCorrect}>Jag hade rätt</button></div>
         </RetryNote>
@@ -413,7 +434,7 @@ function TypedView({ ex, onDone, onUndo, tallyAtStart }: ViewProps<TypedExercise
         )}
         {state !== 'answering' && (
           <AnswerBox ok={state === 'correct'} result={result()} exercise={ex} onContinue={() => finish(false)} onAgain={() => finish(true)}
-            onUndo={onUndo} onOverride={wrongAnswers.current.length ? overrideCorrect : undefined} learned={learned} />
+            onUndo={onUndo} onOverride={wrongAnswers.current.length ? overrideCorrect : undefined} learned={learned} written={learned ? written().slice(0, -1) : written()} />
         )}
       </FrameFoot>
     </div>

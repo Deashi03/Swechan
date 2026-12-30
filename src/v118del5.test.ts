@@ -5,7 +5,7 @@ import { activeVacation, endVacation, getVacation, isAway, spreadDue, startVacat
 import { exportBackup, previewBackup } from './storage/backup';
 import { buildStudyData } from './dev/studyData';
 import { reportReminderDue } from './learning/errorReports';
-import { letterMarks, noteStep, MAX_RUN_S } from './feedback/letters';
+import { letterMarks, typedLetters, noteStep, MAX_RUN_S } from './feedback/letters';
 import { setupTestEnv } from './test/helpers';
 import type { ReviewCardRecord, ReviewEventRecord, StreakState } from './storage/types';
 
@@ -91,5 +91,13 @@ describe('1.18 del 5: säkerhetskopia, studiedata, rapporter, bokstäver', () =>
     expect(letterMarks('tvättmaskin', ['tvättmaskin', 'disk'])).toEqual(Array(11).fill(true));
     expect(noteStep(5)).toBe(0.03);
     expect(noteStep(40) * 40).toBeLessThanOrEqual(MAX_RUN_S + 1e-9);
+  });
+});
+
+describe('1.21.1: the written answer in the answer box', () => {
+  it('marks the wrong letters, never att/en/ett in front, and nothing in another word', () => {
+    expect(typedLetters('diktatur', ['diktator'])).toEqual([{ text: 'diktat', wrong: false }, { text: 'u', wrong: true }, { text: 'r', wrong: false }]);
+    expect(typedLetters('ett fonster', ['fönster'])).toEqual([{ text: 'ett f', wrong: false }, { text: 'o', wrong: true }, { text: 'nster', wrong: false }]);
+    expect(typedLetters('katt', ['diktator'])).toEqual([{ text: 'katt', wrong: false }]);
   });
 });

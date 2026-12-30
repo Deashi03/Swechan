@@ -1,6 +1,6 @@
 # Projektstatus – nuläge
 
-**Version:** 1.21 (2026-12-30) · **Senast uppdaterad:** 2026-12-30 · **Gren:** `main` (publiceras via GitHub Pages)
+**Version:** 1.21.1 (2026-12-30) · **Senast uppdaterad:** 2026-12-30 · **Gren:** `main` (publiceras via GitHub Pages)
 
 Läs den här filen först. Historik: `changelog/` (en fil per release eller etapp; läs bara den du behöver) och arkivet `CHANGELOG.md` (till och med 2026-11-18; läs aldrig hela).
 
@@ -11,6 +11,7 @@ Läs den här filen först. Historik: `changelog/` (en fil per release eller eta
   - Modulerna har tre steg: ord, lästext och samtalsprompt.
   - Övrigt: streak med freezes, ordbok med sökning på svenska, japanska och kana, sparade och egna ord, nivåtest, export och import med återställningspunkt, och offlineläge.
   - Tre stigar under Kurser: Vardagssvenska, Grundsvenska och Universitet (STEM, Humaniora och Samhälle som svepbara sidor, med valfritt fokus). Appen rekommenderar en modul om dagen och stigarna turas om; högst tio nya ord om dagen (fem i Grundsvenska).
+  - **1.21.1 (30 december):** svarsrutan täcker ofta textfältet eller alternativen, så den upprepar det man skrev eller valde ovanför rätt svar (`written` och `chosen` i `AnswerBox`, `typedLetters` i `feedback/letters.ts`). `npm run e2e:answers` prövar alla övningstyper i två skärmstorlekar. Ett nytt meddelande efter ett svar får aldrig dölja svaret utan att upprepa det.
   - **1.21 (30 december):** ord man själv väljer i ordboken övas direkt. *Lär dig ordet nu* i ordposten och bakom pluset på en sökträff (med val av betydelse), den fasta listan *Ord jag vill kunna* (`list.wanted`, alltid först i Mina listor), kort i repetitionen när sista övningen är klar (`commitLearnedWords`, `onComplete` i `LearnSession`), två varv för ett eller två ord, *Först* och läget per ord i listorna. *Ord som saknas* (`learning/missingWords.ts`, `ui/screens/MissingWords.tsx`): ord som inte finns i ordboken skrivs upp, *Kopiera och radera* ger en text med orden och de klara modulerna som klistras in i Claude-projektet; arbetsgången står i `tools/production/missingWords/BRIEF.md`. Kvar: en plats i appen för textövningarna till de saknade orden, och prov på iPhone.
   - **1.20.23 (julafton kl. 15):** alla 220 kapitelprov har en text på 400–600 ord med 8 frågor om läsförståelsen (`src/content/data/chapterTexts/`, `npm run chapters:texts -- --check`). Repetitionen använder meningsbanken (`repetitionConfig.useSentenceBank: true`): de 300 första modulerna har tio nya meningar per ord, övriga ord ordbokens exempel. Texterna är korrekturlästa av en annan tråd än den som skrev dem, men fakta är inte kontrollerade mot källor.
   - **1.20.22:** de tio nya meningarna per ord finns för de 300 första modulerna på stigen (27590 meningar), men används först när `repetitionConfig.useSentenceBank` slås på efter 15.00. Varje moduls fil tas från den grupp som äger modulen.

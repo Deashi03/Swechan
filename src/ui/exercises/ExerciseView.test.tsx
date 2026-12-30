@@ -43,6 +43,28 @@ describe('ExerciseView – pictures (0.6)', () => {
 });
 
 describe('ExerciseView', () => {
+  it('1.21.1: both wrong options are named in the answer box', () => {
+    const ex = genReverseChoice(repo.getSense(ctx.poolSenseIds[0]!)!, ctx)!;
+    render(<DictionarySheetProvider><ExerciseView exercise={ex} onDone={() => undefined} /></DictionarySheetProvider>);
+    const wrong = ex.options.filter((_, i) => i !== ex.correctIndex).slice(0, 2);
+    const opts = [...document.querySelectorAll<HTMLButtonElement>('.option')];
+    for (const o of wrong) fireEvent.click(opts[ex.options.indexOf(o)]!);
+    const text = document.querySelector('.answer-yours')!.textContent!;
+    for (const o of wrong) expect(text).toContain(o.label);
+  });
+  it('1.21.1: a right first answer is not repeated, "Jag vet inte" shows nothing written', () => {
+    const ex = genSpelling(repo.getSense('s.fönster.1')!, ctx);
+    const { unmount } = render(<DictionarySheetProvider><ExerciseView exercise={ex} onDone={() => undefined} /></DictionarySheetProvider>);
+    fireEvent.change(screen.getByLabelText('Ditt svar'), { target: { value: 'fönster' } });
+    fireEvent.click(screen.getByRole('button', { name: 'Kontrollera' }));
+    expect(document.querySelector('.answer-box.ok')).not.toBeNull();
+    expect(document.querySelector('.answer-yours')).toBeNull();
+    unmount();
+    render(<DictionarySheetProvider><ExerciseView exercise={ex} onDone={() => undefined} /></DictionarySheetProvider>);
+    fireEvent.click(screen.getByRole('button', { name: 'Jag vet inte' }));
+    expect(document.querySelector('.answer-box.fail')).not.toBeNull();
+    expect(document.querySelector('.answer-yours')).toBeNull();
+  });
   it('typed: å/ä/ö near miss gives a hint (answer hidden), second miss reveals the answer', () => {
     const results: ExerciseResult[] = [];
     const ex = genSpelling(repo.getSense('s.fönster.1')!, ctx);
@@ -55,6 +77,11 @@ describe('ExerciseView', () => {
     fireEvent.change(input, { target: { value: 'fenster' } });
     fireEvent.click(screen.getByRole('button', { name: 'Kontrollera' }));
     expect(screen.getByText(/Rätt svar/)).toBeInTheDocument();
+    // 1.21.1: the box covers the field, so it repeats what was written, with the wrong letters marked.
+    const yours = document.querySelector('.answer-box .answer-yours')!;
+    expect(yours.textContent).toContain('Du skrev fonster');
+    expect(yours.textContent).toContain('sedan fenster');
+    expect([...yours.querySelectorAll('mark')].map((m) => m.textContent)).toEqual(['o', 'e']);
     fireEvent.click(screen.getByRole('button', { name: 'Fortsätt' }));
     expect(results).toEqual([expect.objectContaining({ outcome: 'failed', dimension: 'spelling', attempts: 2 })]);
   });
