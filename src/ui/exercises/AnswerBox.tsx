@@ -4,8 +4,8 @@
  * exempelmening med översättning; vid fel vad man valde och vad det betyder; när ordet kommer
  * igen och varför; Fortsätt, och efter fel även "Öppna i ordboken". 1.3.1: rutan lägger sig över
  * skärmens nederkant (inget i mitten flyttar sig), och efter ett rätt svar är den kort: rubrik, ordet
- * och Fortsätt. Exempelmeningen visas efter fel, när den behövs. 1.21.1: rutan täcker ofta textfältet
- * eller alternativen, så den upprepar alltid själv det man skrev eller valde, direkt ovanför rätt svar.
+ * och Fortsätt. Exempelmeningen visas efter fel, när den behövs. 1.21.1: rutan upprepar det man
+ * skrev eller valde, direkt ovanför rätt svar. 1.21.2: mitten rullar så att svaret syns ovanför rutan (useUncover).
  */
 import { spokenLemma } from '../../content/genus';
 import { typedLetters } from '../../feedback/letters';
@@ -19,6 +19,7 @@ import { Ja, LangText } from '../components/Ja';
 import { Icon } from '../components/Icon';
 import { PronunciationButton } from '../components/Pronunciation';
 import { SpeakButton } from '../components/SpeakButton';
+import { useUncover } from '../session/useUncover';
 
 export type NextInfo = { text: string; why?: string } | null;
 
@@ -97,6 +98,8 @@ export function AnswerBox({ ok, result, exercise, chosen = [], written = [], onC
   const session = useContext(AnswerContext);
   const dict = useDictionarySheet();
   const btn = useRef<HTMLButtonElement>(null);
+  const box = useRef<HTMLDivElement>(null);
+  useUncover(box);
   useEffect(() => { btn.current?.focus({ preventScroll: true }); }, []);
   useEnterToContinue(onContinue);
   const word = lemmaWithGender(exercise.senseId);
@@ -117,7 +120,7 @@ export function AnswerBox({ ok, result, exercise, chosen = [], written = [], onC
   return (
     <>
       <div className="answer-spacer" aria-hidden />
-      <div className={`answer-box ${ok ? 'ok' : 'fail'}`} role="status" aria-live="polite">
+      <div ref={box} className={`answer-box ${ok ? 'ok' : 'fail'}`} role="status" aria-live="polite">
         <div className="answer-scroll">
         <div className="answer-title">
           <span className="answer-icon" aria-hidden><Icon name={ok ? 'check' : 'close'} size={20} /></span>

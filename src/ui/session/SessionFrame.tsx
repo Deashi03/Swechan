@@ -153,6 +153,8 @@ export function SessionFrame({ onExit, exitLabel = 'Pausa och gå tillbaka', pro
     if (!el || typeof ResizeObserver === 'undefined') return;
     let least = Infinity;
     const fit = () => {
+      // 1.21.2: after the answer the middle has room for the answer box under it; the picture keeps its size.
+      if (el.dataset.answered !== undefined) return;
       // 1.20.8: in "which picture fits the word?" the pictures are the options (two rows, each with its Japanese
       // word under it), so each picture shrinks by half of what is cut off.
       const prompt = el.querySelector<HTMLElement>('.picture-prompt .word-image');

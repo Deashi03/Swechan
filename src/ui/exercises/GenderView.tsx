@@ -12,6 +12,7 @@ import type { ExerciseResult, GenderExercise } from '../../learning/exercises/ty
 import { useSettings } from '../app/hooks';
 import { Ja } from '../components/Ja';
 import { FrameFoot } from '../session/SessionFrame';
+import { useUncover } from '../session/useUncover';
 import { useEnterToContinue } from './AnswerBox';
 import { Instruction } from './ExerciseView';
 import { DevAnswerButtons } from './DevAnswerButtons';
@@ -89,11 +90,13 @@ export function GenderView({ ex, onDone }: { ex: GenderExercise; onDone: (r: Exe
 
 function GenderDone({ wrong, total, onContinue }: { wrong: GenderExercise['words']; total: number; onContinue: () => void }) {
   useEnterToContinue(onContinue);
+  const box = useRef<HTMLDivElement>(null);
+  useUncover(box);
   const ok = wrong.length === 0;
   return (
     <>
       <div className="answer-spacer" aria-hidden />
-      <div className={`answer-box ${ok ? 'ok' : 'fail'}`} role="status" aria-live="polite">
+      <div ref={box} className={`answer-box ${ok ? 'ok' : 'fail'}`} role="status" aria-live="polite">
         <div className="answer-title">
           <span className="answer-icon" aria-hidden><Icon name={ok ? 'check' : 'close'} size={16} /></span>
           <strong>{ok ? 'Alla rätt!' : `${total - wrong.length} av ${total} rätt`}</strong>
