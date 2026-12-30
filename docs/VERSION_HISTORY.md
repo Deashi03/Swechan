@@ -4,6 +4,7 @@ En rad per version, nyast först. Raderna flyttades hit oförändrade från `PRO
 
 Nya versioner: lägg en rad överst här och skriv en fil i `changelog/`.
 
+- **1.21 (2026-12-30): lär dig ett ord direkt.** *Lär dig ordet nu* i varje ordpost och bakom pluset på sökträffarna (med val av betydelse), den fasta listan *Ord jag vill kunna*, repetitionskort så fort sista övningen är klar, två varv för ett eller två ord, *Först* och läget per ord i listorna, och *Ord som saknas* med *Kopiera och radera*. Se `changelog/2026-12-30-1.21-valda-ord.md`.
 - **1.20.23 (2026-12-24, kl. 15): kapitelproven får sina texter, och repetitionen nya meningar.** Alla 220 kapitelprov har nu, efter de 20 ordfrågorna, en text på 400–600 ord med 8 frågor om läsförståelsen. Repetitionen väljer meningar efter hur väl ordet sitter: de 300 första modulerna har tio nya meningar per ord på tre nivåer. Se `changelog/2026-12-24-1.20.23-kapiteltexter-och-nya-meningar.md`.
 - **1.20.22 (2026-12-24): nya meningar för de 300 första modulerna (inte påslagna än).** Tio nya meningar per ord på tre nivåer finns nu för de 300 första modulerna på stigen. Repetitionen använder dem först när `repetitionConfig.useSentenceBank` slås på efter 15.00. Se `changelog/2026-12-24-1.20.22-nya-meningar-300-moduler.md`.
 - **1.20.21 (2026-12-24): granskade felalternativ i alla moduler.** Alla 2 172 moduler på stigen har nu luckfrågor med handvalda felalternativ som är grammatiskt riktiga men logiskt omöjliga. Se `changelog/2026-12-24-1.20.21-felalternativ-klara.md`.

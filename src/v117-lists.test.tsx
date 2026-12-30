@@ -134,7 +134,7 @@ describe('1.17 del 3: ordboken', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Spara som lista' }));
     fireEvent.change(await screen.findByLabelText('Listans namn'), { target: { value: 'K-ord' } });
     fireEvent.click(screen.getByRole('button', { name: 'Spara i Mina listor' }));
-    await waitFor(async () => expect((await getDb().wordLists.toArray()).map((l) => [l.name, l.senseIds.length])).toEqual([['K-ord', 2]]));
+    await waitFor(async () => expect((await getDb().wordLists.toArray()).filter((l) => l.id !== 'list.wanted').map((l) => [l.name, l.senseIds.length])).toEqual([['K-ord', 2]]));
     expect(getSelection().active).toBe(false);
   });
 

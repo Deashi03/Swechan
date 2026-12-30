@@ -296,6 +296,9 @@ Planen "Plan för introduktion och tutorial i Swechan" (19 december): tre akter 
 ## v1.19 – Julklappen, kapitelprov på stigen och slipningen (klar)
 Julhälsningen och rundturen, provstopp efter varje kapitel (innehållet kommer senare), och slipningen efter de 50 senaste uppdateringarna: dolda utvecklarverktyg, rättade texter, död kod borttagen och dokumentationen i ordning. Från 1.19 får varje sammanslagen uppdatering ett eget versionsnummer.
 
+## v1.21 – Lär dig ett ord direkt (klar)
+Dokumentet "Enskilda ord i Swechan: analys och 15 förslag" (30 december): *Lär dig ordet nu*, listan *Ord jag vill kunna*, kort i repetitionen när sista övningen är klar, *Ord som saknas* med *Kopiera och radera*. Kvar: en plats i appen för textövningarna till de saknade orden.
+
 ## v1.20.4 – Tryck och svep svarar direkt (klar)
 Svaret och Fortsätt kommer i samma ögonblick som trycket, snabba tryck i följd tappas inte, och `npm run e2e:taps` mäter varje knapp i en emulerad telefon.
 

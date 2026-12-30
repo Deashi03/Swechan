@@ -3,7 +3,7 @@
  * how many are chosen, "Öva på valda ord" and "Spara som lista" (or "Spara listan" when a saved list is edited).
  */
 import { useState } from 'react';
-import { createWordList, LIST_NAME_MAX, startWordPractice, suggestListName, updateWordList } from '../../modules/wordPractice';
+import { createWordList, LIST_NAME_MAX, practiseNow, startWordPractice, suggestListName, updateWordList } from '../../modules/wordPractice';
 import { navigate } from '../app/router';
 import { BottomSheet } from '../components/BottomSheet';
 import { toast } from '../components/Toast';
@@ -31,7 +31,8 @@ export function SelectionBar() {
   if (!sel.active) return null;
   const n = sel.ids.length;
   const practise = async () => {
-    const wp = await startWordPractice(sel.ids, sel.listId);
+    // 1.21: words chosen without a list are collected in "Ord jag vill kunna".
+    const wp = sel.listId ? await startWordPractice(sel.ids, sel.listId) : await practiseNow(sel.ids);
     if (!wp) { toast('Orden kan inte övas: de är borttagna ur repetitionen'); return; }
     stopSelecting();
     navigate({ name: 'wordPractice' });

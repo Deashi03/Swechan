@@ -22,11 +22,18 @@ export const LEARN_BATCH = 10;
 /** Known words repeated in one round, the ones due soonest first. */
 export const REVIEW_BATCH = 30;
 export const LIST_NAME_MAX = 40;
+/** 1.21: the standing list. Every word chosen for practice is collected here; it cannot be renamed or deleted. */
+export const WANTED_LIST_ID = 'list.wanted';
+export const WANTED_LIST_NAME = 'Ord jag vill kunna';
+/** 1.21: with this few new words every word comes twice in the round (as in the five-word modules). */
+export const FEW_WORDS = 2;
 
 export type WordPractice = {
   /** Every sense of the choice, in order. */
   senseIds: string[];
   listId?: string;
+  /** 1.21: started with "Lär dig ordet nu" or "Öva på valda ord": the words are already in the standing list. */
+  wanted?: boolean;
   phase: 'learn' | 'review';
   /** The new words of this round and their learning session (phase learn). */
   learnIds: string[];
@@ -58,12 +65,14 @@ export async function splitChoice(senseIds: string[]): Promise<PracticeSplit> {
 
 /** Starts a round for `senseIds` (replacing any unfinished one). Returns null if nothing can be practised. */
 export async function startWordPractice(senseIds: string[], listId?: string, at: Date = clockNow()): Promise<WordPractice | null> {
+  // 1.21: a round that is replaced keeps what was learned in it.
+  await commitLearnedWords(at);
   const split = await splitChoice(senseIds);
   const learnIds = split.fresh.slice(0, LEARN_BATCH);
   const base = { senseIds: [...new Set(senseIds)], listId, learnIds, freshIds: learnIds, index: 0, retries: [], rIndex: 0, startedAt: at.getTime() };
   let wp: WordPractice;
   if (learnIds.length) {
-    const learn = newLearnSession(learnIds.map((senseId) => ({ senseId, active: true })), getContent(), hashString(`words:${at.getTime()}`));
+    const learn = newLearnSession(learnIds.map((senseId) => ({ senseId, active: true })), getContent(), hashString(`words:${at.getTime()}`), undefined, learnIds.length <= FEW_WORDS ? 2 : 1);
     wp = { ...base, phase: 'learn', learn, reviewIds: [] };
   } else {
     const reviewIds = await reviewOrder(split.known);
@@ -94,6 +103,42 @@ export async function clearWordPractice(): Promise<void> {
   await getDb().meta.delete('wordPractice');
 }
 
+/**
+ * 1.21: the words chosen without a list ("Lär dig ordet nu", "Öva på valda ord") are put in the standing list and
+ * practised at once. Returns null if nothing can be practised (the words are still in the list).
+ */
+export async function practiseNow(senseIds: string[], at: Date = clockNow()): Promise<WordPractice | null> {
+  await addToWanted(senseIds, at);
+  const wp = await startWordPractice(senseIds, undefined, at);
+  if (!wp) return null;
+  const next = { ...wp, wanted: true };
+  await saveWordPractice(next);
+  return next;
+}
+
+/** The words of the learning phase whose every step is behind (a failed exercise comes back later in the plan). */
+export function learnedSoFar(wp: WordPractice): string[] {
+  if (wp.phase !== 'learn' || !wp.learn) return [];
+  const { plan, index } = wp.learn;
+  const last = new Map<string, number>();
+  plan.forEach((it, i) => last.set(it.senseId, i));
+  return wp.learnIds.filter((id) => last.has(id) && last.get(id)! < index);
+}
+
+/**
+ * 1.21 (förslag 7): the words that are learned so far get their review cards now, also when the round is left
+ * before its end. Words that already have a card are left alone, so this can be called any number of times.
+ */
+export async function commitLearnedWords(at: Date = clockNow()): Promise<number> {
+  const wp = await getWordPractice();
+  if (!wp || wp.phase !== 'learn' || !wp.learn) return 0;
+  const done = learnedSoFar(wp);
+  if (!done.length) return 0;
+  const today = await todayStudyDate(at);
+  const words = wordsFromLearn(done.map((senseId) => ({ senseId, active: true })), wp.learn, getContent());
+  return addWordsToReview(words, 'personal', at, today, (await getSettings()).timeZone);
+}
+
 /** The new words are learned: they get review cards, and the whole choice is repeated once. */
 export async function finishPracticeLearning(at: Date = clockNow()): Promise<WordPractice | null> {
   const wp = await getWordPractice();
@@ -117,6 +162,38 @@ export async function finishPracticeLearning(at: Date = clockNow()): Promise<Wor
 const newId = (at: number) => `list.${at.toString(36)}${Math.floor(Math.random() * 1e6).toString(36)}`;
 export const cleanName = (name: string) => name.replace(/\s+/g, ' ').trim().slice(0, LIST_NAME_MAX);
 
+/** 1.21: the standing list, made the first time it is needed. */
+export async function ensureWantedList(at: Date = clockNow()): Promise<WordListRecord> {
+  const db = getDb();
+  const old = await db.wordLists.get(WANTED_LIST_ID);
+  if (old) return old;
+  const t = at.getTime();
+  const rec: WordListRecord = { id: WANTED_LIST_ID, name: WANTED_LIST_NAME, senseIds: [], createdAt: t, updatedAt: t };
+  await db.wordLists.put(rec);
+  return rec;
+}
+
+/** Puts the senses last in the standing list (those already there keep their place). Returns how many were new. */
+export async function addToWanted(senseIds: string[], at: Date = clockNow()): Promise<number> {
+  const list = await ensureWantedList(at);
+  const have = new Set(list.senseIds);
+  const add = [...new Set(senseIds)].filter((id) => !have.has(id) && !!getContent().getLex(id));
+  if (add.length) await getDb().wordLists.put({ ...list, senseIds: [...list.senseIds, ...add], updatedAt: at.getTime() });
+  return add.length;
+}
+
+/** 1.21 (förslag 13): the word is moved first in the list, so that it is learned in the next round. */
+export async function moveFirstInList(listId: string, senseId: string, at: Date = clockNow()): Promise<void> {
+  const list = await getDb().wordLists.get(listId);
+  if (!list || !list.senseIds.includes(senseId)) return;
+  await getDb().wordLists.put({ ...list, senseIds: [senseId, ...list.senseIds.filter((x) => x !== senseId)], updatedAt: at.getTime() });
+}
+
+/** The standing list first, then the newest. */
+export function sortLists(lists: WordListRecord[]): WordListRecord[] {
+  return [...lists].sort((a, b) => Number(b.id === WANTED_LIST_ID) - Number(a.id === WANTED_LIST_ID) || b.updatedAt - a.updatedAt);
+}
+
 /** Suggested name for a new list: "Lista 1", "Lista 2" … (the first number not in use). */
 export async function suggestListName(): Promise<string> {
   const names = new Set((await getDb().wordLists.toArray()).map((l) => l.name));
@@ -134,11 +211,12 @@ export async function updateWordList(id: string, patch: Partial<Pick<WordListRec
   const db = getDb();
   const list = await db.wordLists.get(id);
   if (!list) return;
-  const name = patch.name !== undefined ? cleanName(patch.name) || list.name : list.name;
+  const name = id === WANTED_LIST_ID ? list.name : patch.name !== undefined ? cleanName(patch.name) || list.name : list.name;
   const senseIds = patch.senseIds ? [...new Set(patch.senseIds)] : list.senseIds;
   await db.wordLists.put({ ...list, name, senseIds, updatedAt: at.getTime() });
 }
 
 export async function deleteWordList(id: string): Promise<void> {
+  if (id === WANTED_LIST_ID) return;
   await getDb().wordLists.delete(id);
 }

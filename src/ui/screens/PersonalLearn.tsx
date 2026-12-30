@@ -17,7 +17,9 @@ export function PersonalLearnScreen() {
       poolSenseIds={pl.senseIds}
       onSave={(learn) => savePersonalLearn({ ...pl, learn })}
       onExit={() => leaveTo({ name: 'review' })}
-      finishedLabel="Lägg orden i min repetition"
+      finishedLabel="Klar"
+      // 1.21: the words go into the review when the last exercise is done, not when the button is pressed.
+      onComplete={() => void finishPersonalLearn()}
       onFinished={async () => { await finishPersonalLearn(); leaveTo({ name: 'review' }); }}
     />
   );
