@@ -49,7 +49,7 @@ try {
         if (SHOTS) await page.screenshot({ path: `${SHOTS}/${size.width}-${ex.type}-${counts[ex.type]}-${what.replace(/\W+/g, '-')}.png` });
         if (!ok) { failures++; console.log(`✗ ${size.name} ${ex.type} ${ex.senseId} – ${what}`); }
       };
-      const show = async () => { await page.evaluate((i) => window.__answers.show(i), i); await page.waitForSelector('.exercise'); };
+      const show = async () => { const n = await page.evaluate((i) => window.__answers.show(i), i); await page.waitForSelector(`[data-shown="${n}"] .exercise`); };
       const yours = page.locator('.answer-yours');
       await show();
       if (ex.accepted) {

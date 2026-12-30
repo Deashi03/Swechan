@@ -35,15 +35,18 @@ async function main() {
     }
   }
   const root = createRoot(document.getElementById('root')!);
-  const show = (i: number) => root.render(
+  // `shown` lets the script wait for the new exercise instead of answering the one that is about to go away.
+  let shown = 0;
+  const draw = (i: number, n: number) => root.render(
     <DictionarySheetProvider>
       <AnswerContext.Provider value={{ describeNext: (r) => ({ text: 'Kommer igen i morgon', ...(r.outcome === 'failed' ? { why: WHY } : {}) }) }}>
-        <SessionFrame key={`${i}|${Date.now()}`} onExit={() => {}} progress={0.3} stepKey={i}>
-          <ExerciseView exercise={exercises[i]!} onDone={() => {}} />
+        <SessionFrame key={n} onExit={() => {}} progress={0.3} stepKey={i}>
+          <div data-shown={n}><ExerciseView exercise={exercises[i]!} onDone={() => {}} /></div>
         </SessionFrame>
       </AnswerContext.Provider>
     </DictionarySheetProvider>,
   );
+  const show = (i: number) => { draw(i, ++shown); return shown; };
   Object.assign(window, { __answers: { list: exercises, show } });
 }
 void main();
