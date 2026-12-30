@@ -20,7 +20,7 @@ await new Promise((resolve, reject) => {
   server.on('exit', (c) => reject(new Error(`vite exited ${c}`)));
   setTimeout(() => reject(new Error('vite timeout')), 30000);
 });
-const sizes = [{ name: 'iPhone SE', width: 375, height: 667 }, { name: 'iPhone 17', width: 402, height: 874 }];
+const sizes = [{ name: 'iPhone SE', width: 375, height: 667, colorScheme: 'light' }, { name: 'iPhone 17 (mörkt läge)', width: 402, height: 874, colorScheme: 'dark' }];
 const browser = await chromium.launch();
 let failures = 0;
 let checked = 0;
@@ -31,9 +31,30 @@ const seen = (loc) => loc.evaluate((el) => {
   return !!hit && (el.contains(hit) || hit.contains(el));
 }).catch(() => false);
 
+/** 1.21.2: is the whole element on the screen, above the answer box? */
+const above = (loc) => loc.evaluate((el) => {
+  const r = el.getBoundingClientRect(), b = document.querySelector('.answer-box').getBoundingClientRect(), f = document.querySelector('.frame-body').getBoundingClientRect();
+  return r.top >= f.top - 1 && r.bottom <= b.top + 1;
+}).catch(() => false);
+/** 1.21.2: the lowest contrast of the texts in the answer box's panels against what is behind them. */
+const contrast = (page) => page.evaluate(() => {
+  const ctx = Object.assign(document.createElement('canvas'), { width: 1, height: 1 }).getContext('2d', { willReadFrequently: true });
+  const paint = (colors) => { ctx.clearRect(0, 0, 1, 1); for (const c of colors) { ctx.fillStyle = c; ctx.fillRect(0, 0, 1, 1); } return [...ctx.getImageData(0, 0, 1, 1).data].slice(0, 3); };
+  const lum = (rgb) => { const [r, g, b] = rgb.map((v) => { const x = v / 255; return x <= 0.03928 ? x / 12.92 : ((x + 0.055) / 1.055) ** 2.4; }); return 0.2126 * r + 0.7152 * g + 0.0722 * b; };
+  let least = 21;
+  for (const el of document.querySelectorAll('.answer-yours *, .answer-example [lang]')) {
+    if (![...el.childNodes].some((n) => n.nodeType === 3 && n.textContent.trim())) continue;
+    const behind = [];
+    for (let p = el; p; p = p.parentElement) behind.unshift(getComputedStyle(p).backgroundColor);
+    const a = lum(paint(behind)), b = lum(paint([...behind, getComputedStyle(el).color]));
+    least = Math.min(least, (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05));
+  }
+  return least;
+});
+
 try {
   await Promise.all(sizes.map(async (size) => {
-    const page = await browser.newPage({ viewport: { width: size.width, height: size.height }, deviceScaleFactor: SHOTS ? 2 : 1, hasTouch: true, isMobile: true, reducedMotion: 'reduce', locale: 'sv-SE' });
+    const page = await browser.newPage({ viewport: { width: size.width, height: size.height }, deviceScaleFactor: SHOTS ? 2 : 1, hasTouch: true, isMobile: true, reducedMotion: 'reduce', colorScheme: size.colorScheme, locale: 'sv-SE' });
     page.on('pageerror', (e) => { console.error('page error', String(e)); failures++; });
     // No voice in the test browser: a reading ends at once, so that the listening options appear.
     await page.addInitScript(() => { if (window.speechSynthesis) window.speechSynthesis.speak = (u) => setTimeout(() => u.onend?.(new Event('end')), 10); });
@@ -79,12 +100,21 @@ try {
         await page.getByRole('button', { name: 'Kontrollera' }).click();
         await page.waitForSelector('.answer-box.fail');
         const text = await yours.innerText();
-        await check('second miss', wrong.every((w) => text.includes(w)) && await seen(yours));
+        await check('second miss', wrong.every((w) => text.includes(w)) && await seen(yours) && await above(field));
+        await check(`contrast ${(await contrast(page)).toFixed(1)}`, await contrast(page) >= 3);
         await show();
         await write(wrong[0]);
         await write(right);
         await page.waitForSelector('.answer-box.ok');
-        await check('right on second try', (await yours.innerText()).includes(wrong[0]) && await seen(yours));
+        await check('right on second try', (await yours.innerText()).includes(wrong[0]) && await seen(yours) && await above(field));
+        await show();
+        await keyboard(260);
+        await field.focus();
+        await write(right);
+        await page.waitForSelector('.answer-box.ok');
+        await keyboard(0);
+        await page.waitForTimeout(80);
+        await check('right at once, keyboard goes down', await above(field));
       } else if (ex.options) {
         await page.waitForSelector('.options:not(.options-hidden)');
         const wrong = ex.options.map((_, n) => n).filter((n) => n !== ex.correctIndex);
@@ -98,6 +128,11 @@ try {
         const boxed = page.locator('.answer-box');
         if (await boxed.count()) await check('last miss', await yours.locator('> div', { hasText: 'valde' }).count() === Math.min(2, wrong.length) && await seen(yours));
         else await check('first miss of two', await seen(page.locator('.option').nth(wrong[0])));
+        await show();
+        await page.waitForSelector('.options:not(.options-hidden)');
+        await pick(ex.correctIndex);
+        await page.waitForSelector('.answer-box.ok');
+        await check('right at once', await above(page.locator('.option').nth(ex.correctIndex)));
       } else if (ex.type === 'gender_choice') {
         const rows = page.locator('.gender-row');
         for (let n = 0; n < ex.words.length; n++) await rows.nth(n).getByRole('button', { name: ex.words[n].gender === 'en' ? /^ett / : /^en / }).click();

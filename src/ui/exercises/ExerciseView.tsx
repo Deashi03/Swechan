@@ -178,8 +178,8 @@ function ChoiceView({ ex, onDone, onUndo }: ViewProps<ChoiceExercise>) {
     return () => window.removeEventListener('keydown', onKey);
   });
 
-  // 1.3.1: nothing scrolls after an answer – the answer box lies over the foot of the screen and names
-  // the right word, so the picture and the question stay where they were.
+  // 1.3.1: the answer box lies over the foot of the screen, so the picture and the question stay where they were.
+  // 1.21.2: only when it would cover what was chosen does the middle scroll (session/useUncover.ts).
 
   const pictures = ex.options.some((o) => o.image);
   const wordCard = ex.promptLang === 'sv' && (ex.type === 'meaning_choice');
