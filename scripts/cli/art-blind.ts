@@ -37,9 +37,24 @@ for (const f of fs.readdirSync(R + 'dictionary')) {
   const d = JSON.parse(fs.readFileSync(R + 'dictionary/' + f, 'utf8'));
   for (const e of (Array.isArray(d) ? d : d.entries ?? [])) for (const s of e.senses ?? []) senses.set(s.id, { lemma: e.lemma, ja: String(s.ja).replace(/\{([^|}]+)\|[^}]+\}/g, '$1'), pos: e.pos });
 }
+let wantedOnly = new Set<string>();
 const modules = fs.readdirSync(R + 'modules').map((f) => JSON.parse(fs.readFileSync(R + 'modules/' + f, 'utf8')) as { id: string; recommendedOrder: number; words: { senseId: string }[] });
+// 1.21.3: the words the learner asked for have no module. They get a sheet of their own (m99999), filled up with
+// pictures of words that share a tag, so that the reviewer has something to choose between.
+{
+  const taught = new Set(modules.flatMap((m) => m.words.map((w) => w.senseId)));
+  type E = { senses: { id: string; tags?: string[] }[] };
+  const read = (f: string) => (JSON.parse(fs.readFileSync(R + 'dictionary/' + f, 'utf8')) as { entries: E[] }).entries.flatMap((e) => e.senses);
+  const wanted = read('x-onskade-ord.json').filter((s) => !taught.has(s.id));
+  const tags = new Set(wanted.flatMap((s) => s.tags ?? []));
+  const pictured = new Set(reg.map((i) => i.senseId));
+  const fill = wanted.length >= 10 ? [] : fs.readdirSync(R + 'dictionary').flatMap(read)
+    .filter((s) => pictured.has(s.id) && !wanted.some((w) => w.id === s.id) && s.tags?.some((t) => tags.has(t))).slice(0, 10 - wanted.length);
+  wantedOnly = new Set(wanted.map((s) => s.id));
+  modules.push({ id: 'x-onskade-ord', recommendedOrder: 99999, words: [...wanted, ...fill].map((s) => ({ senseId: s.id })) });
+}
 const moduleOf = new Map<string, (typeof modules)[number]>();
-for (const m of modules) for (const w of m.words) moduleOf.set(w.senseId, m);
+for (const m of modules) for (const w of m.words) if (m.id !== 'x-onskade-ord' || wantedOnly.has(w.senseId)) moduleOf.set(w.senseId, m);
 
 const argv = process.argv.slice(2).filter((a) => a !== '--match');
 const match = process.argv.includes('--match');

@@ -2,6 +2,7 @@ import { toolingRepository as getContent } from './tooling';
 import { validateContent, visualMissingAllowed } from './validateContent';
 import { allPlannedVisuals } from './visualPlan';
 import { imageFor } from './images';
+import { checkWantedWords } from './tools/wantedWords';
 
 describe('content validation', () => {
   it('all bundled content passes schema and quality checks', () => {
@@ -9,6 +10,13 @@ describe('content validation', () => {
     const issues = validateContent(repo);
     if (issues.length) console.error(issues.map((i) => `${i.where}: ${i.message}`).join('\n'));
     expect(issues).toEqual([]);
+  });
+
+  it('every word the learner asked for has a picture, an explanation, examples and ten practice sentences (1.21.3)', () => {
+    const repo = getContent();
+    expect(checkWantedWords(repo)).toEqual([]);
+    // and the check does stop a word that lacks them
+    expect(checkWantedWords(repo, ['s.vad.1'], {}, () => false).length).toBeGreaterThanOrEqual(4);
   });
 
   it('has at least three complete modules with 15–20 words, ten words (tiomoduler) or five words (Studiesvenska, etapp 11c)', () => {

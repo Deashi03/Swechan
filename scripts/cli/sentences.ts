@@ -19,7 +19,7 @@ import orderJson from '../../src/content/data/tracks/order.json';
 import { frozenSequence } from '../../src/content/chapters';
 import { checkFurigana } from '../../src/content/furigana';
 import { allForms } from '../../src/content/morphology';
-import { BANK_LEVELS, SentenceBankFile } from '../../src/content/sentenceBank';
+import { BANK_LEVELS, SentenceBankFile, WANTED_BANK } from '../../src/content/sentenceBank';
 import { TrackOrderFile } from '../../src/content/tracks';
 import { VocabularyChecker } from '../../src/content/vocabularyCheck';
 import { findFormInSentence, formFor } from '../../src/learning/exercises/generate';
@@ -36,7 +36,10 @@ const fileOf = (m: string) => `${DIR}/${m.slice(2)}.json`;
 const present = new Set(fs.existsSync(DIR) ? fs.readdirSync(DIR).filter((f) => f.endsWith('.json')).map((f) => `m.${f.replace(/\.json$/, '')}`) : []);
 /** The module that owns a sense's bank: the first on the path that teaches it. */
 const ownerOf = (senseId: string) => repo.modulesForSense(senseId).map((m) => m.id).sort((x, y) => (rank.get(x) ?? 1e9) - (rank.get(y) ?? 1e9))[0];
-const ownSenses = (m: string) => (repo.getModule(m)?.words ?? []).map((w) => w.senseId).filter((id) => ownerOf(id) === m);
+/** Words without a module (tools/production/missingWords/BRIEF.md): every sense of the dictionary file x-onskade-ord.json. */
+const wantedSenses = (JSON.parse(fs.readFileSync('src/content/data/dictionary/x-onskade-ord.json', 'utf8')) as { entries: { senses: { id: string }[] }[] })
+  .entries.flatMap((e) => e.senses.map((s) => s.id)).filter((id) => !ownerOf(id));
+const ownSenses = (m: string) => m === WANTED_BANK ? wantedSenses : (repo.getModule(m)?.words ?? []).map((w) => w.senseId).filter((id) => ownerOf(id) === m);
 
 const knownBefore = (() => {
   const cache = { i: -1, known: new Set<string>() };
@@ -120,7 +123,7 @@ if (a.includes('--check')) {
       if (!own.includes(id)) say(`${id}: hör inte till modulen (eller lärs ut tidigare på stigen)`);
       // Stage 1 (the gap-question review) may come first: only the dictionary examples with reviewed wrong options.
       const fresh = list.filter((s) => s.level > 0).length;
-      if (fresh) for (const l of [1, 2, 3] as const) {
+      if (fresh || m === WANTED_BANK) for (const l of [1, 2, 3] as const) {
         const n = list.filter((s) => s.level === l).length;
         if (n !== BANK_LEVELS[l]) say(`${id}: ${n} meningar på nivå ${l} (ska vara ${BANK_LEVELS[l]})`);
       }
