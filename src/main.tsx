@@ -1,3 +1,4 @@
+import { watchForUpdates } from './lib/updateCheck';
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { getContent } from './content/repository';
@@ -54,10 +55,7 @@ if ('serviceWorker' in navigator && import.meta.env.PROD) {
   window.addEventListener('load', () => {
     navigator.serviceWorker
       .register('./sw.js', { updateViaCache: 'none' })
-      .then((reg) => {
-        // Look for a new app version when the app returns to the foreground (PWA on iPhone stays open for days).
-        document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') reg.update().catch(() => {}); });
-      })
+      .then((reg) => { watchForUpdates(reg); }) // the app on an iPhone's home screen stays open for days
       .catch((err) => console.warn('Service worker registration failed', err));
   });
 }
