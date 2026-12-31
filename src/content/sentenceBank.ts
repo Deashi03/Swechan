@@ -11,7 +11,8 @@
  * A sentence with `wrong` uses those options in the modules and the repetition instead of chosen ones.
  *
  * One file per module, `data/sentences/<module id without "m.">.json`, for the module's own words (the first
- * module on the path that teaches the sense). Each file is its own lazily loaded chunk.
+ * module on the path that teaches the sense). Each file is its own lazily loaded chunk. Words that no module
+ * teaches (the learner's "Ord som saknas", 1.21.3) have theirs in `x-onskade-ord.json`.
  */
 import { z } from 'zod';
 import { JaText, type ExampleSentence } from './schema';
@@ -47,8 +48,13 @@ const loaded = new Map<string, Map<string, BankSentence[]>>();
 const loading = new Map<string, Promise<void>>();
 const bySense = new Map<string, BankSentence[]>();
 
+/** The bank of the words the learner asked for (dictionary file `x-onskade-ord.json`): they belong to no module. */
+export const WANTED_BANK = 'm.x-onskade-ord';
+
 function moduleOf(repo: ContentRepository, senseId: string): string | undefined {
-  return repo.modulesForSense(senseId).find((m) => fileOfModule(m.id) in files)?.id;
+  const mods = repo.modulesForSense(senseId);
+  if (!mods.length) return fileOfModule(WANTED_BANK) in files ? WANTED_BANK : undefined;
+  return mods.find((m) => fileOfModule(m.id) in files)?.id;
 }
 
 /** Load the bank files behind these senses. Senses without a bank are skipped; a failed load is retried next time. */

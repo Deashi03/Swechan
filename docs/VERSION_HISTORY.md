@@ -4,6 +4,7 @@ En rad per version, nyast först. Raderna flyttades hit oförändrade från `PRO
 
 Nya versioner: lägg en rad överst här och skriv en fil i `changelog/`.
 
+- **1.21.3 (2026-12-31): skagenröra, och önskade ord lärs in som alla andra.** Det första ordet från *Ord som saknas* är inlagt med bild, förklaring och tio övningsmeningar. Meningsbanken fungerar nu också för ord utan modul, och en kontroll stoppar önskade ord som saknar bild, förklaring, exempel eller övningsmeningar. Se `changelog/2026-12-31-1.21.3-skagenrora-och-onskade-ord.md`.
 - **1.21.2 (2026-12-30): rutan täcker inte svaret.** Efter ett svar rullar övningen upp så mycket som behövs för att textfältet eller de valda alternativen ska synas ovanför rätt/fel-rutan. *Du skrev* går att läsa i mörkt läge. Se `changelog/2026-12-30-1.21.2-rutan-tacker-inte.md`.
 - **1.21.1 (2026-12-30): det du skrev syns i rätt/fel-rutan.** Rutan lade sig ofta över textfältet. Nu står *Du skrev …* direkt ovanför rätt svar, med de felaktiga bokstäverna markerade, och flervalsfrågorna visar allt man valde. *Försök igen* under textfältet hamnar inte längre utanför skärmen. Se `changelog/2026-12-30-1.21.1-det-du-skrev.md`.
 - **1.21 (2026-12-30): lär dig ett ord direkt.** *Lär dig ordet nu* i varje ordpost och bakom pluset på sökträffarna (med val av betydelse), den fasta listan *Ord jag vill kunna*, repetitionskort så fort sista övningen är klar, två varv för ett eller två ord, *Först* och läget per ord i listorna, och *Ord som saknas* med *Kopiera och radera*. Se `changelog/2026-12-30-1.21-valda-ord.md`.

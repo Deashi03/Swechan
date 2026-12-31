@@ -73,6 +73,9 @@ const ship = (x: number, y: number, s = 1) => g(`translate(${x} ${y}) scale(${s}
 const flag = (x: number, y: number, a: string, b: string, cross = true) => all(line(`M${x} ${y} L${x} ${y + 30}`, C.ink, 2), rect(x, y, 22, 14, a, 1, C.ink, 1.2), cross ? all(rect(x + 6, y, 3, 14, b, 0, null), rect(x, y + 5.5, 22, 3, b, 0, null)) : '');
 const carrot = (x: number, y: number, rot = 0, s = 1) => g(`translate(${x} ${y}) rotate(${rot}) scale(${s})`, path('M-6 -16 L6 -16 L1 22 L-1 22 Z', C.orange, C.ink, 1.6), path('M-2 -16 L-6 -28 M0 -16 L0 -30 M2 -16 L6 -28', 'none', C.green, 2.4), line('M-4 -6 L0 -6 M-3 4 L1 4', '#b8602a', 1));
 
+/** A sprig of dill: a thin stem with fine needles. */
+const dillSprig = (x: number, y: number, rot = 0, s = 1) => g(`translate(${x} ${y}) rotate(${rot}) scale(${s})`, line('M0 8 L0 -9 M0 3 L-6 -2 M0 3 L6 -2 M0 -2 L-5 -7 M0 -2 L5 -7 M0 -6 L-2.5 -10 M0 -6 L2.5 -10', '#2f7d46', 1.7));
+
 export const GROCERY_MOTIFS: Record<string, Svg> = {
   // ── Fågel och ägg (108) ─────────────────────────────────────────
   'livs.tupp': all(grass, bird('tupp', 56, 70, 1.3), bubble(98, 20, 30, T(98, 24, 'kuckeliku', 6, C.navy), true), line('M90 40 l4 -4 M96 44 l6 -2', HL, 1.6)),
@@ -101,6 +104,13 @@ export const GROCERY_MOTIFS: Record<string, Svg> = {
   'livs.abborre': all(rect(0, 84, 120, 36, '#8cc7e8', 0, null), fish(60, 58, 1.3, '#9ab06a', { belly: '#f0ead8', bars: true, fin: '#e86a3a' })),
   'livs.skaldjur': all(plate(60, 82, 50), shrimp(36, 72, 0.9), crayfish(64, 70, 0.6), mussel(88, 78, 0.8, true), mussel(46, 90, 0.6)),
   'livs.räka': all(shrimp(58, 62, 2.2)),
+  /** skagenröra: a big glass bowl heaped with a creamy pink-white mix, shrimps and dill in it; in front a toast with the same mix on it. */
+  'livs.skagenröra': all(
+    path('M20 50 C18 34 32 34 36 26 C44 14 60 18 66 16 C80 14 84 26 94 32 C102 38 102 46 100 50 Z', '#fbe3d6', C.ink, 2),
+    shrimp(42, 38, 0.72), shrimp(66, 30, 0.72), shrimp(84, 43, 0.66), dillSprig(54, 24, -20), dillSprig(60, 48, 60, 0.8), dillSprig(28, 46, 30, 0.7), dillSprig(76, 22, 30, 0.7),
+    path('M14 50 L106 50 C104 82 86 92 60 92 C34 92 16 82 14 50 Z', '#dcecf2', C.ink, 2.2), path('M20 55 L100 55 C97 78 82 86 60 86 C38 86 23 78 20 55 Z', '#fbe3d6', null),
+    shrimp(36, 66, 0.62), shrimp(88, 66, 0.55), dillSprig(54, 62, 40, 0.8), line('M24 58 C26 70 30 76 36 80', C.white, 2.4),
+    path('M52 98 L98 88 L114 104 L66 115 Z', '#e0a050', C.ink, 1.8), path('M56 97 C58 88 70 88 76 84 C86 80 100 84 106 100 C96 108 76 110 66 109 Z', '#fbe3d6', C.ink, 1.6), shrimp(78, 95, 0.55), shrimp(94, 96, 0.45), dillSprig(84, 88, 30, 0.7)),
   'livs.kräfta': all(crayfish(60, 66, 1.3)),
   'livs.hummer': all(crayfish(60, 70, 1.35, '#2f4a7a'), path('M40 16 C28 14 26 30 38 34 C42 28 40 24 46 24 C44 20 44 18 40 16 Z M80 16 C92 14 94 30 82 34 C78 28 80 24 74 24 C76 20 76 18 80 16 Z', '#2f4a7a', C.ink, 1.6), T(100, 106, '€€€', 9, C.green)),
   'livs.mussla': all(mussel(44, 74, 1.4, true), mussel(84, 64, 1.1), mussel(78, 94, 0.9)),
