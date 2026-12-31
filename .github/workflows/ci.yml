@@ -59,6 +59,8 @@ jobs:
       - run: NODE_PATH="$(npm root -g)" npm run e2e:wordcards
       # 1.21.1: no message after an answer may hide what the learner wrote or chose.
       - run: NODE_PATH="$(npm root -g)" npm run e2e:answers
+      # 1.21.4: an open app finds a new version when it comes back to the foreground.
+      - run: NODE_PATH="$(npm root -g)" npm run e2e:update
 
   deploy:
     # Requires: repository Settings → Pages → Source = "GitHub Actions".

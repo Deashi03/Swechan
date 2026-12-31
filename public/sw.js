@@ -17,14 +17,33 @@ const KEEP = [ASSETS, STATIC];
 const scopePath = new URL(self.registration.scope).pathname;
 const isAsset = (url) => url.pathname.startsWith(scopePath + 'assets/');
 
+/** Tell the open app that a newer version is downloaded; it shows "En ny version av Swechan är nedladdad". */
+async function announce() {
+  for (const c of await self.clients.matchAll({ type: 'window', includeUncontrolled: true })) c.postMessage({ type: 'swechan-update-ready' });
+}
+
+let replacedIndex = false;
 self.addEventListener('install', (event) => {
-  event.waitUntil(caches.open(STATIC).then((c) => c.addAll(['./', './index.html', './manifest.webmanifest', './icon.svg'])).then(() => self.skipWaiting()));
+  event.waitUntil((async () => {
+    const cache = await caches.open(STATIC);
+    const hit = await cache.match('./index.html');
+    const old = hit ? await hit.text() : null;
+    const res = await fetch('./index.html', { cache: 'no-store' });
+    if (!res.ok) throw new Error('index.html missing');
+    const html = await res.clone().text();
+    if (old !== null && html !== old) { await precacheStart(html); replacedIndex = true; }
+    await cache.addAll(['./manifest.webmanifest', './icon.svg']);
+    await cache.put('./', res.clone());
+    await cache.put('./index.html', res);
+    await self.skipWaiting();
+  })());
 });
 
 self.addEventListener('activate', (event) => {
   // Remove the old per-release caches (swechan-v1 … swechan-v57) once.
   event.waitUntil(
-    caches.keys().then((keys) => Promise.all(keys.filter((k) => !KEEP.includes(k)).map((k) => caches.delete(k)))).then(() => self.clients.claim()),
+    caches.keys().then((keys) => Promise.all(keys.filter((k) => !KEEP.includes(k)).map((k) => caches.delete(k)))).then(() => self.clients.claim())
+      .then(() => (replacedIndex ? announce() : undefined)),
   );
 });
 
@@ -67,6 +86,37 @@ async function prune() {
   }
 }
 
+/** Fetch index.html past the browser's own cache (GitHub Pages lets it be reused for ten minutes). A new version's
+ * start files are downloaded before its index.html replaces the cached one. */
+async function refreshIndex() {
+  const cache = await caches.open(STATIC);
+  const res = await fetch('./index.html', { cache: 'no-store' });
+  if (!res.ok) return res;
+  const html = await res.clone().text();
+  const hit = await cache.match('./index.html');
+  const old = hit ? await hit.text() : null;
+  if (html !== old) {
+    await precacheStart(html);
+    await cache.put('./index.html', res.clone());
+    if (old !== null) await announce();
+  }
+  return res;
+}
+
+// 1.21.4: an app on the home screen can stay open for days without a navigation, so it asks here when it comes back
+// to the foreground (src/lib/updateCheck.ts). `entry` is the script the app runs: if the downloaded index.html starts
+// another one, the app is told again, also when the first message was missed or put away. Nothing is pruned here,
+// since the open app still needs the files of its own version.
+self.addEventListener('message', (event) => {
+  const { type, entry } = event.data || {};
+  if (type !== 'swechan-check-update' || !entry) return;
+  event.waitUntil((async () => {
+    await refreshIndex().catch(() => undefined);
+    const hit = await (await caches.open(STATIC)).match('./index.html');
+    if (hit && !(await hit.text()).includes(entry)) event.source?.postMessage({ type: 'swechan-update-ready' });
+  })());
+});
+
 self.addEventListener('fetch', (event) => {
   const req = event.request;
   const url = new URL(req.url);
@@ -77,18 +127,7 @@ self.addEventListener('fetch', (event) => {
     // the cached one, so the next start is just as fast; the open app is told that a new version is ready.
     event.respondWith(
       caches.open(STATIC).then((cache) => cache.match('./index.html').then((hit) => {
-        const refresh = fetch(req).then(async (res) => {
-          if (!res.ok) return res;
-          const html = await res.clone().text();
-          const old = hit ? await hit.clone().text() : null;
-          if (html !== old) {
-            await precacheStart(html);
-            await cache.put('./index.html', res.clone());
-            if (old !== null) for (const c of await self.clients.matchAll({ type: 'window' })) c.postMessage({ type: 'swechan-update-ready' });
-          }
-          await prune();
-          return res;
-        });
+        const refresh = refreshIndex().then(async (res) => { if (res.ok) await prune(); return res; });
         if (hit) { event.waitUntil(refresh.catch(() => undefined)); return hit.clone(); }
         return refresh;
       })),
