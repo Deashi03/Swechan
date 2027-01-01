@@ -4,6 +4,7 @@ En rad per version, nyast först. Raderna flyttades hit oförändrade från `PRO
 
 Nya versioner: lägg en rad överst här och skriv en fil i `changelog/`.
 
+- **1.21.5 (2027-01-01): inspelningen i Safari.** *Spela in dig själv* nekades av Safari trots tillstånd, eftersom appens ljud stod i läget för uppspelning. Nu lämnar ljudet över till mikrofonen medan man spelar in. Se `changelog/2027-01-01-1.21.5-inspelningen-i-safari.md`.
 - **1.21.4 (2026-12-31): en öppen app hittar nya versioner.** Appen letar efter en ny version när man kommer tillbaka till den, inte bara vid en ny start, och säger till när den är nedladdad. Se `changelog/2026-12-31-1.21.4-appen-hittar-nya-versioner.md`.
 - **1.21.3 (2026-12-31): skagenröra, och önskade ord lärs in som alla andra.** Det första ordet från *Ord som saknas* är inlagt med bild, förklaring och tio övningsmeningar. Meningsbanken fungerar nu också för ord utan modul, och en kontroll stoppar önskade ord som saknar bild, förklaring, exempel eller övningsmeningar. Se `changelog/2026-12-31-1.21.3-skagenrora-och-onskade-ord.md`.
 - **1.21.2 (2026-12-30): rutan täcker inte svaret.** Efter ett svar rullar övningen upp så mycket som behövs för att textfältet eller de valda alternativen ska synas ovanför rätt/fel-rutan. *Du skrev* går att läsa i mörkt läge. Se `changelog/2026-12-30-1.21.2-rutan-tacker-inte.md`.
