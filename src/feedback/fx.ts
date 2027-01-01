@@ -146,6 +146,36 @@ function dropEngine(reason: string) {
   }
 }
 
+/** 1.21.5: mikrofonen används (Spela in dig själv). Då byggs ingen motor, och ljudsessionen lämnas i fred. */
+let capturing = false
+let typeBefore = ''
+const navAudioSession = () => (navigator as unknown as { audioSession?: { type: string } }).audioSession
+
+/** 1.21.5: lämnar över ljudet till mikrofonen; anropas före getUserMedia. Safari nekar mikrofonen, även med
+ *  tillstånd, när sidans ljudsession är "playback" (som `unlock` sätter), och avslutar en pågående inspelning
+ *  om sessionen byts tillbaka. Motorn stängs, så att nästa tryckning efteråt bygger en ny. */
+export function beginCapture() {
+  if (capturing) return
+  capturing = true
+  clearTimeout(sleepTimer)
+  dropEngine('mikrofonen tar över')
+  const session = navAudioSession()
+  if (!session) return
+  typeBefore = session.type
+  session.type = 'play-and-record'
+  audioLog.add('ljudsession: play-and-record')
+}
+
+/** 1.21.5: mikrofonen är släppt; ljudsessionen blir som före inspelningen. */
+export function endCapture() {
+  if (!capturing) return
+  capturing = false
+  const session = navAudioSession()
+  if (!session) return
+  session.type = typeBefore
+  audioLog.add(`ljudsession: ${typeBefore}`)
+}
+
 /** När en tryckning senast bad ljudet att starta utan att det ännu har startat. */
 let resumeAskedAt = 0
 /** 1.5.1: the current engine has been started inside a real tap (pointerup, touchend, click, keydown). */
@@ -187,14 +217,14 @@ function newEngine(): Engine {
  *  startats på riktigt). En motor byts också ut om iPhone har avbrutit den, eller om den
  *  säger "running" men dess klocka står still. Ljudsessionen står kvar på "playback". */
 function unlock(gesture: boolean) {
-  if (!getSnap().settings.sound) return
+  if (capturing || !getSnap().settings.sound) return
   try {
     if (!gesture) {
       // pointerdown: only wake an engine that a real tap has started; never build or replace one here.
       if (engine && gestureStarted && engine.ctx.state !== 'running') void engine.ctx.resume().catch(() => {})
       return
     }
-    const session = (navigator as unknown as { audioSession?: { type: string } }).audioSession
+    const session = navAudioSession()
     if (session && session.type !== 'playback') {
       session.type = 'playback'
       audioLog.add('ljudsession: playback')
@@ -250,7 +280,7 @@ export const IDLE_SLEEP_MS = 300_000
 /** 1.20.4: bygger ljudmotorn i förväg (vid start och när appen visas igen), utan att starta den. Förut byggdes
  *  den i det första trycket, som då fick vänta på bygget. Den startas som förut bara av en riktig tryckning. */
 export function prebuildAudio() {
-  if (engine || !getSnap().settings.sound || typeof window === 'undefined') return
+  if (engine || capturing || !getSnap().settings.sound || typeof window === 'undefined') return
   if (typeof document !== 'undefined' && document.visibilityState === 'hidden') return
   if (!(window.AudioContext ?? (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext)) return
   try {

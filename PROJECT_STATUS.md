@@ -1,6 +1,6 @@
 # Projektstatus – nuläge
 
-**Version:** 1.21.4 (2026-12-31) · **Senast uppdaterad:** 2026-12-31 · **Gren:** `main` (publiceras via GitHub Pages)
+**Version:** 1.21.5 (2027-01-01) · **Senast uppdaterad:** 2027-01-01 · **Gren:** `main` (publiceras via GitHub Pages)
 
 Läs den här filen först. Historik: `changelog/` (en fil per release eller etapp; läs bara den du behöver) och arkivet `CHANGELOG.md` (till och med 2026-11-18; läs aldrig hela).
 
@@ -11,6 +11,7 @@ Läs den här filen först. Historik: `changelog/` (en fil per release eller eta
   - Modulerna har tre steg: ord, lästext och samtalsprompt.
   - Övrigt: streak med freezes, ordbok med sökning på svenska, japanska och kana, sparade och egna ord, nivåtest, export och import med återställningspunkt, och offlineläge.
   - Tre stigar under Kurser: Vardagssvenska, Grundsvenska och Universitet (STEM, Humaniora och Samhälle som svepbara sidor, med valfritt fokus). Appen rekommenderar en modul om dagen och stigarna turas om; högst tio nya ord om dagen (fem i Grundsvenska).
+  - **1.21.5 (1 januari):** *Spela in dig själv* fungerar i Safari: appens ljud lämnar över till mikrofonen under inspelningen (`beginCapture` och `endCapture` i `feedback/fx.ts`). All ny kod som använder mikrofonen måste gå den vägen. Ej prövat på iPhone.
   - **1.21.4 (31 december):** en öppen app letar efter nya versioner när man kommer tillbaka till den (`src/lib/updateCheck.ts`, `public/sw.js`, `npm run e2e:update`). Ej prövat på iPhone.
   - **1.21.3 (31 december):** ord från *Ord som saknas* läggs i `dictionary/x-onskade-ord.json` och får bild, förklaring, exempel och tio övningsmeningar (`sentences/x-onskade-ord.json`) som alla andra ord; `content/tools/wantedWords.ts` stoppar dem annars. Första ordet: *skagenröra*.
   - **1.21.2 (30 december):** när svarsrutan skulle täcka det man skrev eller valde rullar mitten så att det syns ovanför rutan (`ui/session/useUncover.ts`), efter både rätt och fel. Får allt plats rör sig ingenting. Panelerna i rutan har färgen `--c-answer-inset`, som är läsbar i mörkt läge.
